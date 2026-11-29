@@ -25,9 +25,16 @@ const P: Record<string, [number, number]> = {
   "ВАШИНГТОН": [-77.0, 38.9], "МОСКВА": [37.6, 55.75], "КОРДОВА": [-64.18, -31.4], "ВІДЕНЬ": [16.37, 48.2],
   "БАРІЛОЧЕ": [-71.3, -41.13], "РОСАРІО": [-60.65, -32.95], "МЕНДОСА": [-68.83, -32.89], "ТУКУМАН": [-65.2, -26.8],
   "БАЇЯ-БЛАНКА": [-62.27, -38.72], "САНТА-ФЕ": [-60.7, -31.63],
+  "СЕУЛ": [126.98, 37.57], "БЕРЛІН": [13.4, 52.52], "ГАМБУРГ": [9.99, 53.55], "ГАННОВЕР": [9.73, 52.37], "ФРАНКФУРТ": [8.68, 50.11],
+  "ШТЕТТІН": [14.55, 53.43], "ТРІЄСТ": [13.77, 45.65], "ЛОНДОН ": [-0.13, 51.5],
 };
+const EAST = ["643", "616", "203", "348", "642", "100", "804", "112", "233", "428", "440", "498", "008"];
+const MARSHALL = ["826", "250", "380", "276", "040", "056", "528", "208", "578", "752", "620", "300", "792", "372", "352", "756", "442"];
+const paint = (ids: string[], c: string) => Object.fromEntries(ids.map((i) => [i, c]));
+const IGB: [number, number][] = [[10.9, 53.96], [10.6, 53.4], [11.3, 53.1], [11.6, 52.9], [10.95, 52.6], [10.6, 52.1], [10.5, 51.6], [10.0, 51.3], [10.1, 50.9], [10.4, 50.6], [11.0, 50.4], [11.9, 50.4], [12.1, 50.3]];
 
-type View = { box: [[number, number], [number, number]]; hi: Record<string, string>; pins: string[]; routes?: string[][]; title: string };
+type View = { box: [[number, number], [number, number]]; hi: Record<string, string>; pins: string[]; routes?: string[][]; title: string;
+  labels?: [string, number, number][]; lines?: [number, number][][] };
 const VIEWS: Record<string, View> = {
   south_america: { box: [[-95, 14], [-30, -58]], hi: { "032": "#a3141c" }, pins: ["БУЕНОС-АЙРЕС"], title: "Південна Америка" },
   atlantic_uk: { box: [[-85, 62], [25, -58]], hi: { "032": "#a3141c", "826": "#c9a254" }, pins: ["БУЕНОС-АЙРЕС", "ЛОНДОН"], routes: [["БУЕНОС-АЙРЕС", "ЛОНДОН"]], title: "Атлантика" },
@@ -40,6 +47,21 @@ const VIEWS: Record<string, View> = {
   atlantic_route: { box: [[-75, 52], [25, -42]], hi: { "032": "#a3141c", "380": "#c9a254" }, pins: ["ГЕНУЯ", "БУЕНОС-АЙРЕС"], routes: [["ГЕНУЯ", "БУЕНОС-АЙРЕС"]], title: "Маршрут" },
   europe_routes: { box: [[-12, 56], [22, 34]], hi: { "724": "#5a4a3a", "380": "#5a4a3a", "756": "#5a4a3a" }, pins: ["МАДРИД", "ГЕНУЯ", "БЕРН"], routes: [["МАДРИД", "ГЕНУЯ"], ["БЕРН", "ГЕНУЯ"]], title: "Мережа" },
   ratline: { box: [[2, 52], [22, 39]], hi: { "040": "#5a4a3a", "380": "#a3141c" }, pins: ["ВІДЕНЬ", "ГЕНУЯ", "РИМ"], routes: [["ВІДЕНЬ", "ГЕНУЯ"]], title: "«Щурячі стежки»" },
+  korea: { box: [[116, 46], [138, 31]], hi: { "408": "#a3141c", "410": "#c9a254" }, pins: ["СЕУЛ"], title: "Корея · 1950",
+    lines: [[[124.3, 38], [129.6, 38]]], labels: [["38-МА ПАРАЛЕЛЬ", 129.8, 38.6]] },
+  germany_zones: { box: [[3, 56], [19, 46]], hi: { "276": "#3a3a3a" }, pins: ["БЕРЛІН"], title: "Окупаційні зони · 1945",
+    labels: [["США", 10.6, 49.2], ["БРИТАНІЯ", 8.4, 52.4], ["ФРАНЦІЯ", 7.0, 48.6], ["СРСР", 12.9, 51.4]], lines: [IGB] },
+  germany_bizone: { box: [[3, 56], [19, 46]], hi: { "276": "#5a4a3a" }, pins: [], title: "Бізонія · 1947",
+    labels: [["БІЗОНІЯ", 9.0, 51.0], ["СРСР", 12.9, 51.4], ["ФРАНЦІЯ", 7.0, 48.6]], lines: [IGB] },
+  germany_split: { box: [[3, 56], [19, 46]], hi: { "276": "#3a3a3a" }, pins: ["БЕРЛІН"], title: "Дві Німеччини",
+    labels: [["ФРН", 8.6, 50.4], ["НДР", 12.6, 51.7]], lines: [IGB] },
+  berlin_blockade: { box: [[7.5, 55], [15.5, 49.5]], hi: { "276": "#3a3a3a" }, pins: ["БЕРЛІН", "ГАМБУРГ", "ГАННОВЕР", "ФРАНКФУРТ"],
+    routes: [["ГАМБУРГ", "БЕРЛІН"], ["ГАННОВЕР", "БЕРЛІН"], ["ФРАНКФУРТ", "БЕРЛІН"]], title: "Повітряні коридори", lines: [IGB] },
+  europe_coldwar: { box: [[-11, 63], [42, 35]], hi: paint(EAST, "#a3141c"), pins: [], title: "Залізна завіса",
+    lines: [[[14.55, 53.9], [14.3, 52.0], [12.5, 50.3], [13.8, 48.7], [16.9, 48.0], [16.2, 46.8], [13.77, 45.65]]],
+    labels: [["ШТЕТТІН", 14.9, 54.2], ["ТРІЄСТ", 14.2, 45.3]] },
+  europe_marshall: { box: [[-11, 63], [42, 35]], hi: { ...paint(MARSHALL, "#3d5f8f"), ...paint(EAST, "#a3141c") }, pins: [], title: "План Маршалла",
+    labels: [["ПЛАН МАРШАЛЛА", 2.0, 47.0], ["БЕЗ ПЛАНУ", 30.0, 52.0]] },
   patagonia: { box: [[-76, -36], [-62, -46]], hi: { "032": "#3a3a3a" }, pins: ["ОСТРІВ УЕМУЛЬ"], title: "Патагонія" },
 };
 
@@ -95,6 +117,16 @@ export const MapScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF
               <text x={x + 26} y={y + 6} fontFamily="PTMono" fontSize={20} fill="#1d1b17" letterSpacing={2}>{n}</text>
             </g>
           );
+        })}
+        {(v.lines || []).map((ln, i) => {
+          const d = ln.map((c, k) => { const q = proj(c)!; return `${k ? "L" : "M"}${q[0]},${q[1]}`; }).join(" ");
+          return <path key={`l${i}`} d={d} fill="none" stroke="#f3e3b5" strokeWidth={3} strokeDasharray="10 8" opacity={0.9} />;
+        })}
+        {(v.labels || []).map(([t, lo, la], i) => {
+          const [x, y] = proj([lo, la])!;
+          const op = interpolate(f, [10 + i * 6, 22 + i * 6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          return <text key={`t${i}`} x={x} y={y} opacity={op} textAnchor="middle" fontFamily="PTSerif" fontSize={34} fill="#f1ede4"
+            letterSpacing={3} style={{ paintOrder: "stroke", stroke: "rgba(0,0,0,0.7)", strokeWidth: 6 }}>{t}</text>;
         })}
         <rect x={0} y={0} width={W} height={H} fill="url(#vig)" />
       </svg>

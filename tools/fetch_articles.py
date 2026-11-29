@@ -38,6 +38,7 @@ i = sys.argv.index("--")
 amap = json.load(open(sys.argv[1], encoding="utf-8"))
 beats = [b for f in sys.argv[2:i] for b in json.load(open(f, encoding="utf-8"))]
 outdir = sys.argv[i + 1]
+os.makedirs(outdir, exist_ok=True)
 
 order = []                      # queries in order of appearance
 for b in beats:

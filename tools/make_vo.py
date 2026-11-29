@@ -12,7 +12,7 @@ def one(beat, outdir):
         return beat["id"], path
     for attempt in range(12):
         try:
-            tid = ai33.tts(beat["text"], VOICE, f"argentina_{beat['id']:03d}", SPEED)
+            tid = ai33.tts(beat["text"], VOICE, f"vo_{beat['id']:03d}", SPEED)
             t = ai33.wait(tid, every=4)
             if t["status"] == "done":
                 ai33.download(t["metadata"]["audio_url"], path)
