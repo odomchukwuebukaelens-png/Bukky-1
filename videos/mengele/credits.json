@@ -7,13 +7,6 @@
   "artist": "Pedro Henrique Ponchio from São Paulo, Brazil"
  },
  {
-  "beat": "000b",
-  "title": "File:BandeiraEmbu.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:BandeiraEmbu.jpg",
-  "license": "Public domain",
-  "artist": "?"
- },
- {
   "beat": "001",
   "title": "File:Josef Mengele, Auschwitz. Album Höcker (cropped).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Josef_Mengele,_Auschwitz._Album_H%C3%B6cker_(cropped).jpg",
@@ -22,10 +15,30 @@
  },
  {
   "beat": "003",
-  "title": "File:66935A.jpeg",
-  "page": "https://commons.wikimedia.org/wiki/File:Child_survivors_of_Auschwitz.jpeg",
+  "title": "File:Josef Mengele, Auschwitz. Album Höcker (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Josef_Mengele,_Auschwitz._Album_H%C3%B6cker_(cropped).jpg",
   "license": "Public domain",
-  "artist": "Alexander Voronzow and others in his group, ordered by Mikhael Oschurkow, head of the photography unit"
+  "artist": "\nUnknown, i.e. either Bernhard Walther or Ernst Hofmann or Karl-Friedrich Höcker"
+ },
+ {
+  "clip": "004b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 665
+ },
+ {
+  "clip": "006b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 60
+ },
+ {
+  "clip": "008b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 665
+ },
+ {
+  "clip": "010b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 60
  },
  {
   "beat": "013",
@@ -33,6 +46,164 @@
   "page": "https://commons.wikimedia.org/wiki/File:GER_G%C3%BCnzburg,_Marktplatz_005.jpg",
   "license": "CC BY 4.0",
   "artist": "-wuppertaler"
+ },
+ {
+  "clip": "014b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 100
+ },
+ {
+  "clip": "018b",
+  "footage": "PostwarG.mp4",
+  "at": 620
+ },
+ {
+  "clip": "019b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 205
+ },
+ {
+  "clip": "020b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 70
+ },
+ {
+  "beat": "022",
+  "title": "File:2017 LMU 1-4 rectlinear.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2017_LMU_1-4_rectlinear.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "File:2017 LMU 1.jpg: Wikiolo\nFile:2017 LMU 2.jpg: Wikiolo\nFile:2017 LMU 3.jpg: Wikiolo\nFile:2017 LMU 4.jpg: Wikiolo\nderi"
+ },
+ {
+  "clip": "023b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 75
+ },
+ {
+  "clip": "024b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 170
+ },
+ {
+  "beat": "025",
+  "title": "File:Richard Baer, Josef Mengele, Rudolf Hoess, Auschwitz. Album Höcker.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Richard_Baer,_Josef_Mengele,_Rudolf_Hoess,_Auschwitz._Album_H%C3%B6cker.jpg",
+  "license": "Public domain",
+  "artist": "\nBernhard Walther or Ernst Hofmann or Karl-Friedrich Höcker"
+ },
+ {
+  "beat": "027",
+  "title": "File:Auschwitz I (22 May 2010) b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_I_(22_May_2010)_b.jpg",
+  "license": "CC BY 2.0",
+  "artist": "File:Auschwitz I (22 May 2010).jpg: xiquinhosilva\nderivative work: Georgfotoart"
+ },
+ {
+  "beat": "028",
+  "title": "File:Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1b.jpg",
+  "license": "Public domain",
+  "artist": "Bernhard Walter"
+ },
+ {
+  "clip": "029b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 250
+ },
+ {
+  "beat": "030",
+  "title": "File:Birkenau a group of Jews walking towards the gas chambers and crematoria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Birkenau_a_group_of_Jews_walking_towards_the_gas_chambers_and_crematoria.jpg",
+  "license": "Public domain",
+  "artist": "anonymous, possibly SS photographers E. Hoffmann &amp; B. Walter"
+ },
+ {
+  "clip": "032b",
+  "footage": "PostwarG.mp4",
+  "at": 580
+ },
+ {
+  "clip": "034b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 250
+ },
+ {
+  "clip": "035b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 128
+ },
+ {
+  "clip": "036b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 120
+ },
+ {
+  "beat": "037",
+  "title": "File:Gross Rosen 3.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Gross_Rosen_3.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "No machine-readable author provided. Lzur assumed (based on copyright claims)."
+ },
+ {
+  "clip": "040b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 60
+ },
+ {
+  "clip": "041b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 200
+ },
+ {
+  "clip": "043b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 795
+ },
+ {
+  "clip": "044b",
+  "footage": "PostwarG.mp4",
+  "at": 640
+ },
+ {
+  "clip": "045b",
+  "footage": "PostwarG.mp4",
+  "at": 610
+ },
+ {
+  "clip": "049b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 90
+ },
+ {
+  "beat": "050",
+  "title": "File:Aerial view - Harbour of Genoa, Italy - DSC01156.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_-_Harbour_of_Genoa,_Italy_-_DSC01156.JPG",
+  "license": "CC0",
+  "artist": "Daderot"
+ },
+ {
+  "clip": "051b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 500
+ },
+ {
+  "beat": "052",
+  "title": "File:Josef Mengele, Auschwitz. Album Höcker (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Josef_Mengele,_Auschwitz._Album_H%C3%B6cker_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "\nUnknown, i.e. either Bernhard Walther or Ernst Hofmann or Karl-Friedrich Höcker"
+ },
+ {
+  "beat": "052b",
+  "title": "File:Mengele US Navy Medicine (page 10 crop).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mengele_US_Navy_Medicine_(page_10_crop).jpg",
+  "license": "Public domain",
+  "artist": "\nDr. Richard Helmer, BUMED Office of Medical History"
+ },
+ {
+  "clip": "053b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 185
  },
  {
   "clip": "056",
@@ -45,6 +216,28 @@
   "at": 38.822
  },
  {
+  "clip": "057b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 70
+ },
+ {
+  "clip": "059b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 170
+ },
+ {
+  "beat": "061",
+  "title": "File:Puerto Madero, Buenos Aires (40689219792) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Deensel"
+ },
+ {
+  "clip": "062b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 250
+ },
+ {
   "clip": "064",
   "footage": "argentinapeopleofthepampas.mp4",
   "at": 718
@@ -53,6 +246,23 @@
   "clip": "064b",
   "footage": "argentinapeopleofthepampas.mp4",
   "at": 724.707
+ },
+ {
+  "beat": "065",
+  "title": "File:Municipalidad de Vicente López2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Municipalidad_de_Vicente_L%C3%B3pez2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Lombardia1"
+ },
+ {
+  "clip": "067b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 700
+ },
+ {
+  "clip": "068b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 40
  },
  {
   "clip": "069",
@@ -65,6 +275,130 @@
   "at": 23.229
  },
  {
+  "clip": "072b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 760
+ },
+ {
+  "clip": "074b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 20
+ },
+ {
+  "beat": "076",
+  "title": "File:Adenauer Bouserath3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adenauer_Bouserath3.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Peter Bouserath"
+ },
+ {
+  "beat": "079",
+  "title": "File:Engelberg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Engelberg.jpg",
+  "license": "Public domain",
+  "artist": "Stan45"
+ },
+ {
+  "beat": "079b",
+  "title": "File:Bahnhof Engelberg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bahnhof_Engelberg.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "JoachimKohler-HB"
+ },
+ {
+  "clip": "080b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 665
+ },
+ {
+  "clip": "081b",
+  "footage": "ARC-31482.mp4",
+  "at": 141
+ },
+ {
+  "clip": "083b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1200
+ },
+ {
+  "clip": "084b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 735
+ },
+ {
+  "clip": "085b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 140
+ },
+ {
+  "clip": "087b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 735
+ },
+ {
+  "clip": "089b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 50
+ },
+ {
+  "beat": "091",
+  "title": "File:Generalstaatsanwalt Fritz Bauer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Generalstaatsanwalt_Fritz_Bauer.jpg",
+  "license": "Public domain",
+  "artist": "Fritz Bauer Institut / A. Mergen"
+ },
+ {
+  "clip": "092b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 100
+ },
+ {
+  "clip": "093b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 845
+ },
+ {
+  "clip": "094b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 30
+ },
+ {
+  "beat": "098",
+  "title": "File:Alfredo Stroessner at desk (1cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfredo_Stroessner_at_desk_(1cropped).jpg",
+  "license": "Public domain",
+  "artist": "Frank Scherschel"
+ },
+ {
+  "beat": "098b",
+  "title": "File:Ningún Perdón al Dictador.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ning%C3%BAn_Perd%C3%B3n_al_Dictador.jpg",
+  "license": "CC BY 2.0",
+  "artist": "alex-s"
+ },
+ {
+  "clip": "099b",
+  "footage": "ARC-31482.mp4",
+  "at": 152
+ },
+ {
+  "beat": "100",
+  "title": "File:Special Film Project 186 - Hans-Ulrich Rudel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Special_Film_Project_186_-_Hans-Ulrich_Rudel.jpg",
+  "license": "Public domain",
+  "artist": "Video: Kameramann des Special Film Project 186 der United States Army Air Forces (USAAF) / Screenshot: Lewenstein"
+ },
+ {
+  "clip": "101b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 712
+ },
+ {
+  "clip": "103b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 40
+ },
+ {
   "clip": "104",
   "footage": "1961-04-13_Eichmann_trial.mp4",
   "at": 30
@@ -75,38 +409,421 @@
   "at": 37.438
  },
  {
+  "beat": "105",
+  "title": "File:Dan Hadani collection (990044445280205171).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_(990044445280205171).jpg",
+  "license": "CC BY 4.0",
+  "artist": "\nIsrael Press and Photo Agency (I.P.P.A.) photographer\n\n"
+ },
+ {
+  "clip": "106b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 700
+ },
+ {
+  "clip": "107b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 40
+ },
+ {
+  "clip": "109b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 140
+ },
+ {
+  "clip": "110b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 670
+ },
+ {
+  "clip": "111b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 740
+ },
+ {
+  "clip": "112b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 665
+ },
+ {
   "clip": "113",
   "footage": "72402WingsToBrazil.mp4",
-  "at": 770
+  "at": 1197
  },
  {
   "clip": "113b",
   "footage": "72402WingsToBrazil.mp4",
-  "at": 777.085
+  "at": 1204.085
+ },
+ {
+  "clip": "114b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1200
+ },
+ {
+  "clip": "119b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 110
+ },
+ {
+  "clip": "120b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1195
+ },
+ {
+  "clip": "121b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1410
+ },
+ {
+  "clip": "122b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1410
+ },
+ {
+  "clip": "123b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 670
+ },
+ {
+  "clip": "124b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 746
+ },
+ {
+  "clip": "125b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 740
+ },
+ {
+  "clip": "127b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 836
+ },
+ {
+  "clip": "128b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 668
+ },
+ {
+  "beat": "129",
+  "title": "File:Meir Amit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Meir_Amit.jpg",
+  "license": "Public domain",
+  "artist": "GURFINKEL DAVID"
+ },
+ {
+  "beat": "129b",
+  "title": "File:Meir Amit neighborhood - Ramat Gan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Meir_Amit_neighborhood_-_Ramat_Gan.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Avi1111 dr. avishai teicher"
+ },
+ {
+  "clip": "130b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 673
  },
  {
   "clip": "132",
   "footage": "72402WingsToBrazil.mp4",
-  "at": 805
+  "at": 836
  },
  {
   "clip": "132b",
   "footage": "72402WingsToBrazil.mp4",
-  "at": 811.524
+  "at": 842.524
+ },
+ {
+  "clip": "133b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1200
+ },
+ {
+  "clip": "134b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 670
  },
  {
   "clip": "136",
   "footage": "72402WingsToBrazil.mp4",
-  "at": 1400
+  "at": 670
  },
  {
   "clip": "136b",
   "footage": "72402WingsToBrazil.mp4",
-  "at": 1408.326
+  "at": 678.326
+ },
+ {
+  "clip": "138b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 665
+ },
+ {
+  "beat": "142",
+  "title": "File:Chaco Boreal Paraguay.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chaco_Boreal_Paraguay.jpg",
+  "license": "CC BY 1.0",
+  "artist": "?"
+ },
+ {
+  "beat": "142b",
+  "title": "File:Aerial view of Km 75 Ruins.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Km_75_Ruins.jpg",
+  "license": "Public domain",
+  "artist": "Not mentioned in the book"
+ },
+ {
+  "clip": "143b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 80
+ },
+ {
+  "clip": "145b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 743
+ },
+ {
+  "clip": "147b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 140
+ },
+ {
+  "beat": "148",
+  "title": "File:Beate Klarsfeld par Claude Truong-Ngoc septembre 2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beate_Klarsfeld_par_Claude_Truong-Ngoc_septembre_2015.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Photo Claude TRUONG-NGOC"
+ },
+ {
+  "beat": "148b",
+  "title": "File:Beate Klarsfeld (1970).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beate_Klarsfeld_(1970).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bert Verhoeff for Anefo"
+ },
+ {
+  "clip": "149b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1197
+ },
+ {
+  "clip": "151b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1413
+ },
+ {
+  "clip": "152b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 839
+ },
+ {
+  "clip": "155b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1195
  },
  {
   "clip": "156",
   "footage": "72402WingsToBrazil.mp4",
-  "at": 245
+  "at": 1410
+ },
+ {
+  "clip": "158b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 740
+ },
+ {
+  "clip": "161b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 75
+ },
+ {
+  "beat": "162",
+  "title": "File:Eternal Flame and Concentration Camp Victims Memorial.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eternal_Flame_and_Concentration_Camp_Victims_Memorial.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Mrbrefast"
+ },
+ {
+  "beat": "162b",
+  "title": "File:ExteriorHolocaustHistoryMuseumYadVashemMar112023 08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ExteriorHolocaustHistoryMuseumYadVashemMar112023_08.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר"
+ },
+ {
+  "beat": "163",
+  "title": "File:Eva Mozes Kor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eva_Mozes_Kor.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Oregon State University"
+ },
+ {
+  "beat": "163b",
+  "title": "File:Child survivors of Auschwitz.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Child_survivors_of_Auschwitz.jpeg",
+  "license": "Public domain",
+  "artist": "Alexander Voronzow and others in his group, ordered by Mikhael Oschurkow, head of the photography unit"
+ },
+ {
+  "clip": "165b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 45
+ },
+ {
+  "clip": "166b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 40
+ },
+ {
+  "beat": "167",
+  "title": "File:Dr. Simon Wiesenthal, Bestanddeelnr 932-3671.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dr._Simon_Wiesenthal,_Bestanddeelnr_932-3671.jpg",
+  "license": "CC0",
+  "artist": "Rob Bogaerts for Anefo"
+ },
+ {
+  "beat": "167b",
+  "title": "File:Simon Wiesenthal (1940-1945).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Simon_Wiesenthal_(1940-1945).jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "168",
+  "title": "File:Robert F. Kennedy Department of Justice Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+  "license": "CC BY 4.0",
+  "artist": "APK"
+ },
+ {
+  "beat": "171",
+  "title": "File:GER Günzburg, Marktplatz 005.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GER_G%C3%BCnzburg,_Marktplatz_005.jpg",
+  "license": "CC BY 4.0",
+  "artist": "-wuppertaler"
+ },
+ {
+  "beat": "174",
+  "title": "File:Marginal Pinheiros e Jockey Club.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marginal_Pinheiros_e_Jockey_Club.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Agent010"
+ },
+ {
+  "clip": "176b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 20
+ },
+ {
+  "beat": "177",
+  "title": "File:Forensic Anthropology Lab..png",
+  "page": "https://commons.wikimedia.org/wiki/File:Forensic_Anthropology_Lab..png",
+  "license": "CC BY-SA 3.0",
+  "artist": "Pp391"
+ },
+ {
+  "clip": "178b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 1410
+ },
+ {
+  "clip": "179b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 110
+ },
+ {
+  "clip": "180b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 90
+ },
+ {
+  "clip": "183b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 60
+ },
+ {
+  "clip": "184b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 26
+ },
+ {
+  "clip": "185b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 80
+ },
+ {
+  "clip": "186b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 662
+ },
+ {
+  "clip": "189b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 20
+ },
+ {
+  "clip": "190b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 65
+ },
+ {
+  "clip": "191b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 670
+ },
+ {
+  "clip": "192b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 75
+ },
+ {
+  "clip": "193b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 45
+ },
+ {
+  "clip": "194b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 90
+ },
+ {
+  "clip": "195b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 740
+ },
+ {
+  "beat": "199",
+  "title": "File:Biblioteca FAU-USP 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Biblioteca_FAU-USP_1.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Gabriel Fernandes from São Paulo, Brasil"
+ },
+ {
+  "beat": "199b",
+  "title": "File:Biblioteca florestan fernandes frontal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Biblioteca_florestan_fernandes_frontal.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bibliofflch"
+ },
+ {
+  "clip": "200b",
+  "footage": "72402WingsToBrazil.mp4",
+  "at": 676
+ },
+ {
+  "clip": "201b",
+  "footage": "gov.archives.arc.23843.mp4",
+  "at": 110
+ },
+ {
+  "clip": "202b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 90
+ },
+ {
+  "clip": "203b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 26
  }
 ]
