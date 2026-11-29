@@ -1,0 +1,69 @@
+# Channel kit — «Рахунок історії»
+
+## Name
+
+**Рахунок історії** (*Rakhunok Istorii*, "History's Bill" / "History's Account")
+
+- *Рахунок* means both **a bill/invoice** and **an account/score**. That's exactly the channel's promise: every event is told through who paid, who got paid and what it cost.
+- Checked on YouTube (Nov 2026): no channel with this name. "Ціна історії" is **taken**, so we avoid it.
+- Suggested handle: `@rahunok_istorii` (fallback `@rahunokistorii`).
+- Tagline: **«У кожної війни є свій рахунок.»** ("Every war has its bill.")
+- Monogram: **РІ**
+- Palette: charcoal `#0B0B0B`, off-white `#F1EDE4`, aged paper `#ECE2CA`, muted gold `#C9A254`, accent red `#A3141C`.
+- Fonts (all support Cyrillic): Playfair Display / PT Serif for titles, PT Mono for typewriter labels.
+
+## Profile picture prompt (paste into ChatGPT)
+
+YouTube shows the profile picture as a **circle** (uploaded at 800×800, displayed down to 98×98). Keep everything inside the central circle.
+
+```
+Create a square 1:1 YouTube channel avatar (1024×1024).
+Minimalist emblem on a deep charcoal, softly smoky background with a gentle vignette.
+Centre: an antique brass/gold coin seen straight-on, engraved like a 1940s banknote seal, with fine guilloche lines around the rim.
+In the middle of the coin, the Cyrillic monogram «РІ» in an elegant high-contrast serif typeface (Playfair Display style), embossed.
+A thin deep-red (#A3141C) ribbon crosses the lower third of the coin diagonally.
+Palette ONLY: charcoal black, muted gold (#C9A254), off-white, one accent red (#A3141C).
+Subtle film grain, archival documentary mood, crisp edges, high contrast so it stays readable at 98×98 px.
+Keep the whole emblem inside the central 70% circle — nothing important near the corners (it will be cropped to a circle).
+No other text, no people, no flags, no symbols of any regime.
+```
+
+## Banner prompt (paste into ChatGPT)
+
+YouTube banner rules (checked Nov 2026):
+- Upload size **2560 × 1440 px**, max 6 MB.
+- **Mobile safe area = 1546 × 423 px, centred.** On a 2560×1440 canvas that's x 507→2053 and y 508→932. Phones show only this band. TVs show the full image; desktop shows a wider strip.
+- Keep text and logo **inside** the safe band, with about 60–80 px of margin from its edges. Don't right-align text near the band's edge.
+
+```
+Create a wide YouTube channel banner (16:9). Final size will be 2560×1440 px.
+
+STRICT LAYOUT — MOBILE SAFE ZONE:
+All text and the main graphic must sit inside a centred horizontal band that is 1546×423 px on the 2560×1440 canvas
+(x from 507 to 2053, y from 508 to 932 — i.e. the middle ~60% of the width and the middle ~29% of the height).
+Leave a comfortable margin inside that band. Everything outside the band is background only and may be cropped.
+
+Background (full canvas): dark charcoal smoky texture with a soft vignette. Towards the far left and far right edges,
+a faint sepia archival collage fading into darkness: old ledger pages with handwritten columns of numbers,
+the silhouette of a 1940s steamship, a stack of gold bars, a vintage world map with a dashed route line across the Atlantic.
+Low contrast, purely atmospheric. No recognisable real people, no flags, no swastikas or other regime symbols.
+
+Inside the safe band, centred:
+1) The channel name «РАХУНОК ІСТОРІЇ» in large off-white elegant serif capitals (Playfair Display / PT Serif style), wide letter-spacing.
+2) A thin muted-gold (#C9A254) horizontal rule under it.
+3) Below that, a deep-red (#A3141C) rectangular label with white serif capitals: «У КОЖНОЇ ВІЙНИ Є СВІЙ РАХУНОК».
+
+Palette: charcoal black, off-white, aged-paper beige, muted gold #C9A254, one accent red #A3141C.
+Film grain, cinematic archival-documentary style.
+Spell the Ukrainian text EXACTLY as written above (Cyrillic letters Р, І, Ї, Є must be correct).
+```
+
+**Note:** ChatGPT usually returns 1536×1024 or 1792×1024, not 2560×1440, and sometimes misspells Cyrillic.
+Send me the image it makes. I'll resize it to exactly 2560×1440 and, if the lettering is off, replace it with
+correctly typeset text placed precisely inside the safe zone. This uses no credits.
+
+Sources for the safe-zone figures:
+[havecamerawilltravel](https://havecamerawilltravel.com/youtube-banner-size/),
+[async.com](https://async.com/blog/youtube-banner-size/),
+[dev.to/pixotter](https://dev.to/pixotter/youtube-banner-size-exact-dimensions-and-safe-zone-guide-for-2026-5epb),
+[clipchamp](https://clipchamp.com/en/blog/youtube-banner-size-dimensions-format-tips).

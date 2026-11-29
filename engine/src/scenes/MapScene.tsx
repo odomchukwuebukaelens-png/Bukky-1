@@ -1,0 +1,104 @@
+import React, { useEffect, useState } from "react";
+import { AbsoluteFill, continueRender, delayRender, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { geoEquirectangular, geoPath } from "d3-geo";
+import { feature } from "topojson-client";
+import type { Scene } from "../Main";
+
+let cache: any = null;
+const useWorld = () => {
+  const [world, setWorld] = useState<any>(cache);
+  const [h] = useState(() => (cache ? null : delayRender("world")));
+  useEffect(() => {
+    if (cache) return;
+    fetch(staticFile("static/countries-50m.json")).then((r) => r.json()).then((topo) => {
+      cache = feature(topo, topo.objects.countries);
+      setWorld(cache);
+      if (h) continueRender(h);
+    });
+  }, [h]);
+  return world;
+};
+
+const P: Record<string, [number, number]> = {
+  "ЛОНДОН": [-0.13, 51.5], "РИМ": [12.5, 41.9], "ГЕНУЯ": [8.93, 44.4], "БУЕНОС-АЙРЕС": [-58.4, -34.6],
+  "МАДРИД": [-3.7, 40.4], "БЕРН": [7.45, 46.95], "ОСТРІВ УЕМУЛЬ": [-71.35, -41.1], "НІМЕЧЧИНА": [10.4, 51.1],
+  "ВАШИНГТОН": [-77.0, 38.9], "МОСКВА": [37.6, 55.75], "КОРДОВА": [-64.18, -31.4], "ВІДЕНЬ": [16.37, 48.2],
+  "БАРІЛОЧЕ": [-71.3, -41.13], "РОСАРІО": [-60.65, -32.95], "МЕНДОСА": [-68.83, -32.89], "ТУКУМАН": [-65.2, -26.8],
+  "БАЇЯ-БЛАНКА": [-62.27, -38.72], "САНТА-ФЕ": [-60.7, -31.63],
+};
+
+type View = { box: [[number, number], [number, number]]; hi: Record<string, string>; pins: string[]; routes?: string[][]; title: string };
+const VIEWS: Record<string, View> = {
+  south_america: { box: [[-95, 14], [-30, -58]], hi: { "032": "#a3141c" }, pins: ["БУЕНОС-АЙРЕС"], title: "Південна Америка" },
+  atlantic_uk: { box: [[-85, 62], [25, -58]], hi: { "032": "#a3141c", "826": "#c9a254" }, pins: ["БУЕНОС-АЙРЕС", "ЛОНДОН"], routes: [["БУЕНОС-АЙРЕС", "ЛОНДОН"]], title: "Атлантика" },
+  italy: { box: [[-2, 50], [22, 36]], hi: { "380": "#a3141c" }, pins: [], title: "Італія" },
+  north_atlantic: { box: [[-130, 62], [30, -58]], hi: { "840": "#3d5f8f", "826": "#c9a254", "032": "#a3141c" }, pins: ["ВАШИНГТОН", "ЛОНДОН", "БУЕНОС-АЙРЕС"], title: "Атлантика" },
+  argentina_rail: { box: [[-76, -21], [-50, -44]], hi: { "032": "#3a3a3a" }, pins: ["БУЕНОС-АЙРЕС"],
+    routes: [["КОРДОВА", "БУЕНОС-АЙРЕС"], ["МЕНДОСА", "БУЕНОС-АЙРЕС"], ["ТУКУМАН", "БУЕНОС-АЙРЕС"], ["БАЇЯ-БЛАНКА", "БУЕНОС-АЙРЕС"], ["САНТА-ФЕ", "БУЕНОС-АЙРЕС"]], title: "Залізниці → порт" },
+  world_coldwar: { box: [[-170, 78], [180, -58]], hi: { "840": "#3d5f8f", "643": "#a3141c", "032": "#e8e2d2" }, pins: ["ВАШИНГТОН", "МОСКВА", "БУЕНОС-АЙРЕС"], title: "Холодна війна" },
+  europe: { box: [[-12, 62], [32, 35]], hi: { "276": "#a3141c" }, pins: [], title: "Європа" },
+  atlantic_route: { box: [[-75, 52], [25, -42]], hi: { "032": "#a3141c", "380": "#c9a254" }, pins: ["ГЕНУЯ", "БУЕНОС-АЙРЕС"], routes: [["ГЕНУЯ", "БУЕНОС-АЙРЕС"]], title: "Маршрут" },
+  europe_routes: { box: [[-12, 56], [22, 34]], hi: { "724": "#5a4a3a", "380": "#5a4a3a", "756": "#5a4a3a" }, pins: ["МАДРИД", "ГЕНУЯ", "БЕРН"], routes: [["МАДРИД", "ГЕНУЯ"], ["БЕРН", "ГЕНУЯ"]], title: "Мережа" },
+  ratline: { box: [[2, 52], [22, 39]], hi: { "040": "#5a4a3a", "380": "#a3141c" }, pins: ["ВІДЕНЬ", "ГЕНУЯ", "РИМ"], routes: [["ВІДЕНЬ", "ГЕНУЯ"]], title: "«Щурячі стежки»" },
+  patagonia: { box: [[-76, -36], [-62, -46]], hi: { "032": "#3a3a3a" }, pins: ["ОСТРІВ УЕМУЛЬ"], title: "Патагонія" },
+};
+
+export const MapScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) => {
+  const world = useWorld();
+  const f = useCurrentFrame();
+  if (!world) return null;
+  const v = VIEWS[scene.params.v] || VIEWS.south_america;
+  const W = 1920, H = 1080;
+  const zoom = interpolate(f, [0, durF], [1, 1.1]);
+  const proj = geoEquirectangular().fitExtent([[120, 90], [W - 120, H - 90]], {
+    type: "Feature", properties: {}, geometry: { type: "MultiPoint", coordinates: [v.box[0], v.box[1]] },
+  } as any);
+  const path = geoPath(proj);
+  const [x0, y0] = proj([-180, 90])!; const [x1, y1] = proj([180, -90])!;
+  const extraPin = scene.params.pin && P[scene.params.pin] ? [scene.params.pin] : [];
+  const pins = Array.from(new Set([...v.pins, ...extraPin]));
+  const routeT = interpolate(f, [10, 70], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ background: "#06101c" }}>
+      <svg width={W} height={H} style={{ transform: `scale(${zoom})`, transformOrigin: "50% 50%" }}>
+        <defs>
+          <filter id="glow"><feGaussianBlur stdDeviation="4" /></filter>
+          <radialGradient id="vig" cx="50%" cy="50%" r="70%">
+            <stop offset="55%" stopColor="#000" stopOpacity="0" /><stop offset="100%" stopColor="#000" stopOpacity="0.75" />
+          </radialGradient>
+        </defs>
+        <image href={staticFile("static/earth-blue-marble.jpg")} x={x0} y={y0} width={x1 - x0} height={y1 - y0}
+          preserveAspectRatio="none" style={{ filter: "grayscale(0.7) brightness(0.5) contrast(1.2) sepia(0.3) hue-rotate(180deg)" }} />
+        {world.features.map((c: any) => {
+          const hi = v.hi[c.id];
+          return <path key={c.id + (c.properties?.name || "")} d={path(c) || ""}
+            fill={hi ? hi : "rgba(30,45,70,0.35)"} fillOpacity={hi ? 0.55 : 1}
+            stroke={hi ? "#f0e6cc" : "rgba(170,190,220,0.45)"} strokeWidth={hi ? 1.6 : 0.8} />;
+        })}
+        {(v.routes || []).map(([a, b], i) => {
+          const pa = proj(P[a])!, pb = proj(P[b])!;
+          const mx = (pa[0] + pb[0]) / 2, my = (pa[1] + pb[1]) / 2 - Math.hypot(pb[0] - pa[0], pb[1] - pa[1]) * 0.18;
+          const d = `M${pa[0]},${pa[1]} Q${mx},${my} ${pb[0]},${pb[1]}`;
+          return <path key={i} d={d} fill="none" stroke="#f3e3b5" strokeWidth={3} strokeDasharray="12 10"
+            pathLength={1000} style={{ strokeDashoffset: 0 }}
+            strokeOpacity={0.9} clipPath={undefined}
+            {...{ strokeDasharray: `${routeT * 1000} 1000` }} />;
+        })}
+        {pins.map((n) => {
+          const [x, y] = proj(P[n])!;
+          const pop = interpolate(f, [8, 20], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          return (
+            <g key={n} opacity={pop}>
+              <circle cx={x} cy={y} r={18} fill="#c9302c" opacity={0.35} filter="url(#glow)" />
+              <circle cx={x} cy={y} r={7} fill="#e04a3f" stroke="#fff" strokeWidth={2} />
+              <rect x={x + 14} y={y - 18} width={n.length * 15 + 24} height={34} fill="rgba(240,233,214,0.95)" />
+              <text x={x + 26} y={y + 6} fontFamily="PTMono" fontSize={20} fill="#1d1b17" letterSpacing={2}>{n}</text>
+            </g>
+          );
+        })}
+        <rect x={0} y={0} width={W} height={H} fill="url(#vig)" />
+      </svg>
+      <div style={{ position: "absolute", left: 40, top: 30, fontFamily: "PTSerif", fontStyle: "italic", fontSize: 22, color: "rgba(230,225,210,0.7)" }}>{v.title}</div>
+    </AbsoluteFill>
+  );
+};

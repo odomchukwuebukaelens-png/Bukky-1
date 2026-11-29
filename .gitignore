@@ -1,0 +1,11 @@
+# large/generated media stays out of git
+videos/*/media/
+videos/*/audio/
+videos/*/*.log
+videos/*/output/
+engine/node_modules/
+engine/out/
+engine/public/media/
+engine/public/audio/
+engine/public/data/
+__pycache__/
