@@ -104,3 +104,41 @@ Style rules:
 6. **Music & mix** – royalty-free dark ambient bed (YouTube Audio Library / Pixabay), ducked under the voice, mastered to ~−14/−16 LUFS with ffmpeg `loudnorm`.
 7. **Package** – 1920×1080 MP4, thumbnail (same visual language: B&W portrait + red box text), Ukrainian title in the
    "Справжня причина, чому…" formula, description with numbered sources, chapters.
+
+## 6. Real video footage — sourcing plan
+
+The reference mixes stills with short archival clips (e.g. Universal Newsreel "Argentine Admitted to World Parley",
+27 March 1945, grainy + vignette + date tag). Target the same: roughly 20–30 % of shots as real motion footage, 3–8 s each,
+original audio muted, narration on top.
+
+### Sources by risk tier
+
+| Tier | Source | Rights | Reachable from our server |
+|---|---|---|---|
+| **Safe (public domain)** | **Universal Newsreel 1929–67** (donated to public, held by US National Archives, mirrored on Internet Archive) | PD | ✅ search + download tested |
+| Safe | US Army Signal Corps, Office of War Information, US Navy/Air Force films (NARA) | PD (US gov work) | ✅ via Internet Archive mirrors |
+| Safe | **Prelinger Archives** (Internet Archive) | mostly PD / CC0 | ✅ |
+| Safe | Library of Congress film collections | mostly PD, check item | ✅ |
+| Safe-ish | Wikimedia Commons video | per-file licence (PD/CC-BY/CC-BY-SA) — credit | ✅ |
+| Medium | German *Die Deutsche Wochenschau* (on Internet Archive) | rights claimed by Transit Film/Bundesarchiv; use short, transformed clips under fair use | ✅ (files on IA) |
+| Medium | Soviet newsreels (*Soyuzkinozhurnal* etc.) | Russian archive (RGAKFD / net-film) claims; short commentary clips only | partial |
+| Licence | **Ukrainian TsDKFFA (Pshenychnyi Central State Film, Photo & Sound Archive)** — best source for Ukrainian topics | request/licence from archive | manual |
+| Licence / Content ID risk | British Pathé, AP Archive, Reuters, Getty, CriticalPast | paid licence; actively Content-ID claimed | avoid unless licensed |
+| Modern b-roll | Pexels / Pixabay video (water, fire, money, documents, landscapes) | free licence | ✅ |
+
+Rule: **never** use AI-generated video presented as real historical footage. AI/stock only for generic atmosphere.
+
+### Automated "clip finder" workflow
+
+1. Scene list marks which beats need motion + search keywords (EN / DE / UA / RU, plus date range).
+2. Script queries Internet Archive advanced search, Commons API, LoC API → candidate list.
+3. Download low-res candidates → ffmpeg shot detection → **timestamped contact sheets** (reviewed visually) +
+   Whisper transcript of the newsreel's own narration (tells what's on screen) + optional CLIP visual search
+   ("tanks in snow", "crowd at stadium") — GPU (RunPod) speeds this up.
+4. Pick in/out points → log in **footage ledger** (source URL, archive ID, licence, timestamps).
+5. Download best-quality original, cut, upscale to 1080p (ffmpeg; optional Real-ESRGAN on GPU), stabilise,
+   B&W grade + grain + vignette + date tag (matches the template), mute original audio.
+6. Ledger → numbered sources in the YouTube description.
+
+Fair-use hygiene: short clips, heavily transformed (framed, graded, narrated over), commentary purpose, credit every source,
+never reuse a whole newsreel or its soundtrack.
