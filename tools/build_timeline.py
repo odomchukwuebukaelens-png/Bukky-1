@@ -142,6 +142,8 @@ for b, s, d in zip(beats, starts, durs):
     sc = {"id": b["id"], "type": b["type"], "params": dict(b["params"]), "start": round(s, 3)}
     nxt = starts[b["id"] + 1] if b["id"] + 1 < len(starts) else total
     sc["dur"] = round(nxt - s, 3)
+    if str(b["id"]) in fplan:
+        sc["type"] = "foot"
     if b["type"] == "foot" and str(b["id"]) not in fplan:
         sc["type"] = "photo"
     if sc["type"] in ("photo", "case"):
