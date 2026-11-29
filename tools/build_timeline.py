@@ -18,6 +18,7 @@ eng = sys.argv[2]                       # e.g. engine
 pub = f"{eng}/public"
 beats = json.load(open(f"{vid}/beats.json", encoding="utf-8"))
 search = json.load(open(f"{vid}/media/photos/search.json", encoding="utf-8")) if os.path.exists(f"{vid}/media/photos/search.json") else {}
+artsearch = json.load(open(f"{vid}/media/photos/art_search.json", encoding="utf-8")) if os.path.exists(f"{vid}/media/photos/art_search.json") else {}
 wpsearch = json.load(open(f"{vid}/media/photos/wp_search.json", encoding="utf-8")) if os.path.exists(f"{vid}/media/photos/wp_search.json") else {}
 fplan = json.load(open(f"{vid}/footage_plan.json", encoding="utf-8"))
 overrides = json.load(open(f"{vid}/photo_overrides.json", encoding="utf-8")) if os.path.exists(f"{vid}/photo_overrides.json") else {}
@@ -68,7 +69,7 @@ def valid(path):
 
 def candidates(q):
     seen, out = set(), []
-    for c in search.get(q, []) + wpsearch.get(q, []):
+    for c in artsearch.get(q, []) + search.get(q, []) + wpsearch.get(q, []):
         f = c.get("file")
         if not f or c.get("title") in seen:
             continue
