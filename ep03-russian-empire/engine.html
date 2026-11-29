@@ -556,7 +556,8 @@ async function render(t) {
   const cs = 70 * UI * Math.pow(cam.s / 1200, 0.55), ca = 0.7 * (1 - ease(prog(cam.s, 5000, 8000))) * (1 - 0.6 * ease(prog(cam.s, 900, 400)));
   if (ca > 0.02) CLOUDS.forEach(([lon, lat, sz], i) => { const p = P([lon + t * 0.03, lat]); if (p && p[0] > -200 && p[0] < W + 200 && p[1] > -200 && p[1] < H + 200) cloud(p[0], p[1], cs * sz, ca, i); });
 
-  for (const it of ITEMS.filter(i => i.type === 'region' && t >= i.t0 - 0.01 && t <= i.t1)) regionFill(it, t, path, proj);
+  const zf = cam.s <= 500 ? 1 : Math.max(0.45, Math.sqrt(500 / cam.s));
+  for (const it of ITEMS.filter(i => i.type === 'region' && t >= i.t0 - 0.01 && t <= i.t1)) regionFill({ ...it, alpha: (it.alpha || 0.82) * zf }, t, path, proj);
   // fills (with flash on entry)
   for (const it of act.filter(i => i.type === 'fill')) {
     const k = life(t, it.t0, it.t1, 0.4, 0.5), stag = it.stagger || 0;
