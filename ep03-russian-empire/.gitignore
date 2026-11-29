@@ -1,0 +1,10 @@
+node_modules
+tiles
+build/
+previews/
+raw/
+footage/
+img_*/
+narration.wav
+*.mp4
+*.log

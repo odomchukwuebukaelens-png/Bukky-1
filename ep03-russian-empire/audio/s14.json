@@ -1,0 +1,1289 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Her name is Catherine. She isn't Russian at all. She's a German princess who married the heir to the Russian throne. In seventeen sixty two, with the help of the guards regiments, she overthrows her own husband and makes herself Empress. She'll rule for thirty four years, and she'll become known as Catherine the Great. In seventeen sixty eight, war with the Ottomans breaks out again. On land, General Pyotr Rumyantsev wins a string of victories along the Danube. But Catherine also tries something audacious. She sends a fleet from the Baltic, all the way around Europe and into the Mediterranean, to strike the Turks from behind.",
+    "words": [
+      {
+        "text": "Her",
+        "start": 0.17,
+        "end": 0.35,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.35,
+        "end": 0.36,
+        "type": "spacing"
+      },
+      {
+        "text": "name",
+        "start": 0.36,
+        "end": 0.659,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.659,
+        "end": 0.68,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 0.68,
+        "end": 0.889,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.889,
+        "end": 0.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Catherine.",
+        "start": 0.92,
+        "end": 1.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.428,
+        "end": 1.8,
+        "type": "spacing"
+      },
+      {
+        "text": "She",
+        "start": 1.8,
+        "end": 1.92,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.92,
+        "end": 1.92,
+        "type": "spacing"
+      },
+      {
+        "text": "isn't",
+        "start": 1.92,
+        "end": 2.237,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.237,
+        "end": 2.25,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 2.25,
+        "end": 2.569,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.569,
+        "end": 2.6,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 2.6,
+        "end": 2.713,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.713,
+        "end": 2.713,
+        "type": "spacing"
+      },
+      {
+        "text": "all.",
+        "start": 2.713,
+        "end": 3.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.129,
+        "end": 3.45,
+        "type": "spacing"
+      },
+      {
+        "text": "She's",
+        "start": 3.45,
+        "end": 3.76,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.76,
+        "end": 3.76,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 3.76,
+        "end": 3.87,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.87,
+        "end": 3.88,
+        "type": "spacing"
+      },
+      {
+        "text": "German",
+        "start": 3.88,
+        "end": 4.329,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.329,
+        "end": 4.36,
+        "type": "spacing"
+      },
+      {
+        "text": "princess",
+        "start": 4.36,
+        "end": 4.927,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.927,
+        "end": 5.001,
+        "type": "spacing"
+      },
+      {
+        "text": "who",
+        "start": 5.001,
+        "end": 5.209,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.209,
+        "end": 5.241,
+        "type": "spacing"
+      },
+      {
+        "text": "married",
+        "start": 5.241,
+        "end": 5.557,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.557,
+        "end": 5.57,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 5.57,
+        "end": 5.71,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.71,
+        "end": 5.721,
+        "type": "spacing"
+      },
+      {
+        "text": "heir",
+        "start": 5.721,
+        "end": 5.999,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.999,
+        "end": 6.041,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 6.041,
+        "end": 6.16,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.16,
+        "end": 6.16,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 6.16,
+        "end": 6.277,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.277,
+        "end": 6.29,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 6.29,
+        "end": 6.656,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.656,
+        "end": 6.69,
+        "type": "spacing"
+      },
+      {
+        "text": "throne.",
+        "start": 6.69,
+        "end": 7.286,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.286,
+        "end": 7.55,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 7.55,
+        "end": 7.769,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.769,
+        "end": 7.801,
+        "type": "spacing"
+      },
+      {
+        "text": "seventeen",
+        "start": 7.801,
+        "end": 8.308,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.308,
+        "end": 8.361,
+        "type": "spacing"
+      },
+      {
+        "text": "sixty",
+        "start": 8.361,
+        "end": 8.736,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.736,
+        "end": 8.77,
+        "type": "spacing"
+      },
+      {
+        "text": "two,",
+        "start": 8.77,
+        "end": 9.188,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.188,
+        "end": 9.55,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 9.55,
+        "end": 9.75,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.75,
+        "end": 9.76,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 9.76,
+        "end": 9.87,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.87,
+        "end": 9.881,
+        "type": "spacing"
+      },
+      {
+        "text": "help",
+        "start": 9.881,
+        "end": 10.106,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.106,
+        "end": 10.13,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 10.13,
+        "end": 10.277,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.277,
+        "end": 10.29,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 10.29,
+        "end": 10.4,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.4,
+        "end": 10.4,
+        "type": "spacing"
+      },
+      {
+        "text": "guards",
+        "start": 10.4,
+        "end": 10.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.788,
+        "end": 10.841,
+        "type": "spacing"
+      },
+      {
+        "text": "regiments,",
+        "start": 10.841,
+        "end": 11.508,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.508,
+        "end": 11.75,
+        "type": "spacing"
+      },
+      {
+        "text": "she",
+        "start": 11.75,
+        "end": 12.01,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.01,
+        "end": 12.041,
+        "type": "spacing"
+      },
+      {
+        "text": "overthrows",
+        "start": 12.041,
+        "end": 12.65,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.65,
+        "end": 12.681,
+        "type": "spacing"
+      },
+      {
+        "text": "her",
+        "start": 12.681,
+        "end": 12.837,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.837,
+        "end": 12.85,
+        "type": "spacing"
+      },
+      {
+        "text": "own",
+        "start": 12.85,
+        "end": 13.109,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.109,
+        "end": 13.161,
+        "type": "spacing"
+      },
+      {
+        "text": "husband",
+        "start": 13.161,
+        "end": 13.783,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.783,
+        "end": 13.89,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 13.89,
+        "end": 14.031,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.031,
+        "end": 14.041,
+        "type": "spacing"
+      },
+      {
+        "text": "makes",
+        "start": 14.041,
+        "end": 14.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.319,
+        "end": 14.361,
+        "type": "spacing"
+      },
+      {
+        "text": "herself",
+        "start": 14.361,
+        "end": 14.827,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.827,
+        "end": 14.922,
+        "type": "spacing"
+      },
+      {
+        "text": "Empress.",
+        "start": 14.922,
+        "end": 15.529,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.529,
+        "end": 15.85,
+        "type": "spacing"
+      },
+      {
+        "text": "She'll",
+        "start": 15.85,
+        "end": 16.207,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.207,
+        "end": 16.21,
+        "type": "spacing"
+      },
+      {
+        "text": "rule",
+        "start": 16.21,
+        "end": 16.49,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.49,
+        "end": 16.522,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 16.522,
+        "end": 16.73,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.73,
+        "end": 16.762,
+        "type": "spacing"
+      },
+      {
+        "text": "thirty",
+        "start": 16.762,
+        "end": 17.077,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.077,
+        "end": 17.09,
+        "type": "spacing"
+      },
+      {
+        "text": "four",
+        "start": 17.09,
+        "end": 17.359,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.359,
+        "end": 17.402,
+        "type": "spacing"
+      },
+      {
+        "text": "years,",
+        "start": 17.402,
+        "end": 17.966,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.966,
+        "end": 18.282,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 18.282,
+        "end": 18.437,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.437,
+        "end": 18.45,
+        "type": "spacing"
+      },
+      {
+        "text": "she'll",
+        "start": 18.45,
+        "end": 18.687,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.687,
+        "end": 18.69,
+        "type": "spacing"
+      },
+      {
+        "text": "become",
+        "start": 18.69,
+        "end": 19.029,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.029,
+        "end": 19.082,
+        "type": "spacing"
+      },
+      {
+        "text": "known",
+        "start": 19.082,
+        "end": 19.44,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.44,
+        "end": 19.482,
+        "type": "spacing"
+      },
+      {
+        "text": "as",
+        "start": 19.482,
+        "end": 19.749,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.749,
+        "end": 19.802,
+        "type": "spacing"
+      },
+      {
+        "text": "Catherine",
+        "start": 19.802,
+        "end": 20.197,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.197,
+        "end": 20.21,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 20.21,
+        "end": 20.32,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.32,
+        "end": 20.32,
+        "type": "spacing"
+      },
+      {
+        "text": "Great.",
+        "start": 20.32,
+        "end": 20.944,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.944,
+        "end": 21.24,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 21.24,
+        "end": 21.45,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.45,
+        "end": 21.482,
+        "type": "spacing"
+      },
+      {
+        "text": "seventeen",
+        "start": 21.482,
+        "end": 21.989,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.989,
+        "end": 22.042,
+        "type": "spacing"
+      },
+      {
+        "text": "sixty",
+        "start": 22.042,
+        "end": 22.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.357,
+        "end": 22.37,
+        "type": "spacing"
+      },
+      {
+        "text": "eight,",
+        "start": 22.37,
+        "end": 22.939,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.939,
+        "end": 23.002,
+        "type": "spacing"
+      },
+      {
+        "text": "war",
+        "start": 23.002,
+        "end": 23.21,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.21,
+        "end": 23.242,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 23.242,
+        "end": 23.43,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.43,
+        "end": 23.44,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 23.44,
+        "end": 23.557,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.557,
+        "end": 23.57,
+        "type": "spacing"
+      },
+      {
+        "text": "Ottomans",
+        "start": 23.57,
+        "end": 23.989,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.989,
+        "end": 24.043,
+        "type": "spacing"
+      },
+      {
+        "text": "breaks",
+        "start": 24.043,
+        "end": 24.346,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.346,
+        "end": 24.37,
+        "type": "spacing"
+      },
+      {
+        "text": "out",
+        "start": 24.37,
+        "end": 24.63,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.63,
+        "end": 24.683,
+        "type": "spacing"
+      },
+      {
+        "text": "again.",
+        "start": 24.683,
+        "end": 25.071,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.071,
+        "end": 25.44,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 25.44,
+        "end": 25.691,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.691,
+        "end": 25.723,
+        "type": "spacing"
+      },
+      {
+        "text": "land,",
+        "start": 25.723,
+        "end": 26.379,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.379,
+        "end": 26.443,
+        "type": "spacing"
+      },
+      {
+        "text": "General",
+        "start": 26.443,
+        "end": 26.896,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.896,
+        "end": 26.93,
+        "type": "spacing"
+      },
+      {
+        "text": "Pyotr",
+        "start": 26.93,
+        "end": 27.296,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.296,
+        "end": 27.33,
+        "type": "spacing"
+      },
+      {
+        "text": "Rumyantsev",
+        "start": 27.33,
+        "end": 28.337,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.337,
+        "end": 28.443,
+        "type": "spacing"
+      },
+      {
+        "text": "wins",
+        "start": 28.443,
+        "end": 28.661,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.661,
+        "end": 28.683,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 28.683,
+        "end": 28.832,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.832,
+        "end": 28.843,
+        "type": "spacing"
+      },
+      {
+        "text": "string",
+        "start": 28.843,
+        "end": 29.092,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.092,
+        "end": 29.11,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 29.11,
+        "end": 29.232,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.232,
+        "end": 29.243,
+        "type": "spacing"
+      },
+      {
+        "text": "victories",
+        "start": 29.243,
+        "end": 29.748,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.748,
+        "end": 29.8,
+        "type": "spacing"
+      },
+      {
+        "text": "along",
+        "start": 29.8,
+        "end": 30.044,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.044,
+        "end": 30.06,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 30.06,
+        "end": 30.192,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.192,
+        "end": 30.203,
+        "type": "spacing"
+      },
+      {
+        "text": "Danube.",
+        "start": 30.203,
+        "end": 30.802,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.802,
+        "end": 31.003,
+        "type": "spacing"
+      },
+      {
+        "text": "But",
+        "start": 31.003,
+        "end": 31.27,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.27,
+        "end": 31.323,
+        "type": "spacing"
+      },
+      {
+        "text": "Catherine",
+        "start": 31.323,
+        "end": 31.83,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.83,
+        "end": 31.883,
+        "type": "spacing"
+      },
+      {
+        "text": "also",
+        "start": 31.883,
+        "end": 32.251,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.251,
+        "end": 32.283,
+        "type": "spacing"
+      },
+      {
+        "text": "tries",
+        "start": 32.283,
+        "end": 32.641,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.641,
+        "end": 32.683,
+        "type": "spacing"
+      },
+      {
+        "text": "something",
+        "start": 32.683,
+        "end": 33.051,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.051,
+        "end": 33.083,
+        "type": "spacing"
+      },
+      {
+        "text": "audacious.",
+        "start": 33.083,
+        "end": 34.081,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.081,
+        "end": 34.124,
+        "type": "spacing"
+      },
+      {
+        "text": "She",
+        "start": 34.124,
+        "end": 34.331,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.331,
+        "end": 34.364,
+        "type": "spacing"
+      },
+      {
+        "text": "sends",
+        "start": 34.364,
+        "end": 34.662,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.662,
+        "end": 34.684,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 34.684,
+        "end": 34.772,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.772,
+        "end": 34.78,
+        "type": "spacing"
+      },
+      {
+        "text": "fleet",
+        "start": 34.78,
+        "end": 35.121,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.121,
+        "end": 35.164,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 35.164,
+        "end": 35.342,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.342,
+        "end": 35.35,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 35.35,
+        "end": 35.447,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.447,
+        "end": 35.45,
+        "type": "spacing"
+      },
+      {
+        "text": "Baltic,",
+        "start": 35.45,
+        "end": 36.186,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.186,
+        "end": 36.21,
+        "type": "spacing"
+      },
+      {
+        "text": "all",
+        "start": 36.21,
+        "end": 36.372,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.372,
+        "end": 36.39,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 36.39,
+        "end": 36.473,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.473,
+        "end": 36.473,
+        "type": "spacing"
+      },
+      {
+        "text": "way",
+        "start": 36.473,
+        "end": 36.651,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.651,
+        "end": 36.684,
+        "type": "spacing"
+      },
+      {
+        "text": "around",
+        "start": 36.684,
+        "end": 37.051,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.051,
+        "end": 37.084,
+        "type": "spacing"
+      },
+      {
+        "text": "Europe",
+        "start": 37.084,
+        "end": 37.505,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.505,
+        "end": 37.57,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 37.57,
+        "end": 37.717,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.717,
+        "end": 37.73,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 37.73,
+        "end": 37.964,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.964,
+        "end": 37.98,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 37.98,
+        "end": 38.117,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.117,
+        "end": 38.13,
+        "type": "spacing"
+      },
+      {
+        "text": "Mediterranean,",
+        "start": 38.13,
+        "end": 39.006,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.006,
+        "end": 39.21,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 39.21,
+        "end": 39.397,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.397,
+        "end": 39.41,
+        "type": "spacing"
+      },
+      {
+        "text": "strike",
+        "start": 39.41,
+        "end": 39.786,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.786,
+        "end": 39.81,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 39.81,
+        "end": 39.964,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.964,
+        "end": 39.98,
+        "type": "spacing"
+      },
+      {
+        "text": "Turks",
+        "start": 39.98,
+        "end": 40.38,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.38,
+        "end": 40.444,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 40.444,
+        "end": 40.622,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.622,
+        "end": 40.63,
+        "type": "spacing"
+      },
+      {
+        "text": "behind.",
+        "start": 40.63,
+        "end": 41.257,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "58f11a70e8bd27faa15c",
+    "audio_duration_secs": 41.444
+  }
+]

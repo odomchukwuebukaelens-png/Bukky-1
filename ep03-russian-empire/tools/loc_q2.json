@@ -1,0 +1,20 @@
+{
+ "loc_peter": {"q": "Peter the Great emperor of Russia"},
+ "loc_catherine": {"q": "Catherine II empress of Russia"},
+ "loc_charles12": {"q": "Charles XII king of Sweden"},
+ "loc_napoleon": {"q": "Napoleon I emperor portrait"},
+ "loc_kutuzov": {"q": "Kutuzov"},
+ "loc_alexander1": {"q": "Alexander I emperor of Russia"},
+ "loc_nicholas1": {"q": "Nicholas I emperor of Russia"},
+ "loc_alexander2": {"q": "Alexander II emperor of Russia"},
+ "loc_nicholas2b": {"q": "Nicholas II emperor of Russia", "dates": "1894/1917"},
+ "loc_brusilov": {"q": "Brusilov"},
+ "loc_moscow1812": {"q": "Moscow 1812 Napoleon"},
+ "loc_borodino": {"q": "Borodino"},
+ "loc_poltava": {"q": "Poltava battle"},
+ "loc_sevastopol": {"q": "siege of Sevastopol 1855"},
+ "loc_tsushima": {"q": "Tsushima battle 1905"},
+ "loc_kremlin": {"q": "Kremlin Moscow photochrom"},
+ "loc_constantinople2": {"q": "Constantinople Golden Horn photochrom"},
+ "loc_russian_infantry": {"q": "Russian infantry 1914"}
+}

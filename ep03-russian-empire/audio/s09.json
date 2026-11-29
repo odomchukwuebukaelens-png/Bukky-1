@@ -1,0 +1,1001 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Peter uses every one of those years. In seventeen oh three, Russian troops reach the mouth of the river Neva, where it flows into the Baltic. On a small island, Peter lays the foundations of a fortress. Around it, on swampy flooding ground, he begins building a city, and names it Saint Petersburg. Thousands of conscripted laborers will die building it. But within a decade, it will become Russia's new capital, a city facing west, sitting on the sea that Russia had lost.",
+    "words": [
+      {
+        "text": "Peter",
+        "start": 0.51,
+        "end": 0.948,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.948,
+        "end": 1,
+        "type": "spacing"
+      },
+      {
+        "text": "uses",
+        "start": 1,
+        "end": 1.362,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.362,
+        "end": 1.42,
+        "type": "spacing"
+      },
+      {
+        "text": "every",
+        "start": 1.42,
+        "end": 1.724,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.724,
+        "end": 1.74,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 1.74,
+        "end": 1.877,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.877,
+        "end": 1.89,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 1.89,
+        "end": 2.03,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.03,
+        "end": 2.04,
+        "type": "spacing"
+      },
+      {
+        "text": "those",
+        "start": 2.04,
+        "end": 2.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.319,
+        "end": 2.361,
+        "type": "spacing"
+      },
+      {
+        "text": "years.",
+        "start": 2.361,
+        "end": 2.883,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.883,
+        "end": 3.19,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 3.19,
+        "end": 3.449,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.449,
+        "end": 3.481,
+        "type": "spacing"
+      },
+      {
+        "text": "seventeen",
+        "start": 3.481,
+        "end": 3.936,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.936,
+        "end": 3.97,
+        "type": "spacing"
+      },
+      {
+        "text": "oh",
+        "start": 3.97,
+        "end": 4.11,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.11,
+        "end": 4.121,
+        "type": "spacing"
+      },
+      {
+        "text": "three,",
+        "start": 4.121,
+        "end": 4.585,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.585,
+        "end": 4.86,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 4.86,
+        "end": 5.289,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.289,
+        "end": 5.321,
+        "type": "spacing"
+      },
+      {
+        "text": "troops",
+        "start": 5.321,
+        "end": 5.829,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.829,
+        "end": 5.881,
+        "type": "spacing"
+      },
+      {
+        "text": "reach",
+        "start": 5.881,
+        "end": 6.106,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.106,
+        "end": 6.13,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 6.13,
+        "end": 6.271,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.271,
+        "end": 6.281,
+        "type": "spacing"
+      },
+      {
+        "text": "mouth",
+        "start": 6.281,
+        "end": 6.58,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.58,
+        "end": 6.602,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 6.602,
+        "end": 6.727,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.727,
+        "end": 6.73,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 6.73,
+        "end": 6.852,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.852,
+        "end": 6.87,
+        "type": "spacing"
+      },
+      {
+        "text": "river",
+        "start": 6.87,
+        "end": 7.179,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.179,
+        "end": 7.2,
+        "type": "spacing"
+      },
+      {
+        "text": "Neva,",
+        "start": 7.2,
+        "end": 7.683,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.683,
+        "end": 7.84,
+        "type": "spacing"
+      },
+      {
+        "text": "where",
+        "start": 7.84,
+        "end": 8.062,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.062,
+        "end": 8.07,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 8.07,
+        "end": 8.25,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.25,
+        "end": 8.282,
+        "type": "spacing"
+      },
+      {
+        "text": "flows",
+        "start": 8.282,
+        "end": 8.629,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.629,
+        "end": 8.682,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 8.682,
+        "end": 8.924,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.924,
+        "end": 8.94,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 8.94,
+        "end": 9.047,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.047,
+        "end": 9.05,
+        "type": "spacing"
+      },
+      {
+        "text": "Baltic.",
+        "start": 9.05,
+        "end": 9.676,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.676,
+        "end": 9.89,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 9.89,
+        "end": 10.08,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.08,
+        "end": 10.08,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 10.08,
+        "end": 10.197,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.197,
+        "end": 10.21,
+        "type": "spacing"
+      },
+      {
+        "text": "small",
+        "start": 10.21,
+        "end": 10.56,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.56,
+        "end": 10.602,
+        "type": "spacing"
+      },
+      {
+        "text": "island,",
+        "start": 10.602,
+        "end": 11.138,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.138,
+        "end": 11.42,
+        "type": "spacing"
+      },
+      {
+        "text": "Peter",
+        "start": 11.42,
+        "end": 11.771,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.771,
+        "end": 11.803,
+        "type": "spacing"
+      },
+      {
+        "text": "lays",
+        "start": 11.803,
+        "end": 12.041,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.041,
+        "end": 12.07,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.07,
+        "end": 12.192,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.192,
+        "end": 12.203,
+        "type": "spacing"
+      },
+      {
+        "text": "foundations",
+        "start": 12.203,
+        "end": 12.885,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.885,
+        "end": 12.93,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 12.93,
+        "end": 13.047,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.047,
+        "end": 13.05,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 13.05,
+        "end": 13.152,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.152,
+        "end": 13.163,
+        "type": "spacing"
+      },
+      {
+        "text": "fortress.",
+        "start": 13.163,
+        "end": 13.886,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.886,
+        "end": 14.28,
+        "type": "spacing"
+      },
+      {
+        "text": "Around",
+        "start": 14.28,
+        "end": 14.662,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.662,
+        "end": 14.683,
+        "type": "spacing"
+      },
+      {
+        "text": "it,",
+        "start": 14.683,
+        "end": 15.014,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.014,
+        "end": 15.323,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 15.323,
+        "end": 15.531,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.531,
+        "end": 15.564,
+        "type": "spacing"
+      },
+      {
+        "text": "swampy",
+        "start": 15.564,
+        "end": 16.15,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.15,
+        "end": 16.204,
+        "type": "spacing"
+      },
+      {
+        "text": "flooding",
+        "start": 16.204,
+        "end": 16.651,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.651,
+        "end": 16.684,
+        "type": "spacing"
+      },
+      {
+        "text": "ground,",
+        "start": 16.684,
+        "end": 17.209,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.209,
+        "end": 17.484,
+        "type": "spacing"
+      },
+      {
+        "text": "he",
+        "start": 17.484,
+        "end": 17.632,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.632,
+        "end": 17.644,
+        "type": "spacing"
+      },
+      {
+        "text": "begins",
+        "start": 17.644,
+        "end": 18.071,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.071,
+        "end": 18.124,
+        "type": "spacing"
+      },
+      {
+        "text": "building",
+        "start": 18.124,
+        "end": 18.492,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.492,
+        "end": 18.524,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 18.524,
+        "end": 18.673,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.673,
+        "end": 18.684,
+        "type": "spacing"
+      },
+      {
+        "text": "city,",
+        "start": 18.684,
+        "end": 19.192,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.192,
+        "end": 19.45,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 19.45,
+        "end": 19.637,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.637,
+        "end": 19.65,
+        "type": "spacing"
+      },
+      {
+        "text": "names",
+        "start": 19.65,
+        "end": 19.946,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.946,
+        "end": 19.97,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 19.97,
+        "end": 20.176,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.176,
+        "end": 20.21,
+        "type": "spacing"
+      },
+      {
+        "text": "Saint",
+        "start": 20.21,
+        "end": 20.513,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.513,
+        "end": 20.525,
+        "type": "spacing"
+      },
+      {
+        "text": "Petersburg.",
+        "start": 20.525,
+        "end": 21.433,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.433,
+        "end": 21.9,
+        "type": "spacing"
+      },
+      {
+        "text": "Thousands",
+        "start": 21.9,
+        "end": 22.34,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.34,
+        "end": 22.36,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 22.36,
+        "end": 22.526,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.526,
+        "end": 22.54,
+        "type": "spacing"
+      },
+      {
+        "text": "conscripted",
+        "start": 22.54,
+        "end": 23.217,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.217,
+        "end": 23.25,
+        "type": "spacing"
+      },
+      {
+        "text": "laborers",
+        "start": 23.25,
+        "end": 23.697,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.697,
+        "end": 23.73,
+        "type": "spacing"
+      },
+      {
+        "text": "will",
+        "start": 23.73,
+        "end": 23.948,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.948,
+        "end": 23.97,
+        "type": "spacing"
+      },
+      {
+        "text": "die",
+        "start": 23.97,
+        "end": 24.177,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.177,
+        "end": 24.21,
+        "type": "spacing"
+      },
+      {
+        "text": "building",
+        "start": 24.21,
+        "end": 24.541,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.541,
+        "end": 24.56,
+        "type": "spacing"
+      },
+      {
+        "text": "it.",
+        "start": 24.56,
+        "end": 24.822,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.822,
+        "end": 25.25,
+        "type": "spacing"
+      },
+      {
+        "text": "But",
+        "start": 25.25,
+        "end": 25.457,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.457,
+        "end": 25.49,
+        "type": "spacing"
+      },
+      {
+        "text": "within",
+        "start": 25.49,
+        "end": 25.776,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.776,
+        "end": 25.78,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 25.78,
+        "end": 25.886,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.886,
+        "end": 25.9,
+        "type": "spacing"
+      },
+      {
+        "text": "decade,",
+        "start": 25.9,
+        "end": 26.52,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.52,
+        "end": 26.75,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 26.75,
+        "end": 26.933,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.933,
+        "end": 26.95,
+        "type": "spacing"
+      },
+      {
+        "text": "will",
+        "start": 26.95,
+        "end": 27.119,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.119,
+        "end": 27.13,
+        "type": "spacing"
+      },
+      {
+        "text": "become",
+        "start": 27.13,
+        "end": 27.458,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.458,
+        "end": 27.49,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia's",
+        "start": 27.49,
+        "end": 27.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.969,
+        "end": 27.97,
+        "type": "spacing"
+      },
+      {
+        "text": "new",
+        "start": 27.97,
+        "end": 28.237,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.237,
+        "end": 28.29,
+        "type": "spacing"
+      },
+      {
+        "text": "capital,",
+        "start": 28.29,
+        "end": 28.841,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.841,
+        "end": 29.14,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 29.14,
+        "end": 29.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.319,
+        "end": 29.33,
+        "type": "spacing"
+      },
+      {
+        "text": "city",
+        "start": 29.33,
+        "end": 29.698,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.698,
+        "end": 29.73,
+        "type": "spacing"
+      },
+      {
+        "text": "facing",
+        "start": 29.73,
+        "end": 30.216,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.216,
+        "end": 30.29,
+        "type": "spacing"
+      },
+      {
+        "text": "west,",
+        "start": 30.29,
+        "end": 30.761,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.761,
+        "end": 31.09,
+        "type": "spacing"
+      },
+      {
+        "text": "sitting",
+        "start": 31.09,
+        "end": 31.458,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.458,
+        "end": 31.49,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 31.49,
+        "end": 31.617,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.617,
+        "end": 31.62,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 31.62,
+        "end": 31.719,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.719,
+        "end": 31.73,
+        "type": "spacing"
+      },
+      {
+        "text": "sea",
+        "start": 31.73,
+        "end": 31.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.997,
+        "end": 32.05,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 32.05,
+        "end": 32.268,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.268,
+        "end": 32.29,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia",
+        "start": 32.29,
+        "end": 32.578,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.578,
+        "end": 32.61,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 32.61,
+        "end": 32.818,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.818,
+        "end": 32.85,
+        "type": "spacing"
+      },
+      {
+        "text": "lost.",
+        "start": 32.85,
+        "end": 33.391,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "a56c6ae99c77f9d3dd6d",
+    "audio_duration_secs": 33.608
+  }
+]

@@ -1,0 +1,1853 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "On the eighth of March, nineteen seventeen, women in the capital, now called Petrograd, pour into the streets demanding bread. The next day, nearly two hundred thousand people are marching. A day later, almost every factory stops. From army headquarters, the Tsar orders the crowds dispersed by force. On the twelfth of March, the soldiers of the capital refuse, and join the crowds instead. Duma members form a committee and take power in the city. The Tsar's train, trying to reach the capital, finds the stations ahead held by rebels, and is diverted to Pskov. His generals advise him to abdicate. On the fifteenth of March, Nicholas gives up the throne, for himself and his son, in favor of his brother Mikhail. The next day, Mikhail refuses it. After about three hundred years, the Romanov dynasty is over. Russians call it the February Revolution, because by the old Russian calendar, it was still February.",
+    "words": [
+      {
+        "text": "On",
+        "start": 0.18,
+        "end": 0.335,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.335,
+        "end": 0.34,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.34,
+        "end": 0.489,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.489,
+        "end": 0.52,
+        "type": "spacing"
+      },
+      {
+        "text": "eighth",
+        "start": 0.52,
+        "end": 0.787,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.787,
+        "end": 0.8,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 0.8,
+        "end": 0.979,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.979,
+        "end": 1,
+        "type": "spacing"
+      },
+      {
+        "text": "March,",
+        "start": 1,
+        "end": 1.48,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.48,
+        "end": 1.48,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 1.48,
+        "end": 1.967,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.967,
+        "end": 2.04,
+        "type": "spacing"
+      },
+      {
+        "text": "seventeen,",
+        "start": 2.04,
+        "end": 2.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.788,
+        "end": 3.11,
+        "type": "spacing"
+      },
+      {
+        "text": "women",
+        "start": 3.11,
+        "end": 3.47,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.47,
+        "end": 3.48,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 3.48,
+        "end": 3.615,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.615,
+        "end": 3.62,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 3.62,
+        "end": 3.769,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.769,
+        "end": 3.8,
+        "type": "spacing"
+      },
+      {
+        "text": "capital,",
+        "start": 3.8,
+        "end": 4.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.558,
+        "end": 4.6,
+        "type": "spacing"
+      },
+      {
+        "text": "now",
+        "start": 4.6,
+        "end": 4.868,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.868,
+        "end": 4.92,
+        "type": "spacing"
+      },
+      {
+        "text": "called",
+        "start": 4.92,
+        "end": 5.198,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.198,
+        "end": 5.24,
+        "type": "spacing"
+      },
+      {
+        "text": "Petrograd,",
+        "start": 5.24,
+        "end": 6.119,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.119,
+        "end": 6.39,
+        "type": "spacing"
+      },
+      {
+        "text": "pour",
+        "start": 6.39,
+        "end": 6.739,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.739,
+        "end": 6.76,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 6.76,
+        "end": 7.004,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.004,
+        "end": 7.02,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 7.02,
+        "end": 7.15,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.15,
+        "end": 7.16,
+        "type": "spacing"
+      },
+      {
+        "text": "streets",
+        "start": 7.16,
+        "end": 7.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.577,
+        "end": 7.64,
+        "type": "spacing"
+      },
+      {
+        "text": "demanding",
+        "start": 7.64,
+        "end": 8.169,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.169,
+        "end": 8.2,
+        "type": "spacing"
+      },
+      {
+        "text": "bread.",
+        "start": 8.2,
+        "end": 8.686,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.686,
+        "end": 9.13,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 9.13,
+        "end": 9.258,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.258,
+        "end": 9.258,
+        "type": "spacing"
+      },
+      {
+        "text": "next",
+        "start": 9.258,
+        "end": 9.539,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.539,
+        "end": 9.56,
+        "type": "spacing"
+      },
+      {
+        "text": "day,",
+        "start": 9.56,
+        "end": 9.988,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.988,
+        "end": 10.33,
+        "type": "spacing"
+      },
+      {
+        "text": "nearly",
+        "start": 10.33,
+        "end": 10.729,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.729,
+        "end": 10.76,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 10.76,
+        "end": 10.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.969,
+        "end": 11,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 11,
+        "end": 11.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.348,
+        "end": 11.4,
+        "type": "spacing"
+      },
+      {
+        "text": "thousand",
+        "start": 11.4,
+        "end": 11.828,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.828,
+        "end": 11.88,
+        "type": "spacing"
+      },
+      {
+        "text": "people",
+        "start": 11.88,
+        "end": 12.132,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.132,
+        "end": 12.15,
+        "type": "spacing"
+      },
+      {
+        "text": "are",
+        "start": 12.15,
+        "end": 12.27,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.27,
+        "end": 12.28,
+        "type": "spacing"
+      },
+      {
+        "text": "marching.",
+        "start": 12.28,
+        "end": 12.948,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.948,
+        "end": 13.23,
+        "type": "spacing"
+      },
+      {
+        "text": "A",
+        "start": 13.23,
+        "end": 13.389,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.389,
+        "end": 13.4,
+        "type": "spacing"
+      },
+      {
+        "text": "day",
+        "start": 13.4,
+        "end": 13.609,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.609,
+        "end": 13.64,
+        "type": "spacing"
+      },
+      {
+        "text": "later,",
+        "start": 13.64,
+        "end": 14.148,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.148,
+        "end": 14.46,
+        "type": "spacing"
+      },
+      {
+        "text": "almost",
+        "start": 14.46,
+        "end": 14.948,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.948,
+        "end": 15,
+        "type": "spacing"
+      },
+      {
+        "text": "every",
+        "start": 15,
+        "end": 15.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.348,
+        "end": 15.4,
+        "type": "spacing"
+      },
+      {
+        "text": "factory",
+        "start": 15.4,
+        "end": 15.929,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.929,
+        "end": 15.96,
+        "type": "spacing"
+      },
+      {
+        "text": "stops.",
+        "start": 15.96,
+        "end": 16.548,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.548,
+        "end": 17,
+        "type": "spacing"
+      },
+      {
+        "text": "From",
+        "start": 17,
+        "end": 17.219,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.219,
+        "end": 17.24,
+        "type": "spacing"
+      },
+      {
+        "text": "army",
+        "start": 17.24,
+        "end": 17.529,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.529,
+        "end": 17.56,
+        "type": "spacing"
+      },
+      {
+        "text": "headquarters,",
+        "start": 17.56,
+        "end": 18.454,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.454,
+        "end": 18.69,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 18.69,
+        "end": 18.837,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.837,
+        "end": 18.85,
+        "type": "spacing"
+      },
+      {
+        "text": "Tsar",
+        "start": 18.85,
+        "end": 19.257,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.257,
+        "end": 19.32,
+        "type": "spacing"
+      },
+      {
+        "text": "orders",
+        "start": 19.32,
+        "end": 19.616,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.616,
+        "end": 19.65,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 19.65,
+        "end": 19.797,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.797,
+        "end": 19.81,
+        "type": "spacing"
+      },
+      {
+        "text": "crowds",
+        "start": 19.81,
+        "end": 20.297,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.297,
+        "end": 20.36,
+        "type": "spacing"
+      },
+      {
+        "text": "dispersed",
+        "start": 20.36,
+        "end": 20.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.969,
+        "end": 21,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 21,
+        "end": 21.209,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.209,
+        "end": 21.24,
+        "type": "spacing"
+      },
+      {
+        "text": "force.",
+        "start": 21.24,
+        "end": 21.946,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.946,
+        "end": 22.33,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 22.33,
+        "end": 22.495,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.495,
+        "end": 22.5,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 22.5,
+        "end": 22.597,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.597,
+        "end": 22.61,
+        "type": "spacing"
+      },
+      {
+        "text": "twelfth",
+        "start": 22.61,
+        "end": 22.986,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.986,
+        "end": 23.01,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 23.01,
+        "end": 23.149,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.149,
+        "end": 23.16,
+        "type": "spacing"
+      },
+      {
+        "text": "March,",
+        "start": 23.16,
+        "end": 23.72,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.72,
+        "end": 23.72,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 23.72,
+        "end": 23.869,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.869,
+        "end": 23.88,
+        "type": "spacing"
+      },
+      {
+        "text": "soldiers",
+        "start": 23.88,
+        "end": 24.329,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.329,
+        "end": 24.36,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 24.36,
+        "end": 24.495,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.495,
+        "end": 24.5,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 24.5,
+        "end": 24.649,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.649,
+        "end": 24.68,
+        "type": "spacing"
+      },
+      {
+        "text": "capital",
+        "start": 24.68,
+        "end": 25.108,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.108,
+        "end": 25.16,
+        "type": "spacing"
+      },
+      {
+        "text": "refuse,",
+        "start": 25.16,
+        "end": 26.019,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.019,
+        "end": 26.04,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 26.04,
+        "end": 26.249,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.249,
+        "end": 26.28,
+        "type": "spacing"
+      },
+      {
+        "text": "join",
+        "start": 26.28,
+        "end": 26.579,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.579,
+        "end": 26.6,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 26.6,
+        "end": 26.705,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.705,
+        "end": 26.705,
+        "type": "spacing"
+      },
+      {
+        "text": "crowds",
+        "start": 26.705,
+        "end": 27.188,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.188,
+        "end": 27.24,
+        "type": "spacing"
+      },
+      {
+        "text": "instead.",
+        "start": 27.24,
+        "end": 28.013,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.013,
+        "end": 28.06,
+        "type": "spacing"
+      },
+      {
+        "text": "Duma",
+        "start": 28.06,
+        "end": 28.409,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.409,
+        "end": 28.44,
+        "type": "spacing"
+      },
+      {
+        "text": "members",
+        "start": 28.44,
+        "end": 28.868,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.868,
+        "end": 28.92,
+        "type": "spacing"
+      },
+      {
+        "text": "form",
+        "start": 28.92,
+        "end": 29.175,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.175,
+        "end": 29.18,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 29.18,
+        "end": 29.309,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.309,
+        "end": 29.32,
+        "type": "spacing"
+      },
+      {
+        "text": "committee",
+        "start": 29.32,
+        "end": 29.946,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.946,
+        "end": 30.04,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 30.04,
+        "end": 30.197,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.197,
+        "end": 30.21,
+        "type": "spacing"
+      },
+      {
+        "text": "take",
+        "start": 30.21,
+        "end": 30.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.558,
+        "end": 30.6,
+        "type": "spacing"
+      },
+      {
+        "text": "power",
+        "start": 30.6,
+        "end": 30.889,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.889,
+        "end": 30.92,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 30.92,
+        "end": 31.069,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.069,
+        "end": 31.08,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 31.08,
+        "end": 31.193,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.193,
+        "end": 31.193,
+        "type": "spacing"
+      },
+      {
+        "text": "city.",
+        "start": 31.193,
+        "end": 31.779,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.779,
+        "end": 31.8,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 31.8,
+        "end": 31.964,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.964,
+        "end": 31.98,
+        "type": "spacing"
+      },
+      {
+        "text": "Tsar's",
+        "start": 31.98,
+        "end": 32.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.357,
+        "end": 32.36,
+        "type": "spacing"
+      },
+      {
+        "text": "train,",
+        "start": 32.36,
+        "end": 33.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.038,
+        "end": 33.08,
+        "type": "spacing"
+      },
+      {
+        "text": "trying",
+        "start": 33.08,
+        "end": 33.332,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.332,
+        "end": 33.35,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 33.35,
+        "end": 33.477,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.477,
+        "end": 33.49,
+        "type": "spacing"
+      },
+      {
+        "text": "reach",
+        "start": 33.49,
+        "end": 33.786,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.786,
+        "end": 33.81,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 33.81,
+        "end": 34.009,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.009,
+        "end": 34.04,
+        "type": "spacing"
+      },
+      {
+        "text": "capital,",
+        "start": 34.04,
+        "end": 34.606,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.606,
+        "end": 34.92,
+        "type": "spacing"
+      },
+      {
+        "text": "finds",
+        "start": 34.92,
+        "end": 35.219,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.219,
+        "end": 35.24,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 35.24,
+        "end": 35.449,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.449,
+        "end": 35.48,
+        "type": "spacing"
+      },
+      {
+        "text": "stations",
+        "start": 35.48,
+        "end": 35.874,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.874,
+        "end": 35.9,
+        "type": "spacing"
+      },
+      {
+        "text": "ahead",
+        "start": 35.9,
+        "end": 36.377,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.377,
+        "end": 36.44,
+        "type": "spacing"
+      },
+      {
+        "text": "held",
+        "start": 36.44,
+        "end": 36.718,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.718,
+        "end": 36.76,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 36.76,
+        "end": 36.932,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.932,
+        "end": 36.95,
+        "type": "spacing"
+      },
+      {
+        "text": "rebels,",
+        "start": 36.95,
+        "end": 37.758,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.758,
+        "end": 37.8,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 37.8,
+        "end": 37.905,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.905,
+        "end": 37.905,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 37.905,
+        "end": 38.088,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.088,
+        "end": 38.12,
+        "type": "spacing"
+      },
+      {
+        "text": "diverted",
+        "start": 38.12,
+        "end": 38.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.728,
+        "end": 38.76,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 38.76,
+        "end": 38.924,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.924,
+        "end": 38.94,
+        "type": "spacing"
+      },
+      {
+        "text": "Pskov.",
+        "start": 38.94,
+        "end": 39.838,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.838,
+        "end": 39.88,
+        "type": "spacing"
+      },
+      {
+        "text": "His",
+        "start": 39.88,
+        "end": 40.099,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.099,
+        "end": 40.12,
+        "type": "spacing"
+      },
+      {
+        "text": "generals",
+        "start": 40.12,
+        "end": 40.548,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.548,
+        "end": 40.6,
+        "type": "spacing"
+      },
+      {
+        "text": "advise",
+        "start": 40.6,
+        "end": 40.979,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.979,
+        "end": 41,
+        "type": "spacing"
+      },
+      {
+        "text": "him",
+        "start": 41,
+        "end": 41.164,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.164,
+        "end": 41.18,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 41.18,
+        "end": 41.368,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.368,
+        "end": 41.4,
+        "type": "spacing"
+      },
+      {
+        "text": "abdicate.",
+        "start": 41.4,
+        "end": 42.133,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.133,
+        "end": 42.49,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 42.49,
+        "end": 42.692,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.692,
+        "end": 42.71,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 42.71,
+        "end": 42.829,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.829,
+        "end": 42.84,
+        "type": "spacing"
+      },
+      {
+        "text": "fifteenth",
+        "start": 42.84,
+        "end": 43.309,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.309,
+        "end": 43.32,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 43.32,
+        "end": 43.469,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.469,
+        "end": 43.48,
+        "type": "spacing"
+      },
+      {
+        "text": "March,",
+        "start": 43.48,
+        "end": 44.224,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.224,
+        "end": 44.29,
+        "type": "spacing"
+      },
+      {
+        "text": "Nicholas",
+        "start": 44.29,
+        "end": 44.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.788,
+        "end": 44.84,
+        "type": "spacing"
+      },
+      {
+        "text": "gives",
+        "start": 44.84,
+        "end": 45.022,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.022,
+        "end": 45.03,
+        "type": "spacing"
+      },
+      {
+        "text": "up",
+        "start": 45.03,
+        "end": 45.216,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.216,
+        "end": 45.25,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 45.25,
+        "end": 45.36,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.36,
+        "end": 45.36,
+        "type": "spacing"
+      },
+      {
+        "text": "throne,",
+        "start": 45.36,
+        "end": 45.864,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.864,
+        "end": 46.1,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 46.1,
+        "end": 46.277,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 46.277,
+        "end": 46.29,
+        "type": "spacing"
+      },
+      {
+        "text": "himself",
+        "start": 46.29,
+        "end": 46.92,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 46.92,
+        "end": 47.02,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 47.02,
+        "end": 47.149,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 47.149,
+        "end": 47.16,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 47.16,
+        "end": 47.368,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 47.368,
+        "end": 47.4,
+        "type": "spacing"
+      },
+      {
+        "text": "son,",
+        "start": 47.4,
+        "end": 47.806,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 47.806,
+        "end": 48.09,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 48.09,
+        "end": 48.328,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 48.328,
+        "end": 48.36,
+        "type": "spacing"
+      },
+      {
+        "text": "favor",
+        "start": 48.36,
+        "end": 48.706,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 48.706,
+        "end": 48.73,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 48.73,
+        "end": 48.837,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 48.837,
+        "end": 48.85,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 48.85,
+        "end": 49.048,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 49.048,
+        "end": 49.08,
+        "type": "spacing"
+      },
+      {
+        "text": "brother",
+        "start": 49.08,
+        "end": 49.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 49.448,
+        "end": 49.48,
+        "type": "spacing"
+      },
+      {
+        "text": "Mikhail.",
+        "start": 49.48,
+        "end": 50.2,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 50.2,
+        "end": 50.84,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 50.84,
+        "end": 50.938,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 50.938,
+        "end": 50.938,
+        "type": "spacing"
+      },
+      {
+        "text": "next",
+        "start": 50.938,
+        "end": 51.278,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 51.278,
+        "end": 51.32,
+        "type": "spacing"
+      },
+      {
+        "text": "day,",
+        "start": 51.32,
+        "end": 51.897,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 51.897,
+        "end": 51.96,
+        "type": "spacing"
+      },
+      {
+        "text": "Mikhail",
+        "start": 51.96,
+        "end": 52.408,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 52.408,
+        "end": 52.44,
+        "type": "spacing"
+      },
+      {
+        "text": "refuses",
+        "start": 52.44,
+        "end": 52.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 52.997,
+        "end": 53.01,
+        "type": "spacing"
+      },
+      {
+        "text": "it.",
+        "start": 53.01,
+        "end": 53.341,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 53.341,
+        "end": 53.89,
+        "type": "spacing"
+      },
+      {
+        "text": "After",
+        "start": 53.89,
+        "end": 54.204,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 54.204,
+        "end": 54.22,
+        "type": "spacing"
+      },
+      {
+        "text": "about",
+        "start": 54.22,
+        "end": 54.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 54.558,
+        "end": 54.6,
+        "type": "spacing"
+      },
+      {
+        "text": "three",
+        "start": 54.6,
+        "end": 54.878,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 54.878,
+        "end": 54.92,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 54.92,
+        "end": 55.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 55.208,
+        "end": 55.24,
+        "type": "spacing"
+      },
+      {
+        "text": "years,",
+        "start": 55.24,
+        "end": 55.998,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 55.998,
+        "end": 56.04,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 56.04,
+        "end": 56.189,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 56.189,
+        "end": 56.2,
+        "type": "spacing"
+      },
+      {
+        "text": "Romanov",
+        "start": 56.2,
+        "end": 56.708,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 56.708,
+        "end": 56.76,
+        "type": "spacing"
+      },
+      {
+        "text": "dynasty",
+        "start": 56.76,
+        "end": 57.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 57.208,
+        "end": 57.24,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 57.24,
+        "end": 57.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 57.448,
+        "end": 57.48,
+        "type": "spacing"
+      },
+      {
+        "text": "over.",
+        "start": 57.48,
+        "end": 57.838,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 57.838,
+        "end": 58.34,
+        "type": "spacing"
+      },
+      {
+        "text": "Russians",
+        "start": 58.34,
+        "end": 58.847,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 58.847,
+        "end": 58.92,
+        "type": "spacing"
+      },
+      {
+        "text": "call",
+        "start": 58.92,
+        "end": 59.117,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 59.117,
+        "end": 59.13,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 59.13,
+        "end": 59.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 59.288,
+        "end": 59.32,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 59.32,
+        "end": 59.469,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 59.469,
+        "end": 59.48,
+        "type": "spacing"
+      },
+      {
+        "text": "February",
+        "start": 59.48,
+        "end": 60.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 60.008,
+        "end": 60.04,
+        "type": "spacing"
+      },
+      {
+        "text": "Revolution,",
+        "start": 60.04,
+        "end": 60.979,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 60.979,
+        "end": 61,
+        "type": "spacing"
+      },
+      {
+        "text": "because",
+        "start": 61,
+        "end": 61.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 61.288,
+        "end": 61.32,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 61.32,
+        "end": 61.536,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 61.536,
+        "end": 61.57,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 61.57,
+        "end": 61.717,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 61.717,
+        "end": 61.73,
+        "type": "spacing"
+      },
+      {
+        "text": "old",
+        "start": 61.73,
+        "end": 61.987,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 61.987,
+        "end": 62.04,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 62.04,
+        "end": 62.387,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 62.387,
+        "end": 62.44,
+        "type": "spacing"
+      },
+      {
+        "text": "calendar,",
+        "start": 62.44,
+        "end": 63.198,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 63.198,
+        "end": 63.24,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 63.24,
+        "end": 63.389,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 63.389,
+        "end": 63.4,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 63.4,
+        "end": 63.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 63.608,
+        "end": 63.64,
+        "type": "spacing"
+      },
+      {
+        "text": "still",
+        "start": 63.64,
+        "end": 63.918,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 63.918,
+        "end": 63.96,
+        "type": "spacing"
+      },
+      {
+        "text": "February.",
+        "start": 63.96,
+        "end": 64.617,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "feb4915ee16b9d583551",
+    "audio_duration_secs": 64.719
+  }
+]

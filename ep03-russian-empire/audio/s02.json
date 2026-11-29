@@ -1,0 +1,929 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "In fifteen ninety eight, the Tsar of Russia, Fyodor, dies without children. With him, a dynasty that had ruled for centuries simply ends. What follows is so chaotic that Russians still call it the Time of Troubles. Crops fail for three years in a row, and a terrible famine kills enormous numbers of people. Impostors appear, each claiming to be a dead prince and the rightful Tsar. Nobles plot, armies switch sides, and Russia's neighbors smell weakness.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.19,
+        "end": 0.408,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.408,
+        "end": 0.44,
+        "type": "spacing"
+      },
+      {
+        "text": "fifteen",
+        "start": 0.44,
+        "end": 0.808,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.808,
+        "end": 0.84,
+        "type": "spacing"
+      },
+      {
+        "text": "ninety",
+        "start": 0.84,
+        "end": 1.156,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.156,
+        "end": 1.17,
+        "type": "spacing"
+      },
+      {
+        "text": "eight,",
+        "start": 1.17,
+        "end": 1.698,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.698,
+        "end": 1.72,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 1.72,
+        "end": 1.928,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.928,
+        "end": 1.96,
+        "type": "spacing"
+      },
+      {
+        "text": "Tsar",
+        "start": 1.96,
+        "end": 2.258,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.258,
+        "end": 2.28,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 2.28,
+        "end": 2.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.428,
+        "end": 2.44,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia,",
+        "start": 2.44,
+        "end": 3.102,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.102,
+        "end": 3.17,
+        "type": "spacing"
+      },
+      {
+        "text": "Fyodor,",
+        "start": 3.17,
+        "end": 3.99,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.99,
+        "end": 4.033,
+        "type": "spacing"
+      },
+      {
+        "text": "dies",
+        "start": 4.033,
+        "end": 4.31,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.31,
+        "end": 4.352,
+        "type": "spacing"
+      },
+      {
+        "text": "without",
+        "start": 4.352,
+        "end": 4.72,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.72,
+        "end": 4.752,
+        "type": "spacing"
+      },
+      {
+        "text": "children.",
+        "start": 4.752,
+        "end": 5.316,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.316,
+        "end": 5.57,
+        "type": "spacing"
+      },
+      {
+        "text": "With",
+        "start": 5.57,
+        "end": 5.849,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.849,
+        "end": 5.87,
+        "type": "spacing"
+      },
+      {
+        "text": "him,",
+        "start": 5.87,
+        "end": 6.329,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.329,
+        "end": 6.35,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 6.35,
+        "end": 6.499,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.499,
+        "end": 6.51,
+        "type": "spacing"
+      },
+      {
+        "text": "dynasty",
+        "start": 6.51,
+        "end": 7.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.038,
+        "end": 7.07,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 7.07,
+        "end": 7.259,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.259,
+        "end": 7.27,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 7.27,
+        "end": 7.386,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.386,
+        "end": 7.4,
+        "type": "spacing"
+      },
+      {
+        "text": "ruled",
+        "start": 7.4,
+        "end": 7.713,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.713,
+        "end": 7.73,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 7.73,
+        "end": 7.918,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.918,
+        "end": 7.95,
+        "type": "spacing"
+      },
+      {
+        "text": "centuries",
+        "start": 7.95,
+        "end": 8.71,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.71,
+        "end": 8.824,
+        "type": "spacing"
+      },
+      {
+        "text": "simply",
+        "start": 8.824,
+        "end": 9.25,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.25,
+        "end": 9.304,
+        "type": "spacing"
+      },
+      {
+        "text": "ends.",
+        "start": 9.304,
+        "end": 9.823,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.823,
+        "end": 10.23,
+        "type": "spacing"
+      },
+      {
+        "text": "What",
+        "start": 10.23,
+        "end": 10.48,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.48,
+        "end": 10.502,
+        "type": "spacing"
+      },
+      {
+        "text": "follows",
+        "start": 10.502,
+        "end": 11.025,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.025,
+        "end": 11.14,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 11.14,
+        "end": 11.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.349,
+        "end": 11.38,
+        "type": "spacing"
+      },
+      {
+        "text": "so",
+        "start": 11.38,
+        "end": 11.589,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.589,
+        "end": 11.62,
+        "type": "spacing"
+      },
+      {
+        "text": "chaotic",
+        "start": 11.62,
+        "end": 12.186,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.186,
+        "end": 12.26,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 12.26,
+        "end": 12.442,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.442,
+        "end": 12.45,
+        "type": "spacing"
+      },
+      {
+        "text": "Russians",
+        "start": 12.45,
+        "end": 12.906,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.906,
+        "end": 12.98,
+        "type": "spacing"
+      },
+      {
+        "text": "still",
+        "start": 12.98,
+        "end": 13.268,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.268,
+        "end": 13.3,
+        "type": "spacing"
+      },
+      {
+        "text": "call",
+        "start": 13.3,
+        "end": 13.518,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.518,
+        "end": 13.54,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 13.54,
+        "end": 13.814,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.814,
+        "end": 13.87,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 13.87,
+        "end": 14.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.008,
+        "end": 14.02,
+        "type": "spacing"
+      },
+      {
+        "text": "Time",
+        "start": 14.02,
+        "end": 14.318,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.318,
+        "end": 14.34,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 14.34,
+        "end": 14.487,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.487,
+        "end": 14.5,
+        "type": "spacing"
+      },
+      {
+        "text": "Troubles.",
+        "start": 14.5,
+        "end": 15.166,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.166,
+        "end": 15.54,
+        "type": "spacing"
+      },
+      {
+        "text": "Crops",
+        "start": 15.54,
+        "end": 15.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.969,
+        "end": 16.012,
+        "type": "spacing"
+      },
+      {
+        "text": "fail",
+        "start": 16.012,
+        "end": 16.295,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.295,
+        "end": 16.34,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 16.34,
+        "end": 16.494,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.494,
+        "end": 16.51,
+        "type": "spacing"
+      },
+      {
+        "text": "three",
+        "start": 16.51,
+        "end": 16.789,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.789,
+        "end": 16.81,
+        "type": "spacing"
+      },
+      {
+        "text": "years",
+        "start": 16.81,
+        "end": 17.103,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.103,
+        "end": 17.15,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 17.15,
+        "end": 17.29,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.29,
+        "end": 17.29,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 17.29,
+        "end": 17.359,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.359,
+        "end": 17.37,
+        "type": "spacing"
+      },
+      {
+        "text": "row,",
+        "start": 17.37,
+        "end": 17.855,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.855,
+        "end": 18.18,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 18.18,
+        "end": 18.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.319,
+        "end": 18.33,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 18.33,
+        "end": 18.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.479,
+        "end": 18.49,
+        "type": "spacing"
+      },
+      {
+        "text": "terrible",
+        "start": 18.49,
+        "end": 18.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.997,
+        "end": 19.05,
+        "type": "spacing"
+      },
+      {
+        "text": "famine",
+        "start": 19.05,
+        "end": 19.456,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.456,
+        "end": 19.53,
+        "type": "spacing"
+      },
+      {
+        "text": "kills",
+        "start": 19.53,
+        "end": 19.817,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.817,
+        "end": 19.85,
+        "type": "spacing"
+      },
+      {
+        "text": "enormous",
+        "start": 19.85,
+        "end": 20.431,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.431,
+        "end": 20.484,
+        "type": "spacing"
+      },
+      {
+        "text": "numbers",
+        "start": 20.484,
+        "end": 20.732,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.732,
+        "end": 20.75,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 20.75,
+        "end": 20.931,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.931,
+        "end": 20.963,
+        "type": "spacing"
+      },
+      {
+        "text": "people.",
+        "start": 20.963,
+        "end": 21.454,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.454,
+        "end": 21.921,
+        "type": "spacing"
+      },
+      {
+        "text": "Impostors",
+        "start": 21.921,
+        "end": 22.474,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.474,
+        "end": 22.5,
+        "type": "spacing"
+      },
+      {
+        "text": "appear,",
+        "start": 22.5,
+        "end": 23.098,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.098,
+        "end": 23.41,
+        "type": "spacing"
+      },
+      {
+        "text": "each",
+        "start": 23.41,
+        "end": 23.718,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.718,
+        "end": 23.76,
+        "type": "spacing"
+      },
+      {
+        "text": "claiming",
+        "start": 23.76,
+        "end": 24.091,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.091,
+        "end": 24.11,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 24.11,
+        "end": 24.207,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.207,
+        "end": 24.21,
+        "type": "spacing"
+      },
+      {
+        "text": "be",
+        "start": 24.21,
+        "end": 24.316,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.316,
+        "end": 24.33,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 24.33,
+        "end": 24.469,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.469,
+        "end": 24.48,
+        "type": "spacing"
+      },
+      {
+        "text": "dead",
+        "start": 24.48,
+        "end": 24.757,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.757,
+        "end": 24.8,
+        "type": "spacing"
+      },
+      {
+        "text": "prince",
+        "start": 24.8,
+        "end": 25.216,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.216,
+        "end": 25.28,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 25.28,
+        "end": 25.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.428,
+        "end": 25.44,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.44,
+        "end": 25.565,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.565,
+        "end": 25.57,
+        "type": "spacing"
+      },
+      {
+        "text": "rightful",
+        "start": 25.57,
+        "end": 26.042,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.042,
+        "end": 26.074,
+        "type": "spacing"
+      },
+      {
+        "text": "Tsar.",
+        "start": 26.074,
+        "end": 26.593,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.593,
+        "end": 26.95,
+        "type": "spacing"
+      },
+      {
+        "text": "Nobles",
+        "start": 26.95,
+        "end": 27.438,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.438,
+        "end": 27.512,
+        "type": "spacing"
+      },
+      {
+        "text": "plot,",
+        "start": 27.512,
+        "end": 28.005,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.005,
+        "end": 28.38,
+        "type": "spacing"
+      },
+      {
+        "text": "armies",
+        "start": 28.38,
+        "end": 28.759,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.759,
+        "end": 28.79,
+        "type": "spacing"
+      },
+      {
+        "text": "switch",
+        "start": 28.79,
+        "end": 29.148,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.148,
+        "end": 29.19,
+        "type": "spacing"
+      },
+      {
+        "text": "sides,",
+        "start": 29.19,
+        "end": 29.895,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.895,
+        "end": 30.15,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 30.15,
+        "end": 30.358,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.358,
+        "end": 30.39,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia's",
+        "start": 30.39,
+        "end": 30.789,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.789,
+        "end": 30.79,
+        "type": "spacing"
+      },
+      {
+        "text": "neighbors",
+        "start": 30.79,
+        "end": 31.341,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.341,
+        "end": 31.425,
+        "type": "spacing"
+      },
+      {
+        "text": "smell",
+        "start": 31.425,
+        "end": 31.796,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.796,
+        "end": 31.83,
+        "type": "spacing"
+      },
+      {
+        "text": "weakness.",
+        "start": 31.83,
+        "end": 32.55,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "8e2f6ff6ba8b7cc5f00a",
+    "audio_duration_secs": 32.902
+  }
+]

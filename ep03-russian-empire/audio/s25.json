@@ -1,0 +1,797 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Next comes Central Asia. Here, Russia is looking for a safe frontier, for markets, and above all for cotton. Russian armies take Tashkent, then Samarkand, then the fertile Fergana Valley. To the south lies British India. As Russia pushes closer, London grows alarmed. For the rest of the century, the two empires spy, scheme, and race for influence across Asia. They call it the Great Game.",
+    "words": [
+      {
+        "text": "Next",
+        "start": 0.17,
+        "end": 0.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.558,
+        "end": 0.6,
+        "type": "spacing"
+      },
+      {
+        "text": "comes",
+        "start": 0.6,
+        "end": 0.878,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.878,
+        "end": 0.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Central",
+        "start": 0.92,
+        "end": 1.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.348,
+        "end": 1.4,
+        "type": "spacing"
+      },
+      {
+        "text": "Asia.",
+        "start": 1.4,
+        "end": 1.918,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.918,
+        "end": 1.96,
+        "type": "spacing"
+      },
+      {
+        "text": "Here,",
+        "start": 1.96,
+        "end": 2.617,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.617,
+        "end": 2.68,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia",
+        "start": 2.68,
+        "end": 2.968,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.968,
+        "end": 3,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 3,
+        "end": 3.149,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.149,
+        "end": 3.16,
+        "type": "spacing"
+      },
+      {
+        "text": "looking",
+        "start": 3.16,
+        "end": 3.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.448,
+        "end": 3.48,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 3.48,
+        "end": 3.644,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.644,
+        "end": 3.66,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 3.66,
+        "end": 3.787,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.787,
+        "end": 3.8,
+        "type": "spacing"
+      },
+      {
+        "text": "safe",
+        "start": 3.8,
+        "end": 4.078,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.078,
+        "end": 4.12,
+        "type": "spacing"
+      },
+      {
+        "text": "frontier,",
+        "start": 4.12,
+        "end": 4.937,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.937,
+        "end": 5,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 5,
+        "end": 5.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.208,
+        "end": 5.24,
+        "type": "spacing"
+      },
+      {
+        "text": "markets,",
+        "start": 5.24,
+        "end": 6.026,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.026,
+        "end": 6.05,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 6.05,
+        "end": 6.196,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.196,
+        "end": 6.21,
+        "type": "spacing"
+      },
+      {
+        "text": "above",
+        "start": 6.21,
+        "end": 6.524,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.524,
+        "end": 6.54,
+        "type": "spacing"
+      },
+      {
+        "text": "all",
+        "start": 6.54,
+        "end": 6.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.728,
+        "end": 6.76,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 6.76,
+        "end": 6.931,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.931,
+        "end": 6.95,
+        "type": "spacing"
+      },
+      {
+        "text": "cotton.",
+        "start": 6.95,
+        "end": 7.538,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.538,
+        "end": 7.56,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 7.56,
+        "end": 7.938,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.938,
+        "end": 7.96,
+        "type": "spacing"
+      },
+      {
+        "text": "armies",
+        "start": 7.96,
+        "end": 8.307,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.307,
+        "end": 8.36,
+        "type": "spacing"
+      },
+      {
+        "text": "take",
+        "start": 8.36,
+        "end": 8.578,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.578,
+        "end": 8.6,
+        "type": "spacing"
+      },
+      {
+        "text": "Tashkent,",
+        "start": 8.6,
+        "end": 9.458,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.458,
+        "end": 9.48,
+        "type": "spacing"
+      },
+      {
+        "text": "then",
+        "start": 9.48,
+        "end": 9.757,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.757,
+        "end": 9.8,
+        "type": "spacing"
+      },
+      {
+        "text": "Samarkand,",
+        "start": 9.8,
+        "end": 10.599,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.599,
+        "end": 10.6,
+        "type": "spacing"
+      },
+      {
+        "text": "then",
+        "start": 10.6,
+        "end": 10.854,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.854,
+        "end": 10.86,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 10.86,
+        "end": 10.996,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.996,
+        "end": 11.01,
+        "type": "spacing"
+      },
+      {
+        "text": "fertile",
+        "start": 11.01,
+        "end": 11.515,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.515,
+        "end": 11.56,
+        "type": "spacing"
+      },
+      {
+        "text": "Fergana",
+        "start": 11.56,
+        "end": 12.082,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.082,
+        "end": 12.115,
+        "type": "spacing"
+      },
+      {
+        "text": "Valley.",
+        "start": 12.115,
+        "end": 12.652,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.652,
+        "end": 12.674,
+        "type": "spacing"
+      },
+      {
+        "text": "To",
+        "start": 12.674,
+        "end": 12.842,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.842,
+        "end": 12.86,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.86,
+        "end": 12.994,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.994,
+        "end": 13.01,
+        "type": "spacing"
+      },
+      {
+        "text": "south",
+        "start": 13.01,
+        "end": 13.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.608,
+        "end": 13.714,
+        "type": "spacing"
+      },
+      {
+        "text": "lies",
+        "start": 13.714,
+        "end": 13.932,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.932,
+        "end": 13.954,
+        "type": "spacing"
+      },
+      {
+        "text": "British",
+        "start": 13.954,
+        "end": 14.332,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.332,
+        "end": 14.354,
+        "type": "spacing"
+      },
+      {
+        "text": "India.",
+        "start": 14.354,
+        "end": 15.031,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.031,
+        "end": 15.073,
+        "type": "spacing"
+      },
+      {
+        "text": "As",
+        "start": 15.073,
+        "end": 15.281,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.281,
+        "end": 15.313,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia",
+        "start": 15.313,
+        "end": 15.601,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.601,
+        "end": 15.633,
+        "type": "spacing"
+      },
+      {
+        "text": "pushes",
+        "start": 15.633,
+        "end": 15.98,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.98,
+        "end": 16.033,
+        "type": "spacing"
+      },
+      {
+        "text": "closer,",
+        "start": 16.033,
+        "end": 16.731,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.731,
+        "end": 16.753,
+        "type": "spacing"
+      },
+      {
+        "text": "London",
+        "start": 16.753,
+        "end": 17.179,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.179,
+        "end": 17.232,
+        "type": "spacing"
+      },
+      {
+        "text": "grows",
+        "start": 17.232,
+        "end": 17.572,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.572,
+        "end": 17.58,
+        "type": "spacing"
+      },
+      {
+        "text": "alarmed.",
+        "start": 17.58,
+        "end": 18.285,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.285,
+        "end": 18.4,
+        "type": "spacing"
+      },
+      {
+        "text": "For",
+        "start": 18.4,
+        "end": 18.609,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.609,
+        "end": 18.63,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 18.63,
+        "end": 18.741,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.741,
+        "end": 18.752,
+        "type": "spacing"
+      },
+      {
+        "text": "rest",
+        "start": 18.752,
+        "end": 18.97,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.97,
+        "end": 18.992,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 18.992,
+        "end": 19.125,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.125,
+        "end": 19.13,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 19.13,
+        "end": 19.221,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.221,
+        "end": 19.231,
+        "type": "spacing"
+      },
+      {
+        "text": "century,",
+        "start": 19.231,
+        "end": 19.989,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.989,
+        "end": 20.031,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 20.031,
+        "end": 20.143,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.143,
+        "end": 20.143,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 20.143,
+        "end": 20.378,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.378,
+        "end": 20.431,
+        "type": "spacing"
+      },
+      {
+        "text": "empires",
+        "start": 20.431,
+        "end": 20.959,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.959,
+        "end": 20.991,
+        "type": "spacing"
+      },
+      {
+        "text": "spy,",
+        "start": 20.991,
+        "end": 21.748,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.748,
+        "end": 21.79,
+        "type": "spacing"
+      },
+      {
+        "text": "scheme,",
+        "start": 21.79,
+        "end": 22.51,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.51,
+        "end": 22.51,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 22.51,
+        "end": 22.719,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.719,
+        "end": 22.75,
+        "type": "spacing"
+      },
+      {
+        "text": "race",
+        "start": 22.75,
+        "end": 22.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.969,
+        "end": 22.99,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 22.99,
+        "end": 23.199,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.199,
+        "end": 23.23,
+        "type": "spacing"
+      },
+      {
+        "text": "influence",
+        "start": 23.23,
+        "end": 23.817,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.817,
+        "end": 23.87,
+        "type": "spacing"
+      },
+      {
+        "text": "across",
+        "start": 23.87,
+        "end": 24.217,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.217,
+        "end": 24.27,
+        "type": "spacing"
+      },
+      {
+        "text": "Asia.",
+        "start": 24.27,
+        "end": 24.889,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.889,
+        "end": 24.91,
+        "type": "spacing"
+      },
+      {
+        "text": "They",
+        "start": 24.91,
+        "end": 25.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.129,
+        "end": 25.15,
+        "type": "spacing"
+      },
+      {
+        "text": "call",
+        "start": 25.15,
+        "end": 25.369,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.369,
+        "end": 25.39,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 25.39,
+        "end": 25.606,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.606,
+        "end": 25.64,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.64,
+        "end": 25.787,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.787,
+        "end": 25.8,
+        "type": "spacing"
+      },
+      {
+        "text": "Great",
+        "start": 25.8,
+        "end": 26.148,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.148,
+        "end": 26.19,
+        "type": "spacing"
+      },
+      {
+        "text": "Game.",
+        "start": 26.19,
+        "end": 26.712,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "708bb67791a9652a39b5",
+    "audio_duration_secs": 26.868
+  }
+]

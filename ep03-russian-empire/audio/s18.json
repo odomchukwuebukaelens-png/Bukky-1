@@ -1,0 +1,1289 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "At the start of the nineteenth century, one man dominates Europe, Napoleon Bonaparte. He's at war with Britain, and to strangle it, he bans the whole continent from trading with the British. Russia is forced to join the ban, but it's ruining Russian trade. So Tsar Alexander the first quietly stops enforcing it. That defiance is one of the main reasons Napoleon decides to invade. In June eighteen twelve, Napoleon's army crosses the river Neman into Russia. Its main force alone has around four hundred and fifty thousand men, from France and from all across his empire. The Russians have roughly half that number, so they retreat.",
+    "words": [
+      {
+        "text": "At",
+        "start": 0.18,
+        "end": 0.372,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.372,
+        "end": 0.39,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.39,
+        "end": 0.509,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.509,
+        "end": 0.52,
+        "type": "spacing"
+      },
+      {
+        "text": "start",
+        "start": 0.52,
+        "end": 0.819,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.819,
+        "end": 0.84,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 0.84,
+        "end": 0.967,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.967,
+        "end": 0.97,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.97,
+        "end": 1.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.128,
+        "end": 1.16,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteenth",
+        "start": 1.16,
+        "end": 1.698,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.698,
+        "end": 1.72,
+        "type": "spacing"
+      },
+      {
+        "text": "century,",
+        "start": 1.72,
+        "end": 2.395,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.395,
+        "end": 2.78,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 2.78,
+        "end": 3.047,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.047,
+        "end": 3.08,
+        "type": "spacing"
+      },
+      {
+        "text": "man",
+        "start": 3.08,
+        "end": 3.461,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.461,
+        "end": 3.555,
+        "type": "spacing"
+      },
+      {
+        "text": "dominates",
+        "start": 3.555,
+        "end": 4.13,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.13,
+        "end": 4.194,
+        "type": "spacing"
+      },
+      {
+        "text": "Europe,",
+        "start": 4.194,
+        "end": 4.676,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.676,
+        "end": 5.08,
+        "type": "spacing"
+      },
+      {
+        "text": "Napoleon",
+        "start": 5.08,
+        "end": 5.76,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.76,
+        "end": 5.792,
+        "type": "spacing"
+      },
+      {
+        "text": "Bonaparte.",
+        "start": 5.792,
+        "end": 6.626,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.626,
+        "end": 6.99,
+        "type": "spacing"
+      },
+      {
+        "text": "He's",
+        "start": 6.99,
+        "end": 7.248,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.248,
+        "end": 7.248,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 7.248,
+        "end": 7.438,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.438,
+        "end": 7.47,
+        "type": "spacing"
+      },
+      {
+        "text": "war",
+        "start": 7.47,
+        "end": 7.619,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.619,
+        "end": 7.63,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 7.63,
+        "end": 7.849,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.849,
+        "end": 7.87,
+        "type": "spacing"
+      },
+      {
+        "text": "Britain,",
+        "start": 7.87,
+        "end": 8.442,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.442,
+        "end": 8.73,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 8.73,
+        "end": 8.862,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.862,
+        "end": 8.862,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 8.862,
+        "end": 9.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.038,
+        "end": 9.07,
+        "type": "spacing"
+      },
+      {
+        "text": "strangle",
+        "start": 9.07,
+        "end": 9.518,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.518,
+        "end": 9.55,
+        "type": "spacing"
+      },
+      {
+        "text": "it,",
+        "start": 9.55,
+        "end": 9.987,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.987,
+        "end": 10.03,
+        "type": "spacing"
+      },
+      {
+        "text": "he",
+        "start": 10.03,
+        "end": 10.237,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.237,
+        "end": 10.27,
+        "type": "spacing"
+      },
+      {
+        "text": "bans",
+        "start": 10.27,
+        "end": 10.625,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.625,
+        "end": 10.67,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 10.67,
+        "end": 10.813,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.813,
+        "end": 10.824,
+        "type": "spacing"
+      },
+      {
+        "text": "whole",
+        "start": 10.824,
+        "end": 11.101,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.101,
+        "end": 11.144,
+        "type": "spacing"
+      },
+      {
+        "text": "continent",
+        "start": 11.144,
+        "end": 11.65,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.65,
+        "end": 11.703,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 11.703,
+        "end": 11.921,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.921,
+        "end": 11.943,
+        "type": "spacing"
+      },
+      {
+        "text": "trading",
+        "start": 11.943,
+        "end": 12.39,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.39,
+        "end": 12.422,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 12.422,
+        "end": 12.61,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.61,
+        "end": 12.62,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.62,
+        "end": 12.707,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.707,
+        "end": 12.71,
+        "type": "spacing"
+      },
+      {
+        "text": "British.",
+        "start": 12.71,
+        "end": 13.358,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.358,
+        "end": 13.73,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia",
+        "start": 13.73,
+        "end": 14.149,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.149,
+        "end": 14.18,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 14.18,
+        "end": 14.388,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.388,
+        "end": 14.42,
+        "type": "spacing"
+      },
+      {
+        "text": "forced",
+        "start": 14.42,
+        "end": 14.737,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.737,
+        "end": 14.75,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 14.75,
+        "end": 14.948,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.948,
+        "end": 14.98,
+        "type": "spacing"
+      },
+      {
+        "text": "join",
+        "start": 14.98,
+        "end": 15.199,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.199,
+        "end": 15.22,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 15.22,
+        "end": 15.369,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.369,
+        "end": 15.38,
+        "type": "spacing"
+      },
+      {
+        "text": "ban,",
+        "start": 15.38,
+        "end": 15.836,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.836,
+        "end": 16.1,
+        "type": "spacing"
+      },
+      {
+        "text": "but",
+        "start": 16.1,
+        "end": 16.315,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.315,
+        "end": 16.34,
+        "type": "spacing"
+      },
+      {
+        "text": "it's",
+        "start": 16.34,
+        "end": 16.579,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.579,
+        "end": 16.58,
+        "type": "spacing"
+      },
+      {
+        "text": "ruining",
+        "start": 16.58,
+        "end": 17.087,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.087,
+        "end": 17.14,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 17.14,
+        "end": 17.541,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.541,
+        "end": 17.615,
+        "type": "spacing"
+      },
+      {
+        "text": "trade.",
+        "start": 17.615,
+        "end": 18.223,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.223,
+        "end": 18.493,
+        "type": "spacing"
+      },
+      {
+        "text": "So",
+        "start": 18.493,
+        "end": 18.76,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.76,
+        "end": 18.813,
+        "type": "spacing"
+      },
+      {
+        "text": "Tsar",
+        "start": 18.813,
+        "end": 19.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.288,
+        "end": 19.372,
+        "type": "spacing"
+      },
+      {
+        "text": "Alexander",
+        "start": 19.372,
+        "end": 19.956,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.956,
+        "end": 19.98,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 19.98,
+        "end": 20.102,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.102,
+        "end": 20.12,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 20.12,
+        "end": 20.782,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.782,
+        "end": 20.97,
+        "type": "spacing"
+      },
+      {
+        "text": "quietly",
+        "start": 20.97,
+        "end": 21.498,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.498,
+        "end": 21.53,
+        "type": "spacing"
+      },
+      {
+        "text": "stops",
+        "start": 21.53,
+        "end": 21.847,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.847,
+        "end": 21.86,
+        "type": "spacing"
+      },
+      {
+        "text": "enforcing",
+        "start": 21.86,
+        "end": 22.378,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.378,
+        "end": 22.41,
+        "type": "spacing"
+      },
+      {
+        "text": "it.",
+        "start": 22.41,
+        "end": 22.901,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.901,
+        "end": 23.21,
+        "type": "spacing"
+      },
+      {
+        "text": "That",
+        "start": 23.21,
+        "end": 23.508,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.508,
+        "end": 23.53,
+        "type": "spacing"
+      },
+      {
+        "text": "defiance",
+        "start": 23.53,
+        "end": 24.235,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.235,
+        "end": 24.33,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 24.33,
+        "end": 24.532,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.532,
+        "end": 24.565,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 24.565,
+        "end": 24.687,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.687,
+        "end": 24.69,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 24.69,
+        "end": 24.819,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.819,
+        "end": 24.84,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 24.84,
+        "end": 24.953,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.953,
+        "end": 24.964,
+        "type": "spacing"
+      },
+      {
+        "text": "main",
+        "start": 24.964,
+        "end": 25.241,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.241,
+        "end": 25.284,
+        "type": "spacing"
+      },
+      {
+        "text": "reasons",
+        "start": 25.284,
+        "end": 25.769,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.769,
+        "end": 25.843,
+        "type": "spacing"
+      },
+      {
+        "text": "Napoleon",
+        "start": 25.843,
+        "end": 26.394,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.394,
+        "end": 26.42,
+        "type": "spacing"
+      },
+      {
+        "text": "decides",
+        "start": 26.42,
+        "end": 26.866,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.866,
+        "end": 26.89,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 26.89,
+        "end": 27.089,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.089,
+        "end": 27.121,
+        "type": "spacing"
+      },
+      {
+        "text": "invade.",
+        "start": 27.121,
+        "end": 27.694,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.694,
+        "end": 28,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 28,
+        "end": 28.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.208,
+        "end": 28.24,
+        "type": "spacing"
+      },
+      {
+        "text": "June",
+        "start": 28.24,
+        "end": 28.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.577,
+        "end": 28.64,
+        "type": "spacing"
+      },
+      {
+        "text": "eighteen",
+        "start": 28.64,
+        "end": 28.946,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.946,
+        "end": 28.97,
+        "type": "spacing"
+      },
+      {
+        "text": "twelve,",
+        "start": 28.97,
+        "end": 29.717,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.717,
+        "end": 29.76,
+        "type": "spacing"
+      },
+      {
+        "text": "Napoleon's",
+        "start": 29.76,
+        "end": 30.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.479,
+        "end": 30.48,
+        "type": "spacing"
+      },
+      {
+        "text": "army",
+        "start": 30.48,
+        "end": 30.848,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.848,
+        "end": 30.88,
+        "type": "spacing"
+      },
+      {
+        "text": "crosses",
+        "start": 30.88,
+        "end": 31.324,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.324,
+        "end": 31.355,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 31.355,
+        "end": 31.485,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.485,
+        "end": 31.49,
+        "type": "spacing"
+      },
+      {
+        "text": "river",
+        "start": 31.49,
+        "end": 31.747,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.747,
+        "end": 31.76,
+        "type": "spacing"
+      },
+      {
+        "text": "Neman",
+        "start": 31.76,
+        "end": 32.298,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.298,
+        "end": 32.393,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 32.393,
+        "end": 32.627,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.627,
+        "end": 32.64,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia.",
+        "start": 32.64,
+        "end": 33.196,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.196,
+        "end": 33.512,
+        "type": "spacing"
+      },
+      {
+        "text": "Its",
+        "start": 33.512,
+        "end": 33.81,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.81,
+        "end": 33.831,
+        "type": "spacing"
+      },
+      {
+        "text": "main",
+        "start": 33.831,
+        "end": 34.05,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.05,
+        "end": 34.071,
+        "type": "spacing"
+      },
+      {
+        "text": "force",
+        "start": 34.071,
+        "end": 34.391,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.391,
+        "end": 34.42,
+        "type": "spacing"
+      },
+      {
+        "text": "alone",
+        "start": 34.42,
+        "end": 34.877,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.877,
+        "end": 34.95,
+        "type": "spacing"
+      },
+      {
+        "text": "has",
+        "start": 34.95,
+        "end": 35.107,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.107,
+        "end": 35.12,
+        "type": "spacing"
+      },
+      {
+        "text": "around",
+        "start": 35.12,
+        "end": 35.478,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.478,
+        "end": 35.51,
+        "type": "spacing"
+      },
+      {
+        "text": "four",
+        "start": 35.51,
+        "end": 35.729,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.729,
+        "end": 35.75,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 35.75,
+        "end": 36.058,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.058,
+        "end": 36.068,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 36.068,
+        "end": 36.209,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.209,
+        "end": 36.23,
+        "type": "spacing"
+      },
+      {
+        "text": "fifty",
+        "start": 36.23,
+        "end": 36.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.598,
+        "end": 36.63,
+        "type": "spacing"
+      },
+      {
+        "text": "thousand",
+        "start": 36.63,
+        "end": 36.998,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.998,
+        "end": 37.03,
+        "type": "spacing"
+      },
+      {
+        "text": "men,",
+        "start": 37.03,
+        "end": 37.487,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.487,
+        "end": 37.81,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 37.81,
+        "end": 38.048,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.048,
+        "end": 38.07,
+        "type": "spacing"
+      },
+      {
+        "text": "France",
+        "start": 38.07,
+        "end": 38.683,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.683,
+        "end": 38.79,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 38.79,
+        "end": 38.944,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.944,
+        "end": 38.96,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 38.96,
+        "end": 39.195,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.195,
+        "end": 39.2,
+        "type": "spacing"
+      },
+      {
+        "text": "all",
+        "start": 39.2,
+        "end": 39.352,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.352,
+        "end": 39.37,
+        "type": "spacing"
+      },
+      {
+        "text": "across",
+        "start": 39.37,
+        "end": 39.716,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.716,
+        "end": 39.75,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 39.75,
+        "end": 39.897,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.897,
+        "end": 39.91,
+        "type": "spacing"
+      },
+      {
+        "text": "empire.",
+        "start": 39.91,
+        "end": 40.525,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.525,
+        "end": 40.861,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 40.861,
+        "end": 40.911,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.911,
+        "end": 40.911,
+        "type": "spacing"
+      },
+      {
+        "text": "Russians",
+        "start": 40.911,
+        "end": 41.427,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.427,
+        "end": 41.5,
+        "type": "spacing"
+      },
+      {
+        "text": "have",
+        "start": 41.5,
+        "end": 41.719,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.719,
+        "end": 41.74,
+        "type": "spacing"
+      },
+      {
+        "text": "roughly",
+        "start": 41.74,
+        "end": 42.109,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.109,
+        "end": 42.14,
+        "type": "spacing"
+      },
+      {
+        "text": "half",
+        "start": 42.14,
+        "end": 42.418,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.418,
+        "end": 42.46,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 42.46,
+        "end": 42.634,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.634,
+        "end": 42.64,
+        "type": "spacing"
+      },
+      {
+        "text": "number,",
+        "start": 42.64,
+        "end": 43.12,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.12,
+        "end": 43.42,
+        "type": "spacing"
+      },
+      {
+        "text": "so",
+        "start": 43.42,
+        "end": 43.576,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.576,
+        "end": 43.59,
+        "type": "spacing"
+      },
+      {
+        "text": "they",
+        "start": 43.59,
+        "end": 43.827,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.827,
+        "end": 43.83,
+        "type": "spacing"
+      },
+      {
+        "text": "retreat.",
+        "start": 43.83,
+        "end": 44.445,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "758a01ca5c565e79106c",
+    "audio_duration_secs": 44.736
+  }
+]

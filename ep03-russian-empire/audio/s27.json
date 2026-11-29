@@ -1,0 +1,1325 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "By the end of the nineteenth century, the Russian Empire covers almost twenty-three million square kilometers. That's about one sixth of the world's land. The British Empire is bigger, but it's scattered across oceans. Russia's is one continuous mass. The only census of the Empire, in eighteen ninety seven, counts around one hundred and twenty-six million people. It's an empire of dozens of nations and faiths. People who speak Russian as their first language are actually less than half of the population. To hold this giant together, in eighteen ninety one, Russia begins building the Trans-Siberian Railway, a line that will run all the way across Siberia to the Pacific.",
+    "words": [
+      {
+        "text": "By",
+        "start": 0.18,
+        "end": 0.342,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.342,
+        "end": 0.35,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.35,
+        "end": 0.437,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.437,
+        "end": 0.45,
+        "type": "spacing"
+      },
+      {
+        "text": "end",
+        "start": 0.45,
+        "end": 0.626,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.626,
+        "end": 0.65,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 0.65,
+        "end": 0.789,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.789,
+        "end": 0.8,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.8,
+        "end": 0.917,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.917,
+        "end": 0.93,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteenth",
+        "start": 0.93,
+        "end": 1.4,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.4,
+        "end": 1.4,
+        "type": "spacing"
+      },
+      {
+        "text": "century,",
+        "start": 1.4,
+        "end": 1.996,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.996,
+        "end": 2.33,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 2.33,
+        "end": 2.509,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.509,
+        "end": 2.52,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 2.52,
+        "end": 2.867,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.867,
+        "end": 2.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Empire",
+        "start": 2.92,
+        "end": 3.406,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.406,
+        "end": 3.48,
+        "type": "spacing"
+      },
+      {
+        "text": "covers",
+        "start": 3.48,
+        "end": 3.827,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.827,
+        "end": 3.88,
+        "type": "spacing"
+      },
+      {
+        "text": "almost",
+        "start": 3.88,
+        "end": 4.235,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.235,
+        "end": 4.29,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty-three",
+        "start": 4.29,
+        "end": 4.958,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.958,
+        "end": 5,
+        "type": "spacing"
+      },
+      {
+        "text": "million",
+        "start": 5,
+        "end": 5.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.288,
+        "end": 5.32,
+        "type": "spacing"
+      },
+      {
+        "text": "square",
+        "start": 5.32,
+        "end": 5.699,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.699,
+        "end": 5.72,
+        "type": "spacing"
+      },
+      {
+        "text": "kilometers.",
+        "start": 5.72,
+        "end": 6.569,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.569,
+        "end": 6.89,
+        "type": "spacing"
+      },
+      {
+        "text": "That's",
+        "start": 6.89,
+        "end": 7.174,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.174,
+        "end": 7.18,
+        "type": "spacing"
+      },
+      {
+        "text": "about",
+        "start": 7.18,
+        "end": 7.459,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.459,
+        "end": 7.48,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 7.48,
+        "end": 7.747,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.747,
+        "end": 7.8,
+        "type": "spacing"
+      },
+      {
+        "text": "sixth",
+        "start": 7.8,
+        "end": 8.109,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.109,
+        "end": 8.12,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 8.12,
+        "end": 8.262,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.262,
+        "end": 8.27,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 8.27,
+        "end": 8.371,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.371,
+        "end": 8.39,
+        "type": "spacing"
+      },
+      {
+        "text": "world's",
+        "start": 8.39,
+        "end": 8.829,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.829,
+        "end": 8.84,
+        "type": "spacing"
+      },
+      {
+        "text": "land.",
+        "start": 8.84,
+        "end": 9.343,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.343,
+        "end": 9.64,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 9.64,
+        "end": 9.752,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.752,
+        "end": 9.752,
+        "type": "spacing"
+      },
+      {
+        "text": "British",
+        "start": 9.752,
+        "end": 10.178,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.178,
+        "end": 10.2,
+        "type": "spacing"
+      },
+      {
+        "text": "Empire",
+        "start": 10.2,
+        "end": 10.575,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.575,
+        "end": 10.61,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 10.61,
+        "end": 10.756,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.756,
+        "end": 10.77,
+        "type": "spacing"
+      },
+      {
+        "text": "bigger,",
+        "start": 10.77,
+        "end": 11.266,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.266,
+        "end": 11.56,
+        "type": "spacing"
+      },
+      {
+        "text": "but",
+        "start": 11.56,
+        "end": 11.694,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.694,
+        "end": 11.7,
+        "type": "spacing"
+      },
+      {
+        "text": "it's",
+        "start": 11.7,
+        "end": 11.9,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.9,
+        "end": 11.9,
+        "type": "spacing"
+      },
+      {
+        "text": "scattered",
+        "start": 11.9,
+        "end": 12.338,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.338,
+        "end": 12.36,
+        "type": "spacing"
+      },
+      {
+        "text": "across",
+        "start": 12.36,
+        "end": 12.707,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.707,
+        "end": 12.76,
+        "type": "spacing"
+      },
+      {
+        "text": "oceans.",
+        "start": 12.76,
+        "end": 13.377,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.377,
+        "end": 13.69,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia's",
+        "start": 13.69,
+        "end": 14.446,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.446,
+        "end": 14.52,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 14.52,
+        "end": 14.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.728,
+        "end": 14.76,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 14.76,
+        "end": 14.968,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.968,
+        "end": 15,
+        "type": "spacing"
+      },
+      {
+        "text": "continuous",
+        "start": 15,
+        "end": 15.667,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.667,
+        "end": 15.72,
+        "type": "spacing"
+      },
+      {
+        "text": "mass.",
+        "start": 15.72,
+        "end": 16.198,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.198,
+        "end": 16.51,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 16.51,
+        "end": 16.668,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.668,
+        "end": 16.68,
+        "type": "spacing"
+      },
+      {
+        "text": "only",
+        "start": 16.68,
+        "end": 16.968,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.968,
+        "end": 17,
+        "type": "spacing"
+      },
+      {
+        "text": "census",
+        "start": 17,
+        "end": 17.368,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.368,
+        "end": 17.4,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 17.4,
+        "end": 17.563,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.563,
+        "end": 17.58,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 17.58,
+        "end": 17.708,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.708,
+        "end": 17.72,
+        "type": "spacing"
+      },
+      {
+        "text": "Empire,",
+        "start": 17.72,
+        "end": 18.418,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.418,
+        "end": 18.44,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 18.44,
+        "end": 18.588,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.588,
+        "end": 18.6,
+        "type": "spacing"
+      },
+      {
+        "text": "eighteen",
+        "start": 18.6,
+        "end": 18.978,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.978,
+        "end": 19,
+        "type": "spacing"
+      },
+      {
+        "text": "ninety",
+        "start": 19,
+        "end": 19.323,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.323,
+        "end": 19.34,
+        "type": "spacing"
+      },
+      {
+        "text": "seven,",
+        "start": 19.34,
+        "end": 19.879,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.879,
+        "end": 20.13,
+        "type": "spacing"
+      },
+      {
+        "text": "counts",
+        "start": 20.13,
+        "end": 20.508,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.508,
+        "end": 20.52,
+        "type": "spacing"
+      },
+      {
+        "text": "around",
+        "start": 20.52,
+        "end": 20.895,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.895,
+        "end": 20.93,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 20.93,
+        "end": 21.082,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.082,
+        "end": 21.1,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 21.1,
+        "end": 21.424,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.424,
+        "end": 21.45,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 21.45,
+        "end": 21.616,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.616,
+        "end": 21.64,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty-six",
+        "start": 21.64,
+        "end": 22.312,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.312,
+        "end": 22.355,
+        "type": "spacing"
+      },
+      {
+        "text": "million",
+        "start": 22.355,
+        "end": 22.701,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.701,
+        "end": 22.755,
+        "type": "spacing"
+      },
+      {
+        "text": "people.",
+        "start": 22.755,
+        "end": 23.271,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.271,
+        "end": 23.63,
+        "type": "spacing"
+      },
+      {
+        "text": "It's",
+        "start": 23.63,
+        "end": 23.863,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.863,
+        "end": 23.863,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 23.863,
+        "end": 24.002,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.002,
+        "end": 24.034,
+        "type": "spacing"
+      },
+      {
+        "text": "empire",
+        "start": 24.034,
+        "end": 24.461,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.461,
+        "end": 24.514,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 24.514,
+        "end": 24.722,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.722,
+        "end": 24.754,
+        "type": "spacing"
+      },
+      {
+        "text": "dozens",
+        "start": 24.754,
+        "end": 25.053,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.053,
+        "end": 25.09,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 25.09,
+        "end": 25.281,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.281,
+        "end": 25.314,
+        "type": "spacing"
+      },
+      {
+        "text": "nations",
+        "start": 25.314,
+        "end": 25.751,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.751,
+        "end": 25.794,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 25.794,
+        "end": 26.001,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.001,
+        "end": 26.034,
+        "type": "spacing"
+      },
+      {
+        "text": "faiths.",
+        "start": 26.034,
+        "end": 26.626,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.626,
+        "end": 27.01,
+        "type": "spacing"
+      },
+      {
+        "text": "People",
+        "start": 27.01,
+        "end": 27.329,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.329,
+        "end": 27.35,
+        "type": "spacing"
+      },
+      {
+        "text": "who",
+        "start": 27.35,
+        "end": 27.521,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.521,
+        "end": 27.553,
+        "type": "spacing"
+      },
+      {
+        "text": "speak",
+        "start": 27.553,
+        "end": 27.852,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.852,
+        "end": 27.873,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 27.873,
+        "end": 28.22,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.22,
+        "end": 28.273,
+        "type": "spacing"
+      },
+      {
+        "text": "as",
+        "start": 28.273,
+        "end": 28.442,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.442,
+        "end": 28.46,
+        "type": "spacing"
+      },
+      {
+        "text": "their",
+        "start": 28.46,
+        "end": 28.592,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.592,
+        "end": 28.593,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 28.593,
+        "end": 28.95,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.95,
+        "end": 28.993,
+        "type": "spacing"
+      },
+      {
+        "text": "language",
+        "start": 28.993,
+        "end": 29.554,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.554,
+        "end": 29.64,
+        "type": "spacing"
+      },
+      {
+        "text": "are",
+        "start": 29.64,
+        "end": 29.846,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.846,
+        "end": 29.88,
+        "type": "spacing"
+      },
+      {
+        "text": "actually",
+        "start": 29.88,
+        "end": 30.241,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.241,
+        "end": 30.273,
+        "type": "spacing"
+      },
+      {
+        "text": "less",
+        "start": 30.273,
+        "end": 30.467,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.467,
+        "end": 30.48,
+        "type": "spacing"
+      },
+      {
+        "text": "than",
+        "start": 30.48,
+        "end": 30.71,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.71,
+        "end": 30.753,
+        "type": "spacing"
+      },
+      {
+        "text": "half",
+        "start": 30.753,
+        "end": 31.021,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.021,
+        "end": 31.06,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 31.06,
+        "end": 31.183,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.183,
+        "end": 31.183,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 31.183,
+        "end": 31.301,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.301,
+        "end": 31.313,
+        "type": "spacing"
+      },
+      {
+        "text": "population.",
+        "start": 31.313,
+        "end": 32.079,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.079,
+        "end": 32.352,
+        "type": "spacing"
+      },
+      {
+        "text": "To",
+        "start": 32.352,
+        "end": 32.56,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.56,
+        "end": 32.592,
+        "type": "spacing"
+      },
+      {
+        "text": "hold",
+        "start": 32.592,
+        "end": 32.811,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.811,
+        "end": 32.832,
+        "type": "spacing"
+      },
+      {
+        "text": "this",
+        "start": 32.832,
+        "end": 33.051,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.051,
+        "end": 33.072,
+        "type": "spacing"
+      },
+      {
+        "text": "giant",
+        "start": 33.072,
+        "end": 33.36,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.36,
+        "end": 33.392,
+        "type": "spacing"
+      },
+      {
+        "text": "together,",
+        "start": 33.392,
+        "end": 34.155,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.155,
+        "end": 34.2,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 34.2,
+        "end": 34.4,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.4,
+        "end": 34.432,
+        "type": "spacing"
+      },
+      {
+        "text": "eighteen",
+        "start": 34.432,
+        "end": 34.789,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.789,
+        "end": 34.832,
+        "type": "spacing"
+      },
+      {
+        "text": "ninety",
+        "start": 34.832,
+        "end": 35.147,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.147,
+        "end": 35.16,
+        "type": "spacing"
+      },
+      {
+        "text": "one,",
+        "start": 35.16,
+        "end": 35.578,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.578,
+        "end": 35.89,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia",
+        "start": 35.89,
+        "end": 36.24,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.24,
+        "end": 36.271,
+        "type": "spacing"
+      },
+      {
+        "text": "begins",
+        "start": 36.271,
+        "end": 36.699,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.699,
+        "end": 36.751,
+        "type": "spacing"
+      },
+      {
+        "text": "building",
+        "start": 36.751,
+        "end": 37.126,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.126,
+        "end": 37.16,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 37.16,
+        "end": 37.359,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.359,
+        "end": 37.391,
+        "type": "spacing"
+      },
+      {
+        "text": "Trans-Siberian",
+        "start": 37.391,
+        "end": 38.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.479,
+        "end": 38.511,
+        "type": "spacing"
+      },
+      {
+        "text": "Railway,",
+        "start": 38.511,
+        "end": 39.164,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.164,
+        "end": 39.551,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 39.551,
+        "end": 39.7,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.7,
+        "end": 39.711,
+        "type": "spacing"
+      },
+      {
+        "text": "line",
+        "start": 39.711,
+        "end": 40.009,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.009,
+        "end": 40.03,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 40.03,
+        "end": 40.212,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.212,
+        "end": 40.22,
+        "type": "spacing"
+      },
+      {
+        "text": "will",
+        "start": 40.22,
+        "end": 40.35,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.35,
+        "end": 40.35,
+        "type": "spacing"
+      },
+      {
+        "text": "run",
+        "start": 40.35,
+        "end": 40.677,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.677,
+        "end": 40.75,
+        "type": "spacing"
+      },
+      {
+        "text": "all",
+        "start": 40.75,
+        "end": 40.907,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.907,
+        "end": 40.92,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 40.92,
+        "end": 41.005,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.005,
+        "end": 41.005,
+        "type": "spacing"
+      },
+      {
+        "text": "way",
+        "start": 41.005,
+        "end": 41.199,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.199,
+        "end": 41.23,
+        "type": "spacing"
+      },
+      {
+        "text": "across",
+        "start": 41.23,
+        "end": 41.578,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.578,
+        "end": 41.63,
+        "type": "spacing"
+      },
+      {
+        "text": "Siberia",
+        "start": 41.63,
+        "end": 42.218,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.218,
+        "end": 42.27,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 42.27,
+        "end": 42.397,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.397,
+        "end": 42.4,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 42.4,
+        "end": 42.499,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.499,
+        "end": 42.51,
+        "type": "spacing"
+      },
+      {
+        "text": "Pacific.",
+        "start": 42.51,
+        "end": 43.136,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "38e960c22b98fed91264",
+    "audio_duration_secs": 43.43
+  }
+]
