@@ -182,6 +182,10 @@ for b, s, d in zip(beats, starts, durs):
             sub["type"] = "foot"
             sub["media"], sub["aspect"] = make_clip(f"{b['id']:03d}b", br["foot"][0], br["foot"][1], sub["dur"], br.get("cropb", 0))
             ok = True
+        elif overrides.get(f"{b['id']}b", {}).get("skip"):
+            if sc["type"] in ("photo", "case") and sc.get("media"):
+                sub["media"], sub["aspect"] = sc["media"], sc.get("aspect", 1.33)
+                sub["params"]["closeup"] = "1"; ok = True
         elif br and "q" in br:
             src, meta = search_photo(br["q"])
             if src:

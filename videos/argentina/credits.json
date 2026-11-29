@@ -1,211 +1,1194 @@
 [
  {
-  "beat": 0,
+  "clip": "000",
   "footage": "un-un-v36-r30.mp4",
-  "at": 8
+  "at": 11
  },
  {
-  "beat": 2,
+  "clip": "000b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 17.823999999999998
+ },
+ {
+  "beat": "001",
+  "title": "File:199 - Buenos Aires - Aéroport international Ezeiza - Janvier 2010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Martin St-Amant (S23678)"
+ },
+ {
+  "beat": "002",
   "title": "File:WP Eichmann Passport.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:WP_Eichmann_Passport.jpg",
   "license": "Public domain",
   "artist": "The photographer who took Eichmann's photo used in the passport is unknown."
  },
  {
-  "beat": 4,
-  "title": "File:Adolf Eichmann, 1942.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Adolf_Eichmann,_1942.jpg",
+  "beat": "004",
+  "title": "File:Adolf Eichmann, 1942 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adolf_Eichmann,_1942_(cropped).jpg",
   "license": "Public domain",
   "artist": "Author and location unknown.\nBettina Stangneth's caption for the image says: \"Unknown photographer, undated (1941), AKG "
  },
  {
-  "beat": 7,
-  "title": "File:Ante Pavelić.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ante_Paveli%C4%87.jpg",
+  "beat": "006",
+  "title": "File:Josef Mengele, Auschwitz. Album Höcker (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Josef_Mengele,_Auschwitz._Album_H%C3%B6cker_(cropped).jpg",
   "license": "Public domain",
-  "artist": "Unknown Croatian photographer Probably photo by Willy Pragher"
+  "artist": "\nUnknown, i.e. either Bernhard Walther or Ernst Hofmann or Karl-Friedrich Höcker"
  },
  {
-  "beat": 15,
+  "beat": "007",
+  "title": "File:Ante Pavelić StAF (3x4 cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ante_Paveli%C4%87_StAF_(3x4_cropped).jpg",
+  "license": "CC BY 3.0 de",
+  "artist": "Willy Pragher"
+ },
+ {
+  "beat": "009",
+  "title": "File:Bundesarchiv Bild 183-L18396, Kurt Tank.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L18396,_Kurt_Tank.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknown authorUnknown author"
+ },
+ {
+  "beat": "009b",
+  "title": "File:Bundesarchiv Bild 101I-676-7975A-28, Wunstorf, Major Günther Specht und Prof. Kurt Tank.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-676-7975A-28,_Wunstorf,_Major_G%C3%BCnther_Specht_und_Prof._Kurt_Tank.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nKeiner"
+ },
+ {
+  "beat": "010",
+  "title": "File:Pulqui II 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pulqui_II_04.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
+ {
+  "beat": "013",
+  "title": "File:Juan Domingo Perón 1973.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Juan_Domingo_Per%C3%B3n_1973.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "015",
   "footage": "argentinapeopleofthepampas.mp4",
   "at": 700
  },
  {
-  "beat": 26,
+  "clip": "016b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 760
+ },
+ {
+  "beat": "020",
+  "title": "File:J31 597 Bf Retiro Mitre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:J31_597_Bf_Retiro_Mitre.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Falk2"
+ },
+ {
+  "beat": "022",
+  "title": "File:Ronald Richter - Proyecto Huemul.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronald_Richter_-_Proyecto_Huemul.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "026",
   "footage": "argentinapeopleofthepampas.mp4",
   "at": 58
  },
  {
-  "beat": 28,
+  "clip": "026b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 64.602
+ },
+ {
+  "beat": "027",
+  "title": "File:Balcarce-buenosaires.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Balcarce-buenosaires.JPG",
+  "license": "CC BY-SA 2.5",
+  "artist": "Leandro Kibisz (Loco085)"
+ },
+ {
+  "clip": "028",
   "footage": "argentinapeopleofthepampas.mp4",
   "at": 658
  },
  {
-  "beat": 29,
+  "clip": "029",
   "footage": "argentinapeopleofthepampas.mp4",
   "at": 932
  },
  {
-  "beat": 31,
+  "clip": "031",
   "footage": "argentinapeopleofthepampas.mp4",
   "at": 178
  },
  {
-  "beat": 53,
+  "beat": "035",
+  "title": "File:Bundesarchiv Bild 102-10246, England, Arbeitslose vor Gewerkschaftshaus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-10246,_England,_Arbeitslose_vor_Gewerkschaftshaus.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknownUnknown "
+ },
+ {
+  "beat": "037",
+  "title": "File:Julio A. Roca hijo.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Julio_A._Roca_hijo.JPG",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "039b",
+  "title": "File:Roca Runciman.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Roca_Runciman.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "041b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 845
+ },
+ {
+  "beat": "042",
+  "title": "File:German Argentinians.png",
+  "page": "https://commons.wikimedia.org/wiki/File:German_Argentinians.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Rax9000"
+ },
+ {
+  "beat": "043",
+  "title": "File:Bariloche 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bariloche_01.jpg",
+  "license": "CC BY-SA 2.5",
+  "artist": "Núria Pueyo"
+ },
+ {
+  "beat": "044",
+  "title": "File:CMMBA057.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:CMMBA057.JPG",
+  "license": "Public domain",
+  "artist": "Claudio Elias"
+ },
+ {
+  "beat": "044b",
+  "title": "File:Colegio Santa Teresa - Colonia Hinojo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colegio_Santa_Teresa_-_Colonia_Hinojo.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Nadia.vega"
+ },
+ {
+  "beat": "046",
+  "title": "File:Luna Park, Buenos Aires.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luna_Park,_Buenos_Aires.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Maximiliano Buono"
+ },
+ {
+  "beat": "046b",
+  "title": "File:Buenos Aires - San Nicolás - Luna Park.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_San_Nicol%C3%A1s_-_Luna_Park.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Leandro Kibisz"
+ },
+ {
+  "clip": "053",
   "footage": "70700SinkingOfTheGrafSpee.mp4",
   "at": 214
  },
  {
-  "beat": 54,
+  "clip": "053b",
+  "footage": "70700SinkingOfTheGrafSpee.mp4",
+  "at": 223.071
+ },
+ {
+  "clip": "054",
   "footage": "70700SinkingOfTheGrafSpee.mp4",
   "at": 430
  },
  {
-  "beat": 56,
+  "beat": "055",
+  "title": "File:Hanslangsdorff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hanslangsdorff.jpg",
+  "license": "Public domain",
+  "artist": "\nUnknown authorUnknown author"
+ },
+ {
+  "beat": "055b",
+  "title": "File:Grave of Captain Langsdorff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grave_of_Captain_Langsdorff.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Harvey Milligan"
+ },
+ {
+  "clip": "056",
   "footage": "70700SinkingOfTheGrafSpee.mp4",
   "at": 368
  },
  {
-  "beat": 61,
+  "clip": "057b",
+  "footage": "70700SinkingOfTheGrafSpee.mp4",
+  "at": 290
+ },
+ {
+  "clip": "058b",
+  "footage": "70700SinkingOfTheGrafSpee.mp4",
+  "at": 302
+ },
+ {
+  "beat": "060",
+  "title": "File:WWII Food Rationing.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WWII_Food_Rationing.jpg",
+  "license": "Public domain",
+  "artist": "United States Office of War Information, Overseas Picture Division"
+ },
+ {
+  "beat": "061",
   "title": "File:Fried Argentine beef empanadas.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Fried_Argentine_beef_empanadas.jpg",
   "license": "CC BY-SA 3.0",
   "artist": "Horacio Cambeiro"
  },
  {
-  "beat": 72,
+  "beat": "065b",
+  "title": "File:British Currency - United Kingdom Money - GBP Pounds.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:British_Currency_-_United_Kingdom_Money_-_GBP_Pounds.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Tony Webster"
+ },
+ {
+  "beat": "066",
+  "title": "File:17deoctubre-enlafuente.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:17deoctubre-enlafuente.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "067",
+  "title": "File:Cabildo Abierto del Partido Peronista - 1951.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cabildo_Abierto_del_Partido_Peronista_-_1951.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "067b",
+  "title": "File:Campora votando (1973).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Campora_votando_(1973).jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "068b",
+  "title": "File:Benito Mussolini 1930.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Benito_Mussolini_1930.png",
+  "license": "Public domain",
+  "artist": "Keystone-France/Gamma-Keystone"
+ },
+ {
+  "beat": "069",
+  "title": "File:Mussolini mezzobusto.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
+ {
+  "beat": "070",
+  "title": "File:Benito Mussolini (3x4 close cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Benito_Mussolini_(3x4_close_cropped).jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "072",
   "footage": "1946-06-17_Big_Fours_Peace_Meet_Open_Again.mp4",
   "at": 136
  },
  {
-  "beat": 79,
+  "clip": "072b",
+  "footage": "1946-06-17_Big_Fours_Peace_Meet_Open_Again.mp4",
+  "at": 143.817
+ },
+ {
+  "beat": "073",
+  "title": "File:Campora votando (1973).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Campora_votando_(1973).jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "074b",
+  "title": "File:Juan Domingo Perón 1973.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Juan_Domingo_Per%C3%B3n_1973.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "077",
+  "title": "File:ISLA AEREA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ISLA_AEREA.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Silvinarossello"
+ },
+ {
+  "beat": "077b",
+  "title": "File:2019.11-483-132ap1 avw-twdW (AMS-EZE) le.Martín García Island,AR,ri.Timoteo Domínguez Island,UY fri29nov2019-0651h(UTC-3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2019.11-483-132ap1_avw-twdW_(AMS-EZE)_le.Mart%C3%ADn_Garc%C3%ADa_Island,AR,ri.Timoteo_Dom%C3%ADnguez_Island,UY_fri29nov2019-0651h(UTC-3).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Rik Schuiling / TropCrop-TCS"
+ },
+ {
+  "clip": "079",
   "footage": "ARC-31482.mp4",
   "at": 141
  },
  {
-  "beat": 80,
-  "title": "File:Plaza de Mayo el 17 de octubre de 1945.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Mayo_el_17_de_octubre_de_1945.jpg",
+  "clip": "079b",
+  "footage": "ARC-31482.mp4",
+  "at": 148.282
+ },
+ {
+  "beat": "080",
+  "title": "File:17deoctubre-enlafuente.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:17deoctubre-enlafuente.jpg",
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
  },
  {
-  "beat": 81,
+  "clip": "081",
   "footage": "ARC-31482.mp4",
   "at": 131
  },
  {
-  "beat": 92,
-  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
-  "at": 160
+  "beat": "082",
+  "title": "File:Evita (cropped).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Evita_(cropped).JPG",
+  "license": "Public domain",
+  "artist": "Pinélides Fusco"
  },
  {
-  "beat": 94,
-  "footage": "gov.archives.arc.39060.mp4",
-  "at": 44
+  "beat": "084",
+  "title": "File:HULL, CORDELL. HONORABLE LCCN2016862713 (cropped)(2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HULL,_CORDELL._HONORABLE_LCCN2016862713_(cropped)(2).jpg",
+  "license": "Public domain",
+  "artist": "Harris &amp; Ewing, photographer"
  },
  {
-  "beat": 98,
-  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
-  "at": 38
+  "beat": "085",
+  "title": "File:George John Dasch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:George_John_Dasch.jpg",
+  "license": "Public domain",
+  "artist": "FBI Mugshot"
  },
  {
-  "beat": 108,
+  "clip": "086b",
   "footage": "ARC-31482.mp4",
-  "at": 163
+  "at": 255
  },
  {
-  "beat": 118,
-  "footage": "argentinapeopleofthepampas.mp4",
-  "at": 898
+  "beat": "087b",
+  "title": "File:Henry Morgenthau, Jr. (1944)(cropped)(b).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Jr._(1944)(cropped)(b).jpg",
+  "license": "CC BY-SA 3.0 nl",
+  "artist": "Yousuf Karsh"
  },
  {
-  "beat": 128,
-  "title": "File:Big Bertha, the 0-10-0 banker, descending the Lickey Bank, 1947 (geograph 4979702).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Big_Bertha,_the_0-10-0_banker,_descending_the_Lickey_Bank,_1947_(geograph_4979702).jpg",
-  "license": "CC BY-SA 2.0",
-  "artist": "Walter Dendy, deceased"
- },
- {
-  "beat": 144,
-  "footage": "PostwarG.mp4",
-  "at": 545
- },
- {
-  "beat": 145,
-  "footage": "gov.archives.arc.36087.mp4",
-  "at": 240
- },
- {
-  "beat": 162,
-  "footage": "argentinapeopleofthepampas.mp4",
-  "at": 718
- },
- {
-  "beat": 191,
-  "title": "File:Alois Hudal (Grabtafel).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Alois_Hudal_(Grabtafel).jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Wolters M."
- },
- {
-  "beat": 196,
-  "title": "File:Ante Pavelić (dentist).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ante_Paveli%C4%87_(dentist).jpg",
+  "beat": "088b",
+  "title": "File:Pedro-p-ramirez.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pedro-p-ramirez.jpg",
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
  },
  {
-  "beat": 200,
-  "title": "File:Adolf Eichmann, 1942.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Adolf_Eichmann,_1942.jpg",
-  "license": "Public domain",
-  "artist": "Author and location unknown.\nBettina Stangneth's caption for the image says: \"Unknown photographer, undated (1941), AKG "
+  "beat": "089",
+  "title": "File:FRBNY logo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:FRBNY_logo.png",
+  "license": "CC0",
+  "artist": "Public Domain"
  },
  {
-  "beat": 203,
+  "beat": "089b",
+  "title": "File:Federal Reserve Bank of New York (55312936457).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_New_York_(55312936457).jpg",
+  "license": "CC BY 4.0",
+  "artist": "Ajay Suresh"
+ },
+ {
+  "beat": "090b",
+  "title": "File:Wall Street (55314253740).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_(55314253740).jpg",
+  "license": "CC BY 4.0",
+  "artist": "Ajay Suresh"
+ },
+ {
+  "clip": "092",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 160
+ },
+ {
+  "clip": "094",
+  "footage": "gov.archives.arc.39060.mp4",
+  "at": 44
+ },
+ {
+  "clip": "094b",
+  "footage": "gov.archives.arc.39060.mp4",
+  "at": 51.608
+ },
+ {
+  "clip": "098",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 38
+ },
+ {
+  "clip": "098b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 45.804
+ },
+ {
+  "beat": "099",
+  "title": "File:Admiral Graf Spee Flames.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Admiral_Graf_Spee_Flames.jpg",
+  "license": "Public domain",
+  "artist": "Royal Navy official photographer"
+ },
+ {
+  "beat": "103",
+  "title": "File:1946 Argentine presidential election.png",
+  "page": "https://commons.wikimedia.org/wiki/File:1946_Argentine_presidential_election.png",
+  "license": "CC BY 4.0",
+  "artist": "Eluan SA"
+ },
+ {
+  "beat": "104b",
+  "title": "File:TRUMAN 58-766-06 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library."
+ },
+ {
+  "beat": "105",
+  "title": "File:Spruille Braden LCCN2016860721 retouched.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spruille_Braden_LCCN2016860721_retouched.jpg",
+  "license": "Public domain",
+  "artist": "Harris &amp; Ewing, photographer"
+ },
+ {
+  "beat": "106b",
+  "title": "File:Spruille Braden LCCN2016860721 retouched.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spruille_Braden_LCCN2016860721_retouched.jpg",
+  "license": "Public domain",
+  "artist": "Harris &amp; Ewing, photographer"
+ },
+ {
+  "clip": "108",
+  "footage": "ARC-31482.mp4",
+  "at": 163
+ },
+ {
+  "beat": "110b",
+  "title": "File:Banco Central argentina.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Banco_Central_argentina.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Diana2803"
+ },
+ {
+  "clip": "118",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 898
+ },
+ {
+  "clip": "119b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 520
+ },
+ {
+  "beat": "126b",
+  "title": "File:James F. Byrnes cph.3c32232 (cropped)(b).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_F._Byrnes_cph.3c32232_(cropped)(b).jpg",
+  "license": "Public domain",
+  "artist": "Harris &amp; Ewing"
+ },
+ {
+  "beat": "128",
+  "title": "File:Bank-of-England.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank-of-England.jpg",
+  "license": "CC BY 4.0",
+  "artist": "acediscovery"
+ },
+ {
+  "beat": "132",
+  "title": "File:Gran Hall 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gran_Hall_2.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "132b",
+  "title": "File:Hall central de la terminal Retiro-Mitre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hall_central_de_la_terminal_Retiro-Mitre.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Franco el estudiante"
+ },
+ {
+  "beat": "135",
+  "title": "File:J35 098 Bf Plaza Constitución, M1 5123.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:J35_098_Bf_Plaza_Constituci%C3%B3n,_M1_5123.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Falk2"
+ },
+ {
+  "clip": "139b",
+  "footage": "ARC-31482.mp4",
+  "at": 112
+ },
+ {
+  "beat": "142b",
+  "title": "File:Parque Avenida Building in Paulista Avenue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parque_Avenida_Building_in_Paulista_Avenue.jpg",
+  "license": "CC0",
+  "artist": "Wilfredor"
+ },
+ {
+  "clip": "144",
+  "footage": "PostwarG.mp4",
+  "at": 545
+ },
+ {
+  "clip": "145",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 240
+ },
+ {
+  "clip": "145b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 246.968
+ },
+ {
+  "beat": "146",
+  "title": "File:The Career of the German Rocket Scientist, Wernher Von Braun, c 1930 - 1946 HU33894.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Career_of_the_German_Rocket_Scientist,_Wernher_Von_Braun,_c_1930_-_1946_HU33894.jpg",
+  "license": "Public domain",
+  "artist": "\nAmerican official photographer"
+ },
+ {
+  "beat": "152",
+  "title": "File:JFK Tour of KSC - GPN-2000-000605.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JFK_Tour_of_KSC_-_GPN-2000-000605.jpg",
+  "license": "Public domain",
+  "artist": "NASA/photographer unknown"
+ },
+ {
+  "beat": "152b",
+  "title": "File:Bumper8 launch-GPN-2000-000613.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bumper8_launch-GPN-2000-000613.jpg",
+  "license": "Public domain",
+  "artist": "NASA/U.S. Army"
+ },
+ {
+  "beat": "153",
+  "title": "File:Bundesarchiv B 145 Bild-F005116-0001, Lager Friedland, wartende Kriegsheimkehrer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F005116-0001,_Lager_Friedland,_wartende_Kriegsheimkehrer.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nSteiner, Egon"
+ },
+ {
+  "clip": "154b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 70
+ },
+ {
+  "beat": "156",
+  "title": "File:Miranda Raison sur le plateau en Decembre 2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Miranda_Raison_sur_le_plateau_en_Decembre_2014.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Spotter3000"
+ },
+ {
+  "clip": "157b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 384
+ },
+ {
+  "beat": "159b",
+  "title": "File:Ludwig Kick DSCN1702.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ludwig_Kick_DSCN1702.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Chrishei"
+ },
+ {
+  "clip": "162",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 718
+ },
+ {
+  "beat": "165",
+  "title": "File:Richard Walther Darré 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Richard_Walther_Darr%C3%A9_02.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "166b",
+  "title": "File:Gran Vía (Madrid) 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_1.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Felipe Gabaldón"
+ },
+ {
+  "beat": "168",
+  "title": "File:Bundesarchiv Bild 101I-676-7975A-28, Wunstorf, Major Günther Specht und Prof. Kurt Tank.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-676-7975A-28,_Wunstorf,_Major_G%C3%BCnther_Specht_und_Prof._Kurt_Tank.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nKeiner"
+ },
+ {
+  "beat": "169",
+  "title": "File:Fw 190A-3 JG 2 in Britain 1942.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fw_190A-3_JG_2_in_Britain_1942.jpg",
+  "license": "Public domain",
+  "artist": "RAF"
+ },
+ {
+  "beat": "171b",
+  "title": "File:Tank and Peron.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tank_and_Peron.jpg",
+  "license": "Public domain",
+  "artist": "government photographer"
+ },
+ {
+  "beat": "172b",
+  "title": "File:Vehículo aerodeslizador de efecto suelo “V.E.S. XI ARA 3” desarrollado por el Instituto de Investigación Aeronáutica y Espacial (IIAE) y construído en la Fábrica Militar de Aviones de Córdoba. 2.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Veh%C3%ADculo_aerodeslizador_de_efecto_suelo_%E2%80%9CV.E.S._XI_ARA_3%E2%80%9D_desarrollado_por_el_Instituto_de_Investigaci%C3%B3n_Aeron%C3%A1utica_y_Espacial_(IIAE)_y_constru%C3%ADdo_en_la_F%C3%A1brica_Militar_de_Aviones_de_C%C3%B3rdoba._2.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Pelado Coya"
+ },
+ {
+  "beat": "173",
+  "title": "File:FMA IAe27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FMA_IAe27.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Aeroprints.com.com"
+ },
+ {
+  "beat": "173b",
+  "title": "File:Aviacionavion.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Aviacionavion.png",
+  "license": "Public domain",
+  "artist": "Turkmenistan.airlines.frontview.arp.jpg: elfuser\nderivative work: Elfuser (talk)"
+ },
+ {
+  "beat": "176",
+  "title": "File:Aviacionavion.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Aviacionavion.png",
+  "license": "Public domain",
+  "artist": "Turkmenistan.airlines.frontview.arp.jpg: elfuser\nderivative work: Elfuser (talk)"
+ },
+ {
+  "beat": "176b",
+  "title": "File:FMA IAe 33 Pulqui II.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FMA_IAe_33_Pulqui_II.jpg",
+  "license": "Public domain",
+  "artist": "Bzuk (talk)"
+ },
+ {
+  "beat": "177",
+  "title": "File:FMA IAe 33 Pulqui II.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FMA_IAe_33_Pulqui_II.jpg",
+  "license": "Public domain",
+  "artist": "Bzuk (talk)"
+ },
+ {
+  "beat": "177b",
+  "title": "File:Pulqui 2(aerial).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pulqui_2(aerial).jpg",
+  "license": "Public domain",
+  "artist": "government photographer"
+ },
+ {
+  "beat": "179",
+  "title": "File:Fw SuperLorin Modell kl3.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Fw_SuperLorin_Modell_kl3.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "JuergenKlueser 12:30, 4. Jun. 2009 (CEST)"
+ },
+ {
+  "beat": "179b",
+  "title": "File:MiG-15 RB1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MiG-15_RB1.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "?"
+ },
+ {
+  "beat": "181",
+  "title": "File:Horten H.IV.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Horten_H.IV.jpg",
+  "license": "Public domain",
+  "artist": "Jmcc150 at English Wikipedia"
+ },
+ {
+  "clip": "183b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 88
+ },
+ {
+  "beat": "187b",
+  "title": "File:Cippo di confine Italia-Austria al Passo del Brennero.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cippo_di_confine_Italia-Austria_al_Passo_del_Brennero.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Isoglosso"
+ },
+ {
+  "beat": "188",
+  "title": "File:Aerial view - Harbour of Genoa, Italy - DSC01156.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_-_Harbour_of_Genoa,_Italy_-_DSC01156.JPG",
+  "license": "CC0",
+  "artist": "Daderot"
+ },
+ {
+  "beat": "191",
+  "title": "File:Hudalkurtefinished.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Hudalkurtefinished.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kvrte"
+ },
+ {
+  "beat": "191b",
+  "title": "File:046CupolaSPietro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:046CupolaSPietro.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "MarkusMark"
+ },
+ {
+  "beat": "194",
+  "title": "File:Erich Priebke in servizio presso l'ambasciata tedesca di Roma b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erich_Priebke_in_servizio_presso_l%27ambasciata_tedesca_di_Roma_b.jpg",
+  "license": "Public domain",
+  "artist": "File:Erich Priebke in servizio presso l'ambasciata tedesca di Roma.jpg: Unknown authorUnknown author\nderivative work: Ge"
+ },
+ {
+  "beat": "194b",
+  "title": "File:Erich Priebke in servizio presso l'ambasciata tedesca di Roma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erich_Priebke_in_servizio_presso_l%27ambasciata_tedesca_di_Roma.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "195",
+  "title": "File:Catedral desde el Lago Nahuel Huapi - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catedral_desde_el_Lago_Nahuel_Huapi_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "enzofloyd"
+ },
+ {
+  "beat": "195b",
+  "title": "File:15 - San Carlos de Bariloche (Argentina).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:15_-_San_Carlos_de_Bariloche_(Argentina).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Alan Lucero"
+ },
+ {
+  "beat": "196",
+  "title": "File:Adolf Hitler meets Ante Pavelić.1941.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_meets_Ante_Paveli%C4%87.1941.jpg",
+  "license": "Public domain",
+  "artist": "\nUnknown authorUnknown author"
+ },
+ {
+  "beat": "196b",
+  "title": "File:Ante Pavelić.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ante_Paveli%C4%87.jpg",
+  "license": "Public domain",
+  "artist": "Unknown Croatian photographer Probably photo by Willy Pragher"
+ },
+ {
+  "clip": "197b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 262
+ },
+ {
+  "beat": "198",
+  "title": "File:66935A.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Child_survivors_of_Auschwitz.jpeg",
+  "license": "Public domain",
+  "artist": "Alexander Voronzow and others in his group, ordered by Mikhael Oschurkow, head of the photography unit"
+ },
+ {
+  "beat": "198b",
+  "title": "File:Dr. Simon Wiesenthal, Bestanddeelnr 932-3671.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dr._Simon_Wiesenthal,_Bestanddeelnr_932-3671.jpg",
+  "license": "CC0",
+  "artist": "Rob Bogaerts for Anefo"
+ },
+ {
+  "beat": "199",
+  "title": "File:66935A.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Child_survivors_of_Auschwitz.jpeg",
+  "license": "Public domain",
+  "artist": "Alexander Voronzow and others in his group, ordered by Mikhael Oschurkow, head of the photography unit"
+ },
+ {
+  "beat": "199b",
+  "title": "File:Child survivors of Auschwitz.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Child_survivors_of_Auschwitz.jpeg",
+  "license": "Public domain",
+  "artist": "Alexander Voronzow and others in his group, ordered by Mikhael Oschurkow, head of the photography unit"
+ },
+ {
+  "beat": "200",
+  "title": "File:Adolf Eichmann at Trial1961.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adolf_Eichmann_at_Trial1961.jpg",
+  "license": "Public domain",
+  "artist": "Israel Government Press Office"
+ },
+ {
+  "beat": "200b",
+  "title": "File:Auschwitz entrance.JPG",
+  "page": "https://en.wikipedia.org/wiki/File:Auschwitz_entrance.JPG",
+  "license": "CC-BY-2.5",
+  "artist": "?"
+ },
+ {
+  "beat": "201",
+  "title": "File:Mercedes benz edificio en munro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercedes_benz_edificio_en_munro.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Fernando Martello"
+ },
+ {
+  "clip": "202b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 26
+ },
+ {
+  "clip": "203",
   "footage": "un-un-v36-r30.mp4",
   "at": 16
  },
  {
-  "beat": 211,
+  "beat": "211",
   "title": "File:Escuela Militar de Monte del Ejército Argentino (Puerto Iguazú, Misiones).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Escuela_Militar_de_Monte_del_Ej%C3%A9rcito_Argentino_(Puerto_Iguaz%C3%BA,_Misiones).jpg",
   "license": "CC BY 3.0",
   "artist": "Horacio Cambeiro"
  },
  {
-  "beat": 225,
+  "clip": "219b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 92
+ },
+ {
+  "beat": "221b",
+  "title": "File:Altos Hornos Zapla II.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Altos_Hornos_Zapla_II.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "222b",
+  "title": "File:Chrysler San Justo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Chrysler_San_Justo.png",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "223b",
+  "title": "File:Museo del Bicentenario - \"Retrato de Juan Domingo Perón y Eva Duarte\", Numa Ayrinhac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Bicentenario_-_%22Retrato_de_Juan_Domingo_Per%C3%B3n_y_Eva_Duarte%22,_Numa_Ayrinhac.jpg",
+  "license": "Public domain",
+  "artist": "Numa Ayrinhac"
+ },
+ {
+  "clip": "225",
   "footage": "argentinapeopleofthepampas.mp4",
   "at": 918
  },
  {
-  "beat": 246,
+  "clip": "225b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 927.554
+ },
+ {
+  "beat": "229",
+  "title": "File:Ronald Richter y Perón.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronald_Richter_y_Per%C3%B3n.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "232",
+  "title": "File:Ronald Richter - Proyecto Huemul.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronald_Richter_-_Proyecto_Huemul.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "232b",
+  "title": "File:Isla huemul.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Isla_huemul.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Gonce"
+ },
+ {
+  "beat": "234",
+  "title": "File:Ronald Richter - Proyecto Huemul.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronald_Richter_-_Proyecto_Huemul.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "239b",
+  "title": "File:Isla huemul.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Isla_huemul.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Gonce"
+ },
+ {
+  "beat": "243b",
+  "title": "File:Entradaalib.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Entradaalib.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Pieckd"
+ },
+ {
+  "beat": "244b",
+  "title": "File:CNEA.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:CNEA.JPG",
+  "license": "Public domain",
+  "artist": "Pepe Robles"
+ },
+ {
+  "beat": "245",
+  "title": "File:Newtons apple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Newtons_apple.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bcartolo at English Wikipedia"
+ },
+ {
+  "beat": "245b",
+  "title": "File:Instituto balseiro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Instituto_balseiro.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "The original uploader was Nachomarquez at Spanish Wikipedia."
+ },
+ {
+  "beat": "246",
+  "title": "File:Central Nuclear Atucha I - II.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_Nuclear_Atucha_I_-_II.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Mrcukilo"
+ },
+ {
+  "beat": "246b",
   "title": "File:Obra de la Central Nuclear Atucha II.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Obra_de_la_Central_Nuclear_Atucha_II.JPG",
   "license": "CC BY-SA 3.0",
   "artist": "Mcukilo"
  },
  {
-  "beat": 250,
+  "beat": "248b",
+  "title": "File:Museo del Bicentenario - \"Retrato de Juan Domingo Perón y Eva Duarte\", Numa Ayrinhac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Bicentenario_-_%22Retrato_de_Juan_Domingo_Per%C3%B3n_y_Eva_Duarte%22,_Numa_Ayrinhac.jpg",
+  "license": "Public domain",
+  "artist": "Numa Ayrinhac"
+ },
+ {
+  "clip": "249b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 870
+ },
+ {
+  "beat": "250",
   "title": "File:Severe drought affecting Argentina.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Severe_drought_affecting_Argentina.jpg",
   "license": "Attribution",
   "artist": "European Union, Copernicus Sentinel-2 imagery"
  },
  {
-  "beat": 258,
+  "clip": "251b",
+  "footage": "argentinapeopleofthepampas.mp4",
+  "at": 80
+ },
+ {
+  "beat": "252b",
+  "title": "File:Primera locomotora diesel eléctrica fabricada en la Argentina, 1952.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Primera_locomotora_diesel_el%C3%A9ctrica_fabricada_en_la_Argentina,_1952.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "253",
+  "title": "File:Pulqui 2(aerial).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pulqui_2(aerial).jpg",
+  "license": "Public domain",
+  "artist": "government photographer"
+ },
+ {
+  "beat": "257b",
+  "title": "File:Museo del Bicentenario - \"Retrato de Juan Domingo Perón y Eva Duarte\", Numa Ayrinhac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Bicentenario_-_%22Retrato_de_Juan_Domingo_Per%C3%B3n_y_Eva_Duarte%22,_Numa_Ayrinhac.jpg",
+  "license": "Public domain",
+  "artist": "Numa Ayrinhac"
+ },
+ {
+  "clip": "258",
   "footage": "un-un-v36-r30.mp4",
   "at": 62
  },
  {
-  "beat": 266,
+  "clip": "258b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 68.615
+ },
+ {
+  "beat": "260",
+  "title": "File:F-86 Sabre hertiage flight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:F-86_Sabre_hertiage_flight.jpg",
+  "license": "Public domain",
+  "artist": "U.S. Air Force photo by J.M. Eddins Jr."
+ },
+ {
+  "beat": "260b",
+  "title": "File:24865 an F-86F RoKAF (3224603605).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:24865_an_F-86F_RoKAF_(3224603605).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Jerry Gunner from Lincoln, UK"
+ },
+ {
+  "clip": "261b",
+  "footage": "un-un-v36-r30.mp4",
+  "at": 108
+ },
+ {
+  "beat": "265",
+  "title": "File:Embalse Valle Grande.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Embalse_Valle_Grande.jpg",
+  "license": "CC BY-SA 2.5",
+  "artist": "Pablo D. Flores"
+ },
+ {
+  "clip": "266",
   "footage": "ARC-31482.mp4",
   "at": 152
  },
  {
-  "beat": 279,
+  "beat": "268",
+  "title": "File:Buenos Aires - Sinagoga Central - 200712.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Sinagoga_Central_-_200712.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "User:Barcex"
+ },
+ {
+  "beat": "270b",
+  "title": "File:Art Babbitt Passport Photo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Art_Babbitt_Passport_Photo.jpg",
+  "license": "Public domain",
+  "artist": "Department of State"
+ },
+ {
+  "clip": "271b",
+  "footage": "ARC-31482.mp4",
+  "at": 280
+ },
+ {
+  "beat": "274b",
+  "title": "File:Museo del Holocausto, Buenos Aires.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Holocausto,_Buenos_Aires.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Ginés90"
+ },
+ {
+  "clip": "276b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 795
+ },
+ {
+  "beat": "277b",
+  "title": "File:Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1b.jpg",
+  "license": "Public domain",
+  "artist": "Bernhard Walter"
+ },
+ {
+  "clip": "279",
   "footage": "1961-04-13_Eichmann_trial.mp4",
   "at": 29
+ },
+ {
+  "clip": "279b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 38.136
+ },
+ {
+  "beat": "280",
+  "title": "File:Erich Priebke in servizio presso l'ambasciata tedesca di Roma b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erich_Priebke_in_servizio_presso_l%27ambasciata_tedesca_di_Roma_b.jpg",
+  "license": "Public domain",
+  "artist": "File:Erich Priebke in servizio presso l'ambasciata tedesca di Roma.jpg: Unknown authorUnknown author\nderivative work: Ge"
+ },
+ {
+  "beat": "280b",
+  "title": "File:Erich Priebke in servizio presso l'ambasciata tedesca di Roma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erich_Priebke_in_servizio_presso_l%27ambasciata_tedesca_di_Roma.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "281",
+  "title": "File:15 - San Carlos de Bariloche (Argentina).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:15_-_San_Carlos_de_Bariloche_(Argentina).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Alan Lucero"
+ },
+ {
+  "beat": "281b",
+  "title": "File:Aerolineas Argentinas B737-500 at Bariloche Airport.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerolineas_Argentinas_B737-500_at_Bariloche_Airport.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Nocturnogatuno"
+ },
+ {
+  "beat": "283",
+  "title": "File:Josef Mengele, Auschwitz. Album Höcker (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Josef_Mengele,_Auschwitz._Album_H%C3%B6cker_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "\nUnknown, i.e. either Bernhard Walther or Ernst Hofmann or Karl-Friedrich Höcker"
+ },
+ {
+  "beat": "283b",
+  "title": "File:66935A.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Child_survivors_of_Auschwitz.jpeg",
+  "license": "Public domain",
+  "artist": "Alexander Voronzow and others in his group, ordered by Mikhael Oschurkow, head of the photography unit"
+ },
+ {
+  "beat": "285b",
+  "title": "File:Casa Rosada, Buenos Aires, Argentina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_Rosada,_Buenos_Aires,_Argentina.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Diego Delso"
+ },
+ {
+  "beat": "286",
+  "title": "File:Credit Suisse - Paradeplatz 2011-08-01 16-35-48 ShiftN.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Credit_Suisse_-_Paradeplatz_2011-08-01_16-35-48_ShiftN.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Roland zh"
+ },
+ {
+  "beat": "286b",
+  "title": "File:1CabotSquare.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1CabotSquare.jpg",
+  "license": "CC BY 2.5",
+  "artist": "Jack8080\n\nOriginal uploader was Jack8080 at en.wikipedia"
+ },
+ {
+  "clip": "287b",
+  "footage": "1961-04-13_Eichmann_trial.mp4",
+  "at": 75
  }
 ]
