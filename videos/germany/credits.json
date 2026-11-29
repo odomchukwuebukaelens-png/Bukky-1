@@ -7,11 +7,9 @@
   "artist": "Stephen Richards"
  },
  {
-  "beat": "000b",
-  "title": "File:James Gillray - Opening of the Budget, - or - John Bull Giving His Breeches to Save His Bacon - B1981.25.1021 - Yale Center for British Art.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:James_Gillray_-_Opening_of_the_Budget,_-_or_-_John_Bull_Giving_His_Breeches_to_Save_His_Bacon_-_B1981.25.1021_-_Yale_Center_for_British_Art.jpg",
-  "license": "CC0",
-  "artist": "James Gillray"
+  "clip": "001b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 215
  },
  {
   "beat": "003",
@@ -28,13 +26,6 @@
   "artist": "United States Office of War Information, Overseas Picture Division"
  },
  {
-  "beat": "004b",
-  "title": "File:'Breaches of the Rationing Order' poster.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%27Breaches_of_the_Rationing_Order%27_poster.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author"
- },
- {
   "clip": "005",
   "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
   "at": 160
@@ -47,13 +38,6 @@
   "artist": "\nUnknown authorUnknown author"
  },
  {
-  "beat": "006b",
-  "title": "File:1945-02-15GerWW2BattlefrontAtlas reworked.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1945-02-15GerWW2BattlefrontAtlas_reworked.jpg",
-  "license": "Public domain",
-  "artist": "Army Map Service"
- },
- {
   "beat": "008",
   "title": "File:VW Käfer Baujahr 1966.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg",
@@ -61,9 +45,64 @@
   "artist": "Vwexport1300"
  },
  {
+  "clip": "016b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 30
+ },
+ {
+  "clip": "018b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 425
+ },
+ {
+  "beat": "019",
+  "title": "File:Lancaster House (5880536589).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lancaster_House_(5880536589).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Financial Times"
+ },
+ {
+  "clip": "020b",
+  "footage": "111-adc-7828.mp4",
+  "at": 90
+ },
+ {
   "clip": "023",
   "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
   "at": 185
+ },
+ {
+  "clip": "025b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 172
+ },
+ {
+  "beat": "026",
+  "title": "File:Royal Air Force Bomber Command, 1942-1945. CL3400.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Bomber_Command,_1942-1945._CL3400.jpg",
+  "license": "Public domain",
+  "artist": "\nDowd J (Fg Off), Royal Air Force official photographer"
+ },
+ {
+  "beat": "026b",
+  "title": "File:Attack on Hamburg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Attack_on_Hamburg.jpg",
+  "license": "Public domain",
+  "artist": "No 106 Squadron RAF : Royal Air Force official photographer"
+ },
+ {
+  "beat": "028",
+  "title": "File:Bundesarchiv Bild 183-1983-0422-315, Umsiedler auf dem Güterbahnhof Berlin-Pankow.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1983-0422-315,_Umsiedler_auf_dem_G%C3%BCterbahnhof_Berlin-Pankow.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Otto Donath"
+ },
+ {
+  "beat": "030",
+  "title": "File:Bundesarchiv Bild 183-H29659, Berlin, Jägerstraße, Trümmerfrauen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H29659,_Berlin,_J%C3%A4gerstra%C3%9Fe,_Tr%C3%BCmmerfrauen.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nCürlis, Peter"
  },
  {
   "clip": "031",
@@ -71,9 +110,55 @@
   "at": 245
  },
  {
+  "beat": "033",
+  "title": "File:Henry Morgenthau, Jr. (1944)(cropped)(b).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Jr._(1944)(cropped)(b).jpg",
+  "license": "CC BY-SA 3.0 nl",
+  "artist": "Yousuf Karsh"
+ },
+ {
+  "beat": "033b",
+  "title": "File:FDR-Morgenthau-Warm-Springs-1932.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FDR-Morgenthau-Warm-Springs-1932.jpg",
+  "license": "Public domain",
+  "artist": "Unknown or not provided"
+ },
+ {
+  "clip": "034b",
+  "footage": "PostwarG.mp4",
+  "at": 580
+ },
+ {
+  "clip": "036b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 75
+ },
+ {
+  "clip": "038b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 200
+ },
+ {
   "clip": "040",
   "footage": "111-adc-7654.mp4",
   "at": 340
+ },
+ {
+  "clip": "044",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 500
+ },
+ {
+  "beat": "046",
+  "title": "File:10rpgoldobv.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:10rpgoldobv.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "John Alan Elson"
+ },
+ {
+  "clip": "047b",
+  "footage": "PostwarG.mp4",
+  "at": 610
  },
  {
   "clip": "048",
@@ -81,24 +166,106 @@
   "at": 14
  },
  {
+  "clip": "051b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 795
+ },
+ {
+  "clip": "052b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 22
+ },
+ {
+  "beat": "056",
+  "title": "File:1946-03-05 Sinews of Peace Speech.png",
+  "page": "https://commons.wikimedia.org/wiki/File:1946-03-05_Sinews_of_Peace_Speech.png",
+  "license": "Public domain",
+  "artist": "Вестминстерский колледж в штате Миссури, США"
+ },
+ {
+  "beat": "056b",
+  "title": "File:1946-Stalin-Book.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1946-Stalin-Book.jpg",
+  "license": "Public domain",
+  "artist": "Сталин И. В., неизвестный корреспондент газеты \"Правда\""
+ },
+ {
+  "clip": "057b",
+  "footage": "44094coldwarealryperiodvwr.mp4",
+  "at": 30
+ },
+ {
+  "clip": "058b",
+  "footage": "ADC-10299b.mp4",
+  "at": 230
+ },
+ {
+  "beat": "061",
+  "title": "File:President Hoover portrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Hoover_portrait.jpg",
+  "license": "Public domain",
+  "artist": "Underwood &amp; Underwood"
+ },
+ {
+  "clip": "063b",
+  "footage": "ADC-10299b.mp4",
+  "at": 190
+ },
+ {
+  "clip": "065b",
+  "footage": "44094coldwarealryperiodvwr.mp4",
+  "at": 250
+ },
+ {
+  "beat": "066",
+  "title": "File:General George C. Marshall, official military photo, 1946 (cropped)(c).JPEG",
+  "page": "https://commons.wikimedia.org/wiki/File:General_George_C._Marshall,_official_military_photo,_1946_(cropped)(c).JPEG",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
   "clip": "067",
   "footage": "44094coldwarealryperiodvwr.mp4",
   "at": 70
  },
  {
+  "beat": "070",
+  "title": "File:V.M. Molotov TASS Portrait Trim Edit Crop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit_Crop.jpg",
+  "license": "Public domain",
+  "artist": "G. Weil for TASS"
+ },
+ {
+  "clip": "072b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 130
+ },
+ {
+  "beat": "073",
+  "title": "File:HolodomorUcrania9.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HolodomorUcrania9.jpg",
+  "license": "Public domain",
+  "artist": "Alexander Wienerberger"
+ },
+ {
   "clip": "078",
   "footage": "WorldInFilmI161.mp4",
-  "at": 1
+  "at": 3
  },
  {
   "clip": "078b",
   "footage": "WorldInFilmI161.mp4",
-  "at": 9.3
+  "at": 11.3
  },
  {
   "clip": "079",
   "footage": "WorldInFilmI161.mp4",
   "at": 221
+ },
+ {
+  "clip": "082b",
+  "footage": "111-adc-7828.mp4",
+  "at": 70
  },
  {
   "clip": "085",
@@ -116,14 +283,69 @@
   "at": 82.916
  },
  {
+  "clip": "087b",
+  "footage": "ADC-10299b.mp4",
+  "at": 205
+ },
+ {
+  "beat": "088",
+  "title": "File:Einde bezoek bondskanselier dr Ludwig Erhard en gaf persconferentie in het Haag, Bestanddeelnr 916-1330 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Einde_bezoek_bondskanselier_dr_Ludwig_Erhard_en_gaf_persconferentie_in_het_Haag,_Bestanddeelnr_916-1330_(cropped).jpg",
+  "license": "CC0",
+  "artist": "Eric Koch for Anefo"
+ },
+ {
+  "beat": "089",
+  "title": "File:Bundesarchiv B 145 Bild-F004214-0033, Konrad Adenauer und Ludwig Erhard.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F004214-0033,_Konrad_Adenauer_und_Ludwig_Erhard.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknown authorUnknown author"
+ },
+ {
+  "clip": "090b",
+  "footage": "111-adc-7164.mp4",
+  "at": 100
+ },
+ {
+  "beat": "091",
+  "title": "File:GEN Lucius D. Clay portrait (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GEN_Lucius_D._Clay_portrait_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "U.S. Army"
+ },
+ {
+  "beat": "091b",
+  "title": "File:Lucius-Clay-TIME-1948.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lucius-Clay-TIME-1948.jpg",
+  "license": "Public domain",
+  "artist": "Time Inc., illustration by Ernest Hamlin Baker. Time failed to renew the copyrights of many early issues; see wikisource"
+ },
+ {
+  "clip": "093b",
+  "footage": "44094coldwarealryperiodvwr.mp4",
+  "at": 335
+ },
+ {
   "clip": "098",
   "footage": "111-adc-7164.mp4",
   "at": 66
  },
  {
+  "clip": "099b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 225
+ },
+ {
   "clip": "100",
   "footage": "111-adc-7164.mp4",
   "at": 290
+ },
+ {
+  "beat": "102",
+  "title": "File:Adenauer Bouserath3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adenauer_Bouserath3.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Peter Bouserath"
  },
  {
   "clip": "104",
@@ -136,6 +358,16 @@
   "at": 566.759
  },
  {
+  "clip": "105b",
+  "footage": "111-adc-7654.mp4",
+  "at": 350
+ },
+ {
+  "clip": "107b",
+  "footage": "111-adc-7188.mp4",
+  "at": 285
+ },
+ {
   "clip": "109",
   "footage": "111-adc-7188.mp4",
   "at": 268
@@ -144,6 +376,11 @@
   "clip": "109b",
   "footage": "111-adc-7188.mp4",
   "at": 274.889
+ },
+ {
+  "clip": "111",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 128
  },
  {
   "clip": "113",
@@ -156,9 +393,39 @@
   "at": 457.02
  },
  {
+  "clip": "114b",
+  "footage": "111-adc-7654.mp4",
+  "at": 445
+ },
+ {
+  "clip": "115b",
+  "footage": "44094coldwarealryperiodvwr.mp4",
+  "at": 742
+ },
+ {
+  "clip": "116b",
+  "footage": "44094coldwarealryperiodvwr.mp4",
+  "at": 800
+ },
+ {
+  "clip": "118b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 210
+ },
+ {
   "clip": "119",
   "footage": "44094coldwarealryperiodvwr.mp4",
   "at": 736
+ },
+ {
+  "clip": "120b",
+  "footage": "111-adc-7654.mp4",
+  "at": 565
+ },
+ {
+  "clip": "123b",
+  "footage": "111-adc-7188.mp4",
+  "at": 305
  },
  {
   "clip": "124",
@@ -171,6 +438,213 @@
   "at": 207.63400000000001
  },
  {
+  "clip": "126b",
+  "footage": "44094coldwarealryperiodvwr.mp4",
+  "at": 870
+ },
+ {
+  "clip": "127b",
+  "footage": "111-adc-7654.mp4",
+  "at": 585
+ },
+ {
+  "clip": "128b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 785
+ },
+ {
+  "beat": "131",
+  "title": "File:Treaty of Versailles, English version.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles,_English_version.jpg",
+  "license": "Public domain",
+  "artist": "David Lloyd George, Woodrow Wilson and Georges Clemenceau"
+ },
+ {
+  "beat": "131b",
+  "title": "File:Big four.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Big_four.jpg",
+  "license": "Public domain",
+  "artist": "Edward N. Jackson (US Army Signal Corps)"
+ },
+ {
+  "clip": "132b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 95
+ },
+ {
+  "beat": "135",
+  "title": "File:Bundesarchiv Bild 183-R1215-506, Berlin, Reichsbank, Geldauflieferungsstelle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1215-506,_Berlin,_Reichsbank,_Geldauflieferungsstelle.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknown authorUnknown author"
+ },
+ {
+  "beat": "135b",
+  "title": "File:50000000000Plauen1923.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:50000000000Plauen1923.jpg",
+  "license": "Public domain",
+  "artist": "Stadt Plauen"
+ },
+ {
+  "beat": "136",
+  "title": "File:John Maynard Keynes (1929).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes_(1929).jpg",
+  "license": "Public domain",
+  "artist": "Unknown, dedicated to Bettmann Archive"
+ },
+ {
+  "beat": "136b",
+  "title": "File:46 Gordon Square London.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:46_Gordon_Square_London.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Myrabella"
+ },
+ {
+  "beat": "140",
+  "title": "File:Hermann Josef Abs - LSA 1953 Unterzeichnung.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hermann_Josef_Abs_-_LSA_1953_Unterzeichnung.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "141",
+  "title": "File:Hermann Josef Abs - altersskeptisch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hermann_Josef_Abs_-_altersskeptisch.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "145b",
+  "footage": "ADC-10299b.mp4",
+  "at": 100
+ },
+ {
+  "clip": "146b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 780
+ },
+ {
+  "clip": "147b",
+  "footage": "111-adc-7654.mp4",
+  "at": 520
+ },
+ {
+  "clip": "148b",
+  "footage": "111-adc-7654.mp4",
+  "at": 350
+ },
+ {
+  "clip": "149b",
+  "footage": "111-adc-7188.mp4",
+  "at": 285
+ },
+ {
+  "clip": "150b",
+  "footage": "111-adc-7654.mp4",
+  "at": 445
+ },
+ {
+  "beat": "151",
+  "title": "File:20110630 Indignados Syntagma general mass Athens Greece.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20110630_Indignados_Syntagma_general_mass_Athens_Greece.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Ggia"
+ },
+ {
+  "beat": "151b",
+  "title": "File:2011 Greece Uprising.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2011_Greece_Uprising.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Kotsolis at English Wikipedia"
+ },
+ {
+  "clip": "152b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 425
+ },
+ {
+  "beat": "154",
+  "title": "File:Bundesarchiv B 145 Bild-F000016-0641, Bonn, Demonstration von Vertriebenenverbänden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F000016-0641,_Bonn,_Demonstration_von_Vertriebenenverb%C3%A4nden.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknown authorUnknown author"
+ },
+ {
+  "clip": "155b",
+  "footage": "ADC-10299b.mp4",
+  "at": 255
+ },
+ {
+  "clip": "156b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 455
+ },
+ {
+  "clip": "158b",
+  "footage": "111-adc-7654.mp4",
+  "at": 470
+ },
+ {
+  "clip": "159b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 485
+ },
+ {
+  "clip": "160b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 790
+ },
+ {
+  "beat": "161",
+  "title": "File:Bundesarchiv Bild 183-N0827-318, KZ Auschwitz, Ankunft ungarischer Juden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0827-318,_KZ_Auschwitz,_Ankunft_ungarischer_Juden.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Ernst Hofmann or Bernhard Walte"
+ },
+ {
+  "beat": "161b",
+  "title": "File:Israel Railways Esslingen LHB 1956.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Israel_Railways_Esslingen_LHB_1956.jpg",
+  "license": "Public domain",
+  "artist": "Moshe Pridan"
+ },
+ {
+  "clip": "162b",
+  "footage": "111-adc-7828.mp4",
+  "at": 230
+ },
+ {
+  "beat": "163",
+  "title": "File:Adenauer Bouserath3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adenauer_Bouserath3.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Peter Bouserath"
+ },
+ {
+  "beat": "164",
+  "title": "File:Menachem Begin při projevu na demonstraci proti německým reparacím v Tel Avivu v únoru 1952.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Menachem_Begin_p%C5%99i_projevu_na_demonstraci_proti_n%C4%9Bmeck%C3%BDm_reparac%C3%ADm_v_Tel_Avivu_v_%C3%BAnoru_1952.jpg",
+  "license": "Public domain",
+  "artist": "Hans Pinn"
+ },
+ {
+  "clip": "165b",
+  "footage": "111-adc-7654.mp4",
+  "at": 480
+ },
+ {
+  "clip": "167b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 425
+ },
+ {
+  "beat": "169",
+  "title": "File:Alfried Felix Alwyn Krupp von Bohlen und Halbach - DPLA - a18034112d49bfa195f8ba7093f5a597.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfried_Felix_Alwyn_Krupp_von_Bohlen_und_Halbach_-_DPLA_-_a18034112d49bfa195f8ba7093f5a597.jpg",
+  "license": "Public domain",
+  "artist": "Department of Defense. European Command. Office of Military Government for Germany (U.S.). Office of the Chief of Counse"
+ },
+ {
   "clip": "170",
   "footage": "WorldInFilmI161.mp4",
   "at": 395
@@ -179,6 +653,58 @@
   "clip": "170b",
   "footage": "WorldInFilmI161.mp4",
   "at": 403.091
+ },
+ {
+  "clip": "172b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 430
+ },
+ {
+  "clip": "174b",
+  "footage": "ADC-10299b.mp4",
+  "at": 255
+ },
+ {
+  "clip": "177b",
+  "footage": "WorldInFilmI161.mp4",
+  "at": 455
+ },
+ {
+  "clip": "178b",
+  "footage": "44094coldwarealryperiodvwr.mp4",
+  "at": 1000
+ },
+ {
+  "beat": "180",
+  "title": "File:Frankfurt BuBaTower.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_BuBaTower.jpg",
+  "license": "CC0",
+  "artist": "Boubloub"
+ },
+ {
+  "clip": "183b",
+  "footage": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
+  "at": 1275
+ },
+ {
+  "clip": "184",
+  "footage": "111-adc-7654.mp4",
+  "at": 380
+ },
+ {
+  "clip": "184b",
+  "footage": "111-adc-7654.mp4",
+  "at": 387.098
+ },
+ {
+  "clip": "187b",
+  "footage": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
+  "at": 1300
+ },
+ {
+  "clip": "188b",
+  "footage": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
+  "at": 1290
  },
  {
   "clip": "190",
@@ -191,13 +717,159 @@
   "at": 1271.548
  },
  {
-  "clip": "201",
-  "footage": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
-  "at": 1472
+  "beat": "191",
+  "title": "File:Berlinermauer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Noir"
  },
  {
-  "clip": "201b",
+  "beat": "191b",
+  "title": "File:Allied occupation in Berlin (1945-1990).png",
+  "page": "https://commons.wikimedia.org/wiki/File:Allied_occupation_in_Berlin_(1945-1990).png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Paasikivi"
+ },
+ {
+  "clip": "192b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 780
+ },
+ {
+  "clip": "194b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 805
+ },
+ {
+  "clip": "195b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 840
+ },
+ {
+  "clip": "196b",
+  "footage": "1945-05-17_U-Boat_Menace_Ended.mp4",
+  "at": 190
+ },
+ {
+  "beat": "197",
+  "title": "File:100th-beetle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:100th-beetle.jpg",
+  "license": "Public domain",
+  "artist": "Ivan Hirst: the story of how he saved the VW Beetle - Heritage Parts Centre"
+ },
+ {
+  "beat": "197b",
+  "title": "File:Ivan Hirst and VW Beetle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ivan_Hirst_and_VW_Beetle.jpg",
+  "license": "Public domain",
+  "artist": "Ivan Hirst: the story of how he saved the VW Beetle - Heritage Parts Centre"
+ },
+ {
+  "clip": "198b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 805
+ },
+ {
+  "clip": "199b",
+  "footage": "111-adc-7654.mp4",
+  "at": 470
+ },
+ {
+  "beat": "201",
+  "title": "File:1961 VW Fusca (6794866445).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1961_VW_Fusca_(6794866445).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Mark Hillary from Serra Negra, São Paulo, Brazil"
+ },
+ {
+  "beat": "201b",
+  "title": "File:ATMS 52 - Volkswagen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ATMS_52_-_Volkswagen.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Herranderssvensson"
+ },
+ {
+  "clip": "202b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 800
+ },
+ {
+  "beat": "204",
+  "title": "File:Bundesarchiv B 145 Bild-F012395-0004, Bonn-Mehlem, Schamotte-Stein Werk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F012395-0004,_Bonn-Mehlem,_Schamotte-Stein_Werk.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nMüller, Simon"
+ },
+ {
+  "clip": "205b",
   "footage": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
-  "at": 1479.464
+  "at": 1325
+ },
+ {
+  "beat": "207",
+  "title": "File:West and East Germans at the Brandenburg Gate in 1989.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Unknown photographer, Reproduction by Lear 21 at English Wikipedia."
+ },
+ {
+  "clip": "208b",
+  "footage": "PostwarG.mp4",
+  "at": 600
+ },
+ {
+  "clip": "209b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 430
+ },
+ {
+  "clip": "210b",
+  "footage": "111-adc-7828.mp4",
+  "at": 100
+ },
+ {
+  "clip": "215b",
+  "footage": "ADC-10299b.mp4",
+  "at": 215
+ },
+ {
+  "clip": "217b",
+  "footage": "PostwarG.mp4",
+  "at": 600
+ },
+ {
+  "clip": "220b",
+  "footage": "44094coldwarealryperiodvwr.mp4",
+  "at": 1000
+ },
+ {
+  "clip": "221b",
+  "footage": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
+  "at": 1275
+ },
+ {
+  "clip": "222b",
+  "footage": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
+  "at": 1300
+ },
+ {
+  "clip": "223b",
+  "footage": "88364-epic-of-flight.mp4",
+  "at": 780
+ },
+ {
+  "clip": "225b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 840
+ },
+ {
+  "clip": "226b",
+  "footage": "gov.archives.arc.36087.mp4",
+  "at": 805
+ },
+ {
+  "clip": "227b",
+  "footage": "111-adc-7828.mp4",
+  "at": 90
  }
 ]

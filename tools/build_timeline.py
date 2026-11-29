@@ -102,7 +102,7 @@ def cropdetect(src, t):
     return m[-1] if m else None
 
 def make_clip(key, src, t, length, cropb=0):
-    out = f"media/clips/{os.path.basename(os.path.normpath(vid))}_clip_{key}.mp4"
+    out = f"media/clips/{os.path.basename(os.path.normpath(vid))}_clip_{key}_{re.sub(r'[^A-Za-z0-9]', '', src)[:12]}_{int(t)}_{int(cropb*100)}.mp4"
     srcp = f"{vid}/media/footage_src/{src}"
     if not os.path.exists(f"{pub}/{out}"):
         vf = ""

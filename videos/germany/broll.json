@@ -4,7 +4,7 @@
    "88364-epic-of-flight.mp4",
    215
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "16": {
   "foot": [
@@ -17,7 +17,7 @@
    "88364-epic-of-flight.mp4",
    425
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "20": {
   "foot": [
@@ -72,7 +72,7 @@
    "44094coldwarealryperiodvwr.mp4",
    30
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "63": {
   "foot": [
@@ -85,7 +85,7 @@
    "44094coldwarealryperiodvwr.mp4",
    250
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "72": {
   "foot": [
@@ -116,7 +116,7 @@
    "44094coldwarealryperiodvwr.mp4",
    335
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "99": {
   "foot": [
@@ -147,21 +147,21 @@
    "44094coldwarealryperiodvwr.mp4",
    742
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "116": {
   "foot": [
    "44094coldwarealryperiodvwr.mp4",
    800
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "118": {
   "foot": [
    "88364-epic-of-flight.mp4",
    210
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "120": {
   "foot": [
@@ -180,7 +180,7 @@
    "44094coldwarealryperiodvwr.mp4",
    870
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "127": {
   "foot": [
@@ -193,7 +193,7 @@
    "88364-epic-of-flight.mp4",
    785
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "132": {
   "foot": [
@@ -210,14 +210,14 @@
  "146": {
   "foot": [
    "88364-epic-of-flight.mp4",
-   1460
+   780
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "147": {
   "foot": [
    "111-adc-7654.mp4",
-   600
+   520
   ]
  },
  "148": {
@@ -273,7 +273,7 @@
    "88364-epic-of-flight.mp4",
    790
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "162": {
   "foot": [
@@ -310,28 +310,27 @@
    "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
    1275
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "187": {
   "foot": [
    "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
    1300
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "192": {
   "foot": [
    "88364-epic-of-flight.mp4",
-   1465
+   780
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "195": {
   "foot": [
-   "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
-   1480
-  ],
-  "cropb": 0.1
+   "gov.archives.arc.36087.mp4",
+   840
+  ]
  },
  "198": {
   "foot": [
@@ -341,24 +340,23 @@
  },
  "199": {
   "foot": [
-   "88364-epic-of-flight.mp4",
-   215
-  ],
-  "cropb": 0.1
+   "111-adc-7654.mp4",
+   470
+  ]
  },
  "202": {
   "foot": [
    "88364-epic-of-flight.mp4",
    800
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "205": {
   "foot": [
    "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
    1325
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "208": {
   "foot": [
@@ -371,7 +369,7 @@
    "88364-epic-of-flight.mp4",
    430
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "210": {
   "foot": [
@@ -387,45 +385,43 @@
  },
  "217": {
   "foot": [
-   "88364-epic-of-flight.mp4",
-   1300
-  ],
-  "cropb": 0.1
+   "PostwarG.mp4",
+   600
+  ]
  },
  "220": {
   "foot": [
    "44094coldwarealryperiodvwr.mp4",
    1000
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "221": {
   "foot": [
    "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
    1275
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "222": {
   "foot": [
    "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
    1300
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "223": {
   "foot": [
    "88364-epic-of-flight.mp4",
-   1465
+   780
   ],
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "225": {
   "foot": [
-   "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
-   1480
-  ],
-  "cropb": 0.1
+   "gov.archives.arc.36087.mp4",
+   840
+  ]
  },
  "226": {
   "foot": [
@@ -435,9 +431,46 @@
  },
  "227": {
   "foot": [
-   "88364-epic-of-flight.mp4",
-   215
+   "111-adc-7828.mp4",
+   90
+  ]
+ },
+ "58": {
+  "foot": [
+   "ADC-10299b.mp4",
+   230
+  ]
+ },
+ "188": {
+  "foot": [
+   "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
+   1290
   ],
-  "cropb": 0.1
+  "cropb": 0.2
+ },
+ "194": {
+  "foot": [
+   "gov.archives.arc.36087.mp4",
+   805
+  ]
+ },
+ "196": {
+  "foot": [
+   "1945-05-17_U-Boat_Menace_Ended.mp4",
+   190
+  ]
+ },
+ "172": {
+  "foot": [
+   "WorldInFilmI161.mp4",
+   430
+  ]
+ },
+ "178": {
+  "foot": [
+   "44094coldwarealryperiodvwr.mp4",
+   1000
+  ],
+  "cropb": 0.2
  }
 }

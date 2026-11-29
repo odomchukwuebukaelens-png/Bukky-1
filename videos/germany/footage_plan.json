@@ -28,11 +28,11 @@
   "src": "44094coldwarealryperiodvwr.mp4",
   "t": 70,
   "tag": null,
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "78": {
   "src": "WorldInFilmI161.mp4",
-  "t": 1,
+  "t": 3,
   "tag": "20 ЧЕРВНЯ 1948"
  },
  "79": {
@@ -79,13 +79,13 @@
   "src": "44094coldwarealryperiodvwr.mp4",
   "t": 736,
   "tag": "КОРЕЯ · 1950",
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "124": {
   "src": "88364-epic-of-flight.mp4",
   "t": 200,
   "tag": "ГАМБУРГ · 1950-ті",
-  "cropb": 0.1
+  "cropb": 0.2
  },
  "170": {
   "src": "WorldInFilmI161.mp4",
@@ -96,12 +96,21 @@
   "src": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
   "t": 1263,
   "tag": null,
-  "cropb": 0.1
+  "cropb": 0.2
  },
- "201": {
-  "src": "tKjVL259mIDKq5f2MKAB5Nv77a9sT9.mp4",
-  "t": 1472,
-  "tag": null,
-  "cropb": 0.1
+ "44": {
+  "src": "gov.archives.arc.36087.mp4",
+  "t": 500,
+  "tag": null
+ },
+ "111": {
+  "src": "gov.archives.arc.36087.mp4",
+  "t": 128,
+  "tag": null
+ },
+ "184": {
+  "src": "111-adc-7654.mp4",
+  "t": 380,
+  "tag": null
  }
 }

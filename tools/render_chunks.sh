@@ -4,19 +4,19 @@ set -e
 ENG=/home/user/Bukky-1/engine; OUT=$1; CH=3600
 cd $ENG
 TOTAL=$(python3 -c "import json,math;print(math.ceil(json.load(open('public/data/timeline.json'))['total']*30))")
-mkdir -p out/chunks
-i=0; : > out/chunks/list.txt
+NAME=$(basename $OUT .mp4); CHD=out/chunks_$NAME; mkdir -p $CHD
+i=0; : > $CHD/list.txt
 for ((s=0; s<TOTAL; s+=CH)); do
   e=$((s+CH-1)); [ $e -ge $TOTAL ] && e=$((TOTAL-1))
-  f=out/chunks/c_$(printf %03d $i).mp4
+  f=$CHD/c_$(printf %03d $i).mp4
   if [ ! -s $f ]; then
     npx remotion render src/index.ts Main $f --frames=$s-$e --concurrency=4 --muted --crf=20 --log=error > /dev/null 2>&1
   fi
-  echo "file '$ENG/$f'" >> out/chunks/list.txt
+  echo "file '$ENG/$f'" >> $CHD/list.txt
   echo "chunk $i done ($s-$e of $TOTAL) $(date +%T)"
   i=$((i+1))
 done
-ffmpeg -v error -y -f concat -safe 0 -i out/chunks/list.txt -c copy out/video_only.mp4
+ffmpeg -v error -y -f concat -safe 0 -i $CHD/list.txt -c copy out/video_only.mp4
 DUR=$(python3 -c "import json;print(json.load(open('public/data/timeline.json'))['total'])")
 ffmpeg -v error -y -i public/audio/vo.mp3 -i public/audio/music.mp3 \
   -filter_complex "[1]atrim=0:$DUR,afade=t=in:d=2,afade=t=out:st=$(python3 -c "print($DUR-4)"):d=4[m];[0][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" \
