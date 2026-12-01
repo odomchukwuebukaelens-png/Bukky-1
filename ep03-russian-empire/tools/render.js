@@ -8,13 +8,14 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), FPS = 30, W = +(process.env.W || 1920), H = +(process.env.H || 1080);
 const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief_Bathymetry/default/2004-08-01/GoogleMapsCompatible_Level8/';
 const CACHE = path.join(ROOT, 'tiles');
+const S2 = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/', CACHE2 = path.join(ROOT, 'tiles_s2');
 
-function tile(rel) {
-  const f = path.join(CACHE, rel);
+function tile(rel, cache = CACHE, base = GIBS) {
+  const f = path.join(cache, rel);
   if (!fs.existsSync(f)) {
     fs.mkdirSync(path.dirname(f), { recursive: true });
     const tmp = f + '.' + process.pid + '.tmp';
-    try { execFileSync('curl', ['-sSf', '--retry', '4', '--max-time', '40', '-o', tmp, GIBS + rel]); fs.renameSync(tmp, f); } catch { try { fs.unlinkSync(tmp); } catch {} return null; }
+    try { execFileSync('curl', ['-sSf', '--retry', '4', '--max-time', '40', '-o', tmp, base + rel]); fs.renameSync(tmp, f); } catch { try { fs.unlinkSync(tmp); } catch {} return null; }
   }
   return fs.readFileSync(f);
 }
@@ -30,7 +31,12 @@ function tile(rel) {
     body ? route.fulfill({ status: 200, body, headers: { 'Content-Type': 'image/jpeg', 'Access-Control-Allow-Origin': '*' } })
          : route.fulfill({ status: 404, body: '', headers: { 'Access-Control-Allow-Origin': '*' } });
   });
-  await page.goto(`file://${path.join(ROOT, 'engine.html')}?w=${W}&h=${H}`);
+  await page.route('https://sat.local/**', route => {
+    const body = tile(new URL(route.request().url()).pathname.slice(1), CACHE2, S2);
+    body ? route.fulfill({ status: 200, body, headers: { 'Content-Type': 'image/jpeg', 'Access-Control-Allow-Origin': '*' } })
+         : route.fulfill({ status: 404, body: '', headers: { 'Access-Control-Allow-Origin': '*' } });
+  });
+  await page.goto(`file://${path.join(ROOT, process.env.ENGINE || 'engine.html')}?w=${W}&h=${H}&scenes=${process.env.SCENES || 'scenes.js'}`);
   await page.evaluate(() => window.ready);
   if (mode === 'info') {
     fs.writeFileSync(path.join(ROOT, 'build', 'info.json'), JSON.stringify(await page.evaluate(() => window.info())));
