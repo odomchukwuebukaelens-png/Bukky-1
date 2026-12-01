@@ -498,7 +498,7 @@ async function init() {
   SCENES = window.buildScenes({ anchor, C });
   let photoIdx = 0;
   for (const sc of SCENES) {
-    for (const k of sc.cam) MOVES.push({ t: anchor(sc.seg, k[0]), lon: k[1], lat: k[2], s: k[3] * (H > W ? 0.62 : 1), dur: k[4] || 1.8 });
+    for (const k of sc.cam) MOVES.push({ t: anchor(sc.seg, k[0]), lon: k[1], lat: k[2], s: k[3] * (H > W ? (k[3] < 4000 ? 0.92 : 0.7) : 1), dur: k[4] || 1.8 });
     for (const it of sc.items) {
       it.t0 = anchor(sc.seg, it.at); it.t1 = it.until === undefined ? anchor(sc.seg, 'end+0.5') : anchor(it.untilSeg || sc.seg, it.until);
       if (it.type === 'photo' || it.type === 'footage') { it.idx = photoIdx; it.shape = photoIdx % 2 ? 'circle' : 'square'; photoIdx++; }
