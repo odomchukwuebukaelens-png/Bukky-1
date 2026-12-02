@@ -61,7 +61,7 @@ window.buildScenes = ({ C }) => {
   const FRONT_DEC41 = [[30.3, 59.7], [33.5, 59.4], [33.0, 57.5], [35.9, 56.9], [37.0, 56.1], [37.3, 55.4], [37.6, 54.2], [36.0, 52.5], [36.2, 51.8], [36.2, 50.0], [38.0, 48.0], [39.7, 47.2]];
   const FRONT_NOV42 = [[30.3, 59.7], [33.0, 58.5], [34.3, 56.3], [34.5, 55.0], [36.1, 52.9], [39.2, 51.7], [40.5, 50.0], [41.5, 49.3], [43.6, 49.1], [44.5, 48.7], [44.3, 46.3], [43.5, 44.0], [41.5, 43.6], [38.5, 44.6]];
   const FRONT_44 = [[28.0, 59.4], [28.0, 57.0], [30.0, 55.5], [31.0, 54.0], [30.5, 52.3], [26.5, 51.5], [25.0, 49.5], [26.5, 47.8], [29.5, 46.8], [30.0, 45.8]];
-  const SPREAD = {};
+  const SPREAD = { s02: [30.31, 59.94, 3, 0.2], s03: [30.31, 59.94, 2, 0.3], s05: [30.31, 59.94, 4, 0.1], s14: [37.62, 55.75, 1.5, 0.4], s20: [44.5, 48.71, 4, 0.15], s21: [44.5, 48.7, 3, 0.4], s22: [13.38, 52.52, 4, 0.4], s37: [44.8, 41.7, 4, 0.3], s38: [13.39, 52.52, 4, 0.2], s39: [37.575, 55.755, 5, 0.06] };
   const spreadScene = sc => { const sp = SPREAD[sc.seg]; if (!sp) return sc; const [cx, cy, f, r] = sp;
     const T = ll => (Array.isArray(ll) && typeof ll[0] === 'number' && Math.abs(ll[0] - cx) < r && Math.abs(ll[1] - cy) < r) ? [cx + (ll[0] - cx) * f, cy + (ll[1] - cy) * f] : ll;
     for (const it of sc.items) { if (it.ll) it.ll = T(it.ll); if (it.path) it.path = it.path.map(T); if (it.pts) it.pts = it.pts.map(T); if (it.moves) it.moves = it.moves.map(([a, ll, d]) => [a, T(ll), d]); if (it.from) it.from = T(it.from); if (it.to) it.to = T(it.to); }
@@ -69,7 +69,7 @@ window.buildScenes = ({ C }) => {
   const WORLD = [70, 45, 290], EUROPE = [30, 52, 700];
   return [
     // ================= s01 HOOK: 1985 peak → 1991 gone =================
-    { seg: 's01', cam: [['start', 88, 52, 300], ['eleven', 100, 55, 340], ['army', 50, 52, 480], ['satellite', 63.3, 46, 1400], ['yet', 88, 52, 300], ['Christmas', 37.62, 55.75, 9000, 2.2], ['fifteen', 75, 50, 330, 2.2]],
+    { seg: 's01', cam: [['start', 88, 52, 300], ['eleven', 100, 55, 340], ['army', 50, 52, 480], ['satellite', 63.3, 46, 1400], ['yet', 88, 52, 300], ['Christmas', 37.58, 55.77, 30000, 2.2], ['fifteen', 75, 50, 330, 2.2]],
       items: [
         yr('1985', 'start', 'yet'), yr('1991', 'yet'),
         ...emp(SU, 'start', 'fifteen', RED, 0.86),
@@ -85,14 +85,14 @@ window.buildScenes = ({ C }) => {
         co('…AND YET, SIX YEARS LATER, IT WAS GONE', 'six', 'invasion', { bg: '#111' }),
         badges([{ img: 'swords', at: 'invasion', text: 'NO INVASION', bad: true }, { img: 'ger_ww2', at: 'lost', text: 'NO LOST WAR', bad: true }], 'invasion', 'Christmas', { y: 800 }),
         ic('mausoleum', [37.62, 55.753], 'Christmas', 'fifteen', { size: 110, label: 'KREMLIN · 25 DEC 1991' }),
-        ic('flag_su', [37.55, 55.77], 'Christmas', 'down', { size: 120, swap: [['down', 'flag_ru']] }), ic('flag_ru', [37.55, 55.77], 'down+0.6', 'end+0.5', { size: 120 }),
+        ic('flag_su', [37.5, 55.8], 'Christmas', 'down', { size: 120, swap: [['down', 'flag_ru']] }), ic('flag_ru', [37.5, 55.8], 'down+0.6', 'end+0.5', { size: 120 }),
         grey('down', 'fifteen'),
         ...SU15.map((id, i) => fill([id], ['#c0392b', '#e67e22', '#d4a017', '#27ae60', '#16a085', '#2980b9', '#8e44ad', '#c0392b', '#d35400', '#2c3e50', '#e74c3c', '#1abc9c', '#9b59b6', '#f39c12', '#7f8c8d'][i], 'fifteen+' + (i * 0.12).toFixed(2), 'end+0.5', { alpha: 0.85 })),
         num(15, [80, 47], 'fifteen', 'end+0.5', { suffix: ' NEW COUNTRIES', size: 40, dur: 1.4 }),
         { type: 'source', text: 'Borders approximate', at: 'start', until: 'end' },
       ] },
     // ================= s02 THE QUESTIONS → Petrograd 1917 =================
-    { seg: 's02', cam: [['start', 75, 50, 330], ['peasants', 45, 55, 500], ['superpower', 20, 50, 260, 2.2], ['collapse', 75, 50, 330], ['winter', 30.31, 59.94, 2600, 2.4], ['emperor', 30.31, 59.94, 9000]],
+    { seg: 's02', cam: [['start', 75, 50, 330], ['peasants', 45, 55, 500], ['superpower', 20, 50, 260, 2.2], ['collapse', 75, 50, 330], ['winter', 30.31, 59.94, 2600, 2.4], ['emperor', 30.31, 59.94, 70000]],
       items: [
         yr('1917', 'start', 'superpower'), yr('1945–1985', 'superpower', 'collapse'), yr('1991', 'collapse', 'winter'), yr('1917', 'winter'),
         ...emp(SU1922, 'start', 'superpower', RED, 0.8),
@@ -109,7 +109,7 @@ window.buildScenes = ({ C }) => {
         lab('WHO IS IN CHARGE?', [30.36, 59.915], 'nobody', 'end+0.5', { color: '#c0392b' }),
       ] },
     // ================= s03 TWO GOVERNMENTS =================
-    { seg: 's03', cam: [['start', 30.31, 59.94, 9000], ['First', 25, 52, 900, 2.2], ['bread', 30.31, 59.94, 9000, 2.2]],
+    { seg: 's03', cam: [['start', 30.31, 59.94, 40000], ['First', 25, 52, 900, 2.2], ['bread', 30.31, 59.94, 40000, 2.2]],
       items: [
         yr('1917', 'start'),
         ic('winter_palace', [30.31, 59.94], 'start', 'First', { size: 130, label: 'PETROGRAD' }),
@@ -127,7 +127,7 @@ window.buildScenes = ({ C }) => {
         co('TWO GOVERNMENTS', 'two', 'end+0.5', { bg: '#111' }),
       ] },
     // ================= s04 LENIN'S SEALED TRAIN =================
-    { seg: 's04', cam: [['start', 20, 54, 700], ['simple', 30.31, 59.94, 4000, 2.2]],
+    { seg: 's04', cam: [['start', 20, 54, 700], ['simple', 30.31, 59.94, 25000, 2.2]],
       items: [
         yr('April 1917', 'start'),
         fill([ID.DE, ID.AT], DE, 'start', 'simple', { alpha: 0.75 }), fill(['756'], '#bbbbbb', 'exile', 'simple', { alpha: 0.7 }), lab('SWITZERLAND', [8.2, 46.8], 'exile', 'simple', { size: 18 }),
@@ -141,7 +141,7 @@ window.buildScenes = ({ C }) => {
         { type: 'ring', ll: [30.31, 59.94], r: 260, at: 'spread', until: 'end+0.5' },
       ] },
     // ================= s05 OCTOBER REVOLUTION =================
-    { seg: 's05', cam: [['start', 30.31, 59.94, 26000], ['Then', 30.315, 59.94, 60000, 2.2], ['next', 30.31, 59.94, 9000], ['But', 40, 56, 450, 2.2]],
+    { seg: 's05', cam: [['start', 30.31, 59.94, 45000], ['Then', 30.315, 59.94, 60000, 2.2], ['next', 30.31, 59.94, 9000], ['But', 40, 56, 450, 2.2]],
       items: [
         yr('7 Nov 1917', 'start'),
         mm([30.31, 59.94], [32, 57, 330], 'start+0.5', 'But', { fill: [{ ids: [ID.RU], color: RED }] }),
@@ -172,7 +172,7 @@ window.buildScenes = ({ C }) => {
         lab('"TREASON!"', [36, 57], 'treason.', 'end+0.5', { color: '#c0392b', size: 30 }), pt('p_lenin', [41, 55.5], 'Lenin#2', 'end+0.5', { label: '"BUYING TIME"', color: '#9b1c1c' }),
       ] },
     // ================= s07 CIVIL WAR =================
-    { seg: 's07', cam: [['start', 50, 56, 380], ['Britain', 70, 55, 300, 2.2], ['July', 60.6, 56.84, 6000, 2.4]],
+    { seg: 's07', cam: [['start', 50, 56, 380], ['Britain', 70, 55, 300, 2.2], ['July', 60.55, 56.87, 25000, 2.4]],
       items: [
         yr('1918', 'start'),
         ...emp([{ ids: [ID.RU, ID.UA, ID.BY, ID.KZ], poly: RED_CORE }], 'Reds,', 'end+0.5', RED, 0.86), mapt('REDS', [42, 56], 'Reds,', 'July', 46),
@@ -221,7 +221,7 @@ window.buildScenes = ({ C }) => {
         ic('flag_su', [90, 60], 'Union', 'end+0.5', { size: 130, glow: true }), co('USSR', 'Union', 'end+0.5', { bg: '#9b1c1c', size: 70 }),
       ] },
     // ================= s10 LENIN DIES, STRUGGLE =================
-    { seg: 's10', cam: [['start', 37.62, 55.75, 9000], ['Now', 37.62, 55.75, 4000]],
+    { seg: 's10', cam: [['start', 37.62, 55.75, 40000], ['Now', 37.62, 55.77, 30000]],
       items: [
         yr('1924', 'start'),
         ...emp(SU1922, 'start', 'end+0.5', RED, 0.82),
@@ -236,7 +236,7 @@ window.buildScenes = ({ C }) => {
         card('p_stalin', 'Joseph Stalin', 'General Secretary of the Party', 'Joseph', 'end+0.5'),
       ] },
     // ================= s11 STALIN ALONE =================
-    { seg: 's11', cam: [['start', 37.62, 55.75, 4000], ['Mexico,', -60, 35, 260, 2.4], ['Stalin#2', 40, 55, 420, 2.4]],
+    { seg: 's11', cam: [['start', 37.62, 55.75, 30000], ['Mexico,', -60, 35, 260, 2.4], ['Stalin#2', 40, 55, 420, 2.4]],
       items: [
         yr('1929', 'start', 'Mexico,'), yr('1940', 'Mexico,', 'Stalin#2'), yr('1931', 'Stalin#2'),
         ...emp(SU1922, 'start', 'end+0.5', RED, 0.82),
@@ -278,7 +278,7 @@ window.buildScenes = ({ C }) => {
         ic('grain_sack', [31, 46.6], 'exported.', 'end+0.5', { size: 70, label: 'STILL EXPORTED', path: [[31, 46.6], [29, 41]], pathAt: 'exported.', pathDur: 1.4 }),
       ] },
     // ================= s14 THE TERROR & GULAG =================
-    { seg: 's14', cam: [['start', 37.62, 55.75, 6000], ['Gulag,', 95, 62, 330, 2.4], ['Even', 37.62, 55.75, 6000, 2.2]],
+    { seg: 's14', cam: [['start', 37.62, 55.76, 30000], ['Gulag,', 95, 62, 330, 2.4], ['Even', 37.62, 55.76, 30000, 2.2]],
       items: [
         yr('1937–1938', 'start'),
         ...emp(SU1922, 'start', 'end+0.5', RED, 0.82),
@@ -350,7 +350,7 @@ window.buildScenes = ({ C }) => {
         num(600000, [30.5, 49.4], 'six', 'end+0.5', { prefix: '> ', suffix: ' CAPTURED', color: '#c0392b', size: 30 }),
       ] },
     // ================= s18 LENINGRAD & MOSCOW =================
-    { seg: 's18', cam: [['start', 33, 57, 700], ['Leningrad#2', 30.31, 59.94, 3000, 2.2], ['Moscow#2', 37.62, 55.75, 2400, 2.2], ['December', 37, 55.5, 1400]],
+    { seg: 's18', cam: [['start', 33, 57, 700], ['Leningrad#2', 30.31, 59.92, 20000, 2.2], ['Moscow#2', 37.8, 55.7, 6000, 2.2], ['December', 37.9, 55.6, 5000]],
       items: [
         yr('Autumn 1941', 'start', 'December'), yr('December 1941', 'December'),
         ...emp(SU1940, 'start', 'end+0.5', RED, 0.82), ...emp([{ ids: [ID.RU, ID.UA, ID.BY, ID.EE, ID.LV, ID.LT, ID.MD], poly: [[20, 50], [20, 60], [30.2, 59.8], [33.5, 59.4], [33, 57.5], [35.9, 56.9], [37.0, 56.1], [37.3, 55.4], [37.6, 54.2], [36, 52.5], [36.2, 51.8], [36.2, 50], [38, 48], [39.7, 47.2], [40, 44], [20, 44]] }], 'start', 'end+0.5', DE, 0.75, { hatch: true }),
@@ -387,7 +387,7 @@ window.buildScenes = ({ C }) => {
         ln([[-122.4, 37.8], [-160, 50], [131.9, 43.12]], 'Vladivostok.', 'end+0.5', { color: '#5ec8ff', width: 5, dash: [10, 8], label: 'VLADIVOSTOK' }),
       ] },
     // ================= s20 STALINGRAD & URANUS =================
-    { seg: 's20', cam: [['start', 40, 49, 650], ['Stalingrad.', 44.5, 48.7, 30000, 2.4], ['Then,', 43.6, 48.9, 9000, 2.2]],
+    { seg: 's20', cam: [['start', 40, 49, 650], ['Stalingrad.', 44.5, 48.71, 30000, 2.4], ['Then,', 43.6, 48.9, 9000, 2.2]],
       items: [
         yr('Summer 1942', 'start', 'Then,'), yr('19 Nov 1942', 'Then,'),
         ...emp(SU1940, 'start', 'end+0.5', RED, 0.82), ln(FRONT_NOV42, 'start', 'Stalingrad.', { color: '#ffd23f', width: 6, dash: [12, 8] }),
@@ -408,7 +408,7 @@ window.buildScenes = ({ C }) => {
         num(300000, [44.0, 49.15], 'Three', 'end+0.5', { prefix: '≈ ', suffix: ' AXIS TROOPS TRAPPED', color: '#c0392b', size: 28 }),
       ] },
     // ================= s21 SURRENDER, KURSK, BAGRATION =================
-    { seg: 's21', cam: [['start', 44.5, 48.7, 9000], ['That', 36.19, 51.73, 3000, 2.2], ['From', 30, 52, 650], ['In#4', 28, 54, 1200]],
+    { seg: 's21', cam: [['start', 44.6, 48.75, 25000], ['That', 36.19, 51.73, 3000, 2.2], ['From', 30, 52, 650], ['In#4', 28, 54, 1200]],
       items: [
         yr('2 Feb 1943', 'start', 'That'), yr('July 1943', 'That', 'In#4'), yr('June 1944', 'In#4'),
         ...emp(SU1940, 'start', 'end+0.5', RED, 0.82),
@@ -428,7 +428,7 @@ window.buildScenes = ({ C }) => {
         co('OPERATION BAGRATION', 'Bagration', 'entire', { bg: '#9b1c1c' }), lab('ARMY GROUP CENTRE DESTROYED', [27.5, 52.5], 'entire', 'end+0.5', { color: '#c0392b' }),
       ] },
     // ================= s22 BERLIN, THE PRICE =================
-    { seg: 's22', cam: [['start', 13.4, 52.52, 4000], ['two', 13.38, 52.52, 22000, 2], ['won.', 40, 54, 420, 2.4]],
+    { seg: 's22', cam: [['start', 13.4, 52.52, 4000], ['two', 13.5, 52.53, 50000, 2], ['won.', 40, 54, 420, 2.4]],
       items: [
         yr('April–May 1945', 'start', 'won.'), yr('1941–1945', 'won.'),
         fill([ID.DE], DE, 'start', 'won.', { alpha: 0.7 }), ...emp([{ ids: [ID.DE], poly: [[13.6, 54.6], [15.0, 51.0], [14, 50.3], [12, 50.5], [12.5, 54.5]] }], 'start', 'won.', RED, 0.6, { hatch: true }),
@@ -446,7 +446,7 @@ window.buildScenes = ({ C }) => {
         num(1700, [33, 47], 'Seventeen', 'end+0.5', { suffix: ' TOWNS IN RUINS', size: 30 }),
       ] },
     // ================= s23 YALTA, IRON CURTAIN =================
-    { seg: 's23', cam: [['start', 34.16, 44.5, 3000], ['Red', 22, 50, 900, 2.2], ['1946,', 15, 50, 750]],
+    { seg: 's23', cam: [['start', 34.16, 44.55, 25000], ['Red', 22, 50, 900, 2.2], ['1946,', 15, 50, 750]],
       items: [
         yr('Feb 1945', 'start', 'Red'), yr('1945–1948', 'Red', '1946,'), yr('1946', '1946,'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82),
@@ -462,7 +462,7 @@ window.buildScenes = ({ C }) => {
         co('"AN IRON CURTAIN HAS DESCENDED"', 'descended', 'end+0.5', { bg: '#111', size: 46 }),
       ] },
     // ================= s24 BERLIN AIRLIFT, NATO, BOMB =================
-    { seg: 's24', cam: [['start', 13.4, 52.52, 3500], ['1949,', 0, 50, 230, 2.4], ['That', 75, 50, 380, 2.2], ['Cold', 0, 50, 220, 2.4]],
+    { seg: 's24', cam: [['start', 11.5, 51.8, 9000], ['1949,', 0, 50, 230, 2.4], ['That', 75, 50, 380, 2.2], ['Cold', 0, 50, 220, 2.4]],
       items: [
         yr('1948', 'start', '1949,'), yr('1949', '1949,'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82), ...emp([{ ids: [ID.DE], poly: GDR }], 'start', 'end+0.5', '#e74c3c', 0.75),
@@ -495,7 +495,7 @@ window.buildScenes = ({ C }) => {
         co('THE FIRST HOT WAR OF THE COLD WAR', 'first', 'end+0.5', { bg: '#111', size: 44 }),
       ] },
     // ================= s26 STALIN DIES, KHRUSHCHEV, HUNGARY =================
-    { seg: 's26', cam: [['start', 37.62, 55.75, 6000], ['But', 19.04, 47.5, 3000, 2.2]],
+    { seg: 's26', cam: [['start', 37.62, 55.75, 30000], ['But', 19.04, 47.5, 3000, 2.2]],
       items: [
         yr('1953', 'start', 'shocked'), yr('1956', 'shocked'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82),
@@ -511,7 +511,7 @@ window.buildScenes = ({ C }) => {
         co('IT COULD SOFTEN. IT WOULD NOT LET GO.', 'soften.', 'end+0.5', { bg: '#9b1c1c', size: 44 }),
       ] },
     // ================= s27 SPUTNIK, GAGARIN, WALL, TSAR BOMBA =================
-    { seg: 's27', cam: [['start', 63.3, 45.9, 2500], ['Americans', -40, 45, 230, 2.4], ['August', 13.4, 52.52, 9000, 2.2], ['October#2', 55, 74, 1500, 2.2]],
+    { seg: 's27', cam: [['start', 63.3, 45.9, 2500], ['Americans', -40, 45, 230, 2.4], ['August', 13.4, 52.52, 30000, 2.2], ['October#2', 55, 74, 1500, 2.2]],
       items: [
         yr('1957', 'start', 'April'), yr('1961', 'April'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82), lab('BAIKONUR', L.BAIK, 'start', 'Americans', { size: 20 }),
@@ -562,7 +562,7 @@ window.buildScenes = ({ C }) => {
         co('OIL & GAS: THE EMPIRE\'S LIFELINE', 'lifeline.', 'end+0.5', { bg: '#111' }),
       ] },
     // ================= s30 DÉTENTE, VIETNAM, CUBA, GRAIN =================
-    { seg: 's30', cam: [['start', 60, 35, 230], ['Vietnam,', 106, 16, 1300, 2.2], ['Cuba', -80, 22, 1800, 2.2], ['1972,', 37.62, 55.75, 3500, 2.4], ['That', -90, 45, 600, 2.2]],
+    { seg: 's30', cam: [['start', 60, 35, 230], ['Vietnam,', 106, 16, 1300, 2.2], ['Cuba', -80, 22, 1800, 2.2], ['1972,', 37.62, 55.75, 25000, 2.4], ['That', -90, 45, 600, 2.2]],
       items: [
         yr('1960s–1970s', 'start', '1972,'), yr('1972', '1972,'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82), fill([ID.US], BLUE, 'start', 'end+0.5', { alpha: 0.85 }),
@@ -597,7 +597,7 @@ window.buildScenes = ({ C }) => {
         co('THE SUPERPOWER WAS A PETRO STATE', 'petro', 'end+0.5', { bg: '#9b1c1c', size: 46 }),
       ] },
     // ================= s32 THE SICKNESS: QUEUES, GRAIN, MILITARY =================
-    { seg: 's32', cam: [['start', 37.62, 55.75, 4000], ['richest', 35, 50, 700, 2.2], ['Growth', 50, 52, 420]],
+    { seg: 's32', cam: [['start', 37.62, 55.78, 15000], ['richest', 35, 50, 700, 2.2], ['Growth', 50, 52, 420]],
       items: [
         yr('1970s–1980s', 'start'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82),
@@ -611,7 +611,7 @@ window.buildScenes = ({ C }) => {
         co('MILITARY: PERHAPS 1/5 OF THE ECONOMY', 'fifth', 'end+0.5', { bg: '#111', size: 44 }), un('sov_cold', [45, 55], 'military', 'end+0.5', { color: RED, rows: 2, cols: 5, gap: 36 }),
       ] },
     // ================= s33 AFGHANISTAN =================
-    { seg: 's33', cam: [['start', 66, 36, 1500], ['Afghan', 69.17, 34.53, 4000, 2.2], ['Meanwhile,', -77.04, 38.9, 2000, 2.6]],
+    { seg: 's33', cam: [['start', 66, 36, 1500], ['Afghan', 69.17, 34.53, 4000, 2.2], ['Meanwhile,', -77.04, 39.1, 3500, 2.6]],
       items: [
         yr('December 1979', 'start', 'lasted'), yr('1979–1989', 'lasted'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82), fill([ID.AF], '#e67e22', 'Afghanistan', 'Meanwhile,', { alpha: 0.75 }),
@@ -628,7 +628,7 @@ window.buildScenes = ({ C }) => {
         co('BIGGEST PEACETIME ARMS BUILD-UP', 'biggest', 'end+0.5', { bg: '#1d3f8f', size: 44 }),
       ] },
     // ================= s34 OLD LEADERS → GORBACHEV, OIL CRASH =================
-    { seg: 's34', cam: [['start', 37.62, 55.75, 5000], ['1986,', 50, 30, 450, 2.2]],
+    { seg: 's34', cam: [['start', 37.65, 55.75, 30000], ['1986,', 50, 30, 450, 2.2]],
       items: [
         yr('1982–1985', 'start', 'March'), yr('March 1985', 'March', '1986,'), yr('1986', '1986,'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82),
@@ -658,7 +658,7 @@ window.buildScenes = ({ C }) => {
         badges([{ img: 'bowl', at: 'famine,', text: 'FAMINE' }, { img: 'lubyanka', at: 'terror,', text: 'TERROR' }, { img: 'watchtower', at: 'Gulag,', text: 'GULAG' }, { img: 'treaty', at: 'pact', text: 'PACT WITH HITLER' }], 'famine,', 'end+0.5', { y: 800 }),
       ] },
     // ================= s36 REYKJAVIK, INF, AFGHAN WITHDRAWAL =================
-    { seg: 's36', cam: [['start', -10, 55, 400], ['Reykjavik,', -21.9, 64.15, 2600, 2.2], ['year', 15, 50, 600, 2.2], ['February', 67.5, 37, 2200, 2.2], ['Cold', 20, 52, 300, 2.4]],
+    { seg: 's36', cam: [['start', -10, 55, 400], ['Reykjavik,', -21.9, 64.15, 2600, 2.2], ['year', 15, 50, 600, 2.2], ['February', 67.5, 37.0, 9000, 2.2], ['Cold', 20, 52, 300, 2.4]],
       items: [
         yr('1986', 'start', 'year'), yr('1987', 'year', 'February'), yr('1989', 'February'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82), fill([ID.US], BLUE, 'start', 'end+0.5', { alpha: 0.85 }),
@@ -673,7 +673,7 @@ window.buildScenes = ({ C }) => {
         fire([44, 41], 'fire', 'end+0.5'), fire([25, 57], 'fire+0.2', 'end+0.5'), co('A NEW FIRE INSIDE', 'fire', 'end+0.5', { bg: '#c0392b' }),
       ] },
     // ================= s37 NATIONALITIES =================
-    { seg: 's37', cam: [['start', 70, 50, 380], ['1988,', 45.5, 40.6, 3500, 2.2], ['April', 44.8, 41.7, 6000], ['Baltic', 24.5, 57, 2000, 2.2]],
+    { seg: 's37', cam: [['start', 70, 50, 380], ['1988,', 45.5, 40.6, 3500, 2.2], ['April', 44.85, 41.7, 30000], ['Baltic', 24.5, 57, 2000, 2.2]],
       items: [
         yr('1988–1989', 'start'),
         ...SU15.map((id, i) => fill([id], ['#c0392b', '#e67e22', '#d4a017', '#27ae60', '#16a085', '#2980b9', '#8e44ad', '#c0392b', '#d35400', '#2c3e50', '#e74c3c', '#1abc9c', '#9b59b6', '#f39c12', '#7f8c8d'][i], 'hundred+' + (i * 0.08).toFixed(2), 'end+0.5', { alpha: 0.75 })),
@@ -690,7 +690,7 @@ window.buildScenes = ({ C }) => {
         lab('OLD NATIONAL FLAGS RETURN', [24.5, 55.8], 'flags,', 'end+0.5', { dark: true }), sq(50, 'BANNED FOR HALF A CENTURY', 'banned', 'end+0.5', { y: 820, size: 18, suffix: ' YRS', dur: 1.4 }),
       ] },
     // ================= s38 1989 =================
-    { seg: 's38', cam: [['start', 20, 52, 700], ['August,', 24.5, 57, 1500, 2.2], ['ninth', 13.4, 52.52, 9000, 2.2], ['Christmas,', 22, 50, 700, 2.2], ['now,', 60, 50, 380, 2.2]],
+    { seg: 's38', cam: [['start', 20, 52, 700], ['August,', 24.5, 57, 1500, 2.2], ['ninth', 13.39, 52.52, 30000, 2.2], ['Christmas,', 22, 50, 700, 2.2], ['now,', 60, 50, 380, 2.2]],
       items: [
         yr('1989', 'start'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82),
@@ -707,7 +707,7 @@ window.buildScenes = ({ C }) => {
         ...SU15.slice(1).map((id, i) => ({ type: 'glow', ids: [id], at: 'republics+' + (i * 0.1).toFixed(1), until: 'end+0.5' })), co('WHY NOT US?', 'Why', 'end+0.5', { bg: '#c0392b', size: 66 }),
       ] },
     // ================= s39 LITHUANIA, AUGUST COUP =================
-    { seg: 's39', cam: [['start', 25.28, 54.69, 2500], ['Others', 60, 50, 380], ['August', 37.62, 55.75, 9000, 2.2], ['Crimea', 33.79, 44.39, 6000, 2.2], ['tanks', 37.57, 55.755, 30000, 2.2]],
+    { seg: 's39', cam: [['start', 25.28, 54.69, 2500], ['Others', 60, 50, 380], ['August', 37.62, 55.75, 9000, 2.2], ['Crimea', 33.79, 44.39, 6000, 2.2], ['tanks', 37.575, 55.755, 80000, 2.2]],
       items: [
         yr('March 1990', 'start', 'August'), yr('19 August 1991', 'August'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82),
@@ -723,7 +723,7 @@ window.buildScenes = ({ C }) => {
         ic('flag_su', [37.62, 55.765], 'Communist', 'end+0.5', { size: 70, dead: 'Party.' }),
       ] },
     // ================= s40 THE END: UKRAINE VOTE, BELOVEZHA, 25 DEC =================
-    { seg: 's40', cam: [['start', 31, 49, 1300], ['One', 23.85, 52.6, 4000, 2.2], ['twenty', 37.62, 55.75, 9000, 2.2], ['That', 37.62, 55.752, 30000]],
+    { seg: 's40', cam: [['start', 31, 49, 1300], ['One', 23.85, 52.62, 20000, 2.2], ['twenty', 37.62, 55.75, 9000, 2.2], ['That', 37.617, 55.77, 30000]],
       items: [
         yr('1 Dec 1991', 'start', 'One'), yr('8 Dec 1991', 'One', 'twenty'), yr('25 Dec 1991', 'twenty'),
         ...emp(SU, 'start', 'end+0.5', RED, 0.82), fill([ID.UA], '#f1c40f', 'Ukrainians', 'end+0.5', { alpha: 0.85 }),
@@ -732,9 +732,9 @@ window.buildScenes = ({ C }) => {
         ...[['p_yeltsin', 'Russia,'], ['p_gorbachev', 'Ukraine'], ['p_brezhnev', 'Belarus']].map(([img, w], i) => ic(['flag_ru', 'red_flag', 'red_flag'][i], [23.6 + i * 0.25, 52.75], w, 'twenty', { size: 54, label: ['RUSSIA', 'UKRAINE', 'BELARUS'][i] })),
         ic('treaty', [23.85, 52.5], 'agreement.', 'twenty', { size: 80 }), co('"THE USSR HAS CEASED TO EXIST"', 'ceased', 'twenty', { bg: '#111', size: 44 }),
         pt('p_gorbachev', [37.6, 55.77], 'twenty', 'That', { label: 'GORBACHEV RESIGNS', color: '#9b1c1c', size: 120 }), lab('LIVE ON TELEVISION', [37.6, 55.735], 'television.', 'That', { dark: true }),
-        ic('kremlin', [37.617, 55.752], 'That', 'end+0.5', { size: 140 }),
-        ic('flag_su', [37.617, 55.7535], 'That', 'lowered', { size: 120, path: [[37.617, 55.7535], [37.617, 55.7525]], pathAt: 'lowered', pathDur: 1.8 }),
-        ic('flag_ru', [37.617, 55.7525], 'tricolour', 'end+0.5', { size: 120, path: [[37.617, 55.7525], [37.617, 55.7535]], pathAt: 'tricolour', pathDur: 1.8 }),
+        ic('kremlin', [37.617, 55.745], 'That', 'end+0.5', { size: 140 }),
+        ic('flag_su', [37.617, 55.80], 'That', 'lowered', { size: 120, path: [[37.617, 55.80], [37.617, 55.755]], pathAt: 'lowered', pathDur: 1.8 }),
+        ic('flag_ru', [37.617, 55.755], 'tricolour', 'end+0.5', { size: 120, path: [[37.617, 55.755], [37.617, 55.80]], pathAt: 'tricolour', pathDur: 1.8 }),
         grey('lowered', 'tricolour'),
       ] },
     // ================= s41 WHY IT FELL =================
