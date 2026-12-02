@@ -1558,5 +1558,137 @@
   "desc": "Squealing of 4 car tires.",
   "length": "00:03",
   "query": "mob"
+ },
+ "2478": {
+  "title": "Passage of Small Propeller Plane\n  \nSmall propeller plane, passing from left to right. This is the processing of an existing mono sound: https://bigsoundbank.com/detail-0501.html. UCS Category: AEROProp. Length: 00:16. more & Downloads for Passage of Small Propeller PlaneAirplane, Pass #5",
+  "desc": "Sound design of a plane with engine and propeller, passing by.",
+  "length": "00:10",
+  "query": "airplane"
+ },
+ "0501": {
+  "title": "Small airplane moving away\n  \nDistance of a small propeller plane. Only after its passage over my head, we can only hear its distance. Until a bird flies away and forces me to cut the recording. UCS Category: AEROProp. Length: 00:16. more & Downloads for Small airplane moving awayAirplane, pass #1",
+  "desc": "Sound design of a plane with engine and propeller, passing by.",
+  "length": "00:11",
+  "query": "airplane"
+ },
+ "3006": {
+  "title": "Airplane, pass #3",
+  "desc": "Sound design of a plane with engine and propeller, passing by.",
+  "length": "00:11",
+  "query": "airplane"
+ },
+ "0263": {
+  "title": "Helicopter #1",
+  "desc": "Noise of a helicopter. Recording from inside. Wind noise in the paddles. Low and muffled. Sound is difficult loopable.",
+  "length": "00:07",
+  "query": "helicopter"
+ },
+ "0264": {
+  "title": "Helicopter #2",
+  "desc": "Noise of a helicopter. Recording from outside. Wind noise in the paddles. Acute and powerful sound. Sound is difficult loopable.",
+  "length": "00:05",
+  "query": "helicopter"
+ },
+ "0113": {
+  "title": "Helicopter (Transition)\n  \nRapid transition from a helicopter. UCS Category: AEROHeli. Length: 00:18. more & Downloads for Helicopter (Transition)Two helicopters flying\n  \nTwo helicopter flying over me. A bird cry at the beginning of the sound. UCS Category: AEROHeli. Length: 01:02. more & Downloads for Two helicopters flying2 helicopters, start and takeoff #1",
+  "desc": "Two helicopters starting and taking off one after the other. Sound recording during the open day of the UIISCI in Nogent-le-Rotrou in France.",
+  "length": "03:55",
+  "query": "helicopter"
+ },
+ "0451": {
+  "title": "iPhone - Ringtone \"Alarm\"\n  \nApple iPhone “Alarm” ringtone, a clean 4-second loop in 24-bit / 48 kHz, perfect as a sharp yet soft wake-up tone, notification sound or realistic cell phone FX in videos, apps, games or audio dramas. This high-quality recording is offered as a free, royalty-free CC0 download in multiple pro formats (WAV, BWF, AIFF, MP3, OGG, FLAC, AAC and M4A), so you can use, edit and loop it in any personal or commercial project worldwide without paying a license. UCS Category: COMCell. Length: 00:05. more & Downloads for iPhone - Ringtone \"Alarm\"National Alert Signal\n  \nCivil siren of the French \"Système d'Alerte et d'Information aux Populations\" (SAIP), in case of a real danger. The signal consists of 3 distinct cycles, each lasting 1 minute 41 seconds. Each 61-second cycle is itself divided into 5 periods of sound, separated by 40 seconds of silence.\n\nThis creates a rising and falling sound designed to capture attention. In an emergency, the activation of these sirens is intended to inform citizens that they must immediately protect themselves, for example, by taking shelter indoors, closing doors and windows, and awaiting instructions from the authorities broadcast on the radio.\n\nThis is a realistic montage made using this imperfect sound, so feel free to do the same to make your siren sound like what you have in mind: https://bigsoundbank.com/national-alert-signal-remalard-61-s3257.html. UCS Category: ALRMSirn. Length: 05:11. more & Downloads for National Alert SignalElectronic Alarm (Buzzer) #1",
+  "desc": "Electronic alarm signal.",
+  "length": "00:22",
+  "query": "siren"
+ },
+ "0886": {
+  "title": "Gendarmerie, Outdoor Siren\n  \nTwo-tone siren of the French Gendarmerie, recorded outside the vehicle. UCS Category: VEHSirn. Length: 00:21. more & Downloads for Gendarmerie, Outdoor SirenFire Alarm: Communities #3",
+  "desc": "Alarme d'incendie que l'on retrouve généralement dans les collectivités (Lycées, collèges, centres, etc.). Same sound as #0268 and #2250, but longer. Difficult to loop.",
+  "length": "00:40",
+  "query": "siren"
+ },
+ "1143": {
+  "title": "Countdown, Talkie, in French\n  \nCountdown from 10 to 0, in french, in a walkie-talkie. UCS Category: VOXMale. Length: 00:13. more & Downloads for Countdown, Talkie, in FrenchAerospace communication beep #1",
+  "desc": "Beep that is emitted after a space conversation (Nasa, SpaceX, etc.). 2,527 Hz sine wave.",
+  "length": "00:01",
+  "query": "rocket"
+ },
+ "3513": {
+  "title": "Digital Pager\n  \nRingtone of a digital pager. UCS Category: ALRMElec. Length: 00:09. more & Downloads for Digital PagerCrackling Radio #1",
+  "desc": "Crackling by radio. When switching from one radio channel to another.",
+  "length": "00:05",
+  "query": "radio"
+ },
+ "0313": {
+  "title": "Crackling Radio #2",
+  "desc": "Crackling by radio. When switching from one radio channel to another.",
+  "length": "00:04",
+  "query": "radio"
+ },
+ "2618": {
+  "title": "Radio, Frequency Sweep #2",
+  "desc": "Manual frequency scan of a radio tuner.",
+  "length": "00:12",
+  "query": "radio"
+ },
+ "0169": {
+  "title": "Inkjet printer\n  \nPrinting with an inkjet printer (Epson Stylus C86). One full-page print at the lowest quality setting. UCS Category: MACHOffi. Length: 00:19. more & Downloads for Inkjet printerWater gun #1",
+  "desc": "6 long shots water pistol.",
+  "length": "00:17",
+  "query": "jet"
+ },
+ "0326": {
+  "title": "Water gun #3",
+  "desc": "One long shot, three short shots, and two long shots from a water gun. Includes sloshing sounds from the water tank.",
+  "length": "00:16",
+  "query": "jet"
+ },
+ "0473": {
+  "title": "Shots of water pistol\n  \nSeveral shots from a water gun, followed by two very long shots. UCS Category: TOYMech. Length: 00:16. more & Downloads for Shots of water pistolWater gun #2",
+  "desc": "12 short shots, 3 long shots and 3 short-thirds water pistol. Noise of tank water.",
+  "length": "00:13",
+  "query": "jet"
+ },
+ "0189": {
+  "title": "Car, Starting and Departure\n  \nStarting a car and start thereof. Car: Citroen Saxo 1.1. UCS Category: VEHCar. Length: 00:25. more & Downloads for Car, Starting and DepartureAcceleration Aston Martin\n  \nAcceleration of an Aston Martin. UCS Category: VEHCar. Length: 00:07. more & Downloads for Acceleration Aston MartinTruck engine\n  \nNoise of Iveco Daily 3.0 40C14 HPI diesel engine. UCS Category: VEHCar. Length: 00:36. more & Downloads for Truck engineCar (Arrival, Stop, Departure)\n  \nArrived from a car that brakes, neutral engine on, then restart and move away. Car: Citroen Saxo 1.1. UCS Category: VEHCar. Length: 00:42. more & Downloads for Car (Arrival, Stop, Departure)Motorcycle\n  \nStarting a motorcycle, some accelerations and motor extinction. UCS Category: VEHMoto. Length: 00:14. more & Downloads for MotorcycleCar Engine #2",
+  "desc": "Motor car: accelerations.",
+  "length": "00:07",
+  "query": "engine"
+ },
+ "0534": {
+  "title": "AC Cobra Engine\n  \nMotor starting AC Cobra 427 and extinction. Emmanuel car: https://www.libertivi.com/mecaniquesdantan_105. UCS Category: VEHCar. Length: 00:26. more & Downloads for AC Cobra EngineBig diesel engine\n  \nStart and extinction of a Kia Carnival diesel engine 2,9 liter. UCS Category: VEHCar. Length: 00:50. more & Downloads for Big diesel engineCar: Difficult Start\n  \nHard starting a car. Is a Peugeot 106. UCS Category: VEHCar. Length: 00:46. more & Downloads for Car: Difficult Start\n     (adsbygoogle = window.adsbygoogle || []).push({});Screeching tires #2",
+  "desc": "Squealing of 4 car tires.",
+  "length": "00:03",
+  "query": "engine"
+ },
+ "3259": {
+  "title": "National Alert Signal\n  \nCivil siren of the French \"Système d'Alerte et d'Information aux Populations\" (SAIP), in case of a real danger. The signal consists of 3 distinct cycles, each lasting 1 minute 41 seconds. Each 61-second cycle is itself divided into 5 periods of sound, separated by 40 seconds of silence.\n\nThis creates a rising and falling sound designed to capture attention. In an emergency, the activation of these sirens is intended to inform citizens that they must immediately protect themselves, for example, by taking shelter indoors, closing doors and windows, and awaiting instructions from the authorities broadcast on the radio.\n\nThis is a realistic montage made using this imperfect sound, so feel free to do the same to make your siren sound like what you have in mind: https://bigsoundbank.com/national-alert-signal-remalard-61-s3257.html. UCS Category: ALRMSirn. Length: 05:11. more & Downloads for National Alert Signal2 Ton Siren\n  \nHorn of a French ambulance. Sound recording outdoors, without engine noise. UCS Category: VEHSirn. Length: 00:09. more & Downloads for 2 Ton SirenOcean Liner Horn #1",
+  "desc": "Horn used by cruise ships.",
+  "length": "00:09",
+  "query": "sirène"
+ },
+ "1144": {
+  "title": "Countdown, talkie, in english\n  \nCountdown from 10 to 0, in english (with french accent), in a walkie-talkie. UCS Category: VOXMale. Length: 00:12. more & Downloads for Countdown, talkie, in englishCountdown, in french\n  \nCountdown, by female vocal synthesis, from 20 to 0, in French. UCS Category: ROBTVox, VOXFem. Length: 00:21. more & Downloads for Countdown, in frenchCountdown, in english\n  \nCountdown, by female vocal synthesis, from 20 to 0, in english. UCS Category: ROBTVox, VOXFem. Length: 00:21. more & Downloads for Countdown, in englishAerospace communication beep #2",
+  "desc": "Beep that is emitted after a space conversation (Nasa, SpaceX, etc.). 2,460 Hz sine wave.",
+  "length": "00:01",
+  "query": "fusée"
+ },
+ "2632": {
+  "title": "Aerospace communication beep #3",
+  "desc": "Beep that is emitted after a space conversation (Nasa, SpaceX, etc.).",
+  "length": "00:01",
+  "query": "fusée"
+ },
+ "1988": {
+  "title": "Gun, loading #1",
+  "desc": "Loading of a semi-automatic pistol magazine.",
+  "length": "00:01",
+  "query": "arme automatique"
+ },
+ "1985": {
+  "title": "Pistol, cocking #2",
+  "desc": "Manual cocking of a semi-automatic pistol by retracting the breech.",
+  "length": "00:01",
+  "query": "arme automatique"
  }
 }
