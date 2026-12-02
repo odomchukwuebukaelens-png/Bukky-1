@@ -63,3 +63,7 @@ SFX are tied to the pictures: whooshes on arrows, pops on icons, marching and ho
 - **Full-screen moments**: public-domain paintings, engravings and archive film with slow zoom, grain and vignette.
 - **Satellite close-ups**: free EOX Sentinel-2 cloudless imagery (CC BY 4.0) for battle zooms; NASA GIBS relief for wide shots.
 - **Optional**: if the owner generates a one-time pack of about 40 illustrated icons in ChatGPT (their own free tool), we reuse it for every episode.
+
+## Channel rules (from the owner)
+- No Africa-focused content (no episodes about African countries, no African audience targeting). Mentioning Africa inside a bigger story is fine (for example, how Britain or the Ottomans entered Africa). The map keeps Africa masked by default.
+- Never use the owner's credits for image generation. ai33 credits are for narration only. The owner makes icon sheets in ChatGPT.
