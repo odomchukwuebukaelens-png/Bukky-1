@@ -1,0 +1,881 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Then the Soviet Union stunned the world. In October nineteen fifty seven, it launched Sputnik, the first artificial satellite. In April nineteen sixty one, Yuri Gagarin became the first human in space. Americans were shocked. If Soviet rockets could reach orbit, they could reach New York. In August nineteen sixty one, East Germany built the Berlin Wall overnight. And that October, the Soviets exploded the Tsar Bomba, the most powerful bomb ever tested.",
+    "words": [
+      {
+        "text": "Then",
+        "start": 0.28,
+        "end": 0.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.558,
+        "end": 0.6,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.6,
+        "end": 0.757,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.757,
+        "end": 0.77,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 0.77,
+        "end": 1.188,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.188,
+        "end": 1.24,
+        "type": "spacing"
+      },
+      {
+        "text": "Union",
+        "start": 1.24,
+        "end": 1.588,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.588,
+        "end": 1.64,
+        "type": "spacing"
+      },
+      {
+        "text": "stunned",
+        "start": 1.64,
+        "end": 1.993,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.993,
+        "end": 1.993,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 1.993,
+        "end": 2.124,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.124,
+        "end": 2.14,
+        "type": "spacing"
+      },
+      {
+        "text": "world.",
+        "start": 2.14,
+        "end": 2.658,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.658,
+        "end": 2.92,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 2.92,
+        "end": 3.092,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.092,
+        "end": 3.11,
+        "type": "spacing"
+      },
+      {
+        "text": "October",
+        "start": 3.11,
+        "end": 3.644,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.644,
+        "end": 3.66,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 3.66,
+        "end": 4.016,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.016,
+        "end": 4.05,
+        "type": "spacing"
+      },
+      {
+        "text": "fifty",
+        "start": 4.05,
+        "end": 4.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.364,
+        "end": 4.38,
+        "type": "spacing"
+      },
+      {
+        "text": "seven,",
+        "start": 4.38,
+        "end": 4.92,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.92,
+        "end": 4.92,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 4.92,
+        "end": 5.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.129,
+        "end": 5.16,
+        "type": "spacing"
+      },
+      {
+        "text": "launched",
+        "start": 5.16,
+        "end": 5.539,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.539,
+        "end": 5.56,
+        "type": "spacing"
+      },
+      {
+        "text": "Sputnik,",
+        "start": 5.56,
+        "end": 6.405,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.405,
+        "end": 6.45,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 6.45,
+        "end": 6.59,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.59,
+        "end": 6.6,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 6.6,
+        "end": 6.937,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.937,
+        "end": 7,
+        "type": "spacing"
+      },
+      {
+        "text": "artificial",
+        "start": 7,
+        "end": 7.529,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.529,
+        "end": 7.56,
+        "type": "spacing"
+      },
+      {
+        "text": "satellite.",
+        "start": 7.56,
+        "end": 8.279,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.279,
+        "end": 8.72,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 8.72,
+        "end": 8.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.969,
+        "end": 9,
+        "type": "spacing"
+      },
+      {
+        "text": "April",
+        "start": 9,
+        "end": 9.358,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.358,
+        "end": 9.4,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 9.4,
+        "end": 9.769,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.769,
+        "end": 9.8,
+        "type": "spacing"
+      },
+      {
+        "text": "sixty",
+        "start": 9.8,
+        "end": 10.145,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.145,
+        "end": 10.145,
+        "type": "spacing"
+      },
+      {
+        "text": "one,",
+        "start": 10.145,
+        "end": 10.556,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.556,
+        "end": 10.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Yuri",
+        "start": 10.92,
+        "end": 11.223,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.223,
+        "end": 11.26,
+        "type": "spacing"
+      },
+      {
+        "text": "Gagarin",
+        "start": 11.26,
+        "end": 11.776,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.776,
+        "end": 11.81,
+        "type": "spacing"
+      },
+      {
+        "text": "became",
+        "start": 11.81,
+        "end": 12.179,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.179,
+        "end": 12.2,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.2,
+        "end": 12.35,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.35,
+        "end": 12.36,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 12.36,
+        "end": 12.698,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.698,
+        "end": 12.76,
+        "type": "spacing"
+      },
+      {
+        "text": "human",
+        "start": 12.76,
+        "end": 13.012,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.012,
+        "end": 13.03,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 13.03,
+        "end": 13.209,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.209,
+        "end": 13.24,
+        "type": "spacing"
+      },
+      {
+        "text": "space.",
+        "start": 13.24,
+        "end": 13.791,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.791,
+        "end": 14.1,
+        "type": "spacing"
+      },
+      {
+        "text": "Americans",
+        "start": 14.1,
+        "end": 14.708,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.708,
+        "end": 14.761,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 14.761,
+        "end": 14.935,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.935,
+        "end": 14.94,
+        "type": "spacing"
+      },
+      {
+        "text": "shocked.",
+        "start": 14.94,
+        "end": 15.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.428,
+        "end": 15.7,
+        "type": "spacing"
+      },
+      {
+        "text": "If",
+        "start": 15.7,
+        "end": 15.929,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.929,
+        "end": 15.961,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 15.961,
+        "end": 16.329,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.329,
+        "end": 16.361,
+        "type": "spacing"
+      },
+      {
+        "text": "rockets",
+        "start": 16.361,
+        "end": 16.729,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.729,
+        "end": 16.761,
+        "type": "spacing"
+      },
+      {
+        "text": "could",
+        "start": 16.761,
+        "end": 16.935,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.935,
+        "end": 16.94,
+        "type": "spacing"
+      },
+      {
+        "text": "reach",
+        "start": 16.94,
+        "end": 17.22,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.22,
+        "end": 17.241,
+        "type": "spacing"
+      },
+      {
+        "text": "orbit,",
+        "start": 17.241,
+        "end": 17.793,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.793,
+        "end": 17.801,
+        "type": "spacing"
+      },
+      {
+        "text": "they",
+        "start": 17.801,
+        "end": 17.977,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.977,
+        "end": 17.99,
+        "type": "spacing"
+      },
+      {
+        "text": "could",
+        "start": 17.99,
+        "end": 18.135,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.135,
+        "end": 18.14,
+        "type": "spacing"
+      },
+      {
+        "text": "reach",
+        "start": 18.14,
+        "end": 18.42,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.42,
+        "end": 18.441,
+        "type": "spacing"
+      },
+      {
+        "text": "New",
+        "start": 18.441,
+        "end": 18.578,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.578,
+        "end": 18.578,
+        "type": "spacing"
+      },
+      {
+        "text": "York.",
+        "start": 18.578,
+        "end": 19.079,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.079,
+        "end": 19.36,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 19.36,
+        "end": 19.55,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.55,
+        "end": 19.561,
+        "type": "spacing"
+      },
+      {
+        "text": "August",
+        "start": 19.561,
+        "end": 19.988,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.988,
+        "end": 20.041,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 20.041,
+        "end": 20.329,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.329,
+        "end": 20.361,
+        "type": "spacing"
+      },
+      {
+        "text": "sixty",
+        "start": 20.361,
+        "end": 20.713,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.713,
+        "end": 20.713,
+        "type": "spacing"
+      },
+      {
+        "text": "one,",
+        "start": 20.713,
+        "end": 21.13,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.13,
+        "end": 21.37,
+        "type": "spacing"
+      },
+      {
+        "text": "East",
+        "start": 21.37,
+        "end": 21.7,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.7,
+        "end": 21.721,
+        "type": "spacing"
+      },
+      {
+        "text": "Germany",
+        "start": 21.721,
+        "end": 22.132,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.132,
+        "end": 22.15,
+        "type": "spacing"
+      },
+      {
+        "text": "built",
+        "start": 22.15,
+        "end": 22.422,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.422,
+        "end": 22.43,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 22.43,
+        "end": 22.517,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.517,
+        "end": 22.53,
+        "type": "spacing"
+      },
+      {
+        "text": "Berlin",
+        "start": 22.53,
+        "end": 22.948,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.948,
+        "end": 23.001,
+        "type": "spacing"
+      },
+      {
+        "text": "Wall",
+        "start": 23.001,
+        "end": 23.279,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.279,
+        "end": 23.321,
+        "type": "spacing"
+      },
+      {
+        "text": "overnight.",
+        "start": 23.321,
+        "end": 24.003,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.003,
+        "end": 24.22,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 24.22,
+        "end": 24.43,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.43,
+        "end": 24.441,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 24.441,
+        "end": 24.66,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.66,
+        "end": 24.681,
+        "type": "spacing"
+      },
+      {
+        "text": "October,",
+        "start": 24.681,
+        "end": 25.445,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.445,
+        "end": 25.49,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.49,
+        "end": 25.637,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.637,
+        "end": 25.65,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviets",
+        "start": 25.65,
+        "end": 26.127,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.127,
+        "end": 26.201,
+        "type": "spacing"
+      },
+      {
+        "text": "exploded",
+        "start": 26.201,
+        "end": 26.772,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.772,
+        "end": 26.79,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 26.79,
+        "end": 26.917,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.917,
+        "end": 26.93,
+        "type": "spacing"
+      },
+      {
+        "text": "Tsar",
+        "start": 26.93,
+        "end": 27.199,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.199,
+        "end": 27.241,
+        "type": "spacing"
+      },
+      {
+        "text": "Bomba,",
+        "start": 27.241,
+        "end": 27.726,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.726,
+        "end": 27.92,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 27.92,
+        "end": 28.11,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.11,
+        "end": 28.121,
+        "type": "spacing"
+      },
+      {
+        "text": "most",
+        "start": 28.121,
+        "end": 28.399,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.399,
+        "end": 28.441,
+        "type": "spacing"
+      },
+      {
+        "text": "powerful",
+        "start": 28.441,
+        "end": 28.889,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.889,
+        "end": 28.921,
+        "type": "spacing"
+      },
+      {
+        "text": "bomb",
+        "start": 28.921,
+        "end": 29.161,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.161,
+        "end": 29.19,
+        "type": "spacing"
+      },
+      {
+        "text": "ever",
+        "start": 29.19,
+        "end": 29.449,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.449,
+        "end": 29.481,
+        "type": "spacing"
+      },
+      {
+        "text": "tested.",
+        "start": 29.481,
+        "end": 30.03,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "3445905c15b902e39498",
+    "audio_duration_secs": 30.081
+  }
+]

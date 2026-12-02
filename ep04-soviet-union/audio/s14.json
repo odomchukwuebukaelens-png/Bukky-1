@@ -1,0 +1,977 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Then came the terror. In nineteen thirty seven and nineteen thirty eight, the secret police arrested about one and a half million people. Nearly seven hundred thousand were shot. Old revolutionaries, engineers, writers, and ordinary workers denounced by their neighbors. Millions more were sent to the Gulag, a vast network of labor camps from the White Sea to Kolyma. Even the army was purged. Three of its five marshals were executed, just a few years before the biggest war in history.",
+    "words": [
+      {
+        "text": "Then",
+        "start": 0.18,
+        "end": 0.499,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.499,
+        "end": 0.52,
+        "type": "spacing"
+      },
+      {
+        "text": "came",
+        "start": 0.52,
+        "end": 0.782,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.782,
+        "end": 0.79,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.79,
+        "end": 0.968,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.968,
+        "end": 1,
+        "type": "spacing"
+      },
+      {
+        "text": "terror.",
+        "start": 1,
+        "end": 1.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.428,
+        "end": 1.77,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 1.77,
+        "end": 1.956,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.956,
+        "end": 1.97,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 1.97,
+        "end": 2.386,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.386,
+        "end": 2.44,
+        "type": "spacing"
+      },
+      {
+        "text": "thirty",
+        "start": 2.44,
+        "end": 2.754,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.754,
+        "end": 2.77,
+        "type": "spacing"
+      },
+      {
+        "text": "seven",
+        "start": 2.77,
+        "end": 3.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.319,
+        "end": 3.393,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 3.393,
+        "end": 3.6,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.6,
+        "end": 3.633,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 3.633,
+        "end": 4,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4,
+        "end": 4.032,
+        "type": "spacing"
+      },
+      {
+        "text": "thirty",
+        "start": 4.032,
+        "end": 4.34,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.34,
+        "end": 4.351,
+        "type": "spacing"
+      },
+      {
+        "text": "eight,",
+        "start": 4.351,
+        "end": 4.764,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.764,
+        "end": 5.07,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 5.07,
+        "end": 5.234,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.234,
+        "end": 5.25,
+        "type": "spacing"
+      },
+      {
+        "text": "secret",
+        "start": 5.25,
+        "end": 5.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.598,
+        "end": 5.63,
+        "type": "spacing"
+      },
+      {
+        "text": "police",
+        "start": 5.63,
+        "end": 5.977,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.977,
+        "end": 6.03,
+        "type": "spacing"
+      },
+      {
+        "text": "arrested",
+        "start": 6.03,
+        "end": 6.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.558,
+        "end": 6.59,
+        "type": "spacing"
+      },
+      {
+        "text": "about",
+        "start": 6.59,
+        "end": 6.888,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.888,
+        "end": 6.91,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 6.91,
+        "end": 7.095,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.095,
+        "end": 7.12,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 7.12,
+        "end": 7.235,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.235,
+        "end": 7.24,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 7.24,
+        "end": 7.344,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.344,
+        "end": 7.344,
+        "type": "spacing"
+      },
+      {
+        "text": "half",
+        "start": 7.344,
+        "end": 7.661,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.661,
+        "end": 7.704,
+        "type": "spacing"
+      },
+      {
+        "text": "million",
+        "start": 7.704,
+        "end": 8.135,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.135,
+        "end": 8.19,
+        "type": "spacing"
+      },
+      {
+        "text": "people.",
+        "start": 8.19,
+        "end": 8.666,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.666,
+        "end": 8.99,
+        "type": "spacing"
+      },
+      {
+        "text": "Nearly",
+        "start": 8.99,
+        "end": 9.356,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.356,
+        "end": 9.39,
+        "type": "spacing"
+      },
+      {
+        "text": "seven",
+        "start": 9.39,
+        "end": 9.712,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.712,
+        "end": 9.73,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 9.73,
+        "end": 10.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.128,
+        "end": 10.18,
+        "type": "spacing"
+      },
+      {
+        "text": "thousand",
+        "start": 10.18,
+        "end": 10.548,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.548,
+        "end": 10.58,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 10.58,
+        "end": 10.754,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.754,
+        "end": 10.76,
+        "type": "spacing"
+      },
+      {
+        "text": "shot.",
+        "start": 10.76,
+        "end": 11.233,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.233,
+        "end": 11.65,
+        "type": "spacing"
+      },
+      {
+        "text": "Old",
+        "start": 11.65,
+        "end": 11.918,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.918,
+        "end": 11.94,
+        "type": "spacing"
+      },
+      {
+        "text": "revolutionaries,",
+        "start": 11.94,
+        "end": 13.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.208,
+        "end": 13.293,
+        "type": "spacing"
+      },
+      {
+        "text": "engineers,",
+        "start": 13.293,
+        "end": 14.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.348,
+        "end": 14.411,
+        "type": "spacing"
+      },
+      {
+        "text": "writers,",
+        "start": 14.411,
+        "end": 15.276,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.276,
+        "end": 15.3,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 15.3,
+        "end": 15.498,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.498,
+        "end": 15.53,
+        "type": "spacing"
+      },
+      {
+        "text": "ordinary",
+        "start": 15.53,
+        "end": 16.037,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.037,
+        "end": 16.09,
+        "type": "spacing"
+      },
+      {
+        "text": "workers",
+        "start": 16.09,
+        "end": 16.753,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.753,
+        "end": 16.89,
+        "type": "spacing"
+      },
+      {
+        "text": "denounced",
+        "start": 16.89,
+        "end": 17.413,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.413,
+        "end": 17.445,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 17.445,
+        "end": 17.597,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.597,
+        "end": 17.61,
+        "type": "spacing"
+      },
+      {
+        "text": "their",
+        "start": 17.61,
+        "end": 17.822,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.822,
+        "end": 17.844,
+        "type": "spacing"
+      },
+      {
+        "text": "neighbors.",
+        "start": 17.844,
+        "end": 18.458,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.458,
+        "end": 18.962,
+        "type": "spacing"
+      },
+      {
+        "text": "Millions",
+        "start": 18.962,
+        "end": 19.367,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.367,
+        "end": 19.441,
+        "type": "spacing"
+      },
+      {
+        "text": "more",
+        "start": 19.441,
+        "end": 19.718,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.718,
+        "end": 19.76,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 19.76,
+        "end": 19.979,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.979,
+        "end": 20,
+        "type": "spacing"
+      },
+      {
+        "text": "sent",
+        "start": 20,
+        "end": 20.219,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.219,
+        "end": 20.24,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 20.24,
+        "end": 20.367,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.367,
+        "end": 20.37,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 20.37,
+        "end": 20.484,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.484,
+        "end": 20.5,
+        "type": "spacing"
+      },
+      {
+        "text": "Gulag,",
+        "start": 20.5,
+        "end": 21.317,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.317,
+        "end": 21.36,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 21.36,
+        "end": 21.568,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.568,
+        "end": 21.6,
+        "type": "spacing"
+      },
+      {
+        "text": "vast",
+        "start": 21.6,
+        "end": 21.936,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.936,
+        "end": 22,
+        "type": "spacing"
+      },
+      {
+        "text": "network",
+        "start": 22,
+        "end": 22.363,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.363,
+        "end": 22.395,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 22.395,
+        "end": 22.602,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.602,
+        "end": 22.634,
+        "type": "spacing"
+      },
+      {
+        "text": "labor",
+        "start": 22.634,
+        "end": 22.954,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.954,
+        "end": 22.97,
+        "type": "spacing"
+      },
+      {
+        "text": "camps",
+        "start": 22.97,
+        "end": 23.38,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.38,
+        "end": 23.433,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 23.433,
+        "end": 23.634,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.634,
+        "end": 23.65,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 23.65,
+        "end": 23.741,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.741,
+        "end": 23.752,
+        "type": "spacing"
+      },
+      {
+        "text": "White",
+        "start": 23.752,
+        "end": 23.981,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.981,
+        "end": 23.991,
+        "type": "spacing"
+      },
+      {
+        "text": "Sea",
+        "start": 23.991,
+        "end": 24.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.349,
+        "end": 24.391,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 24.391,
+        "end": 24.599,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.599,
+        "end": 24.63,
+        "type": "spacing"
+      },
+      {
+        "text": "Kolyma.",
+        "start": 24.63,
+        "end": 25.168,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.168,
+        "end": 25.43,
+        "type": "spacing"
+      },
+      {
+        "text": "Even",
+        "start": 25.43,
+        "end": 25.718,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.718,
+        "end": 25.75,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.75,
+        "end": 25.906,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.906,
+        "end": 25.92,
+        "type": "spacing"
+      },
+      {
+        "text": "army",
+        "start": 25.92,
+        "end": 26.278,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.278,
+        "end": 26.31,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 26.31,
+        "end": 26.518,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.518,
+        "end": 26.55,
+        "type": "spacing"
+      },
+      {
+        "text": "purged.",
+        "start": 26.55,
+        "end": 27.362,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.362,
+        "end": 27.424,
+        "type": "spacing"
+      },
+      {
+        "text": "Three",
+        "start": 27.424,
+        "end": 27.602,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.602,
+        "end": 27.61,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 27.61,
+        "end": 27.732,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.732,
+        "end": 27.744,
+        "type": "spacing"
+      },
+      {
+        "text": "its",
+        "start": 27.744,
+        "end": 27.951,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.951,
+        "end": 27.983,
+        "type": "spacing"
+      },
+      {
+        "text": "five",
+        "start": 27.983,
+        "end": 28.34,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.34,
+        "end": 28.383,
+        "type": "spacing"
+      },
+      {
+        "text": "marshals",
+        "start": 28.383,
+        "end": 28.878,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.878,
+        "end": 28.941,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 28.941,
+        "end": 29.16,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.16,
+        "end": 29.181,
+        "type": "spacing"
+      },
+      {
+        "text": "executed,",
+        "start": 29.181,
+        "end": 30.098,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.098,
+        "end": 30.14,
+        "type": "spacing"
+      },
+      {
+        "text": "just",
+        "start": 30.14,
+        "end": 30.359,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.359,
+        "end": 30.38,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 30.38,
+        "end": 30.492,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.492,
+        "end": 30.492,
+        "type": "spacing"
+      },
+      {
+        "text": "few",
+        "start": 30.492,
+        "end": 30.727,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.727,
+        "end": 30.78,
+        "type": "spacing"
+      },
+      {
+        "text": "years",
+        "start": 30.78,
+        "end": 31.137,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.137,
+        "end": 31.18,
+        "type": "spacing"
+      },
+      {
+        "text": "before",
+        "start": 31.18,
+        "end": 31.503,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.503,
+        "end": 31.52,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 31.52,
+        "end": 31.656,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.656,
+        "end": 31.67,
+        "type": "spacing"
+      },
+      {
+        "text": "biggest",
+        "start": 31.67,
+        "end": 32.083,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.083,
+        "end": 32.135,
+        "type": "spacing"
+      },
+      {
+        "text": "war",
+        "start": 32.135,
+        "end": 32.342,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.342,
+        "end": 32.374,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 32.374,
+        "end": 32.527,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.527,
+        "end": 32.54,
+        "type": "spacing"
+      },
+      {
+        "text": "history.",
+        "start": 32.54,
+        "end": 33.11,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "d71ec58fb9c0d8811264",
+    "audio_duration_secs": 33.373
+  }
+]

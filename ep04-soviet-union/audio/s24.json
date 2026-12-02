@@ -1,0 +1,941 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "The wartime allies became rivals. In nineteen forty eight, Stalin blockaded West Berlin, and American and British planes flew in food and coal for almost a year. In nineteen forty nine, the West formed NATO. That same year, the Soviet Union tested its first atomic bomb, years earlier than Washington expected, helped by spies inside the American bomb project. The American monopoly was over. The Cold War had begun, and it would last for more than forty years.",
+    "words": [
+      {
+        "text": "The",
+        "start": 0.16,
+        "end": 0.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.349,
+        "end": 0.36,
+        "type": "spacing"
+      },
+      {
+        "text": "wartime",
+        "start": 0.36,
+        "end": 0.868,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.868,
+        "end": 0.92,
+        "type": "spacing"
+      },
+      {
+        "text": "allies",
+        "start": 0.92,
+        "end": 1.347,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.347,
+        "end": 1.4,
+        "type": "spacing"
+      },
+      {
+        "text": "became",
+        "start": 1.4,
+        "end": 1.838,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.838,
+        "end": 1.88,
+        "type": "spacing"
+      },
+      {
+        "text": "rivals.",
+        "start": 1.88,
+        "end": 2.777,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.777,
+        "end": 2.84,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 2.84,
+        "end": 2.996,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.996,
+        "end": 3.01,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 3.01,
+        "end": 3.368,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.368,
+        "end": 3.4,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 3.4,
+        "end": 3.759,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.759,
+        "end": 3.76,
+        "type": "spacing"
+      },
+      {
+        "text": "eight,",
+        "start": 3.76,
+        "end": 4.297,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.297,
+        "end": 4.36,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalin",
+        "start": 4.36,
+        "end": 4.808,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.808,
+        "end": 4.84,
+        "type": "spacing"
+      },
+      {
+        "text": "blockaded",
+        "start": 4.84,
+        "end": 5.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.448,
+        "end": 5.48,
+        "type": "spacing"
+      },
+      {
+        "text": "West",
+        "start": 5.48,
+        "end": 5.698,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.698,
+        "end": 5.72,
+        "type": "spacing"
+      },
+      {
+        "text": "Berlin,",
+        "start": 5.72,
+        "end": 6.425,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.425,
+        "end": 6.45,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 6.45,
+        "end": 6.603,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.603,
+        "end": 6.62,
+        "type": "spacing"
+      },
+      {
+        "text": "American",
+        "start": 6.62,
+        "end": 7.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.128,
+        "end": 7.16,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 7.16,
+        "end": 7.275,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.275,
+        "end": 7.28,
+        "type": "spacing"
+      },
+      {
+        "text": "British",
+        "start": 7.28,
+        "end": 7.698,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.698,
+        "end": 7.72,
+        "type": "spacing"
+      },
+      {
+        "text": "planes",
+        "start": 7.72,
+        "end": 8.136,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.136,
+        "end": 8.2,
+        "type": "spacing"
+      },
+      {
+        "text": "flew",
+        "start": 8.2,
+        "end": 8.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.428,
+        "end": 8.44,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 8.44,
+        "end": 8.588,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.588,
+        "end": 8.6,
+        "type": "spacing"
+      },
+      {
+        "text": "food",
+        "start": 8.6,
+        "end": 8.896,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.896,
+        "end": 8.92,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 8.92,
+        "end": 9.074,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.074,
+        "end": 9.09,
+        "type": "spacing"
+      },
+      {
+        "text": "coal",
+        "start": 9.09,
+        "end": 9.491,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.491,
+        "end": 9.555,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 9.555,
+        "end": 9.703,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.703,
+        "end": 9.714,
+        "type": "spacing"
+      },
+      {
+        "text": "almost",
+        "start": 9.714,
+        "end": 10.013,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.013,
+        "end": 10.05,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 10.05,
+        "end": 10.183,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.183,
+        "end": 10.194,
+        "type": "spacing"
+      },
+      {
+        "text": "year.",
+        "start": 10.194,
+        "end": 10.589,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.589,
+        "end": 10.914,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 10.914,
+        "end": 11.121,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.121,
+        "end": 11.154,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 11.154,
+        "end": 11.521,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.521,
+        "end": 11.553,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 11.553,
+        "end": 11.882,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.882,
+        "end": 11.9,
+        "type": "spacing"
+      },
+      {
+        "text": "nine,",
+        "start": 11.9,
+        "end": 12.416,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.416,
+        "end": 12.44,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.44,
+        "end": 12.587,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.587,
+        "end": 12.6,
+        "type": "spacing"
+      },
+      {
+        "text": "West",
+        "start": 12.6,
+        "end": 12.95,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.95,
+        "end": 12.993,
+        "type": "spacing"
+      },
+      {
+        "text": "formed",
+        "start": 12.993,
+        "end": 13.36,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.36,
+        "end": 13.392,
+        "type": "spacing"
+      },
+      {
+        "text": "NATO.",
+        "start": 13.392,
+        "end": 14.07,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.07,
+        "end": 14.112,
+        "type": "spacing"
+      },
+      {
+        "text": "That",
+        "start": 14.112,
+        "end": 14.33,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.33,
+        "end": 14.352,
+        "type": "spacing"
+      },
+      {
+        "text": "same",
+        "start": 14.352,
+        "end": 14.65,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.65,
+        "end": 14.672,
+        "type": "spacing"
+      },
+      {
+        "text": "year,",
+        "start": 14.672,
+        "end": 15.13,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.13,
+        "end": 15.151,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 15.151,
+        "end": 15.307,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.307,
+        "end": 15.32,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 15.32,
+        "end": 15.679,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.679,
+        "end": 15.711,
+        "type": "spacing"
+      },
+      {
+        "text": "Union",
+        "start": 15.711,
+        "end": 16.138,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.138,
+        "end": 16.191,
+        "type": "spacing"
+      },
+      {
+        "text": "tested",
+        "start": 16.191,
+        "end": 16.5,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.5,
+        "end": 16.511,
+        "type": "spacing"
+      },
+      {
+        "text": "its",
+        "start": 16.511,
+        "end": 16.719,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.719,
+        "end": 16.75,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 16.75,
+        "end": 17.05,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.05,
+        "end": 17.1,
+        "type": "spacing"
+      },
+      {
+        "text": "atomic",
+        "start": 17.1,
+        "end": 17.519,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.519,
+        "end": 17.55,
+        "type": "spacing"
+      },
+      {
+        "text": "bomb,",
+        "start": 17.55,
+        "end": 18.127,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.127,
+        "end": 18.19,
+        "type": "spacing"
+      },
+      {
+        "text": "years",
+        "start": 18.19,
+        "end": 18.527,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.527,
+        "end": 18.59,
+        "type": "spacing"
+      },
+      {
+        "text": "earlier",
+        "start": 18.59,
+        "end": 18.889,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.889,
+        "end": 18.91,
+        "type": "spacing"
+      },
+      {
+        "text": "than",
+        "start": 18.91,
+        "end": 19.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.129,
+        "end": 19.15,
+        "type": "spacing"
+      },
+      {
+        "text": "Washington",
+        "start": 19.15,
+        "end": 19.657,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.657,
+        "end": 19.71,
+        "type": "spacing"
+      },
+      {
+        "text": "expected,",
+        "start": 19.71,
+        "end": 20.468,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.468,
+        "end": 20.51,
+        "type": "spacing"
+      },
+      {
+        "text": "helped",
+        "start": 20.51,
+        "end": 20.837,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.837,
+        "end": 20.84,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 20.84,
+        "end": 21.045,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.045,
+        "end": 21.08,
+        "type": "spacing"
+      },
+      {
+        "text": "spies",
+        "start": 21.08,
+        "end": 21.497,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.497,
+        "end": 21.55,
+        "type": "spacing"
+      },
+      {
+        "text": "inside",
+        "start": 21.55,
+        "end": 21.918,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.918,
+        "end": 21.95,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 21.95,
+        "end": 22.099,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.099,
+        "end": 22.11,
+        "type": "spacing"
+      },
+      {
+        "text": "American",
+        "start": 22.11,
+        "end": 22.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.558,
+        "end": 22.59,
+        "type": "spacing"
+      },
+      {
+        "text": "bomb",
+        "start": 22.59,
+        "end": 22.867,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.867,
+        "end": 22.91,
+        "type": "spacing"
+      },
+      {
+        "text": "project.",
+        "start": 22.91,
+        "end": 23.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.608,
+        "end": 23.63,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 23.63,
+        "end": 23.793,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.793,
+        "end": 23.81,
+        "type": "spacing"
+      },
+      {
+        "text": "American",
+        "start": 23.81,
+        "end": 24.318,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.318,
+        "end": 24.35,
+        "type": "spacing"
+      },
+      {
+        "text": "monopoly",
+        "start": 24.35,
+        "end": 24.826,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.826,
+        "end": 24.84,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 24.84,
+        "end": 25.097,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.097,
+        "end": 25.15,
+        "type": "spacing"
+      },
+      {
+        "text": "over.",
+        "start": 25.15,
+        "end": 25.688,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.688,
+        "end": 25.71,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 25.71,
+        "end": 25.866,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.866,
+        "end": 25.88,
+        "type": "spacing"
+      },
+      {
+        "text": "Cold",
+        "start": 25.88,
+        "end": 26.168,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.168,
+        "end": 26.19,
+        "type": "spacing"
+      },
+      {
+        "text": "War",
+        "start": 26.19,
+        "end": 26.456,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.456,
+        "end": 26.51,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 26.51,
+        "end": 26.653,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.653,
+        "end": 26.665,
+        "type": "spacing"
+      },
+      {
+        "text": "begun,",
+        "start": 26.665,
+        "end": 27.282,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.282,
+        "end": 27.304,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 27.304,
+        "end": 27.413,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.413,
+        "end": 27.413,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 27.413,
+        "end": 27.533,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.533,
+        "end": 27.544,
+        "type": "spacing"
+      },
+      {
+        "text": "would",
+        "start": 27.544,
+        "end": 27.762,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.762,
+        "end": 27.784,
+        "type": "spacing"
+      },
+      {
+        "text": "last",
+        "start": 27.784,
+        "end": 28.006,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.006,
+        "end": 28.03,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 28.03,
+        "end": 28.231,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.231,
+        "end": 28.264,
+        "type": "spacing"
+      },
+      {
+        "text": "more",
+        "start": 28.264,
+        "end": 28.413,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.413,
+        "end": 28.413,
+        "type": "spacing"
+      },
+      {
+        "text": "than",
+        "start": 28.413,
+        "end": 28.642,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.642,
+        "end": 28.664,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 28.664,
+        "end": 28.972,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.972,
+        "end": 28.983,
+        "type": "spacing"
+      },
+      {
+        "text": "years.",
+        "start": 28.983,
+        "end": 29.586,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "02188e591311737b742b",
+    "audio_duration_secs": 29.663
+  }
+]

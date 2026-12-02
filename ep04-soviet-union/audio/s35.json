@@ -1,0 +1,845 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Two months later, on the twenty sixth of April, nineteen eighty six, reactor number four at Chernobyl exploded. Radiation spread across Ukraine, Belarus and as far as Sweden, where the alarm was first raised. For days, Moscow said almost nothing. Chernobyl destroyed trust in the system. And with glasnost, people could finally speak about it, and about everything else. The famine, the terror, the Gulag, the secret pact with Hitler.",
+    "words": [
+      {
+        "text": "Two",
+        "start": 0.18,
+        "end": 0.427,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.427,
+        "end": 0.44,
+        "type": "spacing"
+      },
+      {
+        "text": "months",
+        "start": 0.44,
+        "end": 0.76,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.76,
+        "end": 0.76,
+        "type": "spacing"
+      },
+      {
+        "text": "later,",
+        "start": 0.76,
+        "end": 1.379,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.379,
+        "end": 1.4,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 1.4,
+        "end": 1.572,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.572,
+        "end": 1.59,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 1.59,
+        "end": 1.724,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.724,
+        "end": 1.74,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty",
+        "start": 1.74,
+        "end": 2.019,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.019,
+        "end": 2.04,
+        "type": "spacing"
+      },
+      {
+        "text": "sixth",
+        "start": 2.04,
+        "end": 2.327,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.327,
+        "end": 2.33,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 2.33,
+        "end": 2.429,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.429,
+        "end": 2.44,
+        "type": "spacing"
+      },
+      {
+        "text": "April,",
+        "start": 2.44,
+        "end": 2.907,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.907,
+        "end": 2.92,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 2.92,
+        "end": 3.268,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.268,
+        "end": 3.32,
+        "type": "spacing"
+      },
+      {
+        "text": "eighty",
+        "start": 3.32,
+        "end": 3.564,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.564,
+        "end": 3.58,
+        "type": "spacing"
+      },
+      {
+        "text": "six,",
+        "start": 3.58,
+        "end": 4.12,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.12,
+        "end": 4.35,
+        "type": "spacing"
+      },
+      {
+        "text": "reactor",
+        "start": 4.35,
+        "end": 4.888,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.888,
+        "end": 4.92,
+        "type": "spacing"
+      },
+      {
+        "text": "number",
+        "start": 4.92,
+        "end": 5.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.208,
+        "end": 5.24,
+        "type": "spacing"
+      },
+      {
+        "text": "four",
+        "start": 5.24,
+        "end": 5.459,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.459,
+        "end": 5.48,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 5.48,
+        "end": 5.688,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.688,
+        "end": 5.72,
+        "type": "spacing"
+      },
+      {
+        "text": "Chernobyl",
+        "start": 5.72,
+        "end": 6.274,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.274,
+        "end": 6.3,
+        "type": "spacing"
+      },
+      {
+        "text": "exploded.",
+        "start": 6.3,
+        "end": 7.021,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.021,
+        "end": 7.48,
+        "type": "spacing"
+      },
+      {
+        "text": "Radiation",
+        "start": 7.48,
+        "end": 8.067,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.067,
+        "end": 8.12,
+        "type": "spacing"
+      },
+      {
+        "text": "spread",
+        "start": 8.12,
+        "end": 8.419,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.419,
+        "end": 8.44,
+        "type": "spacing"
+      },
+      {
+        "text": "across",
+        "start": 8.44,
+        "end": 8.787,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.787,
+        "end": 8.84,
+        "type": "spacing"
+      },
+      {
+        "text": "Ukraine,",
+        "start": 8.84,
+        "end": 9.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.598,
+        "end": 9.64,
+        "type": "spacing"
+      },
+      {
+        "text": "Belarus",
+        "start": 9.64,
+        "end": 10.265,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.265,
+        "end": 10.36,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 10.36,
+        "end": 10.568,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.568,
+        "end": 10.6,
+        "type": "spacing"
+      },
+      {
+        "text": "as",
+        "start": 10.6,
+        "end": 10.757,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.757,
+        "end": 10.77,
+        "type": "spacing"
+      },
+      {
+        "text": "far",
+        "start": 10.77,
+        "end": 10.917,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.917,
+        "end": 10.93,
+        "type": "spacing"
+      },
+      {
+        "text": "as",
+        "start": 10.93,
+        "end": 11.084,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.084,
+        "end": 11.1,
+        "type": "spacing"
+      },
+      {
+        "text": "Sweden,",
+        "start": 11.1,
+        "end": 11.704,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.704,
+        "end": 11.96,
+        "type": "spacing"
+      },
+      {
+        "text": "where",
+        "start": 11.96,
+        "end": 12.163,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.163,
+        "end": 12.163,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.163,
+        "end": 12.291,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.291,
+        "end": 12.31,
+        "type": "spacing"
+      },
+      {
+        "text": "alarm",
+        "start": 12.31,
+        "end": 12.659,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.659,
+        "end": 12.68,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 12.68,
+        "end": 12.888,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.888,
+        "end": 12.92,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 12.92,
+        "end": 13.257,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.257,
+        "end": 13.32,
+        "type": "spacing"
+      },
+      {
+        "text": "raised.",
+        "start": 13.32,
+        "end": 13.828,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.828,
+        "end": 14.11,
+        "type": "spacing"
+      },
+      {
+        "text": "For",
+        "start": 14.11,
+        "end": 14.328,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.328,
+        "end": 14.36,
+        "type": "spacing"
+      },
+      {
+        "text": "days,",
+        "start": 14.36,
+        "end": 15.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.038,
+        "end": 15.08,
+        "type": "spacing"
+      },
+      {
+        "text": "Moscow",
+        "start": 15.08,
+        "end": 15.459,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.459,
+        "end": 15.48,
+        "type": "spacing"
+      },
+      {
+        "text": "said",
+        "start": 15.48,
+        "end": 15.779,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.779,
+        "end": 15.8,
+        "type": "spacing"
+      },
+      {
+        "text": "almost",
+        "start": 15.8,
+        "end": 16.147,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.147,
+        "end": 16.2,
+        "type": "spacing"
+      },
+      {
+        "text": "nothing.",
+        "start": 16.2,
+        "end": 16.678,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.678,
+        "end": 16.97,
+        "type": "spacing"
+      },
+      {
+        "text": "Chernobyl",
+        "start": 16.97,
+        "end": 17.538,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.538,
+        "end": 17.56,
+        "type": "spacing"
+      },
+      {
+        "text": "destroyed",
+        "start": 17.56,
+        "end": 18.088,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.088,
+        "end": 18.12,
+        "type": "spacing"
+      },
+      {
+        "text": "trust",
+        "start": 18.12,
+        "end": 18.418,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.418,
+        "end": 18.44,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 18.44,
+        "end": 18.574,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.574,
+        "end": 18.58,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 18.58,
+        "end": 18.676,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.676,
+        "end": 18.69,
+        "type": "spacing"
+      },
+      {
+        "text": "system.",
+        "start": 18.69,
+        "end": 19.223,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.223,
+        "end": 19.56,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 19.56,
+        "end": 19.768,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.768,
+        "end": 19.8,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 19.8,
+        "end": 19.974,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.974,
+        "end": 19.98,
+        "type": "spacing"
+      },
+      {
+        "text": "glasnost,",
+        "start": 19.98,
+        "end": 20.906,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.906,
+        "end": 20.93,
+        "type": "spacing"
+      },
+      {
+        "text": "people",
+        "start": 20.93,
+        "end": 21.236,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.236,
+        "end": 21.25,
+        "type": "spacing"
+      },
+      {
+        "text": "could",
+        "start": 21.25,
+        "end": 21.458,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.458,
+        "end": 21.48,
+        "type": "spacing"
+      },
+      {
+        "text": "finally",
+        "start": 21.48,
+        "end": 21.928,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.928,
+        "end": 21.96,
+        "type": "spacing"
+      },
+      {
+        "text": "speak",
+        "start": 21.96,
+        "end": 22.207,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.207,
+        "end": 22.21,
+        "type": "spacing"
+      },
+      {
+        "text": "about",
+        "start": 22.21,
+        "end": 22.454,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.454,
+        "end": 22.46,
+        "type": "spacing"
+      },
+      {
+        "text": "it,",
+        "start": 22.46,
+        "end": 22.898,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.898,
+        "end": 22.92,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 22.92,
+        "end": 23.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.128,
+        "end": 23.16,
+        "type": "spacing"
+      },
+      {
+        "text": "about",
+        "start": 23.16,
+        "end": 23.451,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.451,
+        "end": 23.47,
+        "type": "spacing"
+      },
+      {
+        "text": "everything",
+        "start": 23.47,
+        "end": 23.848,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.848,
+        "end": 23.88,
+        "type": "spacing"
+      },
+      {
+        "text": "else.",
+        "start": 23.88,
+        "end": 24.402,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.402,
+        "end": 24.6,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 24.6,
+        "end": 24.829,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.829,
+        "end": 24.84,
+        "type": "spacing"
+      },
+      {
+        "text": "famine,",
+        "start": 24.84,
+        "end": 25.487,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.487,
+        "end": 25.49,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.49,
+        "end": 25.688,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.688,
+        "end": 25.72,
+        "type": "spacing"
+      },
+      {
+        "text": "terror,",
+        "start": 25.72,
+        "end": 26.286,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.286,
+        "end": 26.29,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 26.29,
+        "end": 26.488,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.488,
+        "end": 26.52,
+        "type": "spacing"
+      },
+      {
+        "text": "Gulag,",
+        "start": 26.52,
+        "end": 27.226,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.226,
+        "end": 27.25,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 27.25,
+        "end": 27.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.448,
+        "end": 27.48,
+        "type": "spacing"
+      },
+      {
+        "text": "secret",
+        "start": 27.48,
+        "end": 27.827,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.827,
+        "end": 27.88,
+        "type": "spacing"
+      },
+      {
+        "text": "pact",
+        "start": 27.88,
+        "end": 28.178,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.178,
+        "end": 28.2,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 28.2,
+        "end": 28.418,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.418,
+        "end": 28.44,
+        "type": "spacing"
+      },
+      {
+        "text": "Hitler.",
+        "start": 28.44,
+        "end": 28.906,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "fcab8de4951c1472e46f",
+    "audio_duration_secs": 29.036
+  }
+]

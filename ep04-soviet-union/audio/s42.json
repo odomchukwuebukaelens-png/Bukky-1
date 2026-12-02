@@ -1,0 +1,977 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "In seventy four years, the Soviet Union went from a few thousand revolutionaries to a nuclear superpower and then disappeared without a war. Its borders still shape the conflicts of today, from Ukraine to the Caucasus. And the question it left behind still hangs over Moscow. What should Russia be now that the empire is gone? If you want to know how the Cold War was fought with oil and money, watch our episode on the petrodollar next. Thanks for watching.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.42,
+        "end": 0.649,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.649,
+        "end": 0.68,
+        "type": "spacing"
+      },
+      {
+        "text": "seventy",
+        "start": 0.68,
+        "end": 1.108,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.108,
+        "end": 1.16,
+        "type": "spacing"
+      },
+      {
+        "text": "four",
+        "start": 1.16,
+        "end": 1.438,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.438,
+        "end": 1.48,
+        "type": "spacing"
+      },
+      {
+        "text": "years,",
+        "start": 1.48,
+        "end": 2.078,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.078,
+        "end": 2.12,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 2.12,
+        "end": 2.277,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.277,
+        "end": 2.29,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 2.29,
+        "end": 2.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.788,
+        "end": 2.84,
+        "type": "spacing"
+      },
+      {
+        "text": "Union",
+        "start": 2.84,
+        "end": 3.268,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.268,
+        "end": 3.32,
+        "type": "spacing"
+      },
+      {
+        "text": "went",
+        "start": 3.32,
+        "end": 3.539,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.539,
+        "end": 3.56,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 3.56,
+        "end": 3.764,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.764,
+        "end": 3.78,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 3.78,
+        "end": 3.88,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.88,
+        "end": 3.88,
+        "type": "spacing"
+      },
+      {
+        "text": "few",
+        "start": 3.88,
+        "end": 4.207,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.207,
+        "end": 4.28,
+        "type": "spacing"
+      },
+      {
+        "text": "thousand",
+        "start": 4.28,
+        "end": 4.708,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.708,
+        "end": 4.76,
+        "type": "spacing"
+      },
+      {
+        "text": "revolutionaries",
+        "start": 4.76,
+        "end": 5.706,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.706,
+        "end": 5.8,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 5.8,
+        "end": 5.964,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.964,
+        "end": 5.98,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 5.98,
+        "end": 6.109,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.109,
+        "end": 6.12,
+        "type": "spacing"
+      },
+      {
+        "text": "nuclear",
+        "start": 6.12,
+        "end": 6.638,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.638,
+        "end": 6.68,
+        "type": "spacing"
+      },
+      {
+        "text": "superpower",
+        "start": 6.68,
+        "end": 7.398,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.398,
+        "end": 7.67,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 7.67,
+        "end": 7.869,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.869,
+        "end": 7.88,
+        "type": "spacing"
+      },
+      {
+        "text": "then",
+        "start": 7.88,
+        "end": 8.158,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.158,
+        "end": 8.2,
+        "type": "spacing"
+      },
+      {
+        "text": "disappeared",
+        "start": 8.2,
+        "end": 8.808,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.808,
+        "end": 8.84,
+        "type": "spacing"
+      },
+      {
+        "text": "without",
+        "start": 8.84,
+        "end": 9.164,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.164,
+        "end": 9.18,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 9.18,
+        "end": 9.309,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.309,
+        "end": 9.32,
+        "type": "spacing"
+      },
+      {
+        "text": "war.",
+        "start": 9.32,
+        "end": 9.733,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.733,
+        "end": 10,
+        "type": "spacing"
+      },
+      {
+        "text": "Its",
+        "start": 10,
+        "end": 10.259,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.259,
+        "end": 10.28,
+        "type": "spacing"
+      },
+      {
+        "text": "borders",
+        "start": 10.28,
+        "end": 10.944,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.944,
+        "end": 11.08,
+        "type": "spacing"
+      },
+      {
+        "text": "still",
+        "start": 11.08,
+        "end": 11.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.448,
+        "end": 11.48,
+        "type": "spacing"
+      },
+      {
+        "text": "shape",
+        "start": 11.48,
+        "end": 11.804,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.804,
+        "end": 11.82,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 11.82,
+        "end": 12.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.008,
+        "end": 12.04,
+        "type": "spacing"
+      },
+      {
+        "text": "conflicts",
+        "start": 12.04,
+        "end": 12.506,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.506,
+        "end": 12.53,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 12.53,
+        "end": 12.677,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.677,
+        "end": 12.69,
+        "type": "spacing"
+      },
+      {
+        "text": "today,",
+        "start": 12.69,
+        "end": 13.181,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.181,
+        "end": 13.55,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 13.55,
+        "end": 13.815,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.815,
+        "end": 13.82,
+        "type": "spacing"
+      },
+      {
+        "text": "Ukraine",
+        "start": 13.82,
+        "end": 14.377,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.377,
+        "end": 14.44,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 14.44,
+        "end": 14.567,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.567,
+        "end": 14.57,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.57,
+        "end": 14.684,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.684,
+        "end": 14.7,
+        "type": "spacing"
+      },
+      {
+        "text": "Caucasus.",
+        "start": 14.7,
+        "end": 15.438,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.438,
+        "end": 15.96,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 15.96,
+        "end": 16.117,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.117,
+        "end": 16.13,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 16.13,
+        "end": 16.277,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.277,
+        "end": 16.29,
+        "type": "spacing"
+      },
+      {
+        "text": "question",
+        "start": 16.29,
+        "end": 16.736,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.736,
+        "end": 16.77,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 16.77,
+        "end": 16.907,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.907,
+        "end": 16.92,
+        "type": "spacing"
+      },
+      {
+        "text": "left",
+        "start": 16.92,
+        "end": 17.139,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.139,
+        "end": 17.16,
+        "type": "spacing"
+      },
+      {
+        "text": "behind",
+        "start": 17.16,
+        "end": 17.824,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.824,
+        "end": 17.96,
+        "type": "spacing"
+      },
+      {
+        "text": "still",
+        "start": 17.96,
+        "end": 18.297,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.297,
+        "end": 18.36,
+        "type": "spacing"
+      },
+      {
+        "text": "hangs",
+        "start": 18.36,
+        "end": 18.638,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.638,
+        "end": 18.68,
+        "type": "spacing"
+      },
+      {
+        "text": "over",
+        "start": 18.68,
+        "end": 18.968,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.968,
+        "end": 19,
+        "type": "spacing"
+      },
+      {
+        "text": "Moscow.",
+        "start": 19,
+        "end": 19.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.558,
+        "end": 19.81,
+        "type": "spacing"
+      },
+      {
+        "text": "What",
+        "start": 19.81,
+        "end": 20.099,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.099,
+        "end": 20.12,
+        "type": "spacing"
+      },
+      {
+        "text": "should",
+        "start": 20.12,
+        "end": 20.339,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.339,
+        "end": 20.36,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia",
+        "start": 20.36,
+        "end": 20.743,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.743,
+        "end": 20.78,
+        "type": "spacing"
+      },
+      {
+        "text": "be",
+        "start": 20.78,
+        "end": 21.263,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.263,
+        "end": 21.4,
+        "type": "spacing"
+      },
+      {
+        "text": "now",
+        "start": 21.4,
+        "end": 21.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.608,
+        "end": 21.64,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 21.64,
+        "end": 21.822,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.822,
+        "end": 21.83,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 21.83,
+        "end": 22.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.008,
+        "end": 22.04,
+        "type": "spacing"
+      },
+      {
+        "text": "empire",
+        "start": 22.04,
+        "end": 22.387,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.387,
+        "end": 22.44,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 22.44,
+        "end": 22.648,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.648,
+        "end": 22.68,
+        "type": "spacing"
+      },
+      {
+        "text": "gone?",
+        "start": 22.68,
+        "end": 23.099,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.099,
+        "end": 23.38,
+        "type": "spacing"
+      },
+      {
+        "text": "If",
+        "start": 23.38,
+        "end": 23.564,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.564,
+        "end": 23.58,
+        "type": "spacing"
+      },
+      {
+        "text": "you",
+        "start": 23.58,
+        "end": 23.709,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.709,
+        "end": 23.72,
+        "type": "spacing"
+      },
+      {
+        "text": "want",
+        "start": 23.72,
+        "end": 23.909,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.909,
+        "end": 23.92,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 23.92,
+        "end": 24.029,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.029,
+        "end": 24.04,
+        "type": "spacing"
+      },
+      {
+        "text": "know",
+        "start": 24.04,
+        "end": 24.259,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.259,
+        "end": 24.28,
+        "type": "spacing"
+      },
+      {
+        "text": "how",
+        "start": 24.28,
+        "end": 24.496,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.496,
+        "end": 24.53,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 24.53,
+        "end": 24.669,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.669,
+        "end": 24.68,
+        "type": "spacing"
+      },
+      {
+        "text": "Cold",
+        "start": 24.68,
+        "end": 24.979,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.979,
+        "end": 25,
+        "type": "spacing"
+      },
+      {
+        "text": "War",
+        "start": 25,
+        "end": 25.267,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.267,
+        "end": 25.32,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 25.32,
+        "end": 25.528,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.528,
+        "end": 25.56,
+        "type": "spacing"
+      },
+      {
+        "text": "fought",
+        "start": 25.56,
+        "end": 25.907,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.907,
+        "end": 25.96,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 25.96,
+        "end": 26.179,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.179,
+        "end": 26.2,
+        "type": "spacing"
+      },
+      {
+        "text": "oil",
+        "start": 26.2,
+        "end": 26.488,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.488,
+        "end": 26.52,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 26.52,
+        "end": 26.669,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.669,
+        "end": 26.68,
+        "type": "spacing"
+      },
+      {
+        "text": "money,",
+        "start": 26.68,
+        "end": 27.115,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.115,
+        "end": 27.33,
+        "type": "spacing"
+      },
+      {
+        "text": "watch",
+        "start": 27.33,
+        "end": 27.699,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.699,
+        "end": 27.72,
+        "type": "spacing"
+      },
+      {
+        "text": "our",
+        "start": 27.72,
+        "end": 27.884,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.884,
+        "end": 27.9,
+        "type": "spacing"
+      },
+      {
+        "text": "episode",
+        "start": 27.9,
+        "end": 28.398,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.398,
+        "end": 28.44,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 28.44,
+        "end": 28.567,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.567,
+        "end": 28.57,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 28.57,
+        "end": 28.676,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.676,
+        "end": 28.69,
+        "type": "spacing"
+      },
+      {
+        "text": "petrodollar",
+        "start": 28.69,
+        "end": 29.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.448,
+        "end": 29.48,
+        "type": "spacing"
+      },
+      {
+        "text": "next.",
+        "start": 29.48,
+        "end": 29.98,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.98,
+        "end": 30.17,
+        "type": "spacing"
+      },
+      {
+        "text": "Thanks",
+        "start": 30.17,
+        "end": 30.506,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.506,
+        "end": 30.53,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 30.53,
+        "end": 30.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.728,
+        "end": 30.76,
+        "type": "spacing"
+      },
+      {
+        "text": "watching.",
+        "start": 30.76,
+        "end": 31.169,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "5743abab9cc60bcdae48",
+    "audio_duration_secs": 31.518
+  }
+]

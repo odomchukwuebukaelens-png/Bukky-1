@@ -1,0 +1,857 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "On the second of February, nineteen forty three, the last Germans in Stalingrad surrendered. Ninety one thousand prisoners marched into captivity. That summer, at Kursk, the Germans tried one last great offensive, in the largest tank battle in history, and failed. From now on, the Red Army only moved one way, west. In nineteen forty four, Operation Bagration destroyed an entire German army group in Belarus in a matter of weeks.",
+    "words": [
+      {
+        "text": "On",
+        "start": 0.18,
+        "end": 0.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.364,
+        "end": 0.38,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.38,
+        "end": 0.51,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.51,
+        "end": 0.52,
+        "type": "spacing"
+      },
+      {
+        "text": "second",
+        "start": 0.52,
+        "end": 0.816,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.816,
+        "end": 0.85,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 0.85,
+        "end": 0.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.997,
+        "end": 1.01,
+        "type": "spacing"
+      },
+      {
+        "text": "February,",
+        "start": 1.01,
+        "end": 1.56,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.56,
+        "end": 1.56,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 1.56,
+        "end": 1.929,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.929,
+        "end": 1.96,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 1.96,
+        "end": 2.269,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.269,
+        "end": 2.28,
+        "type": "spacing"
+      },
+      {
+        "text": "three,",
+        "start": 2.28,
+        "end": 2.73,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.73,
+        "end": 3.02,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 3.02,
+        "end": 3.229,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.229,
+        "end": 3.24,
+        "type": "spacing"
+      },
+      {
+        "text": "last",
+        "start": 3.24,
+        "end": 3.518,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.518,
+        "end": 3.56,
+        "type": "spacing"
+      },
+      {
+        "text": "Germans",
+        "start": 3.56,
+        "end": 4.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.008,
+        "end": 4.04,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 4.04,
+        "end": 4.189,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.189,
+        "end": 4.2,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalingrad",
+        "start": 4.2,
+        "end": 4.927,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.927,
+        "end": 5,
+        "type": "spacing"
+      },
+      {
+        "text": "surrendered.",
+        "start": 5,
+        "end": 5.876,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.876,
+        "end": 5.96,
+        "type": "spacing"
+      },
+      {
+        "text": "Ninety",
+        "start": 5.96,
+        "end": 6.291,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.291,
+        "end": 6.31,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 6.31,
+        "end": 6.547,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.547,
+        "end": 6.6,
+        "type": "spacing"
+      },
+      {
+        "text": "thousand",
+        "start": 6.6,
+        "end": 7.107,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.107,
+        "end": 7.16,
+        "type": "spacing"
+      },
+      {
+        "text": "prisoners",
+        "start": 7.16,
+        "end": 7.587,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.587,
+        "end": 7.64,
+        "type": "spacing"
+      },
+      {
+        "text": "marched",
+        "start": 7.64,
+        "end": 8.019,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.019,
+        "end": 8.04,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 8.04,
+        "end": 8.269,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.269,
+        "end": 8.28,
+        "type": "spacing"
+      },
+      {
+        "text": "captivity.",
+        "start": 8.28,
+        "end": 9.064,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.064,
+        "end": 9.26,
+        "type": "spacing"
+      },
+      {
+        "text": "That",
+        "start": 9.26,
+        "end": 9.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.598,
+        "end": 9.64,
+        "type": "spacing"
+      },
+      {
+        "text": "summer,",
+        "start": 9.64,
+        "end": 10.04,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.04,
+        "end": 10.04,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 10.04,
+        "end": 10.307,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.307,
+        "end": 10.36,
+        "type": "spacing"
+      },
+      {
+        "text": "Kursk,",
+        "start": 10.36,
+        "end": 10.918,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.918,
+        "end": 11.18,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 11.18,
+        "end": 11.33,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.33,
+        "end": 11.33,
+        "type": "spacing"
+      },
+      {
+        "text": "Germans",
+        "start": 11.33,
+        "end": 11.768,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.768,
+        "end": 11.8,
+        "type": "spacing"
+      },
+      {
+        "text": "tried",
+        "start": 11.8,
+        "end": 12.158,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.158,
+        "end": 12.2,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 12.2,
+        "end": 12.467,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.467,
+        "end": 12.52,
+        "type": "spacing"
+      },
+      {
+        "text": "last",
+        "start": 12.52,
+        "end": 12.798,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.798,
+        "end": 12.84,
+        "type": "spacing"
+      },
+      {
+        "text": "great",
+        "start": 12.84,
+        "end": 13.102,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.102,
+        "end": 13.11,
+        "type": "spacing"
+      },
+      {
+        "text": "offensive,",
+        "start": 13.11,
+        "end": 13.8,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.8,
+        "end": 14.06,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 14.06,
+        "end": 14.24,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.24,
+        "end": 14.24,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.24,
+        "end": 14.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.349,
+        "end": 14.36,
+        "type": "spacing"
+      },
+      {
+        "text": "largest",
+        "start": 14.36,
+        "end": 14.787,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.787,
+        "end": 14.84,
+        "type": "spacing"
+      },
+      {
+        "text": "tank",
+        "start": 14.84,
+        "end": 15.118,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.118,
+        "end": 15.16,
+        "type": "spacing"
+      },
+      {
+        "text": "battle",
+        "start": 15.16,
+        "end": 15.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.448,
+        "end": 15.48,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 15.48,
+        "end": 15.636,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.636,
+        "end": 15.65,
+        "type": "spacing"
+      },
+      {
+        "text": "history,",
+        "start": 15.65,
+        "end": 16.279,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.279,
+        "end": 16.28,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 16.28,
+        "end": 16.488,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.488,
+        "end": 16.52,
+        "type": "spacing"
+      },
+      {
+        "text": "failed.",
+        "start": 16.52,
+        "end": 16.991,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.991,
+        "end": 17.27,
+        "type": "spacing"
+      },
+      {
+        "text": "From",
+        "start": 17.27,
+        "end": 17.494,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.494,
+        "end": 17.5,
+        "type": "spacing"
+      },
+      {
+        "text": "now",
+        "start": 17.5,
+        "end": 17.747,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.747,
+        "end": 17.8,
+        "type": "spacing"
+      },
+      {
+        "text": "on,",
+        "start": 17.8,
+        "end": 18.118,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.118,
+        "end": 18.32,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 18.32,
+        "end": 18.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.479,
+        "end": 18.48,
+        "type": "spacing"
+      },
+      {
+        "text": "Red",
+        "start": 18.48,
+        "end": 18.738,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.738,
+        "end": 18.76,
+        "type": "spacing"
+      },
+      {
+        "text": "Army",
+        "start": 18.76,
+        "end": 19.107,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.107,
+        "end": 19.16,
+        "type": "spacing"
+      },
+      {
+        "text": "only",
+        "start": 19.16,
+        "end": 19.396,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.396,
+        "end": 19.41,
+        "type": "spacing"
+      },
+      {
+        "text": "moved",
+        "start": 19.41,
+        "end": 19.765,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.765,
+        "end": 19.81,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 19.81,
+        "end": 19.949,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.949,
+        "end": 19.96,
+        "type": "spacing"
+      },
+      {
+        "text": "way,",
+        "start": 19.96,
+        "end": 20.337,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.337,
+        "end": 20.6,
+        "type": "spacing"
+      },
+      {
+        "text": "west.",
+        "start": 20.6,
+        "end": 21.437,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.437,
+        "end": 21.48,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 21.48,
+        "end": 21.636,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.636,
+        "end": 21.65,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 21.65,
+        "end": 22.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.008,
+        "end": 22.04,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 22.04,
+        "end": 22.436,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.436,
+        "end": 22.45,
+        "type": "spacing"
+      },
+      {
+        "text": "four,",
+        "start": 22.45,
+        "end": 23.104,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.104,
+        "end": 23.17,
+        "type": "spacing"
+      },
+      {
+        "text": "Operation",
+        "start": 23.17,
+        "end": 23.775,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.775,
+        "end": 23.81,
+        "type": "spacing"
+      },
+      {
+        "text": "Bagration",
+        "start": 23.81,
+        "end": 24.467,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.467,
+        "end": 24.52,
+        "type": "spacing"
+      },
+      {
+        "text": "destroyed",
+        "start": 24.52,
+        "end": 24.96,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.96,
+        "end": 24.99,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 24.99,
+        "end": 25.09,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.09,
+        "end": 25.09,
+        "type": "spacing"
+      },
+      {
+        "text": "entire",
+        "start": 25.09,
+        "end": 25.646,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.646,
+        "end": 25.72,
+        "type": "spacing"
+      },
+      {
+        "text": "German",
+        "start": 25.72,
+        "end": 26.088,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.088,
+        "end": 26.12,
+        "type": "spacing"
+      },
+      {
+        "text": "army",
+        "start": 26.12,
+        "end": 26.356,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.356,
+        "end": 26.37,
+        "type": "spacing"
+      },
+      {
+        "text": "group",
+        "start": 26.37,
+        "end": 26.658,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.658,
+        "end": 26.68,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 26.68,
+        "end": 26.836,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.836,
+        "end": 26.85,
+        "type": "spacing"
+      },
+      {
+        "text": "Belarus",
+        "start": 26.85,
+        "end": 27.385,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.385,
+        "end": 27.48,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 27.48,
+        "end": 27.621,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.621,
+        "end": 27.63,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 27.63,
+        "end": 27.709,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.709,
+        "end": 27.72,
+        "type": "spacing"
+      },
+      {
+        "text": "matter",
+        "start": 27.72,
+        "end": 28.036,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.036,
+        "end": 28.05,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 28.05,
+        "end": 28.189,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.189,
+        "end": 28.2,
+        "type": "spacing"
+      },
+      {
+        "text": "weeks.",
+        "start": 28.2,
+        "end": 28.674,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "43a4676ac07eec8aa7b6",
+    "audio_duration_secs": 29.036
+  }
+]

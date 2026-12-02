@@ -1,0 +1,977 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Brezhnev died in nineteen eighty two. His two successors were old and sick, and both died within three years. Then, in March nineteen eighty five, the party chose a young leader, Mikhail Gorbachev, just fifty four years old. Gorbachev knew the system was failing. He launched perestroika, rebuilding the economy, and glasnost, openness. But almost at once, two disasters struck. In nineteen eighty six, the price of oil collapsed by more than half, and Moscow's main source of money dried up.",
+    "words": [
+      {
+        "text": "Brezhnev",
+        "start": 0.12,
+        "end": 0.798,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.798,
+        "end": 0.84,
+        "type": "spacing"
+      },
+      {
+        "text": "died",
+        "start": 0.84,
+        "end": 1.118,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.118,
+        "end": 1.16,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 1.16,
+        "end": 1.324,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.324,
+        "end": 1.34,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 1.34,
+        "end": 1.747,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.747,
+        "end": 1.8,
+        "type": "spacing"
+      },
+      {
+        "text": "eighty",
+        "start": 1.8,
+        "end": 2.036,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.036,
+        "end": 2.05,
+        "type": "spacing"
+      },
+      {
+        "text": "two.",
+        "start": 2.05,
+        "end": 2.525,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.525,
+        "end": 2.835,
+        "type": "spacing"
+      },
+      {
+        "text": "His",
+        "start": 2.835,
+        "end": 3.052,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.052,
+        "end": 3.074,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 3.074,
+        "end": 3.34,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.34,
+        "end": 3.394,
+        "type": "spacing"
+      },
+      {
+        "text": "successors",
+        "start": 3.394,
+        "end": 3.98,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.98,
+        "end": 4.033,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 4.033,
+        "end": 4.251,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.251,
+        "end": 4.272,
+        "type": "spacing"
+      },
+      {
+        "text": "old",
+        "start": 4.272,
+        "end": 4.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.598,
+        "end": 4.672,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 4.672,
+        "end": 4.879,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.879,
+        "end": 4.911,
+        "type": "spacing"
+      },
+      {
+        "text": "sick,",
+        "start": 4.911,
+        "end": 5.389,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.389,
+        "end": 5.59,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 5.59,
+        "end": 5.779,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.779,
+        "end": 5.79,
+        "type": "spacing"
+      },
+      {
+        "text": "both",
+        "start": 5.79,
+        "end": 6.148,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.148,
+        "end": 6.19,
+        "type": "spacing"
+      },
+      {
+        "text": "died",
+        "start": 6.19,
+        "end": 6.468,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.468,
+        "end": 6.51,
+        "type": "spacing"
+      },
+      {
+        "text": "within",
+        "start": 6.51,
+        "end": 6.878,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.878,
+        "end": 6.91,
+        "type": "spacing"
+      },
+      {
+        "text": "three",
+        "start": 6.91,
+        "end": 7.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.128,
+        "end": 7.15,
+        "type": "spacing"
+      },
+      {
+        "text": "years.",
+        "start": 7.15,
+        "end": 7.723,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.723,
+        "end": 8.04,
+        "type": "spacing"
+      },
+      {
+        "text": "Then,",
+        "start": 8.04,
+        "end": 8.503,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.503,
+        "end": 8.505,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 8.505,
+        "end": 8.653,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.653,
+        "end": 8.664,
+        "type": "spacing"
+      },
+      {
+        "text": "March",
+        "start": 8.664,
+        "end": 9.08,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.08,
+        "end": 9.144,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 9.144,
+        "end": 9.511,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.511,
+        "end": 9.543,
+        "type": "spacing"
+      },
+      {
+        "text": "eighty",
+        "start": 9.543,
+        "end": 9.784,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.784,
+        "end": 9.8,
+        "type": "spacing"
+      },
+      {
+        "text": "five,",
+        "start": 9.8,
+        "end": 10.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.598,
+        "end": 10.661,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 10.661,
+        "end": 10.817,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.817,
+        "end": 10.83,
+        "type": "spacing"
+      },
+      {
+        "text": "party",
+        "start": 10.83,
+        "end": 11.189,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.189,
+        "end": 11.22,
+        "type": "spacing"
+      },
+      {
+        "text": "chose",
+        "start": 11.22,
+        "end": 11.526,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.526,
+        "end": 11.55,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 11.55,
+        "end": 11.689,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.689,
+        "end": 11.7,
+        "type": "spacing"
+      },
+      {
+        "text": "young",
+        "start": 11.7,
+        "end": 11.978,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.978,
+        "end": 12.02,
+        "type": "spacing"
+      },
+      {
+        "text": "leader,",
+        "start": 12.02,
+        "end": 12.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.448,
+        "end": 12.9,
+        "type": "spacing"
+      },
+      {
+        "text": "Mikhail",
+        "start": 12.9,
+        "end": 13.296,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.296,
+        "end": 13.31,
+        "type": "spacing"
+      },
+      {
+        "text": "Gorbachev,",
+        "start": 13.31,
+        "end": 14.163,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.163,
+        "end": 14.35,
+        "type": "spacing"
+      },
+      {
+        "text": "just",
+        "start": 14.35,
+        "end": 14.632,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.632,
+        "end": 14.654,
+        "type": "spacing"
+      },
+      {
+        "text": "fifty",
+        "start": 14.654,
+        "end": 14.974,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.974,
+        "end": 14.99,
+        "type": "spacing"
+      },
+      {
+        "text": "four",
+        "start": 14.99,
+        "end": 15.271,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.271,
+        "end": 15.292,
+        "type": "spacing"
+      },
+      {
+        "text": "years",
+        "start": 15.292,
+        "end": 15.59,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.59,
+        "end": 15.612,
+        "type": "spacing"
+      },
+      {
+        "text": "old.",
+        "start": 15.612,
+        "end": 16.111,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.111,
+        "end": 16.5,
+        "type": "spacing"
+      },
+      {
+        "text": "Gorbachev",
+        "start": 16.5,
+        "end": 17.168,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.168,
+        "end": 17.21,
+        "type": "spacing"
+      },
+      {
+        "text": "knew",
+        "start": 17.21,
+        "end": 17.461,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.461,
+        "end": 17.48,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 17.48,
+        "end": 17.607,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.607,
+        "end": 17.62,
+        "type": "spacing"
+      },
+      {
+        "text": "system",
+        "start": 17.62,
+        "end": 17.934,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.934,
+        "end": 17.95,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 17.95,
+        "end": 18.138,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.138,
+        "end": 18.17,
+        "type": "spacing"
+      },
+      {
+        "text": "failing.",
+        "start": 18.17,
+        "end": 18.677,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.677,
+        "end": 19.1,
+        "type": "spacing"
+      },
+      {
+        "text": "He",
+        "start": 19.1,
+        "end": 19.337,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.337,
+        "end": 19.37,
+        "type": "spacing"
+      },
+      {
+        "text": "launched",
+        "start": 19.37,
+        "end": 19.801,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.801,
+        "end": 19.844,
+        "type": "spacing"
+      },
+      {
+        "text": "perestroika,",
+        "start": 19.844,
+        "end": 20.933,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.933,
+        "end": 20.98,
+        "type": "spacing"
+      },
+      {
+        "text": "rebuilding",
+        "start": 20.98,
+        "end": 21.532,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.532,
+        "end": 21.55,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 21.55,
+        "end": 21.655,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.655,
+        "end": 21.66,
+        "type": "spacing"
+      },
+      {
+        "text": "economy,",
+        "start": 21.66,
+        "end": 22.525,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.525,
+        "end": 22.57,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 22.57,
+        "end": 22.724,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.724,
+        "end": 22.74,
+        "type": "spacing"
+      },
+      {
+        "text": "glasnost,",
+        "start": 22.74,
+        "end": 23.718,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.718,
+        "end": 23.76,
+        "type": "spacing"
+      },
+      {
+        "text": "openness.",
+        "start": 23.76,
+        "end": 24.617,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.617,
+        "end": 24.8,
+        "type": "spacing"
+      },
+      {
+        "text": "But",
+        "start": 24.8,
+        "end": 25.063,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.063,
+        "end": 25.115,
+        "type": "spacing"
+      },
+      {
+        "text": "almost",
+        "start": 25.115,
+        "end": 25.465,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.465,
+        "end": 25.52,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 25.52,
+        "end": 25.667,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.667,
+        "end": 25.68,
+        "type": "spacing"
+      },
+      {
+        "text": "once,",
+        "start": 25.68,
+        "end": 26.409,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.409,
+        "end": 26.472,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 26.472,
+        "end": 26.68,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.68,
+        "end": 26.712,
+        "type": "spacing"
+      },
+      {
+        "text": "disasters",
+        "start": 26.712,
+        "end": 27.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.319,
+        "end": 27.351,
+        "type": "spacing"
+      },
+      {
+        "text": "struck.",
+        "start": 27.351,
+        "end": 28.108,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.108,
+        "end": 28.15,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 28.15,
+        "end": 28.314,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.314,
+        "end": 28.33,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 28.33,
+        "end": 28.737,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.737,
+        "end": 28.79,
+        "type": "spacing"
+      },
+      {
+        "text": "eighty",
+        "start": 28.79,
+        "end": 29.026,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.026,
+        "end": 29.04,
+        "type": "spacing"
+      },
+      {
+        "text": "six,",
+        "start": 29.04,
+        "end": 29.787,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.787,
+        "end": 29.83,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 29.83,
+        "end": 29.986,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.986,
+        "end": 30,
+        "type": "spacing"
+      },
+      {
+        "text": "price",
+        "start": 30,
+        "end": 30.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.288,
+        "end": 30.31,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 30.31,
+        "end": 30.517,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.517,
+        "end": 30.55,
+        "type": "spacing"
+      },
+      {
+        "text": "oil",
+        "start": 30.55,
+        "end": 30.88,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.88,
+        "end": 30.944,
+        "type": "spacing"
+      },
+      {
+        "text": "collapsed",
+        "start": 30.944,
+        "end": 31.53,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.53,
+        "end": 31.583,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 31.583,
+        "end": 31.737,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.737,
+        "end": 31.75,
+        "type": "spacing"
+      },
+      {
+        "text": "more",
+        "start": 31.75,
+        "end": 31.943,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.943,
+        "end": 31.943,
+        "type": "spacing"
+      },
+      {
+        "text": "than",
+        "start": 31.943,
+        "end": 32.201,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.201,
+        "end": 32.222,
+        "type": "spacing"
+      },
+      {
+        "text": "half,",
+        "start": 32.222,
+        "end": 32.84,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.84,
+        "end": 32.861,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 32.861,
+        "end": 33.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.128,
+        "end": 33.18,
+        "type": "spacing"
+      },
+      {
+        "text": "Moscow's",
+        "start": 33.18,
+        "end": 33.724,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.724,
+        "end": 33.74,
+        "type": "spacing"
+      },
+      {
+        "text": "main",
+        "start": 33.74,
+        "end": 34.018,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.018,
+        "end": 34.06,
+        "type": "spacing"
+      },
+      {
+        "text": "source",
+        "start": 34.06,
+        "end": 34.369,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.369,
+        "end": 34.38,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 34.38,
+        "end": 34.536,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.536,
+        "end": 34.55,
+        "type": "spacing"
+      },
+      {
+        "text": "money",
+        "start": 34.55,
+        "end": 34.908,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.908,
+        "end": 34.94,
+        "type": "spacing"
+      },
+      {
+        "text": "dried",
+        "start": 34.94,
+        "end": 35.228,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.228,
+        "end": 35.26,
+        "type": "spacing"
+      },
+      {
+        "text": "up.",
+        "start": 35.26,
+        "end": 35.684,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "aa3daab74a0999cf9efb",
+    "audio_duration_secs": 35.776
+  }
+]

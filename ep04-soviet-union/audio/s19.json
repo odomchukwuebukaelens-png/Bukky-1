@@ -1,0 +1,917 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Behind the front, something extraordinary was happening. About fifteen hundred factories were taken apart, loaded onto trains, and moved east to the Urals and Siberia. They were rebuilt in the snow, sometimes before the walls and roofs were finished. Within a year, these factories were producing more tanks than Germany. And from across the oceans came help. American Lend-Lease sent hundreds of thousands of trucks, thousands of aircraft, food, and fuel through Murmansk, Iran, and Vladivostok.",
+    "words": [
+      {
+        "text": "Behind",
+        "start": 0.17,
+        "end": 0.568,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.568,
+        "end": 0.6,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.6,
+        "end": 0.757,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.757,
+        "end": 0.77,
+        "type": "spacing"
+      },
+      {
+        "text": "front,",
+        "start": 0.77,
+        "end": 1.476,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.476,
+        "end": 1.56,
+        "type": "spacing"
+      },
+      {
+        "text": "something",
+        "start": 1.56,
+        "end": 2.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.008,
+        "end": 2.04,
+        "type": "spacing"
+      },
+      {
+        "text": "extraordinary",
+        "start": 2.04,
+        "end": 2.808,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.808,
+        "end": 2.84,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 2.84,
+        "end": 3.048,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.048,
+        "end": 3.08,
+        "type": "spacing"
+      },
+      {
+        "text": "happening.",
+        "start": 3.08,
+        "end": 3.816,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.816,
+        "end": 3.88,
+        "type": "spacing"
+      },
+      {
+        "text": "About",
+        "start": 3.88,
+        "end": 4.237,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.237,
+        "end": 4.28,
+        "type": "spacing"
+      },
+      {
+        "text": "fifteen",
+        "start": 4.28,
+        "end": 4.766,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.766,
+        "end": 4.84,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 4.84,
+        "end": 5.183,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.183,
+        "end": 5.235,
+        "type": "spacing"
+      },
+      {
+        "text": "factories",
+        "start": 5.235,
+        "end": 5.762,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.762,
+        "end": 5.794,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 5.794,
+        "end": 6.012,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.012,
+        "end": 6.034,
+        "type": "spacing"
+      },
+      {
+        "text": "taken",
+        "start": 6.034,
+        "end": 6.311,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.311,
+        "end": 6.34,
+        "type": "spacing"
+      },
+      {
+        "text": "apart,",
+        "start": 6.34,
+        "end": 7.095,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.095,
+        "end": 7.16,
+        "type": "spacing"
+      },
+      {
+        "text": "loaded",
+        "start": 7.16,
+        "end": 7.521,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.521,
+        "end": 7.553,
+        "type": "spacing"
+      },
+      {
+        "text": "onto",
+        "start": 7.553,
+        "end": 7.84,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.84,
+        "end": 7.872,
+        "type": "spacing"
+      },
+      {
+        "text": "trains,",
+        "start": 7.872,
+        "end": 8.511,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.511,
+        "end": 8.512,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 8.512,
+        "end": 8.72,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.72,
+        "end": 8.751,
+        "type": "spacing"
+      },
+      {
+        "text": "moved",
+        "start": 8.751,
+        "end": 9.088,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.088,
+        "end": 9.151,
+        "type": "spacing"
+      },
+      {
+        "text": "east",
+        "start": 9.151,
+        "end": 9.665,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.665,
+        "end": 9.79,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 9.79,
+        "end": 9.962,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.962,
+        "end": 9.98,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 9.98,
+        "end": 10.114,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.114,
+        "end": 10.13,
+        "type": "spacing"
+      },
+      {
+        "text": "Urals",
+        "start": 10.13,
+        "end": 10.666,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.666,
+        "end": 10.75,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 10.75,
+        "end": 10.958,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.958,
+        "end": 10.99,
+        "type": "spacing"
+      },
+      {
+        "text": "Siberia.",
+        "start": 10.99,
+        "end": 11.929,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.929,
+        "end": 11.95,
+        "type": "spacing"
+      },
+      {
+        "text": "They",
+        "start": 11.95,
+        "end": 12.143,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.143,
+        "end": 12.143,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 12.143,
+        "end": 12.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.364,
+        "end": 12.37,
+        "type": "spacing"
+      },
+      {
+        "text": "rebuilt",
+        "start": 12.37,
+        "end": 12.819,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.819,
+        "end": 12.83,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 12.83,
+        "end": 12.979,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.979,
+        "end": 12.99,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.99,
+        "end": 13.102,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.102,
+        "end": 13.102,
+        "type": "spacing"
+      },
+      {
+        "text": "snow,",
+        "start": 13.102,
+        "end": 13.827,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.827,
+        "end": 13.87,
+        "type": "spacing"
+      },
+      {
+        "text": "sometimes",
+        "start": 13.87,
+        "end": 14.446,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.446,
+        "end": 14.51,
+        "type": "spacing"
+      },
+      {
+        "text": "before",
+        "start": 14.51,
+        "end": 14.841,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.841,
+        "end": 14.86,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.86,
+        "end": 14.993,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.993,
+        "end": 15.01,
+        "type": "spacing"
+      },
+      {
+        "text": "walls",
+        "start": 15.01,
+        "end": 15.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.357,
+        "end": 15.39,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 15.39,
+        "end": 15.546,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.546,
+        "end": 15.56,
+        "type": "spacing"
+      },
+      {
+        "text": "roofs",
+        "start": 15.56,
+        "end": 15.922,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.922,
+        "end": 15.945,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 15.945,
+        "end": 16.162,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.162,
+        "end": 16.184,
+        "type": "spacing"
+      },
+      {
+        "text": "finished.",
+        "start": 16.184,
+        "end": 16.739,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.739,
+        "end": 17.143,
+        "type": "spacing"
+      },
+      {
+        "text": "Within",
+        "start": 17.143,
+        "end": 17.457,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.457,
+        "end": 17.47,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 17.47,
+        "end": 17.542,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.542,
+        "end": 17.55,
+        "type": "spacing"
+      },
+      {
+        "text": "year,",
+        "start": 17.55,
+        "end": 18.14,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.14,
+        "end": 18.182,
+        "type": "spacing"
+      },
+      {
+        "text": "these",
+        "start": 18.182,
+        "end": 18.46,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.46,
+        "end": 18.502,
+        "type": "spacing"
+      },
+      {
+        "text": "factories",
+        "start": 18.502,
+        "end": 18.95,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.95,
+        "end": 18.982,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 18.982,
+        "end": 19.136,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.136,
+        "end": 19.141,
+        "type": "spacing"
+      },
+      {
+        "text": "producing",
+        "start": 19.141,
+        "end": 19.648,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.648,
+        "end": 19.701,
+        "type": "spacing"
+      },
+      {
+        "text": "more",
+        "start": 19.701,
+        "end": 19.979,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.979,
+        "end": 20.021,
+        "type": "spacing"
+      },
+      {
+        "text": "tanks",
+        "start": 20.021,
+        "end": 20.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.357,
+        "end": 20.42,
+        "type": "spacing"
+      },
+      {
+        "text": "than",
+        "start": 20.42,
+        "end": 20.639,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.639,
+        "end": 20.66,
+        "type": "spacing"
+      },
+      {
+        "text": "Germany.",
+        "start": 20.66,
+        "end": 21.219,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.219,
+        "end": 21.46,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 21.46,
+        "end": 21.668,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.668,
+        "end": 21.7,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 21.7,
+        "end": 21.889,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.889,
+        "end": 21.9,
+        "type": "spacing"
+      },
+      {
+        "text": "across",
+        "start": 21.9,
+        "end": 22.236,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.236,
+        "end": 22.27,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 22.27,
+        "end": 22.416,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.416,
+        "end": 22.43,
+        "type": "spacing"
+      },
+      {
+        "text": "oceans",
+        "start": 22.43,
+        "end": 22.885,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.885,
+        "end": 22.98,
+        "type": "spacing"
+      },
+      {
+        "text": "came",
+        "start": 22.98,
+        "end": 23.272,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.272,
+        "end": 23.32,
+        "type": "spacing"
+      },
+      {
+        "text": "help.",
+        "start": 23.32,
+        "end": 23.771,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.771,
+        "end": 24.09,
+        "type": "spacing"
+      },
+      {
+        "text": "American",
+        "start": 24.09,
+        "end": 24.628,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.628,
+        "end": 24.66,
+        "type": "spacing"
+      },
+      {
+        "text": "Lend-Lease",
+        "start": 24.66,
+        "end": 25.514,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.514,
+        "end": 25.62,
+        "type": "spacing"
+      },
+      {
+        "text": "sent",
+        "start": 25.62,
+        "end": 25.952,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.952,
+        "end": 26.015,
+        "type": "spacing"
+      },
+      {
+        "text": "hundreds",
+        "start": 26.015,
+        "end": 26.316,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.316,
+        "end": 26.34,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 26.34,
+        "end": 26.542,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.542,
+        "end": 26.574,
+        "type": "spacing"
+      },
+      {
+        "text": "thousands",
+        "start": 26.574,
+        "end": 27.029,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.029,
+        "end": 27.05,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 27.05,
+        "end": 27.214,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.214,
+        "end": 27.23,
+        "type": "spacing"
+      },
+      {
+        "text": "trucks,",
+        "start": 27.23,
+        "end": 28.029,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.029,
+        "end": 28.093,
+        "type": "spacing"
+      },
+      {
+        "text": "thousands",
+        "start": 28.093,
+        "end": 28.527,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.527,
+        "end": 28.54,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 28.54,
+        "end": 28.641,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.641,
+        "end": 28.652,
+        "type": "spacing"
+      },
+      {
+        "text": "aircraft,",
+        "start": 28.652,
+        "end": 29.489,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.489,
+        "end": 29.531,
+        "type": "spacing"
+      },
+      {
+        "text": "food,",
+        "start": 29.531,
+        "end": 30.011,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.011,
+        "end": 30.011,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 30.011,
+        "end": 30.16,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.16,
+        "end": 30.171,
+        "type": "spacing"
+      },
+      {
+        "text": "fuel",
+        "start": 30.171,
+        "end": 30.823,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.823,
+        "end": 30.97,
+        "type": "spacing"
+      },
+      {
+        "text": "through",
+        "start": 30.97,
+        "end": 31.247,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.247,
+        "end": 31.26,
+        "type": "spacing"
+      },
+      {
+        "text": "Murmansk,",
+        "start": 31.26,
+        "end": 32.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.128,
+        "end": 32.17,
+        "type": "spacing"
+      },
+      {
+        "text": "Iran,",
+        "start": 32.17,
+        "end": 32.897,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.897,
+        "end": 32.9,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 32.9,
+        "end": 33.054,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.054,
+        "end": 33.07,
+        "type": "spacing"
+      },
+      {
+        "text": "Vladivostok.",
+        "start": 33.07,
+        "end": 34.101,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "4185984d5fb180d7958d",
+    "audio_duration_secs": 34.287
+  }
+]

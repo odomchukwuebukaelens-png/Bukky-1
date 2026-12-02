@@ -1,0 +1,821 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "By autumn, the Germans had surrounded Leningrad and stood at the gates of Moscow. Leningrad would be besieged for nearly nine hundred days. About a million civilians died there, most of them from hunger. In Moscow, government offices were already being evacuated, but Stalin stayed, and in December nineteen forty one, in temperatures of minus thirty, fresh Siberian divisions counterattacked. For the first time, the German army retreated.",
+    "words": [
+      {
+        "text": "By",
+        "start": 0.49,
+        "end": 0.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.728,
+        "end": 0.76,
+        "type": "spacing"
+      },
+      {
+        "text": "autumn,",
+        "start": 0.76,
+        "end": 1.437,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.437,
+        "end": 1.48,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 1.48,
+        "end": 1.629,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.629,
+        "end": 1.64,
+        "type": "spacing"
+      },
+      {
+        "text": "Germans",
+        "start": 1.64,
+        "end": 2.087,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.087,
+        "end": 2.12,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 2.12,
+        "end": 2.268,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.268,
+        "end": 2.28,
+        "type": "spacing"
+      },
+      {
+        "text": "surrounded",
+        "start": 2.28,
+        "end": 2.801,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.801,
+        "end": 2.834,
+        "type": "spacing"
+      },
+      {
+        "text": "Leningrad",
+        "start": 2.834,
+        "end": 3.596,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.596,
+        "end": 3.712,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 3.712,
+        "end": 3.92,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.92,
+        "end": 3.951,
+        "type": "spacing"
+      },
+      {
+        "text": "stood",
+        "start": 3.951,
+        "end": 4.17,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.17,
+        "end": 4.191,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 4.191,
+        "end": 4.332,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.332,
+        "end": 4.34,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 4.34,
+        "end": 4.42,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.42,
+        "end": 4.43,
+        "type": "spacing"
+      },
+      {
+        "text": "gates",
+        "start": 4.43,
+        "end": 4.671,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.671,
+        "end": 4.7,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 4.7,
+        "end": 4.879,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.879,
+        "end": 4.91,
+        "type": "spacing"
+      },
+      {
+        "text": "Moscow.",
+        "start": 4.91,
+        "end": 5.468,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.468,
+        "end": 5.93,
+        "type": "spacing"
+      },
+      {
+        "text": "Leningrad",
+        "start": 5.93,
+        "end": 6.596,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.596,
+        "end": 6.67,
+        "type": "spacing"
+      },
+      {
+        "text": "would",
+        "start": 6.67,
+        "end": 6.825,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.825,
+        "end": 6.825,
+        "type": "spacing"
+      },
+      {
+        "text": "be",
+        "start": 6.825,
+        "end": 6.964,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.964,
+        "end": 6.985,
+        "type": "spacing"
+      },
+      {
+        "text": "besieged",
+        "start": 6.985,
+        "end": 7.591,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.591,
+        "end": 7.624,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 7.624,
+        "end": 7.831,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.831,
+        "end": 7.863,
+        "type": "spacing"
+      },
+      {
+        "text": "nearly",
+        "start": 7.863,
+        "end": 8.156,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.156,
+        "end": 8.19,
+        "type": "spacing"
+      },
+      {
+        "text": "nine",
+        "start": 8.19,
+        "end": 8.48,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.48,
+        "end": 8.502,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 8.502,
+        "end": 8.848,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.848,
+        "end": 8.901,
+        "type": "spacing"
+      },
+      {
+        "text": "days.",
+        "start": 8.901,
+        "end": 9.445,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.445,
+        "end": 9.83,
+        "type": "spacing"
+      },
+      {
+        "text": "About",
+        "start": 9.83,
+        "end": 10.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.129,
+        "end": 10.14,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 10.14,
+        "end": 10.249,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.249,
+        "end": 10.26,
+        "type": "spacing"
+      },
+      {
+        "text": "million",
+        "start": 10.26,
+        "end": 10.607,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.607,
+        "end": 10.66,
+        "type": "spacing"
+      },
+      {
+        "text": "civilians",
+        "start": 10.66,
+        "end": 11.226,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.226,
+        "end": 11.3,
+        "type": "spacing"
+      },
+      {
+        "text": "died",
+        "start": 11.3,
+        "end": 11.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.577,
+        "end": 11.62,
+        "type": "spacing"
+      },
+      {
+        "text": "there,",
+        "start": 11.62,
+        "end": 11.973,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.973,
+        "end": 12.333,
+        "type": "spacing"
+      },
+      {
+        "text": "most",
+        "start": 12.333,
+        "end": 12.556,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.556,
+        "end": 12.58,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 12.58,
+        "end": 12.657,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.657,
+        "end": 12.67,
+        "type": "spacing"
+      },
+      {
+        "text": "them",
+        "start": 12.67,
+        "end": 12.871,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.871,
+        "end": 12.892,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 12.892,
+        "end": 13.11,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.11,
+        "end": 13.132,
+        "type": "spacing"
+      },
+      {
+        "text": "hunger.",
+        "start": 13.132,
+        "end": 13.707,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.707,
+        "end": 14,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 14,
+        "end": 14.219,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.219,
+        "end": 14.25,
+        "type": "spacing"
+      },
+      {
+        "text": "Moscow,",
+        "start": 14.25,
+        "end": 14.928,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.928,
+        "end": 14.97,
+        "type": "spacing"
+      },
+      {
+        "text": "government",
+        "start": 14.97,
+        "end": 15.418,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.418,
+        "end": 15.45,
+        "type": "spacing"
+      },
+      {
+        "text": "offices",
+        "start": 15.45,
+        "end": 15.898,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.898,
+        "end": 15.93,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 15.93,
+        "end": 16.176,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.176,
+        "end": 16.18,
+        "type": "spacing"
+      },
+      {
+        "text": "already",
+        "start": 16.18,
+        "end": 16.637,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.637,
+        "end": 16.65,
+        "type": "spacing"
+      },
+      {
+        "text": "being",
+        "start": 16.65,
+        "end": 16.917,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.917,
+        "end": 16.93,
+        "type": "spacing"
+      },
+      {
+        "text": "evacuated,",
+        "start": 16.93,
+        "end": 17.868,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.868,
+        "end": 18.081,
+        "type": "spacing"
+      },
+      {
+        "text": "but",
+        "start": 18.081,
+        "end": 18.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.348,
+        "end": 18.4,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalin",
+        "start": 18.4,
+        "end": 18.908,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.908,
+        "end": 18.96,
+        "type": "spacing"
+      },
+      {
+        "text": "stayed,",
+        "start": 18.96,
+        "end": 19.666,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.666,
+        "end": 19.69,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 19.69,
+        "end": 19.888,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.888,
+        "end": 19.92,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 19.92,
+        "end": 20.039,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.039,
+        "end": 20.04,
+        "type": "spacing"
+      },
+      {
+        "text": "December",
+        "start": 20.04,
+        "end": 20.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.608,
+        "end": 20.64,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 20.64,
+        "end": 20.983,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.983,
+        "end": 21.035,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 21.035,
+        "end": 21.347,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.347,
+        "end": 21.36,
+        "type": "spacing"
+      },
+      {
+        "text": "one,",
+        "start": 21.36,
+        "end": 21.955,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.955,
+        "end": 22,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 22,
+        "end": 22.259,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.259,
+        "end": 22.312,
+        "type": "spacing"
+      },
+      {
+        "text": "temperatures",
+        "start": 22.312,
+        "end": 22.77,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.77,
+        "end": 22.791,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 22.791,
+        "end": 22.947,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.947,
+        "end": 22.96,
+        "type": "spacing"
+      },
+      {
+        "text": "minus",
+        "start": 22.96,
+        "end": 23.378,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.378,
+        "end": 23.43,
+        "type": "spacing"
+      },
+      {
+        "text": "thirty,",
+        "start": 23.43,
+        "end": 24.004,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.004,
+        "end": 24.24,
+        "type": "spacing"
+      },
+      {
+        "text": "fresh",
+        "start": 24.24,
+        "end": 24.678,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.678,
+        "end": 24.71,
+        "type": "spacing"
+      },
+      {
+        "text": "Siberian",
+        "start": 24.71,
+        "end": 25.346,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.346,
+        "end": 25.36,
+        "type": "spacing"
+      },
+      {
+        "text": "divisions",
+        "start": 25.36,
+        "end": 25.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.969,
+        "end": 26.064,
+        "type": "spacing"
+      },
+      {
+        "text": "counterattacked.",
+        "start": 26.064,
+        "end": 27.027,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.027,
+        "end": 27.33,
+        "type": "spacing"
+      },
+      {
+        "text": "For",
+        "start": 27.33,
+        "end": 27.46,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.46,
+        "end": 27.46,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 27.46,
+        "end": 27.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.577,
+        "end": 27.59,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 27.59,
+        "end": 27.938,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.938,
+        "end": 27.98,
+        "type": "spacing"
+      },
+      {
+        "text": "time,",
+        "start": 27.98,
+        "end": 28.658,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.658,
+        "end": 28.7,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 28.7,
+        "end": 28.849,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.849,
+        "end": 28.86,
+        "type": "spacing"
+      },
+      {
+        "text": "German",
+        "start": 28.86,
+        "end": 29.287,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.287,
+        "end": 29.34,
+        "type": "spacing"
+      },
+      {
+        "text": "army",
+        "start": 29.34,
+        "end": 29.708,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.708,
+        "end": 29.74,
+        "type": "spacing"
+      },
+      {
+        "text": "retreated.",
+        "start": 29.74,
+        "end": 30.395,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "64f7cc3d7d4029bac688",
+    "audio_duration_secs": 30.734
+  }
+]

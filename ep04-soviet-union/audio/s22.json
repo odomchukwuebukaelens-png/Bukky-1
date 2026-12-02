@@ -1,0 +1,845 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "In April nineteen forty five, two and a half million Soviet soldiers surrounded Berlin. Hitler killed himself in his bunker on the thirtieth of April. Two days later, the city surrendered, and the red flag was raised over the Reichstag. The Soviet Union had won, but the price was beyond imagination. About twenty seven million Soviet citizens were dead, nearly one in seven people. Seventeen hundred towns lay in ruins.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.18,
+        "end": 0.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.349,
+        "end": 0.36,
+        "type": "spacing"
+      },
+      {
+        "text": "April",
+        "start": 0.36,
+        "end": 0.739,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.739,
+        "end": 0.76,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 0.76,
+        "end": 1.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.128,
+        "end": 1.16,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 1.16,
+        "end": 1.483,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.483,
+        "end": 1.5,
+        "type": "spacing"
+      },
+      {
+        "text": "five,",
+        "start": 1.5,
+        "end": 2.089,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.089,
+        "end": 2.42,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 2.42,
+        "end": 2.624,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.624,
+        "end": 2.65,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 2.65,
+        "end": 2.772,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.772,
+        "end": 2.78,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 2.78,
+        "end": 2.866,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.866,
+        "end": 2.866,
+        "type": "spacing"
+      },
+      {
+        "text": "half",
+        "start": 2.866,
+        "end": 3.19,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.19,
+        "end": 3.233,
+        "type": "spacing"
+      },
+      {
+        "text": "million",
+        "start": 3.233,
+        "end": 3.638,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.638,
+        "end": 3.712,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 3.712,
+        "end": 4.138,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.138,
+        "end": 4.191,
+        "type": "spacing"
+      },
+      {
+        "text": "soldiers",
+        "start": 4.191,
+        "end": 4.677,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.677,
+        "end": 4.75,
+        "type": "spacing"
+      },
+      {
+        "text": "surrounded",
+        "start": 4.75,
+        "end": 5.299,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.299,
+        "end": 5.31,
+        "type": "spacing"
+      },
+      {
+        "text": "Berlin.",
+        "start": 5.31,
+        "end": 5.883,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.883,
+        "end": 6.2,
+        "type": "spacing"
+      },
+      {
+        "text": "Hitler",
+        "start": 6.2,
+        "end": 6.637,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.637,
+        "end": 6.67,
+        "type": "spacing"
+      },
+      {
+        "text": "killed",
+        "start": 6.67,
+        "end": 6.897,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.897,
+        "end": 6.91,
+        "type": "spacing"
+      },
+      {
+        "text": "himself",
+        "start": 6.91,
+        "end": 7.33,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.33,
+        "end": 7.383,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 7.383,
+        "end": 7.532,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.532,
+        "end": 7.543,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 7.543,
+        "end": 7.712,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.712,
+        "end": 7.73,
+        "type": "spacing"
+      },
+      {
+        "text": "bunker",
+        "start": 7.73,
+        "end": 8.247,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.247,
+        "end": 8.341,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 8.341,
+        "end": 8.475,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.475,
+        "end": 8.48,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 8.48,
+        "end": 8.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.577,
+        "end": 8.59,
+        "type": "spacing"
+      },
+      {
+        "text": "thirtieth",
+        "start": 8.59,
+        "end": 9.067,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.067,
+        "end": 9.07,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 9.07,
+        "end": 9.268,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.268,
+        "end": 9.3,
+        "type": "spacing"
+      },
+      {
+        "text": "April.",
+        "start": 9.3,
+        "end": 9.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.728,
+        "end": 10.02,
+        "type": "spacing"
+      },
+      {
+        "text": "Two",
+        "start": 10.02,
+        "end": 10.257,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.257,
+        "end": 10.26,
+        "type": "spacing"
+      },
+      {
+        "text": "days",
+        "start": 10.26,
+        "end": 10.537,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.537,
+        "end": 10.58,
+        "type": "spacing"
+      },
+      {
+        "text": "later,",
+        "start": 10.58,
+        "end": 11.173,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.173,
+        "end": 11.215,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 11.215,
+        "end": 11.367,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.367,
+        "end": 11.38,
+        "type": "spacing"
+      },
+      {
+        "text": "city",
+        "start": 11.38,
+        "end": 11.741,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.741,
+        "end": 11.774,
+        "type": "spacing"
+      },
+      {
+        "text": "surrendered,",
+        "start": 11.774,
+        "end": 12.529,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.529,
+        "end": 12.572,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 12.572,
+        "end": 12.721,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.721,
+        "end": 12.731,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.731,
+        "end": 12.84,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.84,
+        "end": 12.84,
+        "type": "spacing"
+      },
+      {
+        "text": "red",
+        "start": 12.84,
+        "end": 13.057,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.057,
+        "end": 13.06,
+        "type": "spacing"
+      },
+      {
+        "text": "flag",
+        "start": 13.06,
+        "end": 13.419,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.419,
+        "end": 13.45,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 13.45,
+        "end": 13.659,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.659,
+        "end": 13.69,
+        "type": "spacing"
+      },
+      {
+        "text": "raised",
+        "start": 13.69,
+        "end": 14.058,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.058,
+        "end": 14.09,
+        "type": "spacing"
+      },
+      {
+        "text": "over",
+        "start": 14.09,
+        "end": 14.312,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.312,
+        "end": 14.32,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.32,
+        "end": 14.414,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.414,
+        "end": 14.43,
+        "type": "spacing"
+      },
+      {
+        "text": "Reichstag.",
+        "start": 14.43,
+        "end": 15.222,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.222,
+        "end": 15.53,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 15.53,
+        "end": 15.686,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.686,
+        "end": 15.7,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 15.7,
+        "end": 16.115,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.115,
+        "end": 16.17,
+        "type": "spacing"
+      },
+      {
+        "text": "Union",
+        "start": 16.17,
+        "end": 16.536,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.536,
+        "end": 16.57,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 16.57,
+        "end": 16.77,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.77,
+        "end": 16.802,
+        "type": "spacing"
+      },
+      {
+        "text": "won,",
+        "start": 16.802,
+        "end": 17.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.319,
+        "end": 17.361,
+        "type": "spacing"
+      },
+      {
+        "text": "but",
+        "start": 17.361,
+        "end": 17.517,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.517,
+        "end": 17.53,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 17.53,
+        "end": 17.677,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.677,
+        "end": 17.69,
+        "type": "spacing"
+      },
+      {
+        "text": "price",
+        "start": 17.69,
+        "end": 18.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.038,
+        "end": 18.08,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 18.08,
+        "end": 18.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.288,
+        "end": 18.32,
+        "type": "spacing"
+      },
+      {
+        "text": "beyond",
+        "start": 18.32,
+        "end": 18.642,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.642,
+        "end": 18.65,
+        "type": "spacing"
+      },
+      {
+        "text": "imagination.",
+        "start": 18.65,
+        "end": 19.797,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.797,
+        "end": 19.84,
+        "type": "spacing"
+      },
+      {
+        "text": "About",
+        "start": 19.84,
+        "end": 20.203,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.203,
+        "end": 20.235,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty",
+        "start": 20.235,
+        "end": 20.536,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.536,
+        "end": 20.56,
+        "type": "spacing"
+      },
+      {
+        "text": "seven",
+        "start": 20.56,
+        "end": 20.921,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.921,
+        "end": 20.953,
+        "type": "spacing"
+      },
+      {
+        "text": "million",
+        "start": 20.953,
+        "end": 21.358,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.358,
+        "end": 21.432,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 21.432,
+        "end": 21.858,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.858,
+        "end": 21.911,
+        "type": "spacing"
+      },
+      {
+        "text": "citizens",
+        "start": 21.911,
+        "end": 22.359,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.359,
+        "end": 22.39,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 22.39,
+        "end": 22.625,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.625,
+        "end": 22.63,
+        "type": "spacing"
+      },
+      {
+        "text": "dead,",
+        "start": 22.63,
+        "end": 23.235,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.235,
+        "end": 23.28,
+        "type": "spacing"
+      },
+      {
+        "text": "nearly",
+        "start": 23.28,
+        "end": 23.601,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.601,
+        "end": 23.62,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 23.62,
+        "end": 23.798,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.798,
+        "end": 23.83,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 23.83,
+        "end": 24.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.038,
+        "end": 24.07,
+        "type": "spacing"
+      },
+      {
+        "text": "seven",
+        "start": 24.07,
+        "end": 24.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.357,
+        "end": 24.39,
+        "type": "spacing"
+      },
+      {
+        "text": "people.",
+        "start": 24.39,
+        "end": 24.947,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.947,
+        "end": 25.21,
+        "type": "spacing"
+      },
+      {
+        "text": "Seventeen",
+        "start": 25.21,
+        "end": 25.769,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.769,
+        "end": 25.822,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 25.822,
+        "end": 26.19,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.19,
+        "end": 26.221,
+        "type": "spacing"
+      },
+      {
+        "text": "towns",
+        "start": 26.221,
+        "end": 26.658,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.658,
+        "end": 26.7,
+        "type": "spacing"
+      },
+      {
+        "text": "lay",
+        "start": 26.7,
+        "end": 26.947,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.947,
+        "end": 26.95,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 26.95,
+        "end": 27.097,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.097,
+        "end": 27.11,
+        "type": "spacing"
+      },
+      {
+        "text": "ruins.",
+        "start": 27.11,
+        "end": 27.727,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "39ca69b3c94b7b19432b",
+    "audio_duration_secs": 28.017
+  }
+]

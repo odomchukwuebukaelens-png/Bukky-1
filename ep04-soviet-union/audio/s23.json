@@ -1,0 +1,929 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "At Yalta in February nineteen forty five, Stalin, Roosevelt and Churchill had already discussed the shape of the new world. The Red Army now stood in the heart of Europe and it did not leave. One by one, Poland, East Germany, Czechoslovakia, Hungary, Romania and Bulgaria got communist governments loyal to Moscow. In nineteen forty six, Churchill said that from Stettin in the Baltic to Trieste in the Adriatic, an iron curtain had descended across the continent.",
+    "words": [
+      {
+        "text": "At",
+        "start": 0.18,
+        "end": 0.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.364,
+        "end": 0.38,
+        "type": "spacing"
+      },
+      {
+        "text": "Yalta",
+        "start": 0.38,
+        "end": 1.045,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.045,
+        "end": 1.16,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 1.16,
+        "end": 1.31,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.31,
+        "end": 1.32,
+        "type": "spacing"
+      },
+      {
+        "text": "February",
+        "start": 1.32,
+        "end": 1.849,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.849,
+        "end": 1.88,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 1.88,
+        "end": 2.249,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.249,
+        "end": 2.28,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 2.28,
+        "end": 2.677,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.677,
+        "end": 2.69,
+        "type": "spacing"
+      },
+      {
+        "text": "five,",
+        "start": 2.69,
+        "end": 3.396,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.396,
+        "end": 3.48,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalin,",
+        "start": 3.48,
+        "end": 4.186,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.186,
+        "end": 4.21,
+        "type": "spacing"
+      },
+      {
+        "text": "Roosevelt",
+        "start": 4.21,
+        "end": 4.798,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.798,
+        "end": 4.84,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 4.84,
+        "end": 4.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.997,
+        "end": 5.01,
+        "type": "spacing"
+      },
+      {
+        "text": "Churchill",
+        "start": 5.01,
+        "end": 5.695,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.695,
+        "end": 5.8,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 5.8,
+        "end": 6.009,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.009,
+        "end": 6.04,
+        "type": "spacing"
+      },
+      {
+        "text": "already",
+        "start": 6.04,
+        "end": 6.43,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.43,
+        "end": 6.44,
+        "type": "spacing"
+      },
+      {
+        "text": "discussed",
+        "start": 6.44,
+        "end": 7.017,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.017,
+        "end": 7.08,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 7.08,
+        "end": 7.237,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.237,
+        "end": 7.25,
+        "type": "spacing"
+      },
+      {
+        "text": "shape",
+        "start": 7.25,
+        "end": 7.557,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.557,
+        "end": 7.57,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 7.57,
+        "end": 7.739,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.739,
+        "end": 7.76,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 7.76,
+        "end": 7.84,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.84,
+        "end": 7.84,
+        "type": "spacing"
+      },
+      {
+        "text": "new",
+        "start": 7.84,
+        "end": 8.068,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.068,
+        "end": 8.12,
+        "type": "spacing"
+      },
+      {
+        "text": "world.",
+        "start": 8.12,
+        "end": 8.739,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.739,
+        "end": 8.76,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 8.76,
+        "end": 8.88,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.88,
+        "end": 8.88,
+        "type": "spacing"
+      },
+      {
+        "text": "Red",
+        "start": 8.88,
+        "end": 9.146,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.146,
+        "end": 9.17,
+        "type": "spacing"
+      },
+      {
+        "text": "Army",
+        "start": 9.17,
+        "end": 9.706,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.706,
+        "end": 9.8,
+        "type": "spacing"
+      },
+      {
+        "text": "now",
+        "start": 9.8,
+        "end": 10.068,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.068,
+        "end": 10.12,
+        "type": "spacing"
+      },
+      {
+        "text": "stood",
+        "start": 10.12,
+        "end": 10.339,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.339,
+        "end": 10.36,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 10.36,
+        "end": 10.524,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.524,
+        "end": 10.54,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 10.54,
+        "end": 10.669,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.669,
+        "end": 10.68,
+        "type": "spacing"
+      },
+      {
+        "text": "heart",
+        "start": 10.68,
+        "end": 10.899,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.899,
+        "end": 10.92,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 10.92,
+        "end": 11.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.129,
+        "end": 11.16,
+        "type": "spacing"
+      },
+      {
+        "text": "Europe",
+        "start": 11.16,
+        "end": 11.636,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.636,
+        "end": 11.72,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 11.72,
+        "end": 11.884,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.884,
+        "end": 11.9,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 11.9,
+        "end": 12.037,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.037,
+        "end": 12.05,
+        "type": "spacing"
+      },
+      {
+        "text": "did",
+        "start": 12.05,
+        "end": 12.204,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.204,
+        "end": 12.22,
+        "type": "spacing"
+      },
+      {
+        "text": "not",
+        "start": 12.22,
+        "end": 12.475,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.475,
+        "end": 12.53,
+        "type": "spacing"
+      },
+      {
+        "text": "leave.",
+        "start": 12.53,
+        "end": 12.991,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.991,
+        "end": 13.48,
+        "type": "spacing"
+      },
+      {
+        "text": "One",
+        "start": 13.48,
+        "end": 13.689,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.689,
+        "end": 13.72,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 13.72,
+        "end": 13.929,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.929,
+        "end": 13.96,
+        "type": "spacing"
+      },
+      {
+        "text": "one,",
+        "start": 13.96,
+        "end": 14.537,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.537,
+        "end": 14.6,
+        "type": "spacing"
+      },
+      {
+        "text": "Poland,",
+        "start": 14.6,
+        "end": 15.365,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.365,
+        "end": 15.41,
+        "type": "spacing"
+      },
+      {
+        "text": "East",
+        "start": 15.41,
+        "end": 15.699,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.699,
+        "end": 15.72,
+        "type": "spacing"
+      },
+      {
+        "text": "Germany,",
+        "start": 15.72,
+        "end": 16.323,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.323,
+        "end": 16.49,
+        "type": "spacing"
+      },
+      {
+        "text": "Czechoslovakia,",
+        "start": 16.49,
+        "end": 17.875,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.875,
+        "end": 17.96,
+        "type": "spacing"
+      },
+      {
+        "text": "Hungary,",
+        "start": 17.96,
+        "end": 18.718,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.718,
+        "end": 18.76,
+        "type": "spacing"
+      },
+      {
+        "text": "Romania",
+        "start": 18.76,
+        "end": 19.407,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.407,
+        "end": 19.48,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 19.48,
+        "end": 19.688,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.688,
+        "end": 19.72,
+        "type": "spacing"
+      },
+      {
+        "text": "Bulgaria",
+        "start": 19.72,
+        "end": 20.506,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.506,
+        "end": 20.6,
+        "type": "spacing"
+      },
+      {
+        "text": "got",
+        "start": 20.6,
+        "end": 20.927,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.927,
+        "end": 21,
+        "type": "spacing"
+      },
+      {
+        "text": "communist",
+        "start": 21,
+        "end": 21.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.448,
+        "end": 21.48,
+        "type": "spacing"
+      },
+      {
+        "text": "governments",
+        "start": 21.48,
+        "end": 22.057,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.057,
+        "end": 22.12,
+        "type": "spacing"
+      },
+      {
+        "text": "loyal",
+        "start": 22.12,
+        "end": 22.488,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.488,
+        "end": 22.52,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 22.52,
+        "end": 22.669,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.669,
+        "end": 22.68,
+        "type": "spacing"
+      },
+      {
+        "text": "Moscow.",
+        "start": 22.68,
+        "end": 23.253,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.253,
+        "end": 23.55,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 23.55,
+        "end": 23.768,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.768,
+        "end": 23.8,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 23.8,
+        "end": 24.176,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.176,
+        "end": 24.21,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 24.21,
+        "end": 24.524,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.524,
+        "end": 24.54,
+        "type": "spacing"
+      },
+      {
+        "text": "six,",
+        "start": 24.54,
+        "end": 25.257,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.257,
+        "end": 25.32,
+        "type": "spacing"
+      },
+      {
+        "text": "Churchill",
+        "start": 25.32,
+        "end": 25.918,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.918,
+        "end": 25.96,
+        "type": "spacing"
+      },
+      {
+        "text": "said",
+        "start": 25.96,
+        "end": 26.495,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.495,
+        "end": 26.6,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 26.6,
+        "end": 26.819,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.819,
+        "end": 26.84,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 26.84,
+        "end": 27.029,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.029,
+        "end": 27.04,
+        "type": "spacing"
+      },
+      {
+        "text": "Stettin",
+        "start": 27.04,
+        "end": 27.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.448,
+        "end": 27.48,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 27.48,
+        "end": 27.637,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.637,
+        "end": 27.65,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 27.65,
+        "end": 27.752,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.752,
+        "end": 27.752,
+        "type": "spacing"
+      },
+      {
+        "text": "Baltic",
+        "start": 27.752,
+        "end": 28.405,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.405,
+        "end": 28.52,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 28.52,
+        "end": 28.736,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.736,
+        "end": 28.77,
+        "type": "spacing"
+      },
+      {
+        "text": "Trieste",
+        "start": 28.77,
+        "end": 29.188,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.188,
+        "end": 29.24,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 29.24,
+        "end": 29.367,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.367,
+        "end": 29.37,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 29.37,
+        "end": 29.484,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.484,
+        "end": 29.5,
+        "type": "spacing"
+      },
+      {
+        "text": "Adriatic,",
+        "start": 29.5,
+        "end": 30.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.558,
+        "end": 30.6,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 30.6,
+        "end": 30.808,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.808,
+        "end": 30.84,
+        "type": "spacing"
+      },
+      {
+        "text": "iron",
+        "start": 30.84,
+        "end": 31.188,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.188,
+        "end": 31.24,
+        "type": "spacing"
+      },
+      {
+        "text": "curtain",
+        "start": 31.24,
+        "end": 31.807,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.807,
+        "end": 31.88,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 31.88,
+        "end": 32.029,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.029,
+        "end": 32.04,
+        "type": "spacing"
+      },
+      {
+        "text": "descended",
+        "start": 32.04,
+        "end": 32.568,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.568,
+        "end": 32.6,
+        "type": "spacing"
+      },
+      {
+        "text": "across",
+        "start": 32.6,
+        "end": 32.968,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.968,
+        "end": 33,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 33,
+        "end": 33.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.208,
+        "end": 33.24,
+        "type": "spacing"
+      },
+      {
+        "text": "continent.",
+        "start": 33.24,
+        "end": 33.889,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "f6e5816087489b39d803",
+    "audio_duration_secs": 33.999
+  }
+]

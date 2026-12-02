@@ -1,0 +1,929 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "On the first of December nineteen ninety one, ninety two percent of Ukrainians voted for independence. One week later, in a hunting lodge in the forests of Belarus, the leaders of Russia, Ukraine and Belarus signed an agreement. The Soviet Union, they declared, had ceased to exist. On the twenty fifth of December, Gorbachev resigned on live television. That evening, the red flag was lowered over the Kremlin, and the Russian tricolor went up in its place.",
+    "words": [
+      {
+        "text": "On",
+        "start": 0.18,
+        "end": 0.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.364,
+        "end": 0.38,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.38,
+        "end": 0.51,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.51,
+        "end": 0.52,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 0.52,
+        "end": 0.805,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.805,
+        "end": 0.85,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 0.85,
+        "end": 0.99,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.99,
+        "end": 1,
+        "type": "spacing"
+      },
+      {
+        "text": "December",
+        "start": 1,
+        "end": 1.529,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.529,
+        "end": 1.56,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 1.56,
+        "end": 2.009,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.009,
+        "end": 2.04,
+        "type": "spacing"
+      },
+      {
+        "text": "ninety",
+        "start": 2.04,
+        "end": 2.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.364,
+        "end": 2.38,
+        "type": "spacing"
+      },
+      {
+        "text": "one,",
+        "start": 2.38,
+        "end": 3.077,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.077,
+        "end": 3.16,
+        "type": "spacing"
+      },
+      {
+        "text": "ninety",
+        "start": 3.16,
+        "end": 3.484,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.484,
+        "end": 3.5,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 3.5,
+        "end": 3.748,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.748,
+        "end": 3.801,
+        "type": "spacing"
+      },
+      {
+        "text": "percent",
+        "start": 3.801,
+        "end": 4.089,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.089,
+        "end": 4.121,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 4.121,
+        "end": 4.336,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.336,
+        "end": 4.37,
+        "type": "spacing"
+      },
+      {
+        "text": "Ukrainians",
+        "start": 4.37,
+        "end": 5.167,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.167,
+        "end": 5.241,
+        "type": "spacing"
+      },
+      {
+        "text": "voted",
+        "start": 5.241,
+        "end": 5.529,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.529,
+        "end": 5.561,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 5.561,
+        "end": 5.769,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.769,
+        "end": 5.801,
+        "type": "spacing"
+      },
+      {
+        "text": "independence.",
+        "start": 5.801,
+        "end": 6.745,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.745,
+        "end": 7.081,
+        "type": "spacing"
+      },
+      {
+        "text": "One",
+        "start": 7.081,
+        "end": 7.23,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.23,
+        "end": 7.241,
+        "type": "spacing"
+      },
+      {
+        "text": "week",
+        "start": 7.241,
+        "end": 7.54,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.54,
+        "end": 7.561,
+        "type": "spacing"
+      },
+      {
+        "text": "later,",
+        "start": 7.561,
+        "end": 8.159,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.159,
+        "end": 8.201,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 8.201,
+        "end": 8.313,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.313,
+        "end": 8.313,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 8.313,
+        "end": 8.43,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.43,
+        "end": 8.441,
+        "type": "spacing"
+      },
+      {
+        "text": "hunting",
+        "start": 8.441,
+        "end": 8.869,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.869,
+        "end": 8.921,
+        "type": "spacing"
+      },
+      {
+        "text": "lodge",
+        "start": 8.921,
+        "end": 9.199,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.199,
+        "end": 9.241,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 9.241,
+        "end": 9.367,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.367,
+        "end": 9.37,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 9.37,
+        "end": 9.471,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.471,
+        "end": 9.481,
+        "type": "spacing"
+      },
+      {
+        "text": "forests",
+        "start": 9.481,
+        "end": 9.93,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.93,
+        "end": 9.961,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 9.961,
+        "end": 10.111,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.111,
+        "end": 10.121,
+        "type": "spacing"
+      },
+      {
+        "text": "Belarus,",
+        "start": 10.121,
+        "end": 11.045,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.045,
+        "end": 11.09,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 11.09,
+        "end": 11.237,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.237,
+        "end": 11.25,
+        "type": "spacing"
+      },
+      {
+        "text": "leaders",
+        "start": 11.25,
+        "end": 11.61,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.61,
+        "end": 11.642,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 11.642,
+        "end": 11.797,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.797,
+        "end": 11.81,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia,",
+        "start": 11.81,
+        "end": 12.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.479,
+        "end": 12.522,
+        "type": "spacing"
+      },
+      {
+        "text": "Ukraine",
+        "start": 12.522,
+        "end": 13.04,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.04,
+        "end": 13.082,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 13.082,
+        "end": 13.231,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.231,
+        "end": 13.242,
+        "type": "spacing"
+      },
+      {
+        "text": "Belarus",
+        "start": 13.242,
+        "end": 13.985,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.985,
+        "end": 14.122,
+        "type": "spacing"
+      },
+      {
+        "text": "signed",
+        "start": 14.122,
+        "end": 14.41,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.41,
+        "end": 14.442,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 14.442,
+        "end": 14.604,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.604,
+        "end": 14.62,
+        "type": "spacing"
+      },
+      {
+        "text": "agreement.",
+        "start": 14.62,
+        "end": 15.44,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.44,
+        "end": 15.482,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 15.482,
+        "end": 15.637,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.637,
+        "end": 15.65,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 15.65,
+        "end": 16.069,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.069,
+        "end": 16.122,
+        "type": "spacing"
+      },
+      {
+        "text": "Union,",
+        "start": 16.122,
+        "end": 16.741,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.741,
+        "end": 16.762,
+        "type": "spacing"
+      },
+      {
+        "text": "they",
+        "start": 16.762,
+        "end": 16.963,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.963,
+        "end": 16.963,
+        "type": "spacing"
+      },
+      {
+        "text": "declared,",
+        "start": 16.963,
+        "end": 17.642,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.642,
+        "end": 17.643,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 17.643,
+        "end": 17.85,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.85,
+        "end": 17.883,
+        "type": "spacing"
+      },
+      {
+        "text": "ceased",
+        "start": 17.883,
+        "end": 18.197,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.197,
+        "end": 18.21,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 18.21,
+        "end": 18.351,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.351,
+        "end": 18.363,
+        "type": "spacing"
+      },
+      {
+        "text": "exist.",
+        "start": 18.363,
+        "end": 19.2,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.2,
+        "end": 19.243,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 19.243,
+        "end": 19.375,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.375,
+        "end": 19.38,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 19.38,
+        "end": 19.492,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.492,
+        "end": 19.51,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty",
+        "start": 19.51,
+        "end": 19.786,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.786,
+        "end": 19.81,
+        "type": "spacing"
+      },
+      {
+        "text": "fifth",
+        "start": 19.81,
+        "end": 20.132,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.132,
+        "end": 20.15,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 20.15,
+        "end": 20.272,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.272,
+        "end": 20.283,
+        "type": "spacing"
+      },
+      {
+        "text": "December,",
+        "start": 20.283,
+        "end": 20.96,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.96,
+        "end": 21.003,
+        "type": "spacing"
+      },
+      {
+        "text": "Gorbachev",
+        "start": 21.003,
+        "end": 21.621,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.621,
+        "end": 21.643,
+        "type": "spacing"
+      },
+      {
+        "text": "resigned",
+        "start": 21.643,
+        "end": 22.171,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.171,
+        "end": 22.203,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 22.203,
+        "end": 22.411,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.411,
+        "end": 22.443,
+        "type": "spacing"
+      },
+      {
+        "text": "live",
+        "start": 22.443,
+        "end": 22.721,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.721,
+        "end": 22.763,
+        "type": "spacing"
+      },
+      {
+        "text": "television.",
+        "start": 22.763,
+        "end": 23.399,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.399,
+        "end": 23.61,
+        "type": "spacing"
+      },
+      {
+        "text": "That",
+        "start": 23.61,
+        "end": 23.887,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.887,
+        "end": 23.89,
+        "type": "spacing"
+      },
+      {
+        "text": "evening,",
+        "start": 23.89,
+        "end": 24.502,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.502,
+        "end": 24.524,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 24.524,
+        "end": 24.684,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.684,
+        "end": 24.7,
+        "type": "spacing"
+      },
+      {
+        "text": "red",
+        "start": 24.7,
+        "end": 24.935,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.935,
+        "end": 24.94,
+        "type": "spacing"
+      },
+      {
+        "text": "flag",
+        "start": 24.94,
+        "end": 25.291,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.291,
+        "end": 25.324,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 25.324,
+        "end": 25.531,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.531,
+        "end": 25.564,
+        "type": "spacing"
+      },
+      {
+        "text": "lowered",
+        "start": 25.564,
+        "end": 25.936,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.936,
+        "end": 25.97,
+        "type": "spacing"
+      },
+      {
+        "text": "over",
+        "start": 25.97,
+        "end": 26.175,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.175,
+        "end": 26.18,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 26.18,
+        "end": 26.262,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.262,
+        "end": 26.27,
+        "type": "spacing"
+      },
+      {
+        "text": "Kremlin,",
+        "start": 26.27,
+        "end": 26.982,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.982,
+        "end": 27.004,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 27.004,
+        "end": 27.157,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.157,
+        "end": 27.17,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 27.17,
+        "end": 27.312,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.312,
+        "end": 27.324,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 27.324,
+        "end": 27.671,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.671,
+        "end": 27.724,
+        "type": "spacing"
+      },
+      {
+        "text": "tricolor",
+        "start": 27.724,
+        "end": 28.332,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.332,
+        "end": 28.364,
+        "type": "spacing"
+      },
+      {
+        "text": "went",
+        "start": 28.364,
+        "end": 28.582,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.582,
+        "end": 28.604,
+        "type": "spacing"
+      },
+      {
+        "text": "up",
+        "start": 28.604,
+        "end": 28.786,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.786,
+        "end": 28.81,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 28.81,
+        "end": 28.913,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.913,
+        "end": 28.924,
+        "type": "spacing"
+      },
+      {
+        "text": "its",
+        "start": 28.924,
+        "end": 29.132,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.132,
+        "end": 29.164,
+        "type": "spacing"
+      },
+      {
+        "text": "place.",
+        "start": 29.164,
+        "end": 29.737,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "4520035361b827e3790f",
+    "audio_duration_secs": 29.924
+  }
+]

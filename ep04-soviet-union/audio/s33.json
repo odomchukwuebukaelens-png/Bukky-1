@@ -1,0 +1,821 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "In December nineteen seventy nine, Brezhnev sent the army into Afghanistan to save a failing communist government. It was supposed to take a few months. It lasted almost ten years. Afghan fighters, armed by the United States, shot down Soviet helicopters with American Stinger missiles. About fifteen thousand Soviet soldiers came home in zinc coffins. Meanwhile, in Washington, President Reagan launched the biggest arms buildup in peacetime history.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.18,
+        "end": 0.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.357,
+        "end": 0.37,
+        "type": "spacing"
+      },
+      {
+        "text": "December",
+        "start": 0.37,
+        "end": 0.888,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.888,
+        "end": 0.92,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 0.92,
+        "end": 1.347,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.347,
+        "end": 1.4,
+        "type": "spacing"
+      },
+      {
+        "text": "seventy",
+        "start": 1.4,
+        "end": 1.696,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.696,
+        "end": 1.73,
+        "type": "spacing"
+      },
+      {
+        "text": "nine,",
+        "start": 1.73,
+        "end": 2.325,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.325,
+        "end": 2.37,
+        "type": "spacing"
+      },
+      {
+        "text": "Brezhnev",
+        "start": 2.37,
+        "end": 2.957,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.957,
+        "end": 3,
+        "type": "spacing"
+      },
+      {
+        "text": "sent",
+        "start": 3,
+        "end": 3.218,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.218,
+        "end": 3.24,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 3.24,
+        "end": 3.389,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.389,
+        "end": 3.4,
+        "type": "spacing"
+      },
+      {
+        "text": "army",
+        "start": 3.4,
+        "end": 3.688,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.688,
+        "end": 3.72,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 3.72,
+        "end": 3.963,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.963,
+        "end": 3.98,
+        "type": "spacing"
+      },
+      {
+        "text": "Afghanistan",
+        "start": 3.98,
+        "end": 4.856,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.856,
+        "end": 4.92,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 4.92,
+        "end": 5.065,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.065,
+        "end": 5.075,
+        "type": "spacing"
+      },
+      {
+        "text": "save",
+        "start": 5.075,
+        "end": 5.293,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.293,
+        "end": 5.315,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 5.315,
+        "end": 5.463,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.463,
+        "end": 5.475,
+        "type": "spacing"
+      },
+      {
+        "text": "failing",
+        "start": 5.475,
+        "end": 5.901,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.901,
+        "end": 5.954,
+        "type": "spacing"
+      },
+      {
+        "text": "communist",
+        "start": 5.954,
+        "end": 6.46,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.46,
+        "end": 6.514,
+        "type": "spacing"
+      },
+      {
+        "text": "government.",
+        "start": 6.514,
+        "end": 7.076,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.076,
+        "end": 7.313,
+        "type": "spacing"
+      },
+      {
+        "text": "It",
+        "start": 7.313,
+        "end": 7.474,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.474,
+        "end": 7.49,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 7.49,
+        "end": 7.634,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.634,
+        "end": 7.65,
+        "type": "spacing"
+      },
+      {
+        "text": "supposed",
+        "start": 7.65,
+        "end": 8.016,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.016,
+        "end": 8.04,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 8.04,
+        "end": 8.181,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.181,
+        "end": 8.192,
+        "type": "spacing"
+      },
+      {
+        "text": "take",
+        "start": 8.192,
+        "end": 8.445,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.445,
+        "end": 8.45,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 8.45,
+        "end": 8.525,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.525,
+        "end": 8.525,
+        "type": "spacing"
+      },
+      {
+        "text": "few",
+        "start": 8.525,
+        "end": 8.779,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.779,
+        "end": 8.831,
+        "type": "spacing"
+      },
+      {
+        "text": "months.",
+        "start": 8.831,
+        "end": 9.508,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.508,
+        "end": 9.551,
+        "type": "spacing"
+      },
+      {
+        "text": "It",
+        "start": 9.551,
+        "end": 9.818,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.818,
+        "end": 9.87,
+        "type": "spacing"
+      },
+      {
+        "text": "lasted",
+        "start": 9.87,
+        "end": 10.239,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.239,
+        "end": 10.27,
+        "type": "spacing"
+      },
+      {
+        "text": "almost",
+        "start": 10.27,
+        "end": 10.618,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.618,
+        "end": 10.67,
+        "type": "spacing"
+      },
+      {
+        "text": "ten",
+        "start": 10.67,
+        "end": 10.937,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.937,
+        "end": 10.99,
+        "type": "spacing"
+      },
+      {
+        "text": "years.",
+        "start": 10.99,
+        "end": 11.542,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.542,
+        "end": 11.88,
+        "type": "spacing"
+      },
+      {
+        "text": "Afghan",
+        "start": 11.88,
+        "end": 12.388,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.388,
+        "end": 12.43,
+        "type": "spacing"
+      },
+      {
+        "text": "fighters,",
+        "start": 12.43,
+        "end": 13.187,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.187,
+        "end": 13.23,
+        "type": "spacing"
+      },
+      {
+        "text": "armed",
+        "start": 13.23,
+        "end": 13.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.598,
+        "end": 13.63,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 13.63,
+        "end": 13.771,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.771,
+        "end": 13.78,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 13.78,
+        "end": 13.859,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.859,
+        "end": 13.87,
+        "type": "spacing"
+      },
+      {
+        "text": "United",
+        "start": 13.87,
+        "end": 14.398,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.398,
+        "end": 14.43,
+        "type": "spacing"
+      },
+      {
+        "text": "States,",
+        "start": 14.43,
+        "end": 15.183,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.183,
+        "end": 15.225,
+        "type": "spacing"
+      },
+      {
+        "text": "shot",
+        "start": 15.225,
+        "end": 15.522,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.522,
+        "end": 15.545,
+        "type": "spacing"
+      },
+      {
+        "text": "down",
+        "start": 15.545,
+        "end": 15.88,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.88,
+        "end": 15.944,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 15.944,
+        "end": 16.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.349,
+        "end": 16.424,
+        "type": "spacing"
+      },
+      {
+        "text": "helicopters",
+        "start": 16.424,
+        "end": 17.09,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.09,
+        "end": 17.143,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 17.143,
+        "end": 17.337,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.337,
+        "end": 17.35,
+        "type": "spacing"
+      },
+      {
+        "text": "American",
+        "start": 17.35,
+        "end": 17.83,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.83,
+        "end": 17.862,
+        "type": "spacing"
+      },
+      {
+        "text": "Stinger",
+        "start": 17.862,
+        "end": 18.251,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.251,
+        "end": 18.262,
+        "type": "spacing"
+      },
+      {
+        "text": "missiles.",
+        "start": 18.262,
+        "end": 19.023,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.023,
+        "end": 19.35,
+        "type": "spacing"
+      },
+      {
+        "text": "About",
+        "start": 19.35,
+        "end": 19.738,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.738,
+        "end": 19.78,
+        "type": "spacing"
+      },
+      {
+        "text": "fifteen",
+        "start": 19.78,
+        "end": 20.267,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.267,
+        "end": 20.34,
+        "type": "spacing"
+      },
+      {
+        "text": "thousand",
+        "start": 20.34,
+        "end": 20.768,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.768,
+        "end": 20.82,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 20.82,
+        "end": 21.306,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.306,
+        "end": 21.38,
+        "type": "spacing"
+      },
+      {
+        "text": "soldiers",
+        "start": 21.38,
+        "end": 21.866,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.866,
+        "end": 21.94,
+        "type": "spacing"
+      },
+      {
+        "text": "came",
+        "start": 21.94,
+        "end": 22.218,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.218,
+        "end": 22.26,
+        "type": "spacing"
+      },
+      {
+        "text": "home",
+        "start": 22.26,
+        "end": 22.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.479,
+        "end": 22.5,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 22.5,
+        "end": 22.656,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.656,
+        "end": 22.67,
+        "type": "spacing"
+      },
+      {
+        "text": "zinc",
+        "start": 22.67,
+        "end": 23.028,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.028,
+        "end": 23.06,
+        "type": "spacing"
+      },
+      {
+        "text": "coffins.",
+        "start": 23.06,
+        "end": 23.778,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.778,
+        "end": 24.1,
+        "type": "spacing"
+      },
+      {
+        "text": "Meanwhile,",
+        "start": 24.1,
+        "end": 24.798,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.798,
+        "end": 24.82,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 24.82,
+        "end": 25.027,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.027,
+        "end": 25.06,
+        "type": "spacing"
+      },
+      {
+        "text": "Washington,",
+        "start": 25.06,
+        "end": 25.755,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.755,
+        "end": 26.03,
+        "type": "spacing"
+      },
+      {
+        "text": "President",
+        "start": 26.03,
+        "end": 26.461,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.461,
+        "end": 26.494,
+        "type": "spacing"
+      },
+      {
+        "text": "Reagan",
+        "start": 26.494,
+        "end": 26.92,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.92,
+        "end": 26.973,
+        "type": "spacing"
+      },
+      {
+        "text": "launched",
+        "start": 26.973,
+        "end": 27.32,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.32,
+        "end": 27.33,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 27.33,
+        "end": 27.442,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.442,
+        "end": 27.453,
+        "type": "spacing"
+      },
+      {
+        "text": "biggest",
+        "start": 27.453,
+        "end": 27.799,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.799,
+        "end": 27.852,
+        "type": "spacing"
+      },
+      {
+        "text": "arms",
+        "start": 27.852,
+        "end": 28.21,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.21,
+        "end": 28.252,
+        "type": "spacing"
+      },
+      {
+        "text": "buildup",
+        "start": 28.252,
+        "end": 28.689,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.689,
+        "end": 28.732,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 28.732,
+        "end": 28.894,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.894,
+        "end": 28.91,
+        "type": "spacing"
+      },
+      {
+        "text": "peacetime",
+        "start": 28.91,
+        "end": 29.457,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.457,
+        "end": 29.531,
+        "type": "spacing"
+      },
+      {
+        "text": "history.",
+        "start": 29.531,
+        "end": 29.993,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "d68872073d7fb6c84532",
+    "audio_duration_secs": 30.29
+  }
+]

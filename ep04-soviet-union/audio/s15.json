@@ -1,0 +1,797 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "And that war was coming. In August nineteen thirty nine, the world was stunned. Stalins Soviet Union and Hitlers Germany, sworn enemies, signed a pact of non aggression. In a secret protocol, they divided Eastern Europe between them. One week later, Germany invaded Poland from the west. On the seventeenth of September, the Red Army invaded from the east. Poland disappeared from the map once again.",
+    "words": [
+      {
+        "text": "And",
+        "start": 0.18,
+        "end": 0.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.349,
+        "end": 0.36,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 0.36,
+        "end": 0.579,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.579,
+        "end": 0.6,
+        "type": "spacing"
+      },
+      {
+        "text": "war",
+        "start": 0.6,
+        "end": 0.808,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.808,
+        "end": 0.84,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 0.84,
+        "end": 1.048,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.048,
+        "end": 1.08,
+        "type": "spacing"
+      },
+      {
+        "text": "coming.",
+        "start": 1.08,
+        "end": 1.435,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.435,
+        "end": 1.72,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 1.72,
+        "end": 1.928,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.928,
+        "end": 1.96,
+        "type": "spacing"
+      },
+      {
+        "text": "August",
+        "start": 1.96,
+        "end": 2.307,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.307,
+        "end": 2.36,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 2.36,
+        "end": 2.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.728,
+        "end": 2.76,
+        "type": "spacing"
+      },
+      {
+        "text": "thirty",
+        "start": 2.76,
+        "end": 3.076,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.076,
+        "end": 3.09,
+        "type": "spacing"
+      },
+      {
+        "text": "nine,",
+        "start": 3.09,
+        "end": 3.706,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.706,
+        "end": 3.73,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 3.73,
+        "end": 3.876,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.876,
+        "end": 3.89,
+        "type": "spacing"
+      },
+      {
+        "text": "world",
+        "start": 3.89,
+        "end": 4.175,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.175,
+        "end": 4.21,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 4.21,
+        "end": 4.408,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.408,
+        "end": 4.44,
+        "type": "spacing"
+      },
+      {
+        "text": "stunned.",
+        "start": 4.44,
+        "end": 4.918,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.918,
+        "end": 5.4,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalins",
+        "start": 5.4,
+        "end": 5.906,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.906,
+        "end": 5.96,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 5.96,
+        "end": 6.381,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.381,
+        "end": 6.435,
+        "type": "spacing"
+      },
+      {
+        "text": "Union",
+        "start": 6.435,
+        "end": 6.851,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.851,
+        "end": 6.93,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 6.93,
+        "end": 7.122,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.122,
+        "end": 7.154,
+        "type": "spacing"
+      },
+      {
+        "text": "Hitlers",
+        "start": 7.154,
+        "end": 7.553,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.553,
+        "end": 7.554,
+        "type": "spacing"
+      },
+      {
+        "text": "Germany,",
+        "start": 7.554,
+        "end": 8.23,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.23,
+        "end": 8.273,
+        "type": "spacing"
+      },
+      {
+        "text": "sworn",
+        "start": 8.273,
+        "end": 8.667,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.667,
+        "end": 8.68,
+        "type": "spacing"
+      },
+      {
+        "text": "enemies,",
+        "start": 8.68,
+        "end": 9.51,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.51,
+        "end": 9.552,
+        "type": "spacing"
+      },
+      {
+        "text": "signed",
+        "start": 9.552,
+        "end": 9.882,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.882,
+        "end": 9.9,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 9.9,
+        "end": 10.021,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.021,
+        "end": 10.032,
+        "type": "spacing"
+      },
+      {
+        "text": "pact",
+        "start": 10.032,
+        "end": 10.33,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.33,
+        "end": 10.351,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 10.351,
+        "end": 10.514,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.514,
+        "end": 10.53,
+        "type": "spacing"
+      },
+      {
+        "text": "non",
+        "start": 10.53,
+        "end": 10.696,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.696,
+        "end": 10.72,
+        "type": "spacing"
+      },
+      {
+        "text": "aggression.",
+        "start": 10.72,
+        "end": 11.331,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.331,
+        "end": 11.61,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 11.61,
+        "end": 11.757,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.757,
+        "end": 11.76,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 11.76,
+        "end": 11.867,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.867,
+        "end": 11.88,
+        "type": "spacing"
+      },
+      {
+        "text": "secret",
+        "start": 11.88,
+        "end": 12.298,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.298,
+        "end": 12.35,
+        "type": "spacing"
+      },
+      {
+        "text": "protocol,",
+        "start": 12.35,
+        "end": 13.07,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.07,
+        "end": 13.07,
+        "type": "spacing"
+      },
+      {
+        "text": "they",
+        "start": 13.07,
+        "end": 13.332,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.332,
+        "end": 13.34,
+        "type": "spacing"
+      },
+      {
+        "text": "divided",
+        "start": 13.34,
+        "end": 13.838,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.838,
+        "end": 13.87,
+        "type": "spacing"
+      },
+      {
+        "text": "Eastern",
+        "start": 13.87,
+        "end": 14.238,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.238,
+        "end": 14.27,
+        "type": "spacing"
+      },
+      {
+        "text": "Europe",
+        "start": 14.27,
+        "end": 14.628,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.628,
+        "end": 14.67,
+        "type": "spacing"
+      },
+      {
+        "text": "between",
+        "start": 14.67,
+        "end": 14.958,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.958,
+        "end": 14.99,
+        "type": "spacing"
+      },
+      {
+        "text": "them.",
+        "start": 14.99,
+        "end": 15.33,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.33,
+        "end": 15.55,
+        "type": "spacing"
+      },
+      {
+        "text": "One",
+        "start": 15.55,
+        "end": 15.758,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.758,
+        "end": 15.79,
+        "type": "spacing"
+      },
+      {
+        "text": "week",
+        "start": 15.79,
+        "end": 16.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.008,
+        "end": 16.03,
+        "type": "spacing"
+      },
+      {
+        "text": "later,",
+        "start": 16.03,
+        "end": 16.686,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.686,
+        "end": 16.75,
+        "type": "spacing"
+      },
+      {
+        "text": "Germany",
+        "start": 16.75,
+        "end": 17.197,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.197,
+        "end": 17.23,
+        "type": "spacing"
+      },
+      {
+        "text": "invaded",
+        "start": 17.23,
+        "end": 17.736,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.736,
+        "end": 17.79,
+        "type": "spacing"
+      },
+      {
+        "text": "Poland",
+        "start": 17.79,
+        "end": 18.152,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.152,
+        "end": 18.185,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 18.185,
+        "end": 18.398,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.398,
+        "end": 18.398,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 18.398,
+        "end": 18.493,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.493,
+        "end": 18.505,
+        "type": "spacing"
+      },
+      {
+        "text": "west.",
+        "start": 18.505,
+        "end": 19.016,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.016,
+        "end": 19.224,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 19.224,
+        "end": 19.399,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.399,
+        "end": 19.42,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 19.42,
+        "end": 19.532,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.532,
+        "end": 19.544,
+        "type": "spacing"
+      },
+      {
+        "text": "seventeenth",
+        "start": 19.544,
+        "end": 20.122,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.122,
+        "end": 20.13,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 20.13,
+        "end": 20.257,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.257,
+        "end": 20.27,
+        "type": "spacing"
+      },
+      {
+        "text": "September,",
+        "start": 20.27,
+        "end": 20.995,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.995,
+        "end": 21,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 21,
+        "end": 21.144,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.144,
+        "end": 21.16,
+        "type": "spacing"
+      },
+      {
+        "text": "Red",
+        "start": 21.16,
+        "end": 21.441,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.441,
+        "end": 21.462,
+        "type": "spacing"
+      },
+      {
+        "text": "Army",
+        "start": 21.462,
+        "end": 21.75,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.75,
+        "end": 21.782,
+        "type": "spacing"
+      },
+      {
+        "text": "invaded",
+        "start": 21.782,
+        "end": 22.31,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.31,
+        "end": 22.341,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 22.341,
+        "end": 22.493,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.493,
+        "end": 22.493,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 22.493,
+        "end": 22.592,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.592,
+        "end": 22.61,
+        "type": "spacing"
+      },
+      {
+        "text": "east.",
+        "start": 22.61,
+        "end": 23.118,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.118,
+        "end": 23.54,
+        "type": "spacing"
+      },
+      {
+        "text": "Poland",
+        "start": 23.54,
+        "end": 23.909,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.909,
+        "end": 23.94,
+        "type": "spacing"
+      },
+      {
+        "text": "disappeared",
+        "start": 23.94,
+        "end": 24.512,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.512,
+        "end": 24.53,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 24.53,
+        "end": 24.693,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.693,
+        "end": 24.693,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 24.693,
+        "end": 24.809,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.809,
+        "end": 24.82,
+        "type": "spacing"
+      },
+      {
+        "text": "map",
+        "start": 24.82,
+        "end": 25.157,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.157,
+        "end": 25.22,
+        "type": "spacing"
+      },
+      {
+        "text": "once",
+        "start": 25.22,
+        "end": 25.439,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.439,
+        "end": 25.46,
+        "type": "spacing"
+      },
+      {
+        "text": "again.",
+        "start": 25.46,
+        "end": 25.915,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "11f02e67d2582fab8e90",
+    "audio_duration_secs": 26.058
+  }
+]

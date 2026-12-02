@@ -1,0 +1,869 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "The next leader, Leonid, Brezhnev, ruled for eighteen years. On paper, these were the strongest years of the Soviet Union. It reached nuclear parity with the United States. In nineteen sixty eight, its tanks crushed the Prague Spring in Czechoslovakia. And under the frozen swamps of western Siberia, it found enormous oil fields. When oil prices exploded in the nineteen seventies, money poured into Moscow. Oil and gas became the empire's lifeline.",
+    "words": [
+      {
+        "text": "The",
+        "start": 0.44,
+        "end": 0.589,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.589,
+        "end": 0.6,
+        "type": "spacing"
+      },
+      {
+        "text": "next",
+        "start": 0.6,
+        "end": 0.958,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.958,
+        "end": 1,
+        "type": "spacing"
+      },
+      {
+        "text": "leader,",
+        "start": 1,
+        "end": 1.597,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.597,
+        "end": 1.64,
+        "type": "spacing"
+      },
+      {
+        "text": "Leonid,",
+        "start": 1.64,
+        "end": 2.067,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.067,
+        "end": 2.067,
+        "type": "spacing"
+      },
+      {
+        "text": "Brezhnev,",
+        "start": 2.067,
+        "end": 2.951,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.951,
+        "end": 2.994,
+        "type": "spacing"
+      },
+      {
+        "text": "ruled",
+        "start": 2.994,
+        "end": 3.366,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.366,
+        "end": 3.4,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 3.4,
+        "end": 3.601,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.601,
+        "end": 3.633,
+        "type": "spacing"
+      },
+      {
+        "text": "eighteen",
+        "start": 3.633,
+        "end": 4.069,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.069,
+        "end": 4.112,
+        "type": "spacing"
+      },
+      {
+        "text": "years.",
+        "start": 4.112,
+        "end": 4.735,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.735,
+        "end": 5.07,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 5.07,
+        "end": 5.338,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.338,
+        "end": 5.39,
+        "type": "spacing"
+      },
+      {
+        "text": "paper,",
+        "start": 5.39,
+        "end": 6.068,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.068,
+        "end": 6.11,
+        "type": "spacing"
+      },
+      {
+        "text": "these",
+        "start": 6.11,
+        "end": 6.328,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.328,
+        "end": 6.35,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 6.35,
+        "end": 6.546,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.546,
+        "end": 6.56,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 6.56,
+        "end": 6.666,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.666,
+        "end": 6.68,
+        "type": "spacing"
+      },
+      {
+        "text": "strongest",
+        "start": 6.68,
+        "end": 7.177,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.177,
+        "end": 7.23,
+        "type": "spacing"
+      },
+      {
+        "text": "years",
+        "start": 7.23,
+        "end": 7.455,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.455,
+        "end": 7.48,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 7.48,
+        "end": 7.632,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.632,
+        "end": 7.65,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 7.65,
+        "end": 7.777,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.777,
+        "end": 7.79,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 7.79,
+        "end": 8.29,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.29,
+        "end": 8.343,
+        "type": "spacing"
+      },
+      {
+        "text": "Union.",
+        "start": 8.343,
+        "end": 8.987,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.987,
+        "end": 9.51,
+        "type": "spacing"
+      },
+      {
+        "text": "It",
+        "start": 9.51,
+        "end": 9.697,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.697,
+        "end": 9.71,
+        "type": "spacing"
+      },
+      {
+        "text": "reached",
+        "start": 9.71,
+        "end": 10.138,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.138,
+        "end": 10.18,
+        "type": "spacing"
+      },
+      {
+        "text": "nuclear",
+        "start": 10.18,
+        "end": 10.618,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.618,
+        "end": 10.66,
+        "type": "spacing"
+      },
+      {
+        "text": "parity",
+        "start": 10.66,
+        "end": 11.087,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.087,
+        "end": 11.14,
+        "type": "spacing"
+      },
+      {
+        "text": "with",
+        "start": 11.14,
+        "end": 11.302,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.302,
+        "end": 11.31,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 11.31,
+        "end": 11.39,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.39,
+        "end": 11.39,
+        "type": "spacing"
+      },
+      {
+        "text": "United",
+        "start": 11.39,
+        "end": 11.908,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.908,
+        "end": 11.94,
+        "type": "spacing"
+      },
+      {
+        "text": "States.",
+        "start": 11.94,
+        "end": 12.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.598,
+        "end": 12.974,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 12.974,
+        "end": 13.181,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.181,
+        "end": 13.213,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 13.213,
+        "end": 13.56,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.56,
+        "end": 13.613,
+        "type": "spacing"
+      },
+      {
+        "text": "sixty",
+        "start": 13.613,
+        "end": 14.001,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.001,
+        "end": 14.012,
+        "type": "spacing"
+      },
+      {
+        "text": "eight,",
+        "start": 14.012,
+        "end": 14.47,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.47,
+        "end": 14.491,
+        "type": "spacing"
+      },
+      {
+        "text": "its",
+        "start": 14.491,
+        "end": 14.758,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.758,
+        "end": 14.81,
+        "type": "spacing"
+      },
+      {
+        "text": "tanks",
+        "start": 14.81,
+        "end": 15.227,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.227,
+        "end": 15.29,
+        "type": "spacing"
+      },
+      {
+        "text": "crushed",
+        "start": 15.29,
+        "end": 15.746,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.746,
+        "end": 15.78,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 15.78,
+        "end": 15.919,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.919,
+        "end": 15.93,
+        "type": "spacing"
+      },
+      {
+        "text": "Prague",
+        "start": 15.93,
+        "end": 16.298,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.298,
+        "end": 16.33,
+        "type": "spacing"
+      },
+      {
+        "text": "Spring",
+        "start": 16.33,
+        "end": 16.736,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.736,
+        "end": 16.81,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 16.81,
+        "end": 16.981,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.981,
+        "end": 17,
+        "type": "spacing"
+      },
+      {
+        "text": "Czechoslovakia.",
+        "start": 17,
+        "end": 18.05,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.05,
+        "end": 18.403,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 18.403,
+        "end": 18.61,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.61,
+        "end": 18.642,
+        "type": "spacing"
+      },
+      {
+        "text": "under",
+        "start": 18.642,
+        "end": 18.87,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.87,
+        "end": 18.88,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 18.88,
+        "end": 18.964,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.964,
+        "end": 18.98,
+        "type": "spacing"
+      },
+      {
+        "text": "frozen",
+        "start": 18.98,
+        "end": 19.409,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.409,
+        "end": 19.441,
+        "type": "spacing"
+      },
+      {
+        "text": "swamps",
+        "start": 19.441,
+        "end": 19.893,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.893,
+        "end": 19.94,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 19.94,
+        "end": 20.077,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.077,
+        "end": 20.09,
+        "type": "spacing"
+      },
+      {
+        "text": "western",
+        "start": 20.09,
+        "end": 20.507,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.507,
+        "end": 20.56,
+        "type": "spacing"
+      },
+      {
+        "text": "Siberia,",
+        "start": 20.56,
+        "end": 21.477,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.477,
+        "end": 21.52,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 21.52,
+        "end": 21.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.728,
+        "end": 21.76,
+        "type": "spacing"
+      },
+      {
+        "text": "found",
+        "start": 21.76,
+        "end": 21.978,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.978,
+        "end": 22,
+        "type": "spacing"
+      },
+      {
+        "text": "enormous",
+        "start": 22,
+        "end": 22.581,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.581,
+        "end": 22.634,
+        "type": "spacing"
+      },
+      {
+        "text": "oil",
+        "start": 22.634,
+        "end": 22.991,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.991,
+        "end": 23.034,
+        "type": "spacing"
+      },
+      {
+        "text": "fields.",
+        "start": 23.034,
+        "end": 23.64,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.64,
+        "end": 23.992,
+        "type": "spacing"
+      },
+      {
+        "text": "When",
+        "start": 23.992,
+        "end": 24.21,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.21,
+        "end": 24.231,
+        "type": "spacing"
+      },
+      {
+        "text": "oil",
+        "start": 24.231,
+        "end": 24.519,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.519,
+        "end": 24.551,
+        "type": "spacing"
+      },
+      {
+        "text": "prices",
+        "start": 24.551,
+        "end": 24.978,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.978,
+        "end": 25.03,
+        "type": "spacing"
+      },
+      {
+        "text": "exploded",
+        "start": 25.03,
+        "end": 25.609,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.609,
+        "end": 25.63,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 25.63,
+        "end": 25.772,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.772,
+        "end": 25.78,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.78,
+        "end": 25.899,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.899,
+        "end": 25.91,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 25.91,
+        "end": 26.257,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.257,
+        "end": 26.31,
+        "type": "spacing"
+      },
+      {
+        "text": "seventies,",
+        "start": 26.31,
+        "end": 27.206,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.206,
+        "end": 27.27,
+        "type": "spacing"
+      },
+      {
+        "text": "money",
+        "start": 27.27,
+        "end": 27.552,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.552,
+        "end": 27.584,
+        "type": "spacing"
+      },
+      {
+        "text": "poured",
+        "start": 27.584,
+        "end": 27.912,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.912,
+        "end": 27.93,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 27.93,
+        "end": 28.191,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.191,
+        "end": 28.223,
+        "type": "spacing"
+      },
+      {
+        "text": "Moscow.",
+        "start": 28.223,
+        "end": 28.771,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.771,
+        "end": 29.03,
+        "type": "spacing"
+      },
+      {
+        "text": "Oil",
+        "start": 29.03,
+        "end": 29.32,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.32,
+        "end": 29.341,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 29.341,
+        "end": 29.549,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.549,
+        "end": 29.58,
+        "type": "spacing"
+      },
+      {
+        "text": "gas",
+        "start": 29.58,
+        "end": 29.938,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.938,
+        "end": 29.98,
+        "type": "spacing"
+      },
+      {
+        "text": "became",
+        "start": 29.98,
+        "end": 30.322,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.322,
+        "end": 30.33,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 30.33,
+        "end": 30.457,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.457,
+        "end": 30.47,
+        "type": "spacing"
+      },
+      {
+        "text": "empire's",
+        "start": 30.47,
+        "end": 31.027,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.027,
+        "end": 31.03,
+        "type": "spacing"
+      },
+      {
+        "text": "lifeline.",
+        "start": 31.03,
+        "end": 31.654,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "05458387a17abd5c44ab",
+    "audio_duration_secs": 31.936
+  }
+]

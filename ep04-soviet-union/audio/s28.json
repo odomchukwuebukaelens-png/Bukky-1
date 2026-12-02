@@ -1,0 +1,941 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "In October nineteen sixty two, an American spy plane photographed Soviet nuclear missiles being installed in Cuba, just one hundred and fifty kilometers from Florida. For thirteen days, the world stood on the edge of nuclear war. President Kennedy ordered a naval blockade. Soviet ships sailed toward the line. Finally, Khrushchev agreed to remove the missiles, and Kennedy secretly agreed to remove American missiles from Turkey. Two years later, Khrushchev was removed from power by his own colleagues.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.18,
+        "end": 0.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.357,
+        "end": 0.37,
+        "type": "spacing"
+      },
+      {
+        "text": "October",
+        "start": 0.37,
+        "end": 0.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.969,
+        "end": 1,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 1,
+        "end": 1.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.428,
+        "end": 1.48,
+        "type": "spacing"
+      },
+      {
+        "text": "sixty",
+        "start": 1.48,
+        "end": 1.877,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.877,
+        "end": 1.89,
+        "type": "spacing"
+      },
+      {
+        "text": "two,",
+        "start": 1.89,
+        "end": 2.338,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.338,
+        "end": 2.59,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 2.59,
+        "end": 2.764,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.764,
+        "end": 2.78,
+        "type": "spacing"
+      },
+      {
+        "text": "American",
+        "start": 2.78,
+        "end": 3.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.288,
+        "end": 3.32,
+        "type": "spacing"
+      },
+      {
+        "text": "spy",
+        "start": 3.32,
+        "end": 3.688,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.688,
+        "end": 3.72,
+        "type": "spacing"
+      },
+      {
+        "text": "plane",
+        "start": 3.72,
+        "end": 4.147,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.147,
+        "end": 4.2,
+        "type": "spacing"
+      },
+      {
+        "text": "photographed",
+        "start": 4.2,
+        "end": 4.888,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.888,
+        "end": 4.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 4.92,
+        "end": 5.406,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.406,
+        "end": 5.48,
+        "type": "spacing"
+      },
+      {
+        "text": "nuclear",
+        "start": 5.48,
+        "end": 5.928,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.928,
+        "end": 5.96,
+        "type": "spacing"
+      },
+      {
+        "text": "missiles",
+        "start": 5.96,
+        "end": 6.516,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.516,
+        "end": 6.6,
+        "type": "spacing"
+      },
+      {
+        "text": "being",
+        "start": 6.6,
+        "end": 6.819,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.819,
+        "end": 6.84,
+        "type": "spacing"
+      },
+      {
+        "text": "installed",
+        "start": 6.84,
+        "end": 7.368,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.368,
+        "end": 7.4,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 7.4,
+        "end": 7.547,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.547,
+        "end": 7.56,
+        "type": "spacing"
+      },
+      {
+        "text": "Cuba,",
+        "start": 7.56,
+        "end": 8.096,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.096,
+        "end": 8.44,
+        "type": "spacing"
+      },
+      {
+        "text": "just",
+        "start": 8.44,
+        "end": 8.805,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.805,
+        "end": 8.85,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 8.85,
+        "end": 8.996,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.996,
+        "end": 9.01,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 9.01,
+        "end": 9.338,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.338,
+        "end": 9.36,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 9.36,
+        "end": 9.528,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.528,
+        "end": 9.56,
+        "type": "spacing"
+      },
+      {
+        "text": "fifty",
+        "start": 9.56,
+        "end": 9.869,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.869,
+        "end": 9.88,
+        "type": "spacing"
+      },
+      {
+        "text": "kilometers",
+        "start": 9.88,
+        "end": 10.547,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.547,
+        "end": 10.6,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 10.6,
+        "end": 10.818,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.818,
+        "end": 10.84,
+        "type": "spacing"
+      },
+      {
+        "text": "Florida.",
+        "start": 10.84,
+        "end": 11.456,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.456,
+        "end": 11.77,
+        "type": "spacing"
+      },
+      {
+        "text": "For",
+        "start": 11.77,
+        "end": 12.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.008,
+        "end": 12.04,
+        "type": "spacing"
+      },
+      {
+        "text": "thirteen",
+        "start": 12.04,
+        "end": 12.526,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.526,
+        "end": 12.6,
+        "type": "spacing"
+      },
+      {
+        "text": "days,",
+        "start": 12.6,
+        "end": 13.195,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.195,
+        "end": 13.49,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 13.49,
+        "end": 13.643,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.643,
+        "end": 13.66,
+        "type": "spacing"
+      },
+      {
+        "text": "world",
+        "start": 13.66,
+        "end": 14.067,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.067,
+        "end": 14.12,
+        "type": "spacing"
+      },
+      {
+        "text": "stood",
+        "start": 14.12,
+        "end": 14.338,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.338,
+        "end": 14.36,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 14.36,
+        "end": 14.523,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.523,
+        "end": 14.54,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.54,
+        "end": 14.667,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.667,
+        "end": 14.68,
+        "type": "spacing"
+      },
+      {
+        "text": "edge",
+        "start": 14.68,
+        "end": 14.898,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.898,
+        "end": 14.92,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 14.92,
+        "end": 15.127,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.127,
+        "end": 15.16,
+        "type": "spacing"
+      },
+      {
+        "text": "nuclear",
+        "start": 15.16,
+        "end": 15.618,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.618,
+        "end": 15.64,
+        "type": "spacing"
+      },
+      {
+        "text": "war.",
+        "start": 15.64,
+        "end": 16.14,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.14,
+        "end": 16.39,
+        "type": "spacing"
+      },
+      {
+        "text": "President",
+        "start": 16.39,
+        "end": 16.946,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.946,
+        "end": 17,
+        "type": "spacing"
+      },
+      {
+        "text": "Kennedy",
+        "start": 17,
+        "end": 17.619,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.619,
+        "end": 17.715,
+        "type": "spacing"
+      },
+      {
+        "text": "ordered",
+        "start": 17.715,
+        "end": 18.06,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.06,
+        "end": 18.07,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 18.07,
+        "end": 18.183,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.183,
+        "end": 18.195,
+        "type": "spacing"
+      },
+      {
+        "text": "naval",
+        "start": 18.195,
+        "end": 18.562,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.562,
+        "end": 18.595,
+        "type": "spacing"
+      },
+      {
+        "text": "blockade.",
+        "start": 18.595,
+        "end": 19.316,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.316,
+        "end": 19.714,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 19.714,
+        "end": 20.152,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.152,
+        "end": 20.21,
+        "type": "spacing"
+      },
+      {
+        "text": "ships",
+        "start": 20.21,
+        "end": 20.615,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.615,
+        "end": 20.68,
+        "type": "spacing"
+      },
+      {
+        "text": "sailed",
+        "start": 20.68,
+        "end": 21.041,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.041,
+        "end": 21.074,
+        "type": "spacing"
+      },
+      {
+        "text": "toward",
+        "start": 21.074,
+        "end": 21.382,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.382,
+        "end": 21.394,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 21.394,
+        "end": 21.542,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.542,
+        "end": 21.554,
+        "type": "spacing"
+      },
+      {
+        "text": "line.",
+        "start": 21.554,
+        "end": 22.126,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.126,
+        "end": 22.39,
+        "type": "spacing"
+      },
+      {
+        "text": "Finally,",
+        "start": 22.39,
+        "end": 23.1,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.1,
+        "end": 23.27,
+        "type": "spacing"
+      },
+      {
+        "text": "Khrushchev",
+        "start": 23.27,
+        "end": 23.856,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.856,
+        "end": 23.88,
+        "type": "spacing"
+      },
+      {
+        "text": "agreed",
+        "start": 23.88,
+        "end": 24.267,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.267,
+        "end": 24.28,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 24.28,
+        "end": 24.422,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.422,
+        "end": 24.433,
+        "type": "spacing"
+      },
+      {
+        "text": "remove",
+        "start": 24.433,
+        "end": 24.813,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.813,
+        "end": 24.85,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 24.85,
+        "end": 24.982,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.982,
+        "end": 24.993,
+        "type": "spacing"
+      },
+      {
+        "text": "missiles,",
+        "start": 24.993,
+        "end": 25.709,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.709,
+        "end": 25.96,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 25.96,
+        "end": 26.16,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.16,
+        "end": 26.192,
+        "type": "spacing"
+      },
+      {
+        "text": "Kennedy",
+        "start": 26.192,
+        "end": 26.699,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.699,
+        "end": 26.752,
+        "type": "spacing"
+      },
+      {
+        "text": "secretly",
+        "start": 26.752,
+        "end": 27.322,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.322,
+        "end": 27.34,
+        "type": "spacing"
+      },
+      {
+        "text": "agreed",
+        "start": 27.34,
+        "end": 27.819,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.819,
+        "end": 27.872,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 27.872,
+        "end": 28.08,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.08,
+        "end": 28.112,
+        "type": "spacing"
+      },
+      {
+        "text": "remove",
+        "start": 28.112,
+        "end": 28.518,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.518,
+        "end": 28.592,
+        "type": "spacing"
+      },
+      {
+        "text": "American",
+        "start": 28.592,
+        "end": 29.12,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.12,
+        "end": 29.152,
+        "type": "spacing"
+      },
+      {
+        "text": "missiles",
+        "start": 29.152,
+        "end": 29.648,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.648,
+        "end": 29.711,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 29.711,
+        "end": 29.93,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.93,
+        "end": 29.951,
+        "type": "spacing"
+      },
+      {
+        "text": "Turkey.",
+        "start": 29.951,
+        "end": 30.487,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.487,
+        "end": 30.74,
+        "type": "spacing"
+      },
+      {
+        "text": "Two",
+        "start": 30.74,
+        "end": 30.991,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.991,
+        "end": 30.991,
+        "type": "spacing"
+      },
+      {
+        "text": "years",
+        "start": 30.991,
+        "end": 31.29,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.29,
+        "end": 31.311,
+        "type": "spacing"
+      },
+      {
+        "text": "later,",
+        "start": 31.311,
+        "end": 31.833,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.833,
+        "end": 32.07,
+        "type": "spacing"
+      },
+      {
+        "text": "Khrushchev",
+        "start": 32.07,
+        "end": 32.649,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.649,
+        "end": 32.671,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 32.671,
+        "end": 32.879,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.879,
+        "end": 32.91,
+        "type": "spacing"
+      },
+      {
+        "text": "removed",
+        "start": 32.91,
+        "end": 33.338,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.338,
+        "end": 33.39,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 33.39,
+        "end": 33.609,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.609,
+        "end": 33.63,
+        "type": "spacing"
+      },
+      {
+        "text": "power",
+        "start": 33.63,
+        "end": 34.058,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.058,
+        "end": 34.11,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 34.11,
+        "end": 34.26,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.26,
+        "end": 34.27,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 34.27,
+        "end": 34.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.479,
+        "end": 34.51,
+        "type": "spacing"
+      },
+      {
+        "text": "own",
+        "start": 34.51,
+        "end": 34.719,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.719,
+        "end": 34.75,
+        "type": "spacing"
+      },
+      {
+        "text": "colleagues.",
+        "start": 34.75,
+        "end": 35.378,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "3da99d1a4cd2181cf0f5",
+    "audio_duration_secs": 35.75
+  }
+]

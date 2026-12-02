@@ -1,0 +1,965 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "So why did the Soviet Union fall? First, an economy that could build missiles but could not feed its people. Second, its dependence on oil, which made it rich in the seventies and broke it when prices collapsed. Third, an empire of more than a hundred nationalities held together by force that came apart the moment the force was gone. And fourth, a system built on fear. When Gorbachev took away the fear, nothing was left to hold it up.",
+    "words": [
+      {
+        "text": "So",
+        "start": 0.18,
+        "end": 0.468,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.468,
+        "end": 0.52,
+        "type": "spacing"
+      },
+      {
+        "text": "why",
+        "start": 0.52,
+        "end": 0.684,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.684,
+        "end": 0.7,
+        "type": "spacing"
+      },
+      {
+        "text": "did",
+        "start": 0.7,
+        "end": 0.888,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.888,
+        "end": 0.92,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.92,
+        "end": 1.077,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.077,
+        "end": 1.09,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 1.09,
+        "end": 1.507,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.507,
+        "end": 1.56,
+        "type": "spacing"
+      },
+      {
+        "text": "Union",
+        "start": 1.56,
+        "end": 1.987,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.987,
+        "end": 2.04,
+        "type": "spacing"
+      },
+      {
+        "text": "fall?",
+        "start": 2.04,
+        "end": 2.482,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.482,
+        "end": 2.77,
+        "type": "spacing"
+      },
+      {
+        "text": "First,",
+        "start": 2.77,
+        "end": 3.597,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.597,
+        "end": 3.64,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 3.64,
+        "end": 3.818,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.818,
+        "end": 3.84,
+        "type": "spacing"
+      },
+      {
+        "text": "economy",
+        "start": 3.84,
+        "end": 4.381,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.381,
+        "end": 4.434,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 4.434,
+        "end": 4.62,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.62,
+        "end": 4.63,
+        "type": "spacing"
+      },
+      {
+        "text": "could",
+        "start": 4.63,
+        "end": 4.812,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.812,
+        "end": 4.833,
+        "type": "spacing"
+      },
+      {
+        "text": "build",
+        "start": 4.833,
+        "end": 5.19,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.19,
+        "end": 5.233,
+        "type": "spacing"
+      },
+      {
+        "text": "missiles",
+        "start": 5.233,
+        "end": 5.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.788,
+        "end": 5.872,
+        "type": "spacing"
+      },
+      {
+        "text": "but",
+        "start": 5.872,
+        "end": 6.08,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.08,
+        "end": 6.112,
+        "type": "spacing"
+      },
+      {
+        "text": "could",
+        "start": 6.112,
+        "end": 6.292,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.292,
+        "end": 6.3,
+        "type": "spacing"
+      },
+      {
+        "text": "not",
+        "start": 6.3,
+        "end": 6.538,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.538,
+        "end": 6.591,
+        "type": "spacing"
+      },
+      {
+        "text": "feed",
+        "start": 6.591,
+        "end": 6.81,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.81,
+        "end": 6.831,
+        "type": "spacing"
+      },
+      {
+        "text": "its",
+        "start": 6.831,
+        "end": 7.046,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.046,
+        "end": 7.08,
+        "type": "spacing"
+      },
+      {
+        "text": "people.",
+        "start": 7.08,
+        "end": 7.599,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.599,
+        "end": 7.84,
+        "type": "spacing"
+      },
+      {
+        "text": "Second,",
+        "start": 7.84,
+        "end": 8.628,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.628,
+        "end": 8.67,
+        "type": "spacing"
+      },
+      {
+        "text": "its",
+        "start": 8.67,
+        "end": 8.878,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.878,
+        "end": 8.91,
+        "type": "spacing"
+      },
+      {
+        "text": "dependence",
+        "start": 8.91,
+        "end": 9.507,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.507,
+        "end": 9.55,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 9.55,
+        "end": 9.758,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.758,
+        "end": 9.79,
+        "type": "spacing"
+      },
+      {
+        "text": "oil,",
+        "start": 9.79,
+        "end": 10.387,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.387,
+        "end": 10.43,
+        "type": "spacing"
+      },
+      {
+        "text": "which",
+        "start": 10.43,
+        "end": 10.648,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.648,
+        "end": 10.67,
+        "type": "spacing"
+      },
+      {
+        "text": "made",
+        "start": 10.67,
+        "end": 10.851,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.851,
+        "end": 10.86,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 10.86,
+        "end": 10.978,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.978,
+        "end": 10.99,
+        "type": "spacing"
+      },
+      {
+        "text": "rich",
+        "start": 10.99,
+        "end": 11.301,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.301,
+        "end": 11.33,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 11.33,
+        "end": 11.46,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.46,
+        "end": 11.46,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 11.46,
+        "end": 11.544,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.544,
+        "end": 11.56,
+        "type": "spacing"
+      },
+      {
+        "text": "seventies",
+        "start": 11.56,
+        "end": 12.238,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.238,
+        "end": 12.48,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 12.48,
+        "end": 12.711,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.711,
+        "end": 12.743,
+        "type": "spacing"
+      },
+      {
+        "text": "broke",
+        "start": 12.743,
+        "end": 13.041,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.041,
+        "end": 13.062,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 13.062,
+        "end": 13.224,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.224,
+        "end": 13.24,
+        "type": "spacing"
+      },
+      {
+        "text": "when",
+        "start": 13.24,
+        "end": 13.482,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.482,
+        "end": 13.49,
+        "type": "spacing"
+      },
+      {
+        "text": "prices",
+        "start": 13.49,
+        "end": 13.91,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.91,
+        "end": 13.941,
+        "type": "spacing"
+      },
+      {
+        "text": "collapsed.",
+        "start": 13.941,
+        "end": 14.681,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.681,
+        "end": 14.94,
+        "type": "spacing"
+      },
+      {
+        "text": "Third,",
+        "start": 14.94,
+        "end": 15.599,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.599,
+        "end": 15.62,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 15.62,
+        "end": 15.828,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.828,
+        "end": 15.86,
+        "type": "spacing"
+      },
+      {
+        "text": "empire",
+        "start": 15.86,
+        "end": 16.287,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.287,
+        "end": 16.34,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 16.34,
+        "end": 16.496,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.496,
+        "end": 16.51,
+        "type": "spacing"
+      },
+      {
+        "text": "more",
+        "start": 16.51,
+        "end": 16.708,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.708,
+        "end": 16.708,
+        "type": "spacing"
+      },
+      {
+        "text": "than",
+        "start": 16.708,
+        "end": 16.885,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.885,
+        "end": 16.885,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 16.885,
+        "end": 16.969,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.969,
+        "end": 16.98,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 16.98,
+        "end": 17.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.348,
+        "end": 17.38,
+        "type": "spacing"
+      },
+      {
+        "text": "nationalities",
+        "start": 17.38,
+        "end": 18.443,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.443,
+        "end": 18.58,
+        "type": "spacing"
+      },
+      {
+        "text": "held",
+        "start": 18.58,
+        "end": 18.872,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.872,
+        "end": 18.895,
+        "type": "spacing"
+      },
+      {
+        "text": "together",
+        "start": 18.895,
+        "end": 19.287,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.287,
+        "end": 19.3,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 19.3,
+        "end": 19.501,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.501,
+        "end": 19.534,
+        "type": "spacing"
+      },
+      {
+        "text": "force",
+        "start": 19.534,
+        "end": 20.014,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.014,
+        "end": 20.333,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 20.333,
+        "end": 20.551,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.551,
+        "end": 20.572,
+        "type": "spacing"
+      },
+      {
+        "text": "came",
+        "start": 20.572,
+        "end": 20.862,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.862,
+        "end": 20.88,
+        "type": "spacing"
+      },
+      {
+        "text": "apart",
+        "start": 20.88,
+        "end": 21.315,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.315,
+        "end": 21.38,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 21.38,
+        "end": 21.527,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.527,
+        "end": 21.54,
+        "type": "spacing"
+      },
+      {
+        "text": "moment",
+        "start": 21.54,
+        "end": 21.899,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.899,
+        "end": 21.931,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 21.931,
+        "end": 22.087,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.087,
+        "end": 22.1,
+        "type": "spacing"
+      },
+      {
+        "text": "force",
+        "start": 22.1,
+        "end": 22.389,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.389,
+        "end": 22.41,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 22.41,
+        "end": 22.619,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.619,
+        "end": 22.65,
+        "type": "spacing"
+      },
+      {
+        "text": "gone.",
+        "start": 22.65,
+        "end": 23.063,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.063,
+        "end": 23.53,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 23.53,
+        "end": 23.738,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.738,
+        "end": 23.77,
+        "type": "spacing"
+      },
+      {
+        "text": "fourth,",
+        "start": 23.77,
+        "end": 24.337,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.337,
+        "end": 24.65,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 24.65,
+        "end": 24.858,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.858,
+        "end": 24.89,
+        "type": "spacing"
+      },
+      {
+        "text": "system",
+        "start": 24.89,
+        "end": 25.317,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.317,
+        "end": 25.37,
+        "type": "spacing"
+      },
+      {
+        "text": "built",
+        "start": 25.37,
+        "end": 25.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.598,
+        "end": 25.61,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 25.61,
+        "end": 25.817,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.817,
+        "end": 25.85,
+        "type": "spacing"
+      },
+      {
+        "text": "fear.",
+        "start": 25.85,
+        "end": 26.377,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.377,
+        "end": 26.72,
+        "type": "spacing"
+      },
+      {
+        "text": "When",
+        "start": 26.72,
+        "end": 26.946,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.946,
+        "end": 26.97,
+        "type": "spacing"
+      },
+      {
+        "text": "Gorbachev",
+        "start": 26.97,
+        "end": 27.56,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.56,
+        "end": 27.603,
+        "type": "spacing"
+      },
+      {
+        "text": "took",
+        "start": 27.603,
+        "end": 27.76,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.76,
+        "end": 27.76,
+        "type": "spacing"
+      },
+      {
+        "text": "away",
+        "start": 27.76,
+        "end": 28.012,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.012,
+        "end": 28.03,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 28.03,
+        "end": 28.157,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.157,
+        "end": 28.17,
+        "type": "spacing"
+      },
+      {
+        "text": "fear,",
+        "start": 28.17,
+        "end": 28.676,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.676,
+        "end": 28.99,
+        "type": "spacing"
+      },
+      {
+        "text": "nothing",
+        "start": 28.99,
+        "end": 29.329,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.329,
+        "end": 29.361,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 29.361,
+        "end": 29.569,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.569,
+        "end": 29.6,
+        "type": "spacing"
+      },
+      {
+        "text": "left",
+        "start": 29.6,
+        "end": 29.826,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.826,
+        "end": 29.85,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 29.85,
+        "end": 29.989,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.989,
+        "end": 30,
+        "type": "spacing"
+      },
+      {
+        "text": "hold",
+        "start": 30,
+        "end": 30.182,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.182,
+        "end": 30.19,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 30.19,
+        "end": 30.317,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.317,
+        "end": 30.33,
+        "type": "spacing"
+      },
+      {
+        "text": "up.",
+        "start": 30.33,
+        "end": 30.763,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "0464327ecad47338da30",
+    "audio_duration_secs": 30.839
+  }
+]

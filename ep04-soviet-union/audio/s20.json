@@ -1,0 +1,1025 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "In the summer of nineteen forty two, Hitler struck south, towards the oil fields of the Caucasus. His sixth army reached the Volga, at a city that carried Stalin's own name, Stalingrad. For five months, the city was fought over street by street, house by house, even floor by floor. Then, on the nineteenth of November, the Red Army launched Operation Uranus. Two giant pincers broke through the Romanian lines on both flanks, and met behind the city. Three hundred thousand Axis soldiers were trapped.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.18,
+        "end": 0.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.364,
+        "end": 0.38,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.38,
+        "end": 0.507,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.507,
+        "end": 0.52,
+        "type": "spacing"
+      },
+      {
+        "text": "summer",
+        "start": 0.52,
+        "end": 0.809,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.809,
+        "end": 0.84,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 0.84,
+        "end": 1.049,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.049,
+        "end": 1.08,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 1.08,
+        "end": 1.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.428,
+        "end": 1.48,
+        "type": "spacing"
+      },
+      {
+        "text": "forty",
+        "start": 1.48,
+        "end": 1.797,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.797,
+        "end": 1.81,
+        "type": "spacing"
+      },
+      {
+        "text": "two,",
+        "start": 1.81,
+        "end": 2.398,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.398,
+        "end": 2.44,
+        "type": "spacing"
+      },
+      {
+        "text": "Hitler",
+        "start": 2.44,
+        "end": 2.809,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.809,
+        "end": 2.84,
+        "type": "spacing"
+      },
+      {
+        "text": "struck",
+        "start": 2.84,
+        "end": 3.209,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.209,
+        "end": 3.24,
+        "type": "spacing"
+      },
+      {
+        "text": "south,",
+        "start": 3.24,
+        "end": 3.985,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.985,
+        "end": 4.05,
+        "type": "spacing"
+      },
+      {
+        "text": "towards",
+        "start": 4.05,
+        "end": 4.47,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.47,
+        "end": 4.48,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 4.48,
+        "end": 4.649,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.649,
+        "end": 4.68,
+        "type": "spacing"
+      },
+      {
+        "text": "oil",
+        "start": 4.68,
+        "end": 4.979,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.979,
+        "end": 5,
+        "type": "spacing"
+      },
+      {
+        "text": "fields",
+        "start": 5,
+        "end": 5.386,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.386,
+        "end": 5.41,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 5.41,
+        "end": 5.557,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.557,
+        "end": 5.57,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 5.57,
+        "end": 5.673,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.673,
+        "end": 5.673,
+        "type": "spacing"
+      },
+      {
+        "text": "Caucasus.",
+        "start": 5.673,
+        "end": 6.638,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.638,
+        "end": 6.68,
+        "type": "spacing"
+      },
+      {
+        "text": "His",
+        "start": 6.68,
+        "end": 6.847,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.847,
+        "end": 6.85,
+        "type": "spacing"
+      },
+      {
+        "text": "sixth",
+        "start": 6.85,
+        "end": 7.209,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.209,
+        "end": 7.24,
+        "type": "spacing"
+      },
+      {
+        "text": "army",
+        "start": 7.24,
+        "end": 7.588,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.588,
+        "end": 7.64,
+        "type": "spacing"
+      },
+      {
+        "text": "reached",
+        "start": 7.64,
+        "end": 7.909,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.909,
+        "end": 7.92,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 7.92,
+        "end": 8.037,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.037,
+        "end": 8.05,
+        "type": "spacing"
+      },
+      {
+        "text": "Volga,",
+        "start": 8.05,
+        "end": 8.739,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.739,
+        "end": 8.76,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 8.76,
+        "end": 8.88,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.88,
+        "end": 8.88,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 8.88,
+        "end": 9.019,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.019,
+        "end": 9.04,
+        "type": "spacing"
+      },
+      {
+        "text": "city",
+        "start": 9.04,
+        "end": 9.369,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.369,
+        "end": 9.4,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 9.4,
+        "end": 9.619,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.619,
+        "end": 9.64,
+        "type": "spacing"
+      },
+      {
+        "text": "carried",
+        "start": 9.64,
+        "end": 9.998,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.998,
+        "end": 10.04,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalin's",
+        "start": 10.04,
+        "end": 10.6,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.6,
+        "end": 10.6,
+        "type": "spacing"
+      },
+      {
+        "text": "own",
+        "start": 10.6,
+        "end": 10.868,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.868,
+        "end": 10.92,
+        "type": "spacing"
+      },
+      {
+        "text": "name,",
+        "start": 10.92,
+        "end": 11.341,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.341,
+        "end": 11.64,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalingrad.",
+        "start": 11.64,
+        "end": 12.541,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.541,
+        "end": 12.84,
+        "type": "spacing"
+      },
+      {
+        "text": "For",
+        "start": 12.84,
+        "end": 12.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.997,
+        "end": 13.01,
+        "type": "spacing"
+      },
+      {
+        "text": "five",
+        "start": 13.01,
+        "end": 13.306,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.306,
+        "end": 13.33,
+        "type": "spacing"
+      },
+      {
+        "text": "months,",
+        "start": 13.33,
+        "end": 13.998,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.998,
+        "end": 14.04,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.04,
+        "end": 14.197,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.197,
+        "end": 14.21,
+        "type": "spacing"
+      },
+      {
+        "text": "city",
+        "start": 14.21,
+        "end": 14.524,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.524,
+        "end": 14.54,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 14.54,
+        "end": 14.729,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.729,
+        "end": 14.76,
+        "type": "spacing"
+      },
+      {
+        "text": "fought",
+        "start": 14.76,
+        "end": 15.049,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.049,
+        "end": 15.08,
+        "type": "spacing"
+      },
+      {
+        "text": "over",
+        "start": 15.08,
+        "end": 15.369,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.369,
+        "end": 15.4,
+        "type": "spacing"
+      },
+      {
+        "text": "street",
+        "start": 15.4,
+        "end": 15.758,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.758,
+        "end": 15.8,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 15.8,
+        "end": 16.009,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.009,
+        "end": 16.04,
+        "type": "spacing"
+      },
+      {
+        "text": "street,",
+        "start": 16.04,
+        "end": 16.718,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.718,
+        "end": 16.76,
+        "type": "spacing"
+      },
+      {
+        "text": "house",
+        "start": 16.76,
+        "end": 17.125,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.125,
+        "end": 17.17,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 17.17,
+        "end": 17.369,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.369,
+        "end": 17.4,
+        "type": "spacing"
+      },
+      {
+        "text": "house,",
+        "start": 17.4,
+        "end": 18.137,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.137,
+        "end": 18.2,
+        "type": "spacing"
+      },
+      {
+        "text": "even",
+        "start": 18.2,
+        "end": 18.489,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.489,
+        "end": 18.52,
+        "type": "spacing"
+      },
+      {
+        "text": "floor",
+        "start": 18.52,
+        "end": 18.896,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.896,
+        "end": 18.93,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 18.93,
+        "end": 19.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.129,
+        "end": 19.16,
+        "type": "spacing"
+      },
+      {
+        "text": "floor.",
+        "start": 19.16,
+        "end": 19.74,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.74,
+        "end": 20.01,
+        "type": "spacing"
+      },
+      {
+        "text": "Then,",
+        "start": 20.01,
+        "end": 20.638,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.638,
+        "end": 20.68,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 20.68,
+        "end": 20.807,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.807,
+        "end": 20.81,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 20.81,
+        "end": 20.924,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.924,
+        "end": 20.94,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteenth",
+        "start": 20.94,
+        "end": 21.495,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.495,
+        "end": 21.5,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 21.5,
+        "end": 21.688,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.688,
+        "end": 21.72,
+        "type": "spacing"
+      },
+      {
+        "text": "November,",
+        "start": 21.72,
+        "end": 22.344,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.344,
+        "end": 22.55,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 22.55,
+        "end": 22.727,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.727,
+        "end": 22.73,
+        "type": "spacing"
+      },
+      {
+        "text": "Red",
+        "start": 22.73,
+        "end": 23.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.038,
+        "end": 23.08,
+        "type": "spacing"
+      },
+      {
+        "text": "Army",
+        "start": 23.08,
+        "end": 23.487,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.487,
+        "end": 23.56,
+        "type": "spacing"
+      },
+      {
+        "text": "launched",
+        "start": 23.56,
+        "end": 23.954,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.954,
+        "end": 23.98,
+        "type": "spacing"
+      },
+      {
+        "text": "Operation",
+        "start": 23.98,
+        "end": 24.628,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.628,
+        "end": 24.68,
+        "type": "spacing"
+      },
+      {
+        "text": "Uranus.",
+        "start": 24.68,
+        "end": 25.37,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.37,
+        "end": 25.76,
+        "type": "spacing"
+      },
+      {
+        "text": "Two",
+        "start": 25.76,
+        "end": 26.078,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.078,
+        "end": 26.12,
+        "type": "spacing"
+      },
+      {
+        "text": "giant",
+        "start": 26.12,
+        "end": 26.468,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.468,
+        "end": 26.52,
+        "type": "spacing"
+      },
+      {
+        "text": "pincers",
+        "start": 26.52,
+        "end": 27.007,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.007,
+        "end": 27.08,
+        "type": "spacing"
+      },
+      {
+        "text": "broke",
+        "start": 27.08,
+        "end": 27.407,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.407,
+        "end": 27.41,
+        "type": "spacing"
+      },
+      {
+        "text": "through",
+        "start": 27.41,
+        "end": 27.702,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.702,
+        "end": 27.71,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 27.71,
+        "end": 27.797,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.797,
+        "end": 27.81,
+        "type": "spacing"
+      },
+      {
+        "text": "Romanian",
+        "start": 27.81,
+        "end": 28.457,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.457,
+        "end": 28.52,
+        "type": "spacing"
+      },
+      {
+        "text": "lines",
+        "start": 28.52,
+        "end": 28.857,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.857,
+        "end": 28.92,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 28.92,
+        "end": 29.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.128,
+        "end": 29.16,
+        "type": "spacing"
+      },
+      {
+        "text": "both",
+        "start": 29.16,
+        "end": 29.379,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.379,
+        "end": 29.4,
+        "type": "spacing"
+      },
+      {
+        "text": "flanks,",
+        "start": 29.4,
+        "end": 30.238,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.238,
+        "end": 30.28,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 30.28,
+        "end": 30.488,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.488,
+        "end": 30.52,
+        "type": "spacing"
+      },
+      {
+        "text": "met",
+        "start": 30.52,
+        "end": 30.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.728,
+        "end": 30.76,
+        "type": "spacing"
+      },
+      {
+        "text": "behind",
+        "start": 30.76,
+        "end": 31.128,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.128,
+        "end": 31.16,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 31.16,
+        "end": 31.309,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.309,
+        "end": 31.32,
+        "type": "spacing"
+      },
+      {
+        "text": "city.",
+        "start": 31.32,
+        "end": 31.813,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.813,
+        "end": 32.04,
+        "type": "spacing"
+      },
+      {
+        "text": "Three",
+        "start": 32.04,
+        "end": 32.419,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.419,
+        "end": 32.44,
+        "type": "spacing"
+      },
+      {
+        "text": "hundred",
+        "start": 32.44,
+        "end": 32.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.788,
+        "end": 32.84,
+        "type": "spacing"
+      },
+      {
+        "text": "thousand",
+        "start": 32.84,
+        "end": 33.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.348,
+        "end": 33.4,
+        "type": "spacing"
+      },
+      {
+        "text": "Axis",
+        "start": 33.4,
+        "end": 33.768,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.768,
+        "end": 33.8,
+        "type": "spacing"
+      },
+      {
+        "text": "soldiers",
+        "start": 33.8,
+        "end": 34.248,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.248,
+        "end": 34.28,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 34.28,
+        "end": 34.499,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.499,
+        "end": 34.52,
+        "type": "spacing"
+      },
+      {
+        "text": "trapped.",
+        "start": 34.52,
+        "end": 35.008,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "bbe4b372248652ffb14f",
+    "audio_duration_secs": 35.279
+  }
+]
