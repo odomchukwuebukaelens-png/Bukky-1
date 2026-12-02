@@ -1,0 +1,917 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "But Lenin would not lead it for long. A series of strokes left him paralyzed, and in January nineteen twenty four he died. His body was put on display in a mausoleum on Red Square, where it still lies today. Now a struggle began for his place. The favorite was Trotsky, the hero of the civil war. But the man who controlled the party machine, the appointments and the files, was the general secretary, Joseph Stalin.",
+    "words": [
+      {
+        "text": "But",
+        "start": 0.17,
+        "end": 0.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.364,
+        "end": 0.38,
+        "type": "spacing"
+      },
+      {
+        "text": "Lenin",
+        "start": 0.38,
+        "end": 0.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.788,
+        "end": 0.84,
+        "type": "spacing"
+      },
+      {
+        "text": "would",
+        "start": 0.84,
+        "end": 1.022,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.022,
+        "end": 1.03,
+        "type": "spacing"
+      },
+      {
+        "text": "not",
+        "start": 1.03,
+        "end": 1.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.208,
+        "end": 1.24,
+        "type": "spacing"
+      },
+      {
+        "text": "lead",
+        "start": 1.24,
+        "end": 1.459,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.459,
+        "end": 1.48,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 1.48,
+        "end": 1.644,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.644,
+        "end": 1.66,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 1.66,
+        "end": 1.804,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.804,
+        "end": 1.82,
+        "type": "spacing"
+      },
+      {
+        "text": "long.",
+        "start": 1.82,
+        "end": 2.206,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.206,
+        "end": 2.55,
+        "type": "spacing"
+      },
+      {
+        "text": "A",
+        "start": 2.55,
+        "end": 2.749,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.749,
+        "end": 2.76,
+        "type": "spacing"
+      },
+      {
+        "text": "series",
+        "start": 2.76,
+        "end": 3.048,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.048,
+        "end": 3.08,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 3.08,
+        "end": 3.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.288,
+        "end": 3.32,
+        "type": "spacing"
+      },
+      {
+        "text": "strokes",
+        "start": 3.32,
+        "end": 3.737,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.737,
+        "end": 3.8,
+        "type": "spacing"
+      },
+      {
+        "text": "left",
+        "start": 3.8,
+        "end": 4.019,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.019,
+        "end": 4.04,
+        "type": "spacing"
+      },
+      {
+        "text": "him",
+        "start": 4.04,
+        "end": 4.248,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.248,
+        "end": 4.28,
+        "type": "spacing"
+      },
+      {
+        "text": "paralyzed,",
+        "start": 4.28,
+        "end": 5.226,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.226,
+        "end": 5.25,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 5.25,
+        "end": 5.396,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.396,
+        "end": 5.41,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 5.41,
+        "end": 5.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.608,
+        "end": 5.64,
+        "type": "spacing"
+      },
+      {
+        "text": "January",
+        "start": 5.64,
+        "end": 6.088,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.088,
+        "end": 6.12,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 6.12,
+        "end": 6.467,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.467,
+        "end": 6.52,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty",
+        "start": 6.52,
+        "end": 6.818,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.818,
+        "end": 6.84,
+        "type": "spacing"
+      },
+      {
+        "text": "four",
+        "start": 6.84,
+        "end": 7.295,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.295,
+        "end": 7.4,
+        "type": "spacing"
+      },
+      {
+        "text": "he",
+        "start": 7.4,
+        "end": 7.549,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.549,
+        "end": 7.56,
+        "type": "spacing"
+      },
+      {
+        "text": "died.",
+        "start": 7.56,
+        "end": 8.067,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.067,
+        "end": 8.48,
+        "type": "spacing"
+      },
+      {
+        "text": "His",
+        "start": 8.48,
+        "end": 8.738,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.738,
+        "end": 8.76,
+        "type": "spacing"
+      },
+      {
+        "text": "body",
+        "start": 8.76,
+        "end": 9.003,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.003,
+        "end": 9.02,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 9.02,
+        "end": 9.149,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.149,
+        "end": 9.16,
+        "type": "spacing"
+      },
+      {
+        "text": "put",
+        "start": 9.16,
+        "end": 9.368,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.368,
+        "end": 9.4,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 9.4,
+        "end": 9.548,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.548,
+        "end": 9.56,
+        "type": "spacing"
+      },
+      {
+        "text": "display",
+        "start": 9.56,
+        "end": 10.136,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.136,
+        "end": 10.2,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 10.2,
+        "end": 10.326,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.326,
+        "end": 10.33,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 10.33,
+        "end": 10.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.428,
+        "end": 10.44,
+        "type": "spacing"
+      },
+      {
+        "text": "mausoleum",
+        "start": 10.44,
+        "end": 11.186,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.186,
+        "end": 11.24,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 11.24,
+        "end": 11.403,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.403,
+        "end": 11.42,
+        "type": "spacing"
+      },
+      {
+        "text": "Red",
+        "start": 11.42,
+        "end": 11.653,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.653,
+        "end": 11.66,
+        "type": "spacing"
+      },
+      {
+        "text": "Square,",
+        "start": 11.66,
+        "end": 12.218,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.218,
+        "end": 12.435,
+        "type": "spacing"
+      },
+      {
+        "text": "where",
+        "start": 12.435,
+        "end": 12.685,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.685,
+        "end": 12.69,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 12.69,
+        "end": 12.834,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.834,
+        "end": 12.85,
+        "type": "spacing"
+      },
+      {
+        "text": "still",
+        "start": 12.85,
+        "end": 13.191,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.191,
+        "end": 13.234,
+        "type": "spacing"
+      },
+      {
+        "text": "lies",
+        "start": 13.234,
+        "end": 13.511,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.511,
+        "end": 13.554,
+        "type": "spacing"
+      },
+      {
+        "text": "today.",
+        "start": 13.554,
+        "end": 14.087,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.087,
+        "end": 14.39,
+        "type": "spacing"
+      },
+      {
+        "text": "Now",
+        "start": 14.39,
+        "end": 14.641,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.641,
+        "end": 14.674,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 14.674,
+        "end": 14.822,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.822,
+        "end": 14.834,
+        "type": "spacing"
+      },
+      {
+        "text": "struggle",
+        "start": 14.834,
+        "end": 15.222,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.222,
+        "end": 15.233,
+        "type": "spacing"
+      },
+      {
+        "text": "began",
+        "start": 15.233,
+        "end": 15.66,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.66,
+        "end": 15.713,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 15.713,
+        "end": 15.862,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.862,
+        "end": 15.873,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 15.873,
+        "end": 16.081,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.081,
+        "end": 16.113,
+        "type": "spacing"
+      },
+      {
+        "text": "place.",
+        "start": 16.113,
+        "end": 16.647,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.647,
+        "end": 16.95,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 16.95,
+        "end": 17.154,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.154,
+        "end": 17.17,
+        "type": "spacing"
+      },
+      {
+        "text": "favorite",
+        "start": 17.17,
+        "end": 17.59,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.59,
+        "end": 17.632,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 17.632,
+        "end": 17.809,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.809,
+        "end": 17.83,
+        "type": "spacing"
+      },
+      {
+        "text": "Trotsky,",
+        "start": 17.83,
+        "end": 18.656,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.656,
+        "end": 18.68,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 18.68,
+        "end": 18.88,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.88,
+        "end": 18.912,
+        "type": "spacing"
+      },
+      {
+        "text": "hero",
+        "start": 18.912,
+        "end": 19.259,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.259,
+        "end": 19.312,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 19.312,
+        "end": 19.474,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.474,
+        "end": 19.49,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 19.49,
+        "end": 19.583,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.583,
+        "end": 19.583,
+        "type": "spacing"
+      },
+      {
+        "text": "civil",
+        "start": 19.583,
+        "end": 19.92,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.92,
+        "end": 19.951,
+        "type": "spacing"
+      },
+      {
+        "text": "war.",
+        "start": 19.951,
+        "end": 20.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.364,
+        "end": 20.671,
+        "type": "spacing"
+      },
+      {
+        "text": "But",
+        "start": 20.671,
+        "end": 20.82,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.82,
+        "end": 20.831,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 20.831,
+        "end": 20.95,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.95,
+        "end": 20.95,
+        "type": "spacing"
+      },
+      {
+        "text": "man",
+        "start": 20.95,
+        "end": 21.178,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.178,
+        "end": 21.231,
+        "type": "spacing"
+      },
+      {
+        "text": "who",
+        "start": 21.231,
+        "end": 21.387,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.387,
+        "end": 21.4,
+        "type": "spacing"
+      },
+      {
+        "text": "controlled",
+        "start": 21.4,
+        "end": 21.839,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.839,
+        "end": 21.871,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 21.871,
+        "end": 22.034,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.034,
+        "end": 22.05,
+        "type": "spacing"
+      },
+      {
+        "text": "party",
+        "start": 22.05,
+        "end": 22.34,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.34,
+        "end": 22.35,
+        "type": "spacing"
+      },
+      {
+        "text": "machine,",
+        "start": 22.35,
+        "end": 23.108,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.108,
+        "end": 23.15,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 23.15,
+        "end": 23.277,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.277,
+        "end": 23.28,
+        "type": "spacing"
+      },
+      {
+        "text": "appointments",
+        "start": 23.28,
+        "end": 23.849,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.849,
+        "end": 23.87,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 23.87,
+        "end": 24.027,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.027,
+        "end": 24.04,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 24.04,
+        "end": 24.179,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.179,
+        "end": 24.19,
+        "type": "spacing"
+      },
+      {
+        "text": "files,",
+        "start": 24.19,
+        "end": 24.948,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.948,
+        "end": 24.99,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 24.99,
+        "end": 25.198,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.198,
+        "end": 25.23,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.23,
+        "end": 25.379,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.379,
+        "end": 25.39,
+        "type": "spacing"
+      },
+      {
+        "text": "general",
+        "start": 25.39,
+        "end": 25.766,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.766,
+        "end": 25.8,
+        "type": "spacing"
+      },
+      {
+        "text": "secretary,",
+        "start": 25.8,
+        "end": 26.531,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.531,
+        "end": 26.82,
+        "type": "spacing"
+      },
+      {
+        "text": "Joseph",
+        "start": 26.82,
+        "end": 27.257,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.257,
+        "end": 27.31,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalin.",
+        "start": 27.31,
+        "end": 27.842,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "d4edd24c0143bcab7ff6",
+    "audio_duration_secs": 28.148
+  }
+]

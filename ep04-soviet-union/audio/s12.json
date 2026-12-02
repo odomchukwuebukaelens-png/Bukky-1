@@ -1,0 +1,809 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "In nineteen twenty eight, Stalin launched the first five year plan. The whole country became one giant construction site. Steel towns rose out of the empty steppe, like Magnitogorsk in the Urals. Giant dams on the Dnieper. Tractor factories in Stalingrad and Kharkiv. Canals dug by hand. In just over a decade, Soviet industrial output grew several times over. Few countries in history have industrialized so fast.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.19,
+        "end": 0.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.357,
+        "end": 0.37,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 0.37,
+        "end": 0.787,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.787,
+        "end": 0.84,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty",
+        "start": 0.84,
+        "end": 1.118,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.118,
+        "end": 1.16,
+        "type": "spacing"
+      },
+      {
+        "text": "eight,",
+        "start": 1.16,
+        "end": 1.656,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.656,
+        "end": 1.72,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalin",
+        "start": 1.72,
+        "end": 2.168,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.168,
+        "end": 2.2,
+        "type": "spacing"
+      },
+      {
+        "text": "launched",
+        "start": 2.2,
+        "end": 2.578,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.578,
+        "end": 2.6,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 2.6,
+        "end": 2.744,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.744,
+        "end": 2.755,
+        "type": "spacing"
+      },
+      {
+        "text": "first",
+        "start": 2.755,
+        "end": 3.09,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.09,
+        "end": 3.154,
+        "type": "spacing"
+      },
+      {
+        "text": "five",
+        "start": 3.154,
+        "end": 3.452,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.452,
+        "end": 3.473,
+        "type": "spacing"
+      },
+      {
+        "text": "year",
+        "start": 3.473,
+        "end": 3.75,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.75,
+        "end": 3.793,
+        "type": "spacing"
+      },
+      {
+        "text": "plan.",
+        "start": 3.793,
+        "end": 4.233,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.233,
+        "end": 4.4,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 4.4,
+        "end": 4.581,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.581,
+        "end": 4.591,
+        "type": "spacing"
+      },
+      {
+        "text": "whole",
+        "start": 4.591,
+        "end": 4.869,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.869,
+        "end": 4.911,
+        "type": "spacing"
+      },
+      {
+        "text": "country",
+        "start": 4.911,
+        "end": 5.199,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.199,
+        "end": 5.23,
+        "type": "spacing"
+      },
+      {
+        "text": "became",
+        "start": 5.23,
+        "end": 5.668,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.668,
+        "end": 5.71,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 5.71,
+        "end": 5.977,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.977,
+        "end": 6.03,
+        "type": "spacing"
+      },
+      {
+        "text": "giant",
+        "start": 6.03,
+        "end": 6.398,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.398,
+        "end": 6.43,
+        "type": "spacing"
+      },
+      {
+        "text": "construction",
+        "start": 6.43,
+        "end": 7.017,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.017,
+        "end": 7.07,
+        "type": "spacing"
+      },
+      {
+        "text": "site.",
+        "start": 7.07,
+        "end": 7.527,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.527,
+        "end": 7.88,
+        "type": "spacing"
+      },
+      {
+        "text": "Steel",
+        "start": 7.88,
+        "end": 8.305,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.305,
+        "end": 8.35,
+        "type": "spacing"
+      },
+      {
+        "text": "towns",
+        "start": 8.35,
+        "end": 8.77,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.77,
+        "end": 8.823,
+        "type": "spacing"
+      },
+      {
+        "text": "rose",
+        "start": 8.823,
+        "end": 9.1,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.1,
+        "end": 9.143,
+        "type": "spacing"
+      },
+      {
+        "text": "out",
+        "start": 9.143,
+        "end": 9.29,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.29,
+        "end": 9.3,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 9.3,
+        "end": 9.384,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.384,
+        "end": 9.4,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 9.4,
+        "end": 9.531,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.531,
+        "end": 9.542,
+        "type": "spacing"
+      },
+      {
+        "text": "empty",
+        "start": 9.542,
+        "end": 9.91,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.91,
+        "end": 9.941,
+        "type": "spacing"
+      },
+      {
+        "text": "steppe,",
+        "start": 9.941,
+        "end": 10.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.479,
+        "end": 10.5,
+        "type": "spacing"
+      },
+      {
+        "text": "like",
+        "start": 10.5,
+        "end": 10.719,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.719,
+        "end": 10.74,
+        "type": "spacing"
+      },
+      {
+        "text": "Magnitogorsk",
+        "start": 10.74,
+        "end": 11.609,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.609,
+        "end": 11.62,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 11.62,
+        "end": 11.754,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.754,
+        "end": 11.76,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 11.76,
+        "end": 11.864,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.864,
+        "end": 11.88,
+        "type": "spacing"
+      },
+      {
+        "text": "Urals.",
+        "start": 11.88,
+        "end": 12.655,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.655,
+        "end": 12.74,
+        "type": "spacing"
+      },
+      {
+        "text": "Giant",
+        "start": 12.74,
+        "end": 13.107,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.107,
+        "end": 13.14,
+        "type": "spacing"
+      },
+      {
+        "text": "dams",
+        "start": 13.14,
+        "end": 13.493,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.493,
+        "end": 13.535,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 13.535,
+        "end": 13.665,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.665,
+        "end": 13.67,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 13.67,
+        "end": 13.752,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.752,
+        "end": 13.76,
+        "type": "spacing"
+      },
+      {
+        "text": "Dnieper.",
+        "start": 13.76,
+        "end": 14.404,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.404,
+        "end": 14.58,
+        "type": "spacing"
+      },
+      {
+        "text": "Tractor",
+        "start": 14.58,
+        "end": 14.94,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.94,
+        "end": 14.972,
+        "type": "spacing"
+      },
+      {
+        "text": "factories",
+        "start": 14.972,
+        "end": 15.419,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.419,
+        "end": 15.451,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 15.451,
+        "end": 15.659,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.659,
+        "end": 15.691,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalingrad",
+        "start": 15.691,
+        "end": 16.358,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.358,
+        "end": 16.41,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 16.41,
+        "end": 16.559,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.559,
+        "end": 16.57,
+        "type": "spacing"
+      },
+      {
+        "text": "Kharkiv.",
+        "start": 16.57,
+        "end": 17.253,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.253,
+        "end": 17.47,
+        "type": "spacing"
+      },
+      {
+        "text": "Canals",
+        "start": 17.47,
+        "end": 17.936,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.936,
+        "end": 18.01,
+        "type": "spacing"
+      },
+      {
+        "text": "dug",
+        "start": 18.01,
+        "end": 18.228,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.228,
+        "end": 18.25,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 18.25,
+        "end": 18.457,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.457,
+        "end": 18.49,
+        "type": "spacing"
+      },
+      {
+        "text": "hand.",
+        "start": 18.49,
+        "end": 19.161,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.161,
+        "end": 19.204,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 19.204,
+        "end": 19.352,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.352,
+        "end": 19.364,
+        "type": "spacing"
+      },
+      {
+        "text": "just",
+        "start": 19.364,
+        "end": 19.582,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.582,
+        "end": 19.603,
+        "type": "spacing"
+      },
+      {
+        "text": "over",
+        "start": 19.603,
+        "end": 19.852,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.852,
+        "end": 19.87,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 19.87,
+        "end": 19.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.997,
+        "end": 20.01,
+        "type": "spacing"
+      },
+      {
+        "text": "decade,",
+        "start": 20.01,
+        "end": 20.679,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.679,
+        "end": 20.721,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 20.721,
+        "end": 21.148,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.148,
+        "end": 21.2,
+        "type": "spacing"
+      },
+      {
+        "text": "industrial",
+        "start": 21.2,
+        "end": 21.798,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.798,
+        "end": 21.84,
+        "type": "spacing"
+      },
+      {
+        "text": "output",
+        "start": 21.84,
+        "end": 22.278,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.278,
+        "end": 22.32,
+        "type": "spacing"
+      },
+      {
+        "text": "grew",
+        "start": 22.32,
+        "end": 22.598,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.598,
+        "end": 22.64,
+        "type": "spacing"
+      },
+      {
+        "text": "several",
+        "start": 22.64,
+        "end": 22.938,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.938,
+        "end": 22.96,
+        "type": "spacing"
+      },
+      {
+        "text": "times",
+        "start": 22.96,
+        "end": 23.317,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.317,
+        "end": 23.36,
+        "type": "spacing"
+      },
+      {
+        "text": "over.",
+        "start": 23.36,
+        "end": 23.957,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.957,
+        "end": 24,
+        "type": "spacing"
+      },
+      {
+        "text": "Few",
+        "start": 24,
+        "end": 24.292,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.292,
+        "end": 24.315,
+        "type": "spacing"
+      },
+      {
+        "text": "countries",
+        "start": 24.315,
+        "end": 24.681,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.681,
+        "end": 24.714,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 24.714,
+        "end": 24.921,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.921,
+        "end": 24.953,
+        "type": "spacing"
+      },
+      {
+        "text": "history",
+        "start": 24.953,
+        "end": 25.321,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.321,
+        "end": 25.353,
+        "type": "spacing"
+      },
+      {
+        "text": "have",
+        "start": 25.353,
+        "end": 25.532,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.532,
+        "end": 25.54,
+        "type": "spacing"
+      },
+      {
+        "text": "industrialized",
+        "start": 25.54,
+        "end": 26.359,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.359,
+        "end": 26.391,
+        "type": "spacing"
+      },
+      {
+        "text": "so",
+        "start": 26.391,
+        "end": 26.599,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.599,
+        "end": 26.63,
+        "type": "spacing"
+      },
+      {
+        "text": "fast.",
+        "start": 26.63,
+        "end": 27.142,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "f714bd789a6ba2a7d509",
+    "audio_duration_secs": 27.469
+  }
+]

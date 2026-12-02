@@ -1,0 +1,1001 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Now the country exploded into civil war. On one side, the Reds, the Bolsheviks, holding Moscow and Petrograd in the center. On the other, the Whites, a mix of officers, monarchists, and liberals, attacking from the south, from Siberia, and from the Baltic. Britain, France, the United States, and Japan sent troops to the ports at Arkhangelsk and Vladivostok. In July nineteen eighteen, the Bolsheviks shot the former Tsar and his entire family in Yekaterinburg, so that no one could ever restore them.",
+    "words": [
+      {
+        "text": "Now",
+        "start": 0.18,
+        "end": 0.409,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.409,
+        "end": 0.44,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.44,
+        "end": 0.589,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.589,
+        "end": 0.6,
+        "type": "spacing"
+      },
+      {
+        "text": "country",
+        "start": 0.6,
+        "end": 0.968,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.968,
+        "end": 1,
+        "type": "spacing"
+      },
+      {
+        "text": "exploded",
+        "start": 1,
+        "end": 1.688,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.688,
+        "end": 1.72,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 1.72,
+        "end": 1.949,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.949,
+        "end": 1.96,
+        "type": "spacing"
+      },
+      {
+        "text": "civil",
+        "start": 1.96,
+        "end": 2.328,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.328,
+        "end": 2.36,
+        "type": "spacing"
+      },
+      {
+        "text": "war.",
+        "start": 2.36,
+        "end": 2.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.788,
+        "end": 3.06,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 3.06,
+        "end": 3.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.288,
+        "end": 3.32,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 3.32,
+        "end": 3.528,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.528,
+        "end": 3.56,
+        "type": "spacing"
+      },
+      {
+        "text": "side,",
+        "start": 3.56,
+        "end": 4.106,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.106,
+        "end": 4.13,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 4.13,
+        "end": 4.283,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.283,
+        "end": 4.3,
+        "type": "spacing"
+      },
+      {
+        "text": "Reds,",
+        "start": 4.3,
+        "end": 4.978,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.978,
+        "end": 5,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 5,
+        "end": 5.156,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.156,
+        "end": 5.17,
+        "type": "spacing"
+      },
+      {
+        "text": "Bolsheviks,",
+        "start": 5.17,
+        "end": 6.071,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.071,
+        "end": 6.115,
+        "type": "spacing"
+      },
+      {
+        "text": "holding",
+        "start": 6.115,
+        "end": 6.541,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.541,
+        "end": 6.594,
+        "type": "spacing"
+      },
+      {
+        "text": "Moscow",
+        "start": 6.594,
+        "end": 7.035,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.035,
+        "end": 7.08,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 7.08,
+        "end": 7.281,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.281,
+        "end": 7.313,
+        "type": "spacing"
+      },
+      {
+        "text": "Petrograd",
+        "start": 7.313,
+        "end": 7.931,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.931,
+        "end": 7.953,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 7.953,
+        "end": 8.077,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.077,
+        "end": 8.08,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 8.08,
+        "end": 8.182,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.182,
+        "end": 8.193,
+        "type": "spacing"
+      },
+      {
+        "text": "center.",
+        "start": 8.193,
+        "end": 8.719,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.719,
+        "end": 8.98,
+        "type": "spacing"
+      },
+      {
+        "text": "On",
+        "start": 8.98,
+        "end": 9.117,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.117,
+        "end": 9.12,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 9.12,
+        "end": 9.234,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.234,
+        "end": 9.25,
+        "type": "spacing"
+      },
+      {
+        "text": "other,",
+        "start": 9.25,
+        "end": 9.784,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.784,
+        "end": 9.81,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 9.81,
+        "end": 9.954,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.954,
+        "end": 9.97,
+        "type": "spacing"
+      },
+      {
+        "text": "Whites,",
+        "start": 9.97,
+        "end": 10.767,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.767,
+        "end": 10.83,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 10.83,
+        "end": 10.977,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.977,
+        "end": 10.99,
+        "type": "spacing"
+      },
+      {
+        "text": "mix",
+        "start": 10.99,
+        "end": 11.231,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.231,
+        "end": 11.26,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 11.26,
+        "end": 11.38,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.38,
+        "end": 11.39,
+        "type": "spacing"
+      },
+      {
+        "text": "officers,",
+        "start": 11.39,
+        "end": 12.287,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.287,
+        "end": 12.35,
+        "type": "spacing"
+      },
+      {
+        "text": "monarchists,",
+        "start": 12.35,
+        "end": 13.07,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.07,
+        "end": 13.07,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 13.07,
+        "end": 13.219,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.219,
+        "end": 13.23,
+        "type": "spacing"
+      },
+      {
+        "text": "liberals,",
+        "start": 13.23,
+        "end": 13.928,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.928,
+        "end": 13.95,
+        "type": "spacing"
+      },
+      {
+        "text": "attacking",
+        "start": 13.95,
+        "end": 14.478,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.478,
+        "end": 14.51,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 14.51,
+        "end": 14.691,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.691,
+        "end": 14.7,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.7,
+        "end": 14.826,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.826,
+        "end": 14.84,
+        "type": "spacing"
+      },
+      {
+        "text": "south,",
+        "start": 14.84,
+        "end": 15.507,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.507,
+        "end": 15.55,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 15.55,
+        "end": 15.768,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.768,
+        "end": 15.79,
+        "type": "spacing"
+      },
+      {
+        "text": "Siberia,",
+        "start": 15.79,
+        "end": 16.749,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.749,
+        "end": 16.75,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 16.75,
+        "end": 16.898,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.898,
+        "end": 16.91,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 16.91,
+        "end": 17.082,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.082,
+        "end": 17.09,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 17.09,
+        "end": 17.187,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.187,
+        "end": 17.19,
+        "type": "spacing"
+      },
+      {
+        "text": "Baltic.",
+        "start": 17.19,
+        "end": 17.732,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.732,
+        "end": 18.184,
+        "type": "spacing"
+      },
+      {
+        "text": "Britain,",
+        "start": 18.184,
+        "end": 18.94,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.94,
+        "end": 18.983,
+        "type": "spacing"
+      },
+      {
+        "text": "France,",
+        "start": 18.983,
+        "end": 19.686,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.686,
+        "end": 19.71,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 19.71,
+        "end": 19.851,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.851,
+        "end": 19.862,
+        "type": "spacing"
+      },
+      {
+        "text": "United",
+        "start": 19.862,
+        "end": 20.31,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.31,
+        "end": 20.342,
+        "type": "spacing"
+      },
+      {
+        "text": "States,",
+        "start": 20.342,
+        "end": 20.759,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.759,
+        "end": 20.759,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 20.759,
+        "end": 20.891,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.891,
+        "end": 20.901,
+        "type": "spacing"
+      },
+      {
+        "text": "Japan",
+        "start": 20.901,
+        "end": 21.417,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.417,
+        "end": 21.82,
+        "type": "spacing"
+      },
+      {
+        "text": "sent",
+        "start": 21.82,
+        "end": 22.138,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.138,
+        "end": 22.18,
+        "type": "spacing"
+      },
+      {
+        "text": "troops",
+        "start": 22.18,
+        "end": 22.549,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.549,
+        "end": 22.58,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 22.58,
+        "end": 22.7,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.7,
+        "end": 22.7,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 22.7,
+        "end": 22.809,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.809,
+        "end": 22.82,
+        "type": "spacing"
+      },
+      {
+        "text": "ports",
+        "start": 22.82,
+        "end": 23.178,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.178,
+        "end": 23.22,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 23.22,
+        "end": 23.428,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.428,
+        "end": 23.46,
+        "type": "spacing"
+      },
+      {
+        "text": "Arkhangelsk",
+        "start": 23.46,
+        "end": 24.271,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.271,
+        "end": 24.29,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 24.29,
+        "end": 24.424,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.424,
+        "end": 24.44,
+        "type": "spacing"
+      },
+      {
+        "text": "Vladivostok.",
+        "start": 24.44,
+        "end": 25.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.577,
+        "end": 25.62,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 25.62,
+        "end": 25.769,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.769,
+        "end": 25.78,
+        "type": "spacing"
+      },
+      {
+        "text": "July",
+        "start": 25.78,
+        "end": 26.186,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.186,
+        "end": 26.26,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 26.26,
+        "end": 26.607,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.607,
+        "end": 26.66,
+        "type": "spacing"
+      },
+      {
+        "text": "eighteen,",
+        "start": 26.66,
+        "end": 27.24,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.24,
+        "end": 27.53,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 27.53,
+        "end": 27.651,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.651,
+        "end": 27.651,
+        "type": "spacing"
+      },
+      {
+        "text": "Bolsheviks",
+        "start": 27.651,
+        "end": 28.282,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.282,
+        "end": 28.335,
+        "type": "spacing"
+      },
+      {
+        "text": "shot",
+        "start": 28.335,
+        "end": 28.636,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.636,
+        "end": 28.66,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 28.66,
+        "end": 28.807,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.807,
+        "end": 28.82,
+        "type": "spacing"
+      },
+      {
+        "text": "former",
+        "start": 28.82,
+        "end": 29.182,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.182,
+        "end": 29.214,
+        "type": "spacing"
+      },
+      {
+        "text": "Tsar",
+        "start": 29.214,
+        "end": 29.812,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.812,
+        "end": 29.94,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 29.94,
+        "end": 30.087,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.087,
+        "end": 30.1,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 30.1,
+        "end": 30.247,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.247,
+        "end": 30.26,
+        "type": "spacing"
+      },
+      {
+        "text": "entire",
+        "start": 30.26,
+        "end": 30.819,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.819,
+        "end": 30.892,
+        "type": "spacing"
+      },
+      {
+        "text": "family",
+        "start": 30.892,
+        "end": 31.475,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.475,
+        "end": 31.612,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 31.612,
+        "end": 31.774,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.774,
+        "end": 31.79,
+        "type": "spacing"
+      },
+      {
+        "text": "Yekaterinburg,",
+        "start": 31.79,
+        "end": 32.853,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.853,
+        "end": 33.21,
+        "type": "spacing"
+      },
+      {
+        "text": "so",
+        "start": 33.21,
+        "end": 33.36,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.36,
+        "end": 33.37,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 33.37,
+        "end": 33.596,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.596,
+        "end": 33.62,
+        "type": "spacing"
+      },
+      {
+        "text": "no",
+        "start": 33.62,
+        "end": 33.767,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.767,
+        "end": 33.78,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 33.78,
+        "end": 34.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.038,
+        "end": 34.09,
+        "type": "spacing"
+      },
+      {
+        "text": "could",
+        "start": 34.09,
+        "end": 34.316,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.316,
+        "end": 34.34,
+        "type": "spacing"
+      },
+      {
+        "text": "ever",
+        "start": 34.34,
+        "end": 34.618,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.618,
+        "end": 34.65,
+        "type": "spacing"
+      },
+      {
+        "text": "restore",
+        "start": 34.65,
+        "end": 35.05,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.05,
+        "end": 35.05,
+        "type": "spacing"
+      },
+      {
+        "text": "them.",
+        "start": 35.05,
+        "end": 35.416,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "ca319764663a14b358cd",
+    "audio_duration_secs": 35.488
+  }
+]

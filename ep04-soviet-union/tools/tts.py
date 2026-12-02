@@ -15,11 +15,12 @@ def synth(text, voice, speed):
     if not r.get("success"): raise RuntimeError(r)
     tid = r["task_id"]
     for _ in range(120):
-        d = json.loads(curl(f"{API}/v3/task/{tid}", *HDR))["data"]
+        try: d = json.loads(curl(f"{API}/v3/task/{tid}", *HDR))["data"]
+        except Exception: time.sleep(5); continue
         if d["status"] == "done" and d["metadata"].get("transcript_status") in ("completed", None): return d
         if d["status"] == "error": raise RuntimeError(d)
         time.sleep(3)
-    raise TimeoutError(tid)
+    raise TimeoutError(tid)  # task id; recover via GET /v3/tasks
 
 if __name__ == "__main__":
     S = json.load(open(sys.argv[1]))

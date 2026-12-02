@@ -1,0 +1,977 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "But someone had to pay for it, and it was the peasants. Stalin forced them into collective farms. Their land, their horses, and their grain now belonged to the state. Those who resisted were labeled kulaks, and around two million people were deported to Siberia and Central Asia. The grain was taken and sold abroad to buy machines. In nineteen thirty-two and nineteen thirty-three, famine struck Ukraine, Kazakhstan, and southern Russia. Millions starved to death while grain was still being exported.",
+    "words": [
+      {
+        "text": "But",
+        "start": 0.12,
+        "end": 0.388,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.388,
+        "end": 0.44,
+        "type": "spacing"
+      },
+      {
+        "text": "someone",
+        "start": 0.44,
+        "end": 0.868,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.868,
+        "end": 0.92,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 0.92,
+        "end": 1.092,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.092,
+        "end": 1.11,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 1.11,
+        "end": 1.237,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.237,
+        "end": 1.25,
+        "type": "spacing"
+      },
+      {
+        "text": "pay",
+        "start": 1.25,
+        "end": 1.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.448,
+        "end": 1.48,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 1.48,
+        "end": 1.644,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.644,
+        "end": 1.66,
+        "type": "spacing"
+      },
+      {
+        "text": "it,",
+        "start": 1.66,
+        "end": 2.179,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.179,
+        "end": 2.2,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 2.2,
+        "end": 2.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.357,
+        "end": 2.37,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 2.37,
+        "end": 2.48,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.48,
+        "end": 2.48,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 2.48,
+        "end": 2.604,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.604,
+        "end": 2.62,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 2.62,
+        "end": 2.749,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.749,
+        "end": 2.76,
+        "type": "spacing"
+      },
+      {
+        "text": "peasants.",
+        "start": 2.76,
+        "end": 3.537,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.537,
+        "end": 3.88,
+        "type": "spacing"
+      },
+      {
+        "text": "Stalin",
+        "start": 3.88,
+        "end": 4.467,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.467,
+        "end": 4.52,
+        "type": "spacing"
+      },
+      {
+        "text": "forced",
+        "start": 4.52,
+        "end": 4.836,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.836,
+        "end": 4.85,
+        "type": "spacing"
+      },
+      {
+        "text": "them",
+        "start": 4.85,
+        "end": 5.029,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.029,
+        "end": 5.04,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 5.04,
+        "end": 5.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.288,
+        "end": 5.32,
+        "type": "spacing"
+      },
+      {
+        "text": "collective",
+        "start": 5.32,
+        "end": 5.827,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.827,
+        "end": 5.88,
+        "type": "spacing"
+      },
+      {
+        "text": "farms.",
+        "start": 5.88,
+        "end": 6.776,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.776,
+        "end": 6.84,
+        "type": "spacing"
+      },
+      {
+        "text": "Their",
+        "start": 6.84,
+        "end": 7.069,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.069,
+        "end": 7.08,
+        "type": "spacing"
+      },
+      {
+        "text": "land,",
+        "start": 7.08,
+        "end": 7.559,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.559,
+        "end": 7.56,
+        "type": "spacing"
+      },
+      {
+        "text": "their",
+        "start": 7.56,
+        "end": 7.799,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.799,
+        "end": 7.8,
+        "type": "spacing"
+      },
+      {
+        "text": "horses,",
+        "start": 7.8,
+        "end": 8.359,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.359,
+        "end": 8.36,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 8.36,
+        "end": 8.46,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.46,
+        "end": 8.47,
+        "type": "spacing"
+      },
+      {
+        "text": "their",
+        "start": 8.47,
+        "end": 8.658,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.658,
+        "end": 8.68,
+        "type": "spacing"
+      },
+      {
+        "text": "grain",
+        "start": 8.68,
+        "end": 9.096,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.096,
+        "end": 9.16,
+        "type": "spacing"
+      },
+      {
+        "text": "now",
+        "start": 9.16,
+        "end": 9.309,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.309,
+        "end": 9.32,
+        "type": "spacing"
+      },
+      {
+        "text": "belonged",
+        "start": 9.32,
+        "end": 9.752,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.752,
+        "end": 9.752,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 9.752,
+        "end": 9.883,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.883,
+        "end": 9.9,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 9.9,
+        "end": 10.036,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.036,
+        "end": 10.05,
+        "type": "spacing"
+      },
+      {
+        "text": "state.",
+        "start": 10.05,
+        "end": 10.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.577,
+        "end": 10.77,
+        "type": "spacing"
+      },
+      {
+        "text": "Those",
+        "start": 10.77,
+        "end": 11.148,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.148,
+        "end": 11.16,
+        "type": "spacing"
+      },
+      {
+        "text": "who",
+        "start": 11.16,
+        "end": 11.308,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.308,
+        "end": 11.32,
+        "type": "spacing"
+      },
+      {
+        "text": "resisted",
+        "start": 11.32,
+        "end": 11.847,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.847,
+        "end": 11.88,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 11.88,
+        "end": 12.046,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.046,
+        "end": 12.05,
+        "type": "spacing"
+      },
+      {
+        "text": "labeled",
+        "start": 12.05,
+        "end": 12.472,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.472,
+        "end": 12.515,
+        "type": "spacing"
+      },
+      {
+        "text": "kulaks,",
+        "start": 12.515,
+        "end": 13.304,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.304,
+        "end": 13.33,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 13.33,
+        "end": 13.489,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.489,
+        "end": 13.51,
+        "type": "spacing"
+      },
+      {
+        "text": "around",
+        "start": 13.51,
+        "end": 13.852,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.852,
+        "end": 13.874,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 13.874,
+        "end": 14.141,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.141,
+        "end": 14.194,
+        "type": "spacing"
+      },
+      {
+        "text": "million",
+        "start": 14.194,
+        "end": 14.541,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.541,
+        "end": 14.594,
+        "type": "spacing"
+      },
+      {
+        "text": "people",
+        "start": 14.594,
+        "end": 14.881,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.881,
+        "end": 14.914,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 14.914,
+        "end": 15.1,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.1,
+        "end": 15.11,
+        "type": "spacing"
+      },
+      {
+        "text": "deported",
+        "start": 15.11,
+        "end": 15.606,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.606,
+        "end": 15.64,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 15.64,
+        "end": 15.841,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.841,
+        "end": 15.873,
+        "type": "spacing"
+      },
+      {
+        "text": "Siberia",
+        "start": 15.873,
+        "end": 16.578,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.578,
+        "end": 16.673,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 16.673,
+        "end": 16.881,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.881,
+        "end": 16.913,
+        "type": "spacing"
+      },
+      {
+        "text": "Central",
+        "start": 16.913,
+        "end": 17.281,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.281,
+        "end": 17.313,
+        "type": "spacing"
+      },
+      {
+        "text": "Asia.",
+        "start": 17.313,
+        "end": 17.69,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.69,
+        "end": 18.193,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 18.193,
+        "end": 18.347,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.347,
+        "end": 18.36,
+        "type": "spacing"
+      },
+      {
+        "text": "grain",
+        "start": 18.36,
+        "end": 18.651,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.651,
+        "end": 18.672,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 18.672,
+        "end": 18.88,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.88,
+        "end": 18.912,
+        "type": "spacing"
+      },
+      {
+        "text": "taken",
+        "start": 18.912,
+        "end": 19.398,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.398,
+        "end": 19.472,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 19.472,
+        "end": 19.68,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.68,
+        "end": 19.712,
+        "type": "spacing"
+      },
+      {
+        "text": "sold",
+        "start": 19.712,
+        "end": 19.951,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.951,
+        "end": 19.98,
+        "type": "spacing"
+      },
+      {
+        "text": "abroad",
+        "start": 19.98,
+        "end": 20.535,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.535,
+        "end": 20.6,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 20.6,
+        "end": 20.741,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.741,
+        "end": 20.752,
+        "type": "spacing"
+      },
+      {
+        "text": "buy",
+        "start": 20.752,
+        "end": 20.97,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.97,
+        "end": 20.991,
+        "type": "spacing"
+      },
+      {
+        "text": "machines.",
+        "start": 20.991,
+        "end": 21.753,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.753,
+        "end": 22.17,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 22.17,
+        "end": 22.354,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.354,
+        "end": 22.37,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 22.37,
+        "end": 22.778,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.778,
+        "end": 22.831,
+        "type": "spacing"
+      },
+      {
+        "text": "thirty-two",
+        "start": 22.831,
+        "end": 23.605,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.605,
+        "end": 23.71,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 23.71,
+        "end": 23.919,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.919,
+        "end": 23.95,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 23.95,
+        "end": 24.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.319,
+        "end": 24.35,
+        "type": "spacing"
+      },
+      {
+        "text": "thirty-three,",
+        "start": 24.35,
+        "end": 25.386,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.386,
+        "end": 25.47,
+        "type": "spacing"
+      },
+      {
+        "text": "famine",
+        "start": 25.47,
+        "end": 25.758,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.758,
+        "end": 25.79,
+        "type": "spacing"
+      },
+      {
+        "text": "struck",
+        "start": 25.79,
+        "end": 26.078,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.078,
+        "end": 26.11,
+        "type": "spacing"
+      },
+      {
+        "text": "Ukraine,",
+        "start": 26.11,
+        "end": 26.749,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.749,
+        "end": 27,
+        "type": "spacing"
+      },
+      {
+        "text": "Kazakhstan,",
+        "start": 27,
+        "end": 27.95,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.95,
+        "end": 27.95,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 27.95,
+        "end": 28.158,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.158,
+        "end": 28.19,
+        "type": "spacing"
+      },
+      {
+        "text": "southern",
+        "start": 28.19,
+        "end": 28.489,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.489,
+        "end": 28.51,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia.",
+        "start": 28.51,
+        "end": 28.988,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.988,
+        "end": 29.39,
+        "type": "spacing"
+      },
+      {
+        "text": "Millions",
+        "start": 29.39,
+        "end": 29.796,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.796,
+        "end": 29.87,
+        "type": "spacing"
+      },
+      {
+        "text": "starved",
+        "start": 29.87,
+        "end": 30.274,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.274,
+        "end": 30.29,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 30.29,
+        "end": 30.419,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.419,
+        "end": 30.43,
+        "type": "spacing"
+      },
+      {
+        "text": "death",
+        "start": 30.43,
+        "end": 30.885,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.885,
+        "end": 30.99,
+        "type": "spacing"
+      },
+      {
+        "text": "while",
+        "start": 30.99,
+        "end": 31.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.208,
+        "end": 31.23,
+        "type": "spacing"
+      },
+      {
+        "text": "grain",
+        "start": 31.23,
+        "end": 31.587,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.587,
+        "end": 31.63,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 31.63,
+        "end": 31.786,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.786,
+        "end": 31.8,
+        "type": "spacing"
+      },
+      {
+        "text": "still",
+        "start": 31.8,
+        "end": 32.019,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.019,
+        "end": 32.03,
+        "type": "spacing"
+      },
+      {
+        "text": "being",
+        "start": 32.03,
+        "end": 32.318,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.318,
+        "end": 32.35,
+        "type": "spacing"
+      },
+      {
+        "text": "exported.",
+        "start": 32.35,
+        "end": 33.005,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "a3ca5cd0b964abbc1d31",
+    "audio_duration_secs": 33.346
+  }
+]

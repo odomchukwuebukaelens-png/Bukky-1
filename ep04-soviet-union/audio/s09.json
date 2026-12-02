@@ -1,0 +1,941 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "The victory left the country in ruins. Seven years of war, terror and hunger had killed millions. In nineteen twenty one, a famine along the Volga took about five million lives. So Lenin retreated. His new economic policy allowed small private trade again, and the markets came back to life. Then on the thirtieth of December, nineteen twenty two, Russia, Ukraine, Belarus and the Transcaucasian Republic joined together into one new state, the Union of Soviet Socialist Republics.",
+    "words": [
+      {
+        "text": "The",
+        "start": 0.17,
+        "end": 0.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.349,
+        "end": 0.36,
+        "type": "spacing"
+      },
+      {
+        "text": "victory",
+        "start": 0.36,
+        "end": 0.867,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.867,
+        "end": 0.92,
+        "type": "spacing"
+      },
+      {
+        "text": "left",
+        "start": 0.92,
+        "end": 1.139,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.139,
+        "end": 1.16,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 1.16,
+        "end": 1.309,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.309,
+        "end": 1.32,
+        "type": "spacing"
+      },
+      {
+        "text": "country",
+        "start": 1.32,
+        "end": 1.667,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.667,
+        "end": 1.72,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 1.72,
+        "end": 1.869,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.869,
+        "end": 1.88,
+        "type": "spacing"
+      },
+      {
+        "text": "ruins.",
+        "start": 1.88,
+        "end": 2.696,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.696,
+        "end": 2.76,
+        "type": "spacing"
+      },
+      {
+        "text": "Seven",
+        "start": 2.76,
+        "end": 3.042,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.042,
+        "end": 3.074,
+        "type": "spacing"
+      },
+      {
+        "text": "years",
+        "start": 3.074,
+        "end": 3.292,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.292,
+        "end": 3.314,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 3.314,
+        "end": 3.521,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.521,
+        "end": 3.554,
+        "type": "spacing"
+      },
+      {
+        "text": "war,",
+        "start": 3.554,
+        "end": 4.15,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.15,
+        "end": 4.192,
+        "type": "spacing"
+      },
+      {
+        "text": "terror",
+        "start": 4.192,
+        "end": 4.629,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.629,
+        "end": 4.672,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 4.672,
+        "end": 4.879,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.879,
+        "end": 4.911,
+        "type": "spacing"
+      },
+      {
+        "text": "hunger",
+        "start": 4.911,
+        "end": 5.338,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.338,
+        "end": 5.39,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 5.39,
+        "end": 5.547,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.547,
+        "end": 5.56,
+        "type": "spacing"
+      },
+      {
+        "text": "killed",
+        "start": 5.56,
+        "end": 5.919,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.919,
+        "end": 5.95,
+        "type": "spacing"
+      },
+      {
+        "text": "millions.",
+        "start": 5.95,
+        "end": 6.603,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.603,
+        "end": 6.89,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 6.89,
+        "end": 7.118,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.118,
+        "end": 7.15,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 7.15,
+        "end": 7.518,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.518,
+        "end": 7.55,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty",
+        "start": 7.55,
+        "end": 7.848,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.848,
+        "end": 7.87,
+        "type": "spacing"
+      },
+      {
+        "text": "one,",
+        "start": 7.87,
+        "end": 8.383,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.383,
+        "end": 8.425,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 8.425,
+        "end": 8.632,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.632,
+        "end": 8.665,
+        "type": "spacing"
+      },
+      {
+        "text": "famine",
+        "start": 8.665,
+        "end": 8.963,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.963,
+        "end": 9,
+        "type": "spacing"
+      },
+      {
+        "text": "along",
+        "start": 9,
+        "end": 9.271,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.271,
+        "end": 9.303,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 9.303,
+        "end": 9.464,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.464,
+        "end": 9.48,
+        "type": "spacing"
+      },
+      {
+        "text": "Volga",
+        "start": 9.48,
+        "end": 9.948,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.948,
+        "end": 10.022,
+        "type": "spacing"
+      },
+      {
+        "text": "took",
+        "start": 10.022,
+        "end": 10.24,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.24,
+        "end": 10.262,
+        "type": "spacing"
+      },
+      {
+        "text": "about",
+        "start": 10.262,
+        "end": 10.539,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.539,
+        "end": 10.581,
+        "type": "spacing"
+      },
+      {
+        "text": "five",
+        "start": 10.581,
+        "end": 10.938,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.938,
+        "end": 10.98,
+        "type": "spacing"
+      },
+      {
+        "text": "million",
+        "start": 10.98,
+        "end": 11.328,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.328,
+        "end": 11.38,
+        "type": "spacing"
+      },
+      {
+        "text": "lives.",
+        "start": 11.38,
+        "end": 12.138,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.138,
+        "end": 12.18,
+        "type": "spacing"
+      },
+      {
+        "text": "So",
+        "start": 12.18,
+        "end": 12.396,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.396,
+        "end": 12.43,
+        "type": "spacing"
+      },
+      {
+        "text": "Lenin",
+        "start": 12.43,
+        "end": 12.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.788,
+        "end": 12.82,
+        "type": "spacing"
+      },
+      {
+        "text": "retreated.",
+        "start": 12.82,
+        "end": 13.545,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.545,
+        "end": 13.94,
+        "type": "spacing"
+      },
+      {
+        "text": "His",
+        "start": 13.94,
+        "end": 14.177,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.177,
+        "end": 14.18,
+        "type": "spacing"
+      },
+      {
+        "text": "new",
+        "start": 14.18,
+        "end": 14.445,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.445,
+        "end": 14.5,
+        "type": "spacing"
+      },
+      {
+        "text": "economic",
+        "start": 14.5,
+        "end": 15.021,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.021,
+        "end": 15.053,
+        "type": "spacing"
+      },
+      {
+        "text": "policy",
+        "start": 15.053,
+        "end": 15.565,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.565,
+        "end": 15.62,
+        "type": "spacing"
+      },
+      {
+        "text": "allowed",
+        "start": 15.62,
+        "end": 16.06,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.06,
+        "end": 16.091,
+        "type": "spacing"
+      },
+      {
+        "text": "small",
+        "start": 16.091,
+        "end": 16.518,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.518,
+        "end": 16.571,
+        "type": "spacing"
+      },
+      {
+        "text": "private",
+        "start": 16.571,
+        "end": 16.939,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.939,
+        "end": 16.97,
+        "type": "spacing"
+      },
+      {
+        "text": "trade",
+        "start": 16.97,
+        "end": 17.328,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.328,
+        "end": 17.37,
+        "type": "spacing"
+      },
+      {
+        "text": "again,",
+        "start": 17.37,
+        "end": 17.826,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.826,
+        "end": 18.09,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 18.09,
+        "end": 18.254,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.254,
+        "end": 18.27,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 18.27,
+        "end": 18.406,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.406,
+        "end": 18.42,
+        "type": "spacing"
+      },
+      {
+        "text": "markets",
+        "start": 18.42,
+        "end": 18.896,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.896,
+        "end": 18.97,
+        "type": "spacing"
+      },
+      {
+        "text": "came",
+        "start": 18.97,
+        "end": 19.188,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.188,
+        "end": 19.21,
+        "type": "spacing"
+      },
+      {
+        "text": "back",
+        "start": 19.21,
+        "end": 19.391,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.391,
+        "end": 19.4,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 19.4,
+        "end": 19.533,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.533,
+        "end": 19.55,
+        "type": "spacing"
+      },
+      {
+        "text": "life.",
+        "start": 19.55,
+        "end": 20.201,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.201,
+        "end": 20.244,
+        "type": "spacing"
+      },
+      {
+        "text": "Then",
+        "start": 20.244,
+        "end": 20.659,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.659,
+        "end": 20.723,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 20.723,
+        "end": 20.855,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.855,
+        "end": 20.86,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 20.86,
+        "end": 21.01,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.01,
+        "end": 21.043,
+        "type": "spacing"
+      },
+      {
+        "text": "thirtieth",
+        "start": 21.043,
+        "end": 21.55,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.55,
+        "end": 21.56,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 21.56,
+        "end": 21.74,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.74,
+        "end": 21.761,
+        "type": "spacing"
+      },
+      {
+        "text": "December,",
+        "start": 21.761,
+        "end": 22.459,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.459,
+        "end": 22.48,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 22.48,
+        "end": 22.908,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.908,
+        "end": 22.96,
+        "type": "spacing"
+      },
+      {
+        "text": "twenty",
+        "start": 22.96,
+        "end": 23.266,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.266,
+        "end": 23.29,
+        "type": "spacing"
+      },
+      {
+        "text": "two,",
+        "start": 23.29,
+        "end": 23.878,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.878,
+        "end": 23.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia,",
+        "start": 23.92,
+        "end": 24.597,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.597,
+        "end": 24.64,
+        "type": "spacing"
+      },
+      {
+        "text": "Ukraine,",
+        "start": 24.64,
+        "end": 25.551,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.551,
+        "end": 25.595,
+        "type": "spacing"
+      },
+      {
+        "text": "Belarus",
+        "start": 25.595,
+        "end": 26.454,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.454,
+        "end": 26.633,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 26.633,
+        "end": 26.75,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.75,
+        "end": 26.75,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 26.75,
+        "end": 26.92,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.92,
+        "end": 26.952,
+        "type": "spacing"
+      },
+      {
+        "text": "Transcaucasian",
+        "start": 26.952,
+        "end": 27.879,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.879,
+        "end": 27.91,
+        "type": "spacing"
+      },
+      {
+        "text": "Republic",
+        "start": 27.91,
+        "end": 28.723,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.723,
+        "end": 28.87,
+        "type": "spacing"
+      },
+      {
+        "text": "joined",
+        "start": 28.87,
+        "end": 29.089,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.089,
+        "end": 29.11,
+        "type": "spacing"
+      },
+      {
+        "text": "together",
+        "start": 29.11,
+        "end": 29.697,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.697,
+        "end": 29.75,
+        "type": "spacing"
+      },
+      {
+        "text": "into",
+        "start": 29.75,
+        "end": 30.038,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.038,
+        "end": 30.07,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 30.07,
+        "end": 30.278,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.278,
+        "end": 30.31,
+        "type": "spacing"
+      },
+      {
+        "text": "new",
+        "start": 30.31,
+        "end": 30.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.577,
+        "end": 30.63,
+        "type": "spacing"
+      },
+      {
+        "text": "state,",
+        "start": 30.63,
+        "end": 31.305,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.305,
+        "end": 31.35,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 31.35,
+        "end": 31.497,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.497,
+        "end": 31.51,
+        "type": "spacing"
+      },
+      {
+        "text": "Union",
+        "start": 31.51,
+        "end": 31.93,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.93,
+        "end": 31.983,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 31.983,
+        "end": 32.191,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.191,
+        "end": 32.223,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviet",
+        "start": 32.223,
+        "end": 32.714,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.714,
+        "end": 32.79,
+        "type": "spacing"
+      },
+      {
+        "text": "Socialist",
+        "start": 32.79,
+        "end": 33.309,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.309,
+        "end": 33.341,
+        "type": "spacing"
+      },
+      {
+        "text": "Republics.",
+        "start": 33.341,
+        "end": 34.244,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "6a2d888cb482fb048801",
+    "audio_duration_secs": 34.339
+  }
+]
