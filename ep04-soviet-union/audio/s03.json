@@ -1,0 +1,941 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "In March nineteen seventeen, Tsar Nicholas the Second gave up his throne. A Provisional Government took power in Petrograd, but it made one fatal decision. It kept fighting the First World War. Millions of soldiers were still in the trenches, bread was short, and the factories were striking. Next to the government, a second power was growing, the workers' and soldiers' councils, called soviets. Russia now had two governments, and neither one was strong enough to rule alone.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.18,
+        "end": 0.409,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.409,
+        "end": 0.44,
+        "type": "spacing"
+      },
+      {
+        "text": "March",
+        "start": 0.44,
+        "end": 0.857,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.857,
+        "end": 0.92,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 0.92,
+        "end": 1.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.348,
+        "end": 1.4,
+        "type": "spacing"
+      },
+      {
+        "text": "seventeen,",
+        "start": 1.4,
+        "end": 2.141,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.141,
+        "end": 2.45,
+        "type": "spacing"
+      },
+      {
+        "text": "Tsar",
+        "start": 2.45,
+        "end": 2.878,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.878,
+        "end": 2.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Nicholas",
+        "start": 2.92,
+        "end": 3.303,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.303,
+        "end": 3.34,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 3.34,
+        "end": 3.477,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.477,
+        "end": 3.49,
+        "type": "spacing"
+      },
+      {
+        "text": "Second",
+        "start": 3.49,
+        "end": 3.967,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.967,
+        "end": 4.04,
+        "type": "spacing"
+      },
+      {
+        "text": "gave",
+        "start": 4.04,
+        "end": 4.259,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.259,
+        "end": 4.28,
+        "type": "spacing"
+      },
+      {
+        "text": "up",
+        "start": 4.28,
+        "end": 4.489,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.489,
+        "end": 4.52,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 4.52,
+        "end": 4.692,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.692,
+        "end": 4.71,
+        "type": "spacing"
+      },
+      {
+        "text": "throne.",
+        "start": 4.71,
+        "end": 5.181,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.181,
+        "end": 5.48,
+        "type": "spacing"
+      },
+      {
+        "text": "A",
+        "start": 5.48,
+        "end": 5.63,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.63,
+        "end": 5.64,
+        "type": "spacing"
+      },
+      {
+        "text": "Provisional",
+        "start": 5.64,
+        "end": 6.249,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.249,
+        "end": 6.281,
+        "type": "spacing"
+      },
+      {
+        "text": "Government",
+        "start": 6.281,
+        "end": 6.649,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.649,
+        "end": 6.681,
+        "type": "spacing"
+      },
+      {
+        "text": "took",
+        "start": 6.681,
+        "end": 6.899,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.899,
+        "end": 6.921,
+        "type": "spacing"
+      },
+      {
+        "text": "power",
+        "start": 6.921,
+        "end": 7.355,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.355,
+        "end": 7.41,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 7.41,
+        "end": 7.55,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.55,
+        "end": 7.561,
+        "type": "spacing"
+      },
+      {
+        "text": "Petrograd,",
+        "start": 7.561,
+        "end": 8.266,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.266,
+        "end": 8.681,
+        "type": "spacing"
+      },
+      {
+        "text": "but",
+        "start": 8.681,
+        "end": 8.837,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.837,
+        "end": 8.85,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 8.85,
+        "end": 8.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.997,
+        "end": 9.01,
+        "type": "spacing"
+      },
+      {
+        "text": "made",
+        "start": 9.01,
+        "end": 9.3,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.3,
+        "end": 9.321,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 9.321,
+        "end": 9.529,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.529,
+        "end": 9.561,
+        "type": "spacing"
+      },
+      {
+        "text": "fatal",
+        "start": 9.561,
+        "end": 9.943,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.943,
+        "end": 9.98,
+        "type": "spacing"
+      },
+      {
+        "text": "decision.",
+        "start": 9.98,
+        "end": 10.534,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.534,
+        "end": 10.841,
+        "type": "spacing"
+      },
+      {
+        "text": "It",
+        "start": 10.841,
+        "end": 11.049,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.049,
+        "end": 11.081,
+        "type": "spacing"
+      },
+      {
+        "text": "kept",
+        "start": 11.081,
+        "end": 11.359,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.359,
+        "end": 11.401,
+        "type": "spacing"
+      },
+      {
+        "text": "fighting",
+        "start": 11.401,
+        "end": 11.842,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.842,
+        "end": 11.9,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 11.9,
+        "end": 12.03,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.03,
+        "end": 12.041,
+        "type": "spacing"
+      },
+      {
+        "text": "First",
+        "start": 12.041,
+        "end": 12.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.319,
+        "end": 12.361,
+        "type": "spacing"
+      },
+      {
+        "text": "World",
+        "start": 12.361,
+        "end": 12.666,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.666,
+        "end": 12.69,
+        "type": "spacing"
+      },
+      {
+        "text": "War.",
+        "start": 12.69,
+        "end": 13.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.129,
+        "end": 13.42,
+        "type": "spacing"
+      },
+      {
+        "text": "Millions",
+        "start": 13.42,
+        "end": 13.863,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.863,
+        "end": 13.9,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 13.9,
+        "end": 14.089,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.089,
+        "end": 14.121,
+        "type": "spacing"
+      },
+      {
+        "text": "soldiers",
+        "start": 14.121,
+        "end": 14.549,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.549,
+        "end": 14.601,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 14.601,
+        "end": 14.782,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.782,
+        "end": 14.79,
+        "type": "spacing"
+      },
+      {
+        "text": "still",
+        "start": 14.79,
+        "end": 15.01,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.01,
+        "end": 15.02,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 15.02,
+        "end": 15.142,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.142,
+        "end": 15.15,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 15.15,
+        "end": 15.23,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.23,
+        "end": 15.241,
+        "type": "spacing"
+      },
+      {
+        "text": "trenches,",
+        "start": 15.241,
+        "end": 15.923,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.923,
+        "end": 16.201,
+        "type": "spacing"
+      },
+      {
+        "text": "bread",
+        "start": 16.201,
+        "end": 16.5,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.5,
+        "end": 16.521,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 16.521,
+        "end": 16.73,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.73,
+        "end": 16.761,
+        "type": "spacing"
+      },
+      {
+        "text": "short,",
+        "start": 16.761,
+        "end": 17.209,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.209,
+        "end": 17.4,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 17.4,
+        "end": 17.564,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.564,
+        "end": 17.58,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 17.58,
+        "end": 17.711,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.711,
+        "end": 17.721,
+        "type": "spacing"
+      },
+      {
+        "text": "factories",
+        "start": 17.721,
+        "end": 18.25,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.25,
+        "end": 18.282,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 18.282,
+        "end": 18.462,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.462,
+        "end": 18.47,
+        "type": "spacing"
+      },
+      {
+        "text": "striking.",
+        "start": 18.47,
+        "end": 18.958,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.958,
+        "end": 19.562,
+        "type": "spacing"
+      },
+      {
+        "text": "Next",
+        "start": 19.562,
+        "end": 19.86,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.86,
+        "end": 19.882,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 19.882,
+        "end": 20.037,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.037,
+        "end": 20.05,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 20.05,
+        "end": 20.191,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.191,
+        "end": 20.202,
+        "type": "spacing"
+      },
+      {
+        "text": "government,",
+        "start": 20.202,
+        "end": 20.959,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.959,
+        "end": 21.002,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 21.002,
+        "end": 21.164,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.164,
+        "end": 21.18,
+        "type": "spacing"
+      },
+      {
+        "text": "second",
+        "start": 21.18,
+        "end": 21.53,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.53,
+        "end": 21.562,
+        "type": "spacing"
+      },
+      {
+        "text": "power",
+        "start": 21.562,
+        "end": 21.93,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.93,
+        "end": 21.962,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 21.962,
+        "end": 22.111,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.111,
+        "end": 22.122,
+        "type": "spacing"
+      },
+      {
+        "text": "growing,",
+        "start": 22.122,
+        "end": 22.621,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.621,
+        "end": 23.01,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 23.01,
+        "end": 23.216,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.216,
+        "end": 23.25,
+        "type": "spacing"
+      },
+      {
+        "text": "workers'",
+        "start": 23.25,
+        "end": 23.786,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.786,
+        "end": 23.81,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 23.81,
+        "end": 24.01,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.01,
+        "end": 24.042,
+        "type": "spacing"
+      },
+      {
+        "text": "soldiers'",
+        "start": 24.042,
+        "end": 24.581,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.581,
+        "end": 24.602,
+        "type": "spacing"
+      },
+      {
+        "text": "councils,",
+        "start": 24.602,
+        "end": 25.356,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.356,
+        "end": 25.62,
+        "type": "spacing"
+      },
+      {
+        "text": "called",
+        "start": 25.62,
+        "end": 26,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26,
+        "end": 26.042,
+        "type": "spacing"
+      },
+      {
+        "text": "soviets.",
+        "start": 26.042,
+        "end": 26.868,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.868,
+        "end": 27.29,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia",
+        "start": 27.29,
+        "end": 27.749,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.749,
+        "end": 27.802,
+        "type": "spacing"
+      },
+      {
+        "text": "now",
+        "start": 27.802,
+        "end": 28.069,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.069,
+        "end": 28.122,
+        "type": "spacing"
+      },
+      {
+        "text": "had",
+        "start": 28.122,
+        "end": 28.33,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.33,
+        "end": 28.362,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 28.362,
+        "end": 28.629,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.629,
+        "end": 28.682,
+        "type": "spacing"
+      },
+      {
+        "text": "governments,",
+        "start": 28.682,
+        "end": 29.414,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.414,
+        "end": 29.71,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 29.71,
+        "end": 29.93,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.93,
+        "end": 29.962,
+        "type": "spacing"
+      },
+      {
+        "text": "neither",
+        "start": 29.962,
+        "end": 30.25,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.25,
+        "end": 30.283,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 30.283,
+        "end": 30.49,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.49,
+        "end": 30.523,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 30.523,
+        "end": 30.73,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.73,
+        "end": 30.763,
+        "type": "spacing"
+      },
+      {
+        "text": "strong",
+        "start": 30.763,
+        "end": 31.071,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.071,
+        "end": 31.083,
+        "type": "spacing"
+      },
+      {
+        "text": "enough",
+        "start": 31.083,
+        "end": 31.324,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.324,
+        "end": 31.34,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 31.34,
+        "end": 31.531,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.531,
+        "end": 31.563,
+        "type": "spacing"
+      },
+      {
+        "text": "rule",
+        "start": 31.563,
+        "end": 31.781,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.781,
+        "end": 31.803,
+        "type": "spacing"
+      },
+      {
+        "text": "alone.",
+        "start": 31.803,
+        "end": 32.347,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "c601ba57c70052a2fe76",
+    "audio_duration_secs": 32.563
+  }
+]

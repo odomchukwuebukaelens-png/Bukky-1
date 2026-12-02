@@ -1,0 +1,893 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "Germany saw an opportunity. In April nineteen seventeen, it allowed a Russian exile to travel home across its territory in a sealed train. His name was Vladimir Lenin. Lenin led a small disciplined party called the Bolsheviks. His promise was simple and powerful. Peace, land, and bread. Peace for the soldiers, land for the peasants, bread for the hungry cities. In a country exhausted by war, those three words spread faster than any army.",
+    "words": [
+      {
+        "text": "Germany",
+        "start": 0.17,
+        "end": 0.729,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.729,
+        "end": 0.76,
+        "type": "spacing"
+      },
+      {
+        "text": "saw",
+        "start": 0.76,
+        "end": 0.957,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.957,
+        "end": 0.97,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 0.97,
+        "end": 1.07,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.07,
+        "end": 1.08,
+        "type": "spacing"
+      },
+      {
+        "text": "opportunity.",
+        "start": 1.08,
+        "end": 1.916,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.916,
+        "end": 2.33,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 2.33,
+        "end": 2.51,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.51,
+        "end": 2.521,
+        "type": "spacing"
+      },
+      {
+        "text": "April",
+        "start": 2.521,
+        "end": 2.9,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.9,
+        "end": 2.921,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 2.921,
+        "end": 3.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.348,
+        "end": 3.401,
+        "type": "spacing"
+      },
+      {
+        "text": "seventeen,",
+        "start": 3.401,
+        "end": 4.148,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.148,
+        "end": 4.361,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 4.361,
+        "end": 4.57,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.57,
+        "end": 4.601,
+        "type": "spacing"
+      },
+      {
+        "text": "allowed",
+        "start": 4.601,
+        "end": 4.911,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.911,
+        "end": 4.921,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 4.921,
+        "end": 5.047,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.047,
+        "end": 5.05,
+        "type": "spacing"
+      },
+      {
+        "text": "Russian",
+        "start": 5.05,
+        "end": 5.435,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.435,
+        "end": 5.49,
+        "type": "spacing"
+      },
+      {
+        "text": "exile",
+        "start": 5.49,
+        "end": 5.909,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.909,
+        "end": 5.962,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 5.962,
+        "end": 6.117,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.117,
+        "end": 6.13,
+        "type": "spacing"
+      },
+      {
+        "text": "travel",
+        "start": 6.13,
+        "end": 6.49,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.49,
+        "end": 6.522,
+        "type": "spacing"
+      },
+      {
+        "text": "home",
+        "start": 6.522,
+        "end": 6.821,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.821,
+        "end": 6.842,
+        "type": "spacing"
+      },
+      {
+        "text": "across",
+        "start": 6.842,
+        "end": 7.21,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.21,
+        "end": 7.242,
+        "type": "spacing"
+      },
+      {
+        "text": "its",
+        "start": 7.242,
+        "end": 7.45,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.45,
+        "end": 7.482,
+        "type": "spacing"
+      },
+      {
+        "text": "territory",
+        "start": 7.482,
+        "end": 8.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.129,
+        "end": 8.202,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 8.202,
+        "end": 8.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.364,
+        "end": 8.38,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 8.38,
+        "end": 8.517,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.517,
+        "end": 8.53,
+        "type": "spacing"
+      },
+      {
+        "text": "sealed",
+        "start": 8.53,
+        "end": 8.891,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.891,
+        "end": 8.923,
+        "type": "spacing"
+      },
+      {
+        "text": "train.",
+        "start": 8.923,
+        "end": 9.391,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.391,
+        "end": 9.643,
+        "type": "spacing"
+      },
+      {
+        "text": "His",
+        "start": 9.643,
+        "end": 9.874,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.874,
+        "end": 9.883,
+        "type": "spacing"
+      },
+      {
+        "text": "name",
+        "start": 9.883,
+        "end": 10.114,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.114,
+        "end": 10.14,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 10.14,
+        "end": 10.314,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.314,
+        "end": 10.34,
+        "type": "spacing"
+      },
+      {
+        "text": "Vladimir",
+        "start": 10.34,
+        "end": 10.87,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.87,
+        "end": 10.923,
+        "type": "spacing"
+      },
+      {
+        "text": "Lenin.",
+        "start": 10.923,
+        "end": 11.304,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.304,
+        "end": 11.53,
+        "type": "spacing"
+      },
+      {
+        "text": "Lenin",
+        "start": 11.53,
+        "end": 11.931,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.931,
+        "end": 11.964,
+        "type": "spacing"
+      },
+      {
+        "text": "led",
+        "start": 11.964,
+        "end": 12.132,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.132,
+        "end": 12.15,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 12.15,
+        "end": 12.272,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.272,
+        "end": 12.284,
+        "type": "spacing"
+      },
+      {
+        "text": "small",
+        "start": 12.284,
+        "end": 12.77,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.77,
+        "end": 12.844,
+        "type": "spacing"
+      },
+      {
+        "text": "disciplined",
+        "start": 12.844,
+        "end": 13.361,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.361,
+        "end": 13.404,
+        "type": "spacing"
+      },
+      {
+        "text": "party",
+        "start": 13.404,
+        "end": 13.772,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.772,
+        "end": 13.804,
+        "type": "spacing"
+      },
+      {
+        "text": "called",
+        "start": 13.804,
+        "end": 14.062,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.062,
+        "end": 14.07,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.07,
+        "end": 14.153,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.153,
+        "end": 14.153,
+        "type": "spacing"
+      },
+      {
+        "text": "Bolsheviks.",
+        "start": 14.153,
+        "end": 15.049,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.049,
+        "end": 15.48,
+        "type": "spacing"
+      },
+      {
+        "text": "His",
+        "start": 15.48,
+        "end": 15.762,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.762,
+        "end": 15.805,
+        "type": "spacing"
+      },
+      {
+        "text": "promise",
+        "start": 15.805,
+        "end": 16.269,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.269,
+        "end": 16.365,
+        "type": "spacing"
+      },
+      {
+        "text": "was",
+        "start": 16.365,
+        "end": 16.572,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.572,
+        "end": 16.605,
+        "type": "spacing"
+      },
+      {
+        "text": "simple",
+        "start": 16.605,
+        "end": 17.036,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.036,
+        "end": 17.09,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 17.09,
+        "end": 17.238,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.238,
+        "end": 17.25,
+        "type": "spacing"
+      },
+      {
+        "text": "powerful.",
+        "start": 17.25,
+        "end": 18.066,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.066,
+        "end": 18.13,
+        "type": "spacing"
+      },
+      {
+        "text": "Peace,",
+        "start": 18.13,
+        "end": 18.786,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.786,
+        "end": 18.85,
+        "type": "spacing"
+      },
+      {
+        "text": "land,",
+        "start": 18.85,
+        "end": 19.409,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.409,
+        "end": 19.41,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 19.41,
+        "end": 19.558,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.558,
+        "end": 19.57,
+        "type": "spacing"
+      },
+      {
+        "text": "bread.",
+        "start": 19.57,
+        "end": 20.247,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.247,
+        "end": 20.29,
+        "type": "spacing"
+      },
+      {
+        "text": "Peace",
+        "start": 20.29,
+        "end": 20.588,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.588,
+        "end": 20.61,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 20.61,
+        "end": 20.766,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.766,
+        "end": 20.78,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 20.78,
+        "end": 20.919,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.919,
+        "end": 20.93,
+        "type": "spacing"
+      },
+      {
+        "text": "soldiers,",
+        "start": 20.93,
+        "end": 21.746,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.746,
+        "end": 21.81,
+        "type": "spacing"
+      },
+      {
+        "text": "land",
+        "start": 21.81,
+        "end": 22.108,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.108,
+        "end": 22.13,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 22.13,
+        "end": 22.286,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.286,
+        "end": 22.3,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 22.3,
+        "end": 22.439,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.439,
+        "end": 22.45,
+        "type": "spacing"
+      },
+      {
+        "text": "peasants,",
+        "start": 22.45,
+        "end": 23.074,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.074,
+        "end": 23.32,
+        "type": "spacing"
+      },
+      {
+        "text": "bread",
+        "start": 23.32,
+        "end": 23.754,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.754,
+        "end": 23.82,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 23.82,
+        "end": 23.974,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.974,
+        "end": 23.99,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 23.99,
+        "end": 24.119,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.119,
+        "end": 24.13,
+        "type": "spacing"
+      },
+      {
+        "text": "hungry",
+        "start": 24.13,
+        "end": 24.477,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.477,
+        "end": 24.53,
+        "type": "spacing"
+      },
+      {
+        "text": "cities.",
+        "start": 24.53,
+        "end": 25.347,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.347,
+        "end": 25.41,
+        "type": "spacing"
+      },
+      {
+        "text": "In",
+        "start": 25.41,
+        "end": 25.522,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.522,
+        "end": 25.522,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 25.522,
+        "end": 25.639,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.639,
+        "end": 25.65,
+        "type": "spacing"
+      },
+      {
+        "text": "country",
+        "start": 25.65,
+        "end": 26.077,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.077,
+        "end": 26.13,
+        "type": "spacing"
+      },
+      {
+        "text": "exhausted",
+        "start": 26.13,
+        "end": 26.738,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.738,
+        "end": 26.77,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 26.77,
+        "end": 26.978,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.978,
+        "end": 27.01,
+        "type": "spacing"
+      },
+      {
+        "text": "war,",
+        "start": 27.01,
+        "end": 27.488,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.488,
+        "end": 27.79,
+        "type": "spacing"
+      },
+      {
+        "text": "those",
+        "start": 27.79,
+        "end": 28.109,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.109,
+        "end": 28.13,
+        "type": "spacing"
+      },
+      {
+        "text": "three",
+        "start": 28.13,
+        "end": 28.429,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.429,
+        "end": 28.45,
+        "type": "spacing"
+      },
+      {
+        "text": "words",
+        "start": 28.45,
+        "end": 28.867,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.867,
+        "end": 28.93,
+        "type": "spacing"
+      },
+      {
+        "text": "spread",
+        "start": 28.93,
+        "end": 29.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.288,
+        "end": 29.33,
+        "type": "spacing"
+      },
+      {
+        "text": "faster",
+        "start": 29.33,
+        "end": 29.799,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.799,
+        "end": 29.81,
+        "type": "spacing"
+      },
+      {
+        "text": "than",
+        "start": 29.81,
+        "end": 30.029,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.029,
+        "end": 30.05,
+        "type": "spacing"
+      },
+      {
+        "text": "any",
+        "start": 30.05,
+        "end": 30.258,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.258,
+        "end": 30.29,
+        "type": "spacing"
+      },
+      {
+        "text": "army.",
+        "start": 30.29,
+        "end": 30.783,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "5e6b45412c45de1b4fc4",
+    "audio_duration_secs": 30.969
+  }
+]

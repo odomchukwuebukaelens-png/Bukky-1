@@ -1,0 +1,845 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "On the night of the seventh of November, nineteen seventeen, Bolshevik Red Guards moved through Petrograd. They took the bridges, the telegraph office, and the railway stations. Then they stormed the Winter Palace, the seat of the Provisional Government. The ministers were arrested almost without a fight. The next day, Lenin announced that power now belonged to the Soviets. The Bolsheviks controlled the capital, but they did not control Russia.",
+    "words": [
+      {
+        "text": "On",
+        "start": 0.18,
+        "end": 0.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.357,
+        "end": 0.37,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.37,
+        "end": 0.463,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.463,
+        "end": 0.463,
+        "type": "spacing"
+      },
+      {
+        "text": "night",
+        "start": 0.463,
+        "end": 0.739,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.739,
+        "end": 0.76,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 0.76,
+        "end": 0.887,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.887,
+        "end": 0.89,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.89,
+        "end": 0.997,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.997,
+        "end": 1.01,
+        "type": "spacing"
+      },
+      {
+        "text": "seventh",
+        "start": 1.01,
+        "end": 1.397,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.397,
+        "end": 1.41,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 1.41,
+        "end": 1.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.608,
+        "end": 1.64,
+        "type": "spacing"
+      },
+      {
+        "text": "November,",
+        "start": 1.64,
+        "end": 2.398,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.398,
+        "end": 2.44,
+        "type": "spacing"
+      },
+      {
+        "text": "nineteen",
+        "start": 2.44,
+        "end": 2.875,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.875,
+        "end": 2.93,
+        "type": "spacing"
+      },
+      {
+        "text": "seventeen,",
+        "start": 2.93,
+        "end": 3.683,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.683,
+        "end": 4.02,
+        "type": "spacing"
+      },
+      {
+        "text": "Bolshevik",
+        "start": 4.02,
+        "end": 4.568,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.568,
+        "end": 4.6,
+        "type": "spacing"
+      },
+      {
+        "text": "Red",
+        "start": 4.6,
+        "end": 4.899,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.899,
+        "end": 4.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Guards",
+        "start": 4.92,
+        "end": 5.406,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.406,
+        "end": 5.48,
+        "type": "spacing"
+      },
+      {
+        "text": "moved",
+        "start": 5.48,
+        "end": 5.757,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.757,
+        "end": 5.8,
+        "type": "spacing"
+      },
+      {
+        "text": "through",
+        "start": 5.8,
+        "end": 6.039,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.039,
+        "end": 6.04,
+        "type": "spacing"
+      },
+      {
+        "text": "Petrograd.",
+        "start": 6.04,
+        "end": 6.868,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.868,
+        "end": 7.16,
+        "type": "spacing"
+      },
+      {
+        "text": "They",
+        "start": 7.16,
+        "end": 7.378,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.378,
+        "end": 7.4,
+        "type": "spacing"
+      },
+      {
+        "text": "took",
+        "start": 7.4,
+        "end": 7.618,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.618,
+        "end": 7.64,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 7.64,
+        "end": 7.752,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.752,
+        "end": 7.752,
+        "type": "spacing"
+      },
+      {
+        "text": "bridges,",
+        "start": 7.752,
+        "end": 8.402,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.402,
+        "end": 8.65,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 8.65,
+        "end": 8.829,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.829,
+        "end": 8.84,
+        "type": "spacing"
+      },
+      {
+        "text": "telegraph",
+        "start": 8.84,
+        "end": 9.378,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.378,
+        "end": 9.4,
+        "type": "spacing"
+      },
+      {
+        "text": "office,",
+        "start": 9.4,
+        "end": 10.039,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.039,
+        "end": 10.04,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 10.04,
+        "end": 10.159,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.159,
+        "end": 10.16,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 10.16,
+        "end": 10.276,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.276,
+        "end": 10.29,
+        "type": "spacing"
+      },
+      {
+        "text": "railway",
+        "start": 10.29,
+        "end": 10.786,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.786,
+        "end": 10.84,
+        "type": "spacing"
+      },
+      {
+        "text": "stations.",
+        "start": 10.84,
+        "end": 11.492,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.492,
+        "end": 11.795,
+        "type": "spacing"
+      },
+      {
+        "text": "Then",
+        "start": 11.795,
+        "end": 12.037,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.037,
+        "end": 12.04,
+        "type": "spacing"
+      },
+      {
+        "text": "they",
+        "start": 12.04,
+        "end": 12.253,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.253,
+        "end": 12.275,
+        "type": "spacing"
+      },
+      {
+        "text": "stormed",
+        "start": 12.275,
+        "end": 12.733,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.733,
+        "end": 12.77,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 12.77,
+        "end": 12.907,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.907,
+        "end": 12.92,
+        "type": "spacing"
+      },
+      {
+        "text": "Winter",
+        "start": 12.92,
+        "end": 13.282,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.282,
+        "end": 13.314,
+        "type": "spacing"
+      },
+      {
+        "text": "Palace,",
+        "start": 13.314,
+        "end": 13.884,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.884,
+        "end": 14.09,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.09,
+        "end": 14.262,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.262,
+        "end": 14.274,
+        "type": "spacing"
+      },
+      {
+        "text": "seat",
+        "start": 14.274,
+        "end": 14.572,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.572,
+        "end": 14.594,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 14.594,
+        "end": 14.725,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.725,
+        "end": 14.73,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 14.73,
+        "end": 14.881,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.881,
+        "end": 14.914,
+        "type": "spacing"
+      },
+      {
+        "text": "Provisional",
+        "start": 14.914,
+        "end": 15.441,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.441,
+        "end": 15.473,
+        "type": "spacing"
+      },
+      {
+        "text": "Government.",
+        "start": 15.473,
+        "end": 16.116,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.116,
+        "end": 16.433,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 16.433,
+        "end": 16.582,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.582,
+        "end": 16.593,
+        "type": "spacing"
+      },
+      {
+        "text": "ministers",
+        "start": 16.593,
+        "end": 17.1,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.1,
+        "end": 17.153,
+        "type": "spacing"
+      },
+      {
+        "text": "were",
+        "start": 17.153,
+        "end": 17.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.288,
+        "end": 17.288,
+        "type": "spacing"
+      },
+      {
+        "text": "arrested",
+        "start": 17.288,
+        "end": 17.958,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.958,
+        "end": 18.032,
+        "type": "spacing"
+      },
+      {
+        "text": "almost",
+        "start": 18.032,
+        "end": 18.385,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.385,
+        "end": 18.44,
+        "type": "spacing"
+      },
+      {
+        "text": "without",
+        "start": 18.44,
+        "end": 18.754,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.754,
+        "end": 18.77,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 18.77,
+        "end": 18.901,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.901,
+        "end": 18.912,
+        "type": "spacing"
+      },
+      {
+        "text": "fight.",
+        "start": 18.912,
+        "end": 19.589,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.589,
+        "end": 19.632,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 19.632,
+        "end": 19.722,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.722,
+        "end": 19.722,
+        "type": "spacing"
+      },
+      {
+        "text": "next",
+        "start": 19.722,
+        "end": 20.01,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.01,
+        "end": 20.031,
+        "type": "spacing"
+      },
+      {
+        "text": "day,",
+        "start": 20.031,
+        "end": 20.555,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.555,
+        "end": 20.6,
+        "type": "spacing"
+      },
+      {
+        "text": "Lenin",
+        "start": 20.6,
+        "end": 20.959,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.959,
+        "end": 20.991,
+        "type": "spacing"
+      },
+      {
+        "text": "announced",
+        "start": 20.991,
+        "end": 21.439,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.439,
+        "end": 21.471,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 21.471,
+        "end": 21.69,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.69,
+        "end": 21.711,
+        "type": "spacing"
+      },
+      {
+        "text": "power",
+        "start": 21.711,
+        "end": 22.079,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.079,
+        "end": 22.111,
+        "type": "spacing"
+      },
+      {
+        "text": "now",
+        "start": 22.111,
+        "end": 22.319,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.319,
+        "end": 22.35,
+        "type": "spacing"
+      },
+      {
+        "text": "belonged",
+        "start": 22.35,
+        "end": 22.74,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.74,
+        "end": 22.75,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 22.75,
+        "end": 22.914,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.914,
+        "end": 22.93,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 22.93,
+        "end": 23.067,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.067,
+        "end": 23.08,
+        "type": "spacing"
+      },
+      {
+        "text": "Soviets.",
+        "start": 23.08,
+        "end": 23.988,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.988,
+        "end": 24.03,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 24.03,
+        "end": 24.143,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.143,
+        "end": 24.143,
+        "type": "spacing"
+      },
+      {
+        "text": "Bolsheviks",
+        "start": 24.143,
+        "end": 24.757,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.757,
+        "end": 24.83,
+        "type": "spacing"
+      },
+      {
+        "text": "controlled",
+        "start": 24.83,
+        "end": 25.286,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.286,
+        "end": 25.32,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.32,
+        "end": 25.459,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.459,
+        "end": 25.47,
+        "type": "spacing"
+      },
+      {
+        "text": "capital,",
+        "start": 25.47,
+        "end": 26.169,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.169,
+        "end": 26.19,
+        "type": "spacing"
+      },
+      {
+        "text": "but",
+        "start": 26.19,
+        "end": 26.369,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.369,
+        "end": 26.39,
+        "type": "spacing"
+      },
+      {
+        "text": "they",
+        "start": 26.39,
+        "end": 26.536,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.536,
+        "end": 26.536,
+        "type": "spacing"
+      },
+      {
+        "text": "did",
+        "start": 26.536,
+        "end": 26.681,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.681,
+        "end": 26.7,
+        "type": "spacing"
+      },
+      {
+        "text": "not",
+        "start": 26.7,
+        "end": 26.937,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.937,
+        "end": 26.99,
+        "type": "spacing"
+      },
+      {
+        "text": "control",
+        "start": 26.99,
+        "end": 27.396,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.396,
+        "end": 27.47,
+        "type": "spacing"
+      },
+      {
+        "text": "Russia.",
+        "start": 27.47,
+        "end": 27.906,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "f01ee69224ef98cca734",
+    "audio_duration_secs": 28.148
+  }
+]
