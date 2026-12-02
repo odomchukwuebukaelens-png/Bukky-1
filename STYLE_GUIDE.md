@@ -66,4 +66,5 @@ SFX are tied to the pictures: whooshes on arrows, pops on icons, marching and ho
 
 ## Channel rules (from the owner)
 - No Africa-focused content (no episodes about African countries, no African audience targeting). Mentioning Africa inside a bigger story is fine (for example, how Britain or the Ottomans entered Africa). The map keeps Africa masked by default.
-- Never use the owner's credits for image generation. ai33 credits are for narration only. The owner makes icon sheets in ChatGPT.
+- ai33 credits are for narration (voiceover) only. Never use them for images, music or anything else. The owner makes icon sheets in ChatGPT.
+- Music: free, copyright-safe tracks only (Kevin MacLeod, incompetech.com, CC BY 4.0 so far), credited in the description.
