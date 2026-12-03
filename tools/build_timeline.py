@@ -93,7 +93,7 @@ def pick_photo(b):
     return f"{vid}/media/photos/{c['file']}", c
 
 broll = json.load(open(f"{vid}/broll.json", encoding="utf-8")) if os.path.exists(f"{vid}/broll.json") else {}
-SPLIT = 7.0
+SPLIT = float(os.environ.get("SPLIT", "7.0"))
 
 def cropdetect(src, t):
     out = subprocess.run(["ffmpeg", "-ss", str(t), "-i", src, "-t", "4", "-vf", "cropdetect=24:2:0", "-f", "null", "-"],
