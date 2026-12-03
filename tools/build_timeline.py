@@ -156,7 +156,7 @@ for b, s, d in zip(beats, starts, durs):
             if sc["type"] == "case":
                 pass
             elif p.get("cap"):
-                sc["type"], sc["params"] = "title", {"a": p["cap"].upper(), "b": p.get("sub", "").upper()}
+                sc["type"], sc["params"] = "title", {"a": p["cap"].upper() + (f" · {p['orig'].upper()}" if p.get("orig") else ""), "b": p.get("sub", "").upper()}
             else:
                 sc["type"], sc["params"] = "say", {"t": (p.get("corner") or p.get("tag") or "").upper() or b["text"].split(".")[0].upper()[:60]}
     if sc["type"] == "foot":

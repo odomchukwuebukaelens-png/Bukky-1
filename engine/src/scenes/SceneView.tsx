@@ -76,6 +76,7 @@ const Card: React.FC<{ scene: Scene; durF: number; video?: boolean }> = ({ scene
             padding: "6px 22px 8px", textAlign: "center", boxShadow: "0 4px 12px rgba(0,0,0,0.6)", whiteSpace: "nowrap",
           }}>
             <div style={{ fontFamily: "PTSerif", fontSize: 30, color: "#1b1915" }}>{p.cap}</div>
+            {p.orig ? <div style={{ fontFamily: "PTSerif", fontStyle: "italic", fontSize: 21, color: "#2e2a24", marginTop: -2 }}>{p.orig}</div> : null}
             {p.sub ? <div style={{ fontFamily: "PTSerif", fontStyle: "italic", fontSize: 17, color: "#4a443a" }}>{p.sub}</div> : null}
           </div>
         ) : null}
