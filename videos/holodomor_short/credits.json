@@ -1,17 +1,13 @@
 [
  {
-  "beat": "000",
-  "title": "File:2017 Одеса територія Морського вокзалу.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:2017_%D0%9E%D0%B4%D0%B5%D1%81%D0%B0_%D1%82%D0%B5%D1%80%D0%B8%D1%82%D0%BE%D1%80%D1%96%D1%8F_%D0%9C%D0%BE%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB%D1%83.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "ЯдвигаВереск"
+  "clip": "000",
+  "footage": "earth-1930.mp4",
+  "at": 190
  },
  {
-  "beat": "000b",
-  "title": "File:Lampi Portrait of DeRibas Hermitage 1796.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Lampi_Portrait_of_DeRibas_Hermitage_1796.jpg",
-  "license": "Public domain",
-  "artist": "Johann Baptist von Lampi the Elder"
+  "clip": "000b",
+  "footage": "earth-1930.mp4",
+  "at": 196.51
  },
  {
   "beat": "001",
@@ -21,11 +17,9 @@
   "artist": "Alexander Wienerberger"
  },
  {
-  "beat": "001b",
-  "title": "File:15th anniversary of Holodomor - postcard.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:15th_anniversary_of_Holodomor_-_postcard.jpg",
-  "license": "Public domain",
-  "artist": "Ukrainian Youth Association"
+  "clip": "002b",
+  "footage": "ADC-10225.mp4",
+  "at": 494
  },
  {
   "beat": "004",
@@ -35,6 +29,11 @@
   "artist": "Franklin D. Roosevelt Library Public Domain Photographs"
  },
  {
+  "clip": "005b",
+  "footage": "ADC-10225.mp4",
+  "at": 507
+ },
+ {
   "beat": "006",
   "title": "File:AlbertKahnBuildingDetroit.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:AlbertKahnBuildingDetroit.jpg",
@@ -42,11 +41,9 @@
   "artist": "Andrew Jameson"
  },
  {
-  "beat": "006b",
-  "title": "File:Anna Scripps Whitcomb Conservatory (3478836789).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Anna_Scripps_Whitcomb_Conservatory_(3478836789).jpg",
-  "license": "CC BY 2.0",
-  "artist": "PDru2014 from Detroit, United States"
+  "clip": "007b",
+  "footage": "earth-1930.mp4",
+  "at": 1176
  },
  {
   "beat": "008",
@@ -54,6 +51,16 @@
   "page": "https://commons.wikimedia.org/wiki/File:MELLON,_ANDREW._SECRETARY_LCCN2016860986_(cropped).jpg",
   "license": "Public domain",
   "artist": "Harris &amp; Ewing, photographer"
+ },
+ {
+  "clip": "009b",
+  "footage": "ADC-10225.mp4",
+  "at": 108
+ },
+ {
+  "clip": "010b",
+  "footage": "earth-1930.mp4",
+  "at": 1190
  },
  {
   "beat": "011",
@@ -70,18 +77,19 @@
   "artist": "Agence de presse Mondial Photo-Presse"
  },
  {
-  "beat": "014",
-  "title": "File:15th anniversary of Holodomor - postcard.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:15th_anniversary_of_Holodomor_-_postcard.jpg",
-  "license": "Public domain",
-  "artist": "Ukrainian Youth Association"
+  "clip": "012b",
+  "footage": "ADC-10225.mp4",
+  "at": 429
  },
  {
-  "beat": "014b",
-  "title": "File:6 aug top daily express Holodomor Genocide.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:6_aug_top_daily_express_Holodomor_Genocide.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author"
+  "clip": "014b",
+  "footage": "ADC-10225.mp4",
+  "at": 429
+ },
+ {
+  "clip": "015b",
+  "footage": "earth-1930.mp4",
+  "at": 202
  },
  {
   "beat": "017",
@@ -91,10 +99,69 @@
   "artist": "Alexander Wienerberger"
  },
  {
+  "clip": "018b",
+  "footage": "earth-1930.mp4",
+  "at": 1182
+ },
+ {
   "beat": "020",
   "title": "File:1931. ТОРГСИН.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:1931._%D0%A2%D0%9E%D0%A0%D0%93%D0%A1%D0%98%D0%9D.jpg",
   "license": "Public domain",
   "artist": "Branson DeCou"
+ },
+ {
+  "clip": "021b",
+  "footage": "ADC-10225.mp4",
+  "at": 39
+ },
+ {
+  "clip": "022b",
+  "footage": "ADC-10225.mp4",
+  "at": 52
+ },
+ {
+  "clip": "023b",
+  "footage": "ADC-10225.mp4",
+  "at": 533
+ },
+ {
+  "beat": "025",
+  "title": "File:Дніпрогес з висоти.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%B3%D0%B5%D1%81_%D0%B7_%D0%B2%D0%B8%D1%81%D0%BE%D1%82%D0%B8.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Anatoliy Volkov"
+ },
+ {
+  "clip": "025b",
+  "footage": "ADC-10225.mp4",
+  "at": 500
+ },
+ {
+  "clip": "026b",
+  "footage": "ADC-10225.mp4",
+  "at": 10
+ },
+ {
+  "clip": "028b",
+  "footage": "ADC-10225.mp4",
+  "at": 515
+ },
+ {
+  "beat": "029",
+  "title": "File:Gareth Jones Edit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gareth_Jones_Edit.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Український інститут національної пам'яті"
+ },
+ {
+  "clip": "029b",
+  "footage": "ADC-10225.mp4",
+  "at": 156
+ },
+ {
+  "clip": "030b",
+  "footage": "earth-1930.mp4",
+  "at": 208
  }
 ]
