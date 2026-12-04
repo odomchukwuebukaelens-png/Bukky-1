@@ -7,7 +7,7 @@ br = json.load(open(sys.argv[5])) if len(sys.argv) > 5 else {}
 items = []
 for s in tl["scenes"]:
     if s.get("media", "").startswith("media/photos"):
-        sid = str(s["id"]); base = sid.rstrip("b")
+        sid = str(s["id"]); base = sid.rstrip("bcdefg")
         q = br.get(base, {}).get("q") if sid.endswith("b") and base in br else beats[base]["params"].get("q", "")
         if s["params"].get("closeup"): q = "(closeup) " + (q or "")
         items.append((sid, q or "", f"{pub}/{s['media']}"))
