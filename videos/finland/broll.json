@@ -81,7 +81,10 @@
   "q": "Juho Kusti Paasikivi 1939"
  },
  "37": {
-  "q": "Estonian Soviet mutual assistance pact 1939"
+  "foot": [
+   "BattleOfRussiaI.mp4",
+   1250
+  ]
  },
  "39": {
   "q": "Otto Wille Kuusinen Terijoki government"
@@ -93,7 +96,15 @@
   ]
  },
  "42": {
-  "q": "Estonian Soviet mutual assistance pact 1939"
+  "foot": [
+   "BattleOfRussiaII.mp4",
+   360
+  ],
+  "more": [
+   {
+    "file": "art_Mannerheim_line_png.jpg"
+   }
+  ]
  },
  "43": {
   "foot": [
@@ -114,7 +125,7 @@
   "q": "Juho Kusti Paasikivi 1939"
  },
  "47": {
-  "q": "Estonian Soviet mutual assistance pact 1939"
+  "file": "art_Priboi_planas_jpg.jpg"
  },
  "48": {
   "foot": [
@@ -317,7 +328,12 @@
  "125": {
   "foot": [
    "BattleOfRussiaII.mp4",
-   780
+   2280
+  ],
+  "more": [
+   {
+    "file": "art_Finnish_areas_ceded_in_1940_png.jpg"
+   }
   ]
  },
  "128": {
@@ -351,10 +367,18 @@
   "q": "March deportation 1949 Baltic"
  },
  "143": {
-  "q": "Porkkala 1956 return"
+  "file": "art_Kroon_notes_png.jpg",
+  "more": [
+   {
+    "file": "art_Priboi_planas_jpg.jpg"
+   }
+  ]
  },
  "144": {
-  "q": "Finland recession 1990s"
+  "foot": [
+   "BattleOfRussiaII.mp4",
+   1170
+  ]
  },
  "145": {
   "q": "March deportation 1949 Baltic"
@@ -366,7 +390,12 @@
   "q": "Porkkala 1956 return"
  },
  "149": {
-  "q": "Finland recession 1990s"
+  "file": "art_Kroon_notes_png.jpg",
+  "more": [
+   {
+    "file": "art__8_jpg.jpg"
+   }
+  ]
  },
  "151": {
   "q": "Soviet army Tallinn 1944"
@@ -424,5 +453,46 @@
  },
  "173": {
   "q": "Paasikivi Kekkonen"
+ },
+ "110": {
+  "foot": [
+   "BattleOfRussiaII.mp4",
+   780
+  ]
+ },
+ "124": {
+  "file": "art_Baron_Karl_Gustaf_Emil_Mannerheim_4c_8c_1960_issues_jpg.jpg"
+ },
+ "134": {
+  "foot": [
+   "BattleOfRussiaII.mp4",
+   1470
+  ],
+  "more": [
+   {
+    "file": "art_A1_locomotive_in_H_meenlinna_jpg.jpg"
+   },
+   {
+    "file": "art_Finnish_soldiers_1944_jpg.jpg"
+   }
+  ]
+ },
+ "156": {
+  "foot": [
+   "BattleOfRussiaII.mp4",
+   1470
+  ],
+  "more": [
+   {
+    "file": "art_ETYK_Finland_delegation_1975_jpg.jpg"
+   }
+  ]
+ },
+ "142": {
+  "more": [
+   {
+    "file": "art__jpg.jpg"
+   }
+  ]
  }
 }

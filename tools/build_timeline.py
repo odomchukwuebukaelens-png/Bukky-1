@@ -184,6 +184,11 @@ for b, s, d in zip(beats, starts, durs):
             sub["type"] = "foot"
             sub["media"], sub["aspect"] = make_clip(f"{b['id']:03d}b", br["foot"][0], br["foot"][1], sub["dur"], br.get("cropb", 0))
             ok = True
+        elif br and "file" in br:
+            attach_photo(sub, f"{vid}/media/photos/{br['file']}", br, f"{b['id']:03d}b"); ok = True
+        elif overrides.get(f"{b['id']}b", {}).get("file"):
+            o = overrides[f"{b['id']}b"]
+            attach_photo(sub, f"{vid}/media/photos/{o['file']}", o, f"{b['id']:03d}b"); ok = True
         elif overrides.get(f"{b['id']}b", {}).get("skip"):
             if sc["type"] in ("photo", "case") and sc.get("media"):
                 sub["media"], sub["aspect"] = sc["media"], sc.get("aspect", 1.33)
@@ -204,8 +209,24 @@ for b, s, d in zip(beats, starts, durs):
                 sub["params"]["closeup"] = "1"
             ok = True
         if ok:
-            sc["dur"] = first
-            scenes.append(sc); scenes.append(sub)
+            total_d = sc["dur"]
+            parts = [sc, sub]
+            for n, extra in enumerate((br or {}).get("more", [])):
+                ex = {"id": f"{b['id']}{'cdefg'[n]}", "type": "photo", "params": {}, "start": 0, "dur": 0}
+                key = f"{b['id']:03d}{'cdefg'[n]}"
+                if "foot" in extra:
+                    ex["type"] = "foot"
+                    ex["media"], ex["aspect"] = make_clip(key, extra["foot"][0], extra["foot"][1], total_d / (len(br["more"]) + 2) + 0.5, extra.get("cropb", 0))
+                elif "file" in extra:
+                    attach_photo(ex, f"{vid}/media/photos/{extra['file']}", extra, key)
+                else:
+                    continue
+                parts.append(ex)
+            seg = round(total_d / len(parts), 3)
+            for k, part in enumerate(parts):
+                part["start"] = round(sc["start"] + k * seg, 3)
+                part["dur"] = seg if k < len(parts) - 1 else round(total_d - seg * (len(parts) - 1), 3)
+            scenes.extend(parts)
             continue
     scenes.append(sc)
 
