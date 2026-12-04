@@ -109,7 +109,7 @@ a "did you know" comment prompt; original-language names on screen (Ukrainian na
 | 49 | Чому Чорноморський флот поділили саме так ✦ | How the Black Sea Fleet was split | B |
 | 50 | Чому Аргентина та Бразилія так і не стали ядерними державами | Why Argentina & Brazil gave up the bomb | E |
 
-Production rules carried over: Pavlo voice, 25+ min, new visual every 5–6 s, original names on name plates,
+Production rules carried over: Pavlo voice, length varies 25–32 min (no fixed length; let the topic decide), new visual every 5–6 s, original names on name plates,
 public-domain/CC archive only, no famine or war footage of uncertain date, final file compressed (HEVC) to ≤ 150 MB.
 
 ## 4. Map animation and full-screen rules (from 6 Dec 2026)
