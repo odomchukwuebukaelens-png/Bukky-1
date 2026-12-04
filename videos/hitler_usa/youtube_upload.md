@@ -12,7 +12,19 @@
 «Рахунок історії» — історія, розказана через гроші. У кожної війни є свій рахунок.
 
 ⏱ Розділи
-{CHAPTERS}
+0:00 11 грудня 1941
+2:32 Американська одержимість Гітлера
+3:49 Чому Америка не хотіла воювати
+5:47 Ленд-ліз: війна без оголошення
+8:26 Україна в розрахунках Гітлера
+11:03 Нафта для Японії
+12:44 Таємний план Пентагону
+15:02 Чотири дні
+17:10 Остарбайтери
+18:42 Розрахунок Гітлера
+20:28 Рахунок: арсенал демократії
+22:54 Хто виграв гроші війни
+23:57 Відповідь
 
 📚 Джерела
 [1] Adam Tooze, «The Wages of Destruction: The Making and Breaking of the Nazi Economy» (2006)
@@ -25,7 +37,7 @@
 [8] Chicago Tribune, 4 December 1941 («Rainbow Five» / Victory Program)
 
 🎬 Архівні відео: «Why We Fight: The Battle of Russia» (1943, War Department), «December 7th» (1943, U.S. Navy), United News 1941–1942, Ford Motor Company — Willow Run (1943) — суспільне надбання, через Internet Archive.
-🖼 Фото: Wikimedia Commons / Bundesarchiv та ін. (повний список ліцензій — у описі нижче).
+🖼 Фото: Wikimedia Commons. Більшість — суспільне надбання. За ліцензіями CC: Bundesarchiv (CC BY-SA 3.0 de) — Heinrich Hoffmann, Röhn, Reprich, Karl Knödler, Pips Plenik, Binder та невідомі автори; Darkone, Airwolfhound (CC BY-SA 2.0); rickpilot_2000 (CC BY 2.0); Jerry Jones (вільне використання); Pibwl (CC BY-SA 3.0); John at English Wikipedia (CC BY 2.5); Didier Duforest, Pi3.124 (CC BY-SA 4.0).
 
 🎵 Музика: «Long Note Four» — Kevin MacLeod (incompetech.com), CC BY 4.0
 
