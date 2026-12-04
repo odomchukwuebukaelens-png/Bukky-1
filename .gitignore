@@ -9,3 +9,11 @@ engine/public/media/
 engine/public/audio/
 engine/public/data/
 __pycache__/
+maps/engine/tiles/
+maps/engine/tiles_s2/
+maps/engine/node_modules
+maps/test/
+videos/*/maps/tiles
+videos/*/maps/tiles_s2
+videos/*/maps/node_modules
+videos/*/maps/build/

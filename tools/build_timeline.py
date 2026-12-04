@@ -101,18 +101,18 @@ def cropdetect(src, t):
     m = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", out)
     return m[-1] if m else None
 
-def make_clip(key, src, t, length, cropb=0):
-    out = f"media/clips/{os.path.basename(os.path.normpath(vid))}_clip_{key}_{re.sub(r'[^A-Za-z0-9]', '', src)[:12]}_{int(t)}_{int(cropb*100)}.mp4"
+def make_clip(key, src, t, length, cropb=0, color=False):
     srcp = f"{vid}/media/footage_src/{src}"
+    out = f"media/clips/{os.path.basename(os.path.normpath(vid))}_clip_{key}_{re.sub(r'[^A-Za-z0-9]', '', src)[:12]}_{int(t*10)}_{int(cropb*100)}_{int(os.path.getmtime(srcp)) % 100000}.mp4"
     if not os.path.exists(f"{pub}/{out}"):
         vf = ""
-        cd = cropdetect(srcp, t)
+        cd = None if color else cropdetect(srcp, t)
         if cd:
             w, h, x, y = map(int, cd)
             vf += f"crop={w}:{h}:{x}:{y},"
         if cropb:
             vf += f"crop=iw:ih*{1-cropb}:0:0,"
-        vf += "scale=1280:-2:flags=lanczos,format=gray,format=yuv420p"
+        vf += "scale=1920:-2:flags=lanczos,format=yuv420p" if color else "scale=1280:-2:flags=lanczos,format=gray,format=yuv420p"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", srcp, "-t", str(length + 1.0), "-an", "-vf", vf,
                         "-r", "30", "-c:v", "libx264", "-crf", "18", "-preset", "fast", f"{pub}/{out}"], check=True)
     w, h = map(int, subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height",
@@ -142,6 +142,18 @@ for b, s, d in zip(beats, starts, durs):
     sc = {"id": b["id"], "type": b["type"], "params": dict(b["params"]), "start": round(s, 3)}
     nxt = starts[b["id"] + 1] if b["id"] + 1 < len(starts) else total
     sc["dur"] = round(nxt - s, 3)
+    if b["type"] == "mapanim":
+        m = b["params"]["m"]; grp = [x["id"] for x in beats if x["type"] == "mapanim" and x["params"].get("m") == m]
+        clip = f"{vid}/media/footage_src/map_{m}.mp4"
+        if os.path.exists(clip):
+            off = round(starts[b["id"]] - starts[grp[0]], 3)
+            sc["type"] = "foot"; sc["params"] = {"full": "1", "map": "1"}
+            sc["media"], sc["aspect"] = make_clip(f"{b['id']:03d}", f"map_{m}.mp4", off, sc["dur"], 0, color=True)
+        else:
+            sc["type"] = "say"; sc["params"] = {"t": b["text"].split(".")[0].upper()[:60]}
+            missing.append(b["id"])
+        scenes.append(sc)
+        continue
     if str(b["id"]) in fplan:
         sc["type"] = "foot"
     if b["type"] == "foot" and str(b["id"]) not in fplan:
@@ -174,6 +186,7 @@ for b, s, d in zip(beats, starts, durs):
         sub = {"id": f"{b['id']}b", "type": "photo", "params": {}, "start": round(sc["start"] + first, 3),
                "dur": round(sc["dur"] - first, 3)}
         ok = False
+        if sc["params"].get("full"): sub["params"]["full"] = "1"
         br = broll.get(str(b["id"]))
         if sc["type"] == "foot":
             fp = fplan[str(b["id"])]

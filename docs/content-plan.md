@@ -111,3 +111,19 @@ a "did you know" comment prompt; original-language names on screen (Ukrainian na
 
 Production rules carried over: Pavlo voice, 25+ min, new visual every 5–6 s, original names on name plates,
 public-domain/CC archive only, no famine or war footage of uncertain date, final file compressed (HEVC) to ≤ 150 MB.
+
+## 4. Map animation and full-screen rules (from 6 Dec 2026)
+Map animations use the map engine from branch `claude/bold-newton-i43xms` (see its `STYLE_GUIDE.md`), copied and patched for Ukrainian
+into `maps/engine/` (Cyrillic fonts, Cyrillic word anchors, antimeridian rotation, `window.NO_SUBS`).
+Our channel rules stay ours (Pavlo voice, ≤150 MB delivery); only the map-animation rules are adopted:
+- **Occasionally, not throughout:** 3–5 map sequences per video (each 20–60 s), at moments where geography explains the money
+  (routes, borders changing, who controls what). Every map fills the whole screen.
+- **One spoken noun = one picture:** every country, city, river, person or object the narrator names in a map sequence appears at that word.
+- Look: grey relief land, near-black navy sea, saturated flat colours for countries in the story, white glow when first named,
+  hatched stripes for influence/contested land, year pill always on, labels in Ukrainian, dotted roads/routes that draw themselves.
+- Devices: counters, versus cards, portrait cards, numbered reason badges, icons from `maps/engine/icons/` (owner's sheets).
+- **Full-screen photos:** also occasionally (≈1 in 8 photos) a photo or archive clip fills the whole screen with slow zoom + vignette
+  (`full=1` on the beat) instead of the framed card.
+- Script syntax: `@mapanim m=m1` for each narration beat covered by map clip `m1`; scenes go in `videos/<ep>/maps/scenes.js`
+  (one segment per clip id, anchors are Ukrainian words). Render with `python3 tools/map_clips.py videos/<ep>`.
+- Borders on maps are approximate; say so in the description.

@@ -27,6 +27,33 @@ const Typewriter: React.FC<{ text: string; startF: number; cps?: number }> = ({ 
 
 /* ---------- photo / footage card ---------- */
 
+const FullFrame: React.FC<{ scene: Scene; durF: number; video?: boolean }> = ({ scene, durF, video }) => {
+  const f = useCurrentFrame();
+  const p = scene.params;
+  const isMap = !!p.map;
+  const z = isMap ? 1 : interpolate(f, [0, durF], [1.04, 1.14]);
+  const dx = isMap ? 0 : interpolate(f, [0, durF], [-20, 20]) * (random(`fx${scene.id}`) > 0.5 ? 1 : -1);
+  const filt = isMap ? undefined : "grayscale(1) contrast(1.1) sepia(0.12) brightness(0.92)";
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
+      {video ? (
+        <OffthreadVideo src={staticFile(scene.media!)} muted style={{ width: "100%", height: "100%", objectFit: "cover", filter: filt, transform: `scale(${z}) translateX(${dx}px)` }} />
+      ) : (
+        <Img src={staticFile(scene.media!)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: filt, transform: `scale(${z}) translateX(${dx}px)` }} />
+      )}
+      {isMap ? null : <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%)" }} />}
+      {!isMap && p.tag ? <Strip text={p.tag} style={{ position: "absolute", top: 60, left: "50%", transform: "translateX(-50%) rotate(-1deg)" }} /> : null}
+      {!isMap && p.cap ? (
+        <div style={{ position: "absolute", bottom: 70, left: 90, background: "rgba(10,10,10,0.82)", padding: "10px 22px", borderLeft: "5px solid #a3141c" }}>
+          <div style={{ fontFamily: "PTSerif", fontSize: 38, color: "#f1ede4" }}>{p.cap}</div>
+          {p.orig ? <div style={{ fontFamily: "PTSerif", fontStyle: "italic", fontSize: 24, color: "#cfc8ba" }}>{p.orig}</div> : null}
+          {p.sub ? <div style={{ fontFamily: "PTSerif", fontStyle: "italic", fontSize: 20, color: "#a9a294" }}>{p.sub}</div> : null}
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
 const Card: React.FC<{ scene: Scene; durF: number; video?: boolean }> = ({ scene, durF, video }) => {
   const f = useCurrentFrame();
   const p = scene.params;
@@ -307,8 +334,8 @@ const CaseScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) =>
 
 export const SceneView: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) => {
   switch (scene.type) {
-    case "photo": return <Card scene={scene} durF={durF} />;
-    case "foot": return scene.media ? <Card scene={scene} durF={durF} video /> : <Card scene={scene} durF={durF} />;
+    case "photo": return scene.params.full && scene.media ? <FullFrame scene={scene} durF={durF} /> : <Card scene={scene} durF={durF} />;
+    case "foot": return scene.media ? (scene.params.full ? <FullFrame scene={scene} durF={durF} video /> : <Card scene={scene} durF={durF} video />) : <Card scene={scene} durF={durF} />;
     case "title": return <TitleCard scene={scene} />;
     case "say": return <SayCard scene={scene} durF={durF} />;
     case "num": return <NumCard scene={scene} durF={durF} />;

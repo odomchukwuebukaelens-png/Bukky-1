@@ -16,6 +16,9 @@ def one(beat, outdir):
             t = ai33.wait(tid, every=4)
             if t["status"] == "done":
                 ai33.download(t["metadata"]["audio_url"], path)
+                if t["metadata"].get("json_url"):
+                    try: ai33.download(t["metadata"]["json_url"], path[:-4] + ".json")
+                    except Exception as e: print("json fail", beat["id"], e, flush=True)
                 return beat["id"], path
             print("error", beat["id"], t.get("error_message"), flush=True)
         except Exception as e:
