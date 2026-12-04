@@ -17,3 +17,6 @@ videos/*/maps/tiles
 videos/*/maps/tiles_s2
 videos/*/maps/node_modules
 videos/*/maps/build/
+videos/*/maps/*
+!videos/*/maps/scenes.js
+videos/*/sheets/
