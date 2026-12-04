@@ -116,8 +116,8 @@ public-domain/CC archive only, no famine or war footage of uncertain date, final
 Map animations use the map engine from branch `claude/bold-newton-i43xms` (see its `STYLE_GUIDE.md`), copied and patched for Ukrainian
 into `maps/engine/` (Cyrillic fonts, Cyrillic word anchors, antimeridian rotation, `window.NO_SUBS`).
 Our channel rules stay ours (Pavlo voice, ≤150 MB delivery); only the map-animation rules are adopted:
-- **Occasionally, not throughout:** 3–5 map sequences per video (each 20–60 s), at moments where geography explains the money
-  (routes, borders changing, who controls what). Every map fills the whole screen.
+- **Only when necessary, never a must:** use a map only where geography explains something a photo cannot (routes, borders changing,
+  who controls what, distances). Typically 0–4 short sequences (20–60 s); if a photo or card does the job, use the photo. Every map fills the whole screen.
 - **One spoken noun = one picture:** every country, city, river, person or object the narrator names in a map sequence appears at that word.
 - Look: grey relief land, near-black navy sea, saturated flat colours for countries in the story, white glow when first named,
   hatched stripes for influence/contested land, year pill always on, labels in Ukrainian, dotted roads/routes that draw themselves.
@@ -127,3 +127,5 @@ Our channel rules stay ours (Pavlo voice, ≤150 MB delivery); only the map-anim
 - Script syntax: `@mapanim m=m1` for each narration beat covered by map clip `m1`; scenes go in `videos/<ep>/maps/scenes.js`
   (one segment per clip id, anchors are Ukrainian words). Render with `python3 tools/map_clips.py videos/<ep>`.
 - Borders on maps are approximate; say so in the description.
+- **Anywhere in the world:** the camera travels wherever the story goes (e.g. from St Petersburg across Siberia to Alaska and back).
+  No region is masked on this channel (`HIDE_IDS = []`), Africa included, whenever the script covers it; shown respectfully.
