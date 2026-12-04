@@ -26,6 +26,7 @@ const P: Record<string, [number, number]> = {
   "БАРІЛОЧЕ": [-71.3, -41.13], "РОСАРІО": [-60.65, -32.95], "МЕНДОСА": [-68.83, -32.89], "ТУКУМАН": [-65.2, -26.8],
   "БАЇЯ-БЛАНКА": [-62.27, -38.72], "САНТА-ФЕ": [-60.7, -31.63],
   "АСУНСЬЙОН": [-57.58, -25.26], "САН-ПАУЛУ": [-46.63, -23.55], "КАЇР": [31.24, 30.04], "ТЕЛЬ-АВІВ": [34.78, 32.08],
+  "КИЇВ": [30.52, 50.45], "БАКУ": [49.87, 40.41], "ТОКІО": [139.69, 35.69], "БАТАВІЯ": [106.85, -6.2], "ПЕРЛ-ГАРБОР": [-157.95, 21.36],
   "СЕУЛ": [126.98, 37.57], "БЕРЛІН": [13.4, 52.52], "ГАМБУРГ": [9.99, 53.55], "ГАННОВЕР": [9.73, 52.37], "ФРАНКФУРТ": [8.68, 50.11],
   "ШТЕТТІН": [14.55, 53.43], "ТРІЄСТ": [13.77, 45.65], "ЛОНДОН ": [-0.13, 51.5],
 };
@@ -35,7 +36,7 @@ const paint = (ids: string[], c: string) => Object.fromEntries(ids.map((i) => [i
 const IGB: [number, number][] = [[10.9, 53.96], [10.6, 53.4], [11.3, 53.1], [11.6, 52.9], [10.95, 52.6], [10.6, 52.1], [10.5, 51.6], [10.0, 51.3], [10.1, 50.9], [10.4, 50.6], [11.0, 50.4], [11.9, 50.4], [12.1, 50.3]];
 
 type View = { box: [[number, number], [number, number]]; hi: Record<string, string>; pins: string[]; routes?: string[][]; title: string;
-  labels?: [string, number, number][]; lines?: [number, number][][] };
+  labels?: [string, number, number][]; lines?: [number, number][][]; rotate?: number };
 const VIEWS: Record<string, View> = {
   south_america: { box: [[-95, 14], [-30, -58]], hi: { "032": "#a3141c" }, pins: ["БУЕНОС-АЙРЕС"], title: "Південна Америка" },
   atlantic_uk: { box: [[-85, 62], [25, -58]], hi: { "032": "#a3141c", "826": "#c9a254" }, pins: ["БУЕНОС-АЙРЕС", "ЛОНДОН"], routes: [["БУЕНОС-АЙРЕС", "ЛОНДОН"]], title: "Атлантика" },
@@ -53,6 +54,8 @@ const VIEWS: Record<string, View> = {
   brazil: { box: [[-76, 6], [-33, -36]], hi: { "076": "#a3141c", "600": "#3a3a3a" }, pins: ["АСУНСЬЙОН", "САН-ПАУЛУ"],
     routes: [["АСУНСЬЙОН", "САН-ПАУЛУ"]], title: "Бразилія · 1960" },
   middle_east_1962: { box: [[22, 38], [42, 21]], hi: { "818": "#a3141c", "376": "#c9a254" }, pins: ["КАЇР", "ТЕЛЬ-АВІВ"], title: "Близький Схід · 1962" },
+  europe_east: { box: [[2, 60], [52, 38]], hi: { "804": "#c9a254", "276": "#a3141c" }, pins: ["БЕРЛІН"], routes: [["БЕРЛІН", "КИЇВ"]], title: "Схід · 1941" },
+  pacific_1941: { rotate: -180, box: [[95, 50], [-150, -12]], hi: { "392": "#a3141c", "360": "#c9a254", "840": "#3d5f8f" }, pins: [], title: "Тихий океан · 1941" },
   korea: { box: [[116, 46], [138, 31]], hi: { "408": "#a3141c", "410": "#c9a254" }, pins: ["СЕУЛ"], title: "Корея · 1950",
     lines: [[[124.3, 38], [129.6, 38]]], labels: [["38-МА ПАРАЛЕЛЬ", 129.8, 38.6]] },
   germany_zones: { box: [[3, 56], [19, 46]], hi: { "276": "#3a3a3a" }, pins: ["БЕРЛІН"], title: "Окупаційні зони · 1945",
@@ -78,7 +81,7 @@ export const MapScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF
   const v = VIEWS[scene.params.v] || VIEWS.south_america;
   const W = 1920, H = 1080;
   const zoom = interpolate(f, [0, durF], [1, 1.1]);
-  const proj = geoEquirectangular().fitExtent([[120, 90], [W - 120, H - 90]], {
+  const proj = geoEquirectangular().rotate([v.rotate || 0, 0]).fitExtent([[120, 90], [W - 120, H - 90]], {
     type: "Feature", properties: {}, geometry: { type: "MultiPoint", coordinates: [v.box[0], v.box[1]] },
   } as any);
   const path = geoPath(proj);
@@ -95,8 +98,8 @@ export const MapScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF
             <stop offset="55%" stopColor="#000" stopOpacity="0" /><stop offset="100%" stopColor="#000" stopOpacity="0.75" />
           </radialGradient>
         </defs>
-        <image href={staticFile("static/earth-blue-marble.jpg")} x={x0} y={y0} width={x1 - x0} height={y1 - y0}
-          preserveAspectRatio="none" style={{ filter: "grayscale(0.7) brightness(0.5) contrast(1.2) sepia(0.3) hue-rotate(180deg)" }} />
+        {v.rotate ? null : <image href={staticFile("static/earth-blue-marble.jpg")} x={x0} y={y0} width={x1 - x0} height={y1 - y0}
+          preserveAspectRatio="none" style={{ filter: "grayscale(0.7) brightness(0.5) contrast(1.2) sepia(0.3) hue-rotate(180deg)" }} />}
         {world.features.map((c: any) => {
           const hi = v.hi[c.id];
           return <path key={c.id + (c.properties?.name || "")} d={path(c) || ""}
