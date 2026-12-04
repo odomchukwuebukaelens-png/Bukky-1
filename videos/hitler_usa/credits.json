@@ -23,17 +23,17 @@
  {
   "clip": "002b",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 2262
+  "at": 390
  },
  {
   "clip": "003b",
-  "footage": "ARC-38922.mp4",
-  "at": 225
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 1100
  },
  {
   "clip": "004b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 430
+  "at": 500
  },
  {
   "beat": "006",
@@ -51,38 +51,43 @@
  },
  {
   "clip": "008b",
-  "footage": "ARC-38922.mp4",
-  "at": 300
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 575
  },
  {
   "clip": "012b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1268
+  "at": 625
  },
  {
   "clip": "014b",
-  "footage": "ARC-38922.mp4",
-  "at": 300
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 575
  },
  {
   "clip": "016b",
-  "footage": "ARC-38922.mp4",
-  "at": 225
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 1100
  },
  {
   "clip": "017b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 430
+  "at": 500
+ },
+ {
+  "clip": "018b",
+  "footage": "1941-03-11_Lend-Lease_Bill_Passed.mp4",
+  "at": 10
  },
  {
   "clip": "019",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 2256
+  "at": 300
  },
  {
   "clip": "019b",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 2263.308
+  "at": 307.308
  },
  {
   "beat": "023",
@@ -107,33 +112,33 @@
  },
  {
   "clip": "026b",
-  "footage": "ARC-38922.mp4",
-  "at": 225
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 1100
  },
  {
   "clip": "028b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1268
+  "at": 625
  },
  {
   "clip": "029b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 565
+  "at": 1350
  },
  {
   "clip": "030b",
-  "footage": "ARC-38922.mp4",
-  "at": 300
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 575
  },
  {
   "clip": "031",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 425
+  "at": 525
  },
  {
   "clip": "033b",
-  "footage": "ARC-38922.mp4",
-  "at": 225
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 1100
  },
  {
   "beat": "034",
@@ -145,7 +150,7 @@
  {
   "clip": "035b",
   "footage": "ARC-38922.mp4",
-  "at": 225
+  "at": 220
  },
  {
   "beat": "036",
@@ -167,9 +172,14 @@
   "at": 10
  },
  {
+  "clip": "038b",
+  "footage": "ARC-38922.mp4",
+  "at": 250
+ },
+ {
   "clip": "039b",
   "footage": "ARC-38922.mp4",
-  "at": 300
+  "at": 250
  },
  {
   "clip": "040b",
@@ -179,7 +189,7 @@
  {
   "clip": "041b",
   "footage": "ARC-38922.mp4",
-  "at": 330
+  "at": 280
  },
  {
   "clip": "042b",
@@ -208,26 +218,24 @@
   "artist": "\nUnknown photographer"
  },
  {
-  "beat": "045b",
-  "title": "File:Fort Amherst, view from Signal Hill.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Fort_Amherst,_view_from_Signal_Hill.jpg",
-  "license": "CC BY-SA 3.0",
-  "artist": "SingleIntegral"
- },
- {
   "clip": "047b",
   "footage": "ARC-38922.mp4",
-  "at": 235
+  "at": 310
+ },
+ {
+  "clip": "048b",
+  "footage": "ARC-38922.mp4",
+  "at": 220
  },
  {
   "clip": "050b",
   "footage": "ARC-38922.mp4",
-  "at": 225
+  "at": 130
  },
  {
   "clip": "051b",
-  "footage": "1941-03-11_Lend-Lease_Bill_Passed.mp4",
-  "at": 10
+  "footage": "ARC-38922.mp4",
+  "at": 220
  },
  {
   "beat": "052",
@@ -244,26 +252,19 @@
   "artist": "Unknown authorUnknown author"
  },
  {
-  "beat": "053",
-  "title": "File:Arsenal of Democracy FDR Memorial.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Arsenal_of_Democracy_FDR_Memorial.jpg",
-  "license": "CC BY 2.0",
-  "artist": "David Harris from Smyrna, GA, USA"
+  "clip": "055b",
+  "footage": "ARC-38922.mp4",
+  "at": 250
  },
  {
-  "clip": "055b",
+  "clip": "056b",
   "footage": "fc-fc-4470.mp4",
   "at": 30
  },
  {
-  "clip": "056b",
-  "footage": "ARC-38922.mp4",
-  "at": 330
- },
- {
   "clip": "058b",
-  "footage": "fc-fc-4470.mp4",
-  "at": 270
+  "footage": "1941-03-11_Lend-Lease_Bill_Passed.mp4",
+  "at": 30
  },
  {
   "beat": "061",
@@ -302,33 +303,33 @@
  },
  {
   "clip": "066b",
-  "footage": "ARC-38922.mp4",
-  "at": 225
+  "footage": "fc-fc-4470.mp4",
+  "at": 100
  },
  {
   "clip": "067b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1268
+  "at": 1600
  },
  {
   "clip": "069b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1820
+  "at": 625
  },
  {
   "clip": "070",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1262
+  "at": 1275
  },
  {
   "clip": "072b",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 1740
+  "at": 1770
  },
  {
   "clip": "075b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 570
+  "at": 600
  },
  {
   "beat": "076",
@@ -347,91 +348,87 @@
  {
   "clip": "077b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1300
+  "at": 1675
  },
  {
   "clip": "078b",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 2310
+  "at": 1380
+ },
+ {
+  "clip": "080b",
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 1725
  },
  {
   "clip": "081b",
+  "footage": "BattleOfRussiaII.mp4",
+  "at": 2280
+ },
+ {
+  "clip": "082b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1268
- },
- {
-  "beat": "082",
-  "title": "File:(30) VIEW ON PEDESTRIAN BRIDGE OVER KHARKIV RIVER IN CITY OF KHARKIV STATE OF UKRAINE PHOTOGRAPH BY VIKTOR O LEDENYOV 20160616.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:(30)_VIEW_ON_PEDESTRIAN_BRIDGE_OVER_KHARKIV_RIVER_IN_CITY_OF_KHARKIV_STATE_OF_UKRAINE_PHOTOGRAPH_BY_VIKTOR_O_LEDENYOV_20160616.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Viktor O. Ledenyov"
- },
- {
-  "beat": "082b",
-  "title": "File:(39) V N KARAZIN KHARKIV NATIONAL UNIVERSITY MAIN BUILDING IN CITY OF KHARKIV STATE OF UKRAINE PHOTOGRAPH BY VIKTOR O LEDENYOV 20160621.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:(39)_V_N_KARAZIN_KHARKIV_NATIONAL_UNIVERSITY_MAIN_BUILDING_IN_CITY_OF_KHARKIV_STATE_OF_UKRAINE_PHOTOGRAPH_BY_VIKTOR_O_LEDENYOV_20160621.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Viktor O. Ledenyov"
+  "at": 2000
  },
  {
   "clip": "083b",
-  "footage": "BattleOfRussiaI.mp4",
-  "at": 1575
+  "footage": "BattleOfRussiaII.mp4",
+  "at": 1470
  },
  {
   "clip": "084b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1820
+  "at": 1600
  },
  {
   "clip": "086",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 2300
+  "at": 330
  },
  {
   "clip": "086b",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 2307.412
+  "at": 337.412
  },
  {
   "clip": "087b",
-  "footage": "BattleOfRussiaII.mp4",
-  "at": 2262
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 625
  },
  {
   "clip": "089b",
-  "footage": "BattleOfRussiaI.mp4",
-  "at": 570
+  "footage": "BattleOfRussiaII.mp4",
+  "at": 780
  },
  {
   "clip": "091b",
-  "footage": "BattleOfRussiaII.mp4",
-  "at": 2310
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 600
  },
  {
   "clip": "092b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1590
+  "at": 1675
  },
  {
   "clip": "093b",
-  "footage": "BattleOfRussiaI.mp4",
-  "at": 1268
+  "footage": "BattleOfRussiaII.mp4",
+  "at": 1380
  },
  {
   "clip": "094b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1575
+  "at": 1725
  },
  {
   "clip": "095b",
-  "footage": "BattleOfRussiaI.mp4",
-  "at": 1820
+  "footage": "BattleOfRussiaII.mp4",
+  "at": 2280
  },
  {
   "clip": "096b",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 1740
+  "at": 1470
  },
  {
   "beat": "098",
@@ -453,6 +450,11 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H04810,_Joachim_von_Ribbentrop_(cropped).jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "102b",
+  "footage": "ARC-38922.mp4",
+  "at": 280
  },
  {
   "clip": "103b",
@@ -508,6 +510,13 @@
   "artist": "Unknown authorUnknown author"
  },
  {
+  "beat": "113",
+  "title": "File:Bundesarchiv Bild 146-1978-Anh.023-02, Peenemünde, Emil Leeb, Fritz Todt, Wernher von Braun.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1978-Anh.023-02,_Peenem%C3%BCnde,_Emil_Leeb,_Fritz_Todt,_Wernher_von_Braun.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknownUnknown "
+ },
+ {
   "clip": "115",
   "footage": "december-7th-1943.mp4",
   "at": 1054
@@ -516,6 +525,27 @@
   "clip": "115b",
   "footage": "december-7th-1943.mp4",
   "at": 1061.359
+ },
+ {
+  "beat": "116",
+  "title": "File:Arizona (BB39) Port Bow, Underway - NARA - 5900075 - 1930.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arizona_(BB39)_Port_Bow,_Underway_-_NARA_-_5900075_-_1930.jpg",
+  "license": "Public domain",
+  "artist": "Photographer: Unknown\nRetouched by: Mmxx"
+ },
+ {
+  "beat": "117",
+  "title": "File:Adolf Hitler's Bunker in Wolfsschanze b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler%27s_Bunker_in_Wolfsschanze_b.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "File:Adolf Hitler's Bunker in Wolfsschanze.JPG: Avi1111 dr. avishai teicher\nderivative work: Georgfotoart"
+ },
+ {
+  "beat": "117b",
+  "title": "File:Bundesarchiv Bild 101III-Reprich-012-08, Wolfschanze, Hitler, Ley, Porsche und Göring.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101III-Reprich-012-08,_Wolfschanze,_Hitler,_Ley,_Porsche_und_G%C3%B6ring.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nReprich"
  },
  {
   "clip": "118b",
@@ -528,9 +558,51 @@
   "at": 1620
  },
  {
+  "beat": "120",
+  "title": "File:U995 2001 1 b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:U995_2001_1_b.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "File:U995 2001 1.jpg: Darkone (talk · contribs)\nderivative work: Georgfotoart"
+ },
+ {
+  "beat": "120b",
+  "title": "File:80-G-700007 Battle of the Atlantic. German Submarine U-233 sinking after being rammed by USS Thomas (DE 102).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:80-G-700007_Battle_of_the_Atlantic._German_Submarine_U-233_sinking_after_being_rammed_by_USS_Thomas_(DE_102).jpg",
+  "license": "Public domain",
+  "artist": "\nAnonymousUnknown author"
+ },
+ {
   "clip": "122b",
   "footage": "december-7th-1943.mp4",
   "at": 1580
+ },
+ {
+  "beat": "123",
+  "title": "File:Mussolini mezzobusto.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
+ {
+  "beat": "124",
+  "title": "File:Franklin Roosevelt signing declaration of war against Germany.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Franklin_Roosevelt_signing_declaration_of_war_against_Germany.jpg",
+  "license": "Public domain",
+  "artist": "Farm Security Administration/Office of War Information"
+ },
+ {
+  "beat": "126",
+  "title": "File:0929 fc-churchill-halifax.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:0929_fc-churchill-halifax.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "128",
+  "title": "File:Winston Churchill in Washington during His 'mission To America', January 1942 A6920.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_in_Washington_during_His_%27mission_To_America%27,_January_1942_A6920.jpg",
+  "license": "Public domain",
+  "artist": "\nRoyal Navy official photographer, Ware, C J (Lt)"
  },
  {
   "clip": "129b",
@@ -568,9 +640,30 @@
   "at": 100
  },
  {
+  "beat": "139",
+  "title": "File:Bundesarchiv Bild 146-2007-0074, IG-Farbenwerke Auschwitz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2007-0074,_IG-Farbenwerke_Auschwitz.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknownUnknown "
+ },
+ {
   "clip": "140b",
   "footage": "fc-fc-4470.mp4",
   "at": 270
+ },
+ {
+  "beat": "141",
+  "title": "File:Bundesarchiv Bild 183-B19887, Russland Artemiwsk Fremdarbeiter vor Abfahrt.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B19887,_Russland_Artemiwsk_Fremdarbeiter_vor_Abfahrt.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nKnödler, Karl"
+ },
+ {
+  "beat": "141b",
+  "title": "File:Bundesarchiv Bild 183-H26334, Berlin, 14-jähriger Ukrainer Zwangsarbeiter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H26334,_Berlin,_14-j%C3%A4hriger_Ukrainer_Zwangsarbeiter.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nPlenik, Pips"
  },
  {
   "clip": "142b",
@@ -580,12 +673,19 @@
  {
   "clip": "143b",
   "footage": "ARC-38922.mp4",
-  "at": 230
+  "at": 220
+ },
+ {
+  "beat": "145",
+  "title": "File:Bundesarchiv Bild 146II-277, Albert Speer (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146II-277,_Albert_Speer_(cropped).jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nBinder (maybe Atelier Binder after Alexander Binders death in 1929)"
  },
  {
   "clip": "148b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1825
+  "at": 1900
  },
  {
   "clip": "150b",
@@ -596,6 +696,20 @@
   "clip": "151b",
   "footage": "fc-fc-4470.mp4",
   "at": 30
+ },
+ {
+  "beat": "152",
+  "title": "File:Allied tanker torpedoed.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Allied_tanker_torpedoed.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author U.S. Navy (photo 80-G-43376)"
+ },
+ {
+  "beat": "152b",
+  "title": "File:Benson3 big.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Benson3_big.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "clip": "153b",
@@ -615,7 +729,7 @@
  {
   "clip": "157b",
   "footage": "ARC-38922.mp4",
-  "at": 230
+  "at": 220
  },
  {
   "clip": "161",
@@ -630,7 +744,21 @@
  {
   "clip": "162b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1825
+  "at": 1900
+ },
+ {
+  "beat": "163",
+  "title": "File:Jeremiah O.Brien 2022-c.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeremiah_O.Brien_2022-c.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Didier Duforest"
+ },
+ {
+  "beat": "163b",
+  "title": "File:JeremiahO'Brienbow27may07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JeremiahO%27Brienbow27may07.jpg",
+  "license": "CC BY 2.5",
+  "artist": "John at English Wikipedia"
  },
  {
   "clip": "164b",
@@ -641,6 +769,13 @@
   "clip": "165b",
   "footage": "fc-fc-4470.mp4",
   "at": 250
+ },
+ {
+  "beat": "166",
+  "title": "File:Studebaker US.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Studebaker_US.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Pibwl"
  },
  {
   "clip": "168b",
@@ -663,19 +798,66 @@
   "at": 290
  },
  {
+  "beat": "172",
+  "title": "File:B17 - Chino Airshow 2014 (framed).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:B17_-_Chino_Airshow_2014_(framed).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Airwolfhound"
+ },
+ {
+  "beat": "172b",
+  "title": "File:19430201AllAmericanB17inFlight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:19430201AllAmericanB17inFlight.jpg",
+  "license": "Public domain",
+  "artist": "Related image indicates photographer was Airman aboard the B-17 “The Flying Flit Gun”, Lt. Charles 'Cliff' Cutforth."
+ },
+ {
+  "beat": "173",
+  "title": "File:Operation Tidal Wave in 1943.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Operation_Tidal_Wave_in_1943.jpg",
+  "license": "Public domain",
+  "artist": "44th Bomb Group Photograph Collection"
+ },
+ {
+  "beat": "173b",
+  "title": "File:342-FH 001151.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:342-FH_001151.jpg",
+  "license": "Public domain",
+  "artist": "National Archives at College Park"
+ },
+ {
+  "clip": "174b",
+  "footage": "fc-fc-4470.mp4",
+  "at": 140
+ },
+ {
   "clip": "175b",
   "footage": "ARC-38922.mp4",
-  "at": 230
+  "at": 220
+ },
+ {
+  "beat": "177",
+  "title": "File:Mt. Washington Hotel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mt._Washington_Hotel.jpg",
+  "license": "CC BY 2.0",
+  "artist": "rickpilot_2000 from Hooksett, USA"
+ },
+ {
+  "beat": "177b",
+  "title": "File:Bretton Woods Conference room.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bretton_Woods_Conference_room.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Pi3.124"
  },
  {
   "clip": "178b",
   "footage": "ARC-38922.mp4",
-  "at": 232
+  "at": 222
  },
  {
   "clip": "180b",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 2425
+  "at": 2550
  },
  {
   "clip": "181b",
@@ -683,14 +865,19 @@
   "at": 1605
  },
  {
+  "clip": "183",
+  "footage": "BattleOfRussiaI.mp4",
+  "at": 1975
+ },
+ {
   "clip": "185b",
   "footage": "ARC-38922.mp4",
-  "at": 232
+  "at": 222
  },
  {
   "clip": "187b",
   "footage": "BattleOfRussiaII.mp4",
-  "at": 2425
+  "at": 2550
  },
  {
   "clip": "189b",
@@ -700,12 +887,12 @@
  {
   "clip": "190b",
   "footage": "BattleOfRussiaI.mp4",
-  "at": 1580
+  "at": 2000
  },
  {
   "clip": "191b",
   "footage": "ARC-38922.mp4",
-  "at": 232
+  "at": 222
  },
  {
   "clip": "192b",
