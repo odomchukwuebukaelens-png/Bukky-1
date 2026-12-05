@@ -1,5 +1,30 @@
 [
  {
+  "clip": "000b",
+  "footage": "dw651.mp4",
+  "at": 425
+ },
+ {
+  "clip": "000c",
+  "footage": "dw651.mp4",
+  "at": 60
+ },
+ {
+  "clip": "001b",
+  "footage": "dw651.mp4",
+  "at": 150
+ },
+ {
+  "clip": "001c",
+  "footage": "dw651.mp4",
+  "at": 250
+ },
+ {
+  "clip": "001d",
+  "footage": "dw702.mp4",
+  "at": 344
+ },
+ {
   "clip": "002",
   "footage": "dw651.mp4",
   "at": 400
@@ -8,6 +33,11 @@
   "clip": "002b",
   "footage": "dw651.mp4",
   "at": 448
+ },
+ {
+  "clip": "002c",
+  "footage": "dw702.mp4",
+  "at": 352
  },
  {
   "clip": "003",
@@ -20,6 +50,56 @@
   "at": 36
  },
  {
+  "clip": "003c",
+  "footage": "dw714.mp4",
+  "at": 624
+ },
+ {
+  "clip": "004b",
+  "footage": "dw651.mp4",
+  "at": 330
+ },
+ {
+  "clip": "004c",
+  "footage": "turkey1949.mp4",
+  "at": 254
+ },
+ {
+  "clip": "005b",
+  "footage": "turkey1949.mp4",
+  "at": 262
+ },
+ {
+  "clip": "005c",
+  "footage": "turkey1949.mp4",
+  "at": 1134
+ },
+ {
+  "clip": "005d",
+  "footage": "turkey_war45.mp4",
+  "at": 500
+ },
+ {
+  "clip": "006b",
+  "footage": "turkey_war45.mp4",
+  "at": 520
+ },
+ {
+  "clip": "006c",
+  "footage": "dw714.mp4",
+  "at": 600
+ },
+ {
+  "clip": "006d",
+  "footage": "dw714.mp4",
+  "at": 616
+ },
+ {
+  "clip": "007b",
+  "footage": "turkey1952.mp4",
+  "at": 150
+ },
+ {
   "clip": "008",
   "footage": "turkey1952.mp4",
   "at": 138
@@ -28,6 +108,33 @@
   "clip": "008b",
   "footage": "turkey1952.mp4",
   "at": 150
+ },
+ {
+  "clip": "008c",
+  "footage": "turkey1952.mp4",
+  "at": 162
+ },
+ {
+  "clip": "008d",
+  "footage": "turkey1952.mp4",
+  "at": 174
+ },
+ {
+  "beat": "009",
+  "title": "File:Inonu Ismet (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Inonu_Ismet_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Unknown. Official photo of President."
+ },
+ {
+  "clip": "009b",
+  "footage": "turkey1952.mp4",
+  "at": 184
+ },
+ {
+  "clip": "009c",
+  "footage": "turkey1949.mp4",
+  "at": 552
  },
  {
   "clip": "010",
@@ -40,6 +147,123 @@
   "at": 228
  },
  {
+  "clip": "010c",
+  "footage": "turkey1949.mp4",
+  "at": 270
+ },
+ {
+  "beat": "011",
+  "title": "File:Chromite-201529.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chromite-201529.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Robert M. Lavinsky"
+ },
+ {
+  "clip": "011b",
+  "footage": "turkey1949.mp4",
+  "at": 282
+ },
+ {
+  "clip": "011c",
+  "footage": "dw550.mp4",
+  "at": 402
+ },
+ {
+  "clip": "012b",
+  "footage": "dw550.mp4",
+  "at": 486
+ },
+ {
+  "clip": "012c",
+  "footage": "dw550.mp4",
+  "at": 504
+ },
+ {
+  "clip": "012d",
+  "footage": "balkan41.mp4",
+  "at": 24
+ },
+ {
+  "clip": "013b",
+  "footage": "balkan41.mp4",
+  "at": 222
+ },
+ {
+  "clip": "013c",
+  "footage": "balkan41.mp4",
+  "at": 240
+ },
+ {
+  "beat": "014",
+  "title": "File:Bundesarchiv Bild 101I-638-4221-06, Produktion von Messerschmitt Bf 109.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-638-4221-06,_Produktion_von_Messerschmitt_Bf_109.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nHöss"
+ },
+ {
+  "clip": "014b",
+  "footage": "russia43.mp4",
+  "at": 576
+ },
+ {
+  "clip": "014c",
+  "footage": "russia43.mp4",
+  "at": 1584
+ },
+ {
+  "clip": "014d",
+  "footage": "russia43.mp4",
+  "at": 1596
+ },
+ {
+  "beat": "015",
+  "title": "File:Mehmet Şükrü Saracoğlu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mehmet_%C5%9E%C3%BCkr%C3%BC_Saraco%C4%9Flu.jpg",
+  "license": "Public domain",
+  "artist": "TBMM"
+ },
+ {
+  "clip": "015b",
+  "footage": "russia43.mp4",
+  "at": 1608
+ },
+ {
+  "clip": "015c",
+  "footage": "turkey1952.mp4",
+  "at": 144
+ },
+ {
+  "clip": "015d",
+  "footage": "dw550.mp4",
+  "at": 560
+ },
+ {
+  "clip": "016b",
+  "footage": "dws564.mp4",
+  "at": 1050
+ },
+ {
+  "beat": "016c",
+  "title": "File:Inonu Ismet (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Inonu_Ismet_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Unknown. Official photo of President."
+ },
+ {
+  "beat": "017b",
+  "title": "File:Chromite-201529.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chromite-201529.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Robert M. Lavinsky"
+ },
+ {
+  "beat": "017c",
+  "title": "File:Bundesarchiv Bild 101I-638-4221-06, Produktion von Messerschmitt Me 109.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-638-4221-06,_Produktion_von_Messerschmitt_Bf_109.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nHöss"
+ },
+ {
   "clip": "018",
   "footage": "balkan41.mp4",
   "at": 150
@@ -48,6 +272,33 @@
   "clip": "018b",
   "footage": "balkan41.mp4",
   "at": 186
+ },
+ {
+  "beat": "018c",
+  "title": "File:Mehmet Şükrü Saracoğlu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mehmet_%C5%9E%C3%BCkr%C3%BC_Saraco%C4%9Flu.jpg",
+  "license": "Public domain",
+  "artist": "TBMM"
+ },
+ {
+  "clip": "019",
+  "footage": "map_m1.mp4",
+  "at": 0.0
+ },
+ {
+  "clip": "020",
+  "footage": "map_m1.mp4",
+  "at": 13.108
+ },
+ {
+  "clip": "021",
+  "footage": "map_m1.mp4",
+  "at": 28.463
+ },
+ {
+  "clip": "022",
+  "footage": "map_m1.mp4",
+  "at": 45.776
  },
  {
   "clip": "023",
@@ -60,6 +311,38 @@
   "at": 594
  },
  {
+  "clip": "023c",
+  "footage": "turkey_breaks44.mp4",
+  "at": 66
+ },
+ {
+  "clip": "023d",
+  "footage": "turkey_breaks44.mp4",
+  "at": 72
+ },
+ {
+  "beat": "024",
+  "title": "File:Bundesarchiv Bild 183-1988-0113-500, Franz v. Papen (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-0113-500,_Franz_v._Papen_(cropped).jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknownUnknown "
+ },
+ {
+  "clip": "024b",
+  "footage": "turkey_breaks44.mp4",
+  "at": 102
+ },
+ {
+  "clip": "024c",
+  "footage": "turkey1949.mp4",
+  "at": 624
+ },
+ {
+  "clip": "024d",
+  "footage": "turkey1949.mp4",
+  "at": 642
+ },
+ {
   "clip": "025",
   "footage": "turkey1949.mp4",
   "at": 600
@@ -68,6 +351,31 @@
   "clip": "025b",
   "footage": "turkey1949.mp4",
   "at": 612
+ },
+ {
+  "clip": "025c",
+  "footage": "turkey1949.mp4",
+  "at": 760
+ },
+ {
+  "clip": "025d",
+  "footage": "turkey1949.mp4",
+  "at": 776
+ },
+ {
+  "clip": "026b",
+  "footage": "turkey1949.mp4",
+  "at": 790
+ },
+ {
+  "clip": "026c",
+  "footage": "turkey1949.mp4",
+  "at": 606
+ },
+ {
+  "clip": "027b",
+  "footage": "russia43.mp4",
+  "at": 1632
  },
  {
   "clip": "028",
@@ -80,6 +388,58 @@
   "at": 830
  },
  {
+  "clip": "028c",
+  "footage": "russia43.mp4",
+  "at": 1644
+ },
+ {
+  "clip": "028d",
+  "footage": "russia43.mp4",
+  "at": 3036
+ },
+ {
+  "clip": "029b",
+  "footage": "russia43.mp4",
+  "at": 3048
+ },
+ {
+  "clip": "029c",
+  "footage": "russia43.mp4",
+  "at": 3180
+ },
+ {
+  "clip": "029d",
+  "footage": "russia43.mp4",
+  "at": 3348
+ },
+ {
+  "clip": "030b",
+  "footage": "russia43.mp4",
+  "at": 4056
+ },
+ {
+  "beat": "031",
+  "title": "File:Czołgi niemieckie w szyku bojowym w dolinie górskiej na Kaukazie (2-821).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Czo%C5%82gi_niemieckie_w_szyku_bojowym_w_dolinie_g%C3%B3rskiej_na_Kaukazie_(2-821).jpg",
+  "license": "Public domain",
+  "artist": "\nPisterius"
+ },
+ {
+  "clip": "031b",
+  "footage": "adana43.mp4",
+  "at": 24
+ },
+ {
+  "clip": "031c",
+  "footage": "adana43.mp4",
+  "at": 48
+ },
+ {
+  "clip": "031d",
+  "footage": "adana43.mp4",
+  "at": 72
+ },
+ {
   "clip": "032",
   "footage": "russia43.mp4",
   "at": 4428
@@ -88,6 +448,26 @@
   "clip": "032b",
   "footage": "russia43.mp4",
   "at": 4224
+ },
+ {
+  "clip": "033b",
+  "footage": "adana43.mp4",
+  "at": 96
+ },
+ {
+  "clip": "033c",
+  "footage": "adana43.mp4",
+  "at": 120
+ },
+ {
+  "clip": "033d",
+  "footage": "adana43.mp4",
+  "at": 168
+ },
+ {
+  "clip": "034b",
+  "footage": "turkey1952.mp4",
+  "at": 834
  },
  {
   "clip": "035",
@@ -100,6 +480,31 @@
   "at": 426
  },
  {
+  "clip": "035c",
+  "footage": "turkey1952.mp4",
+  "at": 846
+ },
+ {
+  "clip": "035d",
+  "footage": "turkey1949.mp4",
+  "at": 864
+ },
+ {
+  "clip": "036b",
+  "footage": "turkey1949.mp4",
+  "at": 828
+ },
+ {
+  "clip": "036c",
+  "footage": "turkey1949.mp4",
+  "at": 840
+ },
+ {
+  "clip": "036d",
+  "footage": "turkey1952.mp4",
+  "at": 960
+ },
+ {
   "clip": "037",
   "footage": "balkan41.mp4",
   "at": 96
@@ -108,6 +513,11 @@
   "clip": "037b",
   "footage": "balkan41.mp4",
   "at": 132
+ },
+ {
+  "clip": "037c",
+  "footage": "turkey1952.mp4",
+  "at": 966
  },
  {
   "clip": "038",
@@ -120,6 +530,16 @@
   "at": 432
  },
  {
+  "clip": "038c",
+  "footage": "balkan41.mp4",
+  "at": 260
+ },
+ {
+  "clip": "038d",
+  "footage": "balkan41.mp4",
+  "at": 300
+ },
+ {
   "clip": "039",
   "footage": "turkey1949.mp4",
   "at": 738
@@ -128,6 +548,68 @@
   "clip": "039b",
   "footage": "turkey1949.mp4",
   "at": 702
+ },
+ {
+  "clip": "039c",
+  "footage": "balkan41.mp4",
+  "at": 330
+ },
+ {
+  "clip": "039d",
+  "footage": "balkan41.mp4",
+  "at": 360
+ },
+ {
+  "clip": "040b",
+  "footage": "dw685.mp4",
+  "at": 400
+ },
+ {
+  "clip": "040c",
+  "footage": "dw685.mp4",
+  "at": 416
+ },
+ {
+  "clip": "041b",
+  "footage": "dw702.mp4",
+  "at": 560
+ },
+ {
+  "clip": "041c",
+  "footage": "dw702.mp4",
+  "at": 600
+ },
+ {
+  "clip": "042b",
+  "footage": "dw670.mp4",
+  "at": 870
+ },
+ {
+  "beat": "043",
+  "title": "File:Erkilet and Erden on the Eastern front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erkilet_and_Erden_on_the_Eastern_front.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "043b",
+  "footage": "dw670.mp4",
+  "at": 884
+ },
+ {
+  "clip": "043c",
+  "footage": "dw670.mp4",
+  "at": 900
+ },
+ {
+  "clip": "044b",
+  "footage": "dw550.mp4",
+  "at": 520
+ },
+ {
+  "clip": "044c",
+  "footage": "dw550.mp4",
+  "at": 548
  },
  {
   "clip": "045",
@@ -140,6 +622,164 @@
   "at": 852
  },
  {
+  "clip": "045c",
+  "footage": "dw550.mp4",
+  "at": 648
+ },
+ {
+  "beat": "046",
+  "title": "File:Fw 190A-3 JG 2 in Britain 1942.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fw_190A-3_JG_2_in_Britain_1942.jpg",
+  "license": "Public domain",
+  "artist": "RAF"
+ },
+ {
+  "clip": "046b",
+  "footage": "dw714.mp4",
+  "at": 632
+ },
+ {
+  "beat": "048",
+  "title": "File:Hawker Hurricane I 'R4118 UP-W' (G-HUPW) (41455530471).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hawker_Hurricane_I_%27R4118_UP-W%27_(G-HUPW)_(41455530471).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Alan Wilson from Stilton, Peterborough, Cambs, UK"
+ },
+ {
+  "clip": "048b",
+  "footage": "dw714.mp4",
+  "at": 584
+ },
+ {
+  "clip": "048c",
+  "footage": "dw714.mp4",
+  "at": 528
+ },
+ {
+  "clip": "049b",
+  "footage": "dw702.mp4",
+  "at": 912
+ },
+ {
+  "clip": "049c",
+  "footage": "dw702.mp4",
+  "at": 936
+ },
+ {
+  "clip": "049d",
+  "footage": "dw702.mp4",
+  "at": 872
+ },
+ {
+  "beat": "050",
+  "title": "File:The Ship Struma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ship_Struma.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "050b",
+  "footage": "dw702.mp4",
+  "at": 880
+ },
+ {
+  "clip": "050c",
+  "footage": "dw714.mp4",
+  "at": 576
+ },
+ {
+  "clip": "050d",
+  "footage": "dw714.mp4",
+  "at": 592
+ },
+ {
+  "beat": "051b",
+  "title": "File:Erkilet and Erden on the Eastern front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erkilet_and_Erden_on_the_Eastern_front.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "051c",
+  "title": "File:Fw 190A-3 JG 2 in Britain 1942.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fw_190A-3_JG_2_in_Britain_1942.jpg",
+  "license": "Public domain",
+  "artist": "RAF"
+ },
+ {
+  "beat": "051d",
+  "title": "File:Hawker Hurricane I 'R4118 UP-W' (G-HUPW) (41455530471).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hawker_Hurricane_I_%27R4118_UP-W%27_(G-HUPW)_(41455530471).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Alan Wilson from Stilton, Peterborough, Cambs, UK"
+ },
+ {
+  "beat": "052b",
+  "title": "File:STRUMA memorial in Holon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:STRUMA_memorial_in_Holon.jpg",
+  "license": "Attribution",
+  "artist": "avishai teicher User:Avi1111"
+ },
+ {
+  "beat": "052c",
+  "title": "File:STRUMA monument in Ashdod.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:STRUMA_monument_in_Ashdod.jpg",
+  "license": "Public domain",
+  "artist": "avishai teicher User:Avi1111"
+ },
+ {
+  "clip": "053b",
+  "footage": "adana43.mp4",
+  "at": 432
+ },
+ {
+  "beat": "054",
+  "title": "File:Operation Tidal Wave in 1943.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Operation_Tidal_Wave_in_1943.jpg",
+  "license": "Public domain",
+  "artist": "44th Bomb Group Photograph Collection"
+ },
+ {
+  "clip": "054b",
+  "footage": "adana43.mp4",
+  "at": 500
+ },
+ {
+  "clip": "054c",
+  "footage": "adana43.mp4",
+  "at": 520
+ },
+ {
+  "clip": "055b",
+  "footage": "adana43.mp4",
+  "at": 540
+ },
+ {
+  "clip": "055c",
+  "footage": "adana43.mp4",
+  "at": 556
+ },
+ {
+  "clip": "056b",
+  "footage": "adana43.mp4",
+  "at": 510
+ },
+ {
+  "clip": "056c",
+  "footage": "adana43.mp4",
+  "at": 530
+ },
+ {
+  "clip": "057b",
+  "footage": "adana43.mp4",
+  "at": 548
+ },
+ {
+  "clip": "057c",
+  "footage": "turkey_war45.mp4",
+  "at": 492
+ },
+ {
   "clip": "058",
   "footage": "adana43.mp4",
   "at": 450
@@ -148,6 +788,43 @@
   "clip": "058b",
   "footage": "adana43.mp4",
   "at": 480
+ },
+ {
+  "clip": "058c",
+  "footage": "turkey_war45.mp4",
+  "at": 510
+ },
+ {
+  "clip": "058d",
+  "footage": "turkey_war45.mp4",
+  "at": 530
+ },
+ {
+  "clip": "059b",
+  "footage": "turkey_war45.mp4",
+  "at": 550
+ },
+ {
+  "clip": "059c",
+  "footage": "turkey_war45.mp4",
+  "at": 570
+ },
+ {
+  "clip": "060b",
+  "footage": "balkan41.mp4",
+  "at": 280
+ },
+ {
+  "clip": "060c",
+  "footage": "dw714.mp4",
+  "at": 608
+ },
+ {
+  "beat": "060d",
+  "title": "File:Operation Tidal Wave in 1943.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Operation_Tidal_Wave_in_1943.jpg",
+  "license": "Public domain",
+  "artist": "44th Bomb Group Photograph Collection"
  },
  {
   "clip": "062",
@@ -160,6 +837,21 @@
   "at": 590
  },
  {
+  "clip": "062c",
+  "footage": "dw651.mp4",
+  "at": 200
+ },
+ {
+  "clip": "063b",
+  "footage": "dw651.mp4",
+  "at": 300
+ },
+ {
+  "clip": "063c",
+  "footage": "cairo43.mp4",
+  "at": 354
+ },
+ {
   "clip": "064",
   "footage": "dw685.mp4",
   "at": 352
@@ -168,6 +860,26 @@
   "clip": "064b",
   "footage": "dw685.mp4",
   "at": 376
+ },
+ {
+  "clip": "064c",
+  "footage": "cairo43.mp4",
+  "at": 366
+ },
+ {
+  "clip": "064d",
+  "footage": "cairo43.mp4",
+  "at": 420
+ },
+ {
+  "clip": "065b",
+  "footage": "cairo43.mp4",
+  "at": 440
+ },
+ {
+  "clip": "065c",
+  "footage": "cairo43.mp4",
+  "at": 470
  },
  {
   "clip": "066",
@@ -180,6 +892,70 @@
   "at": 300
  },
  {
+  "clip": "066c",
+  "footage": "cairo43.mp4",
+  "at": 500
+ },
+ {
+  "clip": "066d",
+  "footage": "cairo43.mp4",
+  "at": 525
+ },
+ {
+  "beat": "067",
+  "title": "File:Elyesa Bazna.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elyesa_Bazna.jpg",
+  "license": "Public domain",
+  "artist": "Too old, unknown"
+ },
+ {
+  "clip": "067b",
+  "footage": "turkey1949.mp4",
+  "at": 750
+ },
+ {
+  "clip": "067c",
+  "footage": "turkey1949.mp4",
+  "at": 798
+ },
+ {
+  "clip": "067d",
+  "footage": "turkey1949.mp4",
+  "at": 810
+ },
+ {
+  "clip": "068b",
+  "footage": "turkey1949.mp4",
+  "at": 822
+ },
+ {
+  "clip": "068c",
+  "footage": "turkey1952.mp4",
+  "at": 320
+ },
+ {
+  "beat": "069",
+  "title": "File:Adolf burger na konferenci 2006.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adolf_burger_na_konferenci_2006.jpg",
+  "license": "Public domain",
+  "artist": "D.Kraus"
+ },
+ {
+  "clip": "069b",
+  "footage": "turkey1952.mp4",
+  "at": 330
+ },
+ {
+  "clip": "069c",
+  "footage": "dw702.mp4",
+  "at": 896
+ },
+ {
+  "clip": "069d",
+  "footage": "dw702.mp4",
+  "at": 776
+ },
+ {
   "clip": "070",
   "footage": "cairo43.mp4",
   "at": 384
@@ -188,6 +964,72 @@
   "clip": "070b",
   "footage": "cairo43.mp4",
   "at": 396
+ },
+ {
+  "clip": "070c",
+  "footage": "dw702.mp4",
+  "at": 784
+ },
+ {
+  "clip": "070d",
+  "footage": "dw702.mp4",
+  "at": 808
+ },
+ {
+  "beat": "071",
+  "title": "File:Bundesarchiv Bild 146II-277, Albert Speer (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146II-277,_Albert_Speer_(cropped).jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nBinder (maybe Atelier Binder after Alexander Binders death in 1929)"
+ },
+ {
+  "clip": "071b",
+  "footage": "dw670.mp4",
+  "at": 920
+ },
+ {
+  "clip": "071c",
+  "footage": "dw651.mp4",
+  "at": 40
+ },
+ {
+  "clip": "071d",
+  "footage": "dw651.mp4",
+  "at": 80
+ },
+ {
+  "clip": "072b",
+  "footage": "dw651.mp4",
+  "at": 160
+ },
+ {
+  "clip": "072c",
+  "footage": "dw651.mp4",
+  "at": 230
+ },
+ {
+  "clip": "072d",
+  "footage": "dw651.mp4",
+  "at": 280
+ },
+ {
+  "beat": "073b",
+  "title": "File:Elyesa Bazna.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elyesa_Bazna.jpg",
+  "license": "Public domain",
+  "artist": "Too old, unknown"
+ },
+ {
+  "beat": "073c",
+  "title": "File:Adolf burger na konferenci 2006.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adolf_burger_na_konferenci_2006.jpg",
+  "license": "Public domain",
+  "artist": "D.Kraus"
+ },
+ {
+  "clip": "074b",
+  "footage": "turkey_war45.mp4",
+  "at": 480
  },
  {
   "clip": "075",
@@ -200,6 +1042,26 @@
   "at": 498
  },
  {
+  "clip": "075c",
+  "footage": "turkey_war45.mp4",
+  "at": 580
+ },
+ {
+  "clip": "076b",
+  "footage": "turkey_war45.mp4",
+  "at": 600
+ },
+ {
+  "clip": "076c",
+  "footage": "turkey_breaks44.mp4",
+  "at": 520
+ },
+ {
+  "clip": "076d",
+  "footage": "turkey_breaks44.mp4",
+  "at": 540
+ },
+ {
   "clip": "077",
   "footage": "turkey1949.mp4",
   "at": 582
@@ -208,6 +1070,56 @@
   "clip": "077b",
   "footage": "turkey1949.mp4",
   "at": 588
+ },
+ {
+  "clip": "077c",
+  "footage": "turkey_breaks44.mp4",
+  "at": 560
+ },
+ {
+  "clip": "078b",
+  "footage": "dw714.mp4",
+  "at": 840
+ },
+ {
+  "clip": "078c",
+  "footage": "dw714.mp4",
+  "at": 864
+ },
+ {
+  "clip": "078d",
+  "footage": "dw714.mp4",
+  "at": 904
+ },
+ {
+  "clip": "079b",
+  "footage": "dw702.mp4",
+  "at": 704
+ },
+ {
+  "clip": "079c",
+  "footage": "dw702.mp4",
+  "at": 720
+ },
+ {
+  "clip": "079d",
+  "footage": "dw702.mp4",
+  "at": 736
+ },
+ {
+  "clip": "080b",
+  "footage": "dw714.mp4",
+  "at": 792
+ },
+ {
+  "clip": "080c",
+  "footage": "dw714.mp4",
+  "at": 816
+ },
+ {
+  "clip": "080d",
+  "footage": "dw714.mp4",
+  "at": 824
  },
  {
   "clip": "081",
@@ -220,6 +1132,16 @@
   "at": 84
  },
  {
+  "clip": "081c",
+  "footage": "dw714.mp4",
+  "at": 848
+ },
+ {
+  "clip": "081d",
+  "footage": "dw714.mp4",
+  "at": 872
+ },
+ {
   "clip": "082",
   "footage": "turkey_war45.mp4",
   "at": 438
@@ -228,6 +1150,31 @@
   "clip": "082b",
   "footage": "turkey_war45.mp4",
   "at": 462
+ },
+ {
+  "clip": "082c",
+  "footage": "dw714.mp4",
+  "at": 880
+ },
+ {
+  "clip": "082d",
+  "footage": "turkey_breaks44.mp4",
+  "at": 530
+ },
+ {
+  "clip": "083b",
+  "footage": "turkey_breaks44.mp4",
+  "at": 550
+ },
+ {
+  "clip": "083c",
+  "footage": "turkey_breaks44.mp4",
+  "at": 570
+ },
+ {
+  "clip": "083d",
+  "footage": "turkey1949.mp4",
+  "at": 660
  },
  {
   "clip": "085",
@@ -240,6 +1187,127 @@
   "at": 720
  },
  {
+  "clip": "085c",
+  "footage": "turkey1949.mp4",
+  "at": 680
+ },
+ {
+  "clip": "085d",
+  "footage": "turkey1949.mp4",
+  "at": 780
+ },
+ {
+  "clip": "086b",
+  "footage": "turkey1949.mp4",
+  "at": 648
+ },
+ {
+  "clip": "086c",
+  "footage": "turkey1949.mp4",
+  "at": 756
+ },
+ {
+  "clip": "087b",
+  "footage": "turkey1949.mp4",
+  "at": 852
+ },
+ {
+  "clip": "087c",
+  "footage": "turkey1949.mp4",
+  "at": 888
+ },
+ {
+  "clip": "088b",
+  "footage": "turkey1949.mp4",
+  "at": 906
+ },
+ {
+  "clip": "088c",
+  "footage": "turkey1949.mp4",
+  "at": 1110
+ },
+ {
+  "beat": "089",
+  "title": "File:V.M. Molotov TASS Portrait Trim Edit Crop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit_Crop.jpg",
+  "license": "Public domain",
+  "artist": "G. Weil for TASS"
+ },
+ {
+  "clip": "089b",
+  "footage": "turkey1949.mp4",
+  "at": 1116
+ },
+ {
+  "clip": "089c",
+  "footage": "turkey1949.mp4",
+  "at": 678
+ },
+ {
+  "beat": "090",
+  "title": "File:TRUMAN 58-766-06 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library."
+ },
+ {
+  "clip": "090b",
+  "footage": "turkey1949.mp4",
+  "at": 690
+ },
+ {
+  "clip": "090c",
+  "footage": "turkey1949.mp4",
+  "at": 1014
+ },
+ {
+  "clip": "090d",
+  "footage": "turkey1949.mp4",
+  "at": 1020
+ },
+ {
+  "clip": "091b",
+  "footage": "cairo43.mp4",
+  "at": 450
+ },
+ {
+  "clip": "091c",
+  "footage": "cairo43.mp4",
+  "at": 490
+ },
+ {
+  "beat": "091d",
+  "title": "File:Vergisiauctions.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Vergisiauctions.png",
+  "license": "Public domain",
+  "artist": "Located in the archives of the Milliyet newspaper. Photograph taken in 1942."
+ },
+ {
+  "clip": "093b",
+  "footage": "turkey1949.mp4",
+  "at": 212
+ },
+ {
+  "clip": "093c",
+  "footage": "turkey1949.mp4",
+  "at": 250
+ },
+ {
+  "clip": "093d",
+  "footage": "turkey1949.mp4",
+  "at": 266
+ },
+ {
+  "clip": "094b",
+  "footage": "turkey1949.mp4",
+  "at": 280
+ },
+ {
+  "clip": "094c",
+  "footage": "turkey1949.mp4",
+  "at": 1086
+ },
+ {
   "clip": "095",
   "footage": "turkey1949.mp4",
   "at": 366
@@ -248,5 +1316,57 @@
   "clip": "095b",
   "footage": "turkey1949.mp4",
   "at": 300
+ },
+ {
+  "clip": "095c",
+  "footage": "turkey1949.mp4",
+  "at": 1104
+ },
+ {
+  "clip": "096b",
+  "footage": "turkey1949.mp4",
+  "at": 1128
+ },
+ {
+  "clip": "096c",
+  "footage": "turkey1952.mp4",
+  "at": 972
+ },
+ {
+  "clip": "096d",
+  "footage": "turkey1952.mp4",
+  "at": 978
+ },
+ {
+  "clip": "097b",
+  "footage": "turkey1952.mp4",
+  "at": 954
+ },
+ {
+  "clip": "097c",
+  "footage": "turkey1949.mp4",
+  "at": 1092
+ },
+ {
+  "clip": "098b",
+  "footage": "turkey1949.mp4",
+  "at": 1098
+ },
+ {
+  "clip": "098c",
+  "footage": "turkey1949.mp4",
+  "at": 1122
+ },
+ {
+  "clip": "099b",
+  "footage": "dw651.mp4",
+  "at": 432
+ },
+ {
+  "beat": "099c",
+  "title": "File:2007 0919 Bosporus Rumelihisarı.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2007_0919_Bosporus_Rumelihisar%C4%B1.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Takeaway"
  }
 ]

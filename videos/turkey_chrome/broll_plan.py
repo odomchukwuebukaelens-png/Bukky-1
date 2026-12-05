@@ -34,7 +34,7 @@ pools = [
   + Fi('Czo_gi_niemieckie', 'Bundesarchiv_Bild_101I_031_2417', 'Operation_Barbarossa_collage', '1939_German_Diplomatic')),
  (34, 41, Fo(T52, 834, 846) + Fo(T49, 864, 828, 840) + Fo(T52, 960, 966) + Fo(BK, 260, 300, 330, 360) + Fo(D85, 400, 416) + Fo(D02, 560, 600, 608) + Fo(D14, 680)),
  (42, 52, Fo(D70, 870, 884, 900) + Fo(D50, 520, 548, 648) + Fo(D14, 632, 584, 528) + Fo(T49, 254) + Fo(D02, 912, 936, 872, 880) + Fo(D14, 576, 592)
-  + Fi('Erkilet_and_Erden', 'Fw_190A_3_JG_2', 'Hawker_Hurricane', 'STRUMA_memorial', 'STRUMA_monument', 'Bundesarchiv_Bild_183_H26258', 'C_001234Hurricane')),
+  + Fi('Erkilet_and_Erden', 'Fw_190A_3_JG_2', 'Hawker_Hurricane', 'STRUMA_memorial', 'STRUMA_monument', 'Bundesarchiv_Bild_183_H26258')),
  (53, 60, Fo(AD, 432, 500, 520, 540, 556, 510, 530, 548) + Fo(TW, 492, 510, 530, 550, 570) + Fo(BK, 280) + Fo(D14, 608) + Fi('Operation_Tidal_Wave', 'Aerial_photograph_of_Ploie', 'Churchill_portrait_NYP')),
  (61, 73, Fo(D51, 120, 200, 300) + Fo(CA, 354, 366, 420, 440, 470, 500, 525) + Fo(T49, 750, 798, 810, 822) + Fo(T52, 320, 330) + Fo(D02, 896, 776, 784, 808) + Fo(D70, 920) + Fo(D51, 40, 80, 160, 230, 280)
   + Fi('Elyesa_Bazna', 'Adolf_burger', 'Bundesarchiv_Bild_146II_277', 'Bundesarchiv_Bild_183_2007_0705', 'Prisoners_in_the_concentration_camp_at_Sachsen', 'Roosevelt_In_n_and_Churchill', 'Teheran_conference_1943', 'Allied_leaders_at_the_1943')),

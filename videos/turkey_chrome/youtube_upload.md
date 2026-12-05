@@ -12,7 +12,19 @@
 «Рахунок історії» — історія, розказана через гроші. У кожної війни є свій рахунок.
 
 ⏱ Розділи
-CHAPTERS
+0:00 Записка Шпеєра: хром на 5,6 місяця
+1:02 Чому Гітлер так і не вторгся в Туреччину
+1:14 Гроші, хром і п'ять пояснень
+1:52 Хто такі турки 1939 року
+7:15 Пояснення 1: Гітлер був зайнятий Росією
+8:57 Пояснення 2: турецька армія і гори
+11:03 Пояснення 3: таємний друг Німеччини
+13:35 Пояснення 4: страх перед Британією і Плоєшті
+15:32 Пояснення 5: хром
+18:58 Як закрили хромовий кран
+21:49 Хто заплатив за нейтралітет
+23:49 То чому Гітлер не вторгся в Туреччину?
+25:31 Наступне відео: залізо Швеції
 
 📚 Джерела
 [1] Albert Speer, «Inside the Third Reich» (1970) — розділ про нестачу хрому; записка Гітлеру, листопад 1943
@@ -31,10 +43,10 @@ CHAPTERS
 [14] Конвенція Монтре про режим проток (1936); заява МЗС Туреччини, 28 лютого 2022
 [15] Harry S. Truman, звернення до Конгресу 12 березня 1947 («доктрина Трумена»)
 
-🎬 Архівні відео (через Internet Archive / U.S. National Archives): United News «Turkey Breaks with Germany» (1944), «Turkey, Egypt Join the United Nations» (1945), «United Nations Leaders Meet in Middle East» (1943); War Pictorial News № 92 (1943); U.S. Army «Turkey» (1949), «Turkey: The Land of In-Between» (1952); Die Deutsche Wochenschau, Sonderbericht «Balkanfeldzug» (1941), № 564 (1941), № 651 (1943), № 670 (1943), № 685 (1943); Frank Capra, «The Battle of Russia» (1943).
-🖼 Фото: PHOTOCREDITS
+🎬 Архівні відео (через Internet Archive / U.S. National Archives): United News «Turkey Breaks with Germany» (1944), «Turkey, Egypt Join the United Nations» (1945), «United Nations Leaders Meet in Middle East» (1943); War Pictorial News № 92 (1943); U.S. Army «Turkey» (1949), «Turkey: The Land of In-Between» (1952); Die Deutsche Wochenschau, Sonderbericht «Balkanfeldzug» (1941), № 550 (1941), № 564 (1941), № 651 (1943), № 670 (1943), № 685 (1943), № 702 (1944), № 714 (1944); Frank Capra, «The Battle of Russia» (1943).
+🖼 Фото: Wikimedia Commons — суспільне надбання, крім: Bundesarchiv, Bild 101I-638-4221-06 / Höss, 183-1988-0113-500, 146II-277 / Binder (CC BY-SA 3.0 DE); «Chromite-201529.jpg» — Robert M. Lavinsky (CC BY-SA 3.0); «STRUMA memorial in Holon.jpg» — Avishai Teicher (з зазначенням авторства); «2007 0919 Bosporus Rumelihisarı.jpg» — Takeaway (CC BY-SA 3.0).
 🗺 Карти: рельєф NASA Blue Marble. Кордони на картах приблизні.
-🎵 Музика: MUSIC
+🎵 Музика: «Ossuary 5 – Rest», «Ossuary 6 – Air», «Long Note Four» — Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #історія #другасвітова #Туреччина #хром #рахунокісторії
 ```
