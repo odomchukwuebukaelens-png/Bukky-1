@@ -79,31 +79,20 @@
   "more": [
    {
     "foot": [
-     "russia43.mp4",
-     2400
-    ]
-   }
-  ]
- },
- "21": {
-  "q": "Georgy Zhukov 1939"
- },
- "22": {},
- "23": {
-  "foot": [
-   "russia43.mp4",
-   2410
-  ],
-  "more": [
-   {
-    "foot": [
      "prelude.mp4",
      112
     ]
    }
   ]
  },
- "24": {
+ "21": {
+  "foot": [
+   "prelude.mp4",
+   128
+  ]
+ },
+ "22": {},
+ "23": {
   "foot": [
    "prelude.mp4",
    120
@@ -114,11 +103,25 @@
      "prelude.mp4",
      136
     ]
+   }
+  ]
+ },
+ "24": {
+  "foot": [
+   "prelude.mp4",
+   144
+  ],
+  "more": [
+   {
+    "foot": [
+     "kye_japan.mp4",
+     1496
+    ]
    },
    {
     "foot": [
-     "prelude.mp4",
-     144
+     "kye_japan.mp4",
+     1520
     ]
    }
   ]
@@ -127,28 +130,28 @@
   "more": [
    {
     "foot": [
-     "kye_japan.mp4",
-     1496
+     "russia43.mp4",
+     2360
     ]
    }
   ]
  },
  "26": {
   "foot": [
-   "kye_japan.mp4",
-   1520
+   "prelude.mp4",
+   112
   ]
  },
  "27": {
   "foot": [
-   "russia43.mp4",
-   2360
+   "prelude.mp4",
+   120
   ]
  },
  "28": {
   "foot": [
-   "russia43.mp4",
-   2400
+   "prelude.mp4",
+   136
   ]
  },
  "29": {
@@ -170,21 +173,21 @@
    "manch_soldiers.mp4",
    90
   ],
-  "cropb": 0.2
+  "cropb": 0.28
  },
  "31": {
   "foot": [
    "manch_soldiers.mp4",
    192
   ],
-  "cropb": 0.2,
+  "cropb": 0.28,
   "more": [
    {
     "foot": [
      "manch_soldiers.mp4",
      320
     ],
-    "cropb": 0.2
+    "cropb": 0.28
    }
   ]
  },
@@ -193,7 +196,7 @@
    "manch_soldiers.mp4",
    560
   ],
-  "cropb": 0.2,
+  "cropb": 0.28,
   "more": [
    {
     "foot": [
@@ -209,7 +212,7 @@
    "manch_soldiers.mp4",
    100
   ],
-  "cropb": 0.2,
+  "cropb": 0.28,
   "more": [
    {
     "foot": [
@@ -231,8 +234,8 @@
  },
  "37": {
   "foot": [
-   "bignews41.mp4",
-   204
+   "kye_japan.mp4",
+   392
   ]
  },
  "39": {
@@ -240,44 +243,45 @@
    {
     "foot": [
      "kye_japan.mp4",
-     392
+     400
     ]
    }
   ]
  },
  "40": {
   "foot": [
-   "kye_japan.mp4",
-   400
+   "ourenemy.mp4",
+   1112
   ],
   "more": [
    {
     "foot": [
      "ourenemy.mp4",
-     1112
+     1160
     ]
    }
   ]
  },
  "41": {
   "foot": [
-   "ourenemy.mp4",
-   1160
-  ]
+   "manch_soldiers.mp4",
+   90
+  ],
+  "cropb": 0.28
  },
  "42": {
   "foot": [
    "manch_soldiers.mp4",
-   90
+   192
   ],
-  "cropb": 0.2,
+  "cropb": 0.28,
   "more": [
    {
     "foot": [
      "manch_soldiers.mp4",
-     192
+     320
     ],
-    "cropb": 0.2
+    "cropb": 0.28
    }
   ]
  },
@@ -366,7 +370,7 @@
    {
     "foot": [
      "russia43.mp4",
-     2510
+     2590
     ]
    }
   ]
@@ -375,19 +379,22 @@
   "q": "Richard Sorge"
  },
  "54": {
-  "q": "Hotsumi Ozaki"
+  "foot": [
+   "ourenemy.mp4",
+   192
+  ]
  },
  "55": {},
  "56": {
   "foot": [
-   "russia43.mp4",
-   2590
+   "kye_japan.mp4",
+   80
   ],
   "more": [
    {
     "foot": [
      "kye_japan.mp4",
-     80
+     88
     ]
    }
   ]
@@ -396,13 +403,13 @@
  "58": {
   "foot": [
    "kye_japan.mp4",
-   88
+   144
   ],
   "more": [
    {
     "foot": [
      "kye_japan.mp4",
-     144
+     840
     ]
    }
   ]
@@ -423,37 +430,23 @@
  "62": {
   "foot": [
    "kye_japan.mp4",
-   1144
+   1160
   ]
  },
  "63": {},
  "64": {
   "foot": [
    "kye_japan.mp4",
-   1160
+   1288
   ]
  },
  "65": {
   "foot": [
-   "kye_japan.mp4",
-   1168
+   "ourenemy.mp4",
+   256
   ]
  },
  "70": {
-  "foot": [
-   "kye_japan.mp4",
-   1288
-  ],
-  "more": [
-   {
-    "foot": [
-     "ourenemy.mp4",
-     256
-    ]
-   }
-  ]
- },
- "71": {
   "foot": [
    "ourenemy.mp4",
    264
@@ -467,13 +460,7 @@
    }
   ]
  },
- "73": {
-  "foot": [
-   "bignews41.mp4",
-   30
-  ]
- },
- "74": {
+ "71": {
   "foot": [
    "ourenemy.mp4",
    320
@@ -487,63 +474,86 @@
    }
   ]
  },
- "75": {
+ "73": {
+  "foot": [
+   "bignews41.mp4",
+   30
+  ]
+ },
+ "74": {
   "foot": [
    "ourenemy.mp4",
    344
-  ]
- },
- "76": {
-  "foot": [
-   "bignews41.mp4",
-   432
   ],
   "more": [
    {
     "foot": [
      "bignews41.mp4",
-     444
+     198
+    ]
+   }
+  ]
+ },
+ "75": {
+  "foot": [
+   "bignews41.mp4",
+   432
+  ]
+ },
+ "76": {
+  "foot": [
+   "russia43.mp4",
+   1020
+  ],
+  "more": [
+   {
+    "foot": [
+     "russia43.mp4",
+     490
     ]
    }
   ]
  },
  "77": {
   "foot": [
-   "jpnews10134.mp4",
-   520
+   "kye_japan.mp4",
+   1160
   ]
  },
  "78": {
   "more": [
    {
     "foot": [
-     "russia43.mp4",
-     1020
+     "kye_japan.mp4",
+     1288
     ]
    }
   ]
  },
  "79": {
   "foot": [
-   "russia43.mp4",
-   490
+   "ourenemy.mp4",
+   256
   ]
  },
  "80": {
-  "q": "Cordell Hull",
   "more": [
    {
     "foot": [
-     "kye_japan.mp4",
-     1144
+     "ourenemy.mp4",
+     264
     ]
    }
+  ],
+  "foot": [
+   "bignews41.mp4",
+   192
   ]
  },
  "81": {
   "foot": [
-   "kye_japan.mp4",
-   1160
+   "ourenemy.mp4",
+   280
   ]
  },
  "82": {
@@ -643,7 +653,7 @@
    {
     "foot": [
      "manchukuo.mp4",
-     96
+     112
     ]
    }
   ]
@@ -653,7 +663,7 @@
    {
     "foot": [
      "manchukuo.mp4",
-     112
+     128
     ]
    }
   ]
@@ -661,13 +671,13 @@
  "93": {
   "foot": [
    "manchukuo.mp4",
-   128
+   144
   ],
   "more": [
    {
     "foot": [
      "manchukuo.mp4",
-     144
+     180
     ]
    }
   ]
@@ -675,7 +685,7 @@
  "94": {
   "foot": [
    "manchukuo.mp4",
-   160
+   510
   ]
  },
  "95": {
@@ -683,7 +693,7 @@
    {
     "foot": [
      "manchukuo.mp4",
-     180
+     584
     ]
    }
   ]
@@ -696,26 +706,12 @@
    {
     "foot": [
      "manchukuo.mp4",
-     510
-    ]
-   }
-  ]
- },
- "98": {
-  "foot": [
-   "manchukuo.mp4",
-   584
-  ],
-  "more": [
-   {
-    "foot": [
-     "manchukuo.mp4",
      616
     ]
    }
   ]
  },
- "99": {
+ "98": {
   "foot": [
    "manchukuo.mp4",
    648
@@ -729,18 +725,11 @@
    }
   ]
  },
- "100": {
-  "q": "Isoroku Yamamoto",
-  "more": [
-   {
-    "foot": [
-     "manch_rule.mp4",
-     160
-    ]
-   }
-  ]
- },
- "101": {
+ "99": {
+  "foot": [
+   "manch_rule.mp4",
+   160
+  ],
   "more": [
    {
     "foot": [
@@ -750,14 +739,19 @@
    }
   ]
  },
- "102": {
+ "100": {
+  "q": "Isoroku Yamamoto",
   "more": [
    {
     "foot": [
      "manch_rule.mp4",
      1480
     ]
-   },
+   }
+  ]
+ },
+ "101": {
+  "more": [
    {
     "foot": [
      "manch_rule.mp4",
@@ -766,12 +760,14 @@
    }
   ]
  },
- "103": {
-  "foot": [
-   "manch_rule.mp4",
-   1980
-  ],
+ "102": {
   "more": [
+   {
+    "foot": [
+     "manch_rule.mp4",
+     1980
+    ]
+   },
    {
     "foot": [
      "manch_rule.mp4",
@@ -780,17 +776,11 @@
    }
   ]
  },
- "104": {
-  "more": [
-   {
-    "foot": [
-     "manch_rule.mp4",
-     2130
-    ]
-   }
-  ]
- },
- "105": {
+ "103": {
+  "foot": [
+   "manch_rule.mp4",
+   2130
+  ],
   "more": [
    {
     "foot": [
@@ -800,11 +790,17 @@
    }
   ]
  },
- "106": {
-  "foot": [
-   "ourenemy.mp4",
-   688
-  ],
+ "104": {
+  "more": [
+   {
+    "foot": [
+     "ourenemy.mp4",
+     688
+    ]
+   }
+  ]
+ },
+ "105": {
   "more": [
    {
     "foot": [
@@ -814,17 +810,11 @@
    }
   ]
  },
- "107": {
-  "more": [
-   {
-    "foot": [
-     "ourenemy.mp4",
-     728
-    ]
-   }
-  ]
- },
- "108": {
+ "106": {
+  "foot": [
+   "ourenemy.mp4",
+   728
+  ],
   "more": [
    {
     "foot": [
@@ -834,24 +824,46 @@
    }
   ]
  },
+ "107": {
+  "more": [
+   {
+    "foot": [
+     "jp_pearl.mp4",
+     50
+    ],
+    "cropb": 0.2
+   }
+  ]
+ },
+ "108": {
+  "more": [
+   {
+    "foot": [
+     "jp_pearl.mp4",
+     60
+    ],
+    "cropb": 0.2
+   }
+  ]
+ },
  "109": {
   "foot": [
    "jp_pearl.mp4",
-   50
+   510
   ],
   "cropb": 0.2
  },
  "110": {
   "foot": [
    "jp_pearl.mp4",
-   60
+   534
   ],
   "cropb": 0.2,
   "more": [
    {
     "foot": [
-     "jp_pearl.mp4",
-     510
+     "pearl1733.mp4",
+     60
     ],
     "cropb": 0.2
    }
@@ -936,7 +948,7 @@
  "119": {
   "foot": [
    "yalta3249.mp4",
-   130
+   220
   ]
  },
  "120": {
@@ -944,7 +956,7 @@
    {
     "foot": [
      "yalta3249.mp4",
-     220
+     230
     ]
    }
   ]
@@ -952,21 +964,7 @@
  "122": {
   "foot": [
    "yalta3249.mp4",
-   230
-  ],
-  "more": [
-   {
-    "foot": [
-     "yalta3249.mp4",
-     260
-    ]
-   }
-  ]
- },
- "123": {
-  "foot": [
-   "yalta3249.mp4",
-   270
+   260
   ],
   "more": [
    {
@@ -977,16 +975,30 @@
    }
   ]
  },
- "124": {
+ "123": {
   "foot": [
    "yalta3249.mp4",
-   340
+   350
   ],
   "more": [
    {
     "foot": [
      "yalta3249.mp4",
-     350
+     360
+    ]
+   }
+  ]
+ },
+ "124": {
+  "foot": [
+   "surrender.ogv",
+   72
+  ],
+  "more": [
+   {
+    "foot": [
+     "yalta3249.mp4",
+     220
     ]
    }
   ]
