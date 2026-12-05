@@ -263,7 +263,18 @@ for b, s, d in zip(beats, starts, durs):
     low = b["text"].lower()
     for k, txt in enumerate(texts):
         st = s + 0.4
-        if k < len(anchors) and anchors[k]:
+        wj = f"{vid}/audio/beats/beat_{b['id']:03d}.json"
+        wt = None
+        if k < len(anchors) and anchors[k] and os.path.exists(wj):
+            try:
+                ws = [w for w in json.load(open(wj, encoding="utf-8"))[0]["words"] if w.get("type") == "word"]
+                hit = [w for w in ws if w["text"].lower().strip("«»\"'.,:;!?—-").startswith(anchors[k].split()[0])]
+                wt = hit[0]["start"] if hit else None
+            except Exception:
+                wt = None
+        if wt is not None:
+            st = s + wt - 0.15
+        elif k < len(anchors) and anchors[k]:
             m = re.search(r"(?<!\w)" + re.escape(anchors[k]), low)
             if m:
                 st = s + d * m.start() / max(1, len(low)) - 0.2
