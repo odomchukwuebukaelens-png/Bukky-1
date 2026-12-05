@@ -111,6 +111,8 @@ a "did you know" comment prompt; original-language names on screen (Ukrainian na
 
 Production rules carried over: Pavlo voice, length varies 25–32 min (no fixed length; let the topic decide), new visual every 5–6 s, original names on name plates,
 public-domain/CC archive only, no famine or war footage of uncertain date, final file compressed (HEVC) to ≤ 150 MB.
+Encoding: two-pass HEVC at preset medium targeting ~140 MB (fast; the <100 MB slow-preset encode was tested on #6 and takes ~2.5 h for near-identical quality, so it is not used).
+Music: tools/make_music.py rotates 3 least-recently-used tracks from media/music_lib per episode.
 
 ## 4. Map animation and full-screen rules (from 6 Dec 2026)
 Map animations use the map engine from branch `claude/bold-newton-i43xms` (see its `STYLE_GUIDE.md`), copied and patched for Ukrainian
