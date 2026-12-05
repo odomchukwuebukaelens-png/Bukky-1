@@ -7,17 +7,17 @@
  {
   "clip": "000c",
   "footage": "dws564.mp4",
-  "at": 900
+  "at": 960
  },
  {
   "clip": "001b",
   "footage": "dws564.mp4",
-  "at": 960
+  "at": 1300
  },
  {
   "clip": "001c",
   "footage": "dws564.mp4",
-  "at": 1110
+  "at": 1050
  },
  {
   "clip": "002",
@@ -41,23 +41,23 @@
  },
  {
   "clip": "004b",
-  "footage": "dws564.mp4",
-  "at": 1140
+  "footage": "russia43.mp4",
+  "at": 1632
  },
  {
   "clip": "005b",
-  "footage": "dws564.mp4",
-  "at": 1300
+  "footage": "russia43.mp4",
+  "at": 1644
  },
  {
   "clip": "005c",
-  "footage": "dws564.mp4",
-  "at": 1420
+  "footage": "strike_east41.mp4",
+  "at": 280
  },
  {
   "clip": "006b",
-  "footage": "russia43.mp4",
-  "at": 1632
+  "footage": "strike_east41.mp4",
+  "at": 300
  },
  {
   "beat": "007",
@@ -79,17 +79,17 @@
  {
   "clip": "007d",
   "footage": "russia43.mp4",
-  "at": 456
+  "at": 1176
  },
  {
   "clip": "008b",
-  "footage": "russia43.mp4",
-  "at": 492
+  "footage": "dws564.mp4",
+  "at": 1340
  },
  {
   "clip": "008c",
-  "footage": "russia43.mp4",
-  "at": 504
+  "footage": "dws564.mp4",
+  "at": 601
  },
  {
   "beat": "009",
@@ -100,32 +100,34 @@
  },
  {
   "clip": "009b",
-  "footage": "darre1933.mp4",
-  "at": 16
+  "footage": "dws564.mp4",
+  "at": 619
  },
  {
-  "clip": "009c",
-  "footage": "darre1933.mp4",
-  "at": 44
- },
- {
-  "clip": "009d",
-  "footage": "darre1933.mp4",
-  "at": 52
- },
- {
-  "beat": "010b",
+  "beat": "009c",
   "title": "File:Reisebrotmarke Elsass Lothringen.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Reisebrotmarke_Elsass_Lothringen.jpg",
   "license": "Public domain",
   "artist": "uploaded by NobbiP"
  },
  {
-  "beat": "010c",
-  "title": "File:1921 scrapbook thanking America.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1921_scrapbook_thanking_America.jpg",
+  "beat": "009d",
+  "title": "File:Brest-litovsk-feb-9-1918b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brest-litovsk-feb-9-1918b.jpg",
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
+ },
+ {
+  "beat": "010b",
+  "title": "File:Steckrübe (Brassica napus subsp rapifera).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steckr%C3%BCbe_(Brassica_napus_subsp_rapifera).jpg",
+  "license": "Public domain",
+  "artist": "Garitzko"
+ },
+ {
+  "clip": "010c",
+  "footage": "russia43.mp4",
+  "at": 360
  },
  {
   "beat": "011",
@@ -142,18 +144,14 @@
   "artist": "?"
  },
  {
-  "beat": "011c",
-  "title": "File:Brest-litovsk-feb-9-1918b.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Brest-litovsk-feb-9-1918b.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author"
+  "clip": "011c",
+  "footage": "russia43.mp4",
+  "at": 372
  },
  {
-  "beat": "012b",
-  "title": "File:Steckrübe (Brassica napus subsp rapifera).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Steckr%C3%BCbe_(Brassica_napus_subsp_rapifera).jpg",
-  "license": "Public domain",
-  "artist": "Garitzko"
+  "clip": "012b",
+  "footage": "russia43.mp4",
+  "at": 1176
  },
  {
   "beat": "013",
@@ -185,17 +183,17 @@
  {
   "clip": "014d",
   "footage": "darre1933.mp4",
-  "at": 100
+  "at": 88
  },
  {
   "clip": "015b",
   "footage": "darre1933.mp4",
-  "at": 60
+  "at": 92
  },
  {
   "clip": "015c",
   "footage": "russia43.mp4",
-  "at": 516
+  "at": 792
  },
  {
   "beat": "016",
@@ -214,7 +212,7 @@
  {
   "clip": "016c",
   "footage": "russia43.mp4",
-  "at": 528
+  "at": 1236
  },
  {
   "clip": "017",
@@ -229,12 +227,12 @@
  {
   "clip": "017c",
   "footage": "russia43.mp4",
-  "at": 540
+  "at": 528
  },
  {
   "clip": "017d",
   "footage": "russia43.mp4",
-  "at": 1020
+  "at": 540
  },
  {
   "beat": "019",
@@ -246,53 +244,51 @@
  {
   "clip": "019b",
   "footage": "russia43.mp4",
-  "at": 780
+  "at": 1020
  },
  {
   "clip": "019c",
   "footage": "russia43.mp4",
-  "at": 804
+  "at": 780
  },
  {
   "clip": "020b",
   "footage": "russia43.mp4",
-  "at": 816
+  "at": 804
  },
  {
   "clip": "020c",
   "footage": "russia43.mp4",
-  "at": 828
+  "at": 816
  },
  {
   "clip": "020d",
   "footage": "russia43.mp4",
-  "at": 1260
+  "at": 828
  },
  {
   "clip": "021b",
   "footage": "russia43.mp4",
+  "at": 1260
+ },
+ {
+  "clip": "021c",
+  "footage": "russia43.mp4",
   "at": 1272
  },
  {
-  "beat": "021c",
+  "beat": "021d",
   "title": "File:Bundesarchiv Bild 183-H1215-503-009, Walther Darré bei einer Kundgebung.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H1215-503-009,_Walther_Darr%C3%A9_bei_einer_Kundgebung.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "\nUnknown authorUnknown author"
  },
  {
-  "beat": "021d",
+  "beat": "022b",
   "title": "File:Adolf Hitler - Molotov-Ribbentrop pact at Berghof - 1939 (242-EB-6-41B).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_-_Molotov-Ribbentrop_pact_at_Berghof_-_1939_(242-EB-6-41B).jpg",
   "license": "Public domain",
   "artist": "Eva Braun"
- },
- {
-  "beat": "022b",
-  "title": "File:Bundesarchiv Bild 183-H27337, Moskau, Stalin und Ribbentrop im Kreml.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "artist": "\nTemplate:Helmut Laux"
  },
  {
   "clip": "023",
@@ -341,27 +337,37 @@
  {
   "clip": "025c",
   "footage": "dws564.mp4",
-  "at": 768
+  "at": 668
+ },
+ {
+  "clip": "026",
+  "footage": "map_m1.mp4",
+  "at": 0.0
+ },
+ {
+  "clip": "027",
+  "footage": "map_m1.mp4",
+  "at": 24.759
  },
  {
   "clip": "028b",
+  "footage": "dws564.mp4",
+  "at": 768
+ },
+ {
+  "clip": "028c",
   "footage": "dws569.mp4",
   "at": 168
  },
  {
-  "clip": "028c",
+  "clip": "029b",
   "footage": "dws585.mp4",
   "at": 540
  },
  {
-  "clip": "029b",
-  "footage": "dws564.mp4",
-  "at": 610
- },
- {
   "clip": "029c",
   "footage": "dws564.mp4",
-  "at": 624
+  "at": 610
  },
  {
   "clip": "029d",
@@ -391,36 +397,36 @@
  {
   "clip": "031b",
   "footage": "dws564.mp4",
-  "at": 654
+  "at": 627
  },
  {
   "clip": "031c",
   "footage": "dws585.mp4",
-  "at": 492
+  "at": 510
  },
  {
   "clip": "031d",
   "footage": "dws585.mp4",
-  "at": 510
- },
- {
-  "clip": "032b",
-  "footage": "dws585.mp4",
   "at": 528
  },
  {
-  "beat": "032c",
+  "beat": "032b",
   "title": "File:Bundesarchiv Bild 146-1974-079-57, Berlin, Ausstellung \"Planung und Aufbau im Osten\".jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1974-079-57,_Berlin,_Ausstellung_%22Planung_und_Aufbau_im_Osten%22.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "\nUnknown authorUnknown author"
  },
  {
-  "beat": "032d",
+  "beat": "032c",
   "title": "File:Bundesarchiv Bild 101I-212-0214-08A, Russland-Nord, v. Leeb u.a. beim Kartenstudium.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-212-0214-08A,_Russland-Nord,_v._Leeb_u.a._beim_Kartenstudium.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "\nHansen"
+ },
+ {
+  "clip": "032d",
+  "footage": "russia43.mp4",
+  "at": 1596
  },
  {
   "clip": "034",
@@ -430,7 +436,7 @@
  {
   "clip": "034b",
   "footage": "dws564.mp4",
-  "at": 1062
+  "at": 1130
  },
  {
   "clip": "034c",
@@ -470,7 +476,7 @@
  {
   "clip": "037c",
   "footage": "dws567.avi",
-  "at": 1016
+  "at": 1410
  },
  {
   "clip": "038",
@@ -484,53 +490,53 @@
  },
  {
   "clip": "038c",
-  "footage": "dws567.avi",
-  "at": 1394
- },
- {
-  "clip": "039b",
-  "footage": "dws567.avi",
-  "at": 1410
- },
- {
-  "clip": "039c",
   "footage": "dws569.mp4",
   "at": 1346
  },
  {
-  "clip": "040b",
+  "clip": "039b",
   "footage": "dws569.mp4",
   "at": 1370
  },
  {
-  "clip": "040c",
+  "clip": "039c",
   "footage": "dws569.mp4",
   "at": 1392
  },
  {
-  "clip": "040d",
+  "clip": "040b",
   "footage": "dws577.mp4",
   "at": 1566
  },
  {
-  "clip": "041b",
+  "clip": "040c",
   "footage": "dws577.mp4",
   "at": 1590
  },
  {
-  "clip": "041c",
+  "clip": "040d",
   "footage": "dws577.mp4",
   "at": 1666
  },
  {
-  "clip": "042b",
+  "clip": "041b",
   "footage": "dws585.mp4",
-  "at": 1446
+  "at": 1466
+ },
+ {
+  "clip": "041c",
+  "footage": "dws585.mp4",
+  "at": 1490
+ },
+ {
+  "clip": "042b",
+  "footage": "dws625.avi",
+  "at": 630
  },
  {
   "clip": "044",
   "footage": "dws577.mp4",
-  "at": 1134
+  "at": 1124
  },
  {
   "clip": "044b",
@@ -540,7 +546,7 @@
  {
   "clip": "044c",
   "footage": "dws577.mp4",
-  "at": 1122
+  "at": 1146
  },
  {
   "clip": "045b",
@@ -570,32 +576,32 @@
  {
   "clip": "047d",
   "footage": "russia43.mp4",
-  "at": 1800
+  "at": 1752
  },
  {
   "clip": "048",
   "footage": "russia43.mp4",
-  "at": 1683
+  "at": 1728
  },
  {
   "clip": "048b",
   "footage": "russia43.mp4",
-  "at": 1740
+  "at": 1764
  },
  {
   "clip": "048c",
   "footage": "russia43.mp4",
-  "at": 1824
+  "at": 1800
  },
  {
   "clip": "049b",
   "footage": "russia43.mp4",
-  "at": 3096
+  "at": 1824
  },
  {
   "clip": "049c",
   "footage": "russia43.mp4",
-  "at": 3192
+  "at": 3096
  },
  {
   "clip": "050",
@@ -610,17 +616,17 @@
  {
   "clip": "050c",
   "footage": "russia43.mp4",
-  "at": 3204
+  "at": 3192
  },
  {
   "clip": "050d",
   "footage": "russia43.mp4",
-  "at": 3240
+  "at": 3204
  },
  {
   "clip": "051b",
   "footage": "russia43.mp4",
-  "at": 3312
+  "at": 3240
  },
  {
   "beat": "052",
@@ -639,39 +645,37 @@
  {
   "clip": "053b",
   "footage": "russia43.mp4",
-  "at": 3324
+  "at": 3312
  },
  {
   "clip": "053c",
   "footage": "russia43.mp4",
-  "at": 3444
+  "at": 3324
  },
  {
   "clip": "054b",
   "footage": "russia43.mp4",
-  "at": 3500
+  "at": 3444
  },
  {
   "clip": "054c",
   "footage": "russia43.mp4",
-  "at": 3612
+  "at": 3500
  },
  {
   "clip": "055b",
-  "footage": "dws585.mp4",
-  "at": 1586
+  "footage": "russia43.mp4",
+  "at": 3612
  },
  {
   "clip": "055c",
   "footage": "dws585.mp4",
-  "at": 1598
+  "at": 1586
  },
  {
-  "beat": "055d",
-  "title": "File:Bundesarchiv Bild 183-B12190, Kiew, Brand in der Hauptstraße.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B12190,_Kiew,_Brand_in_der_Hauptstra%C3%9Fe.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "artist": "\nKraagranger [Kraayvanger]"
+  "clip": "055d",
+  "footage": "dws585.mp4",
+  "at": 1598
  },
  {
   "clip": "057",
@@ -775,7 +779,7 @@
  {
   "clip": "067d",
   "footage": "dws600.mp4",
-  "at": 366
+  "at": 402
  },
  {
   "beat": "068",
@@ -787,22 +791,22 @@
  {
   "clip": "068b",
   "footage": "dws600.mp4",
-  "at": 402
+  "at": 408
  },
  {
   "clip": "068c",
   "footage": "dws600.mp4",
-  "at": 408
+  "at": 414
  },
  {
   "clip": "069b",
-  "footage": "dws600.mp4",
-  "at": 414
+  "footage": "dws585.mp4",
+  "at": 1392
  },
  {
   "clip": "069c",
   "footage": "dws585.mp4",
-  "at": 1392
+  "at": 1410
  },
  {
   "beat": "070",
@@ -813,42 +817,44 @@
  },
  {
   "clip": "070b",
-  "footage": "dws585.mp4",
-  "at": 1410
- },
- {
-  "clip": "070c",
   "footage": "dws564.mp4",
   "at": 1080
  },
  {
-  "clip": "070d",
+  "clip": "070c",
   "footage": "dws585.mp4",
   "at": 1380
  },
  {
-  "clip": "071b",
+  "clip": "070d",
   "footage": "dws585.mp4",
   "at": 1400
  },
  {
-  "clip": "071c",
+  "clip": "071b",
   "footage": "dws564.mp4",
   "at": 1104
  },
  {
-  "beat": "072b",
+  "beat": "071c",
   "title": "File:Bundesarchiv Bild 183-B19887, Russland Artemiwsk Fremdarbeiter vor Abfahrt.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B19887,_Russland_Artemiwsk_Fremdarbeiter_vor_Abfahrt.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "\nKnödler, Karl"
  },
  {
-  "beat": "072c",
+  "beat": "072b",
   "title": "File:Bundesarchiv Bild 183-H26334, Berlin, 14-jähriger Ukrainer Zwangsarbeiter.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H26334,_Berlin,_14-j%C3%A4hriger_Ukrainer_Zwangsarbeiter.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "\nPlenik, Pips"
+ },
+ {
+  "beat": "072c",
+  "title": "File:Bundesarchiv Bild 146-2007-0074, IG-Farbenwerke Auschwitz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2007-0074,_IG-Farbenwerke_Auschwitz.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknownUnknown "
  },
  {
   "clip": "074",
@@ -858,7 +864,7 @@
  {
   "clip": "074b",
   "footage": "dws600.mp4",
-  "at": 1068
+  "at": 1064
  },
  {
   "clip": "074c",
@@ -867,23 +873,23 @@
  },
  {
   "clip": "074d",
-  "footage": "dws600.mp4",
-  "at": 48
+  "footage": "dws638.mp4",
+  "at": 318
  },
  {
   "clip": "075b",
-  "footage": "dws638.mp4",
-  "at": 546
+  "footage": "russia43.mp4",
+  "at": 2040
  },
  {
   "clip": "076b",
   "footage": "russia43.mp4",
-  "at": 2004
+  "at": 2052
  },
  {
   "clip": "076c",
-  "footage": "russia43.mp4",
-  "at": 1860
+  "footage": "dws638.mp4",
+  "at": 534
  },
  {
   "clip": "077",
@@ -898,67 +904,67 @@
  {
   "clip": "077c",
   "footage": "russia43.mp4",
-  "at": 1872
+  "at": 2004
  },
  {
   "clip": "077d",
   "footage": "russia43.mp4",
-  "at": 1884
+  "at": 1860
  },
  {
   "clip": "078b",
+  "footage": "russia43.mp4",
+  "at": 1872
+ },
+ {
+  "clip": "078c",
+  "footage": "russia43.mp4",
+  "at": 1884
+ },
+ {
+  "clip": "079b",
   "footage": "dws569.mp4",
   "at": 108
  },
  {
-  "clip": "078c",
+  "clip": "079c",
   "footage": "dws638.mp4",
   "at": 314
  },
  {
-  "clip": "079b",
+  "clip": "079d",
   "footage": "dws638.mp4",
   "at": 322
  },
  {
-  "clip": "079c",
+  "clip": "080b",
   "footage": "dws638.mp4",
   "at": 530
  },
  {
-  "clip": "079d",
+  "clip": "080c",
   "footage": "dws638.mp4",
   "at": 540
  },
  {
-  "clip": "080b",
+  "clip": "080d",
   "footage": "dws585.mp4",
   "at": 708
  },
  {
-  "clip": "080c",
+  "clip": "081b",
   "footage": "dws625.avi",
   "at": 768
  },
  {
-  "clip": "080d",
+  "clip": "081c",
   "footage": "russia43.mp4",
   "at": 1968
  },
  {
-  "clip": "081b",
-  "footage": "russia43.mp4",
-  "at": 1980
- },
- {
-  "clip": "081c",
-  "footage": "russia43.mp4",
-  "at": 1992
- },
- {
   "clip": "081d",
   "footage": "russia43.mp4",
-  "at": 2604
+  "at": 1980
  },
  {
   "clip": "082",
@@ -972,18 +978,18 @@
  },
  {
   "clip": "083b",
-  "footage": "dws600.mp4",
-  "at": 20
+  "footage": "russia43.mp4",
+  "at": 1992
  },
  {
   "clip": "083c",
-  "footage": "dws600.mp4",
-  "at": 48
+  "footage": "russia43.mp4",
+  "at": 2604
  },
  {
   "clip": "083d",
-  "footage": "dws638.mp4",
-  "at": 546
+  "footage": "dws600.mp4",
+  "at": 20
  },
  {
   "clip": "085",
@@ -1040,32 +1046,32 @@
  {
   "clip": "088b",
   "footage": "dws638.mp4",
-  "at": 378
+  "at": 384
  },
  {
   "clip": "088c",
   "footage": "dws638.mp4",
-  "at": 396
+  "at": 462
  },
  {
   "clip": "089b",
   "footage": "dws638.mp4",
-  "at": 408
- },
- {
-  "clip": "089c",
-  "footage": "dws638.mp4",
-  "at": 462
- },
- {
-  "clip": "089d",
-  "footage": "dws638.mp4",
   "at": 498
  },
  {
-  "clip": "089e",
+  "clip": "089c",
   "footage": "dws630.mp4",
   "at": 888
+ },
+ {
+  "clip": "089d",
+  "footage": "strike_east41.mp4",
+  "at": 442
+ },
+ {
+  "clip": "089e",
+  "footage": "strike_east41.mp4",
+  "at": 450
  },
  {
   "clip": "090b",
@@ -1173,51 +1179,51 @@
  {
   "clip": "099b",
   "footage": "russia43.mp4",
-  "at": 3020
- },
- {
-  "clip": "099c",
-  "footage": "russia43.mp4",
   "at": 2592
  },
  {
-  "clip": "099d",
+  "clip": "099c",
   "footage": "dws625.avi",
   "at": 798
  },
  {
-  "clip": "100b",
+  "clip": "099d",
   "footage": "strike_east41.mp4",
   "at": 460
  },
  {
-  "clip": "100c",
+  "clip": "100b",
   "footage": "dws585.mp4",
   "at": 1512
  },
  {
-  "beat": "101b",
+  "beat": "100c",
   "title": "File:Bundesarchiv Bild 101I-006-2212-30, Russland, Gefangene russische Soldaten.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-006-2212-30,_Russland,_Gefangene_russische_Soldaten.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "\nHermann"
  },
  {
-  "beat": "101c",
+  "beat": "101b",
   "title": "File:Bundesarchiv Bild 146-1979-113-04, Lager Winnica, gefangene Russen.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1979-113-04,_Lager_Winnica,_gefangene_Russen.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "\nHübner"
  },
  {
-  "clip": "101d",
+  "clip": "101c",
   "footage": "dws585.mp4",
   "at": 1500
  },
  {
-  "clip": "102b",
+  "clip": "101d",
   "footage": "dws585.mp4",
   "at": 1508
+ },
+ {
+  "clip": "102b",
+  "footage": "strike_east41.mp4",
+  "at": 465
  },
  {
   "clip": "103",
@@ -1231,28 +1237,30 @@
  },
  {
   "clip": "103c",
-  "footage": "strike_east41.mp4",
-  "at": 465
- },
- {
-  "clip": "104b",
   "footage": "russia43.mp4",
   "at": 2772
  },
  {
-  "clip": "104c",
+  "clip": "104b",
   "footage": "russia43.mp4",
   "at": 2820
  },
  {
-  "clip": "104d",
+  "clip": "104c",
   "footage": "russia43.mp4",
   "at": 3300
  },
  {
-  "clip": "105b",
+  "clip": "104d",
   "footage": "russia43.mp4",
   "at": 3336
+ },
+ {
+  "beat": "105b",
+  "title": "File:1000000th Beetle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1000000th_Beetle.jpg",
+  "license": "Public domain",
+  "artist": "Mewtu"
  },
  {
   "clip": "106",
@@ -1266,27 +1274,25 @@
  },
  {
   "beat": "106c",
-  "title": "File:1000000th Beetle.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1000000th_Beetle.jpg",
-  "license": "Public domain",
-  "artist": "Mewtu"
- },
- {
-  "beat": "106d",
   "title": "File:Bundesarchiv B 145 Bild-F041449-0007, Hamburg, CDU-Bundesparteitag, Ludwig Erhard.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F041449-0007,_Hamburg,_CDU-Bundesparteitag,_Ludwig_Erhard.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "Engelbert Reineke"
  },
  {
+  "clip": "106d",
+  "footage": "russia43.mp4",
+  "at": 3180
+ },
+ {
   "clip": "107b",
   "footage": "russia43.mp4",
-  "at": 3020
+  "at": 2592
  },
  {
   "clip": "107c",
   "footage": "russia43.mp4",
-  "at": 3180
+  "at": 3204
  },
  {
   "clip": "109b",
@@ -1301,85 +1307,85 @@
  {
   "clip": "109d",
   "footage": "russia43.mp4",
-  "at": 2616
+  "at": 1848
  },
  {
   "clip": "109e",
   "footage": "russia43.mp4",
-  "at": 4512
+  "at": 2016
  },
  {
   "clip": "110b",
   "footage": "russia43.mp4",
-  "at": 4524
+  "at": 2616
  },
  {
   "clip": "110c",
   "footage": "russia43.mp4",
-  "at": 4548
+  "at": 4536
  },
  {
   "clip": "112b",
-  "footage": "dws625.avi",
-  "at": 1032
+  "footage": "russia43.mp4",
+  "at": 4548
  },
  {
   "clip": "112c",
   "footage": "dws625.avi",
-  "at": 654
+  "at": 1032
  },
  {
   "clip": "112d",
+  "footage": "dws625.avi",
+  "at": 654
+ },
+ {
+  "clip": "112e",
   "footage": "dws564.mp4",
   "at": 1150
  },
  {
-  "beat": "112e",
+  "beat": "113b",
   "title": "File:Kiev Kreschatik after liberation November 1943.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Kiev_Kreschatik_after_liberation_November_1943.jpg",
   "license": "Public domain",
   "artist": "Arkady Shaikhet"
  },
  {
-  "beat": "113b",
+  "beat": "113c",
   "title": "File:Brest-litovsk-feb-9-1918a.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Brest-litovsk-feb-9-1918a.jpg",
   "license": "Public domain",
   "artist": "Oleksandr Mazyar"
  },
  {
-  "clip": "113c",
+  "clip": "114b",
   "footage": "dws567.avi",
   "at": 690
  },
  {
-  "clip": "114b",
+  "clip": "114c",
   "footage": "russia43.mp4",
   "at": 2604
  },
  {
-  "clip": "114c",
+  "clip": "115b",
   "footage": "russia43.mp4",
   "at": 3312
  },
  {
-  "clip": "115b",
+  "clip": "115c",
   "footage": "russia43.mp4",
   "at": 1812
  },
  {
-  "clip": "115c",
+  "clip": "116b",
   "footage": "russia43.mp4",
   "at": 1836
  },
  {
-  "clip": "116b",
-  "footage": "russia43.mp4",
-  "at": 2616
- },
- {
   "clip": "116c",
   "footage": "russia43.mp4",
-  "at": 4512
+  "at": 1848
  }
 ]

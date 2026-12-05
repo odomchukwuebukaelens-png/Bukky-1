@@ -21,8 +21,8 @@
   "more": [
    {
     "foot": [
-     "russia43.mp4",
-     1632
+     "dws564.mp4",
+     1050
     ]
    }
   ]
@@ -32,27 +32,27 @@
  "4": {
   "foot": [
    "russia43.mp4",
-   1644
+   1632
   ]
  },
  "5": {
   "foot": [
-   "strike_east41.mp4",
-   280
+   "russia43.mp4",
+   1644
   ],
   "more": [
    {
     "foot": [
      "strike_east41.mp4",
-     300
+     280
     ]
    }
   ]
  },
  "6": {
   "foot": [
-   "dws564.mp4",
-   830
+   "strike_east41.mp4",
+   300
   ]
  },
  "7": {
@@ -69,13 +69,27 @@
    },
    {
     "foot": [
+     "russia43.mp4",
+     1176
+    ]
+   }
+  ]
+ },
+ "8": {
+  "foot": [
+   "dws564.mp4",
+   1340
+  ],
+  "more": [
+   {
+    "foot": [
      "dws564.mp4",
      601
     ]
    }
   ]
  },
- "8": {
+ "9": {
   "foot": [
    "dws564.mp4",
    619
@@ -87,50 +101,22 @@
     "page": "https://commons.wikimedia.org/wiki/File:Reisebrotmarke_Elsass_Lothringen.jpg",
     "license": "Public domain",
     "artist": "uploaded by NobbiP"
-   }
-  ]
- },
- "9": {
-  "file": "art_1921_scrapbook_thanking_America_jpg.jpg",
-  "title": "File:1921 scrapbook thanking America.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1921_scrapbook_thanking_America.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
-  "more": [
+   },
    {
     "file": "art_Brest_litovsk_feb_9_1918b_jpg.jpg",
     "title": "File:Brest-litovsk-feb-9-1918b.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Brest-litovsk-feb-9-1918b.jpg",
     "license": "Public domain",
     "artist": "Unknown authorUnknown author"
-   },
-   {
-    "file": "art_Steckr_be_Brassica_napus_subsp_rapifera_jpg.jpg",
-    "title": "File:Steckrübe (Brassica napus subsp rapifera).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Steckr%C3%BCbe_(Brassica_napus_subsp_rapifera).jpg",
-    "license": "Public domain",
-    "artist": "Garitzko"
    }
   ]
  },
  "10": {
-  "file": "art_Brest_litovsk_feb_9_1918a_jpg.jpg",
-  "title": "File:Brest-litovsk-feb-9-1918a.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Brest-litovsk-feb-9-1918a.jpg",
+  "file": "art_Steckr_be_Brassica_napus_subsp_rapifera_jpg.jpg",
+  "title": "File:Steckrübe (Brassica napus subsp rapifera).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steckr%C3%BCbe_(Brassica_napus_subsp_rapifera).jpg",
   "license": "Public domain",
-  "artist": "Oleksandr Mazyar",
-  "more": [
-   {
-    "file": "art_Carl_Burckhardt_jpg.jpg",
-    "title": "File:Carl Burckhardt.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Carl_Burckhardt.jpg",
-    "license": "Attribution",
-    "artist": "?"
-   }
-  ]
- },
- "11": {
-  "q": "Carl Jacob Burckhardt",
+  "artist": "Garitzko",
   "more": [
    {
     "foot": [
@@ -140,10 +126,21 @@
    }
   ]
  },
+ "11": {
+  "q": "Carl Jacob Burckhardt",
+  "more": [
+   {
+    "foot": [
+     "russia43.mp4",
+     372
+    ]
+   }
+  ]
+ },
  "12": {
   "foot": [
    "russia43.mp4",
-   372
+   1176
   ]
  },
  "13": {
@@ -178,22 +175,24 @@
    },
    {
     "foot": [
-     "russia43.mp4",
-     528
-    ]
+     "darre1933.mp4",
+     88
+    ],
+    "cropb": 0.15
    }
   ]
  },
  "15": {
   "foot": [
-   "russia43.mp4",
-   540
+   "darre1933.mp4",
+   92
   ],
+  "cropb": 0.15,
   "more": [
    {
     "foot": [
      "russia43.mp4",
-     1020
+     792
     ]
    }
   ]
@@ -204,7 +203,7 @@
    {
     "foot": [
      "russia43.mp4",
-     780
+     1236
     ]
    }
   ]
@@ -214,13 +213,13 @@
    {
     "foot": [
      "russia43.mp4",
-     804
+     528
     ]
    },
    {
     "foot": [
      "russia43.mp4",
-     816
+     540
     ]
    }
   ]
@@ -228,13 +227,13 @@
  "19": {
   "foot": [
    "russia43.mp4",
-   828
+   1020
   ],
   "more": [
    {
     "foot": [
      "russia43.mp4",
-     1260
+     780
     ]
    }
   ]
@@ -242,54 +241,50 @@
  "20": {
   "foot": [
    "russia43.mp4",
-   1272
+   804
   ],
   "more": [
+   {
+    "foot": [
+     "russia43.mp4",
+     816
+    ]
+   },
+   {
+    "foot": [
+     "russia43.mp4",
+     828
+    ]
+   }
+  ]
+ },
+ "21": {
+  "foot": [
+   "russia43.mp4",
+   1260
+  ],
+  "more": [
+   {
+    "foot": [
+     "russia43.mp4",
+     1272
+    ]
+   },
    {
     "file": "art_Bundesarchiv_Bild_183_H1215_503_009_Walther_Darr_bei_einer_K.jpg",
     "title": "File:Bundesarchiv Bild 183-H1215-503-009, Walther Darré bei einer Kundgebung.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H1215-503-009,_Walther_Darr%C3%A9_bei_einer_Kundgebung.jpg",
     "license": "CC BY-SA 3.0 de",
     "artist": "\nUnknown authorUnknown author"
-   },
-   {
-    "file": "art_Adolf_Hitler_Molotov_Ribbentrop_pact_at_Berghof_1939_242_EB_.jpg",
-    "title": "File:Adolf Hitler - Molotov-Ribbentrop pact at Berghof - 1939 (242-EB-6-41B).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_-_Molotov-Ribbentrop_pact_at_Berghof_-_1939_(242-EB-6-41B).jpg",
-    "license": "Public domain",
-    "artist": "Eva Braun"
-   }
-  ]
- },
- "21": {
-  "file": "art_Bundesarchiv_Bild_183_H27337_Moskau_Stalin_und_Ribbentrop_im.jpg",
-  "title": "File:Bundesarchiv Bild 183-H27337, Moskau, Stalin und Ribbentrop im Kreml.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "artist": "\nTemplate:Helmut Laux",
-  "more": [
-   {
-    "file": "art_Bundesarchiv_Bild_183_J02034_Herbert_Backe_cropped_jpg.jpg",
-    "title": "File:Bundesarchiv Bild 183-J02034, Herbert Backe (cropped).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J02034,_Herbert_Backe_(cropped).jpg",
-    "license": "CC BY-SA 3.0 de",
-    "artist": "\nUnknownUnknown "
-   },
-   {
-    "file": "art_Bundesarchiv_Bild_119_2179_Walter_Richard_Darr_cropped_jpg.jpg",
-    "title": "File:Bundesarchiv Bild 119-2179, Walter Richard Darré (cropped).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-2179,_Walter_Richard_Darr%C3%A9_(cropped).jpg",
-    "license": "CC BY-SA 3.0 de",
-    "artist": "\nUnknownUnknown "
    }
   ]
  },
  "22": {
-  "foot": [
-   "darre1933.mp4",
-   64
-  ],
-  "cropb": 0.15
+  "file": "art_Adolf_Hitler_Molotov_Ribbentrop_pact_at_Berghof_1939_242_EB_.jpg",
+  "title": "File:Adolf Hitler - Molotov-Ribbentrop pact at Berghof - 1939 (242-EB-6-41B).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_-_Molotov-Ribbentrop_pact_at_Berghof_-_1939_(242-EB-6-41B).jpg",
+  "license": "Public domain",
+  "artist": "Eva Braun"
  },
  "23": {
   "more": [
@@ -397,39 +392,38 @@
    {
     "foot": [
      "dws585.mp4",
-     492
+     510
     ],
     "cropb": 0.33
    },
    {
     "foot": [
      "dws585.mp4",
-     510
+     528
     ],
     "cropb": 0.33
    }
   ]
  },
  "32": {
-  "foot": [
-   "dws585.mp4",
-   528
-  ],
-  "cropb": 0.33,
+  "file": "art_Bundesarchiv_Bild_146_1974_079_57_Berlin_Ausstellung_Planung.jpg",
+  "title": "File:Bundesarchiv Bild 146-1974-079-57, Berlin, Ausstellung \"Planung und Aufbau im Osten\".jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1974-079-57,_Berlin,_Ausstellung_%22Planung_und_Aufbau_im_Osten%22.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "\nUnknown authorUnknown author",
   "more": [
-   {
-    "file": "art_Bundesarchiv_Bild_146_1974_079_57_Berlin_Ausstellung_Planung.jpg",
-    "title": "File:Bundesarchiv Bild 146-1974-079-57, Berlin, Ausstellung \"Planung und Aufbau im Osten\".jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1974-079-57,_Berlin,_Ausstellung_%22Planung_und_Aufbau_im_Osten%22.jpg",
-    "license": "CC BY-SA 3.0 de",
-    "artist": "\nUnknown authorUnknown author"
-   },
    {
     "file": "art_Bundesarchiv_Bild_101I_212_0214_08A_Russland_Nord_v_Leeb_u_a.jpg",
     "title": "File:Bundesarchiv Bild 101I-212-0214-08A, Russland-Nord, v. Leeb u.a. beim Kartenstudium.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-212-0214-08A,_Russland-Nord,_v._Leeb_u.a._beim_Kartenstudium.jpg",
     "license": "CC BY-SA 3.0 de",
     "artist": "\nHansen"
+   },
+   {
+    "foot": [
+     "russia43.mp4",
+     1596
+    ]
    }
   ]
  },
@@ -899,29 +893,28 @@
    },
    {
     "foot": [
-     "dws600.mp4",
-     48
-    ],
-    "cropb": 0.2
+     "dws638.mp4",
+     318
+    ]
    }
   ]
  },
  "75": {
   "foot": [
-   "dws638.mp4",
-   534
+   "russia43.mp4",
+   2040
   ]
  },
  "76": {
   "foot": [
    "russia43.mp4",
-   2004
+   2052
   ],
   "more": [
    {
     "foot": [
-     "russia43.mp4",
-     1860
+     "dws638.mp4",
+     534
     ]
    }
   ]
@@ -931,9 +924,23 @@
    {
     "foot": [
      "russia43.mp4",
-     1872
+     2004
     ]
    },
+   {
+    "foot": [
+     "russia43.mp4",
+     1860
+    ]
+   }
+  ]
+ },
+ "78": {
+  "foot": [
+   "russia43.mp4",
+   1872
+  ],
+  "more": [
    {
     "foot": [
      "russia43.mp4",
@@ -942,7 +949,7 @@
    }
   ]
  },
- "78": {
+ "79": {
   "foot": [
    "dws569.mp4",
    108
@@ -954,66 +961,52 @@
      "dws638.mp4",
      314
     ]
-   }
-  ]
- },
- "79": {
-  "foot": [
-   "dws638.mp4",
-   322
-  ],
-  "more": [
-   {
-    "foot": [
-     "dws638.mp4",
-     530
-    ]
    },
    {
     "foot": [
      "dws638.mp4",
-     540
+     322
     ]
    }
   ]
  },
  "80": {
   "foot": [
-   "dws585.mp4",
-   708
+   "dws638.mp4",
+   530
   ],
-  "cropb": 0.33,
   "more": [
    {
     "foot": [
-     "dws625.avi",
-     768
+     "dws638.mp4",
+     540
     ]
    },
    {
     "foot": [
-     "russia43.mp4",
-     1968
-    ]
+     "dws585.mp4",
+     708
+    ],
+    "cropb": 0.33
    }
   ]
  },
  "81": {
   "foot": [
-   "russia43.mp4",
-   1980
+   "dws625.avi",
+   768
   ],
   "more": [
    {
     "foot": [
      "russia43.mp4",
-     1992
+     1968
     ]
    },
    {
     "foot": [
      "russia43.mp4",
-     2604
+     1980
     ]
    }
   ]
@@ -1021,23 +1014,22 @@
  "82": {},
  "83": {
   "foot": [
-   "dws600.mp4",
-   20
+   "russia43.mp4",
+   1992
   ],
-  "cropb": 0.2,
   "more": [
    {
     "foot": [
-     "dws600.mp4",
-     48
-    ],
-    "cropb": 0.2
+     "russia43.mp4",
+     2604
+    ]
    },
    {
     "foot": [
-     "dws638.mp4",
-     534
-    ]
+     "dws600.mp4",
+     20
+    ],
+    "cropb": 0.2
    }
   ]
  },
@@ -1332,8 +1324,8 @@
   "more": [
    {
     "foot": [
-     "dws625.avi",
-     798
+     "russia43.mp4",
+     3204
     ]
    }
   ]
@@ -1353,87 +1345,18 @@
    {
     "foot": [
      "russia43.mp4",
-     2616
+     1848
     ]
    },
    {
     "foot": [
      "russia43.mp4",
-     4524
+     2016
     ]
    }
   ]
  },
  "110": {
-  "foot": [
-   "russia43.mp4",
-   4548
-  ],
-  "more": [
-   {
-    "foot": [
-     "dws625.avi",
-     1032
-    ]
-   }
-  ]
- },
- "112": {
-  "foot": [
-   "dws625.avi",
-   654
-  ],
-  "more": [
-   {
-    "foot": [
-     "dws564.mp4",
-     1150
-    ]
-   },
-   {
-    "file": "art_Kiev_Kreschatik_after_liberation_November_1943_jpg.jpg",
-    "title": "File:Kiev Kreschatik after liberation November 1943.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Kiev_Kreschatik_after_liberation_November_1943.jpg",
-    "license": "Public domain",
-    "artist": "Arkady Shaikhet"
-   },
-   {
-    "foot": [
-     "dws567.avi",
-     690
-    ]
-   }
-  ]
- },
- "113": {
-  "foot": [
-   "russia43.mp4",
-   2604
-  ],
-  "more": [
-   {
-    "foot": [
-     "russia43.mp4",
-     3312
-    ]
-   }
-  ]
- },
- "114": {
-  "foot": [
-   "russia43.mp4",
-   1812
-  ],
-  "more": [
-   {
-    "foot": [
-     "russia43.mp4",
-     1836
-    ]
-   }
-  ]
- },
- "115": {
   "foot": [
    "russia43.mp4",
    2616
@@ -1442,12 +1365,12 @@
    {
     "foot": [
      "russia43.mp4",
-     4524
+     4536
     ]
    }
   ]
  },
- "116": {
+ "112": {
   "foot": [
    "russia43.mp4",
    4548
@@ -1457,6 +1380,76 @@
     "foot": [
      "dws625.avi",
      1032
+    ]
+   },
+   {
+    "foot": [
+     "dws625.avi",
+     654
+    ]
+   },
+   {
+    "foot": [
+     "dws564.mp4",
+     1150
+    ]
+   }
+  ]
+ },
+ "113": {
+  "file": "art_Kiev_Kreschatik_after_liberation_November_1943_jpg.jpg",
+  "title": "File:Kiev Kreschatik after liberation November 1943.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kiev_Kreschatik_after_liberation_November_1943.jpg",
+  "license": "Public domain",
+  "artist": "Arkady Shaikhet",
+  "more": [
+   {
+    "file": "art_Brest_litovsk_feb_9_1918a_jpg.jpg",
+    "title": "File:Brest-litovsk-feb-9-1918a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Brest-litovsk-feb-9-1918a.jpg",
+    "license": "Public domain",
+    "artist": "Oleksandr Mazyar"
+   }
+  ]
+ },
+ "114": {
+  "foot": [
+   "dws567.avi",
+   690
+  ],
+  "more": [
+   {
+    "foot": [
+     "russia43.mp4",
+     2604
+    ]
+   }
+  ]
+ },
+ "115": {
+  "foot": [
+   "russia43.mp4",
+   3312
+  ],
+  "more": [
+   {
+    "foot": [
+     "russia43.mp4",
+     1812
+    ]
+   }
+  ]
+ },
+ "116": {
+  "foot": [
+   "russia43.mp4",
+   1836
+  ],
+  "more": [
+   {
+    "foot": [
+     "russia43.mp4",
+     1848
     ]
    }
   ]

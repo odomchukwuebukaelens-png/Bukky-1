@@ -38,23 +38,23 @@ def photos_for(a, z):
 R, A, B7, C9, D5, E25, F30, G38, H00 = 'russia43', 'dws564', 'dws567.avi', 'dws569', 'dws585', 'dws625.avi', 'dws630', 'dws638', 'dws600'
 N, SE, GO, DA, X = 'sentencing1946', 'strike_east41', 'goering1946', 'darre1933', 'dws577'
 pools = [
- (0, 6, Fo(A, 830, 960, 1010, 1300) + Fo(R, 1632, 1644) + Fo(R, 576, 1584) + Fo(SE, 280, 300) + Fo(D5, 1326)),
- (7, 12, Fo(R, 360, 372) + Fo(A, 601, 619) + Fi('Reisebrotmarke', '1921_scrapbook', 'Brest_litovsk_feb_9_1918b', 'Steckr')),
- (13, 22, Fo(D5, 66, 90) + Fo(DA, 64, 76, 84) + Fo(R, 528, 540, 1020, 780, 804, 816, 828, 1260, 1272) + Fi('Bundesarchiv_Bild_183_H1215', 'Adolf_Hitler_Molotov', 'Bundesarchiv_Bild_183_H27337')),
- (23, 32, Fo(R, 1596, 1608, 1548, 1620) + Fo(A, 668, 768) + Fo(C9, 120, 168) + Fo(D5, 540) + Fo(A, 610, 624, 752) + Fo(C9, 70, 96, 150) + Fo(D5, 492, 510, 528) + Fi('Bundesarchiv_Bild_146_1974_079_57', 'Bundesarchiv_Bild_101I_212_0214')),
+ (0, 6, Fo(A, 830, 960, 1010, 1300, 1050) + Fo(R, 1632, 1644) + Fo(R, 576, 1584) + Fo(SE, 280, 300) + Fo(D5, 1326)),
+ (7, 12, Fo(R, 360, 372, 1176) + Fo(A, 1340) + Fo(A, 601, 619) + Fi('Reisebrotmarke', 'Brest_litovsk_feb_9_1918b', 'Steckr')),
+ (13, 22, Fo(D5, 66, 90) + Fo(DA, 64, 76, 84, 88, 92) + Fo(R, 792, 1236) + Fo(R, 528, 540, 1020, 780, 804, 816, 828, 1260, 1272) + Fi('Bundesarchiv_Bild_183_H1215', 'Adolf_Hitler_Molotov', 'Bundesarchiv_Bild_183_H27337')),
+ (23, 32, Fo(R, 1596, 1608, 1548, 1620) + Fo(A, 668, 768) + Fo(C9, 120, 168) + Fo(D5, 540) + Fo(A, 610, 624, 752) + Fo(C9, 70, 96, 150) + Fo(D5, 510, 528) + Fi('Bundesarchiv_Bild_146_1974_079_57', 'Bundesarchiv_Bild_101I_212_0214')),
  (33, 42, Fo(A, 1212, 1248) + Fo(B7, 884, 900, 1410, 1480) + Fo(C9, 1346, 1370, 1392) + Fo(X, 1566, 1590, 1666)
   + Fo(D5, 1466, 1490) + Fo(E25, 630, 648, 684, 792) + Fo(SE, 316, 322, 462) + Fi('Bundesarchiv_Bild_101I_006_2212', 'Bundesarchiv_Bild_146_1979_113_04', 'Bundesarchiv_Bild_146_1990_009_27')),
  (43, 55, Fo(X, 1146, 1160, 1200) + Fo(R, 3036, 3048, 3180, 3348) + Fo(R, 1752, 1800, 1824, 3096, 3192, 3204, 3240, 3290, 3312, 3324, 3444, 3500, 3612) + Fo(D5, 1586, 1598)
   + Fi('Bundesarchiv_Bild_183_B12190', 'Anti_aircraft_Leningrad')),
  (56, 65, Fo(B7, 650, 680, 1240) + Fo(E25, 1038) + Fo(X, 942, 960) + Fo(R, 2796) + Fo(X, 938, 954) + Fo(D5, 704, 712, 1320) + Fo(E25, 756, 762, 1034) + Fo(R, 540, 2760, 2808)),
  (66, 72, Fo(H00, 336, 374, 402, 408, 414) + Fo(D5, 1392, 1410) + Fo(A, 1080) + Fo(D5, 1380, 1400) + Fo(A, 1104) + Fi('Bundesarchiv_Bild_183_B19887', 'Bundesarchiv_Bild_183_H26334', 'Bundesarchiv_Bild_146_2007_0074', 'Arbeitsbuch')),
- (73, 83, Fo(H00, 20, 48) + Fo(G38, 534) + Fo(R, 2004, 1860, 1872, 1884) + Fo(E25, 750) + Fo(D5, 72, 96) + Fo(C9, 108, 132) + Fo(G38, 314, 322, 530, 540) + Fo(D5, 60, 84, 708) + Fo(E25, 740, 768) + Fo(R, 1968, 1980, 1992, 2604)),
+ (73, 83, Fo(H00, 20) + Fo(G38, 318) + Fo(R, 2040, 2052) + Fo(D5, 60) + Fo(G38, 534) + Fo(R, 2004, 1860, 1872, 1884) + Fo(E25, 750) + Fo(D5, 72, 96) + Fo(C9, 108, 132) + Fo(G38, 314, 322, 530, 540) + Fo(D5, 60, 84, 708) + Fo(E25, 740, 768) + Fo(R, 1968, 1980, 1992, 2604)),
  (84, 89, Fo(R, 4056, 4092, 4152, 4164, 4296, 4440) + Fo(G38, 384, 462, 498) + Fo(F30, 858, 878, 888) + Fo(SE, 442, 450, 455)
   + Fi('62_armata', '_76_2_3_1942')),
  (90, 97, Fo(N, 8, 60, 200, 300, 340, 400, 440) + Fo(GO, 60, 84, 120, 132) + Fi('Hermann_Goering_Nuremberg', 'Erich_Koch_podczas', 'A_N_Trainin')),
- (98, 107, Fo(B7, 1468, 1476, 1460) + Fo(R, 3180, 2592) + Fo(X, 1650) + Fo(E25, 798) + Fo(SE, 460) + Fo(D5, 1512) + Fi('Bundesarchiv_Bild_101I_006_2212', 'Bundesarchiv_Bild_146_1979_113_04') + Fo(D5, 1500, 1508) + Fo(SE, 465) + Fo(X, 1214, 1206) + Fo(R, 2772, 2820, 3300, 3336)
+ (98, 107, Fo(B7, 1468, 1476, 1460) + Fo(R, 3180, 2592, 3204) + Fo(X, 1650) + Fo(E25, 798) + Fo(SE, 460) + Fo(D5, 1512) + Fi('Bundesarchiv_Bild_101I_006_2212', 'Bundesarchiv_Bild_146_1979_113_04') + Fo(D5, 1500, 1508) + Fo(SE, 465) + Fo(X, 1214, 1206) + Fo(R, 2772, 2820, 3300, 3336)
   + Fi('1000000th_Beetle', 'Bundesarchiv_B_145_Bild_F041449')),
- (108, 116, Fo(R, 2604, 3312, 1812, 1836, 2616, 3276, 4524, 4548) + Fo(E25, 1032, 654) + Fo(X, 1218) + Fo(A, 1150) + Fi('Kiev_Kreschatik', 'Brest_litovsk_feb_9_1918a') + Fo(B7, 684, 690) + Fo(E25, 744) + Fo(A, 1240) + Fo(X, 1212)),
+ (108, 116, Fo(R, 2604, 3312, 1812, 1836, 1848, 3336, 2016, 2616, 3276, 4536, 4548) + Fo(E25, 1032, 654) + Fo(X, 1218) + Fo(A, 1150) + Fi('Kiev_Kreschatik', 'Brest_litovsk_feb_9_1918a') + Fo(B7, 684, 690) + Fo(E25, 744) + Fo(A, 1240) + Fo(X, 1212)),
 ]
 pools = [(a, z, [x for x in p if 'file' in x or free(x)]) for a, z, p in pools]
 
