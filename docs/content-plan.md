@@ -113,6 +113,10 @@ Production rules carried over: Pavlo voice, length varies 25–32 min (no fixed 
 public-domain/CC archive only, no famine or war footage of uncertain date, final file compressed (HEVC) to ≤ 150 MB.
 Encoding: two-pass HEVC at preset medium targeting ~140 MB (fast; the <100 MB slow-preset encode was tested on #6 and takes ~2.5 h for near-identical quality, so it is not used).
 Music: tools/make_music.py rotates 3 least-recently-used tracks from media/music_lib per episode.
+Corner date overlays (from #8 onward): whenever the narration mentions an important date, show it as a text overlay in one of the
+four corners (top-left, top-right, bottom-left, bottom-right; rotate corners, never cover name plates or tags). Use a bold, highly
+legible font with strong contrast (e.g. bright gold/white text on a dark semi-opaque plate with outline/shadow), and animate it with a
+typewriter (letter-by-letter) reveal, hold, then fade.
 
 ## 4. Map animation and full-screen rules (from 6 Dec 2026)
 Map animations use the map engine from branch `claude/bold-newton-i43xms` (see its `STYLE_GUIDE.md`), copied and patched for Ukrainian
