@@ -11,6 +11,7 @@ Start every prompt with the style line below so new icons match the old ones.
 After generating, send me the PNGs with the file name shown in brackets. I'll trim and add them to the library.
 
 ## For the Alaska video and later Russia/USA episodes
+_Added to `maps/engine/icons/` (Dec 2026). The jet came out as a MiG-15 look-alike and is saved as `mig15.png`; the flag carries the imperial eagle and is saved as `flag_ru_imperial.png`._
 1. **[sea_otter]** A sea otter floating on its back holding a shell, thick dark-brown fur.
 2. **[p_seward]** Bust portrait of a 19th-century American statesman in his 60s, thin face, large nose, untidy grey hair, black frock coat and high white collar, 1860s style (William H. Seward).
 3. **[p_paul1]** Bust portrait of an 18th-century Russian emperor, powdered wig, dark green military uniform with gold epaulettes and a blue sash (Paul I of Russia).
