@@ -191,7 +191,7 @@ for b, s, d in zip(beats, starts, durs):
         if sc["type"] == "foot":
             fp = fplan[str(b["id"])]
             sub["type"] = "foot"
-            sub["media"], sub["aspect"] = make_clip(f"{b['id']:03d}b", fp["src"], fp["t"] + first + 3, sub["dur"], fp.get("cropb", 0))
+            sub["media"], sub["aspect"] = make_clip(f"{b['id']:03d}b", fp["src"], fp.get("t2", fp["t"] + first + 3), sub["dur"], fp.get("cropb", 0))
             ok = True
         elif br and "foot" in br:
             sub["type"] = "foot"
