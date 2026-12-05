@@ -4,12 +4,13 @@ import {
   staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 import { SceneView } from "./scenes/SceneView";
+import { DateOverlay, DateItem } from "./DateOverlay";
 
 export type Scene = {
   id: number; type: string; params: Record<string, string>;
   start: number; dur: number; media?: string; media2?: string; aspect?: number;
 };
-export type Timeline = { total: number; scenes: Scene[]; vo: string; music?: string; musicVolume?: number };
+export type Timeline = { total: number; scenes: Scene[]; vo: string; music?: string; musicVolume?: number; dates?: DateItem[] };
 
 export const FADE = 12; // crossfade frames
 
@@ -19,6 +20,10 @@ const fontCss = `
 @font-face { font-family: 'PTSerif'; font-style: italic; src: url('${staticFile("fonts/PTSerif-Italic.ttf")}'); }
 @font-face { font-family: 'PTSerif'; font-weight: 700; src: url('${staticFile("fonts/PTSerif-Bold.ttf")}'); }
 @font-face { font-family: 'PTMono'; src: url('${staticFile("fonts/PTMono.ttf")}'); }
+@font-face { font-family: 'Oswald'; font-weight: 500; src: url('${staticFile("fonts/oswald-cyrillic-500-normal.woff2")}') format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Oswald'; font-weight: 500; src: url('${staticFile("fonts/oswald-latin-500-normal.woff2")}') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Oswald'; font-weight: 700; src: url('${staticFile("fonts/oswald-cyrillic-700-normal.woff2")}') format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Oswald'; font-weight: 700; src: url('${staticFile("fonts/oswald-latin-700-normal.woff2")}') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 @font-face { font-family: 'Caveat'; src: url('${staticFile("fonts/Caveat.ttf")}'); }
 @font-face { font-family: 'OldStandard'; src: url('${staticFile("fonts/OldStandard-Regular.ttf")}'); }
 `;
@@ -26,8 +31,8 @@ const fontCss = `
 const useFonts = () => {
   const [handle] = useState(() => delayRender("fonts"));
   useEffect(() => {
-    const fams = ["Playfair", "PTSerif", "PTMono", "Caveat", "OldStandard"];
-    Promise.all(fams.map((f) => (document as any).fonts.load(`40px ${f}`)))
+    const fams = ["700 40px Oswald", "500 40px Oswald", "40px Playfair", "40px PTSerif", "40px PTMono", "40px Caveat", "40px OldStandard"];
+    Promise.all(fams.map((f) => (document as any).fonts.load(`${f}`, "ТРАВНЯ 1941")))
       .then(() => continueRender(handle))
       .catch(() => continueRender(handle));
   }, [handle]);
@@ -78,6 +83,7 @@ export const Main: React.FC<{ timeline: Timeline; from: number; to: number }> = 
             </Sequence>
           );
         })}
+        <DateOverlay dates={timeline.dates} fps={fps} />
         <Audio src={staticFile(timeline.vo)} />
         {timeline.music ? <Audio src={staticFile(timeline.music)} volume={timeline.musicVolume ?? 0.12} loop /> : null}
       </Sequence>

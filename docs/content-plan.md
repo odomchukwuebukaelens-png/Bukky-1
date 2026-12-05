@@ -116,7 +116,8 @@ Music: tools/make_music.py rotates 3 least-recently-used tracks from media/music
 Corner date overlays (from #8 onward): whenever the narration mentions an important date, show it as a text overlay in one of the
 four corners (top-left, top-right, bottom-left, bottom-right; rotate corners, never cover name plates or tags). Use a bold, highly
 legible font with strong contrast (e.g. bright gold/white text on a dark semi-opaque plate with outline/shadow), and animate it with a
-typewriter (letter-by-letter) reveal, hold, then fade.
+typewriter (letter-by-letter) reveal. Never constant: only for memorable days (e.g. «6 ЧЕРВНЯ 1944»), typed in when the narrator
+says it, wiped away at the next visual change (≈3–4.5 s). Script syntax: `date=6 ЧЕРВНЯ 1944 | dat=шостого` on the beat (`;` for several).
 
 ## 4. Map animation and full-screen rules (from 6 Dec 2026)
 Map animations use the map engine from branch `claude/bold-newton-i43xms` (see its `STYLE_GUIDE.md`), copied and patched for Ukrainian

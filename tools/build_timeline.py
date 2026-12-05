@@ -243,7 +243,56 @@ for b, s, d in zip(beats, starts, durs):
             continue
     scenes.append(sc)
 
+# ---- corner date overlays: beat params date=A;B  (optional dat=anchor1;anchor2 and dnote=n1;n2)
+# Start time = beat start + share of the narration before the anchor word (prefix match), else +0.4 s.
+DATE_HOLD = 4.5
+CORNERS = ["tl", "tr", "br", "bl"]
+dates, ci = [], 0
+def scene_at(t):
+    for x in scenes:
+        if x["start"] <= t < x["start"] + x["dur"]:
+            return x
+    return None
+for b, s, d in zip(beats, starts, durs):
+    p = b["params"]
+    if not p.get("date"):
+        continue
+    texts = [x.strip() for x in p["date"].split(";")]
+    anchors = [x.strip().lower() for x in p.get("dat", "").split(";")] if p.get("dat") else []
+    notes = [x.strip() for x in p.get("dnote", "").split(";")] if p.get("dnote") else []
+    low = b["text"].lower()
+    for k, txt in enumerate(texts):
+        st = s + 0.4
+        if k < len(anchors) and anchors[k]:
+            m = re.search(r"(?<!\w)" + re.escape(anchors[k]), low)
+            if m:
+                st = s + d * m.start() / max(1, len(low)) - 0.2
+            else:
+                print("date anchor not found:", b["id"], anchors[k])
+        if dates and st < dates[-1]["start"] + dates[-1]["dur"] + 0.3:
+            st = dates[-1]["start"] + dates[-1]["dur"] + 0.3
+        # show only while it is being talked about: wipe at the next visual change (min 2.8 s, max DATE_HOLD)
+        end = st + DATE_HOLD
+        for x in scenes:
+            if st + 2.8 <= x["start"] < end:
+                end = x["start"] + 0.2; break
+        item = {"start": round(st, 3), "dur": round(end - st, 3), "text": txt}
+        if k < len(notes) and notes[k]:
+            item["note"] = notes[k]
+        # avoid bottom-left when a full-frame caption sits there
+        for _ in range(4):
+            c = CORNERS[ci % 4]; ci += 1
+            sc_ = scene_at(st + 1)
+            if c == "bl" and sc_ and sc_["params"].get("full") and sc_["params"].get("cap"):
+                continue
+            break
+        item["corner"] = c
+        dates.append(item)
+
 tl = {"total": round(total, 3), "vo": "audio/vo.mp3", "scenes": scenes}
+if dates:
+    tl["dates"] = dates
+    print("date overlays:", len(dates))
 if os.path.exists(f"{pub}/audio/music.mp3"):
     tl["music"] = "audio/music.mp3"; tl["musicVolume"] = 1.0
 json.dump(tl, open(f"{pub}/data/timeline.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
