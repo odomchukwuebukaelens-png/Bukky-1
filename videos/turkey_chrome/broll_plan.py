@@ -26,21 +26,21 @@ def free(x):
 T49, T52, BR, AD, TW, CA = 'turkey1949', 'turkey1952', 'turkey_breaks44', 'adana43', 'turkey_war45', 'cairo43'
 D51, D50, D70, D85, D02, D14, BK, R, A = 'dw651', 'dw550', 'dw670', 'dw685', 'dw702', 'dw714', 'balkan41', 'russia43', 'dws564'
 pools = [
- (0, 6, Fo(D51, 425, 60, 150, 250) + Fo(D02, 344, 352) + Fo(D14, 624) + Fo(D51, 330) + Fo(T49, 254, 262, 1134) + Fo(TW, 500, 520) + Fo(D14, 600, 616) + Fi('MG08_on_the_minaret')),
+ (0, 6, Fo(D51, 425, 60, 150, 250) + Fo(D02, 344, 352) + Fo(D14, 624) + Fo(D51, 330) + Fo(T49, 254, 262, 1134) + Fo(TW, 500, 520) + Fo(D14, 600, 616) + Fi('MG08_on_the_minaret', 'Chromium_crystals')),
  (7, 18, Fo(T52, 150, 162, 174, 184) + Fo(T49, 552, 270, 282) + Fo(D50, 402, 486, 504) + Fo(BK, 24, 222, 240) + Fo(R, 576, 1584, 1596, 1608) + Fo(T52, 144) + Fo(D50, 560) + Fo(A, 1050)
-  + Fi('Inonu_Ismet', 'Chromite_201529', 'Bundesarchiv_Bild_101I_638_4221', 'Mehmet_kr_Saraco', 'Ataturk', 'Gallipoli', 'Dardanelles', 'Bosphorus')),
- (19, 26, Fo(BR, 66, 72, 102) + Fo(T49, 624, 642, 760, 776, 790, 606, 630) + Fo(D51, 432) + Fi('Bundesarchiv_Bild_183_1988_0113', 'German_Turkish_Treaty', 'Deutsches_Reichsgesetzblatt', 'Clodius')),
+  + Fi('Inonu_Ismet', 'Chromite_201529', 'Bundesarchiv_Bild_101I_638_4221', 'Mehmet_kr_Saraco', 'Ataturk1930s', 'Ataturk_20_September', 'G_C_18_March_1915', '1923_10_06_Milli_Ordu', 'Averof_painting', 'Chromium_crystals')),
+ (19, 26, Fo(BR, 66, 72, 102) + Fo(T49, 624, 642, 760, 776, 790, 606, 630) + Fo(D51, 432) + Fi('Bundesarchiv_Bild_183_1988_0113', 'German_Turkish_Treaty', 'Deutsches_Reichsgesetzblatt', 'Bundesarchiv_Bild_102_15348')),
  (27, 33, Fo(R, 1632, 1644, 3036, 3048, 3180, 3348, 4056) + Fo(AD, 24, 48, 72, 96, 120, 168) + Fo(A, 960, 1010, 1300) + Fo(D14, 744, 760, 800)
-  + Fi('Czo_gi_niemieckie', 'Bundesarchiv_Bild_101I_031_2417', 'Elbrus', 'Directive')),
+  + Fi('Czo_gi_niemieckie', 'Bundesarchiv_Bild_101I_031_2417', 'Operation_Barbarossa_collage', '1939_German_Diplomatic')),
  (34, 41, Fo(T52, 834, 846) + Fo(T49, 864, 828, 840) + Fo(T52, 960, 966) + Fo(BK, 260, 300, 330, 360) + Fo(D85, 400, 416) + Fo(D02, 560, 600, 608) + Fo(D14, 680)),
  (42, 52, Fo(D70, 870, 884, 900) + Fo(D50, 520, 548, 648) + Fo(D14, 632, 584, 528) + Fo(T49, 254) + Fo(D02, 912, 936, 872, 880) + Fo(D14, 576, 592)
-  + Fi('Erkilet_and_Erden', 'Fw_190A_3_JG_2', 'Hawker_Hurricane', 'STRUMA_memorial', 'STRUMA_monument', 'Struma', 'Stoliar', 'Panther', 'Papen')),
- (53, 60, Fo(AD, 432, 500, 520, 540, 556, 510, 530, 548) + Fo(TW, 492, 510, 530, 550, 570) + Fo(BK, 280) + Fo(D14, 608) + Fi('Operation_Tidal_Wave', 'Ploiesti', 'Adana')),
+  + Fi('Erkilet_and_Erden', 'Fw_190A_3_JG_2', 'Hawker_Hurricane', 'STRUMA_memorial', 'STRUMA_monument', 'Bundesarchiv_Bild_183_H26258', 'C_001234Hurricane')),
+ (53, 60, Fo(AD, 432, 500, 520, 540, 556, 510, 530, 548) + Fo(TW, 492, 510, 530, 550, 570) + Fo(BK, 280) + Fo(D14, 608) + Fi('Operation_Tidal_Wave', 'Aerial_photograph_of_Ploie', 'Churchill_portrait_NYP')),
  (61, 73, Fo(D51, 120, 200, 300) + Fo(CA, 354, 366, 420, 440, 470, 500, 525) + Fo(T49, 750, 798, 810, 822) + Fo(T52, 320, 330) + Fo(D02, 896, 776, 784, 808) + Fo(D70, 920) + Fo(D51, 40, 80, 160, 230, 280)
-  + Fi('Elyesa_Bazna', 'Adolf_burger', 'Bundesarchiv_Bild_146II_277', 'Bundesarchiv_Bild_183_2007_0705', 'Sachsenhausen', 'Cairo', 'Tehran', 'Speer', 'Hugessen', 'Fethiye', 'Elazig')),
- (74, 83, Fo(TW, 480, 580, 600) + Fo(BR, 520, 540, 560) + Fo(D14, 840, 864, 904) + Fo(D02, 704, 720, 736) + Fo(D14, 792, 816, 824, 848, 872, 880) + Fo(BR, 530, 550, 570) + Fo(T49, 660, 984, 990) + Fi('Numan', 'Papen', 'Kars')),
- (84, 91, Fo(T49, 680, 760, 780, 648, 756, 852, 888, 906, 1110, 1116, 678, 690, 1014, 1020) + Fo(CA, 450, 490) + Fi('Varlik', 'V_M_Molotov', 'Askale', 'Kars', 'Truman', 'Turkish_straits', 'NATO')),
- (92, 99, Fo(T49, 212, 250, 266, 280, 1086, 1104, 1128) + Fo(T52, 972, 978, 954) + Fo(T49, 1092, 1098) + Fo(D51, 432) + Fi('Montreux', 'Bosphorus', 'Dardanelles', 'Turkish_straits', 'NATO')),
+  + Fi('Elyesa_Bazna', 'Adolf_burger', 'Bundesarchiv_Bild_146II_277', 'Bundesarchiv_Bild_183_2007_0705', 'Prisoners_in_the_concentration_camp_at_Sachsen', 'Roosevelt_In_n_and_Churchill', 'Teheran_conference_1943', 'Allied_leaders_at_the_1943')),
+ (74, 83, Fo(TW, 480, 580, 600) + Fo(BR, 520, 540, 560) + Fo(D14, 840, 864, 904) + Fo(D02, 704, 720, 736) + Fo(D14, 792, 816, 824, 848, 872, 880) + Fo(BR, 530, 550, 570) + Fo(T49, 660, 984, 990) + Fi('Turkse_minister_van_Buitenlandse')),
+ (84, 91, Fo(T49, 680, 760, 780, 648, 756, 852, 888, 906, 1110, 1116, 678, 690, 1014, 1020) + Fo(CA, 450, 490) + Fi('Vergisiauctions', 'Soviet_territorial_claims', 'Bundesarchiv_Bild_183_29645', 'Bundesarchiv_Bild_183_33241')),
+ (92, 99, Fo(T49, 212, 250, 266, 280, 1086, 1104, 1128) + Fo(T52, 972, 978, 954) + Fo(T49, 1092, 1098, 1122) + Fo(D51, 432) + Fi('2007_0919_Bosporus')),
 ]
 pools = [(a, z, [x for x in p if 'file' in x or free(x)]) for a, z, p in pools]
 

@@ -1,1 +1,29 @@
-{"17": {"skip": true}, "79": {"skip": true}}
+{
+ "17": {
+  "skip": true
+ },
+ "79": {
+  "skip": true
+ },
+ "50": {
+  "file": "art_The_Ship_Struma_jpg.jpg",
+  "title": "File:The Ship Struma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ship_Struma.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "90": {
+  "file": "art_TRUMAN_58_766_06_cropped_jpg.jpg",
+  "title": "File:TRUMAN 58-766-06 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library."
+ },
+ "89": {
+  "file": "art_V_M_Molotov_TASS_Portrait_Trim_Edit_Crop_jpg.jpg",
+  "title": "File:V.M. Molotov TASS Portrait Trim Edit Crop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit_Crop.jpg",
+  "license": "Public domain",
+  "artist": "G. Weil for TASS"
+ }
+}
