@@ -12,7 +12,21 @@
 «Рахунок історії» — історія, розказана через гроші. У кожної війни є свій рахунок.
 
 ⏱ Розділи
-CHAPTERS
+0:00 Чек на 4 085 доларів, який ніхто не несе в банк
+1:12 Чому Кастро так і не повернув Гуантанамо
+1:43 Рахунок Гуантанамо: п'ять рядків
+1:57 Рядок 1: війна 1898 року і поправка Платта
+6:09 Рядок 2: оренда назавжди
+11:19 Рядок 3: революція і чеки
+13:10 Перша відповідь: база стріляє у відповідь
+15:38 Рядок 4: ракети і вода
+16:30 Друга відповідь: Москва не воюватиме за бухту
+18:46 Рядок 5: ціна для Америки
+19:12 Після розпаду СРСР: табори біженців
+21:02 Кемп Ікс-Рей і найдорожча в'язниця світу
+22:51 Обама, Рауль Кастро і Трамп
+24:18 То чому Кастро так і не повернув Гуантанамо?
+25:54 Наступне відео: Канада і США
 
 📚 Джерела
 [1] Agreement between the United States and Cuba for the Lease of Lands for Coaling and Naval Stations (16/23 February 1903) and Lease of Coaling or Naval Stations (2 July 1903)
@@ -28,10 +42,10 @@ CHAPTERS
 [11] Lars Schoultz, «That Infernal Little Cuban Republic: The United States and the Cuban Revolution» (2009)
 [12] Louis A. Pérez Jr., «Cuba Between Empires, 1878–1902» (1983)
 
-🎬 Архівні відео (через Internet Archive / U.S. National Archives / Library of Congress): Universal Newsreel (1959–1962); U.S. Department of Defense «One Week in October» (1963); U.S. Air Force — повернення полонених Бригади 2506 (1962); U.S. Navy — Guantánamo Bay, 1944 (NARA 428-NPC-1616); «Cuba» (NARA 647298); «Verdict for Tomorrow: Cuba» (1963, NARA); Edison Manufacturing Co. та American Mutoscope & Biograph — фільми іспано-американської війни 1898–1899 (Library of Congress).
-🖼 Фото: Wikimedia Commons — суспільне надбання, крім: PHOTO_CREDITS
+🎬 Архівні відео (через Internet Archive / U.S. National Archives / Library of Congress): Universal Newsreel (1959–1962); U.S. Department of Defense «One Week in October» (1963); U.S. Air Force — повернення полонених Бригади 2506 (1962); U.S. Navy — Guantánamo Bay, 1944 (NARA 428-NPC-1616); «Cuba» (1960, NARA 647298); «Cuba: World Verdict» (1963, NARA 52714); Edison Manufacturing Co. та American Mutoscope & Biograph — фільми іспано-американської війни 1898–1899 (Library of Congress).
+🖼 Фото: Wikimedia Commons — суспільне надбання, крім: «FDR-1944-Campaign-Portrait» — Leon Perskie (CC BY 2.0); «Raul-castro-2015» — Presidential Executive Office of Russia (CC BY 4.0); «Yateras CF9A3968» — Christian Pirkl (CC BY-SA 4.0); «Guantánamo Bay», «Caimanera» (Flickr) — William John Gauthier (CC BY-SA 2.0); «Outside the fence line, Guantanamo Naval Base», «Camainera, Cuba, from a Guantanamo observation tower», «One of the Cuban observation towers…» — Cesar Monroy (CC BY-SA 2.0); «Guantanamo Bay JTF160-1…4», «JTF160-6» — Sgtpetes (CC BY-SA 3.0); «Camp Alpha — Cuban refugee camp, 1994», «Sundown at Guantanamo Bay, 1994», «U.S.-Cuban Border» — Ivan Curra (CC BY-SA 3.0); «Cuban transport» — Nick (CC BY 2.0); «A bike taxi and large bus street scene in Cuba» — Philippe Antoine (CC BY 2.0); «Cumbre de la Unidad de América Latina y el Caribe» — Gregorio Sánchez Martínez (CC BY-SA 3.0); «Havanna 1973 building of the former US embassy» — Bin im Garten (CC BY-SA 3.0).
 🗺 Карти: рельєф NASA Blue Marble. Кордони на картах приблизні.
-🎵 Музика: MUSIC — Kevin MacLeod (incompetech.com), CC BY 4.0
+🎵 Музика: «Dark Times», «Despair and Triumph», «Echoes of Time v2» — Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #історія #Куба #Гуантанамо #Кастро #рахунокісторії
 ```
