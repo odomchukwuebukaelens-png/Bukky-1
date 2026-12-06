@@ -53,11 +53,11 @@ Good for myth-heavy topics.
 Rules for every structure: hook in ≤ 15 s; a question the title promises; an open loop every 3–4 min; one moral beat for victims;
 a "did you know" comment prompt; original-language names on screen (Ukrainian narration, Latin on name plates).
 
-## 3. Remaining titles — ranked by global demand (revised 6 Dec 2026)
-Done: Hitler declared war on America · Stalin & Finland · Alaska · Allies vs USSR · Nuke the USSR · Japan & USSR · Hunger Plan · Turkey/chrome.
-No Ukraine bias: topics are ranked only by how many views the format/topic pulls globally.
+## 3. The 50-title plan (original list, revised 6 Dec 2026)
+#1–8 done: Hitler declared war on America · Stalin & Finland · Alaska · Allies vs USSR · Nuke the USSR · Japan & USSR · Hunger Plan · Turkey/chrome.
+Ranked only by global demand (no Ukraine bias). #9–15 are the reference channels' most-viewed titles not yet made;
+#16–50 follow the same proven formula ("why X never Y", great powers, WWII/Cold War, a money angle).
 
-**Tier 1 — proven by reference-channel views (do these first)**
 | # | Title (EN) | Reference views | Structure |
 |---|---|---|---|
 | 9 | Чому Кастро так і не повернув Гуантанамо (Why Castro never took back Guantanamo) | 670K | C |
@@ -67,37 +67,41 @@ No Ukraine bias: topics are ranked only by how many views the format/topic pulls
 | 13 | Чому США так і не анексували Кубу (Why the US never annexed Cuba) | 272K | G |
 | 14 | Чому Пуерто-Рико так і не став штатом (Why Puerto Rico never became a state) | 241K | E |
 | 15 | Чому США не скинули атомну бомбу на Токіо (Why the US didn't nuke Tokyo) | 219K | F |
-
-**Tier 2 — same winning formula ("why X never Y", great powers, WWII/Cold War), no measured views yet**
-| # | Title (EN) | Structure |
-|---|---|---|
-| 16 | Чому США так і не отримали Гренландію (Why the US never got Greenland) | B |
-| 17 | Чому Гітлер так і не вторгся у Швейцарію (Why Hitler never invaded Switzerland) | A |
-| 18 | Чому Гітлер так і не вторгся у Швецію (Why Hitler never invaded Sweden) | B |
-| 19 | Чому Гітлер так і не напав на Британію (Why Hitler never invaded Britain) | F |
-| 20 | Чому Гітлер так і не вторгся в Іспанію (Why Hitler never invaded Spain) | C |
-| 21 | Чому Японія розбагатіла після поразки (Why Japan got rich after losing the war) | A |
-| 22 | Чому США віддали Панамський канал (Why the US gave away the Panama Canal) | D |
-| 23 | Чому Британія віддала Гонконг (Why Britain gave Hong Kong back to China) | E |
-| 24 | Чому Іспанія так і не повернула Гібралтар (Why Spain never got Gibraltar back) | G |
-| 25 | Чому Німеччина так і не створила атомну бомбу (Why Germany never built the atomic bomb) | F |
-| 26 | Чому Сталін так і не вторгся в Японію (Why Stalin never invaded Japan) | B |
-| 27 | Чому Японія напала на Перл-Гарбор (Why Japan attacked Pearl Harbor) | D |
-| 28 | Чому США не вступали у Другу світову до 1941 року (Why the US stayed out of WWII until 1941) | C |
-| 29 | Чому Сталін уклав пакт із Гітлером (Why Stalin made a pact with Hitler) | A |
-| 30 | Чому Гітлеру ніколи не вистачало нафти (Why Hitler never had enough oil) | F |
-| 31 | Чому Італія змінила сторону у 1943 році (Why Italy switched sides in 1943) | E |
-| 32 | Чому розпався СРСР (Why the Soviet Union collapsed) | D |
-| 33 | Чому Україна віддала ядерну зброю (Why Ukraine gave up its nuclear weapons) | C |
-| 34 | Чому Німеччина друкувала гроші у 1923 році (Why Germany printed money in 1923) | G |
-| 35 | Як нацисти підробили британські фунти (How the Nazis counterfeited the British pound) | A |
-| 36 | Скільки СРСР так і не заплатив за ленд-ліз (The Lend-Lease bill the USSR never paid) | C |
-| 37 | Скільки насправді коштувала Друга світова (What World War II really cost) | C |
-
-Dropped as low-demand outside Ukraine or niche: Nikopol manganese, Dnipro dam, Ostarbeiter, Black Sea Fleet split, Holodomor export ledger,
-Khrushchev & Crimea, Hermitage sales, Chornobyl cost, Crimean War, tsarist bonds, Finland's WWI debt, GDR prisoner sales, Ceaușescu's trade,
-Spanish gold in Moscow, Britain's 1940 bankruptcy and 1941 fire sale, Britain's 100-year debt, Poland's reparations, Korean War & Japan,
-Reagan & the Cold War, Warsaw 1944, Berlin Wall bill, Baku oil (merged into #30), Swiss neutrality (merged into #17), Argentina/Brazil bomb.
+| 16 | Чому США так і не отримали Гренландію (Why the US never got Greenland) |  | B |
+| 17 | Чому Китай так і не захопив Тайвань (Why China never took Taiwan) |  | A |
+| 18 | Чому Гітлер так і не вторгся у Швейцарію (Why Hitler never invaded Switzerland) |  | C |
+| 19 | Чому Гітлер так і не напав на Британію (Why Hitler never invaded Britain) |  | F |
+| 20 | Чому Гітлер так і не вторгся у Швецію (Why Hitler never invaded Sweden) |  | B |
+| 21 | Чому Японія так і не вторглася в Австралію (Why Japan never invaded Australia) |  | E |
+| 22 | Чому ніхто так і не підкорив Афганістан (Why no empire ever conquered Afghanistan) |  | D |
+| 23 | Чому Гітлер так і не вторгся в Іспанію (Why Hitler never invaded Spain) |  | A |
+| 24 | Чому Японія розбагатіла після поразки (Why Japan got rich after losing the war) | (cf. Germany 308K) | G |
+| 25 | Чому США віддали Панамський канал (Why the US gave away the Panama Canal) |  | C |
+| 26 | Чому Британія віддала Гонконг (Why Britain gave Hong Kong back to China) |  | E |
+| 27 | Чому Іспанія так і не повернула Гібралтар (Why Spain never got Gibraltar back) |  | F |
+| 28 | Чому Німеччина так і не створила атомну бомбу (Why Germany never built the atomic bomb) |  | B |
+| 29 | Чому Сталін так і не вторгся в Японію (Why Stalin never invaded Japan) |  | D |
+| 30 | Чому США так і не висадилися в Японії (Why the US never invaded mainland Japan) |  | A |
+| 31 | Чому Трумен не дозволив Макартуру бомбити Китай (Why Truman didn't let MacArthur nuke China) |  | E |
+| 32 | Чому Японія напала на Перл-Гарбор (Why Japan attacked Pearl Harbor) |  | C |
+| 33 | Чому США не вступали у Другу світову до 1941 року (Why the US stayed out of WWII until 1941) |  | G |
+| 34 | Чому Наполеон продав Луїзіану (Why Napoleon sold Louisiana) |  | B |
+| 35 | Чому США відмовилися від Філіппін (Why the US gave up the Philippines) |  | D |
+| 36 | Чому Аргентина так і не повернула Фолкленди (Why Argentina never got the Falklands back) |  | F |
+| 37 | Чому Гітлер так і не взяв Москву (Why Hitler never took Moscow) |  | A |
+| 38 | Чому Сталін уклав пакт із Гітлером (Why Stalin made a pact with Hitler) |  | C |
+| 39 | Чому Гітлеру ніколи не вистачало нафти (Why Hitler never had enough oil) |  | E |
+| 40 | Чому Італія змінила сторону у 1943 році (Why Italy switched sides in 1943) |  | B |
+| 41 | Чому Сталін так і не взяв Західний Берлін (Why Stalin never took West Berlin) |  | G |
+| 42 | Чому Сталін так і не вторгся в Югославію (Why Stalin never invaded Tito's Yugoslavia) |  | D |
+| 43 | Чому Гітлер так і не вторгся в Ірландію (Why Hitler never invaded Ireland) |  | F |
+| 44 | Чому розпався СРСР (Why the Soviet Union collapsed) |  | A |
+| 45 | Чому Україна віддала ядерну зброю (Why Ukraine gave up its nuclear weapons) |  | C |
+| 46 | Чому Німеччина друкувала гроші у 1923 році (Why Germany printed money in 1923) |  | E |
+| 47 | Як нацисти підробили британські фунти (How the Nazis counterfeited the British pound) |  | G |
+| 48 | Скільки СРСР так і не заплатив за ленд-ліз (The Lend-Lease bill the USSR never paid) |  | B |
+| 49 | Скільки насправді коштувала Друга світова (What World War II really cost) |  | C |
+| 50 | Чому Данія продала Америці свої острови (Why Denmark sold its Caribbean islands to the US) |  | E |
 
 Production rules carried over: Pavlo voice, length varies 25–32 min (no fixed length; let the topic decide), new visual every 5–6 s, original names on name plates,
 public-domain/CC archive only, no famine or war footage of uncertain date, final file compressed (HEVC) to ≤ 150 MB.
