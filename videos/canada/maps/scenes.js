@@ -16,11 +16,11 @@ window.buildScenes = ({ C }) => {
   const fill = (ids, color, at, until, o = {}) => ({ type: 'fill', ids, color, at, until, ...o });
   const mapt = (text, ll, at, until, size = 44) => ({ type: 'maptext', text, ll, at, until, size });
   const co = (text, at, until, o = {}) => ({ type: 'callout', text, at, until, size: 52, bg: '#7a1f1f', y: 150, ...o });
-  const arr = (from, to, at, until, o = {}) => ({ type: 'arrow', from, to, at, until, bend: 0.15, width: 8, color: US, ...o });
+  const arr = (from, to, at, until, o = {}) => ({ type: 'arrow', from, to, at, until, bend: 0.15, width: 9, color: '#fff', ...o });
   const boom = (ll, times, until, o = {}) => ({ type: 'boom', ll, at: times[0], times, until, r: 46, ...o });
   return [
     // m1 — War of 1812: three US thrusts, Detroit, Queenston, York
-    { seg: 'm1', cam: [['start', -77.5, 43.6, 2300], ['вузька', -76, 45, 2000, 2.2], ['галл', -82, 42.6, 5200, 2.4], ['квінстоном', -79.2, 43.3, 7000, 2.2], ['квітні', -79.3, 43.6, 6500, 2], ['вашингтона', -77.5, 42, 1900, 2.4]],
+    { seg: 'm1', cam: [['start', -77.5, 43.6, 2300], ['вузька', -76, 45, 2000, 2.2], ['галл', -81.5, 43, 2700, 2.4], ['квінстоном', -79.6, 43.4, 2900, 2.2], ['квітні', -79.4, 43.7, 2900, 2], ['вашингтона', -77.5, 42, 1900, 2.4]],
       items: [
         yr('1812', 'start', 'квітні'), yr('1813', 'квітні'),
         fill(['840'], US, 'start', 'end+0.5', { alpha: 0.45 }),
