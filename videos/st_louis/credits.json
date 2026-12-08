@@ -121,45 +121,38 @@
   "at": 4676
  },
  {
-  "clip": "013b",
-  "footage": "naziplan45.mp4",
-  "at": 4702
- },
- {
-  "clip": "013c",
-  "footage": "naziplan45.mp4",
-  "at": 4772
- },
- {
-  "beat": "013d",
+  "beat": "013b",
   "title": "File:Deutsches Reichsgesetzblatt 31T1 079 0699.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_31T1_079_0699.jpg",
   "license": "Public domain",
   "artist": "official juridical document"
  },
  {
-  "beat": "014",
-  "title": "File:Bundesarchiv Bild 102-14468, Berlin, NS-Boykott gegen jüdische Geschäfte crop.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468,_Berlin,_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte_crop.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "artist": "Georg Pahl"
- },
- {
-  "clip": "014b",
+  "clip": "013c",
   "footage": "naziplan45.mp4",
-  "at": 4792
+  "at": 4702
  },
  {
-  "clip": "014c",
+  "clip": "013d",
   "footage": "naziplan45.mp4",
-  "at": 4802
+  "at": 4772
  },
  {
-  "beat": "014d",
+  "beat": "014b",
   "title": "File:Myron Taylor addresses the Évian Conference.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Myron_Taylor_addresses_the_%C3%89vian_Conference.jpg",
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "014c",
+  "footage": "naziplan45.mp4",
+  "at": 4792
+ },
+ {
+  "clip": "014d",
+  "footage": "naziplan45.mp4",
+  "at": 4802
  },
  {
   "clip": "015b",
@@ -172,26 +165,28 @@
   "at": 4832
  },
  {
-  "clip": "015d",
-  "footage": "naziplan45.mp4",
-  "at": 4842
- },
- {
-  "clip": "015e",
-  "footage": "naziplan45.mp4",
-  "at": 4862
- },
- {
-  "beat": "016b",
+  "beat": "015d",
   "title": "File:1933-Pentarchy w Batista.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:1933-Pentarchy_w_Batista.jpg",
   "license": "Public domain",
   "artist": "Otero, Juan Joaquin"
  },
  {
-  "clip": "016c",
+  "clip": "015e",
   "footage": "naziplan45.mp4",
-  "at": 4872
+  "at": 4842
+ },
+ {
+  "clip": "016b",
+  "footage": "naziplan45.mp4",
+  "at": 4862
+ },
+ {
+  "beat": "016c",
+  "title": "File:Batista2.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Batista2.png",
+  "license": "Public domain",
+  "artist": "Cuban government"
  },
  {
   "beat": "017",
@@ -203,14 +198,12 @@
  {
   "clip": "017b",
   "footage": "naziplan45.mp4",
-  "at": 4892
+  "at": 4872
  },
  {
-  "beat": "017c",
-  "title": "File:Batista2.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Batista2.png",
-  "license": "Public domain",
-  "artist": "Cuban government"
+  "clip": "017c",
+  "footage": "naziplan45.mp4",
+  "at": 4892
  },
  {
   "clip": "018b",
@@ -857,10 +850,10 @@
  },
  {
   "beat": "077d",
-  "title": "File:Bundesarchiv Bild 146-1989-107-24, Frankreich, Einsatz gegen die Resistance.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1989-107-24,_Frankreich,_Einsatz_gegen_die_Resistance.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "artist": "Koll"
+  "title": "File:Westerbork camp 1940-1945.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Westerbork_camp_1940-1945.jpg",
+  "license": "Public domain",
+  "artist": "UK Army"
  },
  {
   "clip": "078b",
@@ -874,10 +867,10 @@
  },
  {
   "beat": "078d",
-  "title": "File:Westerbork camp 1940-1945.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Westerbork_camp_1940-1945.jpg",
+  "title": "File:In the Living Quarters.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:In_the_Living_Quarters.jpg",
   "license": "Public domain",
-  "artist": "UK Army"
+  "artist": "Bedřich Fritta"
  },
  {
   "beat": "079",
@@ -907,21 +900,19 @@
   "at": 700
  },
  {
-  "beat": "080c",
-  "title": "File:In the Living Quarters.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:In_the_Living_Quarters.jpg",
-  "license": "Public domain",
-  "artist": "Bedřich Fritta"
- },
- {
-  "clip": "081b",
+  "clip": "080c",
   "footage": "dac43b.mp4",
   "at": 427
  },
  {
-  "clip": "081c",
+  "clip": "081b",
   "footage": "dac43b.mp4",
   "at": 452
+ },
+ {
+  "clip": "081c",
+  "footage": "dac43b.mp4",
+  "at": 477
  },
  {
   "beat": "082",
@@ -933,62 +924,62 @@
  {
   "clip": "082b",
   "footage": "dac43b.mp4",
-  "at": 477
+  "at": 502
  },
  {
   "clip": "082c",
   "footage": "dac43b.mp4",
-  "at": 502
+  "at": 577
  },
  {
   "clip": "082d",
   "footage": "dac43b.mp4",
-  "at": 577
+  "at": 627
  },
  {
   "clip": "083b",
   "footage": "dac43b.mp4",
-  "at": 627
- },
- {
-  "clip": "083c",
-  "footage": "dac43b.mp4",
   "at": 652
  },
  {
-  "clip": "083d",
+  "clip": "083c",
   "footage": "naziplan45.mp4",
   "at": 5722
  },
  {
-  "clip": "084b",
+  "clip": "083d",
   "footage": "naziplan45.mp4",
   "at": 5782
  },
  {
-  "clip": "084c",
+  "clip": "084b",
   "footage": "naziplan45.mp4",
   "at": 5802
  },
  {
-  "clip": "084d",
+  "clip": "084c",
   "footage": "westerbork44.mp4",
   "at": 64
  },
  {
-  "clip": "086b",
+  "clip": "084d",
   "footage": "westerbork44.mp4",
-  "at": 364
+  "at": 184
  },
  {
-  "clip": "086c",
+  "clip": "086b",
   "footage": "westerbork44.mp4",
   "at": 424
  },
  {
-  "clip": "086d",
+  "clip": "086c",
   "footage": "westerbork44.mp4",
   "at": 484
+ },
+ {
+  "clip": "086d",
+  "footage": "westerbork44.mp4",
+  "at": 6604
  },
  {
   "clip": "087b",

@@ -121,44 +121,44 @@
   ]
  },
  "13": {
-  "foot": [
-   "naziplan45.mp4",
-   4702
-  ],
+  "file": "art_Deutsches_Reichsgesetzblatt_31T1_079_0699_jpg.jpg",
+  "title": "File:Deutsches Reichsgesetzblatt 31T1 079 0699.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_31T1_079_0699.jpg",
+  "license": "Public domain",
+  "artist": "official juridical document",
   "more": [
+   {
+    "foot": [
+     "naziplan45.mp4",
+     4702
+    ]
+   },
    {
     "foot": [
      "naziplan45.mp4",
      4772
     ]
-   },
-   {
-    "file": "art_Deutsches_Reichsgesetzblatt_31T1_079_0699_jpg.jpg",
-    "title": "File:Deutsches Reichsgesetzblatt 31T1 079 0699.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_31T1_079_0699.jpg",
-    "license": "Public domain",
-    "artist": "official juridical document"
    }
   ]
  },
  "14": {
-  "foot": [
-   "naziplan45.mp4",
-   4792
-  ],
+  "file": "art_Myron_Taylor_addresses_the_vian_Conference_jpg.jpg",
+  "title": "File:Myron Taylor addresses the Évian Conference.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Myron_Taylor_addresses_the_%C3%89vian_Conference.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
   "more": [
+   {
+    "foot": [
+     "naziplan45.mp4",
+     4792
+    ]
+   },
    {
     "foot": [
      "naziplan45.mp4",
      4802
     ]
-   },
-   {
-    "file": "art_Myron_Taylor_addresses_the_vian_Conference_jpg.jpg",
-    "title": "File:Myron Taylor addresses the Évian Conference.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Myron_Taylor_addresses_the_%C3%89vian_Conference.jpg",
-    "license": "Public domain",
-    "artist": "Unknown authorUnknown author"
    }
   ]
  },
@@ -175,38 +175,24 @@
     ]
    },
    {
-    "foot": [
-     "naziplan45.mp4",
-     4842
-    ]
+    "file": "art_1933_Pentarchy_w_Batista_jpg.jpg",
+    "title": "File:1933-Pentarchy w Batista.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1933-Pentarchy_w_Batista.jpg",
+    "license": "Public domain",
+    "artist": "Otero, Juan Joaquin"
    },
    {
     "foot": [
      "naziplan45.mp4",
-     4862
+     4842
     ]
    }
   ]
  },
  "16": {
-  "file": "art_1933_Pentarchy_w_Batista_jpg.jpg",
-  "title": "File:1933-Pentarchy w Batista.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1933-Pentarchy_w_Batista.jpg",
-  "license": "Public domain",
-  "artist": "Otero, Juan Joaquin",
-  "more": [
-   {
-    "foot": [
-     "naziplan45.mp4",
-     4872
-    ]
-   }
-  ]
- },
- "17": {
   "foot": [
    "naziplan45.mp4",
-   4892
+   4862
   ],
   "more": [
    {
@@ -215,6 +201,20 @@
     "page": "https://commons.wikimedia.org/wiki/File:Batista2.png",
     "license": "Public domain",
     "artist": "Cuban government"
+   }
+  ]
+ },
+ "17": {
+  "foot": [
+   "naziplan45.mp4",
+   4872
+  ],
+  "more": [
+   {
+    "foot": [
+     "naziplan45.mp4",
+     4892
+    ]
    }
   ]
  },
@@ -899,11 +899,11 @@
     ]
    },
    {
-    "file": "art_Bundesarchiv_Bild_146_1989_107_24_Frankreich_Einsatz_gegen_d.jpg",
-    "title": "File:Bundesarchiv Bild 146-1989-107-24, Frankreich, Einsatz gegen die Resistance.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1989-107-24,_Frankreich,_Einsatz_gegen_die_Resistance.jpg",
-    "license": "CC BY-SA 3.0 de",
-    "artist": "Koll"
+    "file": "art_Westerbork_camp_1940_1945_jpg.jpg",
+    "title": "File:Westerbork camp 1940-1945.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Westerbork_camp_1940-1945.jpg",
+    "license": "Public domain",
+    "artist": "UK Army"
    }
   ]
  },
@@ -920,11 +920,11 @@
     ]
    },
    {
-    "file": "art_Westerbork_camp_1940_1945_jpg.jpg",
-    "title": "File:Westerbork camp 1940-1945.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Westerbork_camp_1940-1945.jpg",
+    "file": "art_In_the_Living_Quarters_jpg.jpg",
+    "title": "File:In the Living Quarters.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:In_the_Living_Quarters.jpg",
     "license": "Public domain",
-    "artist": "UK Army"
+    "artist": "Bedřich Fritta"
    }
   ]
  },
@@ -945,24 +945,23 @@
  "80": {
   "more": [
    {
-    "file": "art_In_the_Living_Quarters_jpg.jpg",
-    "title": "File:In the Living Quarters.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:In_the_Living_Quarters.jpg",
-    "license": "Public domain",
-    "artist": "Bedřich Fritta"
+    "foot": [
+     "dac43b.mp4",
+     427
+    ]
    }
   ]
  },
  "81": {
   "foot": [
    "dac43b.mp4",
-   427
+   452
   ],
   "more": [
    {
     "foot": [
      "dac43b.mp4",
-     452
+     477
     ]
    }
   ]
@@ -970,19 +969,19 @@
  "82": {
   "foot": [
    "dac43b.mp4",
-   477
+   502
   ],
   "more": [
    {
     "foot": [
      "dac43b.mp4",
-     502
+     577
     ]
    },
    {
     "foot": [
      "dac43b.mp4",
-     577
+     627
     ]
    }
   ]
@@ -990,19 +989,19 @@
  "83": {
   "foot": [
    "dac43b.mp4",
-   627
+   652
   ],
   "more": [
    {
     "foot": [
-     "dac43b.mp4",
-     652
+     "naziplan45.mp4",
+     5722
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     5722
+     5782
     ]
    }
   ]
@@ -1010,19 +1009,19 @@
  "84": {
   "foot": [
    "naziplan45.mp4",
-   5782
+   5802
   ],
   "more": [
    {
     "foot": [
-     "naziplan45.mp4",
-     5802
+     "westerbork44.mp4",
+     64
     ]
    },
    {
     "foot": [
      "westerbork44.mp4",
-     64
+     184
     ]
    }
   ]
@@ -1030,25 +1029,25 @@
  "85": {
   "foot": [
    "westerbork44.mp4",
-   184
+   364
   ]
  },
  "86": {
   "foot": [
    "westerbork44.mp4",
-   364
+   424
   ],
   "more": [
    {
     "foot": [
      "westerbork44.mp4",
-     424
+     484
     ]
    },
    {
     "foot": [
      "westerbork44.mp4",
-     484
+     6604
     ]
    }
   ]
