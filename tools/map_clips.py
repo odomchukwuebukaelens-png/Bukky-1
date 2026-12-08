@@ -6,7 +6,7 @@ Needs: <video_dir>/maps/scenes.js (window.buildScenes with one segment per map i
 Writes <video_dir>/media/footage_src/map_<id>.mp4 (colour, 1920x1080, silent).
 """
 import json, os, subprocess, sys
-GAP, LEAD = 0.32, 0.6           # must match build_timeline.py
+GAP, LEAD = float(os.environ.get("GAP", "0.32")), 0.6           # must match build_timeline.py
 ENG = "/home/user/Bukky-1/maps/engine"
 vid = sys.argv[1]; only = set(sys.argv[2:])
 beats = json.load(open(f"{vid}/beats.json", encoding="utf-8"))
