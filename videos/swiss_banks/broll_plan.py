@@ -44,18 +44,18 @@ pools = [
  # Act 1: 1930s Switzerland and Germany
  (10, 25, mix2(Fo(WA, 726, 756, 762, 818, 830, 846, 864, 876, 906, 924, 930, 942, 972, 984) + R(NP, 760, 1260, 24) + R(NP, 4440, 4600, 20)
                + Fo(NS, 1310, 1334, 1382, 1430),
-               S('Paul Grüninger', 'Carl Lutz'))),
+               S('Paul Grüninger'))),
  # Act 2: war, gold, borders
  (26, 49, mix2(R(D, 630, 930, 20) + R(D, 1170, 1300, 25) + Fo(D, 1390, 1460) + R(NS, 1655, 1900, 30) + R(NP, 5130, 5260, 25) + R(NP, 5725, 5810, 20)
                + Fo(PE, 96, 102, 330) + Fo(WA, 594, 612, 636, 660) + R(WB, 64, 700, 60),
                S('Henri Guisan', 'Réduit Swiss army 1940', 'Swiss National Bank Bern', 'Reichsbank gold', 'Walther Funk', 'Emil Puhl',
-                 'Eduard von Steiger', 'Swiss border refugees 1942', 'Carl Lutz', 'Glass House Budapest', 'Gotthard railway', 'Wolfram mine Portugal') + B('Swiss army 1939 mobilization'))),
+                 'Eduard von Steiger', 'Swiss border refugees 1942', 'Carl Lutz', 'Glass House Budapest', 'Gotthard railway', 'Wolfram mine Portugal') + S('Carl Lutz') + B('Swiss army 1939 mobilization'))),
  # Act 3: 1945-1962
  (50, 68, mix2(R(MK, 40, 200, 16) + R(GO, 55, 140, 15) + R(GO, 465, 595, 20) + R(DP, 56, 198, 14) + R(WC, 40, 76, 12) + R(WC, 88, 160, 12)
-               + R(WC, 416, 470, 18) + R(PE, 108, 256, 16),
+               + R(WC, 416, 470, 18),
                S('Walther Funk', 'Emil Puhl') + B('Nuremberg trial 1946'))),
  # Act 4 + epilogue: 1989-2002
- (69, 99, mix2(R(PE, 276, 600, 14) + R(PE, 600, 920, 20) + R(WC, 240, 420, 14) + R(DP, 100, 198, 16) + R(PE, 283, 600, 14) + R(PE, 607, 900, 20) + R(GO, 480, 595, 15),
+ (69, 99, mix2(R(PE, 276, 600, 14) + R(PE, 600, 920, 20) + R(WC, 240, 420, 14) + R(DP, 100, 198, 16) + R(PE, 108, 256, 12) + Fo(WA, 750, 770, 868, 880, 918, 954, 996) + R(PE, 0, 24, 8) + R(WC, 12, 92, 10) + R(WB, 94, 700, 30),
                S('Alfonse D\'Amato', 'Paul Volcker', 'Edgar Bronfman', 'Kaspar Villiger', 'Jean-Pascal Delamuraz', 'Stuart Eizenstat',
                  'Bergier Commission', 'Christoph Meili', 'Paradeplatz Zürich', 'Federal Palace of Switzerland', 'Swiss National Bank Bern', 'Brooklyn federal courthouse'))),
 ]
@@ -63,12 +63,15 @@ BAD = {('naziplan45.mp4', 856), ('naziplan45.mp4', 4460), ('nazistrike43.mp4', 1
 pools = [(a, z, [x for x in p if not ('foot' in x and tuple(x['foot']) in BAD) and (('file' in x and x['file'] not in OVR) or ('foot' in x and free(x)))]) for a, z, p in pools]
 def dur(i): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/wav/beat_{i:03d}.wav'])) + GAP
 use = {}
+USED = []
 def pick(pool, avoid):
     for x in pool:
         k = json.dumps(x, sort_keys=True)
         if x.get('file') and x['file'] in avoid: continue
         if 'foot' in x and tuple(x['foot']) in avoid: continue
         if use.get(k, 0) > 0: continue
+        if 'foot' in x and any(s == x['foot'][0] and abs(tt - x['foot'][1]) < 7 for s, tt in USED): continue
+        if 'foot' in x: USED.append(tuple(x['foot']))
         use[k] = 1
         return dict(x)
 br = {}

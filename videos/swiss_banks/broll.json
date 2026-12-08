@@ -42,39 +42,39 @@
  "2": {
   "foot": [
    "peace58.mp4",
-   318
+   324
   ],
   "more": [
    {
     "foot": [
-     "peace58.mp4",
-     324
+     "wathen36.mp4",
+     1002
     ]
    }
   ]
  },
  "3": {
   "foot": [
-   "wathen36.mp4",
-   1002
+   "peace58.mp4",
+   276
   ],
   "more": [
    {
     "foot": [
-     "wathen36.mp4",
-     1008
-    ]
-   },
-   {
-    "foot": [
-     "peace58.mp4",
-     276
-    ]
-   },
-   {
-    "foot": [
      "peace58.mp4",
      288
+    ]
+   },
+   {
+    "foot": [
+     "wac45.mp4",
+     136
+    ]
+   },
+   {
+    "foot": [
+     "wac45.mp4",
+     148
     ]
    }
   ]
@@ -82,33 +82,33 @@
  "5": {
   "foot": [
    "wac45.mp4",
-   136
+   244
   ]
  },
  "6": {
   "foot": [
    "wac45.mp4",
-   148
+   96
   ],
   "more": [
    {
     "foot": [
-     "wac45.mp4",
-     232
+     "peace58.mp4",
+     168
     ]
    }
   ]
  },
  "7": {
   "foot": [
-   "wac45.mp4",
-   244
+   "peace58.mp4",
+   186
   ],
   "more": [
    {
     "foot": [
-     "wac45.mp4",
-     96
+     "peace58.mp4",
+     198
     ]
    }
   ]
@@ -116,13 +116,13 @@
  "8": {
   "foot": [
    "peace58.mp4",
-   168
+   216
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     186
+     228
     ]
    }
   ]
@@ -149,49 +149,16 @@
    {
     "foot": [
      "wathen36.mp4",
-     762
+     830
     ]
    }
   ]
  },
  "12": {
-  "file": "art_Carl_Lutz_letter_of_protection_jpg.jpg",
-  "title": "File:Carl Lutz letter of protection.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_letter_of_protection.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
-  "more": [
-   {
-    "foot": [
-     "wathen36.mp4",
-     830
-    ]
-   },
-   {
-    "file": "art_Fotoportrait_Carl_Lutz_ca_1913_1920_jpg.jpg",
-    "title": "File:Fotoportrait Carl Lutz (ca. 1913-1920).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Fotoportrait_Carl_Lutz_(ca._1913-1920).jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Unknown authorUnknown author"
-   }
-  ]
- },
- "13": {
-  "more": [
-   {
-    "foot": [
-     "wathen36.mp4",
-     876
-    ]
-   }
-  ]
- },
- "14": {
-  "file": "art_Swiss_Schutzpass_29_April_1944_jpg.jpg",
-  "title": "File:Swiss Schutzpass 29 April 1944.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Swiss_Schutzpass_29_April_1944.jpg",
-  "license": "Public domain",
-  "artist": "Swiss legation in Budapest, signed by Carl Lutz.",
+  "foot": [
+   "wathen36.mp4",
+   876
+  ],
   "more": [
    {
     "foot": [
@@ -207,34 +174,64 @@
    }
   ]
  },
- "15": {
-  "foot": [
-   "wathen36.mp4",
-   972
+ "13": {
+  "more": [
+   {
+    "foot": [
+     "wathen36.mp4",
+     972
+    ]
+   }
   ]
  },
- "16": {
+ "14": {
   "foot": [
    "wathen36.mp4",
    984
-  ]
- },
- "17": {
-  "foot": [
-   "naziplan45.mp4",
-   760
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     784
+     760
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     808
+     784
+    ]
+   }
+  ]
+ },
+ "15": {
+  "foot": [
+   "naziplan45.mp4",
+   808
+  ]
+ },
+ "16": {
+  "foot": [
+   "naziplan45.mp4",
+   832
+  ]
+ },
+ "17": {
+  "foot": [
+   "naziplan45.mp4",
+   880
+  ],
+  "more": [
+   {
+    "foot": [
+     "naziplan45.mp4",
+     904
+    ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     928
     ]
    }
   ]
@@ -242,19 +239,19 @@
  "18": {
   "foot": [
    "naziplan45.mp4",
-   832
+   952
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     880
+     976
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     904
+     1000
     ]
    }
   ]
@@ -262,19 +259,19 @@
  "19": {
   "foot": [
    "naziplan45.mp4",
-   928
+   1024
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     952
+     1048
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     976
+     1072
     ]
    }
   ]
@@ -282,19 +279,19 @@
  "20": {
   "foot": [
    "naziplan45.mp4",
-   1000
+   1096
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     1024
+     1120
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     1048
+     1144
     ]
    }
   ]
@@ -302,13 +299,13 @@
  "21": {
   "foot": [
    "naziplan45.mp4",
-   1072
+   1168
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     1096
+     1192
     ]
    }
   ]
@@ -316,19 +313,19 @@
  "22": {
   "foot": [
    "naziplan45.mp4",
-   1120
+   1216
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     1144
+     1240
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     1168
+     4440
     ]
    }
   ]
@@ -336,19 +333,19 @@
  "23": {
   "foot": [
    "naziplan45.mp4",
-   1192
+   4480
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     1216
+     4500
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     1240
+     4520
     ]
    }
   ]
@@ -356,33 +353,33 @@
  "24": {
   "foot": [
    "naziplan45.mp4",
-   4440
+   4540
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     4480
+     4560
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     4500
+     4580
     ]
    }
   ]
  },
  "25": {
   "foot": [
-   "naziplan45.mp4",
-   4520
+   "nazistrike43.mp4",
+   1310
   ],
   "more": [
    {
     "foot": [
-     "naziplan45.mp4",
-     4540
+     "nazistrike43.mp4",
+     1334
     ]
    }
   ]
@@ -541,30 +538,53 @@
   ]
  },
  "39": {
-  "foot": [
-   "dac43b.mp4",
-   1195
-  ],
+  "file": "art_Carl_Lutz_letter_of_protection_jpg.jpg",
+  "title": "File:Carl Lutz letter of protection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_letter_of_protection.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
   "more": [
    {
     "foot": [
      "dac43b.mp4",
-     1220
+     1195
     ]
    },
    {
     "foot": [
      "dac43b.mp4",
-     1245
+     1220
     ]
    }
   ]
  },
  "40": {
-  "foot": [
-   "dac43b.mp4",
-   1270
-  ],
+  "file": "art_Fotoportrait_Carl_Lutz_ca_1913_1920_jpg.jpg",
+  "title": "File:Fotoportrait Carl Lutz (ca. 1913-1920).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fotoportrait_Carl_Lutz_(ca._1913-1920).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Unknown authorUnknown author",
+  "more": [
+   {
+    "foot": [
+     "dac43b.mp4",
+     1245
+    ]
+   },
+   {
+    "foot": [
+     "dac43b.mp4",
+     1270
+    ]
+   }
+  ]
+ },
+ "41": {
+  "file": "art_Swiss_Schutzpass_29_April_1944_jpg.jpg",
+  "title": "File:Swiss Schutzpass 29 April 1944.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Swiss_Schutzpass_29_April_1944.jpg",
+  "license": "Public domain",
+  "artist": "Swiss legation in Budapest, signed by Carl Lutz.",
   "more": [
    {
     "foot": [
@@ -580,19 +600,12 @@
    }
   ]
  },
- "41": {
-  "file": "Swiss_army_1939_mobilization_0.jpg",
-  "title": "File:Aktivdienst 1939-44 Drag Schw 24 41.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Aktivdienst_1939-44_Drag_Schw_24_41.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Paebi",
+ "42": {
+  "foot": [
+   "dac43b.mp4",
+   1460
+  ],
   "more": [
-   {
-    "foot": [
-     "dac43b.mp4",
-     1460
-    ]
-   },
    {
     "foot": [
      "nazistrike43.mp4",
@@ -601,7 +614,7 @@
    }
   ]
  },
- "42": {
+ "43": {
   "foot": [
    "nazistrike43.mp4",
    1685
@@ -615,12 +628,19 @@
    }
   ]
  },
- "43": {
+ "44": {
   "foot": [
    "nazistrike43.mp4",
    1745
   ],
   "more": [
+   {
+    "file": "Swiss_army_1939_mobilization_0.jpg",
+    "title": "File:Aktivdienst 1939-44 Drag Schw 24 41.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aktivdienst_1939-44_Drag_Schw_24_41.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Paebi"
+   },
    {
     "foot": [
      "nazistrike43.mp4",
@@ -629,7 +649,7 @@
    }
   ]
  },
- "44": {
+ "45": {
   "foot": [
    "nazistrike43.mp4",
    1865
@@ -649,7 +669,7 @@
    }
   ]
  },
- "45": {
+ "46": {
   "foot": [
    "naziplan45.mp4",
    5155
@@ -669,7 +689,7 @@
    }
   ]
  },
- "46": {
+ "47": {
   "foot": [
    "naziplan45.mp4",
    5230
@@ -689,7 +709,7 @@
    }
   ]
  },
- "47": {
+ "48": {
   "foot": [
    "naziplan45.mp4",
    5745
@@ -709,30 +729,10 @@
    }
   ]
  },
- "48": {
+ "49": {
   "foot": [
    "naziplan45.mp4",
    5805
-  ],
-  "more": [
-   {
-    "foot": [
-     "peace58.mp4",
-     330
-    ]
-   },
-   {
-    "foot": [
-     "wathen36.mp4",
-     594
-    ]
-   }
-  ]
- },
- "49": {
-  "foot": [
-   "wathen36.mp4",
-   612
   ]
  },
  "51": {
@@ -983,37 +983,37 @@
   ]
  },
  "70": {
-  "foot": [
-   "peace58.mp4",
-   290
-  ],
+  "file": "art_Paul_A_Volcker_cropped_jpg.jpg",
+  "title": "File:Paul A. Volcker (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul_A._Volcker_(cropped).jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Kenneth C. Zirkel",
   "more": [
    {
-    "file": "art_Paul_A_Volcker_cropped_jpg.jpg",
-    "title": "File:Paul A. Volcker (cropped).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Paul_A._Volcker_(cropped).jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "Kenneth C. Zirkel"
+    "foot": [
+     "peace58.mp4",
+     304
+    ]
    }
   ]
  },
  "71": {
-  "foot": [
-   "peace58.mp4",
-   304
-  ],
+  "file": "art_Edgar_M_Bronfman_1989_jpg.jpg",
+  "title": "File:Edgar M Bronfman 1989.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edgar_M_Bronfman_1989.jpg",
+  "license": "Public domain",
+  "artist": "Thaidigsmann",
   "more": [
-   {
-    "file": "art_Edgar_M_Bronfman_1989_jpg.jpg",
-    "title": "File:Edgar M Bronfman 1989.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Edgar_M_Bronfman_1989.jpg",
-    "license": "Public domain",
-    "artist": "Thaidigsmann"
-   },
    {
     "foot": [
      "peace58.mp4",
      332
+    ]
+   },
+   {
+    "foot": [
+     "peace58.mp4",
+     346
     ]
    }
   ]
@@ -1021,13 +1021,13 @@
  "72": {
   "foot": [
    "peace58.mp4",
-   346
+   360
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     360
+     374
     ]
    }
   ]
@@ -1035,19 +1035,19 @@
  "73": {
   "foot": [
    "peace58.mp4",
-   374
+   388
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     388
+     402
     ]
    },
    {
     "foot": [
      "peace58.mp4",
-     402
+     416
     ]
    }
   ]
@@ -1055,13 +1055,13 @@
  "74": {
   "foot": [
    "peace58.mp4",
-   416
+   430
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     430
+     444
     ]
    }
   ]
@@ -1069,19 +1069,19 @@
  "75": {
   "foot": [
    "peace58.mp4",
-   444
+   458
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     458
+     472
     ]
    },
    {
     "foot": [
      "peace58.mp4",
-     472
+     486
     ]
    }
   ]
@@ -1089,13 +1089,13 @@
  "76": {
   "foot": [
    "peace58.mp4",
-   486
+   500
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     500
+     514
     ]
    }
   ]
@@ -1103,13 +1103,13 @@
  "77": {
   "foot": [
    "peace58.mp4",
-   514
+   528
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     528
+     542
     ]
    }
   ]
@@ -1117,19 +1117,19 @@
  "78": {
   "foot": [
    "peace58.mp4",
-   542
+   556
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     556
+     570
     ]
    },
    {
     "foot": [
      "peace58.mp4",
-     570
+     584
     ]
    }
   ]
@@ -1137,19 +1137,19 @@
  "79": {
   "foot": [
    "peace58.mp4",
-   584
+   598
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     598
+     620
     ]
    },
    {
     "foot": [
      "peace58.mp4",
-     600
+     640
     ]
    }
   ]
@@ -1157,19 +1157,19 @@
  "80": {
   "foot": [
    "peace58.mp4",
-   620
+   660
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     640
+     680
     ]
    },
    {
     "foot": [
      "peace58.mp4",
-     660
+     700
     ]
    }
   ]
@@ -1177,29 +1177,15 @@
  "81": {
   "foot": [
    "peace58.mp4",
-   680
+   720
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     700
+     740
     ]
    },
-   {
-    "foot": [
-     "peace58.mp4",
-     720
-    ]
-   }
-  ]
- },
- "82": {
-  "foot": [
-   "peace58.mp4",
-   740
-  ],
-  "more": [
    {
     "foot": [
      "peace58.mp4",
@@ -1208,7 +1194,7 @@
    }
   ]
  },
- "83": {
+ "82": {
   "foot": [
    "peace58.mp4",
    780
@@ -1219,21 +1205,21 @@
      "peace58.mp4",
      800
     ]
-   },
-   {
-    "foot": [
-     "peace58.mp4",
-     820
-    ]
    }
   ]
  },
- "84": {
+ "83": {
   "foot": [
    "peace58.mp4",
-   840
+   820
   ],
   "more": [
+   {
+    "foot": [
+     "peace58.mp4",
+     840
+    ]
+   },
    {
     "foot": [
      "peace58.mp4",
@@ -1242,7 +1228,7 @@
    }
   ]
  },
- "85": {
+ "84": {
   "foot": [
    "peace58.mp4",
    880
@@ -1253,16 +1239,10 @@
      "peace58.mp4",
      900
     ]
-   },
-   {
-    "foot": [
-     "wac45.mp4",
-     240
-    ]
    }
   ]
  },
- "86": {
+ "85": {
   "foot": [
    "wac45.mp4",
    254
@@ -1279,17 +1259,37 @@
      "wac45.mp4",
      282
     ]
-   },
+   }
+  ]
+ },
+ "86": {
+  "foot": [
+   "wac45.mp4",
+   296
+  ],
+  "more": [
    {
     "foot": [
      "wac45.mp4",
-     296
+     310
     ]
    },
    {
     "foot": [
      "wac45.mp4",
-     310
+     324
+    ]
+   },
+   {
+    "foot": [
+     "wac45.mp4",
+     338
+    ]
+   },
+   {
+    "foot": [
+     "wac45.mp4",
+     352
     ]
    }
   ]
@@ -1297,29 +1297,9 @@
  "87": {
   "foot": [
    "wac45.mp4",
-   324
+   366
   ],
   "more": [
-   {
-    "foot": [
-     "wac45.mp4",
-     338
-    ]
-   }
-  ]
- },
- "88": {
-  "foot": [
-   "wac45.mp4",
-   352
-  ],
-  "more": [
-   {
-    "foot": [
-     "wac45.mp4",
-     366
-    ]
-   },
    {
     "foot": [
      "wac45.mp4",
@@ -1328,182 +1308,202 @@
    }
   ]
  },
- "89": {
+ "88": {
   "foot": [
    "wac45.mp4",
    394
-  ]
- },
- "90": {
-  "foot": [
-   "wac45.mp4",
-   408
   ],
   "more": [
    {
     "foot": [
-     "dp45.mp4",
-     100
+     "wac45.mp4",
+     408
     ]
    },
    {
     "foot": [
-     "dp45.mp4",
-     116
+     "peace58.mp4",
+     120
+    ]
+   }
+  ]
+ },
+ "89": {
+  "foot": [
+   "peace58.mp4",
+   132
+  ]
+ },
+ "90": {
+  "foot": [
+   "peace58.mp4",
+   144
+  ],
+  "more": [
+   {
+    "foot": [
+     "peace58.mp4",
+     156
+    ]
+   },
+   {
+    "foot": [
+     "peace58.mp4",
+     240
     ]
    }
   ]
  },
  "91": {
   "foot": [
-   "dp45.mp4",
-   132
+   "peace58.mp4",
+   252
   ],
   "more": [
    {
     "foot": [
-     "dp45.mp4",
-     148
+     "wathen36.mp4",
+     770
     ]
    },
    {
     "foot": [
-     "dp45.mp4",
-     164
+     "wathen36.mp4",
+     954
     ]
    }
   ]
  },
  "92": {
   "foot": [
-   "dp45.mp4",
-   180
+   "peace58.mp4",
+   0
   ],
   "more": [
    {
     "foot": [
      "peace58.mp4",
-     283
+     8
     ]
    },
    {
     "foot": [
      "peace58.mp4",
-     297
+     16
     ]
    },
    {
     "foot": [
-     "peace58.mp4",
-     311
+     "wac45.mp4",
+     12
     ]
    }
   ]
  },
  "93": {
   "foot": [
-   "peace58.mp4",
-   325
+   "wac45.mp4",
+   22
   ],
   "more": [
    {
     "foot": [
-     "peace58.mp4",
-     339
+     "wac45.mp4",
+     32
     ]
    },
    {
     "foot": [
-     "peace58.mp4",
-     353
+     "wac45.mp4",
+     52
     ]
    },
    {
     "foot": [
-     "peace58.mp4",
-     367
+     "wac45.mp4",
+     62
     ]
    }
   ]
  },
  "95": {
   "foot": [
-   "peace58.mp4",
-   381
+   "wac45.mp4",
+   72
   ],
   "more": [
    {
     "foot": [
-     "peace58.mp4",
-     395
+     "wac45.mp4",
+     82
     ]
    }
   ]
  },
  "96": {
   "foot": [
-   "peace58.mp4",
-   409
+   "westerbork44.mp4",
+   94
   ],
   "more": [
    {
     "foot": [
-     "peace58.mp4",
-     423
+     "westerbork44.mp4",
+     124
     ]
    }
   ]
  },
  "97": {
   "foot": [
-   "peace58.mp4",
-   437
+   "westerbork44.mp4",
+   154
   ],
   "more": [
    {
     "foot": [
-     "peace58.mp4",
-     451
+     "westerbork44.mp4",
+     184
     ]
    },
    {
     "foot": [
-     "peace58.mp4",
-     465
+     "westerbork44.mp4",
+     214
     ]
    }
   ]
  },
  "98": {
   "foot": [
-   "peace58.mp4",
-   479
+   "westerbork44.mp4",
+   244
   ],
   "more": [
    {
     "foot": [
-     "peace58.mp4",
-     493
+     "westerbork44.mp4",
+     274
     ]
    },
    {
     "foot": [
-     "peace58.mp4",
-     507
+     "westerbork44.mp4",
+     304
     ]
    }
   ]
  },
  "99": {
   "foot": [
-   "peace58.mp4",
-   521
+   "westerbork44.mp4",
+   334
   ],
   "more": [
    {
     "foot": [
-     "peace58.mp4",
-     535
+     "westerbork44.mp4",
+     364
     ]
    }
   ]
