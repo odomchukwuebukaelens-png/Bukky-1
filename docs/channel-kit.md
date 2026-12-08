@@ -76,5 +76,5 @@ Sources for the safe-zone figures:
 
 ### Delivered lengths
 - Голокост (Рахунок Голокосту): 25:01
-- Сент-Луїс: ~25:05
+- Сент-Луїс: 25:02
 - Швейцарія: target ≥ 26:30
