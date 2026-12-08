@@ -67,3 +67,14 @@ Sources for the safe-zone figures:
 [async.com](https://async.com/blog/youtube-banner-size/),
 [dev.to/pixotter](https://dev.to/pixotter/youtube-banner-size-exact-dimensions-and-safe-zone-guide-for-2026-5epb),
 [clipchamp](https://clipchamp.com/en/blog/youtube-banner-size-dimensions-format-tips).
+
+## Production rules (from the channel owner)
+
+- Every video: real archive footage first, throughout (not only the opening).
+- Video length 24–32 min, and two consecutive videos never have the same length
+  (e.g. 25 → 26+ → 24 → 25 → 26 → 27). Log each delivered length below.
+
+### Delivered lengths
+- Голокост (Рахунок Голокосту): 25:01
+- Сент-Луїс: ~25:05
+- Швейцарія: target ≥ 26:30
