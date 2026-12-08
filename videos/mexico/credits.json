@@ -730,10 +730,10 @@
  },
  {
   "beat": "048b",
-  "title": "File:Aegopodium podagraria1 ies.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Aegopodium_podagraria1_ies.jpg",
-  "license": "CC BY-SA 3.0",
-  "artist": "Frank Vincentz"
+  "title": "File:Johnson & Browning Map of the United States and Mexico 1859 UTA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johnson_%26_Browning_Map_of_the_United_States_and_Mexico_1859_UTA.jpg",
+  "license": "Public domain",
+  "artist": "\nJohnson &amp; Browning"
  },
  {
   "beat": "050b",
@@ -1204,6 +1204,34 @@
   "artist": "\nHesiquio Iriarte (1820 - 1903) – painter (Mexican) Born in Mexico City. Died in Mexico City. Details on Google Art Proj"
  },
  {
+  "beat": "078c",
+  "title": "File:Map of the mexican central railway and connections... - btv1b53023094c (2 of 2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_mexican_central_railway_and_connections..._-_btv1b53023094c_(2_of_2).jpg",
+  "license": "Public domain",
+  "artist": "\nH. C. Barlow (Chicago). Auteur du texte"
+ },
+ {
+  "beat": "078d",
+  "title": "File:Mexico, mapa de las lineas del Ferrocarril Central Mexicano y conecciones (14169898874).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mexico,_mapa_de_las_lineas_del_Ferrocarril_Central_Mexicano_y_conecciones_(14169898874).jpg",
+  "license": "Public domain",
+  "artist": "Norman B. Leventhal Map Center at the BPL"
+ },
+ {
+  "beat": "079b",
+  "title": "File:Old Mexico and her lost provinces; a journey in Mexico, southern California, and Arizona, by way of Cuba (1883) (14594814447).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Mexico_and_her_lost_provinces;_a_journey_in_Mexico,_southern_California,_and_Arizona,_by_way_of_Cuba_(1883)_(14594814447).jpg",
+  "license": "No restrictions",
+  "artist": "Bishop, William Henry, 1847-1928"
+ },
+ {
+  "beat": "079c",
+  "title": "File:425 of 'Travels in Mexico and Life among the Mexicans ... With 190 illustrations, etc' (11167954086).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:425_of_%27Travels_in_Mexico_and_Life_among_the_Mexicans_..._With_190_illustrations,_etc%27_(11167954086).jpg",
+  "license": "No restrictions",
+  "artist": "The British Library"
+ },
+ {
   "clip": "080",
   "footage": "villa14.mp4",
   "at": 2
@@ -1214,9 +1242,11 @@
   "at": 50
  },
  {
-  "clip": "080c",
-  "footage": "punitive16.mp4",
-  "at": 18
+  "beat": "080c",
+  "title": "File:Francisco I Madero.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Francisco_I_Madero.jpg",
+  "license": "Public domain",
+  "artist": "\nUnknown authorUnknown author"
  },
  {
   "beat": "081",
@@ -1228,12 +1258,14 @@
  {
   "clip": "081b",
   "footage": "punitive16.mp4",
-  "at": 30
+  "at": 18
  },
  {
-  "clip": "081c",
-  "footage": "punitive16.mp4",
-  "at": 42
+  "beat": "081c",
+  "title": "File:AntireelecionistaPosadaDF.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:AntireelecionistaPosadaDF.JPG",
+  "license": "Public domain",
+  "artist": "José Guadalupe Posada"
  },
  {
   "beat": "082",
@@ -1245,7 +1277,7 @@
  {
   "clip": "082b",
   "footage": "punitive16.mp4",
-  "at": 54
+  "at": 30
  },
  {
   "beat": "083",
@@ -1255,49 +1287,59 @@
   "artist": "SMU Central University Libraries"
  },
  {
-  "clip": "083b",
-  "footage": "punitive16.mp4",
-  "at": 66
+  "beat": "083b",
+  "title": "File:Decena trágica.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Decena_tr%C3%A1gica.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Osuna"
  },
  {
   "clip": "083c",
   "footage": "punitive16.mp4",
-  "at": 84
+  "at": 42
  },
  {
-  "clip": "084b",
-  "footage": "punitive16.mp4",
-  "at": 96
+  "beat": "084b",
+  "title": "File:Victoriano Huerta en 1912.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Victoriano_Huerta_en_1912.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "clip": "084c",
   "footage": "punitive16.mp4",
-  "at": 108
+  "at": 54
  },
  {
-  "clip": "085b",
-  "footage": "punitive16.mp4",
-  "at": 120
+  "beat": "085b",
+  "title": "File:Emiliano Zapata4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg",
+  "license": "Public domain",
+  "artist": "Agustín Casasola"
  },
  {
   "clip": "085c",
   "footage": "punitive16.mp4",
-  "at": 138
+  "at": 66
  },
  {
-  "clip": "085d",
-  "footage": "punitive16.mp4",
-  "at": 150
+  "beat": "085d",
+  "title": "File:Cartel de recompensa hacia los revolucionarios.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cartel_de_recompensa_hacia_los_revolucionarios.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "A01209925Christian"
  },
  {
   "clip": "086b",
   "footage": "punitive16.mp4",
-  "at": 168
+  "at": 84
  },
  {
-  "clip": "086c",
-  "footage": "punitive16.mp4",
-  "at": 192
+  "beat": "086c",
+  "title": "File:SS Ypiranga Deck Shot 1911.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:SS_Ypiranga_Deck_Shot_1911.JPG",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "beat": "087",
@@ -1307,19 +1349,23 @@
   "artist": "Template:Tomás Montero Torres"
  },
  {
-  "clip": "087b",
-  "footage": "oil30.mp4",
-  "at": 462
+  "beat": "087b",
+  "title": "File:Decreto Expropiatorio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Decreto_Expropiatorio.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Public domain"
  },
  {
   "clip": "087c",
   "footage": "oil30.mp4",
-  "at": 522
+  "at": 462
  },
  {
-  "clip": "087d",
-  "footage": "oil30.mp4",
-  "at": 562
+  "beat": "087d",
+  "title": "File:General Lázaro Cárdenas del Río.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:General_L%C3%A1zaro_C%C3%A1rdenas_del_R%C3%ADo.jpg",
+  "license": "Public domain",
+  "artist": "Template:Tomás Montero Torres"
  },
  {
   "beat": "088",
@@ -1331,92 +1377,108 @@
  {
   "clip": "088b",
   "footage": "oil30.mp4",
-  "at": 782
+  "at": 522
  },
  {
-  "clip": "088c",
-  "footage": "oil30.mp4",
-  "at": 962
+  "beat": "088c",
+  "title": "File:Acercamiento a monumento a Lázaro Cárdenas en Parque España.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Acercamiento_a_monumento_a_L%C3%A1zaro_C%C3%A1rdenas_en_Parque_Espa%C3%B1a.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "LEG95"
  },
  {
   "clip": "089b",
   "footage": "oil30.mp4",
-  "at": 982
+  "at": 562
  },
  {
-  "clip": "089c",
-  "footage": "oil30.mp4",
-  "at": 1002
+  "beat": "089c",
+  "title": "File:Fuente de Petróleos - Ciudad de México.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fuente_de_Petr%C3%B3leos_-_Ciudad_de_M%C3%A9xico.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Juan Carlos Fonseca Mata"
  },
  {
   "clip": "089d",
-  "footage": "fdr42.mp4",
-  "at": 150
+  "footage": "oil30.mp4",
+  "at": 782
  },
  {
-  "clip": "090b",
-  "footage": "fdr42.mp4",
-  "at": 168
+  "beat": "090b",
+  "title": "File:BraceroProgram.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BraceroProgram.jpg",
+  "license": "Public domain",
+  "artist": "Dorothea Lange, working for the US Government."
  },
  {
   "clip": "090c",
-  "footage": "fdr42.mp4",
-  "at": 186
+  "footage": "labor50.mp4",
+  "at": 8
  },
  {
-  "clip": "090d",
-  "footage": "fdr42.mp4",
-  "at": 204
+  "beat": "090d",
+  "title": "File:Bracero Workers.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bracero_Workers.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Oregon State University"
  },
  {
   "clip": "090e",
-  "footage": "fdr42.mp4",
-  "at": 222
+  "footage": "labor50.mp4",
+  "at": 14
  },
  {
   "clip": "092b",
   "footage": "punitive16.mp4",
-  "at": 204
+  "at": 96
  },
  {
-  "clip": "092c",
-  "footage": "punitive16.mp4",
-  "at": 216
+  "beat": "092c",
+  "title": "File:1A1182101XVIII004 (15248753765).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1A1182101XVIII004_(15248753765).jpg",
+  "license": "No restrictions",
+  "artist": "Université de Caen Basse-Normandie"
  },
  {
   "clip": "092d",
   "footage": "punitive16.mp4",
-  "at": 240
+  "at": 108
  },
  {
-  "clip": "092e",
-  "footage": "punitive16.mp4",
-  "at": 252
+  "beat": "092e",
+  "title": "File:Thomas Woodrow Wilson, Harris & Ewing bw photo portrait, 1919 (cropped) c.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Woodrow_Wilson,_Harris_%26_Ewing_bw_photo_portrait,_1919_(cropped)_c.jpg",
+  "license": "Public domain",
+  "artist": "Harris &amp; Ewing"
  },
  {
   "clip": "093b",
   "footage": "punitive16.mp4",
-  "at": 264
+  "at": 120
  },
  {
-  "clip": "093c",
-  "footage": "punitive16.mp4",
-  "at": 276
+  "beat": "093c",
+  "title": "File:View of Columbus, New Mexico atop a hill at Pancho Villa State Park.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Columbus,_New_Mexico_atop_a_hill_at_Pancho_Villa_State_Park.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "NewMexConnorMcDavidFan"
  },
  {
   "clip": "094b",
   "footage": "punitive16.mp4",
-  "at": 300
+  "at": 138
  },
  {
-  "clip": "094c",
-  "footage": "punitive16.mp4",
-  "at": 312
+  "beat": "094c",
+  "title": "File:Herbert Jermain Slocum circa 1915.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Herbert_Jermain_Slocum_circa_1915.jpg",
+  "license": "Public domain",
+  "artist": "Bain"
  },
  {
   "clip": "094d",
   "footage": "punitive16.mp4",
-  "at": 324
+  "at": 150
  },
  {
   "beat": "096",
