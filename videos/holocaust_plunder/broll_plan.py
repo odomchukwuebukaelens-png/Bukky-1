@@ -58,22 +58,22 @@ pools = [
                  'Hamburg_Hafen_LABW_Staatsarchiv_Freiburg_W_134_Nr_016731', 'Hamburg_Hafen_LABW_Staatsarchiv_Freiburg_W_134_Nr_016718', 'Hamburg_Hafen_Hochbahnhof', 'Hamburg_Hafen_Blick',
                  'Bundesarchiv_Bild_101I_168_0894_22A', 'Bundesarchiv_Bild_101I_168_0895_02A', 'Bundesarchiv_Bild_101I_168_0895_03A', 'Bundesarchiv_Bild_101I_168_0895_05A',
                  'Bundesarchiv_Bild_101I_168_0895_06A', 'Bundesarchiv_Bild_101I_168_0895_10A', 'Bundesarchiv_Bild_101I_168_0895_15A', 'Bundesarchiv_Bild_101I_168_0895_16A'),
-              Fo('nazistrike43', 2190, 2196, 2402, 2408, 2432, 2438, 2135, 2105, 1830, 1865) + Fo('westerbork44', 604, 1324, 1384, 2404, 1504, 1864))),
+              Fo('nazistrike43', 2190, 2196, 2402, 2408, 2432, 2438, 2135, 2105, 1830, 1865) + Fo('westerbork44', 604, 1324, 1384, 2404, 1504, 1864, 664, 724, 784, 1264, 904, 964))),
  (61, 66, Fo('westerbork44', 64, 124, 184, 304, 364, 424, 484, 544, 6604, 6664, 6724, 6784, 245, 845)),
  # 1942-1945: Aktion Reinhard, Kanada, Reichsbank, Melmer, Monowitz
- (67, 82, mix(Fo('merkers45', 207, 213, 219, 225, 231, 237) + Fo('deathmills45', 458, 464, 470, 476, 482, 488, 496, 504, 512, 104, 381, 122, 142, 884, 904, 924, 1042),
+ (67, 82, mix(Fo('merkers45', 207, 213, 219, 225, 231, 237) + Fo('deathmills45', 458, 464, 470, 476, 482, 488, 496, 504, 512, 104, 381, 122, 142, 884, 904, 924, 1042, 944, 1004, 1184, 1164, 1204),
               Fi('Bundesarchiv_Bild_183_S41858', 'Sobibor_extermination', 'DistriktLublinLager', 'Auschwitz_Birkenau_Complex',
                  'Birkenau_Extermination_Camp', 'Auschwitz_II_Birkenau_Death_Camp_Railway', 'Bundesarchiv_Bild_183_N0827',
                  'Buchenwald_Property', 'Schachtanlage_Merkers', 'AUSCHWITZ_III'))),
  # answer + epilogue
  (83, 95, mix(Fi('Defendants_in_the_dock', 'Emblem_of_the_International', 'A_N_Trainin', 'Israel_Railways_Esslingen',
              'Neue_Synagoge_Berlin_Mitte', 'Albert_Gleizes', 'Hermann_Goering_Nuremberg_2'),
-             Fo('merkers45', 42, 50, 58, 66, 98, 106, 113, 120) + Fo('deathmills45', 1125, 1145, 1165, 1185, 1205))),
+             Fo('merkers45', 42, 50, 58, 66, 98, 106, 113, 120, 368, 378, 392, 408, 424) + Fo('deathmills45', 1125, 1145, 1165, 1185, 1205))),
 ]
 pools.insert(-1, (83, 86, [x for a, _, p in pools if a < 83 for x in p]))
 pools = [(a, z, [x for x in p if ('file' in x and x['file'] not in OVR) or ('foot' in x and free(x))]) for a, z, p in pools]
 
-def dur(i): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/beats/beat_{i:03d}.mp3'])) + 0.32
+def dur(i): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/beats/beat_{i:03d}.mp3'])) + 0.8
 use = {}
 def pick(pool, avoid):
     for x in pool:

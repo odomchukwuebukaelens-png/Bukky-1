@@ -70,6 +70,11 @@
   "at": 4660
  },
  {
+  "clip": "005b",
+  "footage": "naziplan45.mp4",
+  "at": 4675
+ },
+ {
   "clip": "006b",
   "footage": "naziplan45.mp4",
   "at": 4685
@@ -698,107 +703,105 @@
   "artist": "AnonymousUnknown author"
  },
  {
-  "beat": "050b",
-  "title": "File:Bundesarchiv Bild 146-1969-067-10, Alfred Rosenberg.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1969-067-10,_Alfred_Rosenberg.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "artist": "Unknown authorUnknown author"
- },
- {
-  "clip": "050c",
+  "clip": "050b",
   "footage": "nazistrike43.mp4",
   "at": 2105
  },
  {
-  "beat": "050d",
+  "beat": "050c",
   "title": "File:Affiche 18-10-1940.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Affiche_18-10-1940.jpg",
   "license": "Public domain",
   "artist": "Autorités allemandes d'occupation, 1940"
  },
  {
-  "clip": "050e",
+  "clip": "050d",
   "footage": "nazistrike43.mp4",
   "at": 1830
  },
  {
-  "beat": "051b",
+  "beat": "050e",
   "title": "File:Bundesarchiv Bild 183-B10919, Frankreich, Internierungslager Drancy.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B10919,_Frankreich,_Internierungslager_Drancy.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": "Wisch"
  },
  {
-  "clip": "051c",
+  "clip": "051b",
   "footage": "nazistrike43.mp4",
   "at": 1865
  },
  {
-  "beat": "052b",
+  "beat": "051c",
   "title": "File:Westerbork camp 1940-1945.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Westerbork_camp_1940-1945.jpg",
   "license": "Public domain",
   "artist": "UK Army"
  },
  {
-  "clip": "052c",
-  "footage": "naziplan45.mp4",
-  "at": 5885
+  "clip": "052b",
+  "footage": "westerbork44.mp4",
+  "at": 604
  },
  {
-  "beat": "052d",
+  "beat": "052c",
   "title": "File:Hut-AnneFrank-Westerbork.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Hut-AnneFrank-Westerbork.jpg",
   "license": "Public domain",
   "artist": "Blacknight"
  },
  {
-  "clip": "052e",
-  "footage": "naziplan45.mp4",
-  "at": 5960
+  "clip": "052d",
+  "footage": "westerbork44.mp4",
+  "at": 1324
  },
  {
-  "beat": "053b",
+  "beat": "052e",
   "title": "File:Biala Podlaska - likwidacja getta - 1942.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Biala_Podlaska_-_likwidacja_getta_-_1942.jpg",
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
  },
  {
-  "clip": "053c",
-  "footage": "naziplan45.mp4",
-  "at": 6005
+  "clip": "053b",
+  "footage": "westerbork44.mp4",
+  "at": 1384
  },
  {
-  "beat": "053d",
+  "beat": "053c",
   "title": "File:Lubelszczyna marzec 1942 Żydzi w drodze do obozu zagłady w Bełżcu.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Lubelszczyna_marzec_1942_%C5%BBydzi_w_drodze_do_obozu_zag%C5%82ady_w_Be%C5%82%C5%BCcu.jpg",
   "license": "Public domain",
   "artist": "nieznany/unknown"
  },
  {
-  "clip": "054b",
-  "footage": "naziplan45.mp4",
-  "at": 6045
+  "clip": "053d",
+  "footage": "westerbork44.mp4",
+  "at": 2404
  },
  {
-  "beat": "054c",
+  "beat": "054b",
   "title": "File:Deportation to Treblinka from ghetto in Siedlce 1942.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Deportation_to_Treblinka_from_ghetto_in_Siedlce_1942.jpg",
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
  },
  {
-  "clip": "054d",
-  "footage": "naziplan45.mp4",
-  "at": 6085
+  "clip": "054c",
+  "footage": "westerbork44.mp4",
+  "at": 1504
  },
  {
-  "beat": "054e",
+  "beat": "054d",
   "title": "File:Umschlagplatz loading.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Umschlagplatz_loading.jpg",
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "054e",
+  "footage": "westerbork44.mp4",
+  "at": 1864
  },
  {
   "beat": "055",
@@ -808,16 +811,16 @@
   "artist": "Unknown authorUnknown author"
  },
  {
-  "clip": "055b",
-  "footage": "naziplan45.mp4",
-  "at": 6125
- },
- {
-  "beat": "055c",
+  "beat": "055b",
   "title": "File:Hans Biebow trial.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Hans_Biebow_trial.jpg",
   "license": "Public domain",
   "artist": "nieznany/unknown"
+ },
+ {
+  "clip": "055c",
+  "footage": "westerbork44.mp4",
+  "at": 664
  },
  {
   "beat": "056b",
@@ -827,25 +830,21 @@
   "artist": "nieznany/unknown"
  },
  {
-  "beat": "056c",
+  "clip": "056c",
+  "footage": "westerbork44.mp4",
+  "at": 724
+ },
+ {
+  "beat": "057b",
   "title": "File:Hamburg- Hafen - LABW - Staatsarchiv Freiburg W 134 Nr. 016731.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Hamburg-_Hafen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._016731.jpg",
   "license": "CC BY 4.0",
   "artist": "?"
  },
  {
-  "beat": "057b",
-  "title": "File:Hamburg- Hafen - LABW - Staatsarchiv Freiburg W 134 Nr. 016718.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hamburg-_Hafen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._016718.jpg",
-  "license": "CC BY 4.0",
-  "artist": "?"
- },
- {
-  "beat": "057c",
-  "title": "File:Bundesarchiv Bild 101I-168-0895-05A, Griechenland, Saloniki, Erfassung von Juden.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-168-0895-05A,_Griechenland,_Saloniki,_Erfassung_von_Juden.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "artist": "Dick"
+  "clip": "057c",
+  "footage": "westerbork44.mp4",
+  "at": 784
  },
  {
   "beat": "058",
@@ -856,10 +855,39 @@
  },
  {
   "beat": "058b",
-  "title": "File:Burchardkai-Nacht-(Hamburg)-msu-2021-4873-.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Burchardkai-Nacht-(Hamburg)-msu-2021-4873-.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Matthias Süßen"
+  "title": "File:Hamburg- Hafen - LABW - Staatsarchiv Freiburg W 134 Nr. 016718.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamburg-_Hafen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._016718.jpg",
+  "license": "CC BY 4.0",
+  "artist": "?"
+ },
+ {
+  "clip": "058c",
+  "footage": "westerbork44.mp4",
+  "at": 1264
+ },
+ {
+  "beat": "058d",
+  "title": "File:Bundesarchiv Bild 101I-168-0895-03A, Griechenland, Saloniki, Erfassung von Juden (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-168-0895-03A,_Griechenland,_Saloniki,_Erfassung_von_Juden_(cropped).jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Dick"
+ },
+ {
+  "clip": "059b",
+  "footage": "westerbork44.mp4",
+  "at": 904
+ },
+ {
+  "beat": "059c",
+  "title": "File:Bundesarchiv Bild 101I-168-0895-05A, Griechenland, Saloniki, Erfassung von Juden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-168-0895-05A,_Griechenland,_Saloniki,_Erfassung_von_Juden.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Dick"
+ },
+ {
+  "clip": "059d",
+  "footage": "westerbork44.mp4",
+  "at": 964
  },
  {
   "beat": "060",
@@ -1046,21 +1074,28 @@
   "artist": "Unknown authorUnknown author"
  },
  {
-  "clip": "073b",
+  "clip": "072d",
   "footage": "deathmills45.mp4",
   "at": 470
  },
  {
-  "beat": "073c",
+  "beat": "073b",
   "title": "File:Schachtanlage Merkers.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Schachtanlage_Merkers.jpg",
   "license": "Public domain",
   "artist": "Cpl. Donald R. Ornitz, Photographer - American Commission For the Protection and Salvage of Artistic and Historic Monume"
  },
  {
-  "clip": "073d",
+  "clip": "073c",
   "footage": "deathmills45.mp4",
   "at": 476
+ },
+ {
+  "beat": "073d",
+  "title": "File:AUSCHWITZ III.png",
+  "page": "https://commons.wikimedia.org/wiki/File:AUSCHWITZ_III.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "HEROMAX"
  },
  {
   "beat": "075",
@@ -1070,47 +1105,39 @@
   "artist": "Unknown authorUnknown author"
  },
  {
-  "beat": "075b",
-  "title": "File:AUSCHWITZ III.png",
-  "page": "https://commons.wikimedia.org/wiki/File:AUSCHWITZ_III.png",
-  "license": "CC BY-SA 3.0",
-  "artist": "HEROMAX"
- },
- {
-  "clip": "075c",
+  "clip": "075b",
   "footage": "deathmills45.mp4",
   "at": 482
  },
  {
-  "beat": "076b",
-  "title": "File:IG-Farben-Haus.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:IG-Farben-Haus.jpg",
-  "license": "CC BY-SA 3.0",
-  "artist": "Sith Cookie"
- },
- {
-  "clip": "076c",
+  "clip": "075c",
   "footage": "deathmills45.mp4",
   "at": 488
  },
  {
-  "beat": "076d",
-  "title": "File:2 Birkenau 3.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:2_Birkenau_3.JPG",
-  "license": "CC BY-SA 3.0",
-  "artist": "Silar"
- },
- {
-  "clip": "077b",
+  "clip": "076b",
   "footage": "deathmills45.mp4",
   "at": 496
  },
  {
-  "beat": "077c",
-  "title": "File:Auschwitz I (22 May 2010) b.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_I_(22_May_2010)_b.jpg",
-  "license": "CC BY 2.0",
-  "artist": "File:Auschwitz I (22 May 2010).jpg: xiquinhosilva\nderivative work: Georgfotoart"
+  "clip": "076c",
+  "footage": "deathmills45.mp4",
+  "at": 504
+ },
+ {
+  "clip": "076d",
+  "footage": "deathmills45.mp4",
+  "at": 512
+ },
+ {
+  "clip": "077b",
+  "footage": "deathmills45.mp4",
+  "at": 104
+ },
+ {
+  "clip": "077c",
+  "footage": "deathmills45.mp4",
+  "at": 381
  },
  {
   "beat": "079",
@@ -1122,97 +1149,97 @@
  {
   "clip": "079b",
   "footage": "deathmills45.mp4",
-  "at": 504
+  "at": 142
  },
  {
   "clip": "079c",
   "footage": "deathmills45.mp4",
-  "at": 512
+  "at": 884
  },
  {
   "clip": "080b",
   "footage": "deathmills45.mp4",
-  "at": 104
+  "at": 904
  },
  {
   "clip": "080c",
   "footage": "deathmills45.mp4",
-  "at": 381
+  "at": 924
  },
  {
   "clip": "081b",
   "footage": "deathmills45.mp4",
-  "at": 122
+  "at": 1042
  },
  {
   "clip": "081c",
   "footage": "deathmills45.mp4",
-  "at": 142
+  "at": 944
  },
  {
   "clip": "081d",
   "footage": "deathmills45.mp4",
-  "at": 884
+  "at": 1004
  },
  {
   "clip": "082b",
   "footage": "deathmills45.mp4",
-  "at": 904
+  "at": 1184
  },
  {
   "clip": "082c",
   "footage": "deathmills45.mp4",
-  "at": 924
+  "at": 1164
  },
  {
   "clip": "082d",
   "footage": "deathmills45.mp4",
-  "at": 1042
+  "at": 1204
  },
  {
   "clip": "084b",
   "footage": "naziplan45.mp4",
-  "at": 4952
+  "at": 3400
  },
  {
   "clip": "084c",
   "footage": "naziplan45.mp4",
-  "at": 3400
+  "at": 3430
  },
  {
   "clip": "084d",
   "footage": "naziplan45.mp4",
-  "at": 3430
+  "at": 3448
  },
  {
   "clip": "085b",
   "footage": "naziplan45.mp4",
-  "at": 3448
+  "at": 3462
  },
  {
   "clip": "085c",
   "footage": "naziplan45.mp4",
-  "at": 3462
+  "at": 1580
  },
  {
   "clip": "086b",
   "footage": "naziplan45.mp4",
-  "at": 1580
+  "at": 3352
  },
  {
   "clip": "086c",
   "footage": "naziplan45.mp4",
-  "at": 3352
+  "at": 3305
  },
  {
   "clip": "086d",
   "footage": "naziplan45.mp4",
-  "at": 3305
+  "at": 3842
  },
  {
   "clip": "086e",
   "footage": "naziplan45.mp4",
-  "at": 3842
+  "at": 3860
  },
  {
   "beat": "088b",
@@ -1315,22 +1342,22 @@
  },
  {
   "clip": "094b",
-  "footage": "deathmills45.mp4",
-  "at": 1125
+  "footage": "merkers45.mp4",
+  "at": 368
  },
  {
   "clip": "094c",
-  "footage": "deathmills45.mp4",
-  "at": 1145
+  "footage": "merkers45.mp4",
+  "at": 378
  },
  {
   "clip": "095b",
-  "footage": "deathmills45.mp4",
-  "at": 1165
+  "footage": "merkers45.mp4",
+  "at": 392
  },
  {
   "clip": "095c",
-  "footage": "deathmills45.mp4",
-  "at": 1185
+  "footage": "merkers45.mp4",
+  "at": 408
  }
 ]

@@ -9,7 +9,7 @@ import json, os, re, shutil, subprocess, sys
 from collections import defaultdict
 from PIL import Image
 
-GAP = 0.32          # silence between beats (s)
+GAP = float(os.environ.get("GAP", "0.32"))  # silence between beats (s)
 LEAD = 0.6          # silence before first beat
 TAIL = 2.5          # hold after last beat
 
