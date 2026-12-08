@@ -5,6 +5,7 @@ beats = json.load(open('beats.json'))
 fp = json.load(open('footage_plan.json'))
 ov = json.load(open('photo_overrides.json')) if os.path.exists('photo_overrides.json') else {}
 AS = json.load(open('media/photos/art_search.json'))
+SJ = json.load(open('media/photos/search.json'))
 def Fo(src, *ts): return [{"foot": [src + ('' if '.' in src else '.mp4'), t]} for t in ts]
 def R(src, a, b, step=8): return Fo(src, *range(a, b, step))
 def Fq(*qs):
@@ -29,26 +30,32 @@ NP, NS, D, WB, WA, PE, WC, MK, GO, DP, DM = ('naziplan45', 'nazistrike43', 'dac4
 OVR = {v['file'] for v in ov.values() if isinstance(v, dict) and 'file' in v}
 OVR |= {next((c['file'] for c in AS.get(b['params']['q'], []) if isinstance(c, dict) and c.get('file') and os.path.exists('media/photos/' + c['file'])), None) for b in beats if b['type'] == 'photo' and str(b['id']) not in ov}
 PH = [k for k in AS if k.startswith('s ')]
-def S(*names): return Fq(*['s ' + n for n in names])
+WL = {'art_Swiss_Schutzpass_29_April_1944_jpg.jpg', 'art_Carl_Lutz_letter_of_protection_jpg.jpg', 'art_Emil_Puhl_DPLA_d8e6aa21103c624978288df3115ed0bd_jpg.jpg',
+      'art_Bundesarchiv_Bild_183_H29131_Reichsbank_Sitzung_der_Transfer.jpg', 'art_Walther_Funk_portrait_jpg.jpg', 'art_Guisan_Visp_1942_D2_8916_jpg.jpg',
+      'art_Guisan_in_Liestal_D2_7531_jpg.jpg', 'art_Guisan_Soldatenweihnacht_1944_jpg.jpg', 'art_Eduard_von_Steiger_Portrait_dans_l_annuaire_des_Autorit_s_f_.jpg',
+      'art_Edgar_M_Bronfman_1989_jpg.jpg', 'art_Paul_A_Volcker_cropped_jpg.jpg', 'art_Gedenktafel_f_r_Paul_Gr_ninger_Au_SG_jpg.jpg',
+      'art_Alfonse_D_Amato_news_conference_RIT_NandE_Vol18Num4_1986_Oct.jpg', 'art_Fotoportrait_Carl_Lutz_ca_1913_1920_jpg.jpg'}
+def S(*names): return [x for x in Fq(*['s ' + n for n in names]) if x['file'] in WL]
+def B(*qs): return [{"file": v[0]['file'], **{k: v[0].get(k, '') for k in ('title', 'page', 'license', 'artist')}} for q in qs for v in [SJ.get(q, [])] if v and isinstance(v[0], dict) and v[0].get('file') and os.path.exists('media/photos/' + v[0]['file'])]
 pools = [
  # cold open (Zurich 1997) + titles: Swiss streets, banks' city, gold
- (0, 9, mix2(Fo(WC, 104, 112, 120, 128, 216, 228) + Fo(PE, 312, 318, 324) + Fo(MK, 212, 220) + Fo(WA, 1002, 1008) + Fo(PE, 276, 288),
+ (0, 9, mix2(Fo(WC, 104, 112, 120, 128, 216, 228) + Fo(PE, 312, 318, 324) + Fo(MK, 212, 220) + Fo(WA, 1002, 1008) + Fo(PE, 276, 288) + Fo(WC, 136, 148, 232, 244, 96) + Fo(PE, 168, 186, 198, 216, 228) + Fo(WA, 948, 960, 990),
              S('Christoph Meili', 'Paradeplatz Zürich', 'Union Bank of Switzerland Bahnhofstrasse', 'Credit Suisse Paradeplatz'))),
  # Act 1: 1930s Switzerland and Germany
  (10, 25, mix2(Fo(WA, 726, 756, 762, 818, 830, 846, 864, 876, 906, 924, 930, 942, 972, 984) + R(NP, 760, 1260, 24) + R(NP, 4440, 4600, 20)
                + Fo(NS, 1310, 1334, 1382, 1430),
-               S('Geneva 1930s', 'Swiss franc 1930s banknote', 'Swiss Banking Act 1934', 'Kristallnacht', 'J-Stempel', 'Paul Grüninger', 'Heinrich Rothmund'))),
+               S('Paul Grüninger', 'Carl Lutz'))),
  # Act 2: war, gold, borders
  (26, 49, mix2(R(D, 630, 930, 20) + R(D, 1170, 1300, 25) + Fo(D, 1390, 1460) + R(NS, 1655, 1900, 30) + R(NP, 5130, 5260, 25) + R(NP, 5725, 5810, 20)
                + Fo(PE, 96, 102, 330) + Fo(WA, 594, 612, 636, 660) + R(WB, 64, 700, 60),
                S('Henri Guisan', 'Réduit Swiss army 1940', 'Swiss National Bank Bern', 'Reichsbank gold', 'Walther Funk', 'Emil Puhl',
-                 'Eduard von Steiger', 'Swiss border refugees 1942', 'Carl Lutz', 'Glass House Budapest', 'Gotthard railway', 'Wolfram mine Portugal'))),
+                 'Eduard von Steiger', 'Swiss border refugees 1942', 'Carl Lutz', 'Glass House Budapest', 'Gotthard railway', 'Wolfram mine Portugal') + B('Swiss army 1939 mobilization'))),
  # Act 3: 1945-1962
  (50, 68, mix2(R(MK, 40, 200, 16) + R(GO, 55, 140, 15) + R(GO, 465, 595, 20) + R(DP, 56, 198, 14) + R(WC, 40, 76, 12) + R(WC, 88, 160, 12)
                + R(WC, 416, 470, 18) + R(PE, 108, 256, 16),
-               S('Washington Agreement 1946', 'Walther Funk Nuremberg', 'displaced persons camp Jewish', 'Auschwitz Birkenau gate', 'Bern Bundeshaus 1950s'))),
+               S('Walther Funk', 'Emil Puhl') + B('Nuremberg trial 1946'))),
  # Act 4 + epilogue: 1989-2002
- (69, 99, mix2(R(PE, 276, 600, 14) + R(PE, 600, 920, 20) + R(WC, 240, 420, 14) + R(WA, 1014, 1100, 8) + R(DP, 100, 198, 16) + R(MK, 440, 480, 10),
+ (69, 99, mix2(R(PE, 276, 600, 14) + R(PE, 600, 920, 20) + R(WC, 240, 420, 14) + R(WA, 1014, 1100, 8) + R(DP, 100, 198, 16) + R(MK, 440, 480, 10) + R(PE, 283, 600, 14) + R(PE, 607, 900, 20) + R(GO, 480, 595, 15),
                S('Alfonse D\'Amato', 'Paul Volcker', 'Edgar Bronfman', 'Kaspar Villiger', 'Jean-Pascal Delamuraz', 'Stuart Eizenstat',
                  'Bergier Commission', 'Christoph Meili', 'Paradeplatz Zürich', 'Federal Palace of Switzerland', 'Swiss National Bank Bern', 'Brooklyn federal courthouse'))),
 ]
