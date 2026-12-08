@@ -46,7 +46,7 @@ pools = [
  # 1938: Anschluss, registration, Evian, pogrom, levy
  (28, 41, mix(Fo(NP, 4440, 4450, 4465, 4570, 4580, 4598, 4720, 4735, 4745, 4895, 4930, 4960, 4975, 4990, 5045) + Fo('nazistrike43', 994, 1002, 1058, 1086, 1090, 1122, 1126),
               Fi('Bundesarchiv_Bild_146_1988_078_07', 'Bundesarchiv_Bild_146_1972_033_39', 'Bundesarchiv_Bild_146_1979_046_20',
-                 'Bundesarchiv_Bild_146_1979_046_21', 'CharlottenburgFasanenstra', 'Berlin_Neue_Synagoge_Innenansicht',
+                 'Bundesarchiv_Bild_146_1979_046_21', 'CharlottenburgFasanenstra', 'L_rrach_Gurs', 'Hamburg_Hafen_LABW_Staatsarchiv_Freiburg_W_134_Nr_016731', 'Berlin_Neue_Synagoge_Innenansicht',
                  'British_Jews_protest', 'Bundesarchiv_Bild_183_1987_0928', 'Anschluss_Heldenplatz1', 'Jewish_refugees_in_Sos'))),
  # war begins
  (42, 42, Fo(NP, 5130, 5165, 5200, 5245, 5725, 5765, 5805) + Fo('nazistrike43', 1655, 1712, 1745, 1890)),
