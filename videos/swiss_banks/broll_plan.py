@@ -55,11 +55,11 @@ pools = [
                + R(WC, 416, 470, 18),
                S('Walther Funk', 'Emil Puhl') + B('Nuremberg trial 1946'))),
  # Act 4 + epilogue: 1989-2002
- (69, 99, mix2(R(PE, 276, 600, 14) + R(PE, 600, 920, 20) + R(WC, 240, 420, 14) + R(DP, 100, 198, 16) + R(PE, 108, 256, 12) + Fo(WA, 750, 770, 868, 880, 918, 954, 996) + R(PE, 0, 24, 8) + R(WC, 12, 92, 10) + R(WB, 94, 700, 30),
+ (69, 99, mix2(R(PE, 276, 600, 14) + R(PE, 600, 920, 20) + R(WC, 240, 420, 14) + R(DP, 100, 198, 16) + R(PE, 108, 256, 12) + Fo(WA, 750, 770, 868, 880, 918, 954, 996) + R(WC, 12, 92, 10) + R(WB, 94, 700, 30),
                S('Alfonse D\'Amato', 'Paul Volcker', 'Edgar Bronfman', 'Kaspar Villiger', 'Jean-Pascal Delamuraz', 'Stuart Eizenstat',
                  'Bergier Commission', 'Christoph Meili', 'Paradeplatz Zürich', 'Federal Palace of Switzerland', 'Swiss National Bank Bern', 'Brooklyn federal courthouse'))),
 ]
-BAD = {('naziplan45.mp4', 856), ('naziplan45.mp4', 4460), ('nazistrike43.mp4', 1775), ('nazistrike43.mp4', 1805)}
+BAD = {('wac45.mp4', x) for x in (272, 274, 276, 278, 282, 338, 340, 342, 406, 408, 410, 412, 472, 474, 476, 80, 82, 84, 76, 78)} | {('naziplan45.mp4', 856), ('naziplan45.mp4', 4460), ('nazistrike43.mp4', 1775), ('nazistrike43.mp4', 1805)}
 pools = [(a, z, [x for x in p if not ('foot' in x and tuple(x['foot']) in BAD) and (('file' in x and x['file'] not in OVR) or ('foot' in x and free(x)))]) for a, z, p in pools]
 def dur(i): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/wav/beat_{i:03d}.wav'])) + GAP
 use = {}
