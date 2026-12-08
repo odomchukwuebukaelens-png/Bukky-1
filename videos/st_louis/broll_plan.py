@@ -28,32 +28,32 @@ OVR = {v['file'] for v in ov.values() if isinstance(v, dict) and 'file' in v}
 OVR |= {AS[b['params']['q']][0]['file'] for b in beats if b['type'] == 'photo' and str(b['id']) not in ov and AS.get(b['params']['q'])}
 pools = [
  # cold open, June 1939: America, Roosevelt, the passengers' telegram
- (0, 8, mix2(Fo(E, 442, 456, 470, 484, 498, 512, 526, 540) + Fo(F, 72, 86, 100, 114, 140, 154) + Fo(W, 1442, 1746),
+ (0, 8, mix2(Fo(E, 442, 498, 540) + Fo(F, 72, 114, 154) + Fo(K, 137, 167, 202) + Fo(W, 1022, 1082),
              Fq('MS St. Louis Havana harbor 1939', 'x Miami', 'x Cuba–United States relations'))),
  # Act 1: Germany Nov 1938 - May 1939
- (9, 22, mix2(Fo(NP, 4572, 4582, 4594, 4602, 4652, 4662, 4676, 4702, 4772, 4792, 4802, 4812, 4832, 4842, 4862, 4872, 4892, 4902, 4922, 4932, 4952, 4962,
-                 5052, 5132, 5142, 5152, 5172, 5182, 5192, 5202, 5222, 5232, 5242) + Fo(NS, 1310, 1322, 1334, 1382, 1394, 1418, 1430, 1442),
+ (9, 22, mix2(Fo(NP, 4572, 4594, 4602, 4652, 4662, 4676, 4702, 4772, 4792, 4802, 4812, 4832, 4842, 4862, 4872, 4892, 4902, 4922, 4932, 4952, 4962,
+                 5052, 5132, 5142, 5152, 5172, 5182, 5202, 5222, 5232, 5242) + Fo(NS, 1310, 1322, 1334, 1382, 1430, 1442),
               Fq('Kristallnacht 1938 Jewish shop destroyed', 'American consulate Stuttgart queue 1938 Jews visa', 'x Reich Flight Tax', 'x Jewish emigration',
                  'MS St. Louis ship Hamburg HAPAG', 'x Port of Hamburg', 'x Évian Conference', 'x Fulgencio Batista'))),
  # Act 2: Havana, May-June 1939 (few films exist: mostly photos)
- (23, 46, mix2(Fo(NP, 5252, 5262, 5272) + Fo(NS, 1490, 1502, 1514),
+ (23, 46, mix2(Fo(NP, 5252) + Fo(NS, 1490, 1502, 1514),
                Fq('Federico Laredo Bru president Cuba', 'Havana harbor 1939', 'x Havana', 'Havana 1939 newspaper antisemitic rally', 'x Fulgencio Batista',
                   'MS St. Louis Havana harbor 1939', 'Josef Joseph St. Louis passenger committee', 'Lawrence Berenson JDC lawyer', 'x SS Orduña (1913)',
                   'x Cuba–United States relations', 'Gustav Schröder captain St. Louis'))),
  # Act 3: Washington, quotas, public opinion
- (47, 68, mix2(Fo(W, 1022, 1082, 1102, 1242, 1262, 1342, 1362, 1422, 1602, 1782, 1942, 2042, 2062, 2082) + Fo(F, 24, 36, 48, 128, 166, 178, 186)
-               + Fo(E, 122, 132) + Fo(K, 137, 142, 167, 172, 202, 212, 222, 247),
+ (47, 68, mix2(Fo(W, 1102, 1242, 1262, 1342, 1362, 1602, 1782, 1942, 2042, 2062) + Fo(F, 24, 128, 178)
+               + Fo(K, 142, 172, 212, 222, 247),
                Fq('x Immigration Act of 1924', 'x Wagner–Rogers Bill', 'x Great Depression in the United States', 'x Ellis Island', 'x United States Department of State',
                   'x Cordell Hull', 'Kindertransport children arrive London 1938', 'Henry Morgenthau Jr.', 'Sosua Dominican Republic Jewish refugees', 'x Rafael Trujillo',
                   'William Lyon Mackenzie King 1939', 'x Nazi propaganda', 'x Miami', 'US Coast Guard cutter 1939'))),
  # Act 4: back to Europe, war, occupation, camps
- (69, 86, mix2(Fo(E, 22, 32, 42, 52, 82, 92, 102, 112, 172, 182, 192, 252, 262, 272) + Fo(D, 102, 127, 152, 402, 427, 452, 477, 502, 577, 627, 652)
-               + Fo(NP, 5722, 5742, 5762, 5782, 5802) + Fo(WB, 64, 124, 184, 364, 424, 484, 6604, 6664),
+ (69, 86, mix2(Fo(E, 22, 32, 52, 82, 92, 102, 112, 122, 132, 172, 182, 192, 252, 262) + Fo(D, 102, 127, 427, 452, 477, 502, 577, 627, 652)
+               + Fo(NP, 5722, 5782, 5802) + Fo(WB, 64, 184, 364, 424, 484, 6604, 6664),
                Fq('Morris Troper JDC', 'St. Louis passengers Antwerp June 1939', 'x Port of Antwerp', 'x Battle of Belgium', 'x Isle of Man internment camps',
                   'Gurs internment camp France', 'x Drancy internment camp', 'x Camp de Rivesaltes', 'Westerbork transit camp', 'x Theresienstadt Ghetto',
                   'x Auschwitz concentration camp', 'Breckinridge Long', 'War Refugee Board 1944'))),
  # answer + epilogue
- (87, 97, mix2(Fo(F, 60, 120, 190) + Fo(W, 1752, 2052) + Fo(WB, 544, 6724, 6784) + Fo(K, 252, 262),
+ (87, 97, mix2(Fo(F, 60, 190) + Fo(W, 2052) + Fo(WB, 544, 6724) + Fo(K, 252, 262) + Fo(E, 456, 512),
                Fq('Gustav Schröder', 'MS St. Louis ship postwar Hamburg', 'x Ellis Island', 'x Miami'))),
 ]
 pools.insert(-1, (87, 90, [x for a, _, p in pools if a < 87 for x in p]))
