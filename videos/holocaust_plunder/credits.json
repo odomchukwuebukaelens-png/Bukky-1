@@ -7,9 +7,9 @@
  {
   "beat": "000c",
   "title": "File:Bundesarchiv Bild 146-1970-083-44, Magdeburg, zerstörtes jüdisches Geschäft.jpg",
-  "page": "https://commons.wikimedia.org/wiki/Category:Kristallnacht_in_Magdeburg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1970-083-44,_Magdeburg,_zerst%C3%B6rtes_j%C3%BCdisches_Gesch%C3%A4ft.jpg",
   "license": "CC BY-SA 3.0 de",
-  "artist": "Bundesarchiv"
+  "artist": "Friedrich, H."
  },
  {
   "clip": "001b",
@@ -159,6 +159,13 @@
   "at": 822
  },
  {
+  "beat": "014",
+  "title": "File:Einsteinhaus Caputh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Einsteinhaus_Caputh.jpg",
+  "license": "Public domain",
+  "artist": "Oursana"
+ },
+ {
   "beat": "014b",
   "title": "File:Boycot of Jewish shops april 1 1933.jpeg",
   "page": "https://commons.wikimedia.org/wiki/File:Boycot_of_Jewish_shops_april_1_1933.jpeg",
@@ -207,28 +214,28 @@
   "at": 880
  },
  {
-  "beat": "017c",
-  "title": "File:Einsteinhaus Caputh.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Einsteinhaus_Caputh.jpg",
-  "license": "Public domain",
-  "artist": "Oursana"
- },
- {
-  "clip": "017d",
+  "clip": "017c",
   "footage": "naziplan45.mp4",
   "at": 886
  },
  {
-  "beat": "018b",
+  "beat": "017d",
   "title": "File:Einsteinhaus Caputh 2015 01.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Einsteinhaus_Caputh_2015_01.JPG",
   "license": "CC BY 3.0",
   "artist": "Sebastian Wallroth"
  },
  {
-  "clip": "019b",
+  "clip": "018b",
   "footage": "naziplan45.mp4",
   "at": 904
+ },
+ {
+  "beat": "019b",
+  "title": "File:17 maerz 1938 das kleine volksblatt herzmansky arisch werbung.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:17_maerz_1938_das_kleine_volksblatt_herzmansky_arisch_werbung.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "clip": "019c",
@@ -389,9 +396,9 @@
  {
   "beat": "031b",
   "title": "File:Bundesarchiv Bild 146-1972-033-39, Magdeburg, zerstörtes jüdisches Geschäft.jpg",
-  "page": "https://commons.wikimedia.org/wiki/Category:Kristallnacht_in_Magdeburg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-033-39,_Magdeburg,_zerst%C3%B6rtes_j%C3%BCdisches_Gesch%C3%A4ft.jpg",
   "license": "CC BY-SA 3.0 de",
-  "artist": "Bundesarchiv"
+  "artist": "UnknownUnknown"
  },
  {
   "clip": "031c",
@@ -401,9 +408,9 @@
  {
   "beat": "032b",
   "title": "File:Bundesarchiv Bild 146-1979-046-20, Magdeburg, zerstörtes jüdisches Geschäft.jpg",
-  "page": "https://commons.wikimedia.org/wiki/Category:Kristallnacht_in_Magdeburg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1979-046-20,_Magdeburg,_zerst%C3%B6rtes_j%C3%BCdisches_Gesch%C3%A4ft.jpg",
   "license": "CC BY-SA 3.0 de",
-  "artist": "Bundesarchiv"
+  "artist": "UnknownUnknown"
  },
  {
   "clip": "032c",
@@ -642,10 +649,10 @@
  },
  {
   "beat": "047",
-  "title": "File:Chaim Rumkowski Hans Biebow.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Chaim_Rumkowski_Hans_Biebow.jpg",
+  "title": "File:1 Marka -awers.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1_Marka_-awers.jpg",
   "license": "Public domain",
-  "artist": "nieznany/unknown"
+  "artist": "Tadeo241"
  },
  {
   "beat": "047b",
@@ -795,9 +802,9 @@
  },
  {
   "beat": "055",
-  "title": "File:17 maerz 1938 das kleine volksblatt herzmansky arisch werbung.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:17_maerz_1938_das_kleine_volksblatt_herzmansky_arisch_werbung.jpg",
-  "license": "CC BY-SA 4.0",
+  "title": "File:Deportation von Juden 1940, mit vielen Zuschauern.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Deportation_von_Juden_1940,_mit_vielen_Zuschauern.jpg",
+  "license": "CC BY 4.0",
   "artist": "Unknown authorUnknown author"
  },
  {
@@ -813,25 +820,75 @@
   "artist": "nieznany/unknown"
  },
  {
+  "beat": "056b",
+  "title": "File:Chaim Rumkowski Hans Biebow.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chaim_Rumkowski_Hans_Biebow.jpg",
+  "license": "Public domain",
+  "artist": "nieznany/unknown"
+ },
+ {
+  "beat": "056c",
+  "title": "File:Hamburg- Hafen - LABW - Staatsarchiv Freiburg W 134 Nr. 016731.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamburg-_Hafen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._016731.jpg",
+  "license": "CC BY 4.0",
+  "artist": "?"
+ },
+ {
+  "beat": "057b",
+  "title": "File:Hamburg- Hafen - LABW - Staatsarchiv Freiburg W 134 Nr. 016718.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamburg-_Hafen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._016718.jpg",
+  "license": "CC BY 4.0",
+  "artist": "?"
+ },
+ {
+  "beat": "057c",
+  "title": "File:Bundesarchiv Bild 101I-168-0895-05A, Griechenland, Saloniki, Erfassung von Juden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-168-0895-05A,_Griechenland,_Saloniki,_Erfassung_von_Juden.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Dick"
+ },
+ {
   "beat": "058",
+  "title": "File:Hamburg- Hafen - LABW - Staatsarchiv Freiburg W 134 Nr. 016720.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamburg-_Hafen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._016720.jpg",
+  "license": "CC BY 4.0",
+  "artist": "?"
+ },
+ {
+  "beat": "058b",
   "title": "File:Burchardkai-Nacht-(Hamburg)-msu-2021-4873-.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Burchardkai-Nacht-(Hamburg)-msu-2021-4873-.jpg",
   "license": "CC BY-SA 4.0",
   "artist": "Matthias Süßen"
  },
  {
-  "beat": "058b",
-  "title": "File:Aerial image of the Eurogate and Burchardkai container terminals (view from the southeast).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Eurogate_and_Burchardkai_container_terminals_(view_from_the_southeast).jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Carsten Steger"
+  "beat": "060",
+  "title": "File:Bundesarchiv Bild 101I-168-0894-21A, Griechenland, Saloniki, Erfassung von Juden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-168-0894-21A,_Griechenland,_Saloniki,_Erfassung_von_Juden.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Dick"
  },
  {
-  "beat": "060",
+  "beat": "060b",
   "title": "File:Jews of Salonika-1917.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Jews_of_Salonika-1917.jpg",
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "061b",
+  "footage": "westerbork44.mp4",
+  "at": 64
+ },
+ {
+  "clip": "061c",
+  "footage": "westerbork44.mp4",
+  "at": 124
+ },
+ {
+  "clip": "061d",
+  "footage": "westerbork44.mp4",
+  "at": 184
  },
  {
   "clip": "063",
@@ -842,6 +899,61 @@
   "clip": "063b",
   "footage": "deport42.webm",
   "at": 10
+ },
+ {
+  "clip": "063c",
+  "footage": "westerbork44.mp4",
+  "at": 304
+ },
+ {
+  "clip": "064b",
+  "footage": "westerbork44.mp4",
+  "at": 364
+ },
+ {
+  "clip": "064c",
+  "footage": "westerbork44.mp4",
+  "at": 424
+ },
+ {
+  "clip": "064d",
+  "footage": "westerbork44.mp4",
+  "at": 484
+ },
+ {
+  "clip": "065b",
+  "footage": "westerbork44.mp4",
+  "at": 544
+ },
+ {
+  "clip": "065c",
+  "footage": "westerbork44.mp4",
+  "at": 6604
+ },
+ {
+  "clip": "065d",
+  "footage": "westerbork44.mp4",
+  "at": 6664
+ },
+ {
+  "clip": "066b",
+  "footage": "westerbork44.mp4",
+  "at": 6724
+ },
+ {
+  "clip": "066c",
+  "footage": "westerbork44.mp4",
+  "at": 6784
+ },
+ {
+  "clip": "066d",
+  "footage": "westerbork44.mp4",
+  "at": 245
+ },
+ {
+  "clip": "066e",
+  "footage": "westerbork44.mp4",
+  "at": 845
  },
  {
   "clip": "068b",
@@ -882,33 +994,37 @@
   "artist": "Little Savage"
  },
  {
-  "clip": "070b",
-  "footage": "merkers45.mp4",
-  "at": 219
- },
- {
-  "beat": "070c",
+  "beat": "070b",
   "title": "File:DistriktLublinLager.png",
   "page": "https://commons.wikimedia.org/wiki/File:DistriktLublinLager.png",
   "license": "CC BY-SA 4.0",
   "artist": "XrysD"
  },
  {
-  "clip": "071b",
-  "footage": "merkers45.mp4",
-  "at": 225
- },
- {
-  "beat": "071c",
+  "beat": "070c",
   "title": "File:Auschwitz-Birkenau Complex - Oswiecim, Poland - NARA - 305897.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Auschwitz-Birkenau_Complex_-_Oswiecim,_Poland_-_NARA_-_305897.jpg",
   "license": "Public domain",
   "artist": "60. Sqad. SAAF, Sortie No. 60/PR522"
  },
  {
+  "beat": "071b",
+  "title": "File:Birkenau Extermination Camp - Oswiecim, Poland - NARA - 305905.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Birkenau_Extermination_Camp_-_Oswiecim,_Poland_-_NARA_-_305905.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author or not provided"
+ },
+ {
+  "beat": "071c",
+  "title": "File:Auschwitz II-Birkenau - Death Camp - Railway Carriage on Siding - Oswiecim - Poland.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_-_Death_Camp_-_Railway_Carriage_on_Siding_-_Oswiecim_-_Poland.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Adam Jones, Ph.D."
+ },
+ {
   "clip": "071d",
-  "footage": "merkers45.mp4",
-  "at": 231
+  "footage": "deathmills45.mp4",
+  "at": 458
  },
  {
   "beat": "072",
@@ -918,33 +1034,33 @@
   "artist": "Anonymous; thought to be SS officers Bernhardt Walter and Ernst Hofmann"
  },
  {
-  "beat": "072b",
-  "title": "File:Birkenau Extermination Camp - Oswiecim, Poland - NARA - 305905.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Birkenau_Extermination_Camp_-_Oswiecim,_Poland_-_NARA_-_305905.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author or not provided"
- },
- {
-  "clip": "072c",
-  "footage": "merkers45.mp4",
-  "at": 237
- },
- {
-  "beat": "073b",
-  "title": "File:Auschwitz II-Birkenau - Death Camp - Railway Carriage on Siding - Oswiecim - Poland.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_-_Death_Camp_-_Railway_Carriage_on_Siding_-_Oswiecim_-_Poland.jpg",
-  "license": "CC BY-SA 3.0",
-  "artist": "Adam Jones, Ph.D."
- },
- {
-  "clip": "073c",
+  "clip": "072b",
   "footage": "deathmills45.mp4",
-  "at": 458
+  "at": 464
+ },
+ {
+  "beat": "072c",
+  "title": "File:Buchenwald Property 80623.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Buchenwald_Property_80623.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "073b",
+  "footage": "deathmills45.mp4",
+  "at": 470
+ },
+ {
+  "beat": "073c",
+  "title": "File:Schachtanlage Merkers.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Schachtanlage_Merkers.jpg",
+  "license": "Public domain",
+  "artist": "Cpl. Donald R. Ornitz, Photographer - American Commission For the Protection and Salvage of Artistic and Historic Monume"
  },
  {
   "clip": "073d",
   "footage": "deathmills45.mp4",
-  "at": 464
+  "at": 476
  },
  {
   "beat": "075",
@@ -955,46 +1071,46 @@
  },
  {
   "beat": "075b",
-  "title": "File:Buchenwald Property 80623.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Buchenwald_Property_80623.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author"
- },
- {
-  "clip": "075c",
-  "footage": "deathmills45.mp4",
-  "at": 470
- },
- {
-  "beat": "076b",
-  "title": "File:Schachtanlage Merkers.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Schachtanlage_Merkers.jpg",
-  "license": "Public domain",
-  "artist": "Cpl. Donald R. Ornitz, Photographer - American Commission For the Protection and Salvage of Artistic and Historic Monume"
- },
- {
-  "clip": "076c",
-  "footage": "deathmills45.mp4",
-  "at": 476
- },
- {
-  "beat": "076d",
   "title": "File:AUSCHWITZ III.png",
   "page": "https://commons.wikimedia.org/wiki/File:AUSCHWITZ_III.png",
   "license": "CC BY-SA 3.0",
   "artist": "HEROMAX"
  },
  {
-  "clip": "077b",
+  "clip": "075c",
   "footage": "deathmills45.mp4",
   "at": 482
  },
  {
-  "beat": "077c",
+  "beat": "076b",
   "title": "File:IG-Farben-Haus.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:IG-Farben-Haus.jpg",
   "license": "CC BY-SA 3.0",
   "artist": "Sith Cookie"
+ },
+ {
+  "clip": "076c",
+  "footage": "deathmills45.mp4",
+  "at": 488
+ },
+ {
+  "beat": "076d",
+  "title": "File:2 Birkenau 3.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:2_Birkenau_3.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Silar"
+ },
+ {
+  "clip": "077b",
+  "footage": "deathmills45.mp4",
+  "at": 496
+ },
+ {
+  "beat": "077c",
+  "title": "File:Auschwitz I (22 May 2010) b.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_I_(22_May_2010)_b.jpg",
+  "license": "CC BY 2.0",
+  "artist": "File:Auschwitz I (22 May 2010).jpg: xiquinhosilva\nderivative work: Georgfotoart"
  },
  {
   "beat": "079",
@@ -1006,46 +1122,52 @@
  {
   "clip": "079b",
   "footage": "deathmills45.mp4",
-  "at": 488
- },
- {
-  "beat": "079c",
-  "title": "File:2 Birkenau 3.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:2_Birkenau_3.JPG",
-  "license": "CC BY-SA 3.0",
-  "artist": "Silar"
- },
- {
-  "clip": "080b",
-  "footage": "deathmills45.mp4",
-  "at": 496
- },
- {
-  "beat": "080c",
-  "title": "File:Auschwitz I (22 May 2010) b.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_I_(22_May_2010)_b.jpg",
-  "license": "CC BY 2.0",
-  "artist": "File:Auschwitz I (22 May 2010).jpg: xiquinhosilva\nderivative work: Georgfotoart"
- },
- {
-  "clip": "081b",
-  "footage": "deathmills45.mp4",
   "at": 504
  },
  {
-  "clip": "081c",
+  "clip": "079c",
   "footage": "deathmills45.mp4",
   "at": 512
  },
  {
-  "clip": "081d",
+  "clip": "080b",
   "footage": "deathmills45.mp4",
   "at": 104
  },
  {
-  "clip": "082b",
+  "clip": "080c",
   "footage": "deathmills45.mp4",
   "at": 381
+ },
+ {
+  "clip": "081b",
+  "footage": "deathmills45.mp4",
+  "at": 122
+ },
+ {
+  "clip": "081c",
+  "footage": "deathmills45.mp4",
+  "at": 142
+ },
+ {
+  "clip": "081d",
+  "footage": "deathmills45.mp4",
+  "at": 884
+ },
+ {
+  "clip": "082b",
+  "footage": "deathmills45.mp4",
+  "at": 904
+ },
+ {
+  "clip": "082c",
+  "footage": "deathmills45.mp4",
+  "at": 924
+ },
+ {
+  "clip": "082d",
+  "footage": "deathmills45.mp4",
+  "at": 1042
  },
  {
   "clip": "084b",
@@ -1117,35 +1239,33 @@
   "at": 50
  },
  {
-  "beat": "090",
-  "title": "File:Robogás (Szőke Gábor Miklós), Budapest.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Robog%C3%A1s_(Sz%C5%91ke_G%C3%A1bor_Mikl%C3%B3s),_Budapest.jpg",
-  "license": "CC BY-SA 2.0",
-  "artist": "Elekes Andor"
+  "clip": "090",
+  "footage": "merkers45.mp4",
+  "at": 225
  },
  {
-  "beat": "090b",
+  "clip": "090b",
+  "footage": "merkers45.mp4",
+  "at": 233
+ },
+ {
+  "beat": "090c",
   "title": "File:A.N. Trainin speaks at the War Crimes Executive Committee.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:A.N._Trainin_speaks_at_the_War_Crimes_Executive_Committee.jpg",
   "license": "Public domain",
   "artist": "Charles W. Alexander"
  },
  {
-  "clip": "090c",
+  "clip": "090d",
   "footage": "merkers45.mp4",
   "at": 58
  },
  {
-  "beat": "090d",
+  "beat": "090e",
   "title": "File:Israel Railways Esslingen LHB 1956.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Israel_Railways_Esslingen_LHB_1956.jpg",
   "license": "Public domain",
   "artist": "Moshe Pridan"
- },
- {
-  "clip": "090e",
-  "footage": "merkers45.mp4",
-  "at": 66
  },
  {
   "beat": "091",
@@ -1155,62 +1275,62 @@
   "artist": "Ernst Hofmann or Bernhard Walte"
  },
  {
-  "beat": "091b",
+  "clip": "091b",
+  "footage": "merkers45.mp4",
+  "at": 66
+ },
+ {
+  "beat": "091c",
   "title": "File:Neue Synagoge, Berlin-Mitte, 160328, ako.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Neue_Synagoge,_Berlin-Mitte,_160328,_ako.jpg",
   "license": "CC BY 3.0 de",
   "artist": "Ansgar Koreng"
  },
  {
-  "clip": "091c",
+  "clip": "092b",
   "footage": "merkers45.mp4",
   "at": 98
  },
  {
-  "beat": "092b",
+  "beat": "092c",
   "title": "File:Albert Gleizes, 1911, Stilleben, Nature Morte, Der Sturm postcard, Sammlung Walden, Berlin. Collection Paul Citroen, sold 1928 to Kunstausstellung Der Sturm, requisition by the Nazis in 1937, and missing since.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1911,_Stilleben,_Nature_Morte,_Der_Sturm_postcard,_Sammlung_Walden,_Berlin._Collection_Paul_Citroen,_sold_1928_to_Kunstausstellung_Der_Sturm,_requisition_by_the_Nazis_in_1937,_and_missing_since.jpg",
   "license": "Public domain",
   "artist": "w:Albert Gleizes"
  },
  {
-  "clip": "092c",
+  "clip": "093b",
   "footage": "merkers45.mp4",
   "at": 106
  },
  {
-  "clip": "093b",
+  "clip": "093c",
   "footage": "merkers45.mp4",
   "at": 113
  },
  {
-  "clip": "093c",
+  "clip": "093d",
   "footage": "merkers45.mp4",
   "at": 120
  },
  {
-  "clip": "093d",
+  "clip": "094b",
   "footage": "deathmills45.mp4",
   "at": 1125
  },
  {
-  "clip": "094b",
+  "clip": "094c",
   "footage": "deathmills45.mp4",
   "at": 1145
  },
  {
-  "clip": "094c",
+  "clip": "095b",
   "footage": "deathmills45.mp4",
   "at": 1165
  },
  {
-  "clip": "095b",
-  "footage": "deathmills45.mp4",
-  "at": 1185
- },
- {
   "clip": "095c",
   "footage": "deathmills45.mp4",
-  "at": 1205
+  "at": 1185
  }
 ]

@@ -51,19 +51,20 @@ pools = [
  # war begins
  (42, 42, Fo(NP, 5130, 5165, 5200, 5245, 5725, 5765, 5805) + Fo('nazistrike43', 1655, 1712, 1745, 1890)),
  # 1939-1942: ghettos, Netherlands, decree, auctions, Aktion M, Salonika, Reichsbahn, Theresienstadt
- (43, 66, mix(Fi('Bundesarchiv_Bild_101I_133_0719', 'Bundesarchiv_Bild_101I_134_0791', '1940_getto', 'Aerial_photograph_of_the_destroyed_Warsaw',
+ (43, 60, mix(Fi('Bundesarchiv_Bild_101I_133_0719', 'Bundesarchiv_Bild_101I_134_0791', '1940_getto', 'Aerial_photograph_of_the_destroyed_Warsaw',
                  'Bundesarchiv_Bild_121_1976_Arthur', 'Demonstratie_Mussert', 'Amsterdam_Lippman', 'Bundesarchiv_Bild_146_1969_067_10',
                  'Affiche_18_10_1940', 'Bundesarchiv_Bild_183_B10919', 'Westerbork_camp', 'Hut_AnneFrank', 'Biala_Podlaska',
                  'Lubelszczyna_marzec_1942', 'Deportation_to_Treblinka', 'Umschlagplatz_loading', 'Hans_Biebow_trial', 'Chaim_Rumkowski',
                  'Hamburg_Hafen_LABW_Staatsarchiv_Freiburg_W_134_Nr_016731', 'Hamburg_Hafen_LABW_Staatsarchiv_Freiburg_W_134_Nr_016718', 'Hamburg_Hafen_Hochbahnhof', 'Hamburg_Hafen_Blick',
                  'Bundesarchiv_Bild_101I_168_0894_22A', 'Bundesarchiv_Bild_101I_168_0895_02A', 'Bundesarchiv_Bild_101I_168_0895_03A', 'Bundesarchiv_Bild_101I_168_0895_05A',
                  'Bundesarchiv_Bild_101I_168_0895_06A', 'Bundesarchiv_Bild_101I_168_0895_10A', 'Bundesarchiv_Bild_101I_168_0895_15A', 'Bundesarchiv_Bild_101I_168_0895_16A'),
-              Fo('nazistrike43', 2190, 2196, 2402, 2408, 2432, 2438, 2135, 2105, 1830, 1865) + Fo(NP, 5885, 5960, 6005, 6045, 6085, 6125))),
+              Fo('nazistrike43', 2190, 2196, 2402, 2408, 2432, 2438, 2135, 2105, 1830, 1865) + Fo('westerbork44', 604, 1324, 1384, 2404, 1504, 1864))),
+ (61, 66, Fo('westerbork44', 64, 124, 184, 304, 364, 424, 484, 544, 6604, 6664, 6724, 6784, 245, 845)),
  # 1942-1945: Aktion Reinhard, Kanada, Reichsbank, Melmer, Monowitz
  (67, 82, mix(Fo('merkers45', 207, 213, 219, 225, 231, 237) + Fo('deathmills45', 458, 464, 470, 476, 482, 488, 496, 504, 512, 104, 381, 122, 142, 884, 904, 924, 1042),
               Fi('Bundesarchiv_Bild_183_S41858', 'Sobibor_extermination', 'DistriktLublinLager', 'Auschwitz_Birkenau_Complex',
                  'Birkenau_Extermination_Camp', 'Auschwitz_II_Birkenau_Death_Camp_Railway', 'Bundesarchiv_Bild_183_N0827',
-                 'Buchenwald_Property', 'Schachtanlage_Merkers', 'AUSCHWITZ_III', 'IG_Farben_Haus', '2_Birkenau_3', 'Auschwitz_I_22_May'))),
+                 'Buchenwald_Property', 'Schachtanlage_Merkers', 'AUSCHWITZ_III'))),
  # answer + epilogue
  (83, 95, mix(Fi('Defendants_in_the_dock', 'Emblem_of_the_International', 'A_N_Trainin', 'Israel_Railways_Esslingen',
              'Neue_Synagoge_Berlin_Mitte', 'Albert_Gleizes', 'Hermann_Goering_Nuremberg_2'),
