@@ -46,7 +46,7 @@ pools = [
  # 1938: Anschluss, registration, Evian, pogrom, levy
  (28, 41, mix(Fo(NP, 4440, 4450, 4465, 4570, 4580, 4598, 4720, 4735, 4745, 4895, 4930, 4960, 4975, 4990, 5045) + Fo('nazistrike43', 994, 1002, 1058, 1086, 1090, 1122, 1126),
               Fi('Bundesarchiv_Bild_146_1988_078_07', 'Bundesarchiv_Bild_146_1972_033_39', 'Bundesarchiv_Bild_146_1979_046_20',
-                 'Bundesarchiv_Bild_146_1979_046_21', 'CharlottenburgFasanenstra', 'L_rrach_Gurs', 'Hamburg_Hafen_LABW_Staatsarchiv_Freiburg_W_134_Nr_016731', 'Berlin_Neue_Synagoge_Innenansicht',
+                 'Bundesarchiv_Bild_146_1979_046_21', 'CharlottenburgFasanenstra', 'Berlin_Neue_Synagoge_Innenansicht',
                  'British_Jews_protest', 'Bundesarchiv_Bild_183_1987_0928', 'Anschluss_Heldenplatz1', 'Jewish_refugees_in_Sos'))),
  # war begins
  (42, 42, Fo(NP, 5130, 5165, 5200, 5245, 5725, 5765, 5805) + Fo('nazistrike43', 1655, 1712, 1745, 1890)),
@@ -54,10 +54,13 @@ pools = [
  (43, 66, mix(Fi('Bundesarchiv_Bild_101I_133_0719', 'Bundesarchiv_Bild_101I_134_0791', '1940_getto', 'Aerial_photograph_of_the_destroyed_Warsaw',
                  'Bundesarchiv_Bild_121_1976_Arthur', 'Demonstratie_Mussert', 'Amsterdam_Lippman', 'Bundesarchiv_Bild_146_1969_067_10',
                  'Affiche_18_10_1940', 'Bundesarchiv_Bild_183_B10919', 'Westerbork_camp', 'Hut_AnneFrank', 'Biala_Podlaska',
-                 'Lubelszczyna_marzec_1942', 'Deportation_to_Treblinka', 'Umschlagplatz_loading', 'Hans_Biebow_trial', 'Chaim_Rumkowski'),
+                 'Lubelszczyna_marzec_1942', 'Deportation_to_Treblinka', 'Umschlagplatz_loading', 'Hans_Biebow_trial', 'Chaim_Rumkowski',
+                 'Hamburg_Hafen_LABW_Staatsarchiv_Freiburg_W_134_Nr_016731', 'Hamburg_Hafen_LABW_Staatsarchiv_Freiburg_W_134_Nr_016718', 'Hamburg_Hafen_Hochbahnhof', 'Hamburg_Hafen_Blick',
+                 'Bundesarchiv_Bild_101I_168_0894_22A', 'Bundesarchiv_Bild_101I_168_0895_02A', 'Bundesarchiv_Bild_101I_168_0895_03A', 'Bundesarchiv_Bild_101I_168_0895_05A',
+                 'Bundesarchiv_Bild_101I_168_0895_06A', 'Bundesarchiv_Bild_101I_168_0895_10A', 'Bundesarchiv_Bild_101I_168_0895_15A', 'Bundesarchiv_Bild_101I_168_0895_16A'),
               Fo('nazistrike43', 2190, 2196, 2402, 2408, 2432, 2438, 2135, 2105, 1830, 1865) + Fo(NP, 5885, 5960, 6005, 6045, 6085, 6125))),
  # 1942-1945: Aktion Reinhard, Kanada, Reichsbank, Melmer, Monowitz
- (67, 82, mix(Fo('merkers45', 207, 213, 219, 225, 231, 237) + Fo('deathmills45', 458, 464, 470, 476, 482, 488, 496, 504, 512, 104, 381),
+ (67, 82, mix(Fo('merkers45', 207, 213, 219, 225, 231, 237) + Fo('deathmills45', 458, 464, 470, 476, 482, 488, 496, 504, 512, 104, 381, 122, 142, 884, 904, 924, 1042),
               Fi('Bundesarchiv_Bild_183_S41858', 'Sobibor_extermination', 'DistriktLublinLager', 'Auschwitz_Birkenau_Complex',
                  'Birkenau_Extermination_Camp', 'Auschwitz_II_Birkenau_Death_Camp_Railway', 'Bundesarchiv_Bild_183_N0827',
                  'Buchenwald_Property', 'Schachtanlage_Merkers', 'AUSCHWITZ_III', 'IG_Farben_Haus', '2_Birkenau_3', 'Auschwitz_I_22_May'))),
