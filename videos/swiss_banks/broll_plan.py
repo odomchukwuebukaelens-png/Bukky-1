@@ -55,11 +55,12 @@ pools = [
                + R(WC, 416, 470, 18) + R(PE, 108, 256, 16),
                S('Walther Funk', 'Emil Puhl') + B('Nuremberg trial 1946'))),
  # Act 4 + epilogue: 1989-2002
- (69, 99, mix2(R(PE, 276, 600, 14) + R(PE, 600, 920, 20) + R(WC, 240, 420, 14) + R(WA, 1014, 1100, 8) + R(DP, 100, 198, 16) + R(MK, 440, 480, 10) + R(PE, 283, 600, 14) + R(PE, 607, 900, 20) + R(GO, 480, 595, 15),
+ (69, 99, mix2(R(PE, 276, 600, 14) + R(PE, 600, 920, 20) + R(WC, 240, 420, 14) + R(DP, 100, 198, 16) + R(PE, 283, 600, 14) + R(PE, 607, 900, 20) + R(GO, 480, 595, 15),
                S('Alfonse D\'Amato', 'Paul Volcker', 'Edgar Bronfman', 'Kaspar Villiger', 'Jean-Pascal Delamuraz', 'Stuart Eizenstat',
                  'Bergier Commission', 'Christoph Meili', 'Paradeplatz Zürich', 'Federal Palace of Switzerland', 'Swiss National Bank Bern', 'Brooklyn federal courthouse'))),
 ]
-pools = [(a, z, [x for x in p if ('file' in x and x['file'] not in OVR) or ('foot' in x and free(x))]) for a, z, p in pools]
+BAD = {('naziplan45.mp4', 856), ('naziplan45.mp4', 4460), ('nazistrike43.mp4', 1775), ('nazistrike43.mp4', 1805)}
+pools = [(a, z, [x for x in p if not ('foot' in x and tuple(x['foot']) in BAD) and (('file' in x and x['file'] not in OVR) or ('foot' in x and free(x)))]) for a, z, p in pools]
 def dur(i): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/wav/beat_{i:03d}.wav'])) + GAP
 use = {}
 def pick(pool, avoid):
