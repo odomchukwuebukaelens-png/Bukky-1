@@ -104,30 +104,16 @@
    },
    {
     "foot": [
-     "loot45.mp4",
-     90
+     "enns45.mp4",
+     0
     ]
    }
   ]
  },
  "6": {
   "foot": [
-   "loot45.mp4",
-   96
-  ],
-  "more": [
-   {
-    "foot": [
-     "enns45.mp4",
-     0
-    ]
-   },
-   {
-    "foot": [
-     "enns45.mp4",
-     8
-    ]
-   }
+   "enns45.mp4",
+   8
   ]
  },
  "8": {
@@ -1207,31 +1193,38 @@
   ]
  },
  "67": {
-  "foot": [
-   "review49.mp4",
-   85
-  ],
+  "file": "c_eizenstat.jpg",
+  "title": "File:2018-us-nationalbookfestival-stuart-eizenstat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2018-us-nationalbookfestival-stuart-eizenstat.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Fuzheado",
   "more": [
    {
     "foot": [
      "review49.mp4",
-     92
+     85
     ]
    },
    {
     "foot": [
      "review49.mp4",
-     99
+     92
     ]
    }
   ]
  },
  "68": {
   "foot": [
-   "austria50.mp4",
-   216
+   "review49.mp4",
+   99
   ],
   "more": [
+   {
+    "foot": [
+     "austria50.mp4",
+     216
+    ]
+   },
    {
     "foot": [
      "austria50.mp4",
@@ -1243,21 +1236,21 @@
      "austria50.mp4",
      248
     ]
-   },
-   {
-    "foot": [
-     "austria50.mp4",
-     264
-    ]
    }
   ]
  },
  "69": {
   "foot": [
    "austria50.mp4",
-   328
+   264
   ],
   "more": [
+   {
+    "foot": [
+     "austria50.mp4",
+     328
+    ]
+   },
    {
     "foot": [
      "enns45.mp4",
@@ -1269,25 +1262,19 @@
      "enns45.mp4",
      304
     ]
-   },
-   {
-    "foot": [
-     "prelude42.mp4",
-     2480
-    ]
    }
   ]
  },
  "70": {
   "foot": [
    "prelude42.mp4",
-   2490
+   2480
   ],
   "more": [
    {
     "foot": [
      "prelude42.mp4",
-     2500
+     2490
     ]
    }
   ]
@@ -1295,9 +1282,15 @@
  "71": {
   "foot": [
    "prelude42.mp4",
-   2510
+   2500
   ],
   "more": [
+   {
+    "foot": [
+     "prelude42.mp4",
+     2510
+    ]
+   },
    {
     "foot": [
      "prelude42.mp4",
@@ -1309,31 +1302,25 @@
      "prelude42.mp4",
      2530
     ]
-   },
-   {
-    "foot": [
-     "salzpw45.mp4",
-     552
-    ]
    }
   ]
  },
  "72": {
   "foot": [
    "salzpw45.mp4",
-   564
+   552
   ],
   "more": [
    {
     "foot": [
      "salzpw45.mp4",
-     576
+     564
     ]
    },
    {
     "foot": [
      "salzpw45.mp4",
-     588
+     576
     ]
    }
   ]
@@ -1341,19 +1328,19 @@
  "73": {
   "foot": [
    "salzpw45.mp4",
-   600
+   588
   ],
   "more": [
    {
     "foot": [
      "salzpw45.mp4",
-     612
+     600
     ]
    },
    {
     "foot": [
      "salzpw45.mp4",
-     624
+     612
     ]
    }
   ]
@@ -1361,29 +1348,35 @@
  "74": {
   "foot": [
    "salzpw45.mp4",
-   648
+   624
   ],
   "more": [
    {
     "foot": [
      "salzpw45.mp4",
-     658
+     648
     ]
    },
    {
     "foot": [
      "salzpw45.mp4",
-     668
+     658
     ]
    }
   ]
  },
  "75": {
   "foot": [
-   "ausch8556.mp4",
-   300
+   "salzpw45.mp4",
+   668
   ],
   "more": [
+   {
+    "foot": [
+     "ausch8556.mp4",
+     300
+    ]
+   },
    {
     "foot": [
      "ausch8556.mp4",
@@ -1395,31 +1388,25 @@
      "ausch8556.mp4",
      324
     ]
-   },
-   {
-    "foot": [
-     "ausch8556.mp4",
-     336
-    ]
    }
   ]
  },
  "76": {
   "foot": [
    "ausch8556.mp4",
-   348
+   336
   ],
   "more": [
    {
     "foot": [
      "ausch8556.mp4",
-     360
+     348
     ]
    },
    {
     "foot": [
      "ausch8556.mp4",
-     372
+     360
     ]
    }
   ]
@@ -1427,35 +1414,41 @@
  "77": {
   "foot": [
    "ausch8556.mp4",
-   384
+   372
   ],
   "more": [
    {
     "foot": [
      "ausch8556.mp4",
-     396
+     384
     ]
    },
    {
     "foot": [
      "ausch8556.mp4",
-     408
+     396
     ]
    }
   ]
  },
  "78": {
   "foot": [
-   "review49.mp4",
-   120
+   "ausch8556.mp4",
+   408
   ]
  },
  "79": {
   "foot": [
    "review49.mp4",
-   128
+   120
   ],
   "more": [
+   {
+    "foot": [
+     "review49.mp4",
+     128
+    ]
+   },
    {
     "foot": [
      "ausch8556.mp4",
@@ -1473,25 +1466,19 @@
      "ausch8556.mp4",
      456
     ]
-   },
-   {
-    "foot": [
-     "ausch8556.mp4",
-     468
-    ]
    }
   ]
  },
  "80": {
   "foot": [
    "ausch8556.mp4",
-   480
+   468
   ],
   "more": [
    {
     "foot": [
      "ausch8556.mp4",
-     492
+     480
     ]
    }
   ]
@@ -1499,19 +1486,19 @@
  "81": {
   "foot": [
    "ausch8556.mp4",
-   504
+   492
   ],
   "more": [
    {
     "foot": [
      "ausch8556.mp4",
-     540
+     504
     ]
    },
    {
     "foot": [
-     "salzburg45.mp4",
-     416
+     "ausch8556.mp4",
+     540
     ]
    }
   ]
@@ -1519,13 +1506,13 @@
  "82": {
   "foot": [
    "salzburg45.mp4",
-   428
+   416
   ],
   "more": [
    {
     "foot": [
      "salzburg45.mp4",
-     440
+     428
     ]
    }
   ]
@@ -1533,39 +1520,39 @@
  "83": {
   "foot": [
    "salzburg45.mp4",
-   452
+   440
   ],
   "more": [
    {
     "foot": [
      "salzburg45.mp4",
-     464
+     452
     ]
    },
    {
     "foot": [
      "salzburg45.mp4",
-     476
+     464
     ]
    }
   ]
  },
  "85": {
   "foot": [
-   "loot45.mp4",
-   16
+   "salzburg45.mp4",
+   476
   ],
   "more": [
    {
     "foot": [
      "loot45.mp4",
-     24
+     16
     ]
    },
    {
     "foot": [
      "loot45.mp4",
-     32
+     24
     ]
    }
   ]
@@ -1573,21 +1560,27 @@
  "86": {
   "foot": [
    "loot45.mp4",
-   40
+   32
   ],
   "more": [
    {
     "foot": [
      "loot45.mp4",
-     48
+     40
     ]
    },
    {
     "foot": [
      "loot45.mp4",
-     56
+     48
     ]
    }
+  ]
+ },
+ "87": {
+  "foot": [
+   "loot45.mp4",
+   56
   ]
  }
 }
