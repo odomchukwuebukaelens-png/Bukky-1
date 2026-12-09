@@ -8,6 +8,7 @@ import { MapScene } from "./MapScene";
 const RED = "#a3141c";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const ease = (t: number) => 1 - Math.pow(1 - t, 3);
+const FsCtx = React.createContext(false);
 
 /* ---------- shared bits ---------- */
 
@@ -31,18 +32,30 @@ const FullFrame: React.FC<{ scene: Scene; durF: number; video?: boolean }> = ({ 
   const f = useCurrentFrame();
   const p = scene.params;
   const isMap = !!p.map;
-  const z = isMap ? 1 : interpolate(f, [0, durF], [1.04, 1.14]);
+  const tall = !video && !isMap && (scene.aspect || 1.5) < 1.25;
+  const z0 = p.closeup ? 1.35 : 1.04, z1 = p.closeup ? 1.5 : 1.14;
+  const z = isMap ? 1 : interpolate(f, [0, durF], [z0, z1]);
   const dx = isMap ? 0 : interpolate(f, [0, durF], [-20, 20]) * (random(`fx${scene.id}`) > 0.5 ? 1 : -1);
-  const filt = isMap ? undefined : "grayscale(1) contrast(1.1) sepia(0.12) brightness(0.92)";
+  const filt = isMap ? undefined : video ? "grayscale(1) contrast(1.12) brightness(0.95)" : "grayscale(1) contrast(1.1) sepia(0.12) brightness(0.92)";
+  const media = video ? (
+    <OffthreadVideo src={staticFile(scene.media!)} muted style={{ width: "100%", height: "100%", objectFit: "cover", filter: filt, transform: `scale(${z}) translateX(${dx}px)` }} />
+  ) : tall ? (
+    <>
+      <Img src={staticFile(scene.media!)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: `${filt} blur(28px) brightness(0.55)`, transform: "scale(1.15)" }} />
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+        <Img src={staticFile(scene.media!)} style={{ height: "100%", width: "auto", filter: filt, boxShadow: "0 0 80px rgba(0,0,0,0.9)",
+          transform: `scale(${interpolate(f, [0, durF], [1.0, 1.06])})`, transformOrigin: "50% 30%" }} />
+      </AbsoluteFill>
+    </>
+  ) : (
+    <Img src={staticFile(scene.media!)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 35%", filter: filt, transform: `scale(${z}) translateX(${dx}px)`, transformOrigin: "50% 35%" }} />
+  );
   return (
     <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
-      {video ? (
-        <OffthreadVideo src={staticFile(scene.media!)} muted style={{ width: "100%", height: "100%", objectFit: "cover", filter: filt, transform: `scale(${z}) translateX(${dx}px)` }} />
-      ) : (
-        <Img src={staticFile(scene.media!)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: filt, transform: `scale(${z}) translateX(${dx}px)` }} />
-      )}
+      {media}
       {isMap ? null : <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%)" }} />}
-      {!isMap && p.tag ? <Strip text={p.tag} style={{ position: "absolute", top: 60, left: "50%", transform: "translateX(-50%) rotate(-1deg)" }} /> : null}
+      {!isMap && p.tag ? <Strip text={p.tag} size={24} style={{ position: "absolute", top: 60, left: "50%", transform: "translateX(-50%) rotate(-1deg)" }} /> : null}
+      {!isMap && p.corner ? <div style={{ position: "absolute", top: 50, right: 80 }}><CornerLabel text={p.corner} inline /></div> : null}
       {!isMap && p.cap ? (
         <div style={{ position: "absolute", bottom: 70, left: 90, background: "rgba(10,10,10,0.82)", padding: "10px 22px", borderLeft: "5px solid #a3141c" }}>
           <div style={{ fontFamily: "PTSerif", fontSize: 38, color: "#f1ede4" }}>{p.cap}</div>
@@ -112,12 +125,12 @@ const Card: React.FC<{ scene: Scene; durF: number; video?: boolean }> = ({ scene
   );
 };
 
-const CornerLabel: React.FC<{ text: string }> = ({ text }) => {
+const CornerLabel: React.FC<{ text: string; inline?: boolean }> = ({ text, inline }) => {
   const [a, b] = text.split(" · ").length > 1 && text.includes(" · ") && text.split(" · ")[1].match(/[а-яa-z]/)
     ? [text.split(" · ")[0], text.split(" · ").slice(1).join(" · ")] : [text, ""];
   return (
     <div style={{
-      position: "absolute", top: 10, right: -40, background: "rgba(12,12,12,0.92)", padding: "8px 14px",
+      position: inline ? "relative" : "absolute", top: inline ? 0 : 10, right: inline ? 0 : -40, background: "rgba(12,12,12,0.92)", padding: "8px 14px",
       boxShadow: "0 4px 14px rgba(0,0,0,0.6)", maxWidth: 420,
     }}>
       <div style={{ fontFamily: "PTSerif", fontSize: 21, color: "#eee", letterSpacing: 1 }}>{a}</div>
@@ -133,11 +146,12 @@ const TitleCard: React.FC<{ scene: Scene }> = ({ scene }) => {
   const { a, b } = scene.params;
   const aOp = interpolate(f, [4, 18], [0, 1], clamp);
   const boxW = ease(interpolate(f, [14, 26], [0, 1], clamp));
+  const k = React.useContext(FsCtx) ? 1.35 : 1;
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", padding: 120 }}>
       {scene.media ? <BgPhoto scene={scene} /> : null}
       {a ? <div style={{
-        fontFamily: "PTSerif", fontSize: 64, color: "#f1ede4", letterSpacing: 2, textAlign: "center",
+        fontFamily: "PTSerif", fontSize: 64 * k, color: "#f1ede4", letterSpacing: 2, textAlign: "center", maxWidth: 1700,
         opacity: aOp, textShadow: "0 3px 18px rgba(0,0,0,0.8)", lineHeight: 1.15,
       }}>{a}</div> : null}
       {b ? <div style={{ marginTop: 14, position: "relative", display: "inline-block" }}>
@@ -146,7 +160,7 @@ const TitleCard: React.FC<{ scene: Scene }> = ({ scene }) => {
           transform: `scaleX(${boxW})`, boxShadow: "0 6px 20px rgba(0,0,0,0.5)",
         }} />
         <div style={{
-          position: "relative", fontFamily: "PTSerif", fontSize: 46, color: "#fff", letterSpacing: 2,
+          position: "relative", fontFamily: "PTSerif", fontSize: 46 * k, color: "#fff", letterSpacing: 2,
           padding: "6px 20px", textAlign: "center", maxWidth: 1500,
         }}><Typewriter text={b} startF={20} cps={34} /></div>
       </div> : null}
@@ -164,11 +178,12 @@ const SayCard: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) => {
   const f = useCurrentFrame();
   const op = interpolate(f, [2, 22], [0, 1], clamp);
   const s = interpolate(f, [0, durF], [1, 1.04]);
+  const k = React.useContext(FsCtx) ? 1.35 : 1;
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", padding: 140 }}>
       <div style={{
-        fontFamily: "PTSerif", fontSize: 62, color: "#f1ede4", letterSpacing: 2.5, textAlign: "center",
-        opacity: op, transform: `scale(${s})`, textShadow: "0 3px 18px rgba(0,0,0,0.85)", lineHeight: 1.2, maxWidth: 1500,
+        fontFamily: "PTSerif", fontSize: 62 * k, color: "#f1ede4", letterSpacing: 2.5, textAlign: "center",
+        opacity: op, transform: `scale(${s})`, textShadow: "0 3px 18px rgba(0,0,0,0.85)", lineHeight: 1.2, maxWidth: 1650,
       }}>{scene.params.t}</div>
     </AbsoluteFill>
   );
@@ -196,23 +211,24 @@ const NumCard: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) => {
 const CardsScene: React.FC<{ scene: Scene }> = ({ scene }) => {
   const f = useCurrentFrame();
   const items = (scene.params.items || "").split(";");
+  const fs = React.useContext(FsCtx);
   return (
-    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "row", gap: 40 }}>
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "row", gap: fs ? 24 : 40, ...(fs ? { padding: 0 } : {}) }}>
       {items.map((it, i) => {
         const t = interpolate(f, [6 + i * 12, 20 + i * 12], [0, 1], clamp);
         const m = it.match(/^(\d+)\s+(.*)$/);
         const num = m ? m[1] : "", label = m ? m[2] : it;
         return (
           <div key={i} style={{
-            width: items.length > 3 ? 330 : 360, minHeight: 300, opacity: t,
+            width: fs ? (1920 - 24 * (items.length + 1)) / items.length : items.length > 3 ? 330 : 360, minHeight: fs ? 1032 : 300, opacity: t,
             transform: `translateY(${(1 - ease(t)) * 40}px) rotate(${(random(`c${scene.id}${i}`) - 0.5) * 5}deg)`,
             backgroundImage: `url(${staticFile("static/paper.jpg")})`, backgroundSize: "cover",
             boxShadow: "0 18px 40px rgba(0,0,0,0.7)", display: "flex", flexDirection: "column",
             alignItems: "center", justifyContent: "center", padding: 24, boxSizing: "border-box",
           }}>
-            {num ? <div style={{ fontFamily: "OldStandard", fontSize: 110, color: "#1d1b17", lineHeight: 1 }}>{num}</div> : null}
+            {num ? <div style={{ fontFamily: "OldStandard", fontSize: fs ? 200 : 110, color: "#1d1b17", lineHeight: 1 }}>{num}</div> : null}
             <div style={{
-              fontFamily: "PTMono", fontSize: num ? 24 : 30, color: "#1d1b17", letterSpacing: 2, marginTop: num ? 20 : 0,
+              fontFamily: "PTMono", fontSize: (num ? 24 : 30) * (fs ? 1.6 : 1), color: "#1d1b17", letterSpacing: 2, marginTop: num ? 20 : 0,
               textAlign: "center", lineHeight: 1.35,
             }}>{label}</div>
           </div>
@@ -224,7 +240,17 @@ const CardsScene: React.FC<{ scene: Scene }> = ({ scene }) => {
 
 const PaperSheet: React.FC<{ scene: Scene; children: React.ReactNode; width?: number }> = ({ scene, children, width = 1150 }) => {
   const f = useCurrentFrame();
+  const fs = React.useContext(FsCtx);
   const t = ease(interpolate(f, [0, 18], [0, 1], clamp));
+  if (fs) return (
+    <AbsoluteFill style={{ backgroundImage: `url(${staticFile("static/paper.jpg")})`, backgroundSize: "cover", overflow: "hidden" }}>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(0,0,0,0) 60%, rgba(40,25,10,0.45) 100%)" }} />
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: interpolate(f, [0, 10], [0, 1], clamp) }}>
+        <div style={{ width, position: "relative", padding: "40px 70px", boxSizing: "border-box",
+          transform: `scale(${1.32 * interpolate(f, [0, 240], [1, 1.03], clamp)})` }}>{children}</div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
       <div style={{
@@ -302,7 +328,7 @@ const CaseScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) =>
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
       <div style={{
         width: 1500, height: 900, position: "relative",
-        transform: `translateY(${(1 - t) * 50}px) scale(${interpolate(f, [0, durF], [1, 1.04])})`,
+        transform: `translateY(${(1 - t) * 50}px) scale(${(React.useContext(FsCtx) ? 1.24 : 1) * interpolate(f, [0, durF], [1, 1.04])})`,
         backgroundImage: `url(${staticFile("static/manila.jpg")})`, backgroundSize: "cover",
         boxShadow: "0 30px 70px rgba(0,0,0,0.8)",
       }}>
@@ -332,10 +358,15 @@ const CaseScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) =>
   );
 };
 
-export const SceneView: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) => {
+export const SceneView: React.FC<{ scene: Scene; durF: number; fs?: boolean }> = ({ scene, durF, fs }) => (
+  <FsCtx.Provider value={!!fs}><SceneInner scene={scene} durF={durF} fs={!!fs} /></FsCtx.Provider>
+);
+
+const SceneInner: React.FC<{ scene: Scene; durF: number; fs: boolean }> = ({ scene, durF, fs }) => {
+  const full = fs || !!scene.params.full;
   switch (scene.type) {
-    case "photo": return scene.params.full && scene.media ? <FullFrame scene={scene} durF={durF} /> : <Card scene={scene} durF={durF} />;
-    case "foot": return scene.media ? (scene.params.full ? <FullFrame scene={scene} durF={durF} video /> : <Card scene={scene} durF={durF} video />) : <Card scene={scene} durF={durF} />;
+    case "photo": return full && scene.media ? <FullFrame scene={scene} durF={durF} /> : <Card scene={scene} durF={durF} />;
+    case "foot": return scene.media ? (full ? <FullFrame scene={scene} durF={durF} video /> : <Card scene={scene} durF={durF} video />) : <Card scene={scene} durF={durF} />;
     case "title": return <TitleCard scene={scene} />;
     case "say": return <SayCard scene={scene} durF={durF} />;
     case "num": return <NumCard scene={scene} durF={durF} />;

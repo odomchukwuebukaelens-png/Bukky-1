@@ -10,7 +10,7 @@ export type Scene = {
   id: number; type: string; params: Record<string, string>;
   start: number; dur: number; media?: string; media2?: string; aspect?: number;
 };
-export type Timeline = { total: number; scenes: Scene[]; vo: string; music?: string; musicVolume?: number; dates?: DateItem[] };
+export type Timeline = { total: number; scenes: Scene[]; vo: string; music?: string; musicVolume?: number; dates?: DateItem[]; fullscreen?: boolean };
 
 export const FADE = 12; // crossfade frames
 
@@ -78,7 +78,7 @@ export const Main: React.FC<{ timeline: Timeline; from: number; to: number }> = 
           return (
             <Sequence key={s.id} from={startF} durationInFrames={durF} name={`${s.id}-${s.type}`}>
               <SceneWrap durF={durF} first={i === 0}>
-                <SceneView scene={s} durF={durF} />
+                <SceneView scene={s} durF={durF} fs={!!timeline.fullscreen} />
               </SceneWrap>
             </Sequence>
           );
