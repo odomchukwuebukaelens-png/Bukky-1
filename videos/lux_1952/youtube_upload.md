@@ -68,8 +68,8 @@
 [15] Michael Wolffsohn, «Eternal Guilt? Forty Years of German-Jewish-Israeli Relations» (1993)
 
 🎬 Архівні відео (суспільне надбання; через Internet Archive / U.S. National Archives і Wikimedia Commons): «Carmel Newsreel» № 95, березень 1952 (Israel State Archives); United News, червень 1946 («Latest News from the Middle East»); U.S. Army Signal Corps — «Release of Allied Control to Germans, Hotel Petersberg» (21.09.1949), «Signing of Papers Legalizing the New German Cabinet, near Bonn» (04.10.1949), «Industrial Activity in the Ruhr Area, Duisburg» (1948), «Reconstruction of Würzburg» (1946), «D P Zionist Demonstration, Frankfurt» (1945), «Merkers» (1945); «Postwar Germany: 28 Months After V-E Day» (1947, George T. Fonda); United News — «Goering Takes Stand in War Criminals Trial» (1946); Westerbork Film — Rudolf Breslauer (1944).
-🖼 Фото: Library of Congress, Prints & Photographs Division — U.S. News & World Report Magazine Collection (Konrad Adenauer і Двайт Ейзенгавер, 27.05.1959, Marion S. Trikosko; Давид Бен-Гуріон і Двайт Ейзенгавер, 10.03.1960), Bernard Gotfryd (Менахем Бегін), G. Eric and Edith Matson Collection (Хайфа з гори Кармель) — без відомих обмежень на публікацію. Карти: рельєф NASA Blue Marble, Sentinel-2 cloudless by EOX (CC BY 4.0).
-🎵 Музика: Kevin MacLeod (incompetech.com), CC BY 4.0 — MUSIC_CREDITS
+🖼 Фото: Library of Congress, Prints & Photographs Division — U.S. News & World Report Magazine Collection (Konrad Adenauer і Двайт Ейзенгавер, 27.05.1959, Marion S. Trikosko; Давид Бен-Гуріон і Двайт Ейзенгавер, 10.03.1960; Хайфа, вулиця Кінгсвей), Bernard Gotfryd (Менахем Бегін), G. Eric and Edith Matson Collection (Хайфа з гори Кармель) — без відомих обмежень на публікацію. Карти: рельєф NASA Blue Marble, Sentinel-2 cloudless by EOX (CC BY 4.0).
+🎵 Музика: «Dark Times», «Despair and Triumph», «Echoes of Time v2» — Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #історія #Голокост #Ізраїль #Німеччина #рахунокісторії
 ```
