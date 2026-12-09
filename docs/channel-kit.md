@@ -80,3 +80,4 @@ Sources for the safe-zone figures:
 - Швейцарія: 26:21
 - Люксембург 1952: 24:31 (next video must not be 24 min)
 - Освенцим 1944 (8 км від крематоріїв): 27:58 (next video must not be 27 min)
+- Куди зникло золото Гітлера? (серія «Золото Рейху» #1): 29:42 (next video must not be 29 min)
