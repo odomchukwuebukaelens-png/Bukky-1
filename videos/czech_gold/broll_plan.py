@@ -26,14 +26,14 @@ def mix2(foot, photo):
         out += foot[i:i + 2]; i += 2
         if j < len(photo): out.append(photo[j]); j += 1
     return out
-NP, DC, NS, UB, MK, LT, WW, CR, LN, W39, CZ, BN, C51 = 'naziplan45', 'divide43', 'nazistrike43', 'uboat45', 'merkers45', 'loot45', 'worldwar42', 'crisis38', 'london39', 'war39', 'czechs45', 'benes45', 'czech51'
+NP, DC, NS, UB, MK, LT, WW, CR, LN, W39, CZ, BN, C51, PR = 'naziplan45', 'divide43', 'nazistrike43', 'uboat45', 'merkers45', 'loot45', 'worldwar42', 'crisis38', 'london39', 'war39', 'czechs45', 'benes45', 'czech51', 'prelude42'
 OVR = {v['file'] for v in ov.values() if isinstance(v, dict) and 'file' in v}
 pools = [
- (0, 6, mix2(R(LN, 8, 28, 4) + R(UB, 270, 292, 4) + R(MK, 206, 222, 4) + R(LN, 52, 64, 4) + R(LT, 104, 128, 6) + R(CR, 12, 46, 6),
+ (0, 6, mix2(R(LN, 8, 28, 4) + R(UB, 270, 292, 4) + R(MK, 206, 222, 4) + R(LN, 52, 64, 4) + R(LT, 104, 128, 6) + R(CR, 12, 46, 6) + R(PR, 450, 530, 8),
              P('loc_prague_0', 'loc_basel_0'))),
  (7, 25, mix2(R(WW, 870, 900, 8) + R(CR, 126, 186, 6) + R(NS, 1290, 1350, 8) + R(NS, 915, 1010, 10) + R(NS, 1065, 1140, 12) + R(WW, 776, 786, 6) + R(WW, 836, 852, 6) + R(CR, 48, 72, 6),
               P('loc_prague_1', 'loc_prague_2', 'loc_schacht_0', 'loc_schacht_1', 'loc_basel_1', 'loc_vienna_0', 'loc_berlin_1'))),
- (26, 48, mix2(R(LN, 32, 48, 4) + R(W39, 120, 160, 6) + R(CR, 12, 44, 6) + R(MK, 206, 240, 5) + R(UB, 228, 268, 6) + R(LT, 130, 212, 8) + R(CR, 56, 76, 5) + R(W39, 210, 240, 6),
+ (26, 48, mix2(R(LN, 32, 48, 4) + R(W39, 120, 160, 6) + R(CR, 12, 44, 6) + R(MK, 206, 240, 5) + R(UB, 228, 268, 6) + R(LT, 130, 212, 8) + R(CR, 56, 76, 5) + R(W39, 210, 240, 6) + R(PR, 2480, 2540, 7) + R(W39, 160, 208, 6) + R(NP, 3250, 3315, 13) + R(PR, 1220, 1245, 6) + R(PR, 1320, 1345, 6),
               P('loc_bern_0', 'loc_bern_1', 'loc_brussels_0', 'loc_amsterdam_0', 'loc_amsterdam_1', 'loc_berlin_0', 'loc_basel_2'))),
  (49, 67, mix2(R(W39, 20, 116, 8) + R(DC, 84, 200, 14) + R(W39, 170, 290, 10) + R(MK, 60, 180, 10) + R(BN, 14, 140, 14) + R(BN, 224, 350, 14) + R(CZ, 8, 44, 6) + R(CZ, 72, 104, 6) + R(C51, 340, 400, 10),
               P('loc_bern_2', 'loc_brussels_1', 'loc_amsterdam_2', 'loc_berlin_2'))),
