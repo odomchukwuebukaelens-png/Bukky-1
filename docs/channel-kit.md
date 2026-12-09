@@ -82,3 +82,8 @@ Sources for the safe-zone figures:
 - Освенцим 1944 (8 км від крематоріїв): 27:58 (next video must not be 27 min)
 - Куди зникло золото Гітлера? (серія «Золото Рейху» #1): 29:42 (next video must not be 29 min)
 - Банк Англії віддав Гітлеру золото Чехословаччини (серія «Золото Рейху» #2): 27:23 (next video must not be 27 min)
+
+## Full-screen visuals (from «Золото Рейху» #3 onward)
+- Footage, photos, text cards (ledger/doc/cards/title/say) and maps fill the whole 16:9 frame.
+- build_timeline writes `"fullscreen": true` by default (FULLSCREEN=0 restores the old framed/card look).
+- Portrait-shaped photos are shown full height over a blurred, darkened fill of the same image.
