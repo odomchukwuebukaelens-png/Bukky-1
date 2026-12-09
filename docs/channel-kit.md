@@ -77,4 +77,5 @@ Sources for the safe-zone figures:
 ### Delivered lengths
 - Голокост (Рахунок Голокосту): 25:01
 - Сент-Луїс: 25:02
-- Швейцарія: 26:21 (next video must not be 26 min)
+- Швейцарія: 26:21
+- Люксембург 1952: 24:31 (next video must not be 24 min)
