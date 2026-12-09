@@ -12,7 +12,15 @@
 «Рахунок історії» — історія, розказана через гроші. У кожної війни є свій рахунок.
 
 ⏱ Розділи
-{CHAPTERS}
+00:00 Верфен, 16 травня 1945
+01:18 Золотий потяг: що в ньому було
+02:14 Акт 1. Указ номер 1600
+06:10 Акт 2. Потяг
+11:33 Акт 3. Під охороною США
+15:18 Два потяги — дві відповіді
+19:27 Акт 4. Рахунок через шістдесят років
+25:20 Куди зникли скарби?
+27:08 Епілог. Квитанція
 
 📚 Джерела
 [1] Presidential Advisory Commission on Holocaust Assets in the United States, «Progress Report on: The Mystery of the Hungarian "Gold Train"» (October 7, 1999)
@@ -30,7 +38,7 @@
 🎬 Архівні відео (суспільне надбання; через Internet Archive / U.S. National Archives): U.S. Army Signal Corps — «Last of the German Army Surrenders, Enns, Austria» (May 1945), «PW Stockade near Salzburg, Austria» (15.05.1945), «3rd Div. Citation» (July 1945), «Scenic Austria» (1950); Universal Newsreel — «Allies Seize German Loot» (1945), «U-Boat Menace Ended / German Loot» (1945), «Marshall Succeeds Byrnes» (09.01.1947), «1949 in Review»; United News, roll 1050 (1945); «Why We Fight: Prelude to War» (1942, U.S. War Department); «The Nazi Plan» (1945); «Auschwitz (Oświęcim)» — кінозйомка операторів 1-го Українського фронту, 1945 (NARA, RG 111, ADC-8556).
 🖼 Фото: Library of Congress — суспільне надбання: «Admiral Horthy, head of Hungarian Gov't.» (бл. 1921). Wikimedia Commons — суспільне надбання: Ferenc Szálasi; Maj. Gen. Harry J. Collins (42nd Infantry Division); Gen. Mark W. Clark (U.S. Army). Fortepan (CC BY-SA 3.0): «Telephone booth, 1944 Budapest» (ID 72847, донор Lissák Tivadar); «Zirc 1950. Ciszterci apátság» (ID 6178, донор Gyöngyi). «20230609 Bahnhof Werfen 03» (Flocci Nivis, CC BY 4.0). Кадр прикраси: Universal Newsreel, 1945 (суспільне надбання).
 Карти: рельєф NASA Blue Marble, Sentinel-2 cloudless by EOX (CC BY 4.0).
-🎵 Музика: {MUSIC} — Kevin MacLeod (incompetech.com), CC BY 4.0
+🎵 Музика: «Lightless Dawn», «Long Note Three», «Long Note Two» — Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #історія #Голокост #ДругаСвітова #Угорщина #рахунокісторії
 ```
