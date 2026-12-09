@@ -12,7 +12,27 @@
 «Рахунок історії» — історія, розказана через гроші. У кожної війни є свій рахунок.
 
 ⏱ Розділи
-{CHAPTERS}
+0:00 Мішок у димоході Міттенвальда
+1:44 Три предмети: як читати цей фільм
+2:34 Акт 1. Звідки золото: Аншлюс і Прага
+4:39 10 травня 1940: золото Нідерландів і Бельгії
+5:35 Дакар — Сахара — Марсель: бельгійське золото
+6:49 Переплавити і перебити дату: 1938
+7:29 Золото Італії, Албанії й Угорщини
+8:42 Рахунок Мельмера: золото людей
+9:19 Акт 2. Золото на війну: Швейцарія, Португалія, Іспанія
+10:58 Акт 3. 1945: золото тікає з Берліна
+12:55 Шахта Меркерс: кімната № 8
+14:23 12 квітня: Ейзенхауер, Бредлі й Паттон
+16:21 Колона на південь: мули й Міттенвальд
+18:32 7 червня 1945: металошукачі
+19:50 Топліцзе і фальшиві фунти
+20:30 Акт 4. Нюрнберг і ділення золота
+21:30 Тристороння комісія: «монетарне золото»
+23:46 Албанія і протока Корфу
+25:18 Два злитки, звіт Айзенштата, Лондон 1997
+27:07 Відповідь: чотири дороги золота
+28:40 Епілог: Лондон, сховище
 
 📚 Джерела
 [1] Nick Durey, Peter Rodgers, «Nazi gold» — The Old Lady (Bank of England Quarterly), September 1997
@@ -30,7 +50,7 @@
 
 🎬 Архівні відео (суспільне надбання; через Internet Archive / U.S. National Archives): Universal Newsreel — «U-Boat Menace Ended / German Loot Discovered» (17.05.1945), «Allies Seize German Loot and Criminals» (04.06.1945), «Funeral Pyres of Nazidom» (10.05.1945), «Nazis Face War Crime Evidence» (06.12.1945), «21 Nazi Chiefs Guilty» (08.10.1946); United News, roll 1050 (1945); «The Nazi Plan» (1945, U.S. Office of Chief of Counsel); «Why We Fight: Divide and Conquer» (1943) і «The Nazis Strike» (1943, U.S. War Department); «Death Mills» (1945, U.S. War Department); United News — «Goering Takes Stand in War Criminals Trial» (1946).
 🖼 Фото: Wikimedia Commons — суспільне надбання: «Eisenhower, Bradley and Patton inspect looted art» (U.S. Army, 1945); Walther Funk (Robert Röhr; Charles Alexander, Office of the U.S. Chief of Counsel); «Franzensfeste, Sperre» (K.u.k. Kriegspressequartier); «Mittenwald and Carwendel» (Photochrom Print Collection); «HMS Volage mined 1946» (IWM A 31208); «Toplitzsee» (Blueangel); «Basel BIS building by Mario Botta» (Julian Mendez). Emil Puhl — Bundesarchiv, Bild 183-H29131 (CC BY-SA 3.0 DE). Library of Congress, Prints & Photographs Division (без відомих обмежень): Ялмар Шахт, Банк Англії, види Відня, Праги, Берліна, Амстердама, Брюсселя, Алжиру, Марселя, Рима, Будапешта, Берна, Базеля, Лісабона, Берхтесгадена; Дуайт Ейзенхауер, Джордж Паттон, Омар Бредлі. Карти: рельєф NASA Blue Marble, Sentinel-2 cloudless by EOX (CC BY 4.0).
-🎵 Музика: {MUSIC} — Kevin MacLeod (incompetech.com), CC BY 4.0
+🎵 Музика: «Long Note Four», «Ossuary 5 - Rest», «Ossuary 6 - Air» — Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #історія #золото #ДругаСвітова #нацистськезолото #рахунокісторії
 ```

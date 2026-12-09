@@ -1,5 +1,143 @@
 [
  {
+  "beat": "000b",
+  "title": "Schneewinkel, Berchtesgaden, Germany",
+  "page": "http://www.loc.gov/item/2002706833/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "beat": "000c",
+  "title": "Roosevelt, Eisenhower chat in plane",
+  "page": "http://www.loc.gov/item/2005680390/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "beat": "000d",
+  "title": "Geo. S. Patton",
+  "page": "http://www.loc.gov/item/2014702957/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Bain News Service / Library of Congress"
+ },
+ {
+  "beat": "001",
+  "title": "File:Mittenwald and Carwendel (i.e. Karwendel), Upper Bavaria, Germany-LCCN2002696253.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mittenwald_and_Carwendel_(i.e._Karwendel),_Upper_Bavaria,_Germany-LCCN2002696253.jpg",
+  "license": "Public domain",
+  "artist": "Photochrom Print Collection"
+ },
+ {
+  "clip": "001b",
+  "footage": "pyres45.mp4",
+  "at": 8
+ },
+ {
+  "clip": "001c",
+  "footage": "pyres45.mp4",
+  "at": 14
+ },
+ {
+  "clip": "001d",
+  "footage": "pyres45.mp4",
+  "at": 20
+ },
+ {
+  "clip": "002b",
+  "footage": "pyres45.mp4",
+  "at": 26
+ },
+ {
+  "clip": "002c",
+  "footage": "pyres45.mp4",
+  "at": 32
+ },
+ {
+  "clip": "003b",
+  "footage": "pyres45.mp4",
+  "at": 38
+ },
+ {
+  "clip": "003c",
+  "footage": "pyres45.mp4",
+  "at": 44
+ },
+ {
+  "clip": "004b",
+  "footage": "pyres45.mp4",
+  "at": 50
+ },
+ {
+  "clip": "004c",
+  "footage": "loot45.mp4",
+  "at": 128
+ },
+ {
+  "clip": "004d",
+  "footage": "loot45.mp4",
+  "at": 136
+ },
+ {
+  "clip": "004e",
+  "footage": "loot45.mp4",
+  "at": 144
+ },
+ {
+  "clip": "005b",
+  "footage": "loot45.mp4",
+  "at": 152
+ },
+ {
+  "clip": "005c",
+  "footage": "loot45.mp4",
+  "at": 160
+ },
+ {
+  "clip": "005d",
+  "footage": "loot45.mp4",
+  "at": 168
+ },
+ {
+  "clip": "006b",
+  "footage": "loot45.mp4",
+  "at": 176
+ },
+ {
+  "clip": "006c",
+  "footage": "loot45.mp4",
+  "at": 184
+ },
+ {
+  "clip": "007b",
+  "footage": "loot45.mp4",
+  "at": 192
+ },
+ {
+  "clip": "007c",
+  "footage": "loot45.mp4",
+  "at": 200
+ },
+ {
+  "clip": "007d",
+  "footage": "loot45.mp4",
+  "at": 208
+ },
+ {
+  "clip": "008b",
+  "footage": "uboat45.mp4",
+  "at": 96
+ },
+ {
+  "clip": "008c",
+  "footage": "uboat45.mp4",
+  "at": 104
+ },
+ {
+  "clip": "008d",
+  "footage": "uboat45.mp4",
+  "at": 112
+ },
+ {
   "clip": "010",
   "footage": "naziplan45.mp4",
   "at": 1380
@@ -8,6 +146,45 @@
   "clip": "010b",
   "footage": "naziplan45.mp4",
   "at": 1500
+ },
+ {
+  "clip": "010c",
+  "footage": "naziplan45.mp4",
+  "at": 360
+ },
+ {
+  "beat": "011",
+  "title": "Hjalmar Schacht",
+  "page": "http://www.loc.gov/item/2014716796/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Bain News Service / Library of Congress"
+ },
+ {
+  "clip": "011b",
+  "footage": "naziplan45.mp4",
+  "at": 384
+ },
+ {
+  "clip": "011c",
+  "footage": "naziplan45.mp4",
+  "at": 408
+ },
+ {
+  "clip": "012b",
+  "footage": "naziplan45.mp4",
+  "at": 432
+ },
+ {
+  "beat": "012c",
+  "title": "Dr. Hjalmar Schacht, left, former President of the Reichsbank of Germany, photographed at the White House in Washington where he was received by Presi",
+  "page": "http://www.loc.gov/item/91783837/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "012d",
+  "footage": "naziplan45.mp4",
+  "at": 456
  },
  {
   "clip": "013",
@@ -20,6 +197,83 @@
   "at": 4560
  },
  {
+  "clip": "014b",
+  "footage": "naziplan45.mp4",
+  "at": 480
+ },
+ {
+  "beat": "014c",
+  "title": "Parliament building, Vienna, Austria",
+  "page": "http://www.loc.gov/item/96515508/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "015b",
+  "footage": "naziplan45.mp4",
+  "at": 504
+ },
+ {
+  "clip": "015c",
+  "footage": "naziplan45.mp4",
+  "at": 528
+ },
+ {
+  "beat": "015d",
+  "title": "[St. Stephen's Cathedral, Vienna, Austria]",
+  "page": "http://www.loc.gov/item/2019631564/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "beat": "016",
+  "title": "File:Walther Funk, portrait (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walther_Funk,_portrait_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Robert Röhr"
+ },
+ {
+  "clip": "016b",
+  "footage": "naziplan45.mp4",
+  "at": 552
+ },
+ {
+  "clip": "016c",
+  "footage": "naziplan45.mp4",
+  "at": 576
+ },
+ {
+  "beat": "017",
+  "title": "File:Emil Puhl.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Emil_Puhl.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bundesarchiv, Bild 183-H29131 / CC-BY-SA"
+ },
+ {
+  "beat": "017b",
+  "title": "Prague",
+  "page": "http://www.loc.gov/item/2003677530/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "017c",
+  "footage": "naziplan45.mp4",
+  "at": 600
+ },
+ {
+  "clip": "018b",
+  "footage": "naziplan45.mp4",
+  "at": 624
+ },
+ {
+  "beat": "018c",
+  "title": "Boulevard, Berlin, Germany",
+  "page": "http://www.loc.gov/item/2019644169/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
   "clip": "019",
   "footage": "divide43.mp4",
   "at": 1500
@@ -28,6 +282,84 @@
   "clip": "019b",
   "footage": "divide43.mp4",
   "at": 1620
+ },
+ {
+  "clip": "019c",
+  "footage": "naziplan45.mp4",
+  "at": 648
+ },
+ {
+  "clip": "019d",
+  "footage": "naziplan45.mp4",
+  "at": 672
+ },
+ {
+  "beat": "020b",
+  "title": "Amsterdam Mint Tower",
+  "page": "http://www.loc.gov/item/2013646864/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "020c",
+  "footage": "naziplan45.mp4",
+  "at": 696
+ },
+ {
+  "clip": "021b",
+  "footage": "naziplan45.mp4",
+  "at": 720
+ },
+ {
+  "beat": "021c",
+  "title": "Voorburgwal & Nicolaaskerk, Amsterdam",
+  "page": "http://www.loc.gov/item/2001698762/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Photochrom Print Collection / Library of Congress"
+ },
+ {
+  "clip": "022b",
+  "footage": "divide43.mp4",
+  "at": 900
+ },
+ {
+  "clip": "022c",
+  "footage": "divide43.mp4",
+  "at": 920
+ },
+ {
+  "clip": "023",
+  "footage": "map_m1.mp4",
+  "at": 0.0
+ },
+ {
+  "beat": "024b",
+  "title": "[Milksellers, Brussels, Belgium]",
+  "page": "http://www.loc.gov/item/2001697922/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Photochrom Print Collection / Library of Congress"
+ },
+ {
+  "clip": "025",
+  "footage": "map_m1.mp4",
+  "at": 26.4
+ },
+ {
+  "clip": "026b",
+  "footage": "divide43.mp4",
+  "at": 940
+ },
+ {
+  "clip": "026c",
+  "footage": "divide43.mp4",
+  "at": 960
+ },
+ {
+  "beat": "027b",
+  "title": "Corner of the harbor, Algiers, Algeria",
+  "page": "http://www.loc.gov/item/2019630876/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
  },
  {
   "clip": "028",
@@ -40,6 +372,103 @@
   "at": 211
  },
  {
+  "clip": "028c",
+  "footage": "divide43.mp4",
+  "at": 980
+ },
+ {
+  "clip": "029b",
+  "footage": "divide43.mp4",
+  "at": 1080
+ },
+ {
+  "beat": "029c",
+  "title": "[The harbor and admiralty, Algiers, Algeria]",
+  "page": "http://www.loc.gov/item/2001696369/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Photochrom Print Collection / Library of Congress"
+ },
+ {
+  "clip": "030b",
+  "footage": "divide43.mp4",
+  "at": 1100
+ },
+ {
+  "clip": "030c",
+  "footage": "divide43.mp4",
+  "at": 1120
+ },
+ {
+  "beat": "031",
+  "title": "File:Franzensfeste, Sperre. (BildID 15580091).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Franzensfeste,_Sperre._(BildID_15580091).jpg",
+  "license": "Public domain",
+  "artist": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien"
+ },
+ {
+  "beat": "031b",
+  "title": "The Harbor, Marseilles, France",
+  "page": "http://www.loc.gov/item/2019641714/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "031c",
+  "footage": "divide43.mp4",
+  "at": 1860
+ },
+ {
+  "clip": "032b",
+  "footage": "divide43.mp4",
+  "at": 1890
+ },
+ {
+  "beat": "032c",
+  "title": "[The harbor, Marseilles, France]",
+  "page": "http://www.loc.gov/item/2001698459/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Photochrom Print Collection / Library of Congress"
+ },
+ {
+  "clip": "032d",
+  "footage": "divide43.mp4",
+  "at": 1920
+ },
+ {
+  "clip": "033b",
+  "footage": "divide43.mp4",
+  "at": 1950
+ },
+ {
+  "beat": "034b",
+  "title": "[Colosseum, Rome, Italy]",
+  "page": "http://www.loc.gov/item/92501337/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "034c",
+  "footage": "divide43.mp4",
+  "at": 1980
+ },
+ {
+  "clip": "035b",
+  "footage": "divide43.mp4",
+  "at": 2010
+ },
+ {
+  "beat": "035c",
+  "title": "Rome, Italy",
+  "page": "http://www.loc.gov/item/2020683500/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "035d",
+  "footage": "divide43.mp4",
+  "at": 2040
+ },
+ {
   "clip": "036",
   "footage": "deathmills45.mp4",
   "at": 465
@@ -48,6 +477,28 @@
   "clip": "036b",
   "footage": "deathmills45.mp4",
   "at": 508
+ },
+ {
+  "clip": "036c",
+  "footage": "divide43.mp4",
+  "at": 2070
+ },
+ {
+  "clip": "038b",
+  "footage": "naziplan45.mp4",
+  "at": 3390
+ },
+ {
+  "beat": "038c",
+  "title": "[Clock tower, Bern, Switzerland]",
+  "page": "http://www.loc.gov/item/2022644149/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "038d",
+  "footage": "naziplan45.mp4",
+  "at": 3420
  },
  {
   "clip": "039",
@@ -60,6 +511,135 @@
   "at": 5760
  },
  {
+  "clip": "039c",
+  "footage": "naziplan45.mp4",
+  "at": 3450
+ },
+ {
+  "beat": "040b",
+  "title": "[View of Bern, Switzerland]",
+  "page": "http://www.loc.gov/item/2022644209/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "040c",
+  "footage": "naziplan45.mp4",
+  "at": 3480
+ },
+ {
+  "clip": "040d",
+  "footage": "naziplan45.mp4",
+  "at": 3510
+ },
+ {
+  "beat": "041b",
+  "title": "Basel",
+  "page": "http://www.loc.gov/item/2009633623/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "041c",
+  "footage": "naziplan45.mp4",
+  "at": 3540
+ },
+ {
+  "clip": "041d",
+  "footage": "naziplan45.mp4",
+  "at": 3570
+ },
+ {
+  "beat": "042b",
+  "title": "Lisbon, Portugal",
+  "page": "http://www.loc.gov/item/2021640864/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "042c",
+  "footage": "naziplan45.mp4",
+  "at": 5640
+ },
+ {
+  "beat": "043",
+  "title": "File:Basel BIS building by Mario Botta 20070723.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basel_BIS_building_by_Mario_Botta_20070723.jpg",
+  "license": "Public domain",
+  "artist": "User:Julian Mendez"
+ },
+ {
+  "clip": "043b",
+  "footage": "naziplan45.mp4",
+  "at": 5670
+ },
+ {
+  "beat": "043c",
+  "title": "Lisbon, Portugal",
+  "page": "http://www.loc.gov/item/2021640865/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "044b",
+  "footage": "naziplan45.mp4",
+  "at": 5700
+ },
+ {
+  "clip": "044c",
+  "footage": "naziplan45.mp4",
+  "at": 5730
+ },
+ {
+  "clip": "044d",
+  "footage": "naziplan45.mp4",
+  "at": 5790
+ },
+ {
+  "clip": "045b",
+  "footage": "naziplan45.mp4",
+  "at": 5820
+ },
+ {
+  "clip": "045c",
+  "footage": "naziplan45.mp4",
+  "at": 5850
+ },
+ {
+  "clip": "045d",
+  "footage": "naziplan45.mp4",
+  "at": 5880
+ },
+ {
+  "clip": "045e",
+  "footage": "naziplan45.mp4",
+  "at": 5910
+ },
+ {
+  "beat": "046b",
+  "title": "Moscow, August 1945 -- Georgiĭ Zhukov and Dwight Eisenhower",
+  "page": "http://www.loc.gov/item/2005680318/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "047b",
+  "footage": "uboat45.mp4",
+  "at": 120
+ },
+ {
+  "beat": "047c",
+  "title": "George Patton",
+  "page": "http://www.loc.gov/item/2004672054/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "047d",
+  "footage": "uboat45.mp4",
+  "at": 128
+ },
+ {
   "clip": "048",
   "footage": "uboat45.mp4",
   "at": 136
@@ -68,6 +648,59 @@
   "clip": "048b",
   "footage": "uboat45.mp4",
   "at": 168
+ },
+ {
+  "beat": "048c",
+  "title": "Patton",
+  "page": "http://www.loc.gov/item/97504926/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "049b",
+  "footage": "uboat45.mp4",
+  "at": 152
+ },
+ {
+  "beat": "049c",
+  "title": "BRADLEY, OMAR. GENERAL",
+  "page": "http://www.loc.gov/item/2016862779/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Harris & Ewing / Library of Congress"
+ },
+ {
+  "clip": "049d",
+  "footage": "uboat45.mp4",
+  "at": 160
+ },
+ {
+  "beat": "050b",
+  "title": "Wedding on wheels, Berlin, Germany",
+  "page": "http://www.loc.gov/item/90706994/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "050c",
+  "footage": "uboat45.mp4",
+  "at": 184
+ },
+ {
+  "beat": "050d",
+  "title": "Friederichstrasse, Berlin, Germany",
+  "page": "http://www.loc.gov/item/2019644176/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "051b",
+  "footage": "uboat45.mp4",
+  "at": 192
+ },
+ {
+  "clip": "051c",
+  "footage": "uboat45.mp4",
+  "at": 200
  },
  {
   "clip": "052",
@@ -80,6 +713,50 @@
   "at": 56
  },
  {
+  "beat": "052c",
+  "title": "[Hermann Göring at Berchtesgaden]",
+  "page": "http://www.loc.gov/item/2019630696/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "052d",
+  "footage": "uboat45.mp4",
+  "at": 208
+ },
+ {
+  "clip": "053b",
+  "footage": "uboat45.mp4",
+  "at": 216
+ },
+ {
+  "beat": "053c",
+  "title": "[Hermann Göring at Berchtesgaden]",
+  "page": "http://www.loc.gov/item/2019630695/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "054b",
+  "footage": "merkers45.mp4",
+  "at": 72
+ },
+ {
+  "clip": "054c",
+  "footage": "merkers45.mp4",
+  "at": 80
+ },
+ {
+  "clip": "054d",
+  "footage": "merkers45.mp4",
+  "at": 88
+ },
+ {
+  "clip": "054e",
+  "footage": "merkers45.mp4",
+  "at": 96
+ },
+ {
   "clip": "055",
   "footage": "uboat45.mp4",
   "at": 228
@@ -88,6 +765,53 @@
   "clip": "055b",
   "footage": "uboat45.mp4",
   "at": 264
+ },
+ {
+  "clip": "055c",
+  "footage": "merkers45.mp4",
+  "at": 104
+ },
+ {
+  "clip": "056b",
+  "footage": "merkers45.mp4",
+  "at": 112
+ },
+ {
+  "clip": "056c",
+  "footage": "merkers45.mp4",
+  "at": 120
+ },
+ {
+  "beat": "057",
+  "title": "File:Eisenhower, Bradley and Patton inspect looted art HD-SN-99-02758.JPEG",
+  "page": "https://commons.wikimedia.org/wiki/File:Eisenhower,_Bradley_and_Patton_inspect_looted_art_HD-SN-99-02758.JPEG",
+  "license": "Public domain",
+  "artist": "\nLt. Moore, U.S. Army"
+ },
+ {
+  "clip": "057b",
+  "footage": "merkers45.mp4",
+  "at": 128
+ },
+ {
+  "clip": "057c",
+  "footage": "merkers45.mp4",
+  "at": 136
+ },
+ {
+  "clip": "058b",
+  "footage": "merkers45.mp4",
+  "at": 146
+ },
+ {
+  "clip": "058c",
+  "footage": "merkers45.mp4",
+  "at": 156
+ },
+ {
+  "clip": "058d",
+  "footage": "merkers45.mp4",
+  "at": 166
  },
  {
   "clip": "059",
@@ -100,6 +824,56 @@
   "at": 280
  },
  {
+  "clip": "059c",
+  "footage": "merkers45.mp4",
+  "at": 244
+ },
+ {
+  "clip": "060b",
+  "footage": "merkers45.mp4",
+  "at": 250
+ },
+ {
+  "clip": "060c",
+  "footage": "merkers45.mp4",
+  "at": 256
+ },
+ {
+  "clip": "060d",
+  "footage": "merkers45.mp4",
+  "at": 336
+ },
+ {
+  "clip": "061",
+  "footage": "map_m2.mp4",
+  "at": 0.0
+ },
+ {
+  "clip": "062b",
+  "footage": "merkers45.mp4",
+  "at": 346
+ },
+ {
+  "clip": "062c",
+  "footage": "merkers45.mp4",
+  "at": 356
+ },
+ {
+  "clip": "062d",
+  "footage": "merkers45.mp4",
+  "at": 366
+ },
+ {
+  "clip": "063b",
+  "footage": "merkers45.mp4",
+  "at": 376
+ },
+ {
+  "clip": "063c",
+  "footage": "merkers45.mp4",
+  "at": 386
+ },
+ {
   "clip": "064",
   "footage": "uboat45.mp4",
   "at": 295
@@ -108,6 +882,76 @@
   "clip": "064b",
   "footage": "uboat45.mp4",
   "at": 297
+ },
+ {
+  "clip": "064c",
+  "footage": "merkers45.mp4",
+  "at": 396
+ },
+ {
+  "clip": "064d",
+  "footage": "merkers45.mp4",
+  "at": 406
+ },
+ {
+  "clip": "065b",
+  "footage": "merkers45.mp4",
+  "at": 416
+ },
+ {
+  "clip": "065c",
+  "footage": "merkers45.mp4",
+  "at": 426
+ },
+ {
+  "clip": "065d",
+  "footage": "merkers45.mp4",
+  "at": 436
+ },
+ {
+  "clip": "066b",
+  "footage": "merkers45.mp4",
+  "at": 446
+ },
+ {
+  "clip": "066c",
+  "footage": "merkers45.mp4",
+  "at": 456
+ },
+ {
+  "clip": "066d",
+  "footage": "loot45.mp4",
+  "at": 16
+ },
+ {
+  "clip": "067b",
+  "footage": "loot45.mp4",
+  "at": 24
+ },
+ {
+  "clip": "067c",
+  "footage": "loot45.mp4",
+  "at": 32
+ },
+ {
+  "clip": "067d",
+  "footage": "loot45.mp4",
+  "at": 40
+ },
+ {
+  "clip": "068b",
+  "footage": "loot45.mp4",
+  "at": 48
+ },
+ {
+  "clip": "068c",
+  "footage": "loot45.mp4",
+  "at": 56
+ },
+ {
+  "clip": "068d",
+  "footage": "loot45.mp4",
+  "at": 64
  },
  {
   "clip": "069",
@@ -120,6 +964,127 @@
   "at": 112
  },
  {
+  "clip": "069c",
+  "footage": "loot45.mp4",
+  "at": 72
+ },
+ {
+  "clip": "070b",
+  "footage": "loot45.mp4",
+  "at": 80
+ },
+ {
+  "clip": "070c",
+  "footage": "loot45.mp4",
+  "at": 88
+ },
+ {
+  "clip": "070d",
+  "footage": "pyres45.mp4",
+  "at": 56
+ },
+ {
+  "clip": "071b",
+  "footage": "pyres45.mp4",
+  "at": 64
+ },
+ {
+  "clip": "071c",
+  "footage": "pyres45.mp4",
+  "at": 72
+ },
+ {
+  "clip": "071d",
+  "footage": "pyres45.mp4",
+  "at": 80
+ },
+ {
+  "clip": "072b",
+  "footage": "pyres45.mp4",
+  "at": 88
+ },
+ {
+  "clip": "072c",
+  "footage": "pyres45.mp4",
+  "at": 96
+ },
+ {
+  "clip": "072d",
+  "footage": "pyres45.mp4",
+  "at": 104
+ },
+ {
+  "beat": "073",
+  "title": "File:Toplitzsee.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toplitzsee.jpg",
+  "license": "Public domain",
+  "artist": "de:User:Blueangel"
+ },
+ {
+  "clip": "073b",
+  "footage": "pyres45.mp4",
+  "at": 112
+ },
+ {
+  "clip": "073c",
+  "footage": "uboat45.mp4",
+  "at": 312
+ },
+ {
+  "clip": "073d",
+  "footage": "uboat45.mp4",
+  "at": 320
+ },
+ {
+  "clip": "074b",
+  "footage": "uboat45.mp4",
+  "at": 328
+ },
+ {
+  "clip": "074c",
+  "footage": "uboat45.mp4",
+  "at": 336
+ },
+ {
+  "clip": "074d",
+  "footage": "uboat45.mp4",
+  "at": 344
+ },
+ {
+  "clip": "075b",
+  "footage": "verdict46.mp4",
+  "at": 6
+ },
+ {
+  "clip": "075c",
+  "footage": "verdict46.mp4",
+  "at": 12
+ },
+ {
+  "beat": "075d",
+  "title": "[Temple of Bosco, Rome, Italy]",
+  "page": "http://www.loc.gov/item/2001700937/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Photochrom Print Collection / Library of Congress"
+ },
+ {
+  "clip": "075e",
+  "footage": "verdict46.mp4",
+  "at": 18
+ },
+ {
+  "clip": "077b",
+  "footage": "verdict46.mp4",
+  "at": 24
+ },
+ {
+  "beat": "077c",
+  "title": "Karl Franz Josef in Budapest",
+  "page": "http://www.loc.gov/item/2014698176/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Bain News Service / Library of Congress"
+ },
+ {
   "clip": "078",
   "footage": "verdict46.mp4",
   "at": 72
@@ -130,6 +1095,109 @@
   "at": 100
  },
  {
+  "clip": "078c",
+  "footage": "verdict46.mp4",
+  "at": 30
+ },
+ {
+  "clip": "078d",
+  "footage": "verdict46.mp4",
+  "at": 36
+ },
+ {
+  "beat": "079",
+  "title": "File:Walther Funk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walther_Funk.jpg",
+  "license": "Public domain",
+  "artist": "Alexander, Charles"
+ },
+ {
+  "beat": "079b",
+  "title": "Kirchenfeld Bridge, Bern, Switzerland",
+  "page": "http://www.loc.gov/item/2022644174/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "079c",
+  "footage": "verdict46.mp4",
+  "at": 42
+ },
+ {
+  "clip": "079d",
+  "footage": "verdict46.mp4",
+  "at": 48
+ },
+ {
+  "beat": "080b",
+  "title": "Lisbon, Portugal",
+  "page": "http://www.loc.gov/item/2021640867/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "080c",
+  "footage": "verdict46.mp4",
+  "at": 54
+ },
+ {
+  "clip": "080d",
+  "footage": "verdict46.mp4",
+  "at": 60
+ },
+ {
+  "beat": "081b",
+  "title": "[Flower garden behind a fence at an outdoor restaurant, Basel, Switzerland]",
+  "page": "http://www.loc.gov/item/2024630490/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "081c",
+  "footage": "verdict46.mp4",
+  "at": 90
+ },
+ {
+  "clip": "081d",
+  "footage": "verdict46.mp4",
+  "at": 120
+ },
+ {
+  "clip": "082b",
+  "footage": "verdict46.mp4",
+  "at": 162
+ },
+ {
+  "clip": "082c",
+  "footage": "verdict46.mp4",
+  "at": 168
+ },
+ {
+  "clip": "082d",
+  "footage": "verdict46.mp4",
+  "at": 174
+ },
+ {
+  "clip": "082e",
+  "footage": "verdict46.mp4",
+  "at": 180
+ },
+ {
+  "clip": "083b",
+  "footage": "verdict46.mp4",
+  "at": 186
+ },
+ {
+  "clip": "083c",
+  "footage": "verdict46.mp4",
+  "at": 204
+ },
+ {
+  "clip": "083d",
+  "footage": "verdict46.mp4",
+  "at": 210
+ },
+ {
   "clip": "084",
   "footage": "merkers45.mp4",
   "at": 216
@@ -138,5 +1206,304 @@
   "clip": "084b",
   "footage": "merkers45.mp4",
   "at": 228
+ },
+ {
+  "clip": "084c",
+  "footage": "verdict46.mp4",
+  "at": 216
+ },
+ {
+  "clip": "085b",
+  "footage": "verdict46.mp4",
+  "at": 222
+ },
+ {
+  "clip": "085c",
+  "footage": "verdict46.mp4",
+  "at": 228
+ },
+ {
+  "clip": "085d",
+  "footage": "verdict46.mp4",
+  "at": 234
+ },
+ {
+  "clip": "086b",
+  "footage": "verdict46.mp4",
+  "at": 240
+ },
+ {
+  "clip": "086c",
+  "footage": "verdict46.mp4",
+  "at": 246
+ },
+ {
+  "clip": "086d",
+  "footage": "verdict46.mp4",
+  "at": 252
+ },
+ {
+  "clip": "087b",
+  "footage": "verdict46.mp4",
+  "at": 258
+ },
+ {
+  "clip": "087c",
+  "footage": "verdict46.mp4",
+  "at": 264
+ },
+ {
+  "clip": "087d",
+  "footage": "nuremb45.mp4",
+  "at": 8
+ },
+ {
+  "clip": "088b",
+  "footage": "nuremb45.mp4",
+  "at": 14
+ },
+ {
+  "clip": "088c",
+  "footage": "nuremb45.mp4",
+  "at": 20
+ },
+ {
+  "beat": "089",
+  "title": "File:HMS Volage mined 1946 IWM A 31208.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HMS_Volage_mined_1946_IWM_A_31208.jpg",
+  "license": "Public domain",
+  "artist": "Royal Navy official photographer"
+ },
+ {
+  "clip": "089b",
+  "footage": "nuremb45.mp4",
+  "at": 26
+ },
+ {
+  "clip": "089c",
+  "footage": "nuremb45.mp4",
+  "at": 32
+ },
+ {
+  "clip": "089d",
+  "footage": "nuremb45.mp4",
+  "at": 38
+ },
+ {
+  "clip": "090b",
+  "footage": "nuremb45.mp4",
+  "at": 44
+ },
+ {
+  "clip": "090c",
+  "footage": "nuremb45.mp4",
+  "at": 50
+ },
+ {
+  "clip": "090d",
+  "footage": "nuremb45.mp4",
+  "at": 56
+ },
+ {
+  "clip": "091b",
+  "footage": "nuremb45.mp4",
+  "at": 62
+ },
+ {
+  "clip": "091c",
+  "footage": "nuremb45.mp4",
+  "at": 68
+ },
+ {
+  "clip": "091d",
+  "footage": "nuremb45.mp4",
+  "at": 74
+ },
+ {
+  "clip": "092b",
+  "footage": "goering46.mp4",
+  "at": 55
+ },
+ {
+  "clip": "092c",
+  "footage": "goering46.mp4",
+  "at": 67
+ },
+ {
+  "beat": "093",
+  "title": "Bank of England, London, England",
+  "page": "http://www.loc.gov/item/2019638334/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress"
+ },
+ {
+  "clip": "093b",
+  "footage": "goering46.mp4",
+  "at": 79
+ },
+ {
+  "clip": "093c",
+  "footage": "goering46.mp4",
+  "at": 91
+ },
+ {
+  "clip": "093d",
+  "footage": "goering46.mp4",
+  "at": 103
+ },
+ {
+  "clip": "094b",
+  "footage": "goering46.mp4",
+  "at": 115
+ },
+ {
+  "clip": "094c",
+  "footage": "goering46.mp4",
+  "at": 127
+ },
+ {
+  "clip": "095b",
+  "footage": "goering46.mp4",
+  "at": 139
+ },
+ {
+  "clip": "095c",
+  "footage": "goering46.mp4",
+  "at": 465
+ },
+ {
+  "clip": "095d",
+  "footage": "goering46.mp4",
+  "at": 479
+ },
+ {
+  "clip": "096b",
+  "footage": "goering46.mp4",
+  "at": 493
+ },
+ {
+  "clip": "096c",
+  "footage": "goering46.mp4",
+  "at": 507
+ },
+ {
+  "clip": "097b",
+  "footage": "goering46.mp4",
+  "at": 521
+ },
+ {
+  "clip": "097c",
+  "footage": "goering46.mp4",
+  "at": 535
+ },
+ {
+  "clip": "097d",
+  "footage": "goering46.mp4",
+  "at": 549
+ },
+ {
+  "clip": "098b",
+  "footage": "goering46.mp4",
+  "at": 563
+ },
+ {
+  "clip": "099b",
+  "footage": "goering46.mp4",
+  "at": 577
+ },
+ {
+  "clip": "099c",
+  "footage": "goering46.mp4",
+  "at": 591
+ },
+ {
+  "clip": "100b",
+  "footage": "pyres45.mp4",
+  "at": 128
+ },
+ {
+  "clip": "100c",
+  "footage": "pyres45.mp4",
+  "at": 136
+ },
+ {
+  "clip": "100d",
+  "footage": "pyres45.mp4",
+  "at": 144
+ },
+ {
+  "clip": "101b",
+  "footage": "pyres45.mp4",
+  "at": 152
+ },
+ {
+  "clip": "101c",
+  "footage": "pyres45.mp4",
+  "at": 160
+ },
+ {
+  "clip": "102b",
+  "footage": "pyres45.mp4",
+  "at": 168
+ },
+ {
+  "clip": "102c",
+  "footage": "pyres45.mp4",
+  "at": 176
+ },
+ {
+  "clip": "102d",
+  "footage": "deathmills45.mp4",
+  "at": 1110
+ },
+ {
+  "clip": "103b",
+  "footage": "deathmills45.mp4",
+  "at": 1122
+ },
+ {
+  "clip": "103c",
+  "footage": "deathmills45.mp4",
+  "at": 1134
+ },
+ {
+  "clip": "105b",
+  "footage": "deathmills45.mp4",
+  "at": 1146
+ },
+ {
+  "clip": "105c",
+  "footage": "deathmills45.mp4",
+  "at": 1158
+ },
+ {
+  "clip": "105d",
+  "footage": "deathmills45.mp4",
+  "at": 1170
+ },
+ {
+  "clip": "106b",
+  "footage": "deathmills45.mp4",
+  "at": 1182
+ },
+ {
+  "clip": "106c",
+  "footage": "deathmills45.mp4",
+  "at": 1194
+ },
+ {
+  "clip": "106d",
+  "footage": "divide43.mp4",
+  "at": 3060
+ },
+ {
+  "clip": "107b",
+  "footage": "divide43.mp4",
+  "at": 3075
+ },
+ {
+  "clip": "107c",
+  "footage": "divide43.mp4",
+  "at": 3090
  }
 ]
