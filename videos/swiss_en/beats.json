@@ -1,0 +1,877 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "ZURICH · NIGHT OF 8 JANUARY 1997",
+   "date": "8 JANUARY 1997",
+   "dat": "january",
+   "dnote": "ZURICH, SWITZERLAND"
+  },
+  "text": "Zurich, the night of the eighth of January, 1997. A night watchman at Switzerland's biggest bank, twenty-eight-year-old Christoph Meili, is making his usual rounds. In the basement, next to the room where the paper shredders stand, he notices two carts piled with old books. The bank is the Union Bank of Switzerland, known today as UBS."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "\"1945–1965\""
+  },
+  "text": "They are heavy ledgers in old bindings. The years are written on the spines: 1945 to 1965. Some are even older, records from the 1920s and 1930s, including files on property in Berlin. Many of them come from a bank that the Union Bank had taken over just after the war. They have been set aside for destruction. But just a few weeks earlier, the Swiss parliament had banned the destruction of any documents from the war years."
+ },
+ {
+  "id": 2,
+  "type": "doc",
+  "params": {
+   "title": "FEDERAL DECREE · SWITZERLAND · DECEMBER 1996",
+   "body": "Banks are forbidden to destroy;documents that may concern;the assets of victims of Nazism;Violation is a criminal offence"
+  },
+  "text": "Meili takes some of the books home. The next day, he hands them to the Jewish community in Zurich. The bank will call it an unfortunate misunderstanding. The watchman will be fired, and a criminal investigation will be opened against him, for breaching banking secrecy."
+ },
+ {
+  "id": 3,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · 1945–1995",
+   "rows": "What the banks found in 1962:≈ 9.5 million francs;What they found in 1996:775 accounts, 38.7 million francs;Accounts found by the commission in 1999:53,886;What they paid in 1998:1.25 billion dollars"
+  },
+  "text": "Look at this bill. In 1962, the Swiss banks found only about nine and a half million francs in their vaults that might have belonged to victims. In 1996, they found seven hundred and seventy-five accounts. Three years later, an independent commission counted more than fifty-three thousand. And in 1998, the banks agreed to pay one billion, two hundred and fifty million dollars."
+ },
+ {
+  "id": 4,
+  "type": "title",
+  "params": {
+   "a": "WHY DID SWITZERLAND HOLD",
+   "b": "THE VICTIMS' MONEY FOR 50 YEARS?"
+  },
+  "text": "Why did Switzerland hold on to the money of Jewish Holocaust victims for fifty years?"
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "TO UNDERSTAND HISTORY,",
+   "b": "FOLLOW THE MONEY"
+  },
+  "text": "This is The Debt of War. We look at history through money: who paid, who profited, and who sent the bill. Subscribe so you don't miss the next investigation. And let's begin with the answer people usually give."
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "THE USUAL ANSWER: GREEDY BANKERS."
+  },
+  "text": "The usual answer is that the bankers simply did not want to hand over other people's money. There is some truth in that. But greed alone does not explain why the silence lasted for half a century, or why an entire state stood behind it."
+ },
+ {
+  "id": 7,
+  "type": "say",
+  "params": {
+   "t": "THIS IS A STORY ABOUT RULES."
+  },
+  "text": "Because this story is not only about money in bank accounts. It is about rules. About a law that protected secrecy. About a piece of paper that the dead could not bring. And about gold that Switzerland kept buying while the war went on."
+ },
+ {
+  "id": 8,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 THE BANKING SECRECY LAW;2 A DEATH CERTIFICATE;3 A REICHSBANK GOLD BAR"
+  },
+  "text": "We will need three objects. The first is the Swiss law on banking secrecy. The second is a death certificate, which the banks demanded from heirs. The third is a gold bar stamped by the Reichsbank."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT 1 ·",
+   "b": "A SAFE IN THE MOUNTAINS"
+  },
+  "text": "Act one. A safe in the mountains."
+ },
+ {
+  "id": 10,
+  "type": "foot",
+  "params": {
+   "q": "Switzerland 1930s",
+   "tag": "SWITZERLAND · 1930s"
+  },
+  "text": "The 1930s. Switzerland is a small country in the heart of Europe, with no army that could frighten anyone and no colonies. But it has what its neighbors lack: a stable franc, a neutrality that has been respected for a hundred years, and banks that know how to keep quiet."
+ },
+ {
+  "id": 11,
+  "type": "foot",
+  "params": {
+   "q": "Swiss Alps 1930s",
+   "tag": "THE SWISS ALPS · 1930s"
+  },
+  "text": "The mountains here are more than scenery. Railway tunnels run through the Alps, linking the north and the south of Europe. Whoever controls those tunnels has something to bargain with. And the mountains give a feeling that no one can ever reach this place."
+ },
+ {
+  "id": 12,
+  "type": "say",
+  "params": {
+   "t": "GENEVA · 18TH CENTURY"
+  },
+  "text": "The tradition of quiet money here is old. Back in the eighteenth century, the private bankers of Geneva lent money to the kings of France, and knew better than to talk about it in Paris. The client knew that in Switzerland, no neighbor, no tax collector, and not even his own government would find out about his money."
+ },
+ {
+  "id": 13,
+  "type": "foot",
+  "params": {
+   "q": "Zurich 1930s city",
+   "tag": "ZURICH · 1930s"
+  },
+  "text": "The Swiss franc is one of the most reliable currencies of those years. Even when Switzerland devalues it in 1936, trust in its banks holds firm. Zurich and Geneva become a safe for anyone who fears for their money at home."
+ },
+ {
+  "id": 14,
+  "type": "photo",
+  "params": {
+   "q": "Bahnhofstrasse Zürich historical",
+   "full": "1",
+   "tag": "ZURICH · BAHNHOFSTRASSE · 1920"
+  },
+  "text": "After the Great Depression, money from all over Europe is looking for a quiet place. French industrialists hide capital from the tax authorities. Italians hide it from Mussolini. And from 1933, money starts arriving in Swiss banks from one more country: Germany."
+ },
+ {
+  "id": 15,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT NO. 1",
+   "items": "1 THE BANKING SECRECY LAW"
+  },
+  "text": "Our first object. In 1934, Switzerland passes a new banking law. It contains Article forty-seven."
+ },
+ {
+  "id": 16,
+  "type": "doc",
+  "params": {
+   "title": "BANKING ACT · SWITZERLAND · 1934 · ARTICLE 47",
+   "body": "Any bank employee who;discloses a secret;entrusted to him by a client;shall be punished by a fine;or imprisonment"
+  },
+  "text": "From now on, a banker who reveals a client's secret risks not just his job, but prison. Banking secrecy stops being a custom and becomes criminal law. And it applies to everyone. Even a court in another country cannot simply ask a Swiss bank who owns an account."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "THE MYTH OF PROTECTING THE JEWS."
+  },
+  "text": "Later, the bankers will tell a fine story: the law, they say, was passed to protect German Jews from the Gestapo. Historians disagree. The law grew out of a tax scandal involving French clients, and out of a banking crisis. In 1932, French police raided the Paris office of a Swiss bank and seized a list of its French clients, among them senators, bishops and newspaper owners, all hiding money from the tax authorities. At home, the Banque de Genève had collapsed in 1931, and the state had to rescue another big bank soon after. Parliament wanted order, and it wanted foreign clients to feel safe. The story about the Gestapo appeared only decades later, when Swiss banks needed a better image. But for the Jews of Germany, the law did matter."
+ },
+ {
+  "id": 18,
+  "type": "doc",
+  "params": {
+   "title": "LAW AGAINST BETRAYAL OF THE GERMAN ECONOMY · 1933",
+   "body": "Anyone who hides assets abroad;and fails to declare them;faces penal servitude;From 1936:;up to the death penalty"
+  },
+  "text": "Because in Germany, keeping money abroad has become a crime. In June 1933, the Nazis pass a law against \"betrayal of the German economy\". An undeclared foreign account can mean hard labor, and from 1936, even the death penalty."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "9–10 NOVEMBER 1938 · KRISTALLNACHT"
+  },
+  "text": "After the pogroms of November 1938, the situation of German Jews becomes hopeless. The state takes their businesses and forces them to pay a fine for the pogrom that the Nazis themselves carried out. Anyone who wants to leave must surrender most of their property to the Reich. We covered that bill in the first video of this series."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "AN ACCOUNT THAT NO ONE KNOWS ABOUT."
+  },
+  "text": "So the Jewish families who managed to move some money to Switzerland do it quietly. Often into numbered accounts, with no name attached. A numbered account is known inside the bank only by a code. The owner's real name is kept by a handful of senior staff, in a separate file. Often without telling even their children. The fewer people who know about the account, the safer it is. In a few years, that caution will turn into a trap."
+ },
+ {
+  "id": 21,
+  "type": "photo",
+  "params": {
+   "q": "Jewish emigrants Germany 1938",
+   "full": "1",
+   "tag": "GERMANY · 1938"
+  },
+  "text": "Some hope that the money in Zurich will cushion their emigration. Others see it as insurance against the worst. No one imagines what the worst will be: that the whole family will die, including everyone who knew the account number."
+ },
+ {
+  "id": 22,
+  "type": "photo",
+  "params": {
+   "q": "German passport J stamp 1938",
+   "cap": "Passport stamped \"J\"",
+   "sub": "Germany, from October 1938"
+  },
+  "text": "Meanwhile, Switzerland closes its doors to the people themselves. If you watched our previous film about the ship St. Louis, you will remember this letter. The red \"J\" in the passports of German Jews was introduced in the autumn of 1938 after talks with the Swiss authorities. Switzerland was happy to take the refugees' money. The refugees, it did not want. The man who pushed hardest for the stamp was Heinrich Rothmund, head of the police division of the Swiss justice ministry. For years he had warned of what he called the danger of the country being overrun by foreigners."
+ },
+ {
+  "id": 23,
+  "type": "photo",
+  "params": {
+   "q": "Paul Grüninger",
+   "cap": "Paul Grüninger",
+   "orig": "Paul Grüninger",
+   "sub": "police captain, canton of St. Gallen"
+  },
+  "text": "But not everyone in Switzerland followed orders. Paul Grüninger, a police captain in the canton of St. Gallen, let Jewish refugees in during 1938 and backdated their papers so that they appeared to have arrived before the ban. In this way, he saved several thousand people. When his superiors found out, he was taken off duty the following spring and put on trial."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "DISMISSED. CLEARED IN 1995."
+  },
+  "text": "For this, Grüninger was dismissed, fined and stripped of his pension. Yad Vashem recognized him as Righteous Among the Nations in 1971. In his own country, he died in poverty a year later. A Swiss court fully cleared his name only in 1995, twenty-three years after his death."
+ },
+ {
+  "id": 25,
+  "type": "ledger",
+  "params": {
+   "title": "SWITZERLAND · 1938",
+   "rows": "Foreigners' money in the banks:welcome;Banking secrecy:a criminal law;Refugees without visas:sent back;Jewish passports:marked with a \"J\""
+  },
+  "text": "Here is the first bill in this story. Money enters the country freely and disappears behind a wall of secrecy. And the people that money belongs to are left standing at the border with a letter stamped in their passports."
+ },
+ {
+  "id": 26,
+  "type": "title",
+  "params": {
+   "a": "ACT 2 ·",
+   "b": "GOLD AND FRANCS"
+  },
+  "text": "Act two. Gold and francs."
+ },
+ {
+  "id": 27,
+  "type": "foot",
+  "params": {
+   "q": "Germany invades France 1940",
+   "tag": "FRANCE · MAY–JUNE 1940"
+  },
+  "text": "May 1940. German tanks roll through Belgium and the Netherlands, go around the Maginot Line, and in six weeks they break the French army."
+ },
+ {
+  "id": 28,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "June 1940. France surrenders. Now Switzerland is surrounded on every side by Germany, Italy and occupied France. The country depends on its neighbors for everything: coal, grain, raw materials. And at the same time, Germany needs Switzerland."
+ },
+ {
+  "id": 29,
+  "type": "foot",
+  "params": {
+   "q": "Swiss army 1939 mobilization",
+   "tag": "SWITZERLAND · MOBILIZATION · 1939–1940"
+  },
+  "text": "Switzerland mobilizes its army and prepares to defend the mountains. In July 1940, General Henri Guisan gathers his officers on the Rütli meadow, the legendary birthplace of the Swiss confederation, and sets out the plan of the \"national redoubt\": if Germany attacks, the army will retreat into the Alps and blow up the tunnels. But the Alpine tunnels are also the route that Germany and Italy use to move their freight. And both sides know what that route is worth. Hitler's generals draw up plans to invade Switzerland. They are never carried out. Many historians believe that Switzerland was simply more useful to Germany as it was: neutral, open for trade, and with its banks working."
+ },
+ {
+  "id": 30,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT NO. 3",
+   "items": "3 A REICHSBANK GOLD BAR"
+  },
+  "text": "And this is where our third object appears. A gold bar stamped by the Reichsbank."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "WHY DOES THE REICH NEED FRANCS?"
+  },
+  "text": "To fight its war, Germany needs things it does not have at home: tungsten from Portugal and Spain, oil from Romania, ball bearings from Sweden. The sellers do not want Reichsmarks. They want a currency that can be spent anywhere. Very few such currencies are left in Europe. One of them is the Swiss franc. Swiss industry also sells directly to Germany. Factories such as Oerlikon-Bührle sell anti-aircraft guns, fuses and precision parts to the Reich. And through the clearing system, Switzerland in effect lends Germany more than a billion francs to pay for those goods."
+ },
+ {
+  "id": 32,
+  "type": "photo",
+  "params": {
+   "q": "Swiss National Bank Bern building",
+   "full": "1",
+   "tag": "BERN · SWISS NATIONAL BANK"
+  },
+  "text": "So the Reichsbank ships gold to Bern. The Swiss National Bank buys it and pays in francs. And with those francs, Germany pays its suppliers for the raw materials its army needs."
+ },
+ {
+  "id": 33,
+  "type": "foot",
+  "params": {
+   "q": "Lisbon 1940s",
+   "tag": "LISBON · 1940s"
+  },
+  "text": "Wartime Lisbon is one of Europe's last open windows. Tungsten is sold here, and without it you cannot make armor-piercing shells. Portugal sells it to both sides. And part of the payment it receives from Germany comes in gold that has passed through Swiss accounts."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "THE GOTTHARD TUNNEL: COAL FOR ITALY"
+  },
+  "text": "And throughout the war, trains loaded with German coal for Italy run through the Gotthard tunnel. Switzerland lets them through because a treaty obliges it to. And because it knows that if it closes the tunnel, it will not get any coal either."
+ },
+ {
+  "id": 35,
+  "type": "mapanim",
+  "params": {
+   "m": "m2"
+  },
+  "text": "The scheme is simple. Gold travels from Berlin to Switzerland. Francs travel on to Lisbon, Madrid and Bucharest. And from there, tungsten for shells and oil for tanks flow back to Germany."
+ },
+ {
+  "id": 36,
+  "type": "ledger",
+  "params": {
+   "title": "REICHSBANK GOLD IN SWITZERLAND · 1940–1945",
+   "rows": "Sold to the National Bank:≈ 1.23 billion francs;Sold to commercial banks:≈ 101 million francs;Share of looted gold:substantial, according to historians;Who bought it:a neutral state"
+  },
+  "text": "According to the Bergier Commission of historians, between 1940 and 1945 the Reichsbank sold more than one point two billion francs' worth of gold through the Swiss National Bank. Another hundred million or so went to commercial banks. Switzerland became the main place where Nazi gold was turned into usable currency."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "WHERE DID THE REICH GET SO MUCH GOLD?"
+  },
+  "text": "Now the key question. Where did the Reich get so much gold? Germany's own reserves at the start of the war were modest. But in 1940, the army seized the gold of the central banks of Belgium and the Netherlands. It was melted down and re-stamped with Reichsbank marks and pre-war dates, so that no one could tell where it came from. The Dutch central bank lost around a hundred tonnes of gold the same way."
+ },
+ {
+  "id": 38,
+  "type": "doc",
+  "params": {
+   "title": "BELGIUM'S GOLD · 1940–1942",
+   "body": "Entrusted to the Bank of France;Shipped to Dakar, Africa;Handed to Germany by Vichy;Melted down in Berlin"
+  },
+  "text": "The best-known story is Belgium's gold, around two hundred tonnes of it. Belgium entrusted it to the Bank of France, and before France fell it was shipped all the way to Dakar in West Africa. But the Vichy government agreed to hand it over to Germany. It was carried across the Sahara, flown and shipped on to Berlin, and melted down. Some of those bars later ended up in Bern. After the war, France had to repay Belgium out of its own reserves."
+ },
+ {
+  "id": 39,
+  "type": "photo",
+  "params": {
+   "q": "Reichsbank gold bars Merkers 1945",
+   "full": "1",
+   "tag": "REICHSBANK · 24 NOVEMBER 1944 · INVENTORY OF GOLD AND SILVER FOR SMELTING"
+  },
+  "text": "There was another source too. In the first film of this series, we told the story of the Melmer account: the Reichsbank account into which the SS deposited the valuables of people murdered in the camps. Wedding rings, watches, gold teeth. Some of that gold was also melted down into bars. The Bergier Commission later traced about a hundred and twenty kilograms of gold stolen from victims among the gold sold to the Swiss National Bank. Not a huge amount on the scale of the whole trade. But it means that gold from the camps did reach the vaults in Bern."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "DID THEY KNOW IN BERN?"
+  },
+  "text": "Did they know in Bern what they were buying? The historians' answer: from 1941 at the latest, the leaders of the National Bank had good reason to suspect that some of the gold was stolen. The Allies warned them directly, more than once. The bank kept buying, right up to the end of the war."
+ },
+ {
+  "id": 41,
+  "type": "doc",
+  "params": {
+   "title": "ALLIED DECLARATION · LONDON · 5 JANUARY 1943",
+   "body": "The Allies reserve the right;to declare invalid;any transfers of property;from occupied territories;even when they take the form of legal transactions"
+  },
+  "text": "On the fifth of January, 1943, seventeen Allied governments sign a declaration in London. They warn the neutral countries that property taken from occupied territories may be treated as stolen, even if the transaction looked legal. In February 1944, the United States declares separately that it will not recognize any purchase of gold from Germany."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "EMIL PUHL TRAVELS TO SWITZERLAND."
+  },
+  "text": "But the sales continue. The vice-president of the Reichsbank, Emil Puhl, travels regularly to Switzerland to meet the leaders of the National Bank. In the spring of 1945, with the Allies already on the Rhine, he is still negotiating in Bern. Only in March 1945, under heavy American pressure, does Switzerland agree to freeze German assets and stop buying German gold. By then, the war is almost over. After the war, Puhl will be convicted at Nuremberg, in part for handling the gold of the camps."
+ },
+ {
+  "id": 43,
+  "type": "ledger",
+  "params": {
+   "title": "BERN'S LOGIC · 1941–1945",
+   "rows": "Argument 1:neutrality: we trade with everyone;Argument 2:no trade with Germany means hunger;Argument 3:gold is the safest payment;The question no one asked:where the gold came from"
+  },
+  "text": "Bern had its arguments. A neutral country trades with everyone. Without German coal, Switzerland would freeze. Without trade, it would go hungry. But one question was never asked in these calculations: where did the gold come from? And there was another argument, rarely said out loud: the gold trade was simply good business. The National Bank earned on every transaction, and Swiss gold reserves grew throughout the war."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "THEY TOOK THE MONEY. NOT THE PEOPLE."
+  },
+  "text": "Now look at the border. In the summer of 1942, when mass deportations begin from France and Belgium, thousands of people set out for Switzerland. On the thirteenth of August, the government orders the border closed to anyone fleeing \"solely on racial grounds\"."
+ },
+ {
+  "id": 45,
+  "type": "say",
+  "params": {
+   "t": "PARIS · 16–17 JULY 1942"
+  },
+  "text": "In France, the Vichy police carry out round-ups. On the sixteenth and seventeenth of July, 1942, more than thirteen thousand Jews are arrested in Paris, among them four thousand children. Those who manage to escape head through the mountains of the Jura and Savoy toward the Swiss border."
+ },
+ {
+  "id": 46,
+  "type": "doc",
+  "params": {
+   "title": "EDUARD VON STEIGER · ZURICH-OERLIKON · 30 AUGUST 1942",
+   "body": "Whoever commands an already crowded;small lifeboat…;must appear hard;The boat is full"
+  },
+  "text": "On the thirtieth of August, Justice Minister Eduard von Steiger gives a speech that will be remembered for a long time. He compares Switzerland to a small lifeboat with no room left on board. From it comes the phrase that will become the symbol of this policy: \"The boat is full.\""
+ },
+ {
+  "id": 47,
+  "type": "ledger",
+  "params": {
+   "title": "THE BORDER · 1939–1945",
+   "rows": "Refugees admitted:≈ 60,000;Of them Jews:a little under half;Turned back at the border:thousands (the exact number is disputed);Cost of Jewish refugees:largely borne by Swiss Jews"
+  },
+  "text": "Here is the honest bill. During the war, Switzerland took in around sixty thousand refugees, a little under half of them Jews. But thousands of people were turned back at the border. Exactly how many, historians still argue. The Bergier Commission later counted more than twenty thousand people turned away, although some historians dispute that figure. Many of them were handed straight to the German or French police. And the state passed much of the cost of keeping the Jewish refugees on to Switzerland's own small Jewish community."
+ },
+ {
+  "id": 48,
+  "type": "photo",
+  "params": {
+   "q": "Carl Lutz Budapest",
+   "cap": "Carl Lutz",
+   "orig": "Carl Lutz",
+   "sub": "Swiss vice-consul in Budapest, 1942–1945"
+  },
+  "text": "But again, not every Swiss citizen thought like the government. In Budapest in 1944, the vice-consul Carl Lutz issued protective letters to Hungarian Jews and declared dozens of buildings to be property of the Swiss legation. Historians estimate that his actions helped to save tens of thousands of people. Back home, he was reprimanded for exceeding his authority. Only in 1964 did Yad Vashem honor him as Righteous Among the Nations."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "THE BOAT WAS FULL FOR PEOPLE. NOT FOR GOLD."
+  },
+  "text": "This is the second price in this story. For people, the boat was full. For gold, it was not. Reichsbank bars kept crossing the border until the last weeks of the war."
+ },
+ {
+  "id": 50,
+  "type": "title",
+  "params": {
+   "a": "ACT 3 ·",
+   "b": "A DEATH CERTIFICATE"
+  },
+  "text": "Act three. A death certificate."
+ },
+ {
+  "id": 51,
+  "type": "foot",
+  "params": {
+   "q": "Allied victory 1945",
+   "tag": "EUROPE · 1945"
+  },
+  "text": "1945. The war is ending. The Allies find the Reichsbank's hiding places in German mines, and in the archives they find the records of its gold sales. They send Switzerland a bill. During the war, the Allies had launched a program called Safehaven, to track German assets hidden in neutral countries. Now they want those assets back."
+ },
+ {
+  "id": 52,
+  "type": "foot",
+  "params": {
+   "q": "Merkers mine gold 1945 Eisenhower",
+   "tag": "MERKERS MINE · APRIL 1945"
+  },
+  "text": "April 1945. In the Merkers salt mine, American soldiers discover a Reichsbank stash: gold bars, sacks of coins, banknotes, and next to them, suitcases full of wedding rings and dental crowns. Generals Eisenhower, Bradley and Patton come to see it in person."
+ },
+ {
+  "id": 53,
+  "type": "foot",
+  "params": {
+   "q": "Nuremberg trial 1946",
+   "tag": "NUREMBERG · INTERNATIONAL MILITARY TRIBUNAL"
+  },
+  "text": "At the Nuremberg trial, the former president of the Reichsbank, Walther Funk, sits in the dock. The prosecutors show film of the bank's vaults: gold crowns, spectacles, watches. Funk is sentenced to life in prison. And the question of where the gold bars went passes to the diplomats."
+ },
+ {
+  "id": 54,
+  "type": "doc",
+  "params": {
+   "title": "WASHINGTON AGREEMENT · 25 MAY 1946",
+   "body": "Switzerland transfers to the Allies;250 million francs in gold;The Allies waive;all further claims;relating to the gold"
+  },
+  "text": "The talks in Washington last two months. At first, the Allies talk about sums several times larger. On the twenty-fifth of May, 1946, an agreement is signed: Switzerland hands over two hundred and fifty million francs in gold. The Allies drop all other claims relating to the gold."
+ },
+ {
+  "id": 55,
+  "type": "ledger",
+  "params": {
+   "title": "WASHINGTON · 1946",
+   "rows": "Gold received from the Reichsbank:≈ 1.2 billion francs;Returned under the agreement:250 million francs (≈ 58 million dollars);Claims relating to gold:closed;Victims' private accounts:not mentioned"
+  },
+  "text": "Compare these numbers. More than a billion francs in gold passed through the National Bank. Two hundred and fifty million was returned. And there is one more detail: the agreement settled the question of central bank gold. It said nothing about the victims' private accounts."
+ },
+ {
+  "id": 56,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT NO. 2",
+   "items": "2 A DEATH CERTIFICATE"
+  },
+  "text": "And this is where our second object comes in. A death certificate."
+ },
+ {
+  "id": 57,
+  "type": "foot",
+  "params": {
+   "q": "displaced persons camp 1945 Jewish",
+   "tag": "DISPLACED PERSONS CAMP · 1945–1946"
+  },
+  "text": "Those who came out of the camps alive have nothing. No papers, no home, no family. Hundreds of thousands of people spend years in camps for displaced persons in Germany, Austria and Italy, waiting to see which country will agree to take them. By 1947, around a quarter of a million Jewish survivors are living in these camps."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "LETTERS FROM TEL AVIV AND NEW YORK."
+  },
+  "text": "From those camps, and later from Israel, America and Australia, letters start arriving in Switzerland. Short letters, in broken German or French. \"My father had an account at your bank. Please let me know.\" Most of them receive a one-sentence reply. The reply usually says that, after a thorough search, no account in that name could be found."
+ },
+ {
+  "id": 59,
+  "type": "say",
+  "params": {
+   "t": "THE HEIRS GO TO THE BANK."
+  },
+  "text": "After the war, the survivors begin to search for the money of their murdered parents. Some remember that their father used to travel to Zurich. Some find the name of a bank among old papers. They come to the counter and ask: did my father have an account here?"
+ },
+ {
+  "id": 60,
+  "type": "doc",
+  "params": {
+   "title": "THE BANK'S REPLY · 1950s",
+   "body": "In order to consider your request;please provide the death certificate;of the account holder;and proof of your right of inheritance"
+  },
+  "text": "The bank's answer is often the same. Bring the account holder's death certificate. And documents proving that you are the lawful heir."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "AUSCHWITZ DID NOT ISSUE DEATH CERTIFICATES."
+  },
+  "text": "But Auschwitz did not issue death certificates. People murdered in the gas chambers were not even registered. The parents knew the account number, and the parents were gone. Banking secrecy, which was meant to protect the clients, was now protecting the account from their children."
+ },
+ {
+  "id": 62,
+  "type": "photo",
+  "params": {
+   "q": "Auschwitz Birkenau 1945",
+   "full": "1",
+   "tag": "AUSCHWITZ-BIRKENAU · MAY 1944 · SELECTION ON THE RAMP"
+  },
+  "text": "The banks explained: we have to be careful. If we pay the wrong heir, the real owner may come back and demand the money again. From a legal point of view, the logic was flawless. From a human point of view, it was a trap with no way out."
+ },
+ {
+  "id": 63,
+  "type": "ledger",
+  "params": {
+   "title": "WHAT HAPPENED TO THE ACCOUNT",
+   "rows": "Owner:never appears;Heir:has no certificate;Bank:charges fees every year;Decades later:the account may be empty"
+  },
+  "text": "Meanwhile, the account lived a life of its own. Every year, the bank deducted its service fees. Over a few decades, small accounts simply vanished. No one stole the money. The fees ate it."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "EACH BANK CHECKS ONLY ITSELF."
+  },
+  "text": "Some heirs hired lawyers. But a bank could avoid giving a real answer for years, citing secrecy. No one ever searched all the banks in the country. Each bank checked only itself, and only under the exact name. If the family did not know the name of the bank, the search was over before it began. And there were hundreds of banks in Switzerland, from the big houses in Zurich to small private banks in Geneva and Lugano."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "MONEY THAT WENT INTO OTHER ACCOUNTS."
+  },
+  "text": "There was worse. In 1949, Switzerland signed agreements with communist Poland, and soon after with Hungary, on compensation for Swiss property that had been nationalized there. It later emerged that some dormant accounts belonging to citizens of those countries had been quietly used to settle the bill. Among them were accounts of murdered Jews."
+ },
+ {
+  "id": 66,
+  "type": "foot",
+  "params": {
+   "q": "Cold War 1950s",
+   "tag": "THE COLD WAR · 1950s"
+  },
+  "text": "The Cold War helped keep things quiet. Most of the murdered account holders came from Poland, Hungary and Czechoslovakia, countries behind the Iron Curtain. Their relatives could not travel to Zurich, and the communist governments were in no hurry to defend the rights of private depositors."
+ },
+ {
+  "id": 67,
+  "type": "doc",
+  "params": {
+   "title": "FEDERAL DECREE · SWITZERLAND · 1962",
+   "body": "Banks must report;assets belonging to foreigners;who have not been heard from;since 1945"
+  },
+  "text": "In 1962, under pressure from Jewish organizations, parliament finally requires the banks to report the assets of missing foreigners. The result is about nine and a half million francs. Part of it goes to the heirs who were found, and the rest goes into funds."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "THE QUESTION WAS CONSIDERED CLOSED."
+  },
+  "text": "After that, the question was considered closed for thirty years. The banks had done what the law required. The state had signed all the agreements. All that was left were the accounts that nobody asked about. And the people who could no longer ask. For the banks, the matter was finished. For the families, it had never really begun. Between those two positions lay thirty years of silence, and a whole generation of survivors who grew old without an answer."
+ },
+ {
+  "id": 69,
+  "type": "title",
+  "params": {
+   "a": "ACT 4 ·",
+   "b": "HALF A CENTURY LATER"
+  },
+  "text": "Act four. Half a century later."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "1989: THE BERLIN WALL FALLS."
+  },
+  "text": "1989. The Berlin Wall falls. The archives of Eastern Europe open up, and the children and grandchildren of the murdered can finally search for their families. The fiftieth anniversary of the end of the war is approaching."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "7 MAY 1995: THE FIRST APOLOGY."
+  },
+  "text": "On the seventh of May, 1995, on the eve of the fiftieth anniversary of the end of the war, the President of Switzerland, Kaspar Villiger, publicly admits his country's guilt over the \"J\" stamped in Jewish passports, and apologizes. That same year, Grüninger's name is cleared. It seems the country is ready to talk. But about the banks, there is still silence. The banks still insist that they have nothing to hide, and that every legitimate claim was dealt with long ago."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "SEPTEMBER 1995: A MEETING IN BERN."
+  },
+  "text": "In September 1995, the president of the World Jewish Congress, Edgar Bronfman, arrives in Bern. He meets the bankers and expects a serious conversation about the victims' accounts. According to his own account, he is kept standing, and offered a token sum. The conversation goes nowhere."
+ },
+ {
+  "id": 73,
+  "type": "ledger",
+  "params": {
+   "title": "WHAT THE BANKS FOUND · FEBRUARY 1996",
+   "rows": "Banks checked:over 400;Accounts found:775;Total:38.7 million francs;Reaction of Jewish organizations:\"not credible\""
+  },
+  "text": "In February 1996, the Swiss Bankers Association announces the results of its own search: seven hundred and seventy-five accounts, holding thirty-eight point seven million francs. To the World Jewish Congress, the figure sounds like an insult."
+ },
+ {
+  "id": 74,
+  "type": "photo",
+  "params": {
+   "q": "Alfonse D'Amato senator",
+   "cap": "Alfonse D'Amato",
+   "orig": "Alfonse D'Amato",
+   "sub": "US Senator, chairman of the Banking Committee"
+  },
+  "text": "In April, hearings begin in the US Senate. They are led by the senator from New York, Alfonse D'Amato. He brings American intelligence documents from the 1940s about gold and bank accounts to the podium. Now newspapers all over the world are writing about the Swiss banks. The first witness is Greta Beer, an elderly woman from Romania. For decades she had searched for the account of her late father, a textile manufacturer. The banks had always told her it did not exist."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "ESTELLE SAPIR."
+  },
+  "text": "One of the witnesses is Estelle Sapir, who survived the war in France. Her father, Joseph Sapir, a banker, had money in a Swiss bank. She last saw him in 1942, and he told her the name of the bank. He was killed at Majdanek. After the war, for decades, the bank demanded his death certificate from her."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "A SETTLEMENT WITH ESTELLE SAPIR · 1998"
+  },
+  "text": "Only in 1998, after the story had gone around the world, did the bank reach a settlement with Estelle Sapir. She was seventy-two years old. According to press reports, she said she could finally mourn her father."
+ },
+ {
+  "id": 77,
+  "type": "doc",
+  "params": {
+   "title": "LAWSUIT · BROOKLYN, NEW YORK · OCTOBER 1996",
+   "body": "Gizella Weisshaus et al.;versus;the Swiss banks;Class action"
+  },
+  "text": "In October, Gizella Weisshaus, a survivor of Auschwitz, files a lawsuit in the federal court in Brooklyn. Before the war, her father had told her about money in Switzerland. After the war, the bank told her that no such account existed. Several more class actions follow. Lawyers representing tens of thousands of survivors join the case. For the Swiss banks, it is a nightmare: an American jury, American publicity, and American business on the line."
+ },
+ {
+  "id": 78,
+  "type": "doc",
+  "params": {
+   "title": "JEAN-PASCAL DELAMURAZ · DECEMBER 1996",
+   "body": "\"Blackmail\";\"Ransom\";— this is how the President of Switzerland;described the demands;to create a fund for the victims"
+  },
+  "text": "At the end of December 1996, the President of Switzerland, Jean-Pascal Delamuraz, says in an interview that the demands for a victims' fund amount to \"blackmail\" and \"ransom\". The scandal spreads far beyond the country, and he soon apologizes. In January, the Swiss ambassador in Washington resigns after a leaked cable in which he called the dispute a \"war\"."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "THE WATCHMAN AND THE SHREDDER."
+  },
+  "text": "And in January 1997, the night watchman Christoph Meili carries those ledgers out of the bank's basement. The story of the shredder becomes a symbol. A few months later, Meili testifies before the US Senate. He receives death threats at home, and a special act of the US Congress gives him and his family the right to live in America."
+ },
+ {
+  "id": 80,
+  "type": "ledger",
+  "params": {
+   "title": "THE FUND · FEBRUARY 1997",
+   "rows": "Name:Special Fund for Needy Victims of the Holocaust;Contribution:273 million francs;Who paid:banks, business, the National Bank;Received help:hundreds of thousands of people"
+  },
+  "text": "The pressure grows. In February 1997, Switzerland creates a special fund for needy victims of the Holocaust: two hundred and seventy-three million francs. The money comes from the banks, from companies and from the National Bank. Hundreds of thousands of people in many countries receive help from it. Many of them are elderly survivors in Eastern Europe, living on tiny pensions."
+ },
+ {
+  "id": 81,
+  "type": "doc",
+  "params": {
+   "title": "THE EIZENSTAT REPORT · WASHINGTON · MAY 1997",
+   "body": "Switzerland was Germany's main banker;and financial middleman;Neutrality did not release it;from moral responsibility"
+  },
+  "text": "In May 1997, the US government publishes a report prepared under Under Secretary Stuart Eizenstat. It calls Switzerland Nazi Germany's main banker. Bern greets the report with outrage. And that summer, the Swiss banks publish, for the first time, lists of the names of dormant account holders in newspapers around the world."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "LISTS OF NAMES IN THE NEWSPAPERS."
+  },
+  "text": "Thousands of people open the newspapers and search for the names of their parents, grandparents, aunts and uncles. Some of them find one. A special tribunal is set up in Zurich to judge the claims. For the first time, heirs do not have to bring a death certificate from a camp that never issued one. For the first time in fifty years, someone sees the name of a murdered father printed next to the word \"account\"."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "HOW DO YOU MAKE A BANK PAY?"
+  },
+  "text": "But the lawsuits drag on. And then an argument that any banker understands comes into play. Officials in several American states and cities, led by the New York City comptroller Alan Hevesi, threaten that if the banks do not settle, public money will be pulled out of them. For banks that do business in America, that means billions."
+ },
+ {
+  "id": 84,
+  "type": "photo",
+  "params": {
+   "q": "Paradeplatz Zürich Credit Suisse",
+   "full": "1",
+   "tag": "ZURICH · PARADEPLATZ"
+  },
+  "text": "On the twelfth of August, 1998, Switzerland's two biggest banks, UBS and Credit Suisse, agree to a settlement. One billion, two hundred and fifty million dollars, in exchange for all the lawsuits being dropped. The deal is approved by Judge Edward Korman in Brooklyn."
+ },
+ {
+  "id": 85,
+  "type": "ledger",
+  "params": {
+   "title": "BILL NO. 3 · THE 1998 SETTLEMENT",
+   "rows": "Amount:1.25 billion dollars;Who pays:UBS and Credit Suisse;People who received payments:≈ 458,000;Distributed in the end:≈ 1.29 billion dollars"
+  },
+  "text": "Over the following years, the money is divided among the heirs of account holders, former slave laborers, refugees who had been turned away at the border, and needy victims of persecution. With interest, around one billion, two hundred and ninety million dollars is paid out, to roughly four hundred and fifty-eight thousand people."
+ },
+ {
+  "id": 86,
+  "type": "ledger",
+  "params": {
+   "title": "THE VOLCKER COMMISSION · DECEMBER 1999",
+   "rows": "Accounts examined:≈ 4 million;Probably or possibly linked to victims:53,886;Systematic destruction of records:not found;Resistance to heirs' inquiries:found"
+  },
+  "text": "In December 1999, an independent committee led by the former chairman of the US Federal Reserve, Paul Volcker, publishes its findings. Its auditors go through two hundred and fifty-four banks. After examining around four million accounts, it finds fifty-three thousand, eight hundred and eighty-six that may have belonged to victims of Nazism. It finds no systematic destruction of records. But it writes plainly about carelessness, and even resistance, when heirs asked about accounts. The audit itself, carried out by hundreds of accountants, costs the banks hundreds of millions of francs, many times more than they had admitted holding in 1996."
+ },
+ {
+  "id": 87,
+  "type": "doc",
+  "params": {
+   "title": "THE BERGIER COMMISSION · 1996–2001",
+   "body": "Independent Commission of Experts;Switzerland – Second World War;Chairman: historian Jean-François Bergier;25 volumes of research"
+  },
+  "text": "Meanwhile, the Swiss parliament sets up an independent commission of historians, chaired by Jean-François Bergier. It is given access to the archives of banks and companies that had never been opened before. By special law, banking secrecy does not apply to its researchers. Over five years, the commission publishes twenty-five volumes of research."
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "\"HELPED THE NAZIS ACHIEVE THEIR GOALS\"."
+  },
+  "text": "Its conclusions are harsh. On the refugees, the commission writes that by closing the border, Switzerland helped the Nazis achieve their goals. On the gold, it says the National Bank knew, or should have known, where it came from. These words were written not by foreign critics, but by historians appointed by Switzerland itself."
+ },
+ {
+  "id": 89,
+  "type": "title",
+  "params": {
+   "a": "THE ANSWER ·",
+   "b": "WHY 50 YEARS?"
+  },
+  "text": "So why did Switzerland hold on to the money of Jewish Holocaust victims for fifty years?"
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "AN HONEST BILL."
+  },
+  "text": "But to keep the bill honest, we have to say something else too. Not everyone in Switzerland stayed silent. It was Swiss journalists and historians who first started asking the awkward questions. And it was Swiss historians on the Bergier Commission who wrote about their own country more harshly than anyone abroad. Switzerland was not the only neutral country that did business with Hitler. Sweden sold iron ore, Portugal and Spain sold tungsten, Turkey sold chrome. But no other country held the private savings of so many of the victims. That is why the Swiss bill was different."
+ },
+ {
+  "id": 91,
+  "type": "cards",
+  "params": {
+   "title": "THE PRICE OF SILENCE",
+   "items": "1 SECRECY THAT PROTECTED THE ACCOUNT;2 A PAPER NO ONE COULD BRING;3 GOLD BOUGHT TO THE VERY END"
+  },
+  "text": "Let's return to our three objects. The banking secrecy law, which protected the account even from the owner's children. The death certificate that no camp ever issued. And the Reichsbank gold that Switzerland bought until the end of the war, then settled with an agreement worth a quarter of the sum."
+ },
+ {
+  "id": 92,
+  "type": "say",
+  "params": {
+   "t": "THE MONEY STAYED BECAUSE NO ONE COULD CLAIM IT."
+  },
+  "text": "So here is the answer. The money did not sit there for fifty years because of a single conspiracy. It sat there because of how the rules worked: the law protected secrecy, the procedure demanded an impossible piece of paper, and the state considered the matter closed by its agreements with governments. And above all, the dead could not come for their money. Everything changed only when silence began to cost the banks more than the truth. That is the uncomfortable lesson of this story. Fifty years of letters from survivors changed nothing. A night watchman, a senator, a few lawsuits and the threat of losing American business changed everything in less than three years."
+ },
+ {
+  "id": 93,
+  "type": "ledger",
+  "params": {
+   "title": "THE FINAL BILL",
+   "rows": "Reichsbank gold through Bern:≈ 1.2 billion francs;Returned to the Allies in 1946:250 million francs;Found by the banks in 1962:≈ 9.5 million francs;Paid under the 1998 settlement:≈ 1.29 billion dollars"
+  },
+  "text": "Let's add up the final bill. More than a billion francs of Nazi gold passed through Bern. Two hundred and fifty million was returned to the Allies. In 1962, the banks found nine and a half million for the victims. And fifty-three years after the war, they paid one billion, two hundred and fifty million dollars, when very few of the account holders were still alive."
+ },
+ {
+  "id": 94,
+  "type": "title",
+  "params": {
+   "a": "EPILOGUE ·",
+   "b": "THE PRICE OF MEMORY"
+  },
+  "text": "Epilogue. The price of memory."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "SEPTEMBER 2002: \"NO\"."
+  },
+  "text": "In 1997, the Swiss government proposed a large solidarity foundation, funded by part of the National Bank's gold reserves. The proposal went to a referendum in September 2002. The voters rejected it."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "CHRISTOPH MEILI."
+  },
+  "text": "Christoph Meili lived in the United States for many years. Eventually, he returned to Switzerland. To some, he remained the man who betrayed banking secrecy. To others, he was the man who would not let history be shredded. In Switzerland, the case against him for breaching banking secrecy was eventually dropped."
+ },
+ {
+  "id": 97,
+  "type": "say",
+  "params": {
+   "t": "BEHIND EVERY NUMBER, A FAMILY."
+  },
+  "text": "Behind each of those fifty-three thousand accounts there is a family. A father who went to Zurich and told no one the number. A mother who sewed the receipt into the lining of her coat. Children who remembered only the name of a city. Most of them never found out how much was in the account. And for many families, the money was never really the point. What they wanted was proof: a piece of paper showing that their parents had lived, had worked, had planned for a future. A bank statement, in the end, became one of the last traces of a life."
+ },
+ {
+  "id": 98,
+  "type": "say",
+  "params": {
+   "t": "WHO ACTUALLY PAID THE VICTIMS?"
+  },
+  "text": "In the next film, we will open another bill. In 1952, Germany agreed to pay compensation to Israel and to the victims of the Holocaust. How much did it pay, and why did that deal nearly end in bloodshed on the streets of Jerusalem? Subscribe so you don't miss it."
+ },
+ {
+  "id": 99,
+  "type": "say",
+  "params": {
+   "t": "WHAT DO YOU THINK?"
+  },
+  "text": "What do you think: what should a bank do when an heir cannot produce a death certificate? And can a state be forgiven for buying gold while it closed its border? Tell us in the comments."
+ }
+]
