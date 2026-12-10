@@ -94,3 +94,7 @@ Sources for the safe-zone figures:
 - Same style and rules as the Ukrainian channel; narration, on-screen text and upload copy in English.
 - Pipeline: `VLANG=en` for build_timeline (English card labels, "DW" corner logo) and gtts_align (English speech alignment).
 - First run: remakes of the Jewish series #1–#5 (Holocaust plunder, St. Louis, Swiss banks, Luxembourg 1952, Auschwitz 1944).
+- From 10 Dec 2026 (owner's rules): **start each next video straight away, without waiting for confirmation**;
+  target length **30–35 min**; successive videos must differ in length (different whole minutes).
+- English delivered lengths:
+  - Jewish #1 Holocaust plunder (EN): 26:10 (rendered before the 30–35 min rule; next must not be 26 min)
