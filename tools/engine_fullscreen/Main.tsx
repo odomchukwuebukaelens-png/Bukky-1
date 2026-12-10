@@ -59,7 +59,7 @@ const Logo: React.FC = () => (
     border: "2px solid rgba(201,162,84,0.55)", color: "rgba(201,162,84,0.7)",
     fontFamily: "Playfair", fontSize: 21, fontWeight: 700, display: "flex",
     alignItems: "center", justifyContent: "center", letterSpacing: 1,
-  }}>{(globalThis as any).__LANG === "en" ? "WI" : "РІ"}</div>
+  }}>{(globalThis as any).__LANG === "en" ? "DW" : "РІ"}</div>
 );
 
 export const Main: React.FC<{ timeline: Timeline; from: number; to: number }> = ({ timeline, from }) => {

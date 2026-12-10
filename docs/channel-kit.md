@@ -88,3 +88,9 @@ Sources for the safe-zone figures:
 - Footage, photos, text cards (ledger/doc/cards/title/say) and maps fill the whole 16:9 frame.
 - build_timeline writes `"fullscreen": true` by default (FULLSCREEN=0 restores the old framed/card look).
 - Portrait-shaped photos are shown full height over a blurred, darkened fill of the same image.
+
+## English channel: The Debt of War (from Dec 2026)
+- Name chosen by the owner: **The Debt of War** (handle @DebtOfWar was free on 10 Dec 2026).
+- Same style and rules as the Ukrainian channel; narration, on-screen text and upload copy in English.
+- Pipeline: `VLANG=en` for build_timeline (English card labels, "DW" corner logo) and gtts_align (English speech alignment).
+- First run: remakes of the Jewish series #1–#5 (Holocaust plunder, St. Louis, Swiss banks, Luxembourg 1952, Auschwitz 1944).

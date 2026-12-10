@@ -1,4 +1,4 @@
-# YouTube upload — Holocaust plunder (English, The War Invoice)
+# YouTube upload — Holocaust plunder (English, The Debt of War)
 
 ## Title
 How Much Did the Nazis Make From Plundering the Jews? The Holocaust Invoice
@@ -9,7 +9,7 @@ On 12 November 1938, two days after Kristallnacht, the Nazi state sends the Jews
 
 We follow the bill through three objects: a receipt for the Reich flight tax, a railway ticket that the Reichsbahn sold at group-travel rates for deportation trains, and an account at the Reichsbank in the name of SS officer Bruno Melmer. The 1933 boycott, Aryanization, the 1938 property registration, the Łódź and Warsaw ghettos, the Lippmann, Rosenthal bank in Amsterdam, auctions of deportees' property, Operation M, the Thessaloniki ransom, Operation Reinhard, the "Kanada" warehouses at Auschwitz, prisoner labor for German companies, and a restitution effort that is still not finished.
 
-The War Invoice: history told through money. Every war sends someone the bill.
+The Debt of War: history told through money. Every war sends someone the bill.
 
 ⏱ Chapters
 0:00 The victims pay for the pogrom
@@ -65,11 +65,11 @@ The War Invoice: history told through money. Every war sends someone the bill.
 🖼 Photos: Wikimedia Commons, public domain, except: Bundesarchiv (CC BY-SA 3.0 DE): Bild 146-1970-083-42, 146-1970-083-44, 146-1972-033-39, 146-1979-046-20 (Magdeburg, 1938); 102-14468, 102-14469 (boycott, 1933); 146-1988-078-07, 146-1988-078-08 (Herschel Grynszpan); 183-1987-0928-501; 183-H28533 (Dresdner Bank); 101I-133-0719-04, 101III-Schilf-002-30 (Łódź); 101I-134-0791-29A (Warsaw); 121-1976 (Seyss-Inquart); 183-B10919 (Drancy); 101I-168-0894-21A, 101I-168-0895-03A, 101I-168-0895-05A (Thessaloniki, 1942); 183-S41858, 146-2007-0188 (Globocnik); 183-1982-0114-501 (Reichsbank); 146-2007-0056 (IG Farben, Auschwitz); 183-N0827-318 (Auschwitz, 1944). Also: "Deportation von Juden 1940, mit vielen Zuschauern" (CC BY 4.0); "Hamburg – Hafen", LABW – Staatsarchiv Freiburg W 134 Nr. 016718, 016720, 016731 (CC BY 4.0); "Einsteinhaus Caputh", Sebastian Wallroth (CC BY 3.0); "Das kleine Volksblatt, 17 März 1938" (CC BY-SA 4.0); "Ullsteinhaus", Dirk Ingo Franke (CC BY-SA 4.0); "Jüdisches Gemeindehaus Fasanenstraße", Fridolin freudenfett (CC BY-SA 3.0); "Amsterdam – Lippmann-Rosenthal", Picasdre (CC BY-SA 3.0); "Distrikt Lublin Lager", XrysD (CC BY-SA 4.0); "Auschwitz II-Birkenau – Railway Carriage", Adam Jones (CC BY-SA 3.0); "Auschwitz III", HEROMAX (CC BY-SA 3.0); "Neue Synagoge, Berlin-Mitte", Ansgar Koreng (CC BY 3.0 DE); "Jewish refugees in Sosúa" (CC0).
 🎵 Music: "Long Note Four", "Ossuary 5 - Rest", "Ossuary 6 - Air" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
-#history #Holocaust #WW2 #NaziGold #TheWarInvoice
+#history #Holocaust #WW2 #NaziGold #TheDebtOfWar
 ```
 
 ## Tags
-Holocaust, Nazi plunder, Jewish property, Aryanization, Kristallnacht, Reich flight tax, Reichsfluchtsteuer, Judenvermögensabgabe, atonement payment, Hermann Göring, Reichsbank, Melmer account, Nazi gold, Operation Reinhard, Auschwitz, Kanada warehouse, Westerbork, Lodz ghetto, Warsaw ghetto, Operation M, Möbel-Aktion, Haavara agreement, Thessaloniki, Reichsbahn, Theresienstadt, IG Farben, restitution, Gurlitt, Washington Principles, Jewish history, history of money, WW2 documentary, The War Invoice
+Holocaust, Nazi plunder, Jewish property, Aryanization, Kristallnacht, Reich flight tax, Reichsfluchtsteuer, Judenvermögensabgabe, atonement payment, Hermann Göring, Reichsbank, Melmer account, Nazi gold, Operation Reinhard, Auschwitz, Kanada warehouse, Westerbork, Lodz ghetto, Warsaw ghetto, Operation M, Möbel-Aktion, Haavara agreement, Thessaloniki, Reichsbahn, Theresienstadt, IG Farben, restitution, Gurlitt, Washington Principles, Jewish history, history of money, WW2 documentary, The Debt of War
 
 ## Pinned comment
 The Nazi state made the victims of a pogrom pay one billion Reichsmarks for their own pogrom. Which of the three objects shocked you most: the flight tax receipt, the railway fare where "children under 4 travel free", or the Melmer account at the Reichsbank? And do you know the story of a house or an object in your town that changed hands in those years?
