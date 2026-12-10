@@ -73,7 +73,7 @@ If the generated banner has its text drifting outside the band, or misspelled, s
 YouTube Studio → Settings → Channel → Basic info → Keywords. This field takes up to 500 characters; this list is 364.
 
 ```
-"history documentary" "WW2 history" "World War II" "Holocaust history" "Nazi gold" "Nazi plunder" "war economics" "history of money" "economic history" "Cold War history" "Third Reich" "Hitler" "Stalin" "Jewish history" "war finance" "stolen art" "Swiss banks" "reparations" "military history" "history explained" "true history" "archive footage" "The Debt of War"
+history documentary, WW2 history, World War II, Holocaust history, Nazi gold, Nazi plunder, war economics, history of money, economic history, Cold War history, Third Reich, Hitler, Stalin, Jewish history, war finance, stolen art, Swiss banks, reparations, military history, history explained, true history, archive footage, The Debt of War
 ```
 
 ## 4. Channel description (About)
