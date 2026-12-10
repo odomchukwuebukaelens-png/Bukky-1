@@ -5,6 +5,7 @@ import {
 import type { Scene } from "../Main";
 import { MapScene } from "./MapScene";
 
+export const EN = () => (globalThis as any).__LANG === "en";
 const RED = "#a3141c";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const ease = (t: number) => 1 - Math.pow(1 - t, 3);
@@ -270,10 +271,10 @@ const LedgerScene: React.FC<{ scene: Scene }> = ({ scene }) => {
     <PaperSheet scene={scene}>
       <div style={{ position: "absolute", left: 110, top: 0, bottom: 0, width: 2, background: "rgba(170,30,30,0.6)" }} />
       <div style={{ fontFamily: "PTSerif", fontWeight: 700, fontSize: 36, letterSpacing: 4, color: "#2a2620", textAlign: "center" }}>
-        {scene.params.title || "РАХУНОК"}
+        {scene.params.title || (EN() ? "INVOICE" : "РАХУНОК")}
       </div>
       <div style={{ display: "flex", justifyContent: "space-between", fontFamily: "PTMono", fontSize: 18, color: "#6b6356", margin: "24px 0 8px 60px" }}>
-        <span>СТАТТЯ</span><span>СУМА</span>
+        <span>{EN() ? "ITEM" : "СТАТТЯ"}</span><span>{EN() ? "AMOUNT" : "СУМА"}</span>
       </div>
       {rows.map(([k, v], i) => {
         const st = 14 + i * 26;
@@ -285,7 +286,7 @@ const LedgerScene: React.FC<{ scene: Scene }> = ({ scene }) => {
             opacity: interpolate(f, [st, st + 8], [0, 1], clamp),
           }}>
             <span><Typewriter text={k} startF={st} cps={30} /></span>
-            <span style={{ color: v?.startsWith("−") || v === "ні" ? "#8d1a1a" : "#1f2a52", marginLeft: 30, whiteSpace: "nowrap" }}>
+            <span style={{ color: v?.startsWith("−") || (v === "ні" || v === "no" || v === "nothing") ? "#8d1a1a" : "#1f2a52", marginLeft: 30, whiteSpace: "nowrap" }}>
               <Typewriter text={v || ""} startF={st + 12} cps={30} />
             </span>
           </div>
@@ -315,7 +316,7 @@ const DocScene: React.FC<{ scene: Scene }> = ({ scene }) => {
       <div style={{
         position: "absolute", right: 60, bottom: 40, border: `4px solid ${RED}`, color: RED, opacity: interpolate(f, [60, 66], [0, 0.75], clamp),
         fontFamily: "PTMono", fontSize: 26, padding: "6px 16px", transform: "rotate(-8deg)", letterSpacing: 3,
-      }}>АРХІВ</div>
+      }}>{EN() ? "ARCHIVE" : "АРХІВ"}</div>
     </PaperSheet>
   );
 };

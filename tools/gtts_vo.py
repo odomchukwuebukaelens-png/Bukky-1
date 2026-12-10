@@ -21,6 +21,9 @@ os.makedirs(f"{ep}/audio/gtts", exist_ok=True)
 os.makedirs(f"{ep}/audio/beats", exist_ok=True)
 raw = f"{ep}/audio/gtts/batch_{tag}.wav"
 
+STYLE_EN = ("You are the narrator of an English-language history documentary. Read the user's text aloud in English, "
+            "calm, confident, measured pace, no extra emotion. Read ONLY the text itself. "
+            "Between paragraphs make a clear pause of about two seconds.")
 STYLE = ("You are the narrator of a Ukrainian history documentary. Read the user's text aloud in Ukrainian, "
          "calm, confident, measured pace, no extra emotion. Read ONLY the text itself. "
          "Between paragraphs make a clear pause of about two seconds.")

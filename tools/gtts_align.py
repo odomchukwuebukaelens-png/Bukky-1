@@ -5,7 +5,7 @@ usage: python3 tools/gtts_align.py videos/<ep> <first_id> <last_id>
 Reads audio/gtts/batch_<first>_<last>.wav, writes audio/beats/beat_NNN.mp3 and
 beat_NNN.json (word timings in the same shape as the old service).
 """
-import difflib, json, re, subprocess, sys
+import difflib, json, os, re, subprocess, sys
 import numpy as np
 from faster_whisper import WhisperModel
 
@@ -25,7 +25,7 @@ def norm(w):
     return re.sub(r"[^\w']", "", w.lower().replace("’", "'").replace("ʼ", "'"))
 
 model = WhisperModel("small", device="cpu", compute_type="int8")
-segs, _ = model.transcribe(audio, language="uk", word_timestamps=True, beam_size=5)
+segs, _ = model.transcribe(audio, language=os.environ.get("VLANG", "uk"), word_timestamps=True, beam_size=5)
 hw = [(norm(w.word), w.start, w.end) for s in segs for w in s.words if norm(w.word)]
 
 sw = []  # (beat index, display word, normalized)
@@ -83,7 +83,7 @@ for i, x in enumerate(beats):
         if words:
             words.append({"text": " ", "start": round(words[-1]["end"], 3), "end": round(t0 - s0, 3), "type": "spacing"})
         words.append({"text": sw[k][1], "start": round(max(0, t0 - s0), 3), "end": round(max(0, t1 - s0), 3), "type": "word"})
-    json.dump([{"language_code": "uk", "language_probability": 1, "text": x["text"], "words": words}],
+    json.dump([{"language_code": os.environ.get("VLANG", "uk"), "language_probability": 1, "text": x["text"], "words": words}],
               open(out + ".json", "w"), ensure_ascii=False)
     nm = sum(1 for k in range(first[i], last[i] + 1) if k in set(known))
     print(f"beat {x['id']:03d} {e0 - s0:6.1f}s match {nm}/{last[i] - first[i] + 1}  {x['text'][:40]}")

@@ -1,0 +1,890 @@
+[
+ {
+  "id": 0,
+  "type": "doc",
+  "params": {
+   "title": "DECREE ON THE \"ATONEMENT PAYMENT\" OF THE JEWS · 12 NOVEMBER 1938",
+   "body": "The hostile attitude of Jewry;towards the German people;demands harsh atonement;Jews of German nationality;shall pay 1,000,000,000 Reichsmarks"
+  },
+  "text": "On the twelfth of November, 1938, in Berlin, an unusual decree is signed. The Jews of Germany must pay the state one billion Reichsmarks. For what? For the pogrom that was carried out against them just two days earlier."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "THE VICTIMS PAY FOR THE POGROM."
+  },
+  "text": "The victims pay for the pogrom. Their shops have been smashed, their synagogues burned, dozens of people killed, and tens of thousands of men sent to concentration camps. And now the state sends the bill, not to the people who did the smashing, but to the people who were smashed."
+ },
+ {
+  "id": 2,
+  "type": "photo",
+  "params": {
+   "q": "Kristallnacht destroyed Jewish shop Berlin 1938",
+   "full": "1",
+   "tag": "BERLIN · 10 NOVEMBER 1938",
+   "date": "10 NOVEMBER 1938",
+   "dat": "windows",
+   "dnote": "\"KRISTALLNACHT\""
+  },
+  "text": "The windows of Jewish shops all over Germany lie in pieces on the pavement. Insurance companies are supposed to compensate the owners for the damage. But the state decides that this money will not go to the owners. It will go into the state treasury."
+ },
+ {
+  "id": 3,
+  "type": "foot",
+  "params": {
+   "q": "Göring speech 1935",
+   "tag": "HERMANN GÖRING · 1935"
+  },
+  "text": "The meeting where this is decided is chaired by Hermann Göring, the second most powerful man in the Reich and the man in charge of the economy. At the end, he says a sentence that will later be quoted at the Nuremberg trials: \"I would not like to be a Jew in Germany.\""
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · NOVEMBER 1938",
+   "rows": "\"Atonement payment\":1 billion Reichsmarks;Insurance payouts to owners:seized by the state;Repairs to smashed shops:paid by the Jews themselves;Those who did the smashing:paid nothing"
+  },
+  "text": "Look at this bill. A one billion Reichsmark fine. The insurance money is taken by the state. The repairs to the broken windows are paid by the owners themselves. And the men who smashed and burned pay nothing at all."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "HOW MUCH DID THE NAZIS MAKE",
+   "b": "FROM PLUNDERING THE JEWS?"
+  },
+  "text": "So how much did the Nazi state actually make from plundering the Jews of Europe? And where did all that money go?"
+ },
+ {
+  "id": 6,
+  "type": "title",
+  "params": {
+   "a": "TO UNDERSTAND HISTORY,",
+   "b": "FOLLOW THE MONEY"
+  },
+  "text": "This is The War Invoice. We look at history through money: who paid, who profited, and who sent the bill. Subscribe so you don't miss the next investigation. And today, let's start with the answer people give most often."
+ },
+ {
+  "id": 7,
+  "type": "say",
+  "params": {
+   "t": "THE USUAL ANSWER: THE NAZIS STOLE EVERYTHING."
+  },
+  "text": "The usual answer is short: the Nazis simply stole everything. That is true. But it is not the whole truth. Because for the most part, this robbery was not chaotic. It had laws, forms, bank accounts, and accountants."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "ROBBERY WITH RECEIPTS."
+  },
+  "text": "People were robbed with receipts. Almost every Reichsmark that was taken was written down somewhere. And it is precisely those records that allow us today to add up the bill. To do that, we will need three objects. Remember them."
+ },
+ {
+  "id": 9,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A TAX RECEIPT;2 A RAILWAY TICKET;3 A REICHSBANK ACCOUNT"
+  },
+  "text": "The first is a tax receipt, for a tax people paid for the right to leave the country. The second is a railway ticket, paid to the state railway by someone else. The third is an account at the Reichsbank, opened in the name of one SS officer. We will come back to each of them."
+ },
+ {
+  "id": 10,
+  "type": "title",
+  "params": {
+   "a": "ACT 1 ·",
+   "b": "THE FLIGHT TAX"
+  },
+  "text": "Act one. The flight tax."
+ },
+ {
+  "id": 11,
+  "type": "foot",
+  "params": {
+   "q": "Germany election March 1933",
+   "tag": "GERMANY · MARCH 1933"
+  },
+  "text": "It is 1933. About half a million Jews live in Germany, less than one percent of the population. Doctors, lawyers, shopkeepers, bankers, craftsmen, teachers. Most of them are ordinary middle-class families living in the cities."
+ },
+ {
+  "id": 12,
+  "type": "foot",
+  "params": {
+   "q": "Boycott of Jewish shops 1 April 1933",
+   "tag": "BERLIN · 1 APRIL 1933 · BOYCOTT",
+   "date": "1 APRIL 1933",
+   "dat": "april",
+   "dnote": "BOYCOTT OF JEWISH SHOPS"
+  },
+  "text": "Two months after Hitler comes to power, on the first of April, stormtroopers take up positions outside the doors of Jewish shops. The signs in the windows read: \"Germans, defend yourselves! Don't buy from Jews!\" This is the first blow, and it is aimed at their income."
+ },
+ {
+  "id": 13,
+  "type": "ledger",
+  "params": {
+   "title": "THE LAWS OF 1933",
+   "rows": "April 1933:Jews dismissed from the civil service;1933:limits on Jewish doctors and lawyers;1933:expelled from the press and culture;Result:thousands of families without income"
+  },
+  "text": "Then come the laws. Jews are dismissed from the civil service. Jewish doctors and lawyers are restricted. Jews are pushed out of newspapers, theaters and universities. Within a few months, thousands of families lose their income. And many of them decide: we have to leave."
+ },
+ {
+  "id": 14,
+  "type": "photo",
+  "params": {
+   "q": "Einstein summer house Caputh",
+   "cap": "Einstein's summer house in Caputh",
+   "orig": "Einsteinhaus Caputh",
+   "sub": "confiscated in 1933"
+  },
+  "text": "Not even the most famous Jew in Germany is spared. In 1933, Albert Einstein is in America, and he decides not to return. The state confiscates his bank accounts, his summer house near Potsdam, and even his beloved sailing boat. A Nobel Prize winner becomes an \"enemy of the state\" with his property seized."
+ },
+ {
+  "id": 15,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT NO. 1",
+   "items": "1 A TAX RECEIPT"
+  },
+  "text": "But you cannot leave Germany with your money. And this is where our first object appears: a receipt for the Reich flight tax."
+ },
+ {
+  "id": 16,
+  "type": "doc",
+  "params": {
+   "title": "REICH FLIGHT TAX · REICHSFLUCHTSTEUER",
+   "body": "Introduced in December 1931;to stop the flight of capital;25% of all assets;Payable before departure;No receipt, no permission to leave"
+  },
+  "text": "The irony is that this tax was invented before the Nazis. In December 1931, the government of the Weimar Republic introduced it to stop wealthy Germans from moving their capital abroad during the economic crisis. A quarter of everything you owned went to the state. The Nazis take this law and turn it into a trap."
+ },
+ {
+  "id": 17,
+  "type": "ledger",
+  "params": {
+   "title": "BILL NO. 1 · THE FLIGHT TAX",
+   "rows": "Threshold before 1934:200,000 Reichsmarks of assets;Threshold from 1934:50,000 Reichsmarks;Revenue 1932–1933:≈ 1 million Reichsmarks;Revenue 1938–1939:≈ 340 million Reichsmarks"
+  },
+  "text": "In 1934, the threshold is cut to a quarter of what it was. Now the tax is paid not by millionaires, but by an ordinary doctor or shopkeeper. Within a few years, the revenue from it grows by a factor of hundreds. A tax created to stop the flight of capital becomes a tax on the flight of people."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "AND THEN, THE EXCHANGE."
+  },
+  "text": "But that is still not all. Whatever is left after the tax has to be exchanged for foreign currency. And the exchange is controlled by the state."
+ },
+ {
+  "id": 19,
+  "type": "doc",
+  "params": {
+   "title": "EMIGRANT EXCHANGE · DEGO",
+   "body": "The emigrant's marks go into a blocked account;Transfer abroad only at a discount;1934: about half is lost;1939: the emigrant gets a few percent"
+  },
+  "text": "The emigrant's money is placed in a blocked account. It can only be transferred abroad through a state bank, and at an enormous discount. At first, a person loses about half. By 1939, for every Reichsmark, an emigrant receives just a few pfennigs."
+ },
+ {
+  "id": 20,
+  "type": "doc",
+  "params": {
+   "title": "THE HAAVARA AGREEMENT · AUGUST 1933",
+   "body": "The money of emigrants to Palestine;is used to buy German goods;The goods are sold in Palestine;The emigrant receives part of the proceeds"
+  },
+  "text": "There was only one narrow corridor. In the summer of 1933, the German Ministry of Economics signs an agreement with Zionist organizations called Haavara, the Hebrew word for \"transfer\". The money of an emigrant going to Palestine is used to buy German goods. Those goods are sold in Palestine, and the emigrant receives part of the proceeds once they arrive there."
+ },
+ {
+  "id": 21,
+  "type": "ledger",
+  "params": {
+   "title": "HAAVARA · WHO WON",
+   "rows": "Emigrants:≈ 60,000 people by 1939;Transferred:≈ 100 million Reichsmarks;Germany:exports without spending foreign currency;The emigrant:lost too, but less"
+  },
+  "text": "About sixty thousand people left this way, transferring around one hundred million Reichsmarks. The agreement was controversial even at the time. But even here the German state came out ahead: it gained exports and a market for its goods. The emigrant lost less, but still lost."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "YOU COULD LEAVE. WITH YOUR MONEY, NO."
+  },
+  "text": "In other words, you could leave. But you left poor. The state takes a quarter as tax, and then most of what remains in the exchange. A man who spent twenty years building up a business arrives in New York or London with a single suitcase."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "THOSE WHO STAY, SELL."
+  },
+  "text": "And those who stay gradually lose their businesses. The Nazis call this \"Aryanization\": the transfer of Jewish businesses into \"Aryan\" hands. On paper, it is an ordinary sale. In reality, the buyer knows the seller has no choice."
+ },
+ {
+  "id": 24,
+  "type": "ledger",
+  "params": {
+   "title": "ARYANIZATION · HOW IT WORKED",
+   "rows": "Seller:under boycott, threats and debt;Buyer:a party comrade or a competitor;Price:far below the real value;Approval of the deal:from party and state officials"
+  },
+  "text": "Here is how it works. The owner is strangled with boycotts, inspections and refused loans. Then a buyer appears, often a competitor or a party member. The price is far below the real value. And the deal has to be approved by a party official, who decides for himself whether the price is \"not too high\"."
+ },
+ {
+  "id": 25,
+  "type": "photo",
+  "params": {
+   "q": "Hermann Tietz department store Berlin Alexanderplatz",
+   "full": "1",
+   "tag": "BERLIN · HERMANN TIETZ DEPARTMENT STORE"
+  },
+  "text": "Here is one example. The Hermann Tietz chain of department stores is one of the largest in Europe. In 1933, the banks the company depends on set their conditions. The Tietz family is squeezed out of its own business. The new owners rename the chain \"Hertie\", made from the letters of Hermann Tietz. The name hidden in that abbreviation will outlive both the Reich and the war."
+ },
+ {
+  "id": 26,
+  "type": "photo",
+  "params": {
+   "q": "Ullstein Haus Berlin Tempelhof",
+   "cap": "Ullstein publishing house",
+   "orig": "Ullstein Verlag",
+   "sub": "forced sale, 1934"
+  },
+  "text": "The Ullstein publishing house is the biggest in Germany, with newspapers that sell millions of copies. In 1934, the family is forced to sell it. The price is a fraction of its real value. The buyer is, in effect, acting for the party's own publishing empire."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "AND SO, TENS OF THOUSANDS OF TIMES."
+  },
+  "text": "And so it goes, tens of thousands of times. Great department stores and tiny tailor's workshops, banks and pharmacies. Each deal, on its own, looks like a private sale. Together, they add up to the largest transfer of property in German history up to that point."
+ },
+ {
+  "id": 28,
+  "type": "title",
+  "params": {
+   "a": "ACT 2 ·",
+   "b": "THE BILLION"
+  },
+  "text": "Act two. The billion."
+ },
+ {
+  "id": 29,
+  "type": "say",
+  "params": {
+   "t": "1938: THE MONEY RUNS OUT."
+  },
+  "text": "It is 1938. Germany is rearming so fast that the budget is cracking. The national debt is growing, foreign currency is running short, and Göring is hunting for money to fund his Four-Year Plan. And in the Nazi ministries, eyes turn to the property that Jews still own."
+ },
+ {
+  "id": 30,
+  "type": "foot",
+  "params": {
+   "q": "Anschluss Vienna 1938",
+   "tag": "VIENNA · MARCH 1938 · ANSCHLUSS",
+   "date": "MARCH 1938",
+   "dat": "vienna",
+   "dnote": "ANNEXATION OF AUSTRIA"
+  },
+  "text": "First comes Austria. In March, Germany annexes it, and in Vienna everything happens in weeks rather than years. Jews are forced to scrub the pavements in front of jeering crowds. Their apartments, shops and factories pass to new owners almost overnight. Berlin watches and takes it as a model."
+ },
+ {
+  "id": 31,
+  "type": "doc",
+  "params": {
+   "title": "DECREE ON THE REGISTRATION OF JEWISH PROPERTY · 26 APRIL 1938",
+   "body": "Every Jew is obliged;to declare all property;worth over 5,000 Reichsmarks;Real estate, securities, businesses;Personal valuables, jewelry"
+  },
+  "text": "On the twenty-sixth of April, a decree is issued. Every Jew whose property is worth more than five thousand Reichsmarks must declare it. Houses, shares, bank accounts, businesses, jewelry, all of it, down to the last item. The state is drawing up an inventory of what it intends to take."
+ },
+ {
+  "id": 32,
+  "type": "ledger",
+  "params": {
+   "title": "THE INVENTORY · APRIL 1938",
+   "rows": "Declared:≈ 7 billion Reichsmarks;Declared by:the Jews of Germany and Austria;Official purpose:\"registration\";Real purpose:a list for confiscation"
+  },
+  "text": "The total comes to about seven billion Reichsmarks. This is money the state can now see laid out in front of it. Officially, the purpose is registration. In reality, it is a list of what will be taken in the years to come."
+ },
+ {
+  "id": 33,
+  "type": "photo",
+  "params": {
+   "q": "Evian Conference 1938 Hotel Royal",
+   "cap": "The Évian Conference",
+   "orig": "Conférence d'Évian",
+   "sub": "July 1938, 32 countries"
+  },
+  "text": "In July, delegates from thirty-two countries gather in the spa town of Évian, on the shore of Lake Geneva. The subject is refugees from Germany and Austria. Nine days of speeches and sympathy, and almost no country agrees to take in more people."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "NOBODY WANTS POOR REFUGEES."
+  },
+  "text": "And here two stories meet. The countries say: we have unemployment, we cannot take in people with no means of support. But the refugees have no means precisely because Germany took their money at the border. The robbery makes people unwanted. And unwanted people are easier to get rid of."
+ },
+ {
+  "id": 35,
+  "type": "photo",
+  "params": {
+   "q": "Herschel Grynszpan",
+   "cap": "Herschel Grynszpan",
+   "orig": "Herschel Grynszpan",
+   "sub": "the 17-year-old who fired the shots in Paris"
+  },
+  "text": "On the seventh of November, in Paris, seventeen-year-old Herschel Grynszpan shoots a German diplomat. His parents, along with thousands of other Polish Jews, have just been expelled from Germany and dumped at the border. The diplomat dies. The Nazis have the pretext they were waiting for."
+ },
+ {
+  "id": 36,
+  "type": "photo",
+  "params": {
+   "q": "Burning synagogue November 1938 Kristallnacht",
+   "full": "1",
+   "tag": "GERMANY · 9–10 NOVEMBER 1938",
+   "date": "9 NOVEMBER 1938",
+   "dat": "night",
+   "dnote": "POGROM ACROSS GERMANY"
+  },
+  "text": "On the night of the ninth to the tenth of November, synagogues burn all across Germany and Austria. Stormtroopers smash around seven and a half thousand Jewish shops. At least ninety-one people are killed."
+ },
+ {
+  "id": 37,
+  "type": "ledger",
+  "params": {
+   "title": "AFTER THE POGROM",
+   "rows": "Shops smashed:≈ 7,500;Killed:at least 91;Men sent to camps:≈ 30,000;Condition for release:agreeing to emigrate and sell"
+  },
+  "text": "About thirty thousand Jewish men are sent to Dachau, Buchenwald and Sachsenhausen. Many are released only when their families can prove that they will emigrate and sell their property. The camp becomes a tool for closing the deal."
+ },
+ {
+  "id": 38,
+  "type": "doc",
+  "params": {
+   "title": "MEETING AT THE AIR MINISTRY · 12 NOVEMBER 1938",
+   "body": "Göring: \"I would rather you had killed;two hundred Jews and not destroyed such valuables\";Insurers: damage in the millions;Decision: the payouts go to the state"
+  },
+  "text": "Now let's go back to that meeting. What angers Göring is not the violence, but the lost property. He says he would rather they had killed two hundred Jews than destroyed so many valuables. The plate glass for the shop windows has to be imported and paid for in foreign currency. The insurers owe millions. And a solution is found: the insurance money is taken by the state, and the Jews pay a billion on top."
+ },
+ {
+  "id": 39,
+  "type": "doc",
+  "params": {
+   "title": "EXCLUSION FROM ECONOMIC LIFE · NOVEMBER–DECEMBER 1938",
+   "body": "From 1 January 1939, Jews are forbidden;to own shops and workshops;Businesses: forced sale;Shares and bonds: deposited in blocked accounts;Gold, silver, jewelry: handed to pawnshops"
+  },
+  "text": "The same day, another decree is issued. From the first of January, Jews are forbidden to own shops or workshops. Whatever remains is sold for next to nothing. Securities must be held in blocked accounts. And in early 1939, Jews are ordered to hand over their gold, silver and jewelry to state pawnshops, at a price set by the state."
+ },
+ {
+  "id": 40,
+  "type": "ledger",
+  "params": {
+   "title": "BILL NO. 2 · THE \"ATONEMENT PAYMENT\"",
+   "rows": "Rate:20% of declared property;From October 1939:25%;Collected:≈ 1.1 billion Reichsmarks;Share of Reich revenue 1938–1939:estimated ≈ 6%"
+  },
+  "text": "The billion is collected as a property levy: twenty percent, and then twenty-five. Even more is collected than planned, over one point one billion. By some estimates, that is around six percent of all Reich revenue that year. Not small change. Money that goes into weapons."
+ },
+ {
+  "id": 41,
+  "type": "photo",
+  "params": {
+   "q": "Dresdner Bank Berlin headquarters 1930s",
+   "cap": "Dresdner Bank",
+   "orig": "Dresdner Bank",
+   "sub": "head office, Berlin"
+  },
+  "text": "To pay, families sell their shares and bonds, all at the same time and at any price. The banks profit from this too. Germany's big banks earn commissions on the sale of securities, and they act as brokers in Aryanization, finding buyers for Jewish firms. Half a century after the war, these banks' own commissioned histories will confirm that role."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "ROBBERY BECOMES A BUDGET LINE."
+  },
+  "text": "This is what changed in 1938. Robbing the Jews stops being the work of individual stormtroopers and greedy competitors. It becomes a line in the state budget. And on the first of September, 1939, the war begins, and millions of new victims fall into the Reich's hands."
+ },
+ {
+  "id": 43,
+  "type": "title",
+  "params": {
+   "a": "ACT 3 ·",
+   "b": "FURNITURE, AUCTIONS AND A TICKET"
+  },
+  "text": "Act three. Furniture, auctions and a ticket."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "NOW A WHOLE CONTINENT IS ROBBED."
+  },
+  "text": "Now the system perfected in Germany moves beyond its borders. Poland, the Netherlands, Belgium, France, Greece, Hungary. Each country has its own laws, but the logic is the same: first the inventory, then the confiscation, then the sale."
+ },
+ {
+  "id": 45,
+  "type": "photo",
+  "params": {
+   "q": "Lodz Ghetto entrance sign 1940",
+   "full": "1",
+   "tag": "ŁÓDŹ · LITZMANNSTADT GHETTO",
+   "date": "30 APRIL 1940",
+   "dat": "lodz",
+   "dnote": "ŁÓDŹ GHETTO SEALED"
+  },
+  "text": "Poland comes first. In Lodz, which the Germans rename Litzmannstadt, the ghetto is sealed in the spring of 1940. More than one hundred and sixty thousand people find themselves behind barbed wire in the poorest district of the city."
+ },
+ {
+  "id": 46,
+  "type": "doc",
+  "params": {
+   "title": "THE GHETTO AS A BUSINESS",
+   "body": "The German ghetto administration;sells food in exchange for valuables;Residents work in workshops;on orders from the Wehrmacht and firms;The ghetto's own money: valid only inside"
+  },
+  "text": "The Lodz ghetto is run by a German merchant, Hans Biebow. To him, the ghetto is a business. Food is brought in only in exchange for the residents' money and valuables. When the valuables run out, people have to work: sewing uniforms for the Wehrmacht, weaving baskets, making shoes for German companies. They are paid in special ghetto money that is worthless outside the wire."
+ },
+ {
+  "id": 47,
+  "type": "photo",
+  "params": {
+   "q": "Lodz Ghetto money mark quittung",
+   "cap": "Litzmannstadt ghetto money",
+   "orig": "Quittung über 1 Mark",
+   "sub": "ghetto receipt note, 1940"
+  },
+  "text": "Here they are: the ghetto \"receipts\". They carry a Star of David, the signature of the Jewish elder, and a value in marks. Residents called them \"rumkis\", after the elder, Chaim Rumkowski. The real money went into a German account. The people were left with paper."
+ },
+ {
+  "id": 48,
+  "type": "ledger",
+  "params": {
+   "title": "WARSAW GHETTO · 1941",
+   "rows": "Residents:over 400,000;Official ration:a few hundred calories a day;Food:mostly smuggled;Deaths:tens of thousands a year from hunger"
+  },
+  "text": "The Warsaw ghetto holds more than four hundred thousand people. The official ration is a few hundred calories a day, several times less than a person needs to survive. People sell everything they own to buy smuggled bread. In 1941 alone, tens of thousands die of hunger and disease. The ghetto drains people of their last money before the deportations even begin."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "AND IN THE WEST, A BANK."
+  },
+  "text": "In the West, the robbery looked different. More civilized. It came with a bank's name on the door."
+ },
+ {
+  "id": 50,
+  "type": "photo",
+  "params": {
+   "q": "Lippmann Rosenthal bank Sarphatistraat Amsterdam",
+   "cap": "Lippmann, Rosenthal & Co. bank",
+   "orig": "Lippmann, Rosenthal & Co.",
+   "sub": "Amsterdam, Sarphatistraat"
+  },
+  "text": "In Amsterdam, the Nazis use an old and respected Jewish bank, Lippmann, Rosenthal and Company. They open a branch under the very same name. In 1941 and 1942, the Jews of the Netherlands are ordered to deposit their cash and securities there, and later their jewelry too. People carry their savings into a bank with a familiar name."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "A FAMILIAR SIGN. SOMEONE ELSE'S TILL."
+  },
+  "text": "A familiar sign, someone else's till. From there, the money and securities are sold off, and the proceeds go into the accounts of the occupation authorities. Later, this money will even be used to pay for the upkeep of the camps where the owners are being sent."
+ },
+ {
+  "id": 52,
+  "type": "doc",
+  "params": {
+   "title": "ELEVENTH DECREE TO THE REICH CITIZENSHIP LAW · 25 NOVEMBER 1941",
+   "body": "A Jew whose habitual residence;is abroad loses citizenship;His property falls to the Reich;\"Abroad\" also means deportation to the East"
+  },
+  "text": "Meanwhile, inside Germany, on the twenty-fifth of November, 1941, a short decree appears. A Jew who lives abroad loses his citizenship, and his property falls to the Reich. The key is in how it is interpreted. Deportation to the East also counts as \"living abroad\". As soon as the train crosses the border, everything left at home belongs to the state."
+ },
+ {
+  "id": 53,
+  "type": "ledger",
+  "params": {
+   "title": "BEFORE DEPORTATION",
+   "rows": "Property declaration:filled in down to the last spoon;Apartment keys:handed to the police;Bank accounts:blocked;Apartment:sealed by the tax office"
+  },
+  "text": "Before deportation, people are handed a questionnaire many pages long. They must list everything: furniture, clothes, dishes, down to the last spoon. The apartment keys are handed over. The apartment is sealed. And from here on, the work is done not by the Gestapo, but by the ordinary tax office."
+ },
+ {
+  "id": 54,
+  "type": "say",
+  "params": {
+   "t": "THE ROBBERS ARE CLERKS, NOT THE GESTAPO."
+  },
+  "text": "In Berlin, this is handled by a special department of the tax office with a bureaucratic name: the Property Utilization Office. Dozens of clerks spend every day valuing the furniture, books, paintings and linen of people who have just been taken away. They do not shoot anyone, and they do not wear SS uniforms. They simply keep the books. And it is thanks to those books that we know so much today."
+ },
+ {
+  "id": 55,
+  "type": "photo",
+  "params": {
+   "q": "Auction of Jewish property Germany 1941 Lörrach",
+   "full": "1",
+   "tag": "GERMANY · AUCTION OF DEPORTEES' PROPERTY"
+  },
+  "text": "The property is sold at public auctions. They are advertised in local newspapers. Neighbors come to buy a wardrobe, a coat, a sewing machine, a child's bed. Some of them were greeting the owners on the stairs just a week before."
+ },
+ {
+  "id": 56,
+  "type": "cards",
+  "params": {
+   "title": "OPERATION \"M\" · MÖBEL-AKTION",
+   "items": "1 PARIS;2 AMSTERDAM;3 BRUSSELS"
+  },
+  "text": "From 1942, a separate program runs in the West: Operation M, from the German word Möbel, meaning furniture. Alfred Rosenberg's agency strips the empty apartments of Jews in France, Belgium and the Netherlands of everything inside them."
+ },
+ {
+  "id": 57,
+  "type": "ledger",
+  "params": {
+   "title": "OPERATION \"M\" · THE TOTAL",
+   "rows": "Apartments emptied:≈ 70,000;Taken:furniture, dishes, linen, pianos;Recipients:residents of bombed cities;Official explanation:\"aid for bomb victims\""
+  },
+  "text": "About seventy thousand apartments. Tens of thousands of freight cars full of furniture, dishes, linen, even pianos. All of it is shipped to German cities being bombed by the Allies. Officially, it is aid for German bomb victims."
+ },
+ {
+  "id": 58,
+  "type": "photo",
+  "params": {
+   "q": "Hamburg port 1942",
+   "cap": "Hamburg",
+   "orig": "Hamburg",
+   "sub": "the port where barges from the Netherlands arrived"
+  },
+  "text": "A great deal of the property arrives in Hamburg, on barges from the Netherlands. At the harbor auctions, everything is bought. The historian Frank Bajohr estimated that around one hundred thousand residents of the city were among the buyers. Not SS men. Ordinary housewives, workers and office clerks."
+ },
+ {
+  "id": 59,
+  "type": "say",
+  "params": {
+   "t": "THE NEIGHBORS PROFIT TOO."
+  },
+  "text": "Think about that. Millions of Germans never saw the camps. But in millions of homes, things appeared whose origins it was better not to ask about. The robbery made ordinary people accomplices. And that may be the most terrible part of the bill."
+ },
+ {
+  "id": 60,
+  "type": "photo",
+  "params": {
+   "q": "Thessaloniki Jewish men Eleftherias Square July 1942",
+   "full": "1",
+   "tag": "THESSALONIKI · ELEFTHERIAS SQUARE · JULY 1942",
+   "date": "11 JULY 1942",
+   "dat": "thessaloniki",
+   "dnote": "\"BLACK SABBATH\""
+  },
+  "text": "And in the south, Greece. Thessaloniki is home to one of the oldest Jewish communities in Europe, about fifty thousand people. In the summer of 1942, the Germans round up thousands of men in the central square and humiliate them in front of a crowd. Then they are sent off to forced labor."
+ },
+ {
+  "id": 61,
+  "type": "ledger",
+  "params": {
+   "title": "THESSALONIKI · THE RANSOM",
+   "rows": "Demand:ransom for the men in forced labor;Sum:≈ 2.5 billion drachmas;In addition:the old Jewish cemetery;Fate of the cemetery:destroyed, gravestones used as building material"
+  },
+  "text": "The community raises a ransom of about two and a half billion drachmas. And on top of that, it has to give up its old Jewish cemetery, centuries old. The cemetery is destroyed, and its gravestones are used for construction: pavements, walls, even a swimming pool. The men are released. A few months later, almost the entire community is deported to Auschwitz."
+ },
+ {
+  "id": 62,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT NO. 2",
+   "items": "2 A RAILWAY TICKET"
+  },
+  "text": "And now, our second object. A railway ticket."
+ },
+ {
+  "id": 63,
+  "type": "foot",
+  "params": {
+   "q": "Deportation of Jews 1942",
+   "tag": "OCCUPIED POLAND · 1942 · DEPORTATION"
+  },
+  "text": "The deportation trains belong to the Reichsbahn, the German state railway. The railway is a company with its own accounts department. And it does not carry anyone for free. So for every train sent to the East, an invoice is issued."
+ },
+ {
+  "id": 64,
+  "type": "ledger",
+  "params": {
+   "title": "BILL NO. 3 · THE REICHSBAHN FARE",
+   "rows": "Fare:third class, group travel;Price:≈ 4 pfennigs per person per km;Children under 10:half price;Children under 4:free"
+  },
+  "text": "The fare is third class, the same as a group excursion. Roughly four pfennigs per person per kilometer of track. Children under ten travel at half price. Children under four travel free. People are carried in freight cars, but billed as passengers. A one-way ticket."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "WHO PAID FOR THE TICKET?"
+  },
+  "text": "And who paid for these tickets? The invoices went to the SS security service. But the money for them was often taken from the deportees' own property, from their blocked accounts, or through forced contributions to the Jewish communities. In other words, people paid for their own journey to their deaths."
+ },
+ {
+  "id": 66,
+  "type": "doc",
+  "params": {
+   "title": "\"HOME PURCHASE CONTRACT\" · THERESIENSTADT · 1942",
+   "body": "Elderly Jews are offered;\"lifelong care\" in Theresienstadt;Payment: all their property;Promised: housing, food, medical care"
+  },
+  "text": "There was an even more cynical scheme. Elderly Jews in Germany are offered a contract to \"buy a place\" in Theresienstadt, supposedly a retirement home. The price is everything they own. They are promised housing, food and medical care. In reality, they get an overcrowded ghetto, hunger, and for many, a further journey to the death camps."
+ },
+ {
+  "id": 67,
+  "type": "title",
+  "params": {
+   "a": "ACT 4 ·",
+   "b": "THE MELMER ACCOUNT"
+  },
+  "text": "Act four. The Melmer account."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "THE LAST THINGS THEY HAVE."
+  },
+  "text": "By this stage, people have already lost their businesses, their homes, their savings and their furniture. All that is left is what they carry with them. A suitcase. A wedding ring. A watch. And even what is in their mouths."
+ },
+ {
+  "id": 69,
+  "type": "photo",
+  "params": {
+   "q": "Odilo Globocnik",
+   "cap": "Odilo Globocnik",
+   "orig": "Odilo Globocnik",
+   "sub": "head of Operation Reinhard"
+  },
+  "text": "It is 1942. In the Lublin district of occupied Poland, the SS officer Odilo Globocnik is running Operation Reinhard: the murder of the Jews of the General Government in the camps of Belzec, Sobibor and Treblinka."
+ },
+ {
+  "id": 70,
+  "type": "photo",
+  "params": {
+   "q": "Treblinka memorial stones",
+   "full": "1",
+   "tag": "TREBLINKA · MEMORIAL"
+  },
+  "text": "These camps have no barracks for living in. People are brought in by train and killed the same day. In less than two years, around one and a half million people are murdered there. What remains of them is their belongings."
+ },
+ {
+  "id": 71,
+  "type": "ledger",
+  "params": {
+   "title": "GLOBOCNIK'S REPORT · OPERATION REINHARD TOTALS",
+   "rows": "Currency and cash:millions;Gold and jewelry:thousands of kilograms;Textiles and clothing:≈ 1,900 freight cars;Total estimate:≈ 178 million Reichsmarks"
+  },
+  "text": "Globocnik writes a report for Himmler, laid out like an ordinary balance sheet. Currency, gold, jewelry, watches, spectacles. About nineteen hundred freight cars of clothing. The total estimate: around one hundred and seventy-eight million Reichsmarks. And that is just one operation, in just three camps."
+ },
+ {
+  "id": 72,
+  "type": "photo",
+  "params": {
+   "q": "Auschwitz Kanada warehouse belongings",
+   "full": "1",
+   "tag": "AUSCHWITZ · \"KANADA\" WAREHOUSES"
+  },
+  "text": "At Auschwitz, belongings are sorted in huge warehouses. The prisoners call them \"Kanada\", a land of riches people dream of. Suitcases, shoes, spectacles, children's clothes. Everything is divided into categories, and every category has a recipient."
+ },
+ {
+  "id": 73,
+  "type": "ledger",
+  "params": {
+   "title": "WHERE THE BELONGINGS WENT",
+   "rows": "Clothes and shoes:German families and settlers;Watches:soldiers at the front;Currency and gold:the Reichsbank;Hair:sold to textile factories"
+  },
+  "text": "Clothes go to German families and to settlers in the East. Watches go to soldiers. Even the hair of the murdered is sold to factories, for about half a Reichsmark per kilogram. And the currency, gold and jewelry have a single address. Berlin. The Reichsbank."
+ },
+ {
+  "id": 74,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT NO. 3",
+   "items": "3 A REICHSBANK ACCOUNT"
+  },
+  "text": "And this is our third object. An account at the Reichsbank."
+ },
+ {
+  "id": 75,
+  "type": "photo",
+  "params": {
+   "q": "Reichsbank building Berlin",
+   "cap": "The Reichsbank",
+   "orig": "Deutsche Reichsbank",
+   "sub": "Germany's central bank, Berlin"
+  },
+  "text": "In August 1942, a truck pulls up at the Reichsbank with the first delivery. It is escorted by an SS captain, Bruno Melmer. To avoid attracting attention, the valuables are credited to an account opened in his name."
+ },
+ {
+  "id": 76,
+  "type": "ledger",
+  "params": {
+   "title": "THE \"MELMER\" ACCOUNT · 1942–1945",
+   "rows": "First delivery:August 1942;Last:late 1944 to early 1945;Number of deliveries:≈ 76;Contents:gold coins, wedding rings, watches, dental gold"
+  },
+  "text": "The deliveries continue for two and a half years, around seventy-six of them. Gold coins, wedding rings, watches, spectacle frames. And dental gold: crowns pulled from the mouths of the dead. The bankers of the central bank accept it, count it, weigh it, and melt it down into bars."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "A GOLD BAR HAS NO MEMORY."
+  },
+  "text": "A gold bar has no memory. Once it is melted down, no one can tell a wedding ring from Treblinka apart from gold out of a bank vault. Some of this gold will later go abroad, to banks in neutral countries, in exchange for the foreign currency the war needs. But that is a story for another time."
+ },
+ {
+  "id": 78,
+  "type": "say",
+  "params": {
+   "t": "THEY PROFITED FROM MORE THAN BELONGINGS."
+  },
+  "text": "But the prisoners were not only a source of belongings. Living people became a commodity too."
+ },
+ {
+  "id": 79,
+  "type": "photo",
+  "params": {
+   "q": "IG Farben Monowitz Buna Werke construction",
+   "full": "1",
+   "tag": "MONOWITZ · IG FARBEN BUNA WORKS"
+  },
+  "text": "The chemical giant IG Farben builds a huge plant for synthetic rubber and fuel right next to Auschwitz. The labor comes from the camp. Beside the plant, a separate camp grows up: Monowitz."
+ },
+ {
+  "id": 80,
+  "type": "ledger",
+  "params": {
+   "title": "THE PRICE OF A PRISONER",
+   "rows": "Unskilled prisoner:≈ 3 Reichsmarks a day;Skilled prisoner:≈ 4 Reichsmarks a day;Who paid:the company;Who received it:the SS, not the prisoner"
+  },
+  "text": "The company pays the SS about three Reichsmarks for each day's work by an unskilled prisoner, and four for a skilled one. The money goes to the SS, not to the prisoner. The food is so poor that the average prisoner survives only a few months on the construction site. Then he is replaced by a new one."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "HUNDREDS OF FIRMS."
+  },
+  "text": "And it is not just one company. Hundreds of German firms, from carmakers to construction companies, used the labor of prisoners and forced workers. Some of them still exist today. At the end of the 1990s, these firms, together with the German state, will set up a fund to compensate former forced laborers. Half a century later."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "BEHIND EVERY NUMBER, A PERSON."
+  },
+  "text": "And here we have to stop. Because all this time we have been speaking the language of accounting: marks, fares, percentages. That is exactly the language spoken by the people who did this. But behind every line of these bills there is a person. A doctor from Frankfurt. A seamstress from Amsterdam. A child under four, whom the railway carried for free."
+ },
+ {
+  "id": 83,
+  "type": "title",
+  "params": {
+   "a": "THE ANSWER ·",
+   "b": "WHO PROFITED?"
+  },
+  "text": "So how much did the Nazis make from plundering the Jews? And who, exactly, made it?"
+ },
+ {
+  "id": 84,
+  "type": "ledger",
+  "params": {
+   "title": "THE DOCUMENTED LINES",
+   "rows": "Flight tax:≈ 0.9 billion Reichsmarks;\"Atonement payment\":≈ 1.1 billion Reichsmarks;Property declared in 1938:≈ 7 billion Reichsmarks;Operation Reinhard:≈ 178 million Reichsmarks"
+  },
+  "text": "Let's start with what is documented. The flight tax: about nine hundred million. The \"atonement payment\": more than a billion. The property declared in 1938: about seven billion, most of which would be seized. Operation Reinhard: one hundred and seventy-eight million. And these are only individual lines."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "THERE IS NO EXACT TOTAL."
+  },
+  "text": "There is no exact total. The robbery took place in some twenty countries, through thousands of offices, and many of the records were destroyed. Historians speak of tens of billions of Reichsmarks across Europe. But the most important question is not how much. It is who got it."
+ },
+ {
+  "id": 86,
+  "type": "cards",
+  "params": {
+   "title": "WHO GOT IT",
+   "items": "1 THE STATE;2 THE COMPANIES;3 THE NEIGHBORS"
+  },
+  "text": "Three parties got it. The state: taxes, fines, and gold that went to pay for the war. The companies: businesses bought for next to nothing, and the slave labor of prisoners. And the neighbors: apartments, furniture, and belongings from the auctions. The historian Götz Aly put it this way: the plunder allowed the regime to avoid raising taxes on ordinary Germans. The war was partly paid for by its victims."
+ },
+ {
+  "id": 87,
+  "type": "title",
+  "params": {
+   "a": "EPILOGUE ·",
+   "b": "GIVING IT BACK"
+  },
+  "text": "Epilogue. Giving it back."
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "AFTER 1945: RESTITUTION."
+  },
+  "text": "After the war, the return of stolen property begins slowly and reluctantly. The first restitution laws are introduced by the Allies in their zones of occupation. But many of the owners are already dead, whole families have been wiped out, and the documents have burned."
+ },
+ {
+  "id": 89,
+  "type": "say",
+  "params": {
+   "t": "HOW DO YOU RETURN WHAT WAS NEVER RECORDED?"
+  },
+  "text": "The main problem is proof. A family that fled with a single suitcase has no papers for its house. The auction records are lost. And the new owner of the apartment bought it legally, on paper. The court cases drag on for years."
+ },
+ {
+  "id": 90,
+  "type": "foot",
+  "params": {
+   "q": "US Army recovers Nazi treasure 1945",
+   "tag": "GERMANY · APRIL 1945 · US ARMY AND RECOVERED VALUABLES"
+  },
+  "text": "Sometimes the stolen property was found, but still not returned. In May 1945, American soldiers in Austria seize a train carrying the property of Hungarian Jews: gold, jewelry, paintings, furs and carpets. Most of it was never returned to its owners. Some of it was sold off, and some was taken by officers for themselves. Only in 2005 did the US government acknowledge this and agree to pay twenty-five million dollars."
+ },
+ {
+  "id": 91,
+  "type": "photo",
+  "params": {
+   "q": "Luxembourg Agreement 1952 signing",
+   "cap": "Protest against the agreement with Germany",
+   "orig": "Luxemburger Abkommen",
+   "sub": "Menachem Begin, Jerusalem, 1952"
+  },
+  "text": "In 1952, West Germany signs an agreement with Israel and Jewish organizations on reparations. How those negotiations were conducted, and how much Germany eventually paid, is the subject of a separate video."
+ },
+ {
+  "id": 92,
+  "type": "photo",
+  "params": {
+   "q": "Cornelius Gurlitt art Schwabing apartment",
+   "full": "1",
+   "tag": "MUNICH · 2012 · THE GURLITT HOARD"
+  },
+  "text": "And the story is still not over. In 2012, in a Munich apartment belonging to the son of an art dealer, about fifteen hundred works of art are found. Some of them are paintings taken from Jewish families. A few were returned to the heirs only seventy years later."
+ },
+ {
+  "id": 93,
+  "type": "doc",
+  "params": {
+   "title": "THE WASHINGTON PRINCIPLES · DECEMBER 1998",
+   "body": "44 countries agree;to research the provenance of works;confiscated by the Nazis;and to seek \"just and fair solutions\";with the heirs of the owners"
+  },
+  "text": "In 1998, in Washington, forty-four countries sign a set of principles on art confiscated by the Nazis. Museums are supposed to research the provenance of their collections and seek just and fair solutions with the heirs. But the principles are not legally binding. And some museums have still not answered the families' requests."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "THE BILL IS STILL OPEN."
+  },
+  "text": "The bill is still open. Paintings in museums, houses in cities, gold melted down into bars. The plunder of the Jews was not chaos. It was a system with receipts. And that is why what was stolen can only be returned when someone opens those records again."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "WHAT DO YOU KNOW?"
+  },
+  "text": "Do you know the story of an object or a house that changed hands in those years? Tell us in the comments. In the next video: why America turned away nine hundred and thirty-seven Jewish refugees aboard the ship St. Louis. Subscribe so you don't miss it."
+ }
+]
