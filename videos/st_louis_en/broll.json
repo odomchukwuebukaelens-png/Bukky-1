@@ -1,6 +1,46 @@
 {
  "0": {
   "foot": [
+   "wca45.mp4",
+   1420
+  ],
+  "more": [
+   {
+    "foot": [
+     "hav39.mp4",
+     150
+    ]
+   },
+   {
+    "foot": [
+     "hav39.mp4",
+     210
+    ]
+   }
+  ]
+ },
+ "1": {
+  "foot": [
+   "hav39.mp4",
+   240
+  ],
+  "more": [
+   {
+    "foot": [
+     "hav39.mp4",
+     345
+    ]
+   },
+   {
+    "foot": [
+     "hav39.mp4",
+     405
+    ]
+   }
+  ]
+ },
+ "2": {
+  "foot": [
    "naziplan45.mp4",
    5222
   ],
@@ -13,7 +53,7 @@
    }
   ]
  },
- "1": {
+ "3": {
   "foot": [
    "eaw39.mp4",
    498
@@ -27,13 +67,13 @@
    }
   ]
  },
- "2": {
+ "4": {
   "foot": [
    "fdr39.mp4",
    114
   ]
  },
- "3": {
+ "5": {
   "foot": [
    "fdr39.mp4",
    154
@@ -47,19 +87,21 @@
    }
   ]
  },
- "4": {
-  "foot": [
-   "kq39b.mp4",
-   167
+ "6": {
+  "more": [
+   {
+    "foot": [
+     "kq39b.mp4",
+     167
+    ]
+   }
   ]
  },
- "5": {
+ "7": {
   "foot": [
    "kq39b.mp4",
    202
-  ]
- },
- "6": {
+  ],
   "more": [
    {
     "foot": [
@@ -69,7 +111,7 @@
    }
   ]
  },
- "7": {
+ "8": {
   "foot": [
    "wca45.mp4",
    1082
@@ -86,11 +128,7 @@
      "naziplan45.mp4",
      4594
     ]
-   }
-  ]
- },
- "11": {
-  "more": [
+   },
    {
     "foot": [
      "naziplan45.mp4",
@@ -99,102 +137,104 @@
    }
   ]
  },
- "12": {
-  "file": "art_British_Jews_protest_against_immigration_restrictions_to_Pal.jpg",
-  "title": "File:British Jews protest against immigration restrictions to Palestine after Kristallnacht.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:British_Jews_protest_against_immigration_restrictions_to_Palestine_after_Kristallnacht.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
+ "11": {
   "more": [
+   {
+    "file": "art_British_Jews_protest_against_immigration_restrictions_to_Pal.jpg",
+    "title": "File:British Jews protest against immigration restrictions to Palestine after Kristallnacht.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:British_Jews_protest_against_immigration_restrictions_to_Palestine_after_Kristallnacht.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author"
+   },
    {
     "foot": [
      "naziplan45.mp4",
      4662
     ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     4676
-    ]
    }
   ]
  },
- "13": {
-  "file": "art_Deutsches_Reichsgesetzblatt_31T1_079_0699_jpg.jpg",
-  "title": "File:Deutsches Reichsgesetzblatt 31T1 079 0699.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_31T1_079_0699.jpg",
-  "license": "Public domain",
-  "artist": "official juridical document",
+ "12": {
+  "foot": [
+   "naziplan45.mp4",
+   4676
+  ],
   "more": [
+   {
+    "file": "art_Deutsches_Reichsgesetzblatt_31T1_079_0699_jpg.jpg",
+    "title": "File:Deutsches Reichsgesetzblatt 31T1 079 0699.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Reichsgesetzblatt_31T1_079_0699.jpg",
+    "license": "Public domain",
+    "artist": "official juridical document"
+   },
    {
     "foot": [
      "naziplan45.mp4",
      4702
     ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     4772
-    ]
    }
   ]
  },
- "14": {
-  "file": "art_Myron_Taylor_addresses_the_vian_Conference_jpg.jpg",
-  "title": "File:Myron Taylor addresses the Évian Conference.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Myron_Taylor_addresses_the_%C3%89vian_Conference.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
+ "13": {
+  "foot": [
+   "naziplan45.mp4",
+   4772
+  ],
   "more": [
+   {
+    "file": "art_Myron_Taylor_addresses_the_vian_Conference_jpg.jpg",
+    "title": "File:Myron Taylor addresses the Évian Conference.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Myron_Taylor_addresses_the_%C3%89vian_Conference.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author"
+   },
    {
     "foot": [
      "naziplan45.mp4",
      4792
     ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     4802
-    ]
    }
   ]
  },
- "15": {
+ "14": {
   "foot": [
    "naziplan45.mp4",
-   4812
+   4802
   ],
   "more": [
+   {
+    "foot": [
+     "naziplan45.mp4",
+     4812
+    ]
+   },
    {
     "foot": [
      "naziplan45.mp4",
      4832
     ]
-   },
-   {
-    "file": "art_1933_Pentarchy_w_Batista_jpg.jpg",
-    "title": "File:1933-Pentarchy w Batista.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:1933-Pentarchy_w_Batista.jpg",
-    "license": "Public domain",
-    "artist": "Otero, Juan Joaquin"
-   },
+   }
+  ]
+ },
+ "15": {
+  "file": "art_1933_Pentarchy_w_Batista_jpg.jpg",
+  "title": "File:1933-Pentarchy w Batista.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1933-Pentarchy_w_Batista.jpg",
+  "license": "Public domain",
+  "artist": "Otero, Juan Joaquin",
+  "more": [
    {
     "foot": [
      "naziplan45.mp4",
      4842
     ]
-   }
-  ]
- },
- "16": {
-  "foot": [
-   "naziplan45.mp4",
-   4862
-  ],
-  "more": [
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     4862
+    ]
+   },
    {
     "file": "art_Batista2_png.jpg",
     "title": "File:Batista2.png",
@@ -204,7 +244,7 @@
    }
   ]
  },
- "17": {
+ "16": {
   "foot": [
    "naziplan45.mp4",
    4872
@@ -218,7 +258,7 @@
    }
   ]
  },
- "18": {
+ "17": {
   "foot": [
    "naziplan45.mp4",
    4902
@@ -235,27 +275,27 @@
      "naziplan45.mp4",
      4932
     ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     4952
+    ]
    }
   ]
  },
- "19": {
-  "foot": [
-   "naziplan45.mp4",
-   4952
-  ]
- },
- "20": {
+ "18": {
   "foot": [
    "naziplan45.mp4",
    4962
-  ]
- },
- "21": {
-  "foot": [
-   "naziplan45.mp4",
-   5052
   ],
   "more": [
+   {
+    "foot": [
+     "naziplan45.mp4",
+     5052
+    ]
+   },
    {
     "foot": [
      "naziplan45.mp4",
@@ -264,7 +304,7 @@
    }
   ]
  },
- "22": {
+ "19": {
   "foot": [
    "naziplan45.mp4",
    5142
@@ -278,12 +318,140 @@
    }
   ]
  },
- "24": {
+ "20": {
   "foot": [
-   "ham38.mp4",
-   360
+   "naziplan45.mp4",
+   5172
+  ]
+ },
+ "21": {
+  "foot": [
+   "naziplan45.mp4",
+   5182
   ],
   "more": [
+   {
+    "foot": [
+     "naziplan45.mp4",
+     5202
+    ]
+   }
+  ]
+ },
+ "22": {
+  "foot": [
+   "naziplan45.mp4",
+   5232
+  ],
+  "more": [
+   {
+    "foot": [
+     "naziplan45.mp4",
+     5242
+    ]
+   },
+   {
+    "foot": [
+     "nazistrike43.mp4",
+     1310
+    ]
+   },
+   {
+    "foot": [
+     "nazistrike43.mp4",
+     1322
+    ]
+   },
+   {
+    "foot": [
+     "nazistrike43.mp4",
+     1334
+    ]
+   }
+  ]
+ },
+ "24": {
+  "foot": [
+   "kq39.mp4",
+   96
+  ],
+  "more": [
+   {
+    "foot": [
+     "hav39.mp4",
+     450
+    ]
+   },
+   {
+    "foot": [
+     "hav39.mp4",
+     465
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1000
+    ]
+   }
+  ]
+ },
+ "25": {
+  "foot": [
+   "wca45.mp4",
+   1030
+  ],
+  "more": [
+   {
+    "foot": [
+     "wca45.mp4",
+     1060
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1120
+    ]
+   }
+  ]
+ },
+ "26": {
+  "foot": [
+   "wca45.mp4",
+   1240
+  ],
+  "more": [
+   {
+    "foot": [
+     "wca45.mp4",
+     1480
+    ]
+   }
+  ]
+ },
+ "27": {
+  "foot": [
+   "wca45.mp4",
+   2110
+  ],
+  "more": [
+   {
+    "foot": [
+     "dac43a.mp4",
+     360
+    ]
+   }
+  ]
+ },
+ "28": {
+  "more": [
+   {
+    "foot": [
+     "ham38.mp4",
+     360
+    ]
+   },
    {
     "foot": [
      "ham38.mp4",
@@ -292,7 +460,7 @@
    }
   ]
  },
- "25": {
+ "30": {
   "foot": [
    "ham38.mp4",
    224
@@ -303,15 +471,13 @@
      "ham38.mp4",
      232
     ]
-   }
-  ]
- },
- "26": {
-  "foot": [
-   "ham38.mp4",
-   264
-  ],
-  "more": [
+   },
+   {
+    "foot": [
+     "ham38.mp4",
+     264
+    ]
+   },
    {
     "foot": [
      "ham38.mp4",
@@ -320,7 +486,7 @@
    }
   ]
  },
- "27": {
+ "31": {
   "foot": [
    "ham38.mp4",
    280
@@ -331,31 +497,27 @@
      "ham38.mp4",
      304
     ]
-   }
-  ]
- },
- "28": {
-  "more": [
+   },
    {
     "foot": [
      "ham38.mp4",
      400
     ]
-   },
-   {
-    "foot": [
-     "ham38.mp4",
-     128
-    ]
    }
   ]
  },
- "30": {
+ "32": {
   "foot": [
    "ham38.mp4",
-   144
+   128
   ],
   "more": [
+   {
+    "foot": [
+     "ham38.mp4",
+     144
+    ]
+   },
    {
     "foot": [
      "ham38.mp4",
@@ -364,7 +526,7 @@
    }
   ]
  },
- "31": {
+ "33": {
   "foot": [
    "ham38.mp4",
    160
@@ -378,18 +540,22 @@
    }
   ]
  },
- "32": {
-  "foot": [
-   "ham38.mp4",
-   176
-  ],
+ "34": {
   "more": [
    {
     "foot": [
      "ham38.mp4",
-     184
+     176
     ]
-   },
+   }
+  ]
+ },
+ "35": {
+  "foot": [
+   "ham38.mp4",
+   184
+  ],
+  "more": [
    {
     "foot": [
      "ham38.mp4",
@@ -398,7 +564,7 @@
    }
   ]
  },
- "33": {
+ "36": {
   "foot": [
    "ham38.mp4",
    208
@@ -412,82 +578,78 @@
    }
   ]
  },
- "34": {
+ "37": {
+  "foot": [
+   "ham38.mp4",
+   240
+  ],
   "more": [
-   {
-    "foot": [
-     "ham38.mp4",
-     240
-    ]
-   },
    {
     "foot": [
      "ham38.mp4",
      248
     ]
-   }
-  ]
- },
- "35": {
-  "foot": [
-   "ham38.mp4",
-   256
-  ],
-  "more": [
-   {
-    "foot": [
-     "ham38.mp4",
-     288
-    ]
    },
    {
     "foot": [
      "ham38.mp4",
-     296
-    ]
-   }
-  ]
- },
- "36": {
-  "foot": [
-   "ham38.mp4",
-   312
-  ],
-  "more": [
-   {
-    "foot": [
-     "ham38.mp4",
-     336
-    ]
-   }
-  ]
- },
- "37": {
-  "foot": [
-   "ham38.mp4",
-   352
-  ],
-  "more": [
-   {
-    "foot": [
-     "ham38.mp4",
-     368
-    ]
-   },
-   {
-    "foot": [
-     "hav39.mp4",
-     456
+     256
     ]
    }
   ]
  },
  "38": {
   "foot": [
-   "hav39.mp4",
-   464
+   "ham38.mp4",
+   288
   ],
   "more": [
+   {
+    "foot": [
+     "ham38.mp4",
+     296
+    ]
+   },
+   {
+    "foot": [
+     "ham38.mp4",
+     312
+    ]
+   }
+  ]
+ },
+ "39": {
+  "foot": [
+   "ham38.mp4",
+   336
+  ],
+  "more": [
+   {
+    "foot": [
+     "ham38.mp4",
+     352
+    ]
+   },
+   {
+    "foot": [
+     "ham38.mp4",
+     368
+    ]
+   }
+  ]
+ },
+ "41": {
+  "foot": [
+   "hav39.mp4",
+   456
+  ],
+  "more": [
+   {
+    "foot": [
+     "hav39.mp4",
+     464
+    ]
+   },
    {
     "foot": [
      "hav39.mp4",
@@ -502,123 +664,109 @@
    }
   ]
  },
- "39": {
+ "42": {
   "foot": [
    "hav39.mp4",
    460
+  ]
+ },
+ "43": {
+  "foot": [
+   "hav39.mp4",
+   484
   ],
   "more": [
    {
     "foot": [
-     "hav39.mp4",
-     484
+     "naziplan45.mp4",
+     5252
     ]
    }
   ]
  },
- "41": {
+ "44": {
   "foot": [
-   "naziplan45.mp4",
-   5252
+   "nazistrike43.mp4",
+   1490
   ],
   "more": [
-   {
-    "foot": [
-     "nazistrike43.mp4",
-     1490
-    ]
-   },
    {
     "foot": [
      "nazistrike43.mp4",
      1502
     ]
+   },
+   {
+    "foot": [
+     "nazistrike43.mp4",
+     1514
+    ]
    }
-  ]
- },
- "42": {
-  "foot": [
-   "nazistrike43.mp4",
-   1514
   ]
  },
  "48": {
   "more": [
    {
+    "file": "art_America_of_the_melting_pot_comes_to_end_png.jpg",
+    "title": "File:America of the melting pot comes to end.png",
+    "page": "https://commons.wikimedia.org/wiki/File:America_of_the_melting_pot_comes_to_end.png",
+    "license": "Public domain",
+    "artist": "New York Times"
+   },
+   {
     "foot": [
-     "wca45.mp4",
-     1102
+     "kq39.mp4",
+     50
     ]
    }
   ]
  },
  "49": {
   "foot": [
-   "wca45.mp4",
-   1242
+   "kq39.mp4",
+   70
   ]
  },
  "50": {
-  "file": "art_America_of_the_melting_pot_comes_to_end_png.jpg",
-  "title": "File:America of the melting pot comes to end.png",
-  "page": "https://commons.wikimedia.org/wiki/File:America_of_the_melting_pot_comes_to_end.png",
+  "file": "art_CalvinCoolidgeimmigration3_jpg.jpg",
+  "title": "File:CalvinCoolidgeimmigration3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CalvinCoolidgeimmigration3.jpg",
   "license": "Public domain",
-  "artist": "New York Times",
+  "artist": "National Photo Company Collection",
   "more": [
    {
     "foot": [
-     "wca45.mp4",
-     1262
+     "kq39.mp4",
+     90
+    ]
+   },
+   {
+    "foot": [
+     "hav39.mp4",
+     45
     ]
    }
   ]
  },
  "51": {
-  "foot": [
-   "wca45.mp4",
-   1342
-  ],
+  "file": "art_Lange_MigrantMother02_jpg.jpg",
+  "title": "File:Lange-MigrantMother02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
+  "license": "Public domain",
+  "artist": "Dorothea Lange",
   "more": [
    {
-    "file": "art_CalvinCoolidgeimmigration3_jpg.jpg",
-    "title": "File:CalvinCoolidgeimmigration3.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:CalvinCoolidgeimmigration3.jpg",
-    "license": "Public domain",
-    "artist": "National Photo Company Collection"
-   },
-   {
     "foot": [
-     "wca45.mp4",
-     1362
+     "hav39.mp4",
+     90
     ]
    }
   ]
  },
  "52": {
   "foot": [
-   "wca45.mp4",
-   1602
-  ],
-  "more": [
-   {
-    "file": "art_Lange_MigrantMother02_jpg.jpg",
-    "title": "File:Lange-MigrantMother02.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
-    "license": "Public domain",
-    "artist": "Dorothea Lange"
-   }
-  ]
- },
- "53": {
-  "foot": [
-   "wca45.mp4",
-   1782
-  ]
- },
- "54": {
-  "foot": [
-   "wca45.mp4",
-   1942
+   "hav39.mp4",
+   105
   ],
   "more": [
    {
@@ -630,28 +778,204 @@
    },
    {
     "foot": [
-     "wca45.mp4",
-     2042
+     "hav39.mp4",
+     120
+    ]
+   }
+  ]
+ },
+ "53": {
+  "foot": [
+   "hav39.mp4",
+   135
+  ]
+ },
+ "54": {
+  "file": "art_HULL_CORDELL_HONORABLE_LCCN2016862713_cropped_2_jpg.jpg",
+  "title": "File:HULL, CORDELL. HONORABLE LCCN2016862713 (cropped)(2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HULL,_CORDELL._HONORABLE_LCCN2016862713_(cropped)(2).jpg",
+  "license": "Public domain",
+  "artist": "Harris &amp; Ewing, photographer",
+  "more": [
+   {
+    "foot": [
+     "hav39.mp4",
+     585
+    ]
+   },
+   {
+    "foot": [
+     "hav39.mp4",
+     600
     ]
    }
   ]
  },
  "55": {
   "foot": [
-   "wca45.mp4",
-   2062
+   "hav39.mp4",
+   675
   ],
   "more": [
    {
-    "file": "art_HULL_CORDELL_HONORABLE_LCCN2016862713_cropped_2_jpg.jpg",
-    "title": "File:HULL, CORDELL. HONORABLE LCCN2016862713 (cropped)(2).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:HULL,_CORDELL._HONORABLE_LCCN2016862713_(cropped)(2).jpg",
-    "license": "Public domain",
-    "artist": "Harris &amp; Ewing, photographer"
+    "foot": [
+     "hav39.mp4",
+     720
+    ]
    }
   ]
  },
  "56": {
+  "file": "art_1939_issued_Identity_Document_for_travelling_to_the_UK_used_.jpg",
+  "title": "File:1939 issued Identity Document for travelling to the UK, used by a child on the Kindertransport.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1939_issued_Identity_Document_for_travelling_to_the_UK,_used_by_a_child_on_the_Kindertransport.jpg",
+  "license": "Public domain",
+  "artist": "United Kingdom Government",
+  "more": [
+   {
+    "foot": [
+     "hav39.mp4",
+     735
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1090
+    ]
+   }
+  ]
+ },
+ "57": {
+  "foot": [
+   "wca45.mp4",
+   1390
+  ],
+  "more": [
+   {
+    "foot": [
+     "wca45.mp4",
+     1630
+    ]
+   },
+   {
+    "file": "art_FDR_Morgenthau_Warm_Springs_1932_jpg.jpg",
+    "title": "File:FDR-Morgenthau-Warm-Springs-1932.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FDR-Morgenthau-Warm-Springs-1932.jpg",
+    "license": "Public domain",
+    "artist": "Unknown or not provided"
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1780
+    ]
+   }
+  ]
+ },
+ "58": {
+  "more": [
+   {
+    "foot": [
+     "wca45.mp4",
+     2050
+    ]
+   },
+   {
+    "file": "art_Rafael_L_Trujillo_en_la_silla_presidencial_cropped_jpg.jpg",
+    "title": "File:Rafael L. Trujillo en la silla presidencial (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rafael_L._Trujillo_en_la_silla_presidencial_(cropped).jpg",
+    "license": "Public domain",
+    "artist": "Unknown author."
+   }
+  ]
+ },
+ "59": {
+  "foot": [
+   "wca45.mp4",
+   2080
+  ],
+  "more": [
+   {
+    "foot": [
+     "wca45.mp4",
+     1960
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1102
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1242
+    ]
+   }
+  ]
+ },
+ "60": {
+  "file": "art_Bundesarchiv_Bild_146_1968_101_20A_Joseph_Goebbels_jpg.jpg",
+  "title": "File:Bundesarchiv Bild 146-1968-101-20A, Joseph Goebbels.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Heinrich Hoffmann",
+  "more": [
+   {
+    "foot": [
+     "wca45.mp4",
+     1262
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1342
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1362
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1602
+    ]
+   }
+  ]
+ },
+ "61": {
+  "foot": [
+   "wca45.mp4",
+   1782
+  ],
+  "more": [
+   {
+    "foot": [
+     "wca45.mp4",
+     1942
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     2042
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     2062
+    ]
+   }
+  ]
+ },
+ "62": {
   "foot": [
    "fdr39.mp4",
    128
@@ -668,16 +992,7 @@
      "kq39b.mp4",
      142
     ]
-   }
-  ]
- },
- "57": {
-  "file": "art_1939_issued_Identity_Document_for_travelling_to_the_UK_used_.jpg",
-  "title": "File:1939 issued Identity Document for travelling to the UK, used by a child on the Kindertransport.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:1939_issued_Identity_Document_for_travelling_to_the_UK,_used_by_a_child_on_the_Kindertransport.jpg",
-  "license": "Public domain",
-  "artist": "United Kingdom Government",
-  "more": [
+   },
    {
     "foot": [
      "kq39b.mp4",
@@ -698,44 +1013,24 @@
    }
   ]
  },
- "58": {
+ "63": {
+  "foot": [
+   "kq39b.mp4",
+   247
+  ],
   "more": [
-   {
-    "foot": [
-     "kq39b.mp4",
-     247
-    ]
-   }
-  ]
- },
- "59": {
-  "file": "art_FDR_Morgenthau_Warm_Springs_1932_jpg.jpg",
-  "title": "File:FDR-Morgenthau-Warm-Springs-1932.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:FDR-Morgenthau-Warm-Springs-1932.jpg",
-  "license": "Public domain",
-  "artist": "Unknown or not provided",
-  "more": [
-   {
-    "file": "art_Rafael_L_Trujillo_en_la_silla_presidencial_cropped_jpg.jpg",
-    "title": "File:Rafael L. Trujillo en la silla presidencial (cropped).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Rafael_L._Trujillo_en_la_silla_presidencial_(cropped).jpg",
-    "license": "Public domain",
-    "artist": "Unknown author."
-   },
    {
     "foot": [
      "hav39.mp4",
      536
     ]
-   }
-  ]
- },
- "60": {
-  "foot": [
-   "hav39.mp4",
-   552
-  ],
-  "more": [
+   },
+   {
+    "foot": [
+     "hav39.mp4",
+     552
+    ]
+   },
    {
     "foot": [
      "wca45.mp4",
@@ -747,28 +1042,25 @@
      "kq39b.mp4",
      27
     ]
-   },
-   {
-    "file": "art_Bundesarchiv_Bild_146_1968_101_20A_Joseph_Goebbels_jpg.jpg",
-    "title": "File:Bundesarchiv Bild 146-1968-101-20A, Joseph Goebbels.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels.jpg",
-    "license": "CC BY-SA 3.0 de",
-    "artist": "Heinrich Hoffmann"
    }
   ]
  },
- "61": {
-  "foot": [
-   "kq39b.mp4",
-   32
-  ],
+ "64": {
   "more": [
    {
     "foot": [
      "kq39b.mp4",
-     152
+     32
     ]
-   },
+   }
+  ]
+ },
+ "65": {
+  "foot": [
+   "kq39b.mp4",
+   152
+  ],
+  "more": [
    {
     "foot": [
      "kq39b.mp4",
@@ -777,7 +1069,7 @@
    }
   ]
  },
- "62": {
+ "66": {
   "foot": [
    "kq39b.mp4",
    182
@@ -793,90 +1085,84 @@
  },
  "69": {
   "foot": [
-   "eaw39.mp4",
-   22
+   "dac43a.mp4",
+   200
   ],
   "more": [
    {
     "foot": [
-     "eaw39.mp4",
-     32
+     "dac43a.mp4",
+     240
+    ]
+   },
+   {
+    "foot": [
+     "dac43a.mp4",
+     440
     ]
    }
   ]
  },
  "70": {
   "foot": [
-   "eaw39.mp4",
-   52
+   "dac43a.mp4",
+   480
   ],
   "more": [
    {
     "foot": [
-     "eaw39.mp4",
-     82
+     "dac43a.mp4",
+     560
     ]
-   }
-  ]
- },
- "71": {
-  "foot": [
-   "eaw39.mp4",
-   92
-  ]
- },
- "72": {
-  "foot": [
-   "eaw39.mp4",
-   102
-  ],
-  "more": [
+   },
+   {
+    "foot": [
+     "dac43a.mp4",
+     600
+    ]
+   },
    {
     "file": "art_Bundesarchiv_Bild_183_B10919_Frankreich_Internierungslager_D.jpg",
     "title": "File:Bundesarchiv Bild 183-B10919, Frankreich, Internierungslager Drancy.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B10919,_Frankreich,_Internierungslager_Drancy.jpg",
     "license": "CC BY-SA 3.0 de",
     "artist": "Wisch"
+   }
+  ]
+ },
+ "71": {
+  "foot": [
+   "dac43a.mp4",
+   640
+  ],
+  "more": [
+   {
+    "foot": [
+     "dac43a.mp4",
+     720
+    ]
+   }
+  ]
+ },
+ "72": {
+  "file": "art_Bundesarchiv_Bild_183_S69243_Frankreich_Konzentrationslager_.jpg",
+  "title": "File:Bundesarchiv Bild 183-S69243, Frankreich, Konzentrationslager Drancy (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S69243,_Frankreich,_Konzentrationslager_Drancy_(cropped).jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "UnknownUnknown",
+  "more": [
+   {
+    "foot": [
+     "nazistrike43.mp4",
+     1655
+    ]
    },
    {
     "foot": [
-     "eaw39.mp4",
-     112
+     "nazistrike43.mp4",
+     1712
     ]
-   }
-  ]
- },
- "73": {
-  "foot": [
-   "eaw39.mp4",
-   122
-  ],
-  "more": [
-   {
-    "file": "art_Bundesarchiv_Bild_183_S69243_Frankreich_Konzentrationslager_.jpg",
-    "title": "File:Bundesarchiv Bild 183-S69243, Frankreich, Konzentrationslager Drancy (cropped).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S69243,_Frankreich,_Konzentrationslager_Drancy_(cropped).jpg",
-    "license": "CC BY-SA 3.0 de",
-    "artist": "UnknownUnknown"
-   }
-  ]
- },
- "75": {
-  "foot": [
-   "eaw39.mp4",
-   132
-  ],
-  "more": [
-   {
-    "foot": [
-     "eaw39.mp4",
-     172
-    ]
-   }
-  ]
- },
- "76": {
-  "more": [
+   },
    {
     "file": "art_Prisoners_in_Rivesaltes_on_line_for_food_distributed_by_reli.jpg",
     "title": "File:Prisoners in Rivesaltes on line for food distributed by relief agencies.jpg",
@@ -886,28 +1172,235 @@
    }
   ]
  },
+ "73": {
+  "foot": [
+   "nazistrike43.mp4",
+   1745
+  ],
+  "more": [
+   {
+    "foot": [
+     "nazistrike43.mp4",
+     1890
+    ]
+   }
+  ]
+ },
+ "75": {
+  "file": "art_Westerbork_camp_1940_1945_jpg.jpg",
+  "title": "File:Westerbork camp 1940-1945.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Westerbork_camp_1940-1945.jpg",
+  "license": "Public domain",
+  "artist": "UK Army",
+  "more": [
+   {
+    "foot": [
+     "dac43a.mp4",
+     920
+    ]
+   }
+  ]
+ },
+ "76": {
+  "more": [
+   {
+    "foot": [
+     "dac43a.mp4",
+     1080
+    ]
+   },
+   {
+    "file": "art_In_the_Living_Quarters_jpg.jpg",
+    "title": "File:In the Living Quarters.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:In_the_Living_Quarters.jpg",
+    "license": "Public domain",
+    "artist": "Bedřich Fritta"
+   },
+   {
+    "foot": [
+     "dac43a.mp4",
+     1120
+    ]
+   },
+   {
+    "foot": [
+     "dac43a.mp4",
+     1240
+    ]
+   }
+  ]
+ },
  "77": {
   "foot": [
+   "dac43a.mp4",
+   1360
+  ],
+  "more": [
+   {
+    "foot": [
+     "dac43a.mp4",
+     1520
+    ]
+   },
+   {
+    "foot": [
+     "dac43a.mp4",
+     1560
+    ]
+   }
+  ]
+ },
+ "78": {
+  "foot": [
+   "dac43a.mp4",
+   1600
+  ],
+  "more": [
+   {
+    "foot": [
+     "dac43a.mp4",
+     1640
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1840
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1870
+    ]
+   }
+  ]
+ },
+ "79": {
+  "foot": [
+   "wca45.mp4",
+   1900
+  ],
+  "more": [
+   {
+    "foot": [
+     "wca45.mp4",
+     1990
+    ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     2460
+    ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     2520
+    ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     2580
+    ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     2700
+    ]
+   }
+  ]
+ },
+ "80": {
+  "more": [
+   {
+    "foot": [
+     "westerbork44.mp4",
+     2880
+    ]
+   },
+   {
+    "foot": [
+     "eaw39.mp4",
+     22
+    ]
+   },
+   {
+    "foot": [
+     "eaw39.mp4",
+     32
+    ]
+   },
+   {
+    "foot": [
+     "eaw39.mp4",
+     52
+    ]
+   }
+  ]
+ },
+ "81": {
+  "foot": [
    "eaw39.mp4",
-   182
+   82
   ],
   "more": [
    {
     "foot": [
      "eaw39.mp4",
-     192
+     92
     ]
    },
    {
-    "file": "art_Westerbork_camp_1940_1945_jpg.jpg",
-    "title": "File:Westerbork camp 1940-1945.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Westerbork_camp_1940-1945.jpg",
-    "license": "Public domain",
-    "artist": "UK Army"
+    "foot": [
+     "eaw39.mp4",
+     102
+    ]
    }
   ]
  },
- "78": {
+ "82": {
+  "foot": [
+   "eaw39.mp4",
+   112
+  ],
+  "more": [
+   {
+    "foot": [
+     "eaw39.mp4",
+     122
+    ]
+   },
+   {
+    "foot": [
+     "eaw39.mp4",
+     132
+    ]
+   },
+   {
+    "foot": [
+     "eaw39.mp4",
+     172
+    ]
+   },
+   {
+    "foot": [
+     "eaw39.mp4",
+     182
+    ]
+   },
+   {
+    "foot": [
+     "eaw39.mp4",
+     192
+    ]
+   }
+  ]
+ },
+ "83": {
   "foot": [
    "eaw39.mp4",
    252
@@ -920,20 +1413,11 @@
     ]
    },
    {
-    "file": "art_In_the_Living_Quarters_jpg.jpg",
-    "title": "File:In the Living Quarters.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:In_the_Living_Quarters.jpg",
-    "license": "Public domain",
-    "artist": "Bedřich Fritta"
-   }
-  ]
- },
- "79": {
-  "foot": [
-   "dac43b.mp4",
-   102
-  ],
-  "more": [
+    "foot": [
+     "dac43b.mp4",
+     102
+    ]
+   },
    {
     "foot": [
      "dac43b.mp4",
@@ -942,56 +1426,50 @@
    }
   ]
  },
- "80": {
-  "more": [
-   {
-    "foot": [
-     "dac43b.mp4",
-     427
-    ]
-   }
-  ]
- },
- "81": {
+ "84": {
   "foot": [
    "dac43b.mp4",
-   452
+   427
   ],
   "more": [
    {
     "foot": [
      "dac43b.mp4",
-     477
-    ]
-   }
-  ]
- },
- "82": {
-  "foot": [
-   "dac43b.mp4",
-   502
-  ],
-  "more": [
-   {
-    "foot": [
-     "dac43b.mp4",
-     577
+     452
     ]
    },
    {
     "foot": [
      "dac43b.mp4",
-     627
+     477
+    ]
+   },
+   {
+    "foot": [
+     "dac43b.mp4",
+     502
+    ]
+   },
+   {
+    "foot": [
+     "dac43b.mp4",
+     577
     ]
    }
   ]
  },
- "83": {
+ "86": {
   "foot": [
    "dac43b.mp4",
-   652
+   627
   ],
   "more": [
+   {
+    "foot": [
+     "dac43b.mp4",
+     652
+    ]
+   },
    {
     "foot": [
      "naziplan45.mp4",
@@ -1003,110 +1481,116 @@
      "naziplan45.mp4",
      5782
     ]
-   }
-  ]
- },
- "84": {
-  "foot": [
-   "naziplan45.mp4",
-   5802
-  ],
-  "more": [
-   {
-    "foot": [
-     "westerbork44.mp4",
-     64
-    ]
    },
    {
     "foot": [
-     "westerbork44.mp4",
-     184
-    ]
-   }
-  ]
- },
- "85": {
-  "foot": [
-   "westerbork44.mp4",
-   364
-  ]
- },
- "86": {
-  "foot": [
-   "westerbork44.mp4",
-   424
-  ],
-  "more": [
-   {
-    "foot": [
-     "westerbork44.mp4",
-     484
-    ]
-   },
-   {
-    "foot": [
-     "westerbork44.mp4",
-     6604
+     "naziplan45.mp4",
+     5802
     ]
    }
   ]
  },
  "87": {
   "foot": [
-   "naziplan45.mp4",
-   5172
+   "nazistrike43.mp4",
+   1382
   ],
   "more": [
    {
     "foot": [
-     "naziplan45.mp4",
-     5182
+     "nazistrike43.mp4",
+     1430
     ]
    },
    {
     "foot": [
-     "naziplan45.mp4",
-     5202
+     "nazistrike43.mp4",
+     1442
     ]
    }
   ]
  },
  "88": {
   "foot": [
-   "naziplan45.mp4",
-   5232
+   "ham38.mp4",
+   48
   ],
   "more": [
    {
     "foot": [
-     "naziplan45.mp4",
-     5242
+     "ham38.mp4",
+     56
     ]
    }
   ]
  },
  "89": {
   "foot": [
-   "nazistrike43.mp4",
-   1310
+   "ham38.mp4",
+   80
   ],
   "more": [
    {
     "foot": [
-     "nazistrike43.mp4",
-     1322
+     "ham38.mp4",
+     88
     ]
    },
    {
     "foot": [
-     "nazistrike43.mp4",
-     1334
+     "ham38.mp4",
+     96
     ]
    }
   ]
  },
  "91": {
+  "foot": [
+   "hav39.mp4",
+   165
+  ],
+  "more": [
+   {
+    "foot": [
+     "hav39.mp4",
+     195
+    ]
+   },
+   {
+    "foot": [
+     "hav39.mp4",
+     225
+    ]
+   }
+  ]
+ },
+ "92": {
+  "foot": [
+   "hav39.mp4",
+   255
+  ],
+  "more": [
+   {
+    "foot": [
+     "hav39.mp4",
+     270
+    ]
+   },
+   {
+    "foot": [
+     "hav39.mp4",
+     360
+    ]
+   },
+   {
+    "foot": [
+     "wca45.mp4",
+     1600
+    ]
+   }
+  ]
+ },
+ "93": {
   "foot": [
    "fdr39.mp4",
    166
@@ -1117,55 +1601,53 @@
      "fdr39.mp4",
      190
     ]
-   }
-  ]
- },
- "92": {
-  "foot": [
-   "wca45.mp4",
-   2052
-  ],
-  "more": [
+   },
    {
     "foot": [
      "wca45.mp4",
-     2082
-    ]
-   }
-  ]
- },
- "93": {
-  "foot": [
-   "ham38.mp4",
-   120
-  ],
-  "more": [
-   {
-    "foot": [
-     "ham38.mp4",
-     0
-    ]
-   },
-   {
-    "foot": [
-     "ham38.mp4",
-     40
-    ]
-   },
-   {
-    "foot": [
-     "ham38.mp4",
-     64
+     2052
     ]
    }
   ]
  },
  "94": {
   "foot": [
-   "westerbork44.mp4",
-   244
+   "wca45.mp4",
+   2082
   ],
   "more": [
+   {
+    "foot": [
+     "ham38.mp4",
+     120
+    ]
+   },
+   {
+    "foot": [
+     "ham38.mp4",
+     0
+    ]
+   }
+  ]
+ },
+ "95": {
+  "foot": [
+   "ham38.mp4",
+   40
+  ],
+  "more": [
+   {
+    "foot": [
+     "ham38.mp4",
+     64
+    ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     244
+    ]
+   },
    {
     "foot": [
      "westerbork44.mp4",
@@ -1177,39 +1659,31 @@
      "westerbork44.mp4",
      664
     ]
-   }
-  ]
- },
- "95": {
-  "foot": [
-   "westerbork44.mp4",
-   544
-  ],
-  "more": [
+   },
    {
     "foot": [
      "westerbork44.mp4",
-     6724
+     544
     ]
    }
   ]
  },
  "96": {
   "foot": [
-   "kq39b.mp4",
-   252
+   "westerbork44.mp4",
+   6724
   ],
   "more": [
    {
     "foot": [
      "kq39b.mp4",
-     262
+     252
     ]
    },
    {
     "foot": [
-     "eaw39.mp4",
-     456
+     "kq39b.mp4",
+     262
     ]
    }
   ]
@@ -1217,7 +1691,15 @@
  "97": {
   "foot": [
    "eaw39.mp4",
-   512
+   456
+  ],
+  "more": [
+   {
+    "foot": [
+     "eaw39.mp4",
+     512
+    ]
+   }
   ]
  }
 }
