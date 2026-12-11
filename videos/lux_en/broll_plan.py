@@ -1,4 +1,4 @@
-import json, os, math, subprocess
+import json, os, math, subprocess, re
 os.chdir('/home/user/Bukky-1/videos/lux_en')
 GAP = float(os.environ.get('GAP', '1.0'))
 beats = json.load(open('beats.json'))
@@ -19,6 +19,17 @@ taken = [(v['src'], v['t']) for v in fp.values()] + [(v['src'], v['t2']) for v i
 def free(x):
     s, t = x['foot']
     return all(not (s == a and b - 6 <= t <= b + 16) for a, b in taken)
+SJ = json.load(open('media/photos/search.json'))
+META = {c['file']: c for k, v in SJ.items() if k != '__full__' for c in v if isinstance(c, dict) and c.get('file')}
+def C(*files):   # vetted Wikimedia Commons photos
+    return [{"file": f, **{k: re.sub(r'<[^>]+>', '', str(META[f].get(k, ''))).replace('Unknown authorUnknown author', 'Unknown author').strip() for k in ('title', 'page', 'license', 'artist')}}
+            for f in files if f in META and os.path.exists('media/photos/' + f)]
+def mix1(foot, photo):   # alternate footage and photos while photos last
+    out, i, j = [], 0, 0
+    while i < len(foot) or j < len(photo):
+        out += foot[i:i + 1]; i += 1
+        if j < len(photo): out.append(photo[j]); j += 1
+    return out
 def mix2(foot, photo):   # two footage shots per photo: footage first
     out, i, j = [], 0, 0
     while i < len(foot) or j < len(photo):
@@ -29,18 +40,18 @@ C95, PAL, DP, PB, BC, PW, RU, WU, WB, MK, GO = ('carmel095.webm', 'palest46', 'd
 OVR = {v['file'] for v in ov.values() if isinstance(v, dict) and 'file' in v}
 pools = [
  # cold open (Jerusalem riot, Jan 1952) + titles: the Herut protest against reparations (March 1952), refugees
- (0, 9, mix2(R(C95, 84, 102, 6) + R(MK, 40, 200, 14) + R(WB, 64, 300, 24) + R(DP, 56, 120, 16) + R(PW, 96, 200, 26), [])),
+ (0, 9, mix1(R(C95, 84, 102, 6) + R(MK, 40, 200, 14) + R(WB, 64, 300, 24) + R(DP, 56, 120, 16) + R(PW, 96, 200, 26), C('Knesset_1952_demonstration_reparations_2.jpg', 'Bergen_Belsen_displaced_persons_camp_1.jpg', 'Frumin_House_Knesset_0.jpg', 'Exodus_1947_ship_0.jpg'))),
  # Act 1: refugee state 1948-1951
- (10, 22, mix2(R(DP, 120, 198, 13) + R(C95, 132, 184, 9) + R(C95, 192, 238, 9) + R(PW, 408, 500, 15),
-               P('loc_haifa_kingsway'))),
+ (10, 22, mix1(R(DP, 120, 198, 13) + R(C95, 132, 184, 9) + R(C95, 192, 238, 9) + R(PW, 408, 500, 15) + Fo(PAL, 330, 336, 342) + R(DP, 2, 56, 9) + R(PW, 500, 590, 15),
+               P('loc_haifa_kingsway') + C('Exodus_1947_ship_1.jpg', 'Israeli_immigrants_1950_ship_0.jpg', 'Maabara_Israel_1950_2.jpg', 'Dov_Yosef_0.jpg', 'Israel_Bonds_1951_0.jpg', 'Dov_Yosef_1.jpg', 'Chaim_Weizmann_0.jpg', 'David_Ben_Gurion_1952_2.jpg', 'Israeli_immigrants_1950_ship_2.jpg'))),
  # Act 2: Adenauer, Bonn, West German recovery
- (23, 42, mix2(R(PB, 16, 100, 12) + R(BC, 8, 64, 12) + Fo(BC, 72, 84, 112, 124, 136, 148, 208, 216, 236, 244, 268, 280) + R(PB, 232, 280, 12) + R(PB, 312, 330, 8)
-               + R(RU, 24, 100, 12) + R(RU, 156, 260, 13) + R(WU, 12, 125, 14) + R(WU, 132, 280, 16) + R(PW, 216, 290, 14) + Fo(PW, 540, 552, 564, 636, 648, 660), [])),
+ (23, 42, mix1(R(PB, 16, 100, 12) + R(BC, 8, 64, 12) + Fo(BC, 72, 84, 112, 124, 136, 148, 208, 216, 236, 244, 268, 280) + R(PB, 232, 280, 12) + R(PB, 312, 330, 8)
+               + R(RU, 24, 100, 12) + R(RU, 156, 260, 13) + R(WU, 12, 125, 14) + R(WU, 132, 280, 16) + R(PW, 216, 290, 14) + Fo(PW, 540, 552, 564, 636, 648, 660), C('Deutsche_Mark_1948_currency_reform_0.jpg', 'Konrad_Adenauer_1951_0.jpg', 'Hans_Globke_0.jpg', 'John_J_McCloy_High_Commissioner_0.jpg', 'Kurt_Schumacher_SPD_2.jpg', 'John_J_McCloy_High_Commissioner_2.jpg', 'Konrad_Adenauer_1951_2.jpg'))),
  # Act 3: the bargaining (Israel debate, Wassenaar, Luxembourg)
- (43, 65, mix2(R(C95, 102, 126, 6) + R(C95, 12, 77, 9) + R(PB, 168, 222, 9) + Fo(BC, 16, 24, 40, 48, 56) + R(RU, 276, 340, 12) + R(WU, 288, 500, 18) + R(C95, 420, 519, 12), [])),
+ (43, 65, mix1(R(C95, 102, 126, 6) + R(C95, 12, 77, 9) + R(PB, 168, 222, 9) + Fo(BC, 16, 24, 40, 48, 56) + R(RU, 276, 340, 12) + R(WU, 288, 500, 18) + R(C95, 420, 519, 12) + Fo(PAL, 420, 444, 468, 492) + R(PB, 100, 168, 12) + R(BC, 160, 206, 10), C('David_Ben_Gurion_1952_1.jpg', 'Frumin_House_Knesset_0.jpg', 'Felix_Shinnar_0.jpg', 'Giora_Josephthal_0.jpg', 'Hermann_Josef_Abs_2.jpg', 'Fritz_Sch_ffer_0.jpg', 'Giora_Josephthal_2.jpg', 'Hermann_Josef_Abs_1.jpg', 'David_Ben_Gurion_1952_0.jpg'))),
  # Act 4 + answer + epilogue: goods, ships, industry, survivors
- (66, 98, mix2(R(RU, 120, 140, 8) + R(C95, 246, 340, 9) + R(WB, 310, 700, 26) + R(GO, 55, 140, 15) + R(GO, 465, 595, 18) + R(DP, 56, 198, 11) + R(C95, 348, 418, 10) + R(C95, 432, 519, 9) + R(PW, 12, 96, 9) + R(WU, 300, 500, 14),
-               P('loc_bengurion_eisenhower_1960', 'loc_adenauer_eisenhower_1959'))),
+ (66, 98, mix1(R(RU, 120, 140, 8) + R(C95, 246, 340, 9) + R(WB, 310, 700, 26) + R(GO, 55, 140, 15) + R(GO, 465, 595, 18) + R(DP, 56, 198, 11) + R(C95, 348, 418, 10) + R(C95, 432, 519, 9) + R(PW, 12, 96, 9) + R(WU, 300, 500, 14) + R(MK, 200, 600, 16) + R(GO, 140, 460, 16) + R(RU, 360, 580, 14),
+               P('loc_bengurion_eisenhower_1960', 'loc_adenauer_eisenhower_1959') + C('Haifa_port_1950s_0.jpg', 'Ben_Gurion_1952_1.jpg', 'Exodus_1947_ship_2.jpg', 'Maabara_Israel_1950_0.jpg', 'Giora_Josephthal_1.jpg', 'Eichmann_trial_1961_0.jpg', 'Adenauer_Israel_1966_0.jpg', 'Eichmann_trial_1961_1.jpg', 'Dov_Yosef_2.jpg'))),
 ]
 BAD = set()
 for a, b in ((PW + '.mp4', (300, 396, 504, 528, 624, 600, 612, 300, 312, 324, 336, 348, 360, 372, 384)),
