@@ -1,4 +1,4 @@
-import json, os, math, subprocess
+import json, os, math, subprocess, re
 os.chdir('/home/user/Bukky-1/videos/ausch_en')
 GAP = float(os.environ.get('GAP', '1.0'))
 beats = json.load(open('beats.json'))
@@ -19,6 +19,17 @@ taken = [(v['src'], v['t']) for v in fp.values()] + [(v['src'], v['t2']) for v i
 def free(x):
     s, t = x['foot']
     return all(not (s == a and b - 6 <= t <= b + 16) for a, b in taken)
+SJ = json.load(open('media/photos/search.json'))
+META = {c['file']: c for k, v in SJ.items() if k != '__full__' for c in v if isinstance(c, dict) and c.get('file')}
+def C(*files):   # vetted Wikimedia Commons photos
+    return [{"file": f, **{k: re.sub(r'<[^>]+>', '', str(META[f].get(k, ''))).split(chr(10))[0].replace('Unknown authorUnknown author', 'Unknown author').replace('commons: ', '').strip() for k in ('title', 'page', 'license', 'artist')}}
+            for f in files if f in META and os.path.exists('media/photos/' + f)]
+def mix1(foot, photo):   # alternate footage and photos while photos last
+    out, i, j = [], 0, 0
+    while i < len(foot) or j < len(photo):
+        out += foot[i:i + 1]; i += 1
+        if j < len(photo): out.append(photo[j]); j += 1
+    return out
 def mix2(foot, photo):   # two footage shots per photo: footage first
     out, i, j = [], 0, 0
     while i < len(foot) or j < len(photo):
@@ -32,11 +43,11 @@ A7ok = Fo(A7, 8, 14, 20, 40) + R(A7, 152, 192, 8) + R(A7, 216, 370, 8) + Fo(A7, 
 AIR = R(PL, 60, 110, 8) + R(PL, 192, 300, 6) + R(PL, 312, 380, 6) + R(PL, 384, 530, 7) + R(PL, 576, 720, 7) + R(PL, 732, 760, 7) + R(PL, 816, 828, 6)
 AIR2 = R(VI, 204, 244, 6) + Fo(VI, 336, 348) + R(VI, 504, 556, 6) + R(VI, 612, 750, 7) + Fo(VI, 804, 816, 828)
 pools = [
- (0, 9, mix2(AIR[:14] + AIR2[:6] + R(PL, 600, 720, 9), [])),
- (10, 31, mix2(A6ok[:40] + A7ok[:22] + R(PL, 144, 184, 8) + R(WB, 64, 700, 24), [])),
- (32, 62, mix2(R(WB, 94, 700, 20) + R(NP, 760, 1260, 20) + R(NS, 1310, 1440, 24) + A6ok[40:] + R(DP, 56, 198, 12) + R(GO, 55, 140, 15), [])),
- (63, 92, mix2(AIR[14:] + AIR2[6:] + R(GO, 465, 595, 18), [])),
- (93, 121, mix2(A7ok[22:] + R(A6, 504, 566, 6) + R(DP, 100, 198, 10) + R(GO, 465, 595, 14) + R(WB, 70, 700, 22) + R(NP, 4440, 4600, 20) + AIR[-8:], [])),
+ (0, 9, mix1(AIR[:14] + AIR2[:6] + R(PL, 600, 720, 9), C('B_17_Flying_Fortress_formation_1944_1.jpg', 'Auschwitz_Birkenau_ramp_1944_1.jpg', 'Consolidated_B_24_Liberator_Fifteenth_Air_Force_2.jpg', 'Auschwitz_II_Birkenau_gate_0.jpg'))),
+ (10, 31, mix1(A6ok[:40] + A7ok[:22] + R(PL, 144, 184, 8) + R(WB, 64, 700, 24), C('Arbeit_macht_frei_Auschwitz_0.jpg', 'Auschwitz_Album_1944_2.jpg', 'Auschwitz_II_Birkenau_gate_2.jpg', 'Budapest_1944_0.jpg', 'Auschwitz_Album_1944_0.jpg', 'Budapest_1944_2.jpg', 'Adolf_Eichmann_1942_2.jpg', 'Auschwitz_II_Birkenau_gate_1.jpg'))),
+ (32, 62, mix1(R(WB, 94, 700, 20) + R(NP, 760, 1260, 20) + R(NS, 1310, 1440, 24) + A6ok[40:] + R(DP, 56, 198, 12) + R(GO, 55, 140, 15), C('Jan_Karski_0.jpg', 'Jan_Karski_1.jpg', 'Henry_Morgenthau_Jr__0.jpg', 'Alfred_Wetzler_0.jpg', 'Alfred_Wetzler_1.jpg', 'Alfred_Wetzler_2.jpg', 'Franklin_D_Roosevelt_1944_2.jpg', 'Anthony_Eden_1944_2.jpg', 'Henry_Morgenthau_Jr__1.jpg', 'Anthony_Eden_1944_1.jpg'))),
+ (63, 92, mix1(AIR[14:] + AIR2[6:] + R(GO, 465, 595, 18), C('Carl_Spaatz_2.jpg', 'Consolidated_B_24_Liberator_Fifteenth_Air_Force_0.jpg', 'Foggia_airfield_1944_2.jpg', 'B_17_bombing_raid_1944_2.jpg', 'B_24_Liberator_1944_0.jpg', 'Carl_Spaatz_0.jpg', 'Foggia_airfield_1944_0.jpg', 'Auschwitz_aerial_photograph_1944_0.jpg', 'B_24_Liberator_1944_2.jpg', 'Auschwitz_aerial_photograph_1944_1.jpg', 'Dino_Brugioni_1.jpg', 'B_17_Flying_Fortress_formation_1944_2.jpg', 'B_17_bombing_raid_1944_1.jpg'))),
+ (93, 121, mix1(A7ok[22:] + R(A6, 504, 566, 6) + R(DP, 100, 198, 10) + R(GO, 465, 595, 14) + R(WB, 70, 700, 22) + R(NP, 4440, 4600, 20) + AIR[-8:], C('Budapest_1944_1.jpg', 'Auschwitz_crematorium_ruins_2.jpg', 'Auschwitz_liberation_1945_children_0.jpg', 'Auschwitz_liberation_1945_children_1.jpg', 'Henry_Morgenthau_Jr__2.jpg', 'Auschwitz_crematorium_ruins_0.jpg', 'Auschwitz_Memorial_1.jpg', 'Arbeit_macht_frei_Auschwitz_1.jpg'))),
 ]
 BAD = {('naziplan45.mp4', 856), ('naziplan45.mp4', 4460), ('nazistrike43.mp4', 1775), ('nazistrike43.mp4', 1805)}
 def bad(x):
