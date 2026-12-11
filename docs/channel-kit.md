@@ -101,3 +101,4 @@ Sources for the safe-zone figures:
   - Jewish #2 St. Louis (EN): 30:38 (next must not be 30 min)
   - Jewish #3 Swiss banks (EN): 32:21 (next must not be 32 min)
   - Jewish #4 Luxembourg 1952 (EN): 31:28 (next must not be 31 min)
+  - Jewish #5 Auschwitz 1944 (EN): 33:19 (English Jewish series #1–#5 complete)
