@@ -28,10 +28,10 @@
  },
  {
   "beat": "001c",
-  "title": "File:Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1a.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1a.jpg",
+  "title": "File:B-24 Liberators over Bratislava, Slovakia on 16 June 1944.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:B-24_Liberators_over_Bratislava,_Slovakia_on_16_June_1944.jpg",
   "license": "Public domain",
-  "artist": "Bernhard Walter"
+  "artist": "United States Army Air Forces"
  },
  {
   "clip": "002b",
@@ -40,10 +40,10 @@
  },
  {
   "beat": "002c",
-  "title": "File:B-24 Liberators over Bratislava, Slovakia on 16 June 1944.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:B-24_Liberators_over_Bratislava,_Slovakia_on_16_June_1944.jpg",
-  "license": "Public domain",
-  "artist": "United States Army Air Forces"
+  "title": "File:Auschwitz II Birkenau - gate, tracks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_II_Birkenau_-_gate,_tracks.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ingo Mehling"
  },
  {
   "clip": "002d",
@@ -51,66 +51,64 @@
   "at": 84
  },
  {
-  "beat": "003b",
-  "title": "File:Auschwitz II Birkenau - gate, tracks.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_II_Birkenau_-_gate,_tracks.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Ingo Mehling"
- },
- {
-  "clip": "003c",
+  "clip": "003b",
   "footage": "afs_ploesti44.mpeg",
   "at": 92
  },
  {
-  "clip": "004b",
+  "clip": "003c",
   "footage": "afs_ploesti44.mpeg",
   "at": 100
  },
  {
-  "clip": "004c",
+  "clip": "004b",
   "footage": "afs_ploesti44.mpeg",
   "at": 108
  },
  {
-  "clip": "005b",
+  "clip": "004c",
   "footage": "afs_ploesti44.mpeg",
   "at": 192
  },
  {
-  "clip": "006b",
+  "clip": "005b",
   "footage": "afs_ploesti44.mpeg",
   "at": 204
  },
  {
-  "clip": "006c",
+  "clip": "006b",
   "footage": "afs_ploesti44.mpeg",
   "at": 216
  },
  {
-  "clip": "006d",
+  "clip": "006c",
   "footage": "afs_ploesti44.mpeg",
   "at": 228
  },
  {
-  "clip": "007b",
+  "clip": "006d",
   "footage": "afs_victory45.mpeg",
   "at": 204
  },
  {
-  "clip": "007c",
+  "clip": "007b",
   "footage": "afs_ploesti44.mpeg",
   "at": 600
  },
  {
-  "clip": "008b",
+  "clip": "007c",
   "footage": "afs_ploesti44.mpeg",
   "at": 609
  },
  {
-  "clip": "008c",
+  "clip": "008b",
   "footage": "afs_ploesti44.mpeg",
   "at": 618
+ },
+ {
+  "clip": "008c",
+  "footage": "afs_ploesti44.mpeg",
+  "at": 627
  },
  {
   "clip": "010",
@@ -565,10 +563,10 @@
  },
  {
   "beat": "038d",
-  "title": "File:Henry Morgenthau, Jr. (1944)(cropped)(b).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Jr._(1944)(cropped)(b).jpg",
-  "license": "CC BY-SA 3.0 nl",
-  "artist": "Yousuf Karsh"
+  "title": "File:Dwight Eisenhower and Anthony Eden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dwight_Eisenhower_and_Anthony_Eden.jpg",
+  "license": "Public domain",
+  "artist": "File Unit: France - Normandy Invasion: Omaha and Utah Beaches, 1941 - 1954"
  },
  {
   "clip": "039b",
@@ -576,21 +574,19 @@
   "at": 274
  },
  {
-  "beat": "039c",
-  "title": "File:Dwight Eisenhower and Anthony Eden.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Dwight_Eisenhower_and_Anthony_Eden.jpg",
-  "license": "Public domain",
-  "artist": "File Unit: France - Normandy Invasion: Omaha and Utah Beaches, 1941 - 1954"
- },
- {
-  "clip": "039d",
+  "clip": "039c",
   "footage": "westerbork44.mp4",
   "at": 294
  },
  {
-  "clip": "039e",
+  "clip": "039d",
   "footage": "westerbork44.mp4",
   "at": 314
+ },
+ {
+  "clip": "039e",
+  "footage": "westerbork44.mp4",
+  "at": 334
  },
  {
   "beat": "040",
@@ -602,222 +598,222 @@
  {
   "clip": "040b",
   "footage": "westerbork44.mp4",
-  "at": 334
+  "at": 354
  },
  {
   "clip": "040c",
   "footage": "westerbork44.mp4",
-  "at": 354
+  "at": 374
  },
  {
   "clip": "040d",
   "footage": "westerbork44.mp4",
-  "at": 374
+  "at": 394
  },
  {
   "clip": "040e",
   "footage": "westerbork44.mp4",
-  "at": 394
+  "at": 414
  },
  {
   "clip": "041b",
   "footage": "westerbork44.mp4",
-  "at": 414
+  "at": 434
  },
  {
   "clip": "041c",
   "footage": "westerbork44.mp4",
-  "at": 434
+  "at": 454
  },
  {
   "clip": "041d",
   "footage": "westerbork44.mp4",
-  "at": 454
+  "at": 474
  },
  {
   "clip": "041e",
   "footage": "westerbork44.mp4",
-  "at": 474
+  "at": 494
  },
  {
   "clip": "042b",
   "footage": "westerbork44.mp4",
-  "at": 494
+  "at": 514
  },
  {
   "clip": "042c",
   "footage": "westerbork44.mp4",
-  "at": 514
+  "at": 534
  },
  {
   "clip": "043b",
   "footage": "westerbork44.mp4",
-  "at": 534
+  "at": 554
  },
  {
   "clip": "043c",
   "footage": "westerbork44.mp4",
-  "at": 554
+  "at": 574
  },
  {
   "clip": "043d",
   "footage": "westerbork44.mp4",
-  "at": 574
+  "at": 594
  },
  {
   "clip": "044b",
   "footage": "westerbork44.mp4",
-  "at": 594
+  "at": 614
  },
  {
   "clip": "044c",
   "footage": "westerbork44.mp4",
-  "at": 614
+  "at": 634
  },
  {
   "clip": "044d",
   "footage": "westerbork44.mp4",
-  "at": 634
+  "at": 654
  },
  {
   "clip": "045b",
   "footage": "westerbork44.mp4",
-  "at": 654
+  "at": 674
  },
  {
   "clip": "045c",
   "footage": "westerbork44.mp4",
-  "at": 674
- },
- {
-  "clip": "045d",
-  "footage": "westerbork44.mp4",
   "at": 694
  },
  {
-  "clip": "045e",
+  "clip": "045d",
   "footage": "naziplan45.mp4",
   "at": 760
  },
  {
-  "clip": "047b",
+  "clip": "045e",
   "footage": "naziplan45.mp4",
   "at": 780
  },
  {
-  "clip": "047c",
+  "clip": "047b",
   "footage": "naziplan45.mp4",
   "at": 800
  },
  {
-  "clip": "047d",
+  "clip": "047c",
   "footage": "naziplan45.mp4",
   "at": 820
  },
  {
-  "clip": "048b",
+  "clip": "047d",
   "footage": "naziplan45.mp4",
   "at": 840
  },
  {
-  "clip": "048c",
+  "clip": "048b",
   "footage": "naziplan45.mp4",
   "at": 860
  },
  {
-  "clip": "049b",
+  "clip": "048c",
   "footage": "naziplan45.mp4",
   "at": 880
  },
  {
-  "clip": "049c",
+  "clip": "049b",
   "footage": "naziplan45.mp4",
   "at": 900
  },
  {
-  "clip": "049d",
+  "clip": "049c",
   "footage": "naziplan45.mp4",
   "at": 920
  },
  {
-  "clip": "050b",
+  "clip": "049d",
   "footage": "naziplan45.mp4",
   "at": 940
  },
  {
-  "clip": "050c",
+  "clip": "050b",
   "footage": "naziplan45.mp4",
   "at": 960
  },
  {
-  "clip": "050d",
+  "clip": "050c",
   "footage": "naziplan45.mp4",
   "at": 980
  },
  {
-  "clip": "051b",
+  "clip": "050d",
   "footage": "naziplan45.mp4",
   "at": 1000
  },
  {
-  "clip": "051c",
+  "clip": "051b",
   "footage": "naziplan45.mp4",
   "at": 1020
  },
  {
-  "clip": "051d",
+  "clip": "051c",
   "footage": "naziplan45.mp4",
   "at": 1040
  },
  {
-  "clip": "052b",
+  "clip": "051d",
   "footage": "naziplan45.mp4",
   "at": 1060
  },
  {
-  "clip": "052c",
+  "clip": "052b",
   "footage": "naziplan45.mp4",
   "at": 1080
  },
  {
-  "clip": "053b",
+  "clip": "052c",
   "footage": "naziplan45.mp4",
   "at": 1100
  },
  {
-  "clip": "053c",
+  "clip": "053b",
   "footage": "naziplan45.mp4",
   "at": 1120
  },
  {
-  "clip": "054b",
+  "clip": "053c",
   "footage": "naziplan45.mp4",
   "at": 1140
  },
  {
-  "clip": "054c",
+  "clip": "054b",
   "footage": "naziplan45.mp4",
   "at": 1160
  },
  {
-  "clip": "054d",
+  "clip": "054c",
   "footage": "naziplan45.mp4",
   "at": 1180
  },
  {
-  "clip": "054e",
+  "clip": "054d",
   "footage": "naziplan45.mp4",
   "at": 1200
  },
  {
-  "clip": "055b",
+  "clip": "054e",
   "footage": "naziplan45.mp4",
   "at": 1220
  },
  {
-  "clip": "055c",
+  "clip": "055b",
   "footage": "naziplan45.mp4",
   "at": 1240
+ },
+ {
+  "clip": "055c",
+  "footage": "nazistrike43.mp4",
+  "at": 1310
  },
  {
   "beat": "056",
@@ -829,22 +825,22 @@
  {
   "clip": "056b",
   "footage": "nazistrike43.mp4",
-  "at": 1310
+  "at": 1334
  },
  {
   "clip": "056c",
   "footage": "nazistrike43.mp4",
-  "at": 1334
+  "at": 1358
  },
  {
   "clip": "057b",
   "footage": "nazistrike43.mp4",
-  "at": 1358
+  "at": 1382
  },
  {
   "clip": "057c",
   "footage": "nazistrike43.mp4",
-  "at": 1382
+  "at": 1406
  },
  {
   "beat": "058",
@@ -856,22 +852,22 @@
  {
   "clip": "058b",
   "footage": "nazistrike43.mp4",
-  "at": 1406
- },
- {
-  "clip": "058c",
-  "footage": "nazistrike43.mp4",
   "at": 1430
  },
  {
-  "clip": "059b",
+  "clip": "058c",
   "footage": "ausch_ex8556.mp4",
   "at": 448
  },
  {
-  "clip": "059c",
+  "clip": "059b",
   "footage": "ausch_ex8556.mp4",
   "at": 456
+ },
+ {
+  "clip": "059c",
+  "footage": "ausch_ex8556.mp4",
+  "at": 464
  },
  {
   "beat": "060",
@@ -883,7 +879,7 @@
  {
   "clip": "060b",
   "footage": "ausch_ex8556.mp4",
-  "at": 464
+  "at": 472
  },
  {
   "beat": "062",
@@ -894,8 +890,8 @@
  },
  {
   "clip": "062b",
-  "footage": "ausch_ex8556.mp4",
-  "at": 472
+  "footage": "dp45.mp4",
+  "at": 56
  },
  {
   "beat": "063b",
@@ -1176,7 +1172,7 @@
  {
   "clip": "085c",
   "footage": "afs_ploesti44.mpeg",
-  "at": 625
+  "at": 639
  },
  {
   "clip": "086",
@@ -1191,72 +1187,72 @@
  {
   "clip": "086c",
   "footage": "afs_ploesti44.mpeg",
-  "at": 632
+  "at": 695
  },
  {
   "clip": "086d",
   "footage": "afs_ploesti44.mpeg",
-  "at": 639
+  "at": 702
  },
  {
   "clip": "087b",
   "footage": "afs_ploesti44.mpeg",
-  "at": 695
+  "at": 709
  },
  {
   "clip": "087c",
   "footage": "afs_ploesti44.mpeg",
-  "at": 702
+  "at": 716
  },
  {
   "clip": "088b",
   "footage": "afs_ploesti44.mpeg",
-  "at": 709
+  "at": 732
  },
  {
   "clip": "088c",
   "footage": "afs_ploesti44.mpeg",
-  "at": 716
+  "at": 739
  },
  {
   "clip": "088d",
   "footage": "afs_ploesti44.mpeg",
-  "at": 732
+  "at": 746
  },
  {
   "clip": "089b",
   "footage": "afs_ploesti44.mpeg",
-  "at": 739
+  "at": 753
  },
  {
   "clip": "089c",
   "footage": "afs_ploesti44.mpeg",
-  "at": 746
- },
- {
-  "clip": "089d",
-  "footage": "afs_ploesti44.mpeg",
-  "at": 753
- },
- {
-  "clip": "090b",
-  "footage": "afs_ploesti44.mpeg",
   "at": 816
  },
  {
-  "clip": "090c",
+  "clip": "089d",
   "footage": "afs_victory45.mpeg",
   "at": 336
  },
  {
-  "clip": "091b",
+  "clip": "090b",
   "footage": "afs_victory45.mpeg",
   "at": 348
  },
  {
-  "clip": "091c",
+  "clip": "090c",
   "footage": "afs_victory45.mpeg",
   "at": 504
+ },
+ {
+  "clip": "091b",
+  "footage": "afs_victory45.mpeg",
+  "at": 516
+ },
+ {
+  "clip": "091c",
+  "footage": "afs_victory45.mpeg",
+  "at": 528
  },
  {
   "clip": "093b",
