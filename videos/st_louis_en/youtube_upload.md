@@ -67,7 +67,7 @@ The Debt of War: history told through money. Every war sends someone the bill.
 
 🎬 Archive film (public domain; via Internet Archive / U.S. National Archives): Universal Newsreel: "Roosevelt Urges Congress" (20.09.1939), "Special Release: Europe At War!" (04.09.1939), "King and Queen Leave Britain On American Tour" (15.05.1939), "King and Queen Wildly Welcomed On Canadian Tour" (22.05.1939); "Why We Fight: War Comes to America" (1945) and "Divide and Conquer" (1943), U.S. War Department; "Why We Fight: The Nazis Strike" (1943); "The Nazi Plan" (1945, U.S. Office of Chief of Counsel); Westerbork Film, Rudolf Breslauer (1944); color film of the port of Hamburg, 1938 ("Der Hafen unterm Hakenkreuz", Internet Archive); amateur film of Havana and Florida, c. 1939–1940 (Prelinger Archives).
 🖼 Photos: Wikimedia Commons, public domain, except: Bundesarchiv (CC BY-SA 3.0 DE): Bild 146-1968-101-20A (Joseph Goebbels), 183-1987-0928-501 (Jewish refugee children in England), 183-B10919 and 183-S69243 (Drancy); "American Jewish Joint Distribution Committee", פארוק (CC BY-SA 4.0); "Henry Morgenthau Jr.", Yousuf Karsh (CC BY-SA 3.0 NL); "Jewish refugees in Sosúa" (CC0). Maps: NASA Blue Marble relief, Sentinel-2 cloudless by EOX (CC BY 4.0).
-🎵 Music: MUSIC_CREDIT by Kevin MacLeod (incompetech.com), CC BY 4.0
+🎵 Music: "Dark Times", "Despair and Triumph", "Echoes of Time v2" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #StLouis1939 #Holocaust #WW2 #TheDebtOfWar
 ```
