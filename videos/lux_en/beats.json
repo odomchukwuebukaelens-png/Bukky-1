@@ -1,0 +1,863 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "JERUSALEM · 7 JANUARY 1952",
+   "date": "7 JANUARY 1952",
+   "dat": "january",
+   "dnote": "JERUSALEM, ISRAEL"
+  },
+  "text": "Jerusalem, the seventh of January, 1952. Around fifteen thousand people have gathered in Zion Square. Among them are survivors of the camps, people who lost their parents, their children, entire families. They have come to protest against one word: money. Inside, a few hundred meters away, the members of Israel's parliament are meeting in a modest building on King George Street."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "STONES FLY AT THE KNESSET."
+  },
+  "text": "After the speeches, the crowd marches on the building where the Knesset is sitting, at the very moment the members are debating talks with Germany. Stones fly through the windows. Tear gas drifts into the chamber. Hundreds of people are injured, most of them policemen. For the first time, the army is called in to help the police, to protect the parliament from the country's own citizens. Inside the chamber, members carry on speaking while the smell of tear gas fills the room."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "\"BLOOD MONEY\"."
+  },
+  "text": "The protesters believe that taking money from Germany means selling the memory of six million murdered people. The government of Israel believes that without this money, the country may not survive."
+ },
+ {
+  "id": 3,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · 1952",
+   "rows": "What Israel asked of West Germany:$1 billion;What West Germany agreed to give:DM 3.45 billion;What East Germany paid:0;Paid to victims to this day:about €80 billion"
+  },
+  "text": "Look at this bill. Israel asked West Germany for one billion dollars. West Germany agreed to three point four five billion marks. East Germany paid nothing at all. And over seventy years, Germany has paid the victims of Nazism around eighty billion euros in total."
+ },
+ {
+  "id": 4,
+  "type": "title",
+  "params": {
+   "a": "HOW MUCH DID GERMANY",
+   "b": "PAY THE JEWS?"
+  },
+  "text": "How much did Germany pay the Jews for the Holocaust? And why did this bargain almost end in bloodshed on the streets of Jerusalem?"
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "TO UNDERSTAND HISTORY,",
+   "b": "FOLLOW WHO PAYS"
+  },
+  "text": "This is The Debt of War. We look at history through money. This is the fourth film in our series on the Holocaust and money. Subscribe so you don't miss the next ones."
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "THE USUAL ANSWER: GERMANY REPENTED."
+  },
+  "text": "The usual answer goes like this: Germany repented, and Germany paid. But in 1952, most Germans were against these payments. And most of the victims never received anything from those first billions."
+ },
+ {
+  "id": 7,
+  "type": "say",
+  "params": {
+   "t": "NOT COMPENSATION. A BARGAIN."
+  },
+  "text": "Because this was not simple compensation. It was a bargain. On both sides of the table sat people who were counting. How much does it cost to return to the family of civilized nations? And how much does it cost for a new state to survive?"
+ },
+ {
+  "id": 8,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A BILL FOR 500,000 REFUGEES;2 A SPEECH IN THE BUNDESTAG;3 A SHIP PAID FOR IN MARKS"
+  },
+  "text": "We will need three objects. The first is a bill that Israel sent for taking in five hundred thousand refugees. The second is a speech by the chancellor in the Bundestag. The third is a ship, built in Germany and paid for with the marks that went to compensation."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE ·",
+   "b": "A STATE OF REFUGEES"
+  },
+  "text": "Act one. A state of refugees."
+ },
+ {
+  "id": 10,
+  "type": "foot",
+  "params": {
+   "q": "Israel 1949 immigrants",
+   "tag": "ISRAEL · 1949"
+  },
+  "text": "May 1948. The State of Israel is proclaimed. The next day, the armies of neighboring Arab states attack it. And all the while, ships keep arriving with the survivors of Europe. Some of them step off the boat and are sent almost straight to the front."
+ },
+ {
+  "id": 11,
+  "type": "foot",
+  "params": {
+   "q": "Exodus 1947 ship Haifa",
+   "tag": "HAIFA · JULY 1947 · THE SHIP EXODUS"
+  },
+  "text": "A year earlier, in the summer of 1947, the British refused to let the ship Exodus land in Palestine. On board were about four and a half thousand Holocaust survivors. The British took them back to Europe and put them ashore in Hamburg, in Germany of all places, behind barbed wire. They were held in two camps near Lübeck, Pöppendorf and Am Stau, guarded by British soldiers. Pictures of that ship went around the newspapers of the whole world."
+ },
+ {
+  "id": 12,
+  "type": "foot",
+  "params": {
+   "q": "displaced persons Jewish ship",
+   "tag": "DISPLACED PERSONS CAMPS · 1946–1948"
+  },
+  "text": "Hundreds of thousands of people waited for years in displaced persons camps in Germany, Austria and Italy. Now they are sailing to Haifa. With no property, often with no papers, often without a single living relative. The largest Jewish camp of all was at Bergen-Belsen, next to the ruins of the concentration camp where tens of thousands had died. The last of these camps, Föhrenwald in Bavaria, would only close in 1957."
+ },
+ {
+  "id": 13,
+  "type": "ledger",
+  "params": {
+   "title": "ISRAEL · 1948–1951",
+   "rows": "Jews in Israel in May 1948:about 650,000;Arrived within three years:about 680,000;Of them Holocaust survivors:hundreds of thousands;Housing for newcomers:tents and huts"
+  },
+  "text": "In three and a half years, around six hundred and eighty thousand people arrive in Israel. That is more than the entire Jewish population on the day the state was founded. The population almost doubles. Hundreds of thousands of the newcomers are survivors of the Holocaust. Others are Jews from Iraq, Yemen, Morocco and other Arab countries, who have had to leave everything behind. Almost a whole community, more than a hundred thousand Iraqi Jews, is airlifted out in just over a year."
+ },
+ {
+  "id": 14,
+  "type": "photo",
+  "params": {
+   "q": "maabara Israel 1950 transit camp",
+   "full": "1",
+   "tag": "MA'ABARA TRANSIT CAMP · ISRAEL · 1950"
+  },
+  "text": "They are housed in transit camps, the ma'abarot. Tents, tin huts, and in winter, mud up to the knees. Floods wash the tents away. There is not enough work for everyone. A country that has only just come out of a war must feed, treat and teach hundreds of thousands of people. At their peak, more than two hundred thousand people live in these camps."
+ },
+ {
+  "id": 15,
+  "type": "say",
+  "params": {
+   "t": "\"TZENA\": A TIME OF AUSTERITY."
+  },
+  "text": "The government introduces a strict austerity regime. In Hebrew it is called \"Tzena\". Food is rationed: eggs, meat, sugar, even clothing. Each person is allowed a fixed number of calories a day. The black market thrives. The country's foreign currency reserves are almost gone. The man in charge of rationing, the minister Dov Yosef, becomes one of the least popular politicians in the country."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "QUEUES. RATION BOOKS."
+  },
+  "text": "In Tel Aviv, people stand in line with their ration books. The state does not have enough foreign currency even for grain and fuel. At times, there are only days of wheat left in stock. The finance minister looks for money everywhere: bonds sold to American Jews, loans, donations. And it is still not enough. In 1951, Ben-Gurion himself tours America to launch the sale of Israel Bonds. Even so, the state is close to bankruptcy."
+ },
+ {
+  "id": 17,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT 1",
+   "items": "1 A BILL FOR 500,000 REFUGEES"
+  },
+  "text": "This is where our first object comes in. A bill."
+ },
+ {
+  "id": 18,
+  "type": "doc",
+  "params": {
+   "title": "NOTE OF THE GOVERNMENT OF ISRAEL · 12 MARCH 1951",
+   "body": "To the governments of the USA, Great Britain,;France and the USSR;Absorption and resettlement;of 500,000 refugees;at $3,000 per person;Total: $1.5 billion"
+  },
+  "text": "On the twelfth of March, 1951, Israel sends a note to the four powers occupying Germany. The arithmetic is simple. The country has taken in about five hundred thousand victims of Nazism. Resettling one person costs around three thousand dollars. In total, one and a half billion dollars. The note is written in the dry language of accountants. There is not a single emotional word in it."
+ },
+ {
+  "id": 19,
+  "type": "ledger",
+  "params": {
+   "title": "ISRAEL'S CLAIM · 1951",
+   "rows": "From West Germany:$1 billion;From East Germany:$500 million;Basis:resettling survivors, not the price of a life;Property stolen by the Nazis:valued many times higher"
+  },
+  "text": "One billion was to be paid by the West, five hundred million by the East, in proportion to population and wealth. Notice something important. This is not a price for the dead. Israel was not claiming for the lives of six million people, but for the cost of the survivors. The property stolen by the Nazis was valued at many times more."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "STOLEN PROPERTY: BILLIONS."
+  },
+  "text": "We told the story of the plunder in the first film of this series. The Nazi state took from Jews their businesses, homes, bank accounts and insurance policies, and through the flight tax, the last money of those who fled. But returning the stolen property to its owners was impossible. Millions of owners and their heirs were dead. That is why, back in 1944, in the middle of the war, Siegfried Moses, a lawyer who had fled Germany for Palestine, argued in a short book that when the owners and their heirs have been murdered, the Jewish people as a whole must be able to claim in their name."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "MOSCOW STAYS SILENT."
+  },
+  "text": "The United States and Britain reply: we support you, but you will have to negotiate with the Germans themselves. The Soviet Union does not reply at all. East Germany will later declare that it is a state of anti-fascists and owes nobody anything. In fact, the first Jewish claim had been sent to the Allies as early as September 1945, by Chaim Weizmann. Six years later, almost nothing had come of it."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "NEGOTIATE WITH THE GERMAN STATE?"
+  },
+  "text": "So Israel faces a choice that only a few years earlier would have seemed unthinkable. To sit down at the negotiating table with the state in whose name six million Jews were murdered. Or to give up money without which the new state might not hold out. In Israeli passports at that time, there is a line stamped inside: valid for all countries, except Germany."
+ },
+ {
+  "id": 23,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO ·",
+   "b": "THE CHANCELLOR AND THE SPEECH"
+  },
+  "text": "Act two. The chancellor and the speech."
+ },
+ {
+  "id": 24,
+  "type": "foot",
+  "params": {
+   "q": "Konrad Adenauer 1951 Bonn",
+   "tag": "BONN · 1951"
+  },
+  "text": "West Germany, 1951. The Federal Republic has existed for only two years. It is led by a seventy-five-year-old chancellor, Konrad Adenauer. The country does not yet have full sovereignty. Above it stands the Allied Occupation Statute, and the High Commissioners of America, Britain and France still have the last word on foreign affairs."
+ },
+ {
+  "id": 25,
+  "type": "foot",
+  "params": {
+   "q": "Bundestag Bonn 1950",
+   "tag": "BONN · THE BUNDESTAG · EARLY 1950s"
+  },
+  "text": "The provisional capital is Bonn, a quiet university town on the Rhine. Parliament sits in a former teachers' college. Everything here is pointedly temporary: the real capital, people say, is Berlin, and one day Germany will be whole again."
+ },
+ {
+  "id": 26,
+  "type": "photo",
+  "params": {
+   "q": "Konrad Adenauer 1952",
+   "cap": "Konrad Adenauer",
+   "orig": "Konrad Adenauer",
+   "sub": "Chancellor of West Germany, 1949–1963"
+  },
+  "text": "Adenauer was no Nazi. Born in 1876, he had been mayor of Cologne since 1917. In 1933, the Nazis removed him as mayor of Cologne, and in 1944 he was held in a Gestapo prison. But he is a pragmatist. He knows that Germany needs the trust of the West, American credit, and a place among the allies."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "WHAT DID GERMANS THINK?"
+  },
+  "text": "And what did the Germans themselves think? Many saw themselves as victims: the bombing, the flight from the east, millions of dead soldiers, ruined cities. In the fifties, people did not like the word \"guilt\". They preferred not to talk about the camps. Former party members were back in offices, courts and universities."
+ },
+ {
+  "id": 28,
+  "type": "say",
+  "params": {
+   "t": "20 JUNE 1948: NEW MONEY."
+  },
+  "text": "But these are also the years when the \"economic miracle\" is born. On the twentieth of June, 1948, a new currency is introduced in the western zones: the Deutsche Mark. The old Reichsmarks are exchanged at a ruinous rate, roughly ten to one, and most savings simply vanish. Within a few weeks, goods appear in shop windows that had been empty for years. The economics director Ludwig Erhard lifts price controls at the same time, and the black market starts to disappear."
+ },
+ {
+  "id": 29,
+  "type": "ledger",
+  "params": {
+   "title": "WEST GERMANY · 1948–1952",
+   "rows": "New currency:Deutsche Mark (from 1948);Marshall Plan aid:≈ $1.4 billion;Industrial output:growing fast;Unemployment:still high, millions of refugees"
+  },
+  "text": "Under the Marshall Plan, West Germany receives around one point four billion dollars in American aid. Industry grows fast. But unemployment is still high, and millions of refugees from the east need somewhere to live."
+ },
+ {
+  "id": 30,
+  "type": "foot",
+  "params": {
+   "q": "Germany ruins 1948 rebuilding",
+   "tag": "GERMANY · LATE 1940s"
+  },
+  "text": "And the country is still rebuilding. Millions of refugees and expellees from the east live in temporary huts. It seemed there was nothing to pay with. And a separate law was already being prepared to share the burden of the war among Germans themselves, compensating those who had lost homes in the bombing or in the east. It becomes the Equalization of Burdens Act of 1952. Germans would pay Germans many times more than Germany would pay Israel."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "HANS GLOBKE."
+  },
+  "text": "And there is one more uncomfortable detail. The head of the chancellor's office is Hans Globke, a former official of the Nazi Ministry of the Interior and co-author of the official commentary on the Nuremberg race laws. A man who had helped give legal form to the persecution of the Jews now sat beside the chancellor who was preparing compensation for them. Globke would stay in that office until 1963."
+ },
+ {
+  "id": 32,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT 2",
+   "items": "2 A SPEECH IN THE BUNDESTAG"
+  },
+  "text": "This is where our second object comes in. A speech."
+ },
+ {
+  "id": 33,
+  "type": "doc",
+  "params": {
+   "title": "KONRAD ADENAUER · BUNDESTAG · 27 SEPTEMBER 1951",
+   "body": "In the name of the German people;unspeakable crimes were committed,;which impose the duty;of moral and material;restitution"
+  },
+  "text": "On the twenty-seventh of September, 1951, Adenauer speaks in the Bundestag. He acknowledges that unspeakable crimes were committed in the name of the German people, crimes which impose the duty of moral and material restitution. And he declares that the Federal Republic is ready to negotiate with representatives of Jewry and of Israel."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "\"IN THE NAME OF\", NOT \"BY\"."
+  },
+  "text": "Notice the wording. Not \"the German people committed\", but \"crimes were committed in the name of the German people\". The text of the speech had been agreed in advance with the Jewish side, word by word. The go-between was Jakob Altmaier, a Social Democratic member of parliament, one of the very few Jews in the Bundestag, who had himself fled the Nazis. The members of parliament rise and stand in silence to honor the victims."
+ },
+ {
+  "id": 35,
+  "type": "foot",
+  "params": {
+   "q": "Petersberg 1949 High Commissioners",
+   "tag": "PETERSBERG · 21 SEPTEMBER 1949 · THE HIGH COMMISSIONERS OF THE USA, BRITAIN AND FRANCE"
+  },
+  "text": "Behind the scenes there is one more player: the American High Commissioner in Germany, John McCloy. The Americans make it clear to Bonn that the way Germany treats the victims will be one of the tests of whether it is ready to rejoin the family of Western nations. As early as 1949, McCloy had said publicly that one of the real tests of the new Germany would be its attitude toward the Jews."
+ },
+ {
+  "id": 36,
+  "type": "photo",
+  "params": {
+   "q": "Nahum Goldmann",
+   "cap": "Nahum Goldmann",
+   "orig": "Nahum Goldmann",
+   "sub": "President of the World Jewish Congress"
+  },
+  "text": "On the other side of the table is Nahum Goldmann, president of the World Jewish Congress. Born in 1895 in the Russian Empire, he grew up in Frankfurt, speaks flawless German and knows how to talk to German politicians."
+ },
+ {
+  "id": 37,
+  "type": "doc",
+  "params": {
+   "title": "CONFERENCE ON JEWISH MATERIAL CLAIMS AGAINST GERMANY · NEW YORK · OCTOBER 1951",
+   "body": "Brings together 23 Jewish organizations;Represents victims;living outside Israel;Chairman: Nahum Goldmann"
+  },
+  "text": "Goldmann brings twenty-three Jewish organizations together into the Conference on Jewish Material Claims Against Germany, known simply as the Claims Conference. It is to represent the victims living outside Israel: in America, in Europe, in Latin America. It is founded at a meeting in New York in October 1951, just weeks after Adenauer's speech."
+ },
+ {
+  "id": 38,
+  "type": "ledger",
+  "params": {
+   "title": "CLAIMS AGAINST WEST GERMANY · 1951",
+   "rows": "Israel:$1 billion;Claims Conference:$500 million;Individual compensation:a separate law;Return of property:separately, under Allied laws"
+  },
+  "text": "The Claims Conference puts forward its own demand: five hundred million dollars for the victims outside Israel. The return of specific stolen property goes separately, under the Allied restitution laws. And individual compensation was to be covered by a separate German law."
+ },
+ {
+  "id": 39,
+  "type": "photo",
+  "params": {
+   "q": "Kurt Schumacher SPD",
+   "cap": "Kurt Schumacher",
+   "orig": "Kurt Schumacher",
+   "sub": "leader of the SPD, prisoner of the Nazi camps"
+  },
+  "text": "Adenauer gets unexpected support from the opposition. The leader of the Social Democrats, Kurt Schumacher, had spent almost ten years in Nazi camps, including Dachau. He had lost an arm in the First World War and a leg after the second. He had long demanded that Germany recognize its duty toward the Jews. On this, the chancellor and his fiercest opponent find themselves on the same side. Schumacher would not live to see the result. He died in August 1952, a few weeks before the agreement was signed."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "LONDON · 6 DECEMBER 1951"
+  },
+  "text": "On the sixth of December, 1951, Goldmann meets Adenauer in secret at Claridge's Hotel in London. He asks for one thing: that the claim of one billion dollars be accepted as the basis for negotiations even before they begin."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "ADENAUER AGREES."
+  },
+  "text": "Adenauer agrees, and confirms it in a letter. The letter is dated the sixth of December, and Goldmann will carry it with him like a guarantee for the rest of the talks. He does so without consulting his own finance minister. That decision will later save the negotiations, and turn the finance minister into his main opponent."
+ },
+ {
+  "id": 42,
+  "type": "ledger",
+  "params": {
+   "title": "WHAT EACH SIDE STOOD TO GAIN",
+   "rows": "Israel:money, goods, the survival of the state;West Germany:the trust of the West and the USA;Adenauer:a moral way out of the past;What they risked:their own public opinion"
+  },
+  "text": "Here is the bill of interests. Israel would receive the goods and currency that its economy was choking for. West Germany would win the trust of America and Western Europe. And both leaders were risking their own public opinion."
+ },
+ {
+  "id": 43,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE ·",
+   "b": "THE BARGAIN"
+  },
+  "text": "Act three. The bargain."
+ },
+ {
+  "id": 44,
+  "type": "photo",
+  "params": {
+   "q": "David Ben-Gurion 1952",
+   "cap": "David Ben-Gurion",
+   "orig": "David Ben-Gurion",
+   "sub": "Prime Minister of Israel"
+  },
+  "text": "In Israel, Prime Minister David Ben-Gurion puts the question of negotiations to a vote in the Knesset. His argument is harsh, and it echoes the Bible: let not the murderers of our people also be its heirs. In other words, if Germany pays nothing, the killers keep the loot. The debate in the Knesset lasts three days."
+ },
+ {
+  "id": 45,
+  "type": "photo",
+  "params": {
+   "q": "Menachem Begin 1950s",
+   "cap": "Menachem Begin",
+   "orig": "Menachem Begin",
+   "sub": "leader of the opposition Herut party"
+  },
+  "text": "Against him stands Menachem Begin, leader of the opposition Herut party and former commander of the underground organization Irgun. His parents and his brother were murdered by the Nazis. For him, any negotiation with Germany is a disgrace."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "NOT ONLY THE RIGHT WAS AGAINST."
+  },
+  "text": "But it was not only the right that objected. The left-wing party Mapam also opposed the talks, for a different reason: it believed that West Germany was going over to the American side and rearming. The dispute split the country, families and kibbutzim. Letters poured into the newspapers. Some survivors swore they would never touch a German mark. Others asked why the robbers should keep what they had taken."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "ZION SQUARE · 7 JANUARY 1952"
+  },
+  "text": "On the seventh of January, Begin addresses the crowd in Zion Square. He calls for civil disobedience. And it is after his speech that the march on the Knesset begins, the one we started this film with."
+ },
+ {
+  "id": 48,
+  "type": "ledger",
+  "params": {
+   "title": "KNESSET · 9 JANUARY 1952",
+   "rows": "For negotiations:61;Against:50;Abstained or absent:the rest;Decision:the talks go ahead"
+  },
+  "text": "On the ninth of January, the Knesset votes. Sixty-one for negotiations, fifty against. A majority of eleven votes. For his speech, Begin is suspended from sittings of the Knesset for several months. Ben-Gurion has won, but by the smallest margin his coalition could manage."
+ },
+ {
+  "id": 49,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "The talks will be held on neutral ground, in the Netherlands, in the small town of Wassenaar near The Hague. On the twenty-first of March, 1952, three delegations sit down at the table there: the West German delegation, the Israeli delegation, and the delegation of the Claims Conference."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "WASSENAAR · 21 MARCH 1952"
+  },
+  "text": "The atmosphere is icy. The delegations meet in a castle hotel, Oud-Wassenaar, surrounded by police. The Israelis remain deliberately formal: no conversation away from the table, no shared meals, no handshakes for the cameras. The working languages are English and German. Many in the Israeli delegation speak German as their mother tongue. They were born in Germany and fled from it."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "A DELEGATION THAT SPOKE GERMAN."
+  },
+  "text": "The Israeli delegation is led by Giora Josephthal and Felix Shinnar. Both were born in Germany, and both emigrated in the thirties. Now they return to face the Germans as the representatives of their own state, and they bargain over every million. Josephthal would later become Israel's minister of labor. Shinnar would spend years in Cologne, running Israel's purchasing mission."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "A DIFFERENT TABLE IN LONDON."
+  },
+  "text": "At the same time, another conference is under way in London, on Germany's prewar debts to Western banks and governments. The German delegation there is led by the banker Hermann Josef Abs, a former board member of the Deutsche Bank under the Nazis. His position is simple: first we settle with the creditors, and only then everything else."
+ },
+ {
+  "id": 53,
+  "type": "ledger",
+  "params": {
+   "title": "LONDON DEBT AGREEMENT · 27 FEBRUARY 1953",
+   "rows": "West Germany's prewar and postwar debts:≈ DM 30 billion;After the agreement:≈ DM 15 billion;Written off by creditors:about half;Who negotiated for West Germany:Hermann Josef Abs"
+  },
+  "text": "The result of the London talks will be remarkable. Under the agreement signed in February 1953, Germany's Western creditors write off about half of its debts, from around thirty billion marks down to fifteen. And repayments on part of the rest are postponed until Germany is reunited. So in the very same year, Germany received a great gift from its creditors and began to pay the victims."
+ },
+ {
+  "id": 54,
+  "type": "doc",
+  "params": {
+   "title": "FRITZ SCHÄFFER · FINANCE MINISTER OF WEST GERMANY · 1952",
+   "body": "The country cannot pay;both the creditors;and Israel at the same time;The sum must be reduced;or the payments postponed"
+  },
+  "text": "The finance minister, Fritz Schäffer, is against it too. He believes Germany cannot carry two bills at once. His proposal is to pay less, and to pay later. Schäffer, a Bavarian conservative, guards the federal budget like a fortress. Behind him stand bankers and industrialists who fear for German credit abroad."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "MAY 1952: THE TALKS BREAK DOWN."
+  },
+  "text": "In May, the negotiations reach a dead end. The German side will not name a specific figure. The Israeli delegation goes home. The deputy head of the German delegation, Otto Küster, resigns in protest against his own government's position. The head of the delegation, the law professor Franz Böhm, threatens to do the same. Küster had been in charge of restitution in the state of Württemberg and knew the victims' cases better than anyone in Bonn."
+ },
+ {
+  "id": 56,
+  "type": "say",
+  "params": {
+   "t": "A PARCEL FOR THE CHANCELLOR."
+  },
+  "text": "Earlier still, on the twenty-seventh of March, a parcel addressed to Adenauer explodes at Munich police headquarters. It kills the bomb disposal officer Karl Reichert, who was trying to open it. The investigation leads to a group of former Irgun fighters who wanted to wreck the talks. Adenauer orders that the affair be kept quiet, so as not to poison the negotiations."
+ },
+ {
+  "id": 57,
+  "type": "photo",
+  "params": {
+   "q": "Franz Böhm",
+   "cap": "Franz Böhm",
+   "orig": "Franz Böhm",
+   "sub": "head of the West German delegation at Wassenaar"
+  },
+  "text": "Böhm goes to the chancellor in person. He argues that a collapse of the talks would be a moral catastrophe for Germany, and a political one for the chancellor himself in the eyes of America. Böhm is a professor from Freiburg, one of the founders of the free-market school of economics that shaped the new West Germany, and a man who had lost his own university post under the Nazis."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "ADENAUER DECIDES."
+  },
+  "text": "Adenauer goes over the head of his own minister. He sends Böhm back to the talks with permission to name a figure: three billion marks for Israel. The Israeli delegation returns to Wassenaar."
+ },
+ {
+  "id": 59,
+  "type": "ledger",
+  "params": {
+   "title": "THE BARGAIN IN FIGURES · 1952",
+   "rows": "Israel's claim:$1 billion ≈ DM 4.2 billion;Bonn's offer:DM 3 billion;Share of the claim:≈ 71%;For the Claims Conference:DM 450 million instead of $500 million"
+  },
+  "text": "Let's do the math. One billion dollars at the exchange rate of the time was about four point two billion marks. Israel agreed to three billion, about seventy-one percent of its claim. And the Claims Conference, instead of five hundred million dollars, received four hundred and fifty million marks. That is several times less."
+ },
+ {
+  "id": 60,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT 3",
+   "items": "3 A SHIP PAID FOR IN MARKS"
+  },
+  "text": "This is where our third object comes in. A ship."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "HOW DO YOU PAY WITHOUT DOLLARS?"
+  },
+  "text": "One practical question remains. West Germany has very few dollars. So it is decided to pay in goods: steel, machinery, equipment, ships. German factories get orders, and Israel gets what it needs to build the country. For German industry, the reparations also become a guaranteed customer for more than a decade. And a large share of the money, by some estimates close to a third, would go on fuel."
+ },
+ {
+  "id": 62,
+  "type": "ledger",
+  "params": {
+   "title": "LUXEMBOURG AGREEMENT · 10 SEPTEMBER 1952",
+   "rows": "To Israel:DM 3 billion;To the Claims Conference:DM 450 million;Total:DM 3.45 billion (≈ $820 million);Payment period:12–14 years;Form:mostly goods and services"
+  },
+  "text": "Here is the result of the bargain. Three billion marks to Israel. Four hundred and fifty million to the Claims Conference, paid through Israel. A total of three point four five billion marks, about eight hundred and twenty million dollars at the time. To be paid over twelve to fourteen years. Mostly in goods. The agreement also contains a protocol with the Claims Conference, in which West Germany promises to pass and improve laws on individual compensation. Remember that promise. It will matter in act four."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "LUXEMBOURG · CITY HALL · 10 SEPTEMBER 1952"
+  },
+  "text": "Luxembourg is chosen for the signing: a small capital that looks neutral, where the first institutions of the European Coal and Steel Community have just moved in. The date is kept secret until the last moment. The security services fear new attacks."
+ },
+ {
+  "id": 64,
+  "type": "photo",
+  "params": {
+   "q": "Luxembourg Agreement 1952 signing",
+   "full": "1",
+   "tag": "LUXEMBOURG · 10 SEPTEMBER 1952 · SIGNING THE AGREEMENT"
+  },
+  "text": "On the tenth of September, 1952, in Luxembourg City Hall, the agreement is signed by Konrad Adenauer, Israel's foreign minister Moshe Sharett, and Nahum Goldmann. The ceremony lasts a few minutes. No speeches. No champagne. No handshake for the photographers."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "NOBODY SMILES."
+  },
+  "text": "Witnesses remembered the silence in the room. Nobody smiled. For some, this was a document about money. For others, it was the first signature the German state had put to an admission of what had happened. In Hebrew, the payments would be called \"shilumim\", a biblical word meaning recompense. Not atonement, and not forgiveness."
+ },
+ {
+  "id": 66,
+  "type": "title",
+  "params": {
+   "a": "ACT FOUR ·",
+   "b": "WHO PAID AND WHO RECEIVED"
+  },
+  "text": "Act four. Who paid, and who received."
+ },
+ {
+  "id": 67,
+  "type": "ledger",
+  "params": {
+   "title": "OPINION POLL · WEST GERMANY · AUGUST 1952",
+   "rows": "Thought the agreement unnecessary:44%;Approved, but found the sum too high:24%;Approved fully:11%;No opinion:the rest"
+  },
+  "text": "Now, Germany itself. A poll by the Allensbach Institute in the summer of 1952 showed that forty-four percent of West Germans thought the agreement was unnecessary. Twenty-four percent approved of it, but thought the sum was too high. Only eleven percent supported it fully."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "ARAB STATES THREATEN A BOYCOTT."
+  },
+  "text": "There was pressure from outside, too. The Arab states threatened to boycott German goods if the agreement was ratified. A delegation of the Arab League traveled to Bonn. For German industry, which had only just begun to earn money in the Middle East, this was a serious argument."
+ },
+ {
+  "id": 69,
+  "type": "ledger",
+  "params": {
+   "title": "BUNDESTAG · 18 MARCH 1953",
+   "rows": "For ratification:239;Against:35;Abstained:86;Who saved the agreement:opposition votes, the SPD"
+  },
+  "text": "On the eighteenth of March, 1953, the Bundestag ratifies the agreement. Two hundred and thirty-nine for, thirty-five against, eighty-six abstentions. A large part of Adenauer's own coalition refused to back the chancellor. The agreement passed thanks to the votes of the opposition, the Social Democrats."
+ },
+ {
+  "id": 70,
+  "type": "photo",
+  "params": {
+   "q": "Haifa port",
+   "full": "1",
+   "tag": "HAIFA · THE PORT · VIEW FROM MOUNT CARMEL"
+  },
+  "text": "And the goods began to sail. Orders are placed with German factories through an Israeli purchasing mission in Cologne, which works almost like an embassy before there is an embassy. Steel, machine tools, railway cars and equipment for power stations and factories travel to Haifa."
+ },
+ {
+  "id": 71,
+  "type": "ledger",
+  "params": {
+   "title": "WHAT ISRAEL RECEIVED · 1953–1965",
+   "rows": "Merchant ships:dozens of vessels;Railways:locomotives and cars;Energy:power station equipment;Water:pipes for the water network;Fuel:oil bought in Britain"
+  },
+  "text": "Israel received dozens of ships for its merchant fleet, locomotives and railway cars, equipment for power stations, and pipes for the water system. Part of the money went on oil, bought from British companies and paid for by Germany."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "A FLEET BUILT ON COMPENSATION."
+  },
+  "text": "The ship, our third object, became the symbol of these payments. Passenger and cargo ships built in German shipyards sailed under the Israeli flag. Among them were the passenger liners Israel and Zion, built in Hamburg in the mid-fifties. The state shipping company Zim grew out of precisely these ships."
+ },
+ {
+  "id": 73,
+  "type": "ledger",
+  "params": {
+   "title": "WHAT THIS MONEY MEANT FOR ISRAEL",
+   "rows": "Form:goods, not cash;Directions:fleet, energy, water, industry;Years of the largest deliveries:1953–1960;Significance:one of the main sources of capital in the 1950s"
+  },
+  "text": "For a poor country with food rationing, this was one of the main sources of capital in the fifties. Power stations, ports, water pipelines and factories built with German equipment worked for decades."
+ },
+ {
+  "id": 74,
+  "type": "say",
+  "params": {
+   "t": "PAYMENTS COMPLETED IN 1965."
+  },
+  "text": "The last deliveries under the agreement were completed in the mid-sixties. Germany fulfilled its obligations in full. And in May 1965, the two countries established diplomatic relations."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "AUGUST 1965: STONES FOR THE AMBASSADOR."
+  },
+  "text": "The first West German ambassador to Israel, Rolf Pauls, a former Wehrmacht officer who had lost an arm on the eastern front, arrives in the summer of 1965. When he presents his credentials, protesters are waiting for him. Once again, stones fly. Thirteen years have passed since the riot outside the Knesset, but the wound has not healed."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "450 MILLION FOR COMMUNITIES."
+  },
+  "text": "The Claims Conference spent its four hundred and fifty million marks on aid to survivors and on rebuilding the ruined Jewish communities of Europe: schools, hospitals, homes for the elderly, synagogues. So this money, too, went not to individual people, but to communities. It also helped found institutions such as the Leo Baeck Institute, created in 1955 to preserve the history of German Jewry."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "AND THE VICTIMS?"
+  },
+  "text": "But here it is important to separate two things. The money from the Luxembourg Agreement went to the State of Israel. Not to each victim individually. A person who survived Auschwitz and lived in Tel Aviv or New York received nothing personally from those three billion."
+ },
+ {
+  "id": 78,
+  "type": "doc",
+  "params": {
+   "title": "FEDERAL COMPENSATION LAW · WEST GERMANY · 1953 / 1956",
+   "body": "The right to individual;compensation for damage to health,;liberty, property and career;Pensions for those affected;Condition: prove the persecution"
+  },
+  "text": "That is why, at the same time, Germany passes a law on individual compensation, first in 1953 and then, in expanded form, in 1956. It gives the right to payments for damage to health, liberty, property and career. But there is a condition. The persecution has to be proven with documents."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "PROVE THAT YOU SUFFERED."
+  },
+  "text": "And here, once again, it comes down to paper. As we saw in the film about the Swiss banks, victims were asked for documents that did not exist. German medical examiners often decided whether an illness was connected to the camp. Many applications went from office to office for years. Over the decades, the German authorities received more than four million claims under this law. Some people died before a decision was ever made."
+ },
+ {
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "A PERSON AGAINST A FORM."
+  },
+  "text": "Imagine a person who came out of a camp with no documents, no family, and broken health. Now they must fill in a German form, find witnesses, go before a medical board, and prove that their illness is a consequence of the camp and not of age. Some German psychiatrists even argued that a healthy person could recover from any trauma, however terrible. Many refused on principle. They did not want to ask Germany for anything."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "THE FORGOTTEN VICTIMS."
+  },
+  "text": "For a long time, whole groups fell outside the system: the Roma and Sinti, people who had been forcibly sterilized, gay men, and victims who lived behind the Iron Curtain. For them, payments began only decades later, or never began at all. Only in 1982 did a German chancellor, Helmut Schmidt, officially recognize the Nazi genocide of the Sinti and Roma."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "AND THE VICTIMS IN THE USSR?"
+  },
+  "text": "And what about those who survived the Holocaust and the Nazi camps in the Soviet Union, including in Ukraine, Belarus and Russia? They received nothing from the Luxembourg Agreement, and nothing from the German laws of the fifties. The Iron Curtain blocked both the border and the bank transfer."
+ },
+ {
+  "id": 83,
+  "type": "ledger",
+  "params": {
+   "title": "UKRAINE, RUSSIA, BELARUS · 1993",
+   "rows": "Foundations for Ukraine, Russia and Belarus:DM 1 billion;Ukraine's share:DM 400 million;Ukraine's foundation:\"Mutual Understanding and Reconciliation\";Recipients:victims of Nazi persecution"
+  },
+  "text": "Only in 1993 did Germany allocate one billion marks to foundations in Ukraine, Russia and Belarus. Ukraine's national foundation, \"Mutual Understanding and Reconciliation\", received four hundred million marks. For many people, this was the first and only money they ever received, forty-eight years after the war."
+ },
+ {
+  "id": 84,
+  "type": "say",
+  "params": {
+   "t": "EAST GERMANY: \"NOT OUR GUILT\"."
+  },
+  "text": "East Germany never paid Israel a single mark. The East German authorities declared that fascism was a problem of the capitalist West, and that the guilty had been punished in the East. Only in April 1990, a few months before reunification, did East Germany's first freely elected parliament acknowledge responsibility and ask the Jews of the world for forgiveness."
+ },
+ {
+  "id": 85,
+  "type": "ledger",
+  "params": {
+   "title": "GERMANY'S PAYMENTS TO VICTIMS OF NAZISM",
+   "rows": "Luxembourg Agreement:DM 3.45 billion;Individual compensation and pensions:the largest share;Forced labor fund (2000):DM 10 billion;Total by the 2020s:about €80 billion"
+  },
+  "text": "Here is the overall bill for seventy years. The Luxembourg Agreement: three point four five billion marks. The largest share: individual compensation and pensions. In the year 2000, a fund for former forced laborers was added, worth ten billion marks, paid jointly by the German state and German companies. In total, around eighty billion euros. And the payments continue to this day. The forced labor fund alone paid around one point seven million people, most of them in Eastern Europe."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "NEGOTIATIONS EVERY YEAR."
+  },
+  "text": "The Claims Conference, founded by Goldmann in 1951, still exists. Every year, it negotiates with the German government over new categories of victims and new payments. Holocaust survivors are now in their eighties and nineties, and for many of them these pensions are their main source of income."
+ },
+ {
+  "id": 87,
+  "type": "title",
+  "params": {
+   "a": "THE ANSWER ·",
+   "b": "HOW MUCH DID GERMANY PAY?"
+  },
+  "text": "So how much did Germany pay the Jews for the Holocaust?"
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "NO ONE PRICED A LIFE."
+  },
+  "text": "The honest answer is this: no one has ever paid for the murders themselves. No document ever calculated the price of a life. Israel demanded money for taking in the survivors. Individual payments counted lost health, liberty, property and years."
+ },
+ {
+  "id": 89,
+  "type": "cards",
+  "params": {
+   "title": "THE PRICE OF THE AGREEMENT",
+   "items": "1 A BILL FOR THE SURVIVORS;2 A SPEECH INSTEAD OF A NATION'S REPENTANCE;3 SHIPS INSTEAD OF MONEY"
+  },
+  "text": "Let's return to our three objects. A bill that counted not the dead, but the survivors. A speech in which the crimes were committed \"in the name of\" the people, rather than by the people themselves. And ships, which became the form of payment because Germany had no dollars."
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "BOTH SIDES WON."
+  },
+  "text": "It is cynical, but true: both sides gained from the bargain. Israel got what helped it survive the fifties. West Germany got the trust of the West, and orders for its own factories. The victims themselves received the least, and the latest."
+ },
+ {
+  "id": 91,
+  "type": "ledger",
+  "params": {
+   "title": "THE FINAL BILL",
+   "rows": "What Israel asked of the West:$1 billion;What it received under the agreement:DM 3 billion in goods;What East Germany paid:0;Paid to victims to this day:about €80 billion"
+  },
+  "text": "Let's add up the final bill. Israel asked West Germany for one billion dollars. It received three billion marks, mostly in goods. East Germany paid nothing. And in total, payments to victims over seventy years have come to around eighty billion euros, and they are still being paid."
+ },
+ {
+  "id": 92,
+  "type": "title",
+  "params": {
+   "a": "EPILOGUE ·",
+   "b": "NEW YORK, 1960"
+  },
+  "text": "Epilogue. New York, 1960."
+ },
+ {
+  "id": 93,
+  "type": "say",
+  "params": {
+   "t": "THE WALDORF-ASTORIA · 14 MARCH 1960"
+  },
+  "text": "On the fourteenth of March, 1960, at the Waldorf-Astoria Hotel in New York, David Ben-Gurion and Konrad Adenauer meet for the first time. Two old men, one in his seventies, the other in his eighties. The conversation takes place behind closed doors."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "TALKS WITHOUT DIPLOMATS."
+  },
+  "text": "They talk about loans to develop the Negev desert, and about Israel's security. There are still no diplomatic relations between the two countries. But between these two men, who had both staked their reputations in 1952, there is already trust. Two months later, Israeli agents capture Adolf Eichmann in Argentina, and the past returns to the front pages of the world. In the years that followed, West Germany also lent Israel hundreds of millions of marks and secretly supplied it with weapons. When the arms deliveries became public in 1965, ten Arab states broke off relations with Bonn."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "MAY 1966: ADENAUER IN ISRAEL."
+  },
+  "text": "In May 1966, Adenauer, by now the former chancellor, travels to Israel. He visits the Yad Vashem memorial in Jerusalem. At the entrance, protesters are waiting for him once again. He also visits Ben-Gurion at his home in the kibbutz of Sde Boker in the Negev."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "MENACHEM BEGIN."
+  },
+  "text": "And Menachem Begin, twenty-five years after the riot in Zion Square, becomes Prime Minister of Israel. He never changed his view of those payments. In 1981, as prime minister, he publicly attacked the West German chancellor Helmut Schmidt, reminding him of his service as a Wehrmacht officer. Relations between the two governments went into a deep freeze."
+ },
+ {
+  "id": 97,
+  "type": "say",
+  "params": {
+   "t": "WHAT'S NEXT?"
+  },
+  "text": "In the next film, we go back into the war. By 1944, the Allies already knew what was happening at Auschwitz. Their bombers were flying just a few dozen kilometers from the camp. Why did they not bomb Auschwitz, and why did Churchill want them to? Subscribe so you don't miss it."
+ },
+ {
+  "id": 98,
+  "type": "say",
+  "params": {
+   "t": "WHAT DO YOU THINK?"
+  },
+  "text": "What do you think: should Israel have taken money from Germany? Were the people who threw stones at the windows of the Knesset right? Tell us in the comments."
+ }
+]
