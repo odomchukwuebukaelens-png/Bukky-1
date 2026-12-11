@@ -45,21 +45,16 @@ The Debt of War: history told through money. Every war sends someone the bill.
 25:18 The Washington Principles
 
 📚 Sources
-[1] Verordnung über eine Sühneleistung der Juden deutscher Staatsangehörigkeit (12.11.1938), RGBl. I S. 1579
-[2] Stenographic report of the meeting on the Jewish question, 12 November 1938 (Nuremberg document 1816-PS)
-[3] Verordnung über die Anmeldung des Vermögens von Juden (26.04.1938)
-[4] Elfte Verordnung zum Reichsbürgergesetz (25.11.1941)
-[5] Odilo Globocnik, report on the economic results of Aktion Reinhard (Nuremberg document 4024-PS)
-[6] Raul Hilberg, "The Destruction of the European Jews" (3rd ed., 2003)
-[7] Götz Aly, "Hitler's Beneficiaries: Plunder, Racial War, and the Nazi Welfare State" (2005)
-[8] Frank Bajohr, "'Aryanisation' in Hamburg" (2002)
-[9] Martin Dean, "Robbing the Jews: The Confiscation of Jewish Property in the Holocaust, 1933–1945" (2008)
-[10] Avraham Barkai, "From Boycott to Annihilation: The Economic Struggle of German Jews, 1933–1943" (1989)
-[11] U.S. and Allied Efforts to Recover and Restore Gold and Other Assets Stolen or Hidden by Germany during World War II (Eizenstat report, 1997)
-[12] Presidential Advisory Commission on Holocaust Assets in the United States, "Plunder and Restitution" (2000)
-[13] Agreement between the State of Israel and the Federal Republic of Germany (Luxembourg, 10 September 1952)
-[14] Washington Conference Principles on Nazi-Confiscated Art (3 December 1998)
-[15] United States Holocaust Memorial Museum, Holocaust Encyclopedia
+[1] Verordnung über eine Sühneleistung der Juden (12.11.1938), RGBl. I S. 1579; meeting of 12 Nov 1938 (Nuremberg doc. 1816-PS)
+[2] Verordnung über die Anmeldung des Vermögens von Juden (26.04.1938); Elfte Verordnung zum Reichsbürgergesetz (25.11.1941)
+[3] Globocnik, report on the economic results of Aktion Reinhard (Nuremberg doc. 4024-PS)
+[4] Raul Hilberg, The Destruction of the European Jews (2003)
+[5] Götz Aly, Hitler's Beneficiaries (2005)
+[6] Frank Bajohr, 'Aryanisation' in Hamburg (2002); Martin Dean, Robbing the Jews (2008)
+[7] Avraham Barkai, From Boycott to Annihilation (1989)
+[8] Eizenstat report (1997); U.S. Presidential Advisory Commission on Holocaust Assets, Plunder and Restitution (2000)
+[9] Luxembourg Agreement (1952); Washington Conference Principles on Nazi-Confiscated Art (1998)
+[10] USHMM, Holocaust Encyclopedia
 
 🎬 Archive film (public domain; via Internet Archive / U.S. National Archives / Wikimedia Commons): "The Nazi Plan" (1945, U.S. Office of Chief of Counsel, Nuremberg trial exhibit; contains German newsreel 1933–1939); "Why We Fight: The Nazis Strike" (1943, U.S. War Department); "Death Mills" (1945, U.S. War Department); United News, roll 1050 (1945, U.S. National Archives); Westerbork Film, Rudolf Breslauer (1944); "Deportation of Jews" (Poland, 1942, author unknown).
 🖼 Photos: Wikimedia Commons, public domain, except: Bundesarchiv (CC BY-SA 3.0 DE): Bild 146-1970-083-42, 146-1970-083-44, 146-1972-033-39, 146-1979-046-20 (Magdeburg, 1938); 102-14468, 102-14469 (boycott, 1933); 146-1988-078-07, 146-1988-078-08 (Herschel Grynszpan); 183-1987-0928-501; 183-H28533 (Dresdner Bank); 101I-133-0719-04, 101III-Schilf-002-30 (Łódź); 101I-134-0791-29A (Warsaw); 121-1976 (Seyss-Inquart); 183-B10919 (Drancy); 101I-168-0894-21A, 101I-168-0895-03A, 101I-168-0895-05A (Thessaloniki, 1942); 183-S41858, 146-2007-0188 (Globocnik); 183-1982-0114-501 (Reichsbank); 146-2007-0056 (IG Farben, Auschwitz); 183-N0827-318 (Auschwitz, 1944). Also: "Deportation von Juden 1940, mit vielen Zuschauern" (CC BY 4.0); "Hamburg – Hafen", LABW – Staatsarchiv Freiburg W 134 Nr. 016718, 016720, 016731 (CC BY 4.0); "Einsteinhaus Caputh", Sebastian Wallroth (CC BY 3.0); "Das kleine Volksblatt, 17 März 1938" (CC BY-SA 4.0); "Ullsteinhaus", Dirk Ingo Franke (CC BY-SA 4.0); "Jüdisches Gemeindehaus Fasanenstraße", Fridolin freudenfett (CC BY-SA 3.0); "Amsterdam – Lippmann-Rosenthal", Picasdre (CC BY-SA 3.0); "Distrikt Lublin Lager", XrysD (CC BY-SA 4.0); "Auschwitz II-Birkenau – Railway Carriage", Adam Jones (CC BY-SA 3.0); "Auschwitz III", HEROMAX (CC BY-SA 3.0); "Neue Synagoge, Berlin-Mitte", Ansgar Koreng (CC BY 3.0 DE); "Jewish refugees in Sosúa" (CC0).

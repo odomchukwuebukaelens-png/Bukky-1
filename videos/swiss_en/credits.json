@@ -5,62 +5,90 @@
   "at": 104
  },
  {
-  "clip": "000c",
-  "footage": "wac45.mp4",
-  "at": 112
+  "beat": "000c",
+  "title": "File:Bern Altstadt von Rosengarten 20211007.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bern_Altstadt_von_Rosengarten_20211007.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Daniel Kraft"
  },
  {
   "clip": "000d",
   "footage": "wac45.mp4",
-  "at": 120
+  "at": 112
  },
  {
-  "clip": "001b",
-  "footage": "wac45.mp4",
-  "at": 128
+  "beat": "001b",
+  "title": "File:Bern Federal Palace Central Dome 2019-10-16 18-43.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bern_Federal_Palace_Central_Dome_2019-10-16_18-43.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Axel Tschentscher"
  },
  {
   "clip": "001c",
   "footage": "wac45.mp4",
+  "at": 120
+ },
+ {
+  "beat": "001d",
+  "title": "File:CH-NB - USA, New York-NY- Häuser - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-11-314.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CH-NB_-_USA,_New_York-NY-_H%C3%A4user_-_Annemarie_Schwarzenbach_-_SLA-Schwarzenbach-A-5-11-314.jpg",
+  "license": "Public domain",
+  "artist": "Annemarie Schwarzenbach"
+ },
+ {
+  "clip": "001e",
+  "footage": "wac45.mp4",
+  "at": 128
+ },
+ {
+  "beat": "002b",
+  "title": "File:Bern Panorama von Rosengarten 20211007.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bern_Panorama_von_Rosengarten_20211007.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Daniel Kraft"
+ },
+ {
+  "clip": "002c",
+  "footage": "wac45.mp4",
   "at": 228
  },
  {
-  "clip": "001d",
+  "clip": "002d",
   "footage": "peace58.mp4",
   "at": 312
  },
  {
-  "clip": "002b",
+  "clip": "003b",
   "footage": "peace58.mp4",
   "at": 324
  },
  {
-  "clip": "002c",
+  "clip": "003c",
   "footage": "wathen36.mp4",
   "at": 1002
  },
  {
-  "clip": "003b",
+  "clip": "003d",
   "footage": "peace58.mp4",
   "at": 276
  },
  {
-  "clip": "003c",
+  "clip": "003e",
   "footage": "peace58.mp4",
   "at": 288
  },
  {
-  "clip": "003d",
+  "clip": "004b",
   "footage": "wac45.mp4",
   "at": 136
  },
  {
-  "clip": "003e",
+  "clip": "005b",
   "footage": "wac45.mp4",
   "at": 148
  },
  {
-  "clip": "005b",
+  "clip": "005c",
   "footage": "wac45.mp4",
   "at": 244
  },
@@ -105,16 +133,16 @@
   "at": 912
  },
  {
-  "clip": "010c",
-  "footage": "wathen36.mp4",
-  "at": 756
- },
- {
-  "beat": "010d",
+  "beat": "010c",
   "title": "File:Gedenktafel für Paul Grüninger - Au SG.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_f%C3%BCr_Paul_Gr%C3%BCninger_-_Au_SG.jpg",
   "license": "CC BY-SA 4.0",
   "artist": "Reutlingendorf"
+ },
+ {
+  "clip": "010d",
+  "footage": "wathen36.mp4",
+  "at": 756
  },
  {
   "clip": "011",
@@ -127,24 +155,30 @@
   "at": 852
  },
  {
-  "clip": "011c",
-  "footage": "wathen36.mp4",
-  "at": 830
+  "beat": "011c",
+  "title": "File:יסוד המעלה - הנוער הגרמני-JNF028013.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D7%99%D7%A1%D7%95%D7%93_%D7%94%D7%9E%D7%A2%D7%9C%D7%94_-_%D7%94%D7%A0%D7%95%D7%A2%D7%A8_%D7%94%D7%92%D7%A8%D7%9E%D7%A0%D7%99-JNF028013.jpeg",
+  "license": "Public domain",
+  "artist": "Tim Gidal"
  },
  {
-  "clip": "012b",
-  "footage": "wathen36.mp4",
-  "at": 876
+  "beat": "012b",
+  "title": "File:Berlin, Mitte, Berlin - Reichsbank (Zeno Ansichtskarten).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Berlin_-_Reichsbank_(Zeno_Ansichtskarten).jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  {
-  "clip": "012c",
-  "footage": "wathen36.mp4",
-  "at": 930
+  "beat": "012c",
+  "title": "File:Oerlikon - Paul Grüninger-Weg 2015-06-14 16-10-36.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Oerlikon_-_Paul_Gr%C3%BCninger-Weg_2015-06-14_16-10-36.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Roland zh"
  },
  {
   "clip": "012d",
   "footage": "wathen36.mp4",
-  "at": 942
+  "at": 830
  },
  {
   "clip": "013",
@@ -157,9 +191,11 @@
   "at": 722
  },
  {
-  "clip": "013c",
-  "footage": "wathen36.mp4",
-  "at": 972
+  "beat": "013c",
+  "title": "File:M Reichsbank Berlin 1903.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:M_Reichsbank_Berlin_1903.jpg",
+  "license": "Public domain",
+  "artist": "Königlich Preußische Messbildanstalt"
  },
  {
   "beat": "014",
@@ -169,99 +205,131 @@
   "artist": "unknown, upload by Adrian Michael"
  },
  {
-  "clip": "014b",
+  "beat": "014b",
+  "title": "File:50 Millionen Reichsbank Berlin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:50_Millionen_Reichsbank_Berlin.jpg",
+  "license": "Public domain",
+  "artist": "Issued by the Reichsbank in Berlin, reproduced by Palauenc05 from an original banknote."
+ },
+ {
+  "clip": "014c",
+  "footage": "wathen36.mp4",
+  "at": 876
+ },
+ {
+  "beat": "015b",
+  "title": "File:M Reichsbank Berlin Kassenhalle 1903.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:M_Reichsbank_Berlin_Kassenhalle_1903.jpg",
+  "license": "Public domain",
+  "artist": "Königlich Preußische Messbildanstalt"
+ },
+ {
+  "beat": "016b",
+  "title": "File:Reichsbank 1 Tausend 1910.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reichsbank_1_Tausend_1910.jpg",
+  "license": "Public domain",
+  "artist": "Issued by the Reichsbank in Berlin, reproduced by Palauenc05 from an original banknote."
+ },
+ {
+  "beat": "016c",
+  "title": "File:Bundesarchiv Bild 102-00131, Berlin, Reichsbank, Geldtransport mit Taschen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00131,_Berlin,_Reichsbank,_Geldtransport_mit_Taschen.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "016d",
+  "footage": "wathen36.mp4",
+  "at": 930
+ },
+ {
+  "beat": "017b",
+  "title": "File:Paul-Grüninger-Brücke I.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul-Gr%C3%BCninger-Br%C3%BCcke_I.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Reutlingendorf"
+ },
+ {
+  "clip": "017c",
+  "footage": "wathen36.mp4",
+  "at": 942
+ },
+ {
+  "beat": "017d",
+  "title": "File:Ehemaliges Wohnhaus Paul Grüninger Au SG.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ehemaliges_Wohnhaus_Paul_Gr%C3%BCninger_Au_SG.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Reutlingendorf"
+ },
+ {
+  "clip": "017e",
+  "footage": "wathen36.mp4",
+  "at": 972
+ },
+ {
+  "clip": "017f",
   "footage": "wathen36.mp4",
   "at": 984
  },
  {
-  "clip": "014c",
+  "clip": "017g",
   "footage": "naziplan45.mp4",
   "at": 760
  },
  {
-  "clip": "014d",
+  "clip": "018b",
   "footage": "naziplan45.mp4",
   "at": 784
  },
  {
-  "clip": "015b",
+  "clip": "018c",
   "footage": "naziplan45.mp4",
   "at": 808
  },
  {
-  "clip": "016b",
+  "clip": "019b",
   "footage": "naziplan45.mp4",
   "at": 832
  },
  {
-  "clip": "017b",
+  "clip": "019c",
   "footage": "naziplan45.mp4",
   "at": 880
  },
  {
-  "clip": "017c",
+  "clip": "019d",
   "footage": "naziplan45.mp4",
   "at": 904
  },
  {
-  "clip": "017d",
+  "clip": "020b",
   "footage": "naziplan45.mp4",
   "at": 928
  },
  {
-  "clip": "018b",
+  "clip": "020c",
   "footage": "naziplan45.mp4",
   "at": 952
  },
  {
-  "clip": "018c",
+  "clip": "020d",
   "footage": "naziplan45.mp4",
   "at": 976
  },
  {
-  "clip": "018d",
+  "clip": "020e",
   "footage": "naziplan45.mp4",
   "at": 1000
  },
  {
-  "clip": "019b",
+  "clip": "021b",
   "footage": "naziplan45.mp4",
   "at": 1024
  },
  {
-  "clip": "019c",
-  "footage": "naziplan45.mp4",
-  "at": 1048
- },
- {
-  "clip": "019d",
-  "footage": "naziplan45.mp4",
-  "at": 1072
- },
- {
-  "clip": "020b",
-  "footage": "naziplan45.mp4",
-  "at": 1096
- },
- {
-  "clip": "020c",
-  "footage": "naziplan45.mp4",
-  "at": 1120
- },
- {
-  "clip": "020d",
-  "footage": "naziplan45.mp4",
-  "at": 1144
- },
- {
-  "clip": "021b",
-  "footage": "naziplan45.mp4",
-  "at": 1168
- },
- {
   "clip": "021c",
   "footage": "naziplan45.mp4",
-  "at": 1192
+  "at": 1048
  },
  {
   "beat": "022",
@@ -273,17 +341,32 @@
  {
   "clip": "022b",
   "footage": "naziplan45.mp4",
-  "at": 1216
+  "at": 1072
  },
  {
   "clip": "022c",
   "footage": "naziplan45.mp4",
-  "at": 1240
+  "at": 1096
  },
  {
   "clip": "022d",
   "footage": "naziplan45.mp4",
-  "at": 4440
+  "at": 1120
+ },
+ {
+  "clip": "022e",
+  "footage": "naziplan45.mp4",
+  "at": 1144
+ },
+ {
+  "clip": "022f",
+  "footage": "naziplan45.mp4",
+  "at": 1168
+ },
+ {
+  "clip": "022g",
+  "footage": "naziplan45.mp4",
+  "at": 1192
  },
  {
   "beat": "023",
@@ -295,42 +378,47 @@
  {
   "clip": "023b",
   "footage": "naziplan45.mp4",
-  "at": 4480
+  "at": 1216
  },
  {
   "clip": "023c",
   "footage": "naziplan45.mp4",
-  "at": 4500
+  "at": 1240
  },
  {
   "clip": "023d",
   "footage": "naziplan45.mp4",
-  "at": 4520
+  "at": 4440
+ },
+ {
+  "clip": "023e",
+  "footage": "naziplan45.mp4",
+  "at": 4480
  },
  {
   "clip": "024b",
   "footage": "naziplan45.mp4",
-  "at": 4540
+  "at": 4500
  },
  {
   "clip": "024c",
   "footage": "naziplan45.mp4",
-  "at": 4560
+  "at": 4520
  },
  {
   "clip": "024d",
   "footage": "naziplan45.mp4",
-  "at": 4580
+  "at": 4540
  },
  {
   "clip": "025b",
-  "footage": "nazistrike43.mp4",
-  "at": 1310
+  "footage": "naziplan45.mp4",
+  "at": 4560
  },
  {
   "clip": "025c",
-  "footage": "nazistrike43.mp4",
-  "at": 1334
+  "footage": "naziplan45.mp4",
+  "at": 4580
  },
  {
   "clip": "027",
@@ -363,33 +451,71 @@
   "at": 630
  },
  {
-  "clip": "029d",
-  "footage": "dac43b.mp4",
-  "at": 650
- },
- {
-  "beat": "030b",
+  "beat": "029d",
   "title": "File:Guisan Soldatenweihnacht 1944.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Guisan_Soldatenweihnacht_1944.jpg",
   "license": "CC BY-SA 4.0",
   "artist": "Paebi"
  },
  {
-  "clip": "031b",
+  "clip": "029e",
   "footage": "dac43b.mp4",
-  "at": 670
+  "at": 650
  },
  {
-  "clip": "031c",
-  "footage": "dac43b.mp4",
-  "at": 690
- },
- {
-  "beat": "031d",
+  "beat": "029f",
   "title": "File:Guisan Visp 1942 D2.8916.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Guisan_Visp_1942_D2.8916.jpg",
   "license": "CC BY-SA 4.0",
   "artist": "Datierung: 1942\nDargestellter Ort: Visp VS\nFotograf: Strübin, Theodor\nCopyright: Archäologie und Museum Baselland\n\nLizen"
+ },
+ {
+  "clip": "029g",
+  "footage": "dac43b.mp4",
+  "at": 670
+ },
+ {
+  "beat": "030b",
+  "title": "File:Guisan in Liestal D2.7531.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guisan_in_Liestal_D2.7531.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Datierung: 1939-45\nDargestellter Ort: Liestal\nFotograf: Strübin, Theodor\nCopyright: Archäologie und Museum Baselland\n\nLi"
+ },
+ {
+  "clip": "031b",
+  "footage": "dac43b.mp4",
+  "at": 690
+ },
+ {
+  "beat": "031c",
+  "title": "File:Walther Funk, portrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walther_Funk,_portrait.jpg",
+  "license": "Public domain",
+  "artist": "Robert Röhr"
+ },
+ {
+  "clip": "031d",
+  "footage": "dac43b.mp4",
+  "at": 710
+ },
+ {
+  "beat": "031e",
+  "title": "File:Bundesarchiv Bild 183-H29131, Reichsbank, Sitzung der Transferkommission.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H29131,_Reichsbank,_Sitzung_der_Transferkommission.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Unknown authorUnknown author"
+ },
+ {
+  "clip": "031f",
+  "footage": "dac43b.mp4",
+  "at": 730
+ },
+ {
+  "beat": "031g",
+  "title": "File:Emil Puhl - DPLA - d8e6aa21103c624978288df3115ed0bd.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Emil_Puhl_-_DPLA_-_d8e6aa21103c624978288df3115ed0bd.jpg",
+  "license": "Public domain",
+  "artist": "Department of Defense. European Command. Office of Military Government for Germany (U.S.). Office of the Chief of Counse"
  },
  {
   "beat": "032",
@@ -399,14 +525,16 @@
   "artist": "Conceptuel"
  },
  {
-  "clip": "032b",
-  "footage": "dac43b.mp4",
-  "at": 710
+  "beat": "032b",
+  "title": "File:Eduard von Steiger- Portrait dans l'annuaire des Autorités fédérales - 1943.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eduard_von_Steiger-_Portrait_dans_l%27annuaire_des_Autorit%C3%A9s_f%C3%A9d%C3%A9rales_-_1943.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "René Hourdry (document original et scan perso)"
  },
  {
   "clip": "032c",
   "footage": "dac43b.mp4",
-  "at": 730
+  "at": 770
  },
  {
   "clip": "033",
@@ -420,22 +548,17 @@
  },
  {
   "beat": "033c",
-  "title": "File:Guisan in Liestal D2.7531.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Guisan_in_Liestal_D2.7531.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Datierung: 1939-45\nDargestellter Ort: Liestal\nFotograf: Strübin, Theodor\nCopyright: Archäologie und Museum Baselland\n\nLi"
- },
- {
-  "clip": "033d",
-  "footage": "dac43b.mp4",
-  "at": 770
+  "title": "File:Carl Lutz letter of protection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_letter_of_protection.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "beat": "034b",
-  "title": "File:Walther Funk, portrait.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Walther_Funk,_portrait.jpg",
-  "license": "Public domain",
-  "artist": "Robert Röhr"
+  "title": "File:Fotoportrait Carl Lutz (ca. 1913-1920).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fotoportrait_Carl_Lutz_(ca._1913-1920).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "clip": "034c",
@@ -449,10 +572,10 @@
  },
  {
   "beat": "036b",
-  "title": "File:Bundesarchiv Bild 183-H29131, Reichsbank, Sitzung der Transferkommission.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H29131,_Reichsbank,_Sitzung_der_Transferkommission.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "artist": "Unknown authorUnknown author"
+  "title": "File:Swiss Schutzpass 29 April 1944.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Swiss_Schutzpass_29_April_1944.jpg",
+  "license": "Public domain",
+  "artist": "Swiss legation in Budapest, signed by Carl Lutz."
  },
  {
   "clip": "036c",
@@ -465,38 +588,48 @@
   "at": 850
  },
  {
-  "beat": "037b",
-  "title": "File:Emil Puhl - DPLA - d8e6aa21103c624978288df3115ed0bd.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Emil_Puhl_-_DPLA_-_d8e6aa21103c624978288df3115ed0bd.jpg",
-  "license": "Public domain",
-  "artist": "Department of Defense. European Command. Office of Military Government for Germany (U.S.). Office of the Chief of Counse"
- },
- {
-  "clip": "037c",
+  "clip": "037b",
   "footage": "dac43b.mp4",
   "at": 870
  },
  {
-  "clip": "037d",
+  "clip": "037c",
   "footage": "dac43b.mp4",
   "at": 890
  },
  {
-  "beat": "038b",
-  "title": "File:Eduard von Steiger- Portrait dans l'annuaire des Autorités fédérales - 1943.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Eduard_von_Steiger-_Portrait_dans_l%27annuaire_des_Autorit%C3%A9s_f%C3%A9d%C3%A9rales_-_1943.jpg",
+  "beat": "037d",
+  "title": "File:Aktivdienst 1939-44 Drag Schw 24 41.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aktivdienst_1939-44_Drag_Schw_24_41.jpg",
   "license": "CC BY-SA 4.0",
-  "artist": "René Hourdry (document original et scan perso)"
+  "artist": "Paebi"
  },
  {
-  "clip": "038c",
+  "clip": "037e",
   "footage": "dac43b.mp4",
   "at": 910
  },
  {
-  "clip": "038d",
+  "clip": "038b",
   "footage": "dac43b.mp4",
   "at": 1170
+ },
+ {
+  "beat": "038c",
+  "title": "File:Henri Guisan Brunnen SZ PK 007959.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henri_Guisan_Brunnen_SZ_PK_007959.jpg",
+  "license": "Public domain",
+  "artist": "Fotograf: Unbekannt \nTitel: General Guisan \nBeschreibung: Nicht gelaufen \nDatierung: 1939-1945  \nLizenz: Public Domain M"
+ },
+ {
+  "clip": "038d",
+  "footage": "dac43b.mp4",
+  "at": 1195
+ },
+ {
+  "clip": "038e",
+  "footage": "dac43b.mp4",
+  "at": 1220
  },
  {
   "beat": "039",
@@ -506,137 +639,186 @@
   "artist": "Unknown authorUnknown author"
  },
  {
-  "beat": "039b",
-  "title": "File:Carl Lutz letter of protection.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_letter_of_protection.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author"
- },
- {
-  "clip": "039c",
-  "footage": "dac43b.mp4",
-  "at": 1195
- },
- {
-  "clip": "039d",
-  "footage": "dac43b.mp4",
-  "at": 1220
- },
- {
-  "beat": "040b",
-  "title": "File:Fotoportrait Carl Lutz (ca. 1913-1920).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Fotoportrait_Carl_Lutz_(ca._1913-1920).jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Unknown authorUnknown author"
- },
- {
-  "clip": "040c",
+  "clip": "039b",
   "footage": "dac43b.mp4",
   "at": 1245
  },
  {
-  "clip": "040d",
+  "clip": "039c",
   "footage": "dac43b.mp4",
   "at": 1270
  },
  {
-  "beat": "041b",
-  "title": "File:Swiss Schutzpass 29 April 1944.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Swiss_Schutzpass_29_April_1944.jpg",
+  "beat": "039d",
+  "title": "File:Walther Funk - Reich Minister of Economy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walther_Funk_-_Reich_Minister_of_Economy.jpg",
   "license": "Public domain",
-  "artist": "Swiss legation in Budapest, signed by Carl Lutz."
+  "artist": "Robert Röhr"
  },
  {
-  "clip": "041c",
+  "clip": "039e",
   "footage": "dac43b.mp4",
   "at": 1295
  },
  {
-  "clip": "041d",
+  "beat": "039f",
+  "title": "File:Carl Lutz issued visa from his posting in British Palestine - 1938, Jaffa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_issued_visa_from_his_posting_in_British_Palestine_-_1938,_Jaffa.jpg",
+  "license": "Public domain",
+  "artist": "Huddyhuddy"
+ },
+ {
+  "clip": "039g",
   "footage": "dac43b.mp4",
   "at": 1390
  },
  {
-  "clip": "042b",
+  "beat": "040b",
+  "title": "File:Berlin, Kurstraße, Erweiterungsbau der Reichsbank 09.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlin,_Kurstra%C3%9Fe,_Erweiterungsbau_der_Reichsbank_09.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Beek100"
+ },
+ {
+  "clip": "040c",
   "footage": "dac43b.mp4",
   "at": 1460
  },
  {
-  "clip": "042c",
+  "clip": "040d",
   "footage": "nazistrike43.mp4",
   "at": 1655
  },
  {
-  "clip": "043b",
+  "clip": "041b",
   "footage": "nazistrike43.mp4",
   "at": 1685
  },
  {
-  "clip": "043c",
+  "clip": "041c",
   "footage": "nazistrike43.mp4",
   "at": 1715
  },
  {
-  "clip": "044b",
+  "beat": "041d",
+  "title": "File:Schweiz- 1989 General Henri Guisan - Münzkabinett, Berlin - 5543121.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Schweiz-_1989_General_Henri_Guisan_-_M%C3%BCnzkabinett,_Berlin_-_5543121.jpg",
+  "license": "Public domain",
+  "artist": "Reinhard Saczewski"
+ },
+ {
+  "clip": "041e",
   "footage": "nazistrike43.mp4",
   "at": 1745
  },
  {
-  "beat": "044c",
-  "title": "File:Aktivdienst 1939-44 Drag Schw 24 41.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Aktivdienst_1939-44_Drag_Schw_24_41.jpg",
+  "beat": "042b",
+  "title": "File:Carl Lutz vor seinem Haus (ca. 1921-1927).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_vor_seinem_Haus_(ca._1921-1927).jpg",
   "license": "CC BY-SA 4.0",
-  "artist": "Paebi"
+  "artist": "Unknown authorUnknown author"
  },
  {
-  "clip": "044d",
+  "beat": "042c",
+  "title": "File:Budapest - Carl Lutz Memorial.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Budapest_-_Carl_Lutz_Memorial.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sumit Surai"
+ },
+ {
+  "clip": "042d",
   "footage": "nazistrike43.mp4",
   "at": 1835
  },
  {
-  "clip": "045b",
+  "clip": "042e",
   "footage": "nazistrike43.mp4",
   "at": 1865
  },
  {
-  "clip": "045c",
+  "clip": "042f",
   "footage": "nazistrike43.mp4",
   "at": 1895
  },
  {
-  "clip": "045d",
+  "clip": "043b",
   "footage": "naziplan45.mp4",
   "at": 5130
  },
  {
-  "clip": "046b",
+  "clip": "043c",
   "footage": "naziplan45.mp4",
   "at": 5155
  },
  {
-  "clip": "046c",
+  "clip": "043d",
   "footage": "naziplan45.mp4",
   "at": 5180
  },
  {
-  "clip": "046d",
+  "clip": "043e",
   "footage": "naziplan45.mp4",
   "at": 5205
  },
  {
-  "clip": "047b",
+  "clip": "044b",
   "footage": "naziplan45.mp4",
   "at": 5230
  },
  {
-  "clip": "047c",
+  "clip": "044c",
   "footage": "naziplan45.mp4",
   "at": 5255
  },
  {
-  "clip": "047d",
+  "clip": "045b",
   "footage": "naziplan45.mp4",
   "at": 5725
+ },
+ {
+  "clip": "045c",
+  "footage": "naziplan45.mp4",
+  "at": 5745
+ },
+ {
+  "clip": "045d",
+  "footage": "naziplan45.mp4",
+  "at": 5765
+ },
+ {
+  "clip": "046b",
+  "footage": "naziplan45.mp4",
+  "at": 5785
+ },
+ {
+  "clip": "046c",
+  "footage": "naziplan45.mp4",
+  "at": 5805
+ },
+ {
+  "clip": "047b",
+  "footage": "wathen36.mp4",
+  "at": 594
+ },
+ {
+  "clip": "047c",
+  "footage": "wathen36.mp4",
+  "at": 612
+ },
+ {
+  "clip": "047d",
+  "footage": "wathen36.mp4",
+  "at": 636
+ },
+ {
+  "clip": "047e",
+  "footage": "wathen36.mp4",
+  "at": 660
+ },
+ {
+  "clip": "047f",
+  "footage": "westerbork44.mp4",
+  "at": 64
  },
  {
   "beat": "048",
@@ -647,23 +829,33 @@
  },
  {
   "clip": "048b",
-  "footage": "naziplan45.mp4",
-  "at": 5745
+  "footage": "westerbork44.mp4",
+  "at": 124
  },
  {
   "clip": "048c",
-  "footage": "naziplan45.mp4",
-  "at": 5765
+  "footage": "westerbork44.mp4",
+  "at": 184
  },
  {
   "clip": "048d",
-  "footage": "naziplan45.mp4",
-  "at": 5785
+  "footage": "westerbork44.mp4",
+  "at": 244
+ },
+ {
+  "clip": "048e",
+  "footage": "westerbork44.mp4",
+  "at": 304
  },
  {
   "clip": "049b",
-  "footage": "naziplan45.mp4",
-  "at": 5805
+  "footage": "westerbork44.mp4",
+  "at": 364
+ },
+ {
+  "clip": "049c",
+  "footage": "westerbork44.mp4",
+  "at": 424
  },
  {
   "clip": "051",
@@ -681,6 +873,16 @@
   "at": 40
  },
  {
+  "clip": "051d",
+  "footage": "merkers45.mp4",
+  "at": 56
+ },
+ {
+  "clip": "051e",
+  "footage": "merkers45.mp4",
+  "at": 72
+ },
+ {
   "clip": "052",
   "footage": "merkers45.mp4",
   "at": 206
@@ -693,12 +895,14 @@
  {
   "clip": "052c",
   "footage": "merkers45.mp4",
-  "at": 56
+  "at": 88
  },
  {
-  "clip": "052d",
-  "footage": "merkers45.mp4",
-  "at": 72
+  "beat": "052d",
+  "title": "File:Nuremberg Trials. Looking down on defendants dock, circa 1945-1946. - NARA - 540127.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nuremberg_Trials._Looking_down_on_defendants_dock,_circa_1945-1946._-_NARA_-_540127.jpg",
+  "license": "Public domain",
+  "artist": "Ray D'Addario"
  },
  {
   "clip": "053",
@@ -713,12 +917,14 @@
  {
   "clip": "053c",
   "footage": "merkers45.mp4",
-  "at": 88
+  "at": 104
  },
  {
-  "clip": "053d",
-  "footage": "merkers45.mp4",
-  "at": 104
+  "beat": "053d",
+  "title": "File:Erlebnisbergwerk Merkers - salt mine Merkers - Thuringia - Germany - 05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erlebnisbergwerk_Merkers_-_salt_mine_Merkers_-_Thuringia_-_Germany_-_05.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Norbert Nagel"
  },
  {
   "clip": "054b",
@@ -731,19 +937,26 @@
   "at": 136
  },
  {
-  "clip": "054d",
+  "beat": "054d",
+  "title": "File:SC 405058 - Rumanian displaced persons on their way home. (52126194488).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SC_405058_-_Rumanian_displaced_persons_on_their_way_home._(52126194488).jpg",
+  "license": "Public domain",
+  "artist": "Signal Corps Archive from United States"
+ },
+ {
+  "clip": "055b",
   "footage": "merkers45.mp4",
   "at": 152
  },
  {
-  "beat": "055b",
-  "title": "File:Nuremberg Trials. Looking down on defendants dock, circa 1945-1946. - NARA - 540127.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Nuremberg_Trials._Looking_down_on_defendants_dock,_circa_1945-1946._-_NARA_-_540127.jpg",
+  "beat": "055c",
+  "title": "File:Walther Funk, portrait (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walther_Funk,_portrait_(cropped).jpg",
   "license": "Public domain",
-  "artist": "Ray D'Addario"
+  "artist": "Robert Röhr"
  },
  {
-  "clip": "055c",
+  "clip": "055d",
   "footage": "merkers45.mp4",
   "at": 168
  },
@@ -758,17 +971,31 @@
   "at": 46
  },
  {
-  "clip": "057c",
+  "beat": "057c",
+  "title": "File:Buchenwald Slave Laborers Liberation.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Buchenwald_Slave_Laborers_Liberation.jpg",
+  "license": "Public domain",
+  "artist": "Private H. Miller. (Army)"
+ },
+ {
+  "clip": "057d",
   "footage": "merkers45.mp4",
   "at": 184
  },
  {
-  "clip": "058b",
+  "beat": "058b",
+  "title": "File:Berlin, Kurstraße, Erweiterungsbau der Reichsbank 13.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlin,_Kurstra%C3%9Fe,_Erweiterungsbau_der_Reichsbank_13.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Beek100"
+ },
+ {
+  "clip": "058c",
   "footage": "goering46.mp4",
   "at": 70
  },
  {
-  "clip": "058c",
+  "clip": "058d",
   "footage": "goering46.mp4",
   "at": 85
  },
@@ -845,19 +1072,24 @@
   "at": 98
  },
  {
-  "clip": "065b",
+  "clip": "064e",
   "footage": "dp45.mp4",
   "at": 112
  },
  {
-  "clip": "065c",
+  "clip": "065b",
   "footage": "dp45.mp4",
   "at": 126
  },
  {
-  "clip": "065d",
+  "clip": "065c",
   "footage": "dp45.mp4",
   "at": 140
+ },
+ {
+  "clip": "065d",
+  "footage": "dp45.mp4",
+  "at": 154
  },
  {
   "clip": "066",
@@ -872,27 +1104,42 @@
  {
   "clip": "066c",
   "footage": "dp45.mp4",
-  "at": 154
+  "at": 168
  },
  {
   "clip": "067b",
   "footage": "dp45.mp4",
-  "at": 168
+  "at": 182
  },
  {
   "clip": "067c",
   "footage": "dp45.mp4",
-  "at": 182
+  "at": 196
+ },
+ {
+  "clip": "067d",
+  "footage": "wac45.mp4",
+  "at": 40
  },
  {
   "clip": "068b",
-  "footage": "dp45.mp4",
-  "at": 196
+  "footage": "wac45.mp4",
+  "at": 52
  },
  {
   "clip": "068c",
   "footage": "wac45.mp4",
-  "at": 40
+  "at": 64
+ },
+ {
+  "clip": "068d",
+  "footage": "wac45.mp4",
+  "at": 88
+ },
+ {
+  "clip": "068e",
+  "footage": "wac45.mp4",
+  "at": 416
  },
  {
   "beat": "070b",
@@ -902,26 +1149,40 @@
   "artist": "Kenneth C. Zirkel"
  },
  {
-  "clip": "070c",
-  "footage": "peace58.mp4",
-  "at": 304
- },
- {
-  "beat": "071b",
+  "beat": "070c",
   "title": "File:Edgar M Bronfman 1989.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Edgar_M_Bronfman_1989.jpg",
   "license": "Public domain",
   "artist": "Thaidigsmann"
  },
  {
-  "clip": "071c",
+  "clip": "071b",
   "footage": "peace58.mp4",
-  "at": 332
+  "at": 304
+ },
+ {
+  "beat": "071c",
+  "title": "File:Alfonse D'Amato (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfonse_D%27Amato_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Unknown photographer"
  },
  {
   "clip": "071d",
   "footage": "peace58.mp4",
+  "at": 332
+ },
+ {
+  "clip": "071e",
+  "footage": "peace58.mp4",
   "at": 346
+ },
+ {
+  "beat": "071f",
+  "title": "File:Bundeshaus Bern 20180827-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundeshaus_Bern_20180827-2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Suicasmo"
  },
  {
   "clip": "072b",
@@ -929,24 +1190,28 @@
   "at": 360
  },
  {
-  "clip": "072c",
+  "beat": "072c",
+  "title": "File:Kaspar Villiger 2002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaspar_Villiger_2002.jpg",
+  "license": "Public domain",
+  "artist": "the International Monetary Fund"
+ },
+ {
+  "clip": "072d",
   "footage": "peace58.mp4",
   "at": 374
  },
  {
-  "clip": "073b",
-  "footage": "peace58.mp4",
-  "at": 388
+  "beat": "073b",
+  "title": "File:23. Internationales Management-Gespräch-Bundesrat Jean-Pascal Delamuraz -HSGN 028-00920.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:23._Internationales_Management-Gespr%C3%A4ch-Bundesrat_Jean-Pascal_Delamuraz_-HSGN_028-00920.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Regina Kühne"
  },
  {
   "clip": "073c",
   "footage": "peace58.mp4",
-  "at": 402
- },
- {
-  "clip": "073d",
-  "footage": "peace58.mp4",
-  "at": 416
+  "at": 388
  },
  {
   "beat": "074",
@@ -956,134 +1221,210 @@
   "artist": "\nUnknown photographer"
  },
  {
-  "clip": "074b",
-  "footage": "peace58.mp4",
-  "at": 430
+  "beat": "074b",
+  "title": "File:Ronald Reagan and Alfonse D'Amato.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronald_Reagan_and_Alfonse_D%27Amato.jpg",
+  "license": "Public domain",
+  "artist": "Carol M. Highsmith"
  },
  {
   "clip": "074c",
   "footage": "peace58.mp4",
-  "at": 444
+  "at": 402
  },
  {
-  "clip": "075b",
+  "beat": "074d",
+  "title": "File:Edgar M Bronfman and President George H W Bush.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edgar_M_Bronfman_and_President_George_H_W_Bush.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "LadyLorna860"
+ },
+ {
+  "clip": "074e",
   "footage": "peace58.mp4",
-  "at": 458
+  "at": 416
+ },
+ {
+  "beat": "075b",
+  "title": "File:19. Internationales Management-Gespräch-Paul A. Volcker-HSGN 028-00795.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:19._Internationales_Management-Gespr%C3%A4ch-Paul_A._Volcker-HSGN_028-00795.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Regina Kühne"
  },
  {
   "clip": "075c",
   "footage": "peace58.mp4",
-  "at": 472
+  "at": 430
  },
  {
-  "clip": "075d",
-  "footage": "peace58.mp4",
-  "at": 486
+  "beat": "075d",
+  "title": "File:Bundeshaus Bern 20180828-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundeshaus_Bern_20180828-1.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Suicasmo"
  },
  {
   "clip": "076b",
   "footage": "peace58.mp4",
-  "at": 500
+  "at": 444
  },
  {
-  "clip": "076c",
-  "footage": "peace58.mp4",
-  "at": 514
+  "beat": "076c",
+  "title": "File:24. Internationales Management-Gespräch-Bundesrat Jean-Pascal Delamuraz -HSGN 028-00973.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:24._Internationales_Management-Gespr%C3%A4ch-Bundesrat_Jean-Pascal_Delamuraz_-HSGN_028-00973.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Regina Kühne"
  },
  {
   "clip": "077b",
   "footage": "peace58.mp4",
-  "at": 528
+  "at": 458
  },
  {
-  "clip": "077c",
-  "footage": "peace58.mp4",
-  "at": 542
+  "beat": "077c",
+  "title": "File:Paul Volcker - 2014 (13896577879) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul_Volcker_-_2014_(13896577879)_(cropped).jpg",
+  "license": "Public domain",
+  "artist": "Federalreserve"
  },
  {
-  "clip": "078b",
+  "clip": "077d",
   "footage": "peace58.mp4",
-  "at": 556
+  "at": 472
+ },
+ {
+  "beat": "077e",
+  "title": "File:Edgar M Bronfman and President Obama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edgar_M_Bronfman_and_President_Obama.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "LadyLorna860"
+ },
+ {
+  "clip": "077f",
+  "footage": "peace58.mp4",
+  "at": 486
+ },
+ {
+  "beat": "078b",
+  "title": "File:Kaspar Villiger-IMF.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaspar_Villiger-IMF.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "clip": "078c",
   "footage": "peace58.mp4",
-  "at": 570
+  "at": 500
  },
  {
-  "clip": "078d",
-  "footage": "peace58.mp4",
-  "at": 584
+  "beat": "078d",
+  "title": "File:Bundeshaus in Bern 2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundeshaus_in_Bern_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "August Geyler"
  },
  {
   "clip": "079b",
   "footage": "peace58.mp4",
-  "at": 598
+  "at": 514
  },
  {
-  "clip": "079c",
-  "footage": "peace58.mp4",
-  "at": 620
+  "beat": "079c",
+  "title": "File:Charles A. Jensen with Paul Volcker (25372564706).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_A._Jensen_with_Paul_Volcker_(25372564706).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Gage Skidmore from Peoria, AZ, United States of America"
  },
  {
   "clip": "079d",
   "footage": "peace58.mp4",
-  "at": 640
+  "at": 528
  },
  {
-  "clip": "080b",
-  "footage": "peace58.mp4",
-  "at": 660
+  "beat": "080b",
+  "title": "File:Edgar M. Bronfman.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edgar_M._Bronfman.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "LadyLorna860"
  },
  {
   "clip": "080c",
   "footage": "peace58.mp4",
-  "at": 680
+  "at": 542
  },
  {
-  "clip": "080d",
-  "footage": "peace58.mp4",
-  "at": 700
+  "beat": "080d",
+  "title": "File:Federal Palace of Switzerland Bundeshaus im Bern by Robbie Conceptuel.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Federal_Palace_of_Switzerland_Bundeshaus_im_Bern_by_Robbie_Conceptuel.png",
+  "license": "CC0",
+  "artist": "Conceptuel"
  },
  {
-  "clip": "081b",
+  "clip": "080e",
   "footage": "peace58.mp4",
-  "at": 720
+  "at": 556
+ },
+ {
+  "beat": "081b",
+  "title": "File:40. St.Gallen Symposium-Kaspar Villiger-HSGN 028-01978.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:40._St.Gallen_Symposium-Kaspar_Villiger-HSGN_028-01978.JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "St. Gallen Symposium"
  },
  {
   "clip": "081c",
   "footage": "peace58.mp4",
-  "at": 740
+  "at": 570
  },
  {
-  "clip": "081d",
-  "footage": "peace58.mp4",
-  "at": 760
+  "beat": "081d",
+  "title": "File:Paul Volcker 4.2.12 (7042221707).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul_Volcker_4.2.12_(7042221707).jpg",
+  "license": "CC BY 2.0",
+  "artist": "Edmond J.  Safra Center for Ethics"
  },
  {
   "clip": "082b",
   "footage": "peace58.mp4",
-  "at": 780
+  "at": 584
  },
  {
-  "clip": "082c",
-  "footage": "peace58.mp4",
-  "at": 800
+  "beat": "082c",
+  "title": "File:Bern Parliament Plaza Flagged Wide 2019-09-13 23-11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bern_Parliament_Plaza_Flagged_Wide_2019-09-13_23-11.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Axel Tschentscher"
  },
  {
-  "clip": "083b",
+  "clip": "082d",
   "footage": "peace58.mp4",
-  "at": 820
+  "at": 598
+ },
+ {
+  "beat": "082e",
+  "title": "File:25. Internationales Management-Gespräch 1995-(v.l.) Bundespräsident Kaspar Villiger, Anibal Cavaro Silva, Stephan Schmidheiny, Hernando Soto, Muhammad Yunus-HSGH 022-000752-11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:25._Internationales_Management-Gespr%C3%A4ch_1995-(v.l.)_Bundespr%C3%A4sident_Kaspar_Villiger,_Anibal_Cavaro_Silva,_Stephan_Schmidheiny,_Hernando_Soto,_Muhammad_Yunus-HSGH_022-000752-11.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Regina Kühne"
+ },
+ {
+  "beat": "083b",
+  "title": "File:Bern Federal Palace Central Dome with Eiger 2019-10-16 18-28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bern_Federal_Palace_Central_Dome_with_Eiger_2019-10-16_18-28.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Axel Tschentscher"
  },
  {
   "clip": "083c",
   "footage": "peace58.mp4",
-  "at": 840
+  "at": 620
  },
  {
-  "clip": "083d",
-  "footage": "peace58.mp4",
-  "at": 860
+  "beat": "083d",
+  "title": "File:Portrait of Paul A. Volcker by Luis Alvarez Roure.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Paul_A._Volcker_by_Luis_Alvarez_Roure.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Alvarezroure"
  },
  {
   "beat": "084",
@@ -1095,167 +1436,204 @@
  {
   "clip": "084b",
   "footage": "peace58.mp4",
-  "at": 880
+  "at": 640
  },
  {
-  "clip": "084c",
+  "beat": "084c",
+  "title": "File:Budapest - Carl Lutz Memorial.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Budapest_-_Carl_Lutz_Memorial.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sumit Surai"
+ },
+ {
+  "clip": "084d",
   "footage": "peace58.mp4",
-  "at": 900
+  "at": 660
  },
  {
   "clip": "085b",
-  "footage": "wac45.mp4",
-  "at": 254
+  "footage": "peace58.mp4",
+  "at": 680
  },
  {
   "clip": "085c",
-  "footage": "wac45.mp4",
-  "at": 268
+  "footage": "peace58.mp4",
+  "at": 700
  },
  {
   "clip": "085d",
-  "footage": "wac45.mp4",
-  "at": 296
+  "footage": "peace58.mp4",
+  "at": 720
  },
  {
   "clip": "086b",
-  "footage": "wac45.mp4",
-  "at": 310
+  "footage": "peace58.mp4",
+  "at": 740
  },
  {
   "clip": "086c",
-  "footage": "wac45.mp4",
-  "at": 324
+  "footage": "peace58.mp4",
+  "at": 760
  },
  {
   "clip": "086d",
-  "footage": "wac45.mp4",
-  "at": 352
+  "footage": "peace58.mp4",
+  "at": 780
  },
  {
   "clip": "086e",
-  "footage": "wac45.mp4",
-  "at": 366
+  "footage": "peace58.mp4",
+  "at": 800
  },
  {
   "clip": "086f",
-  "footage": "wac45.mp4",
-  "at": 380
+  "footage": "peace58.mp4",
+  "at": 820
+ },
+ {
+  "clip": "086g",
+  "footage": "peace58.mp4",
+  "at": 840
  },
  {
   "clip": "087b",
-  "footage": "wac45.mp4",
-  "at": 394
+  "footage": "peace58.mp4",
+  "at": 860
  },
  {
   "clip": "087c",
   "footage": "peace58.mp4",
-  "at": 120
+  "at": 880
+ },
+ {
+  "clip": "087d",
+  "footage": "peace58.mp4",
+  "at": 900
  },
  {
   "clip": "088b",
+  "footage": "wac45.mp4",
+  "at": 254
+ },
+ {
+  "clip": "088c",
+  "footage": "wac45.mp4",
+  "at": 268
+ },
+ {
+  "clip": "088d",
+  "footage": "wac45.mp4",
+  "at": 296
+ },
+ {
+  "clip": "089b",
+  "footage": "wac45.mp4",
+  "at": 310
+ },
+ {
+  "clip": "090b",
+  "footage": "wac45.mp4",
+  "at": 324
+ },
+ {
+  "clip": "090c",
+  "footage": "wac45.mp4",
+  "at": 352
+ },
+ {
+  "clip": "090d",
+  "footage": "wac45.mp4",
+  "at": 366
+ },
+ {
+  "clip": "090e",
+  "footage": "wac45.mp4",
+  "at": 380
+ },
+ {
+  "clip": "090f",
+  "footage": "wac45.mp4",
+  "at": 394
+ },
+ {
+  "clip": "090g",
+  "footage": "peace58.mp4",
+  "at": 120
+ },
+ {
+  "clip": "091b",
   "footage": "peace58.mp4",
   "at": 132
  },
  {
-  "clip": "088c",
+  "clip": "091c",
   "footage": "peace58.mp4",
   "at": 144
  },
  {
-  "clip": "088d",
+  "clip": "091d",
   "footage": "peace58.mp4",
   "at": 156
  },
  {
-  "clip": "089b",
+  "clip": "092b",
   "footage": "peace58.mp4",
   "at": 240
  },
  {
-  "clip": "090b",
+  "clip": "092c",
   "footage": "peace58.mp4",
   "at": 252
  },
  {
-  "clip": "090c",
+  "clip": "092d",
   "footage": "wathen36.mp4",
   "at": 770
  },
  {
-  "clip": "090d",
+  "clip": "092e",
   "footage": "wathen36.mp4",
   "at": 954
  },
  {
-  "clip": "091b",
+  "clip": "092f",
   "footage": "wac45.mp4",
   "at": 12
  },
  {
-  "clip": "091c",
+  "clip": "092g",
   "footage": "wac45.mp4",
   "at": 22
  },
  {
-  "clip": "091d",
+  "clip": "093b",
   "footage": "wac45.mp4",
   "at": 32
  },
  {
-  "clip": "092b",
-  "footage": "wac45.mp4",
-  "at": 52
- },
- {
-  "clip": "092c",
-  "footage": "wac45.mp4",
-  "at": 62
- },
- {
-  "clip": "092d",
+  "clip": "093c",
   "footage": "wac45.mp4",
   "at": 72
  },
  {
-  "clip": "092e",
+  "clip": "093d",
   "footage": "westerbork44.mp4",
   "at": 94
  },
  {
-  "clip": "093b",
-  "footage": "westerbork44.mp4",
-  "at": 124
- },
- {
-  "clip": "093c",
+  "clip": "095b",
   "footage": "westerbork44.mp4",
   "at": 154
  },
  {
-  "clip": "093d",
-  "footage": "westerbork44.mp4",
-  "at": 184
- },
- {
-  "clip": "093e",
+  "clip": "095c",
   "footage": "westerbork44.mp4",
   "at": 214
  },
  {
-  "clip": "095b",
-  "footage": "westerbork44.mp4",
-  "at": 244
- },
- {
-  "clip": "095c",
-  "footage": "westerbork44.mp4",
-  "at": 274
- },
- {
   "clip": "096b",
   "footage": "westerbork44.mp4",
-  "at": 304
+  "at": 274
  },
  {
   "clip": "096c",
@@ -1263,43 +1641,48 @@
   "at": 334
  },
  {
-  "clip": "097b",
-  "footage": "westerbork44.mp4",
-  "at": 364
- },
- {
-  "clip": "097c",
+  "clip": "096d",
   "footage": "westerbork44.mp4",
   "at": 394
  },
  {
-  "clip": "097d",
-  "footage": "westerbork44.mp4",
-  "at": 424
- },
- {
-  "clip": "098b",
+  "clip": "097b",
   "footage": "westerbork44.mp4",
   "at": 454
  },
  {
-  "clip": "098c",
+  "clip": "097c",
   "footage": "westerbork44.mp4",
   "at": 484
  },
  {
-  "clip": "098d",
+  "clip": "097d",
   "footage": "westerbork44.mp4",
   "at": 514
  },
  {
-  "clip": "099b",
+  "clip": "097e",
   "footage": "westerbork44.mp4",
   "at": 544
  },
  {
-  "clip": "099c",
+  "clip": "097f",
   "footage": "westerbork44.mp4",
   "at": 574
+ },
+ {
+  "clip": "098b",
+  "footage": "westerbork44.mp4",
+  "at": 604
+ },
+ {
+  "clip": "098c",
+  "footage": "westerbork44.mp4",
+  "at": 634
+ },
+ {
+  "clip": "099b",
+  "footage": "westerbork44.mp4",
+  "at": 664
  }
 ]
