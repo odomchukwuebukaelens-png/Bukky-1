@@ -98,3 +98,4 @@ Sources for the safe-zone figures:
   target length **30–35 min**; successive videos must differ in length (different whole minutes).
 - English delivered lengths:
   - Jewish #1 Holocaust plunder (EN): 26:07 (rendered before the 30–35 min rule; next must not be 26 min)
+  - Jewish #2 St. Louis (EN): 30:38 (next must not be 30 min)
