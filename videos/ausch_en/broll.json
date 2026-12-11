@@ -23,11 +23,11 @@
  "1": {
   "more": [
    {
-    "file": "Auschwitz_Birkenau_ramp_1944_1.jpg",
-    "title": "File:Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1a.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1a.jpg",
+    "file": "Consolidated_B_24_Liberator_Fifteenth_Air_Force_2.jpg",
+    "title": "File:B-24 Liberators over Bratislava, Slovakia on 16 June 1944.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B-24_Liberators_over_Bratislava,_Slovakia_on_16_June_1944.jpg",
     "license": "Public domain",
-    "artist": "Bernhard Walter"
+    "artist": "United States Army Air Forces"
    }
   ]
  },
@@ -38,11 +38,11 @@
   ],
   "more": [
    {
-    "file": "Consolidated_B_24_Liberator_Fifteenth_Air_Force_2.jpg",
-    "title": "File:B-24 Liberators over Bratislava, Slovakia on 16 June 1944.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:B-24_Liberators_over_Bratislava,_Slovakia_on_16_June_1944.jpg",
-    "license": "Public domain",
-    "artist": "United States Army Air Forces"
+    "file": "Auschwitz_II_Birkenau_gate_0.jpg",
+    "title": "File:Auschwitz II Birkenau - gate, tracks.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_II_Birkenau_-_gate,_tracks.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ingo Mehling"
    },
    {
     "foot": [
@@ -53,16 +53,15 @@
   ]
  },
  "3": {
-  "file": "Auschwitz_II_Birkenau_gate_0.jpg",
-  "title": "File:Auschwitz II Birkenau - gate, tracks.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Auschwitz_II_Birkenau_-_gate,_tracks.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Ingo Mehling",
+  "foot": [
+   "afs_ploesti44.mpeg",
+   92
+  ],
   "more": [
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     92
+     100
     ]
    }
   ]
@@ -70,13 +69,13 @@
  "4": {
   "foot": [
    "afs_ploesti44.mpeg",
-   100
+   108
   ],
   "more": [
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     108
+     192
     ]
    }
   ]
@@ -84,39 +83,39 @@
  "5": {
   "foot": [
    "afs_ploesti44.mpeg",
-   192
+   204
   ]
  },
  "6": {
   "foot": [
    "afs_ploesti44.mpeg",
-   204
+   216
   ],
   "more": [
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     216
+     228
     ]
    },
    {
     "foot": [
-     "afs_ploesti44.mpeg",
-     228
+     "afs_victory45.mpeg",
+     204
     ]
    }
   ]
  },
  "7": {
   "foot": [
-   "afs_victory45.mpeg",
-   204
+   "afs_ploesti44.mpeg",
+   600
   ],
   "more": [
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     600
+     609
     ]
    }
   ]
@@ -124,13 +123,13 @@
  "8": {
   "foot": [
    "afs_ploesti44.mpeg",
-   609
+   618
   ],
   "more": [
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     618
+     627
     ]
    }
   ]
@@ -682,11 +681,11 @@
     ]
    },
    {
-    "file": "Henry_Morgenthau_Jr__1.jpg",
-    "title": "File:Henry Morgenthau, Jr. (1944)(cropped)(b).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Jr._(1944)(cropped)(b).jpg",
-    "license": "CC BY-SA 3.0 nl",
-    "artist": "Yousuf Karsh"
+    "file": "Anthony_Eden_1944_1.jpg",
+    "title": "File:Dwight Eisenhower and Anthony Eden.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dwight_Eisenhower_and_Anthony_Eden.jpg",
+    "license": "Public domain",
+    "artist": "File Unit: France - Normandy Invasion: Omaha and Utah Beaches, 1941 - 1954"
    }
   ]
  },
@@ -696,13 +695,6 @@
    274
   ],
   "more": [
-   {
-    "file": "Anthony_Eden_1944_1.jpg",
-    "title": "File:Dwight Eisenhower and Anthony Eden.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Dwight_Eisenhower_and_Anthony_Eden.jpg",
-    "license": "Public domain",
-    "artist": "File Unit: France - Normandy Invasion: Omaha and Utah Beaches, 1941 - 1954"
-   },
    {
     "foot": [
      "westerbork44.mp4",
@@ -714,21 +706,21 @@
      "westerbork44.mp4",
      314
     ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     334
+    ]
    }
   ]
  },
  "40": {
   "foot": [
    "westerbork44.mp4",
-   334
+   354
   ],
   "more": [
-   {
-    "foot": [
-     "westerbork44.mp4",
-     354
-    ]
-   },
    {
     "foot": [
      "westerbork44.mp4",
@@ -740,21 +732,21 @@
      "westerbork44.mp4",
      394
     ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     414
+    ]
    }
   ]
  },
  "41": {
   "foot": [
    "westerbork44.mp4",
-   414
+   434
   ],
   "more": [
-   {
-    "foot": [
-     "westerbork44.mp4",
-     434
-    ]
-   },
    {
     "foot": [
      "westerbork44.mp4",
@@ -766,19 +758,25 @@
      "westerbork44.mp4",
      474
     ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     494
+    ]
    }
   ]
  },
  "42": {
   "foot": [
    "westerbork44.mp4",
-   494
+   514
   ],
   "more": [
    {
     "foot": [
      "westerbork44.mp4",
-     514
+     534
     ]
    }
   ]
@@ -786,19 +784,19 @@
  "43": {
   "foot": [
    "westerbork44.mp4",
-   534
+   554
   ],
   "more": [
    {
     "foot": [
      "westerbork44.mp4",
-     554
+     574
     ]
    },
    {
     "foot": [
      "westerbork44.mp4",
-     574
+     594
     ]
    }
   ]
@@ -806,19 +804,19 @@
  "44": {
   "foot": [
    "westerbork44.mp4",
-   594
+   614
   ],
   "more": [
    {
     "foot": [
      "westerbork44.mp4",
-     614
+     634
     ]
    },
    {
     "foot": [
      "westerbork44.mp4",
-     634
+     654
     ]
    }
   ]
@@ -826,15 +824,9 @@
  "45": {
   "foot": [
    "westerbork44.mp4",
-   654
+   674
   ],
   "more": [
-   {
-    "foot": [
-     "westerbork44.mp4",
-     674
-    ]
-   },
    {
     "foot": [
      "westerbork44.mp4",
@@ -846,25 +838,31 @@
      "naziplan45.mp4",
      760
     ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     780
+    ]
    }
   ]
  },
  "47": {
   "foot": [
    "naziplan45.mp4",
-   780
+   800
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     800
+     820
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     820
+     840
     ]
    }
   ]
@@ -872,13 +870,13 @@
  "48": {
   "foot": [
    "naziplan45.mp4",
-   840
+   860
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     860
+     880
     ]
    }
   ]
@@ -886,19 +884,19 @@
  "49": {
   "foot": [
    "naziplan45.mp4",
-   880
+   900
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     900
+     920
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     920
+     940
     ]
    }
   ]
@@ -906,19 +904,19 @@
  "50": {
   "foot": [
    "naziplan45.mp4",
-   940
+   960
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     960
+     980
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     980
+     1000
     ]
    }
   ]
@@ -926,19 +924,19 @@
  "51": {
   "foot": [
    "naziplan45.mp4",
-   1000
+   1020
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     1020
+     1040
     ]
    },
    {
     "foot": [
      "naziplan45.mp4",
-     1040
+     1060
     ]
    }
   ]
@@ -946,13 +944,13 @@
  "52": {
   "foot": [
    "naziplan45.mp4",
-   1060
+   1080
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     1080
+     1100
     ]
    }
   ]
@@ -960,13 +958,13 @@
  "53": {
   "foot": [
    "naziplan45.mp4",
-   1100
+   1120
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     1120
+     1140
     ]
    }
   ]
@@ -974,15 +972,9 @@
  "54": {
   "foot": [
    "naziplan45.mp4",
-   1140
+   1160
   ],
   "more": [
-   {
-    "foot": [
-     "naziplan45.mp4",
-     1160
-    ]
-   },
    {
     "foot": [
      "naziplan45.mp4",
@@ -994,19 +986,25 @@
      "naziplan45.mp4",
      1200
     ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     1220
+    ]
    }
   ]
  },
  "55": {
   "foot": [
    "naziplan45.mp4",
-   1220
+   1240
   ],
   "more": [
    {
     "foot": [
-     "naziplan45.mp4",
-     1240
+     "nazistrike43.mp4",
+     1310
     ]
    }
   ]
@@ -1014,13 +1012,13 @@
  "56": {
   "foot": [
    "nazistrike43.mp4",
-   1310
+   1334
   ],
   "more": [
    {
     "foot": [
      "nazistrike43.mp4",
-     1334
+     1358
     ]
    }
   ]
@@ -1028,13 +1026,13 @@
  "57": {
   "foot": [
    "nazistrike43.mp4",
-   1358
+   1382
   ],
   "more": [
    {
     "foot": [
      "nazistrike43.mp4",
-     1382
+     1406
     ]
    }
   ]
@@ -1042,13 +1040,13 @@
  "58": {
   "foot": [
    "nazistrike43.mp4",
-   1406
+   1430
   ],
   "more": [
    {
     "foot": [
-     "nazistrike43.mp4",
-     1430
+     "ausch_ex8556.mp4",
+     448
     ]
    }
   ]
@@ -1056,13 +1054,13 @@
  "59": {
   "foot": [
    "ausch_ex8556.mp4",
-   448
+   456
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8556.mp4",
-     456
+     464
     ]
    }
   ]
@@ -1070,13 +1068,13 @@
  "60": {
   "foot": [
    "ausch_ex8556.mp4",
-   464
+   472
   ]
  },
  "62": {
   "foot": [
-   "ausch_ex8556.mp4",
-   472
+   "dp45.mp4",
+   56
   ]
  },
  "63": {
@@ -1401,7 +1399,7 @@
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     625
+     639
     ]
    }
   ]
@@ -1411,23 +1409,9 @@
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     632
+     695
     ]
    },
-   {
-    "foot": [
-     "afs_ploesti44.mpeg",
-     639
-    ]
-   }
-  ]
- },
- "87": {
-  "foot": [
-   "afs_ploesti44.mpeg",
-   695
-  ],
-  "more": [
    {
     "foot": [
      "afs_ploesti44.mpeg",
@@ -1436,7 +1420,7 @@
    }
   ]
  },
- "88": {
+ "87": {
   "foot": [
    "afs_ploesti44.mpeg",
    709
@@ -1447,11 +1431,25 @@
      "afs_ploesti44.mpeg",
      716
     ]
+   }
+  ]
+ },
+ "88": {
+  "foot": [
+   "afs_ploesti44.mpeg",
+   732
+  ],
+  "more": [
+   {
+    "foot": [
+     "afs_ploesti44.mpeg",
+     739
+    ]
    },
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     732
+     746
     ]
    }
   ]
@@ -1459,29 +1457,15 @@
  "89": {
   "foot": [
    "afs_ploesti44.mpeg",
-   739
+   753
   ],
   "more": [
    {
     "foot": [
      "afs_ploesti44.mpeg",
-     746
+     816
     ]
    },
-   {
-    "foot": [
-     "afs_ploesti44.mpeg",
-     753
-    ]
-   }
-  ]
- },
- "90": {
-  "foot": [
-   "afs_ploesti44.mpeg",
-   816
-  ],
-  "more": [
    {
     "foot": [
      "afs_victory45.mpeg",
@@ -1490,7 +1474,7 @@
    }
   ]
  },
- "91": {
+ "90": {
   "foot": [
    "afs_victory45.mpeg",
    348
@@ -1500,6 +1484,20 @@
     "foot": [
      "afs_victory45.mpeg",
      504
+    ]
+   }
+  ]
+ },
+ "91": {
+  "foot": [
+   "afs_victory45.mpeg",
+   516
+  ],
+  "more": [
+   {
+    "foot": [
+     "afs_victory45.mpeg",
+     528
     ]
    }
   ]
