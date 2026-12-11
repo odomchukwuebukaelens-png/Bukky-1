@@ -1,0 +1,1055 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "UPPER SILESIA · 20 AUGUST 1944",
+   "date": "20 AUGUST 1944",
+   "dat": "august",
+   "dnote": "MONOWITZ, OCCUPIED POLAND"
+  },
+  "text": "The twentieth of August, 1944. A Sunday. A hundred and twenty-seven American B-17 bombers, the Flying Fortresses, are flying over southern Poland. They took off from airfields in Italy and have covered more than a thousand kilometers to get here."
+ },
+ {
+  "id": 1,
+  "type": "foot",
+  "params": {
+   "q": "B-17 Flying Fortress formation 1944",
+   "tag": "B-17 FLYING FORTRESS BOMBERS · 1944"
+  },
+  "text": "Their target is a huge chemical plant owned by the IG Farben company, near the small town of Oświęcim. The plant was meant to produce synthetic rubber and fuel for the German army. The bombs fall. The workshops burn."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "8 KILOMETERS."
+  },
+  "text": "And eight kilometers from that plant, in the very same hour, the gas chambers and crematoria of Birkenau are working. Trains arrive there every day. The pilots can see railway tracks below them. They have come for oil, not for the camp. But no bombs fall on those tracks."
+ },
+ {
+  "id": 3,
+  "type": "say",
+  "params": {
+   "t": "CHURCHILL: \"INVOKE MY NAME\"."
+  },
+  "text": "Six weeks earlier, the British prime minister, Winston Churchill, had written a short note to his foreign secretary: get anything out of the Air Force you can, and invoke me if necessary. He meant Auschwitz."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · 1944",
+   "rows": "Distance from airfields in Italy to Auschwitz:over 1,000 km;Bombers over the plant on 20 August:127;Distance from the plant to the gas chambers:≈ 8 km;Bombs dropped on the gas chambers:0"
+  },
+  "text": "Look at this bill. More than a thousand kilometers from the airfields. A hundred and twenty-seven bombers over the plant. Eight kilometers to the gas chambers. And not a single bomb dropped on the gas chambers."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "8 KM FROM THE CREMATORIA:",
+   "b": "WHY DID ALLIED BOMBERS FLY PAST AUSCHWITZ?"
+  },
+  "text": "Eight kilometers from the crematoria. Why did Allied bombers fly past Auschwitz?"
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "WHOSE DECISION?"
+  },
+  "text": "Today we will look at who knew about Auschwitz, and when. Who asked for it to be bombed. Who said no, and in what words. What a single bombing mission cost. And whether bombs could really have saved lives. This is The Debt of War, and this is the fifth film in our series on the Holocaust and money."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 THE ESCAPEES' REPORT;2 CHURCHILL'S NOTE;3 A PHOTOGRAPH FROM THE AIR"
+  },
+  "text": "There are three objects in this story. A report written by two escapees. A note from Churchill. And a photograph taken from the air, which nobody truly looked at until thirty-five years later."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "HOW TO READ THIS FILM"
+  },
+  "text": "As always, we look at history through money. Because Auschwitz was not only a place of murder. It was a business, with labor for hire, warehouses of stolen property, and accounts. And the decision not to bomb it also had its price."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE ·",
+   "b": "THE FACTORY AND THE TRAINS"
+  },
+  "text": "Act one. The factory and the trains."
+ },
+ {
+  "id": 10,
+  "type": "foot",
+  "params": {
+   "q": "Auschwitz camp 1945",
+   "tag": "AUSCHWITZ · OŚWIĘCIM · OCCUPIED POLAND"
+  },
+  "text": "Oświęcim is a Polish town in the west of Lesser Poland. After the occupation, the Germans renamed it Auschwitz and annexed it to the Reich. In 1940, in former Polish army barracks, the SS sets up a concentration camp here for Polish prisoners. The first transport, in June 1940, brings seven hundred and twenty-eight Poles from the prison in Tarnów."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "THREE CAMPS IN ONE."
+  },
+  "text": "Within four years, the camp grows into an entire system. Auschwitz One is the main camp. Auschwitz Two is Birkenau, three kilometers away, with its gas chambers and crematoria. Auschwitz Three is Monowitz, the camp next to the IG Farben plant. And around them, several dozen smaller subcamps, serving mines, factories and farms."
+ },
+ {
+  "id": 12,
+  "type": "say",
+  "params": {
+   "t": "WHY HERE?"
+  },
+  "text": "Why here? Because this is where the railways met. Lines from Poland, Czechoslovakia, Slovakia and Austria all passed through Oświęcim. The camp stood at a crossroads of Europe. That same railway would later be at the center of the argument over bombing."
+ },
+ {
+  "id": 13,
+  "type": "photo",
+  "params": {
+   "q": "IG Farben Monowitz Buna works",
+   "full": "1",
+   "tag": "IG FARBEN BUNA WORKS · MONOWITZ"
+  },
+  "text": "In 1941, IG Farben decides to build an enormous plant next to the camp. There is water here, coal, and the railway. And there is cheap labor: the prisoners. Over the following years, the company invests around seven hundred million Reichsmarks in the site, one of its largest projects of the war. And yet, by the time the war ended, the Buna plant had not produced a single kilogram of synthetic rubber."
+ },
+ {
+  "id": 14,
+  "type": "ledger",
+  "params": {
+   "title": "PRISONERS FOR HIRE · DAILY RATE",
+   "rows": "Skilled worker:4 Reichsmarks;Unskilled worker:3 Reichsmarks;Child:1.5 Reichsmarks;What the prisoner received:0"
+  },
+  "text": "The company paid the SS for every prisoner. Four Reichsmarks a day for a skilled worker. Three for an unskilled one. One and a half for a child. The prisoner himself received nothing. The money went to the SS."
+ },
+ {
+  "id": 15,
+  "type": "say",
+  "params": {
+   "t": "A LIFE OF A FEW MONTHS."
+  },
+  "text": "In Monowitz, people were fed just enough to work for a few months. Those who grew weak were sent to Birkenau. New ones arrived to take their place. For the SS, this was a business: prisoners were goods that could be rented out. Historians estimate that tens of thousands of prisoners died as a result of their work for this one plant."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "\"KANADA\"."
+  },
+  "text": "And Birkenau had another business. The barracks that the prisoners called \"Kanada\", the land of plenty. The belongings of the murdered were brought there: suitcases, clothes, shoes, glasses, watches, money, gold. Everything was sorted and sent to Germany. At its peak, the Kanada warehouses filled some thirty huts."
+ },
+ {
+  "id": 17,
+  "type": "ledger",
+  "params": {
+   "title": "WHERE THE BELONGINGS OF THE DEAD WENT",
+   "rows": "Money, gold, jewelry:to the Reichsbank;Watches:for soldiers and U-boat crews;Clothes and shoes:for German settlers;Hair:to textile factories"
+  },
+  "text": "Money, foreign currency, gold and jewelry went to the Reichsbank in Berlin, into the account we described in the first film of this series. Watches went to soldiers. Clothes went to German settlers. Even the hair of the murdered was sold to textile factories."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "1942: THE GAS CHAMBERS."
+  },
+  "text": "From 1942, Birkenau becomes the site of the mass murder of Jews from all over Europe. People are brought in freight cars. On the platform, SS doctors select those who can work. The rest, the old, the sick, women with children, are led to the gas chambers. The poison is Zyklon B, a pesticide bought from a German company."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "1.1 MILLION DEAD."
+  },
+  "text": "Over the years the camp existed, about one point one million people were killed here. That figure was established after decades of research by the Polish historian Franciszek Piper, at the Auschwitz Museum. Around one million of them were Jews. There were also Poles, Roma, Soviet prisoners of war, and people of dozens of other nationalities."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "HUNGARY · MARCH 1944."
+  },
+  "text": "Now let's move to Hungary. It is an ally of Hitler. As early as 1920, Hungary had passed one of Europe's first antisemitic laws, limiting the number of Jews at universities. Until the spring of 1944, Hungary's Jews, more than eight hundred thousand people, live in poverty, without rights, under the pressure of discriminatory laws. Tens of thousands of Jewish men have died in forced labor battalions on the eastern front. But most are alive. They are not being deported."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "19 MARCH 1944: THE GERMANS IN HUNGARY."
+  },
+  "text": "On the nineteenth of March, 1944, German troops march into Hungary. Hitler fears that the regent, Miklós Horthy, is looking for a way out of the war. Along with the army, a group of SS officers arrives in Budapest, led by Adolf Eichmann. His own team is small. Most of the work will be done by Hungarian officials and gendarmes."
+ },
+ {
+  "id": 22,
+  "type": "photo",
+  "params": {
+   "q": "Miklos Horthy",
+   "cap": "Miklós Horthy",
+   "orig": "Horthy Miklós",
+   "sub": "Regent of the Kingdom of Hungary"
+  },
+  "text": "Regent Horthy stays in office. But the government now obeys Berlin. And the Hungarian gendarmerie, together with the SS, begins forcing Jews into ghettos, first in the provinces in the east of the country, in Transcarpathia. Jewish shops are closed, bank accounts frozen, and valuables confiscated. The plunder begins before the trains do."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "TRANSCARPATHIA."
+  },
+  "text": "Uzhhorod, Mukachevo, Berehove, Khust. Today these towns are in western Ukraine. In 1944, Transcarpathia was part of Hungary. The first trains leave from the Mukachevo ghetto and from a brickworks in Uzhhorod."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "MUKACHEVO · MAY 1944."
+  },
+  "text": "At that time, almost half of Mukachevo's population is Jewish. Within a few weeks in May, all of them are taken away. After the war, only a handful will return. More than a hundred thousand people are deported from Transcarpathia as a whole."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "15 MAY 1944.",
+   "date": "15 MAY 1944",
+   "dat": "may",
+   "dnote": "DEPORTATIONS FROM HUNGARY BEGIN"
+  },
+  "text": "On the fifteenth of May, 1944, the mass deportations begin. Several trains a day, each carrying several thousand people, crammed up to eighty or a hundred into a single freight car. The route runs through Košice, then across Slovakia, to Auschwitz."
+ },
+ {
+  "id": 26,
+  "type": "ledger",
+  "params": {
+   "title": "DEPORTATIONS FROM HUNGARY · 1944",
+   "rows": "Start:15 May;End:9 July;Deported:≈ 437,000 people;Most:killed on the day of arrival"
+  },
+  "text": "In less than two months, around four hundred and thirty-seven thousand people are deported from Hungary. Almost all of them to Auschwitz. Most are killed in the gas chambers on the same day their train arrives. In the end, Hungary's Jews would make up roughly a third of all the people murdered at Auschwitz."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "THE FASTEST MURDER."
+  },
+  "text": "This is the fastest operation of mass murder in the entire history of the Holocaust. The crematoria cannot keep up. The SS burns bodies in open pits. A new railway spur has been built into Birkenau so that trains can run right up to the gas chambers. The commandant who had built the camp, Rudolf Höss, is brought back specially to run the operation."
+ },
+ {
+  "id": 28,
+  "type": "say",
+  "params": {
+   "t": "10,000 TRUCKS."
+  },
+  "text": "And now, the strangest deal of the war. In May, Eichmann summons Joel Brand, an activist of the Budapest Jewish rescue committee. And he makes an offer: one million Jews in exchange for ten thousand trucks. \"Goods for blood\", he calls it."
+ },
+ {
+  "id": 29,
+  "type": "ledger",
+  "params": {
+   "title": "EICHMANN'S OFFER · MAY 1944",
+   "rows": "What was offered:1,000,000 people;What was asked:10,000 trucks;Also:tea, coffee, soap;Condition:trucks for the eastern front only"
+  },
+  "text": "A million people for ten thousand trucks, plus tea, coffee and soap. Eichmann even promises that the trucks will be used only against the Soviet Union, not against the Western allies."
+ },
+ {
+  "id": 30,
+  "type": "say",
+  "params": {
+   "t": "A TRAP OR A CHANCE?"
+  },
+  "text": "Brand is sent to Istanbul to pass the offer on to the Allies. He travels with a shadowy companion, Bandi Grosz, a smuggler and agent who worked for several intelligence services at once. Historians still argue: was this a real chance, or Himmler's attempt to split the Allies and open separate talks with the West?"
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "ARRESTED IN ALEPPO."
+  },
+  "text": "The British answer is unambiguous. On the seventh of June, Brand is detained in Aleppo, in Syria, and taken to Cairo. The deal never happens. London and Washington have no intention of giving Hitler trucks, and they inform Moscow of the offer. A British official is said to have asked: what would we do with a million Jews?"
+ },
+ {
+  "id": 32,
+  "type": "say",
+  "params": {
+   "t": "THE TRAINS DON'T STOP."
+  },
+  "text": "Meanwhile, the trains from Hungary keep running. Every day of bargaining costs thousands of lives. And it is during these weeks that a document reaches the Allies that changes everything. The report of two escapees."
+ },
+ {
+  "id": 33,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO ·",
+   "b": "WHAT THE ALLIES KNEW"
+  },
+  "text": "Act two. What the Allies knew."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "DID THEY KNOW?"
+  },
+  "text": "People often say the Allies simply did not know. That is not true. They knew about the mass murder of the Jews from 1942. The real question is what exactly they knew, and how they chose to treat it."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "GENEVA · AUGUST 1942."
+  },
+  "text": "In August 1942, the representative of the World Jewish Congress in Geneva, Gerhart Riegner, sends a telegram to London and Washington. Riegner is thirty years old, a refugee from Berlin himself. A German industrialist has told him that Hitler's headquarters is discussing a plan to exterminate all the Jews of Europe, perhaps with prussic acid. The source was a businessman named Eduard Schulte, whose name stayed secret for decades."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "\"UNCONFIRMED RUMORS\"."
+  },
+  "text": "At the US State Department, the telegram is at first treated as an unverified rumor. Officials even decide not to pass it on to its intended recipient, Rabbi Stephen Wise. He receives it anyway, through the British. It is checked for several months. But by December, nobody doubts it any longer."
+ },
+ {
+  "id": 37,
+  "type": "doc",
+  "params": {
+   "title": "JOINT DECLARATION OF THE ALLIES · 17 DECEMBER 1942",
+   "body": "The German authorities;are now carrying into effect;Hitler's oft-repeated intention;to exterminate the Jewish people in Europe"
+  },
+  "text": "On the seventeenth of December, 1942, eleven Allied governments, together with the French National Committee, publish a joint declaration. It says plainly that the German authorities are carrying into effect Hitler's intention to exterminate the Jewish people in Europe. It promises that those responsible will be punished. In the House of Commons, members stand in silence."
+ },
+ {
+  "id": 38,
+  "type": "say",
+  "params": {
+   "t": "PUNISHMENT, AFTER THE WAR."
+  },
+  "text": "Punished. But after the war. The declaration says almost nothing about rescue. This formula, victory first and justice later, would shape Allied policy for another two years. A conference on refugees held in Bermuda in April 1943 ends with no real result."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "JAN KARSKI."
+  },
+  "text": "In the summer of 1943, a courier of the Polish underground, Jan Karski, arrives in Washington. He has already told his story in London. He has seen the Warsaw Ghetto and a transit camp with his own eyes, smuggled in disguise. In 1944 he would describe it all in a book, \"Story of a Secret State\". Decades later, Israel made him an honorary citizen. On the twenty-eighth of July, President Roosevelt receives him at the White House."
+ },
+ {
+  "id": 40,
+  "type": "photo",
+  "params": {
+   "q": "Franklin D. Roosevelt 1944",
+   "cap": "Franklin Delano Roosevelt",
+   "orig": "Franklin Delano Roosevelt",
+   "sub": "President of the United States, 1933–1945"
+  },
+  "text": "Karski tells the president about the mass murder. Roosevelt listens closely and asks questions, but mostly about the situation in Poland as a whole. Washington's main answer stays the same: the best way to help the Jews is to win the war as quickly as possible. Supreme Court Justice Felix Frankfurter, after hearing Karski, says that he cannot believe him. Not that Karski is lying, but that he cannot believe it."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "WITOLD PILECKI."
+  },
+  "text": "There was also information from inside Auschwitz itself. A Polish officer, Witold Pilecki, deliberately let himself be arrested in 1940 so he could get into the camp and build an underground there. In April 1943, he escaped and wrote a detailed report. The Polish government in London passed information about the camp on to the British. After the war, the communist authorities in Poland arrested Pilecki and executed him in 1948 as a Western spy."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "TREASURY VERSUS STATE."
+  },
+  "text": "The loudest document about Allied inaction was written not by diplomats, but by finance officials. Lawyers at the US Treasury investigated why the State Department had for years been holding up permits to transfer money for rescuing Jews in Europe."
+ },
+ {
+  "id": 43,
+  "type": "doc",
+  "params": {
+   "title": "REPORT TO THE SECRETARY OF THE TREASURY · JANUARY 1944",
+   "body": "Report to the Secretary;on the Acquiescence of This Government;in the Murder of the Jews;Author: lawyer Josiah DuBois"
+  },
+  "text": "The report, written by the lawyer Josiah DuBois, had a title that is hard to forget: \"Report to the Secretary on the Acquiescence of This Government in the Murder of the Jews\". Morgenthau toned it down and personally took it to Roosevelt. It was dated the thirteenth of January, 1944, and it accused officials of not only failing to act, but of actively obstructing rescue."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "1944: THE WAR REFUGEE BOARD."
+  },
+  "text": "On the twenty-second of January, 1944, under pressure from his own Treasury Secretary, Henry Morgenthau, Roosevelt creates the War Refugee Board. For the first time, the US government officially takes on the task of rescuing the victims of the Nazis. The board's director is a young Treasury lawyer, John Pehle."
+ },
+ {
+  "id": 45,
+  "type": "ledger",
+  "params": {
+   "title": "WAR REFUGEE BOARD · 1944",
+   "rows": "Created:22 January 1944;Where the money came from:mostly Jewish organizations;Main donor:the Joint;US government contribution:administrative costs only"
+  },
+  "text": "But look at who paid. The government provided money only for administration. Most of the budget, millions of dollars for bribes, forged papers, food and smuggling people out, came from private Jewish organizations, above all the American Jewish Joint Distribution Committee, the Joint. Even so, historians credit the board with helping to save tens of thousands of lives."
+ },
+ {
+  "id": 46,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT 1",
+   "items": "1 THE ESCAPEES' REPORT"
+  },
+  "text": "And now our first object. The report of two escapees."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "7 APRIL 1944.",
+   "date": "7 APRIL 1944",
+   "dat": "april",
+   "dnote": "ESCAPE FROM BIRKENAU"
+  },
+  "text": "The seventh of April, 1944. Two Slovak Jews, Birkenau prisoners Rudolf Vrba and Alfréd Wetzler, hide in a pile of planks on a building site inside the camp. Friends have sprinkled the hiding place with tobacco soaked in gasoline, to throw the dogs off the scent."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "THREE DAYS IN HIDING."
+  },
+  "text": "For three days they lie motionless while the camp searches for them. Then they come out at night and walk south, toward the Slovak border. About two weeks later, they reach Žilina, in Slovakia. Vrba is nineteen years old. Wetzler is twenty-five."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "WHAT THEY REMEMBERED."
+  },
+  "text": "Vrba had worked unloading trains and saw where they came from. He memorized every transport. The escapees describe the layout of Birkenau, the gas chambers, the crematoria, and the number of people killed, country by country. They dictate the report in Slovak, and it is translated into German the same night."
+ },
+ {
+  "id": 50,
+  "type": "doc",
+  "params": {
+   "title": "VRBA–WETZLER REPORT · APRIL 1944",
+   "body": "Plan of the Auschwitz and Birkenau camps;Diagram of the gas chambers and crematoria;Number of transports arriving;Estimate of those killed: 1,765,000;Warning: preparations for the arrival of Hungarian Jews"
+  },
+  "text": "The report runs to more than thirty pages. Its figures are too high, but its substance is accurate. And above all, it contains a warning: the camp is preparing for the arrival of Hungary's Jews. A new railway spur is being built. The SS men joke about \"Hungarian salami\"."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "THE REPORT IS DELAYED."
+  },
+  "text": "The report is handed to the Jewish community of Slovakia, and from there to Hungary, Switzerland and the Vatican. But the journey takes weeks. By the time the text reaches Budapest, the deportations have already begun. The full version reaches Switzerland only in mid-June."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "A SECOND ESCAPE · 27 MAY."
+  },
+  "text": "On the twenty-seventh of May, two more prisoners escape from Birkenau: Arnošt Rosin and Czesław Mordowicz. They confirm that Hungary's Jews are already arriving. Thousands every day. Their account is added to the Vrba and Wetzler report."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "BRATISLAVA: A REQUEST."
+  },
+  "text": "And then, in Bratislava, Rabbi Michael Dov Weissmandl does something no one had done before. He writes letters with a specific military request: bomb the railway."
+ },
+ {
+  "id": 54,
+  "type": "doc",
+  "params": {
+   "title": "RABBI WEISSMANDL · MAY 1944",
+   "body": "Bomb;the railway junctions at Košice and Prešov;the lines carrying Hungary's Jews;and the gas chambers of Auschwitz themselves"
+  },
+  "text": "Weissmandl names specific junctions in Slovakia, Košice and Prešov. Almost all the trains from Hungary pass through them. His letter travels through Switzerland and reaches American diplomats. A few months later, Weissmandl and his own family are deported toward Auschwitz. He escapes by jumping from the train. His wife and children are murdered. In one letter he asks bitterly how the free world can stay silent while this is happening."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "THE ANSWER FROM JERUSALEM."
+  },
+  "text": "Now, a detail that is rarely mentioned. On the eleventh of June, 1944, the executive of the Jewish Agency in Jerusalem discusses the request to bomb Auschwitz. And it votes against."
+ },
+ {
+  "id": 56,
+  "type": "photo",
+  "params": {
+   "q": "David Ben-Gurion 1940s",
+   "cap": "David Ben-Gurion",
+   "orig": "David Ben-Gurion",
+   "sub": "Chairman of the Jewish Agency Executive"
+  },
+  "text": "David Ben-Gurion, Israel's future prime minister, says: we do not know the whole truth about the situation in Poland. The members of the executive fear that the bombs will kill the prisoners themselves. And they do not want the world to say that Jews asked for Jews to be killed."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "A FEW WEEKS LATER, A DIFFERENT DECISION."
+  },
+  "text": "But a few weeks later, when the details of the Vrba and Wetzler report become known, the position changes. Now the leaders of the Zionist movement ask for the bombing, of the camp and of the railways."
+ },
+ {
+  "id": 58,
+  "type": "photo",
+  "params": {
+   "q": "Chaim Weizmann",
+   "cap": "Chaim Weizmann",
+   "orig": "Chaim Weizmann",
+   "sub": "President of the World Zionist Organization"
+  },
+  "text": "On the sixth of July, Chaim Weizmann, president of the World Zionist Organization, and Moshe Shertok, head of the Jewish Agency's political department, go to see the British foreign secretary, Anthony Eden."
+ },
+ {
+  "id": 59,
+  "type": "doc",
+  "params": {
+   "title": "REQUEST FROM WEIZMANN AND SHERTOK · LONDON · 6 JULY 1944",
+   "body": "Bomb the railway lines;from Budapest to Birkenau;Bomb the death camps;Issue a warning to Germany and Hungary"
+  },
+  "text": "They ask for several things. Bomb the railway lines from Budapest to Birkenau. Bomb the camps themselves. And publicly warn Germany and Hungary. Even if the bombs do not stop the killing, they say, it will show the Nazis that the world is watching."
+ },
+ {
+  "id": 60,
+  "type": "photo",
+  "params": {
+   "q": "Anthony Eden 1944",
+   "cap": "Anthony Eden",
+   "orig": "Anthony Eden",
+   "sub": "British Foreign Secretary"
+  },
+  "text": "The next day, Eden writes to Churchill. And Churchill replies that same day. This is how our second object comes into being."
+ },
+ {
+  "id": 61,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT 2",
+   "items": "2 CHURCHILL'S NOTE"
+  },
+  "text": "Object number two. Churchill's note."
+ },
+ {
+  "id": 62,
+  "type": "photo",
+  "params": {
+   "q": "Winston Churchill 1944",
+   "cap": "Winston Churchill",
+   "orig": "Winston Churchill",
+   "sub": "Prime Minister of the United Kingdom"
+  },
+  "text": "The seventh of July, 1944. Churchill reads Eden's letter about Weizmann's request. And he writes a few lines on it by hand."
+ },
+ {
+  "id": 63,
+  "type": "doc",
+  "params": {
+   "title": "CHURCHILL TO EDEN · 7 JULY 1944",
+   "body": "You and I are in entire agreement.;Get anything out of the Air Force you can;and invoke me if necessary."
+  },
+  "text": "\"Is there any reason to raise these matters at the Cabinet? You and I are in entire agreement. Get anything out of the Air Force you can, and invoke me if necessary.\" This is a direct instruction from the prime minister, in the middle of a war. It would seem the question has been settled."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "\"THE GREATEST CRIME\"."
+  },
+  "text": "Four days later, on the eleventh of July, Churchill writes to Eden again, this time about Hungary. There is no doubt, he writes, that this is probably the greatest and most horrible crime ever committed in the whole history of the world. And he adds that everyone connected with it who falls into Allied hands should be put to death."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "NEXT STOP: THE AIR MINISTRY."
+  },
+  "text": "But between the prime minister's note and the bombs lies bureaucracy. Eden forwards the request to the Secretary of State for Air, Archibald Sinclair. And here the matter begins to stall."
+ },
+ {
+  "id": 66,
+  "type": "doc",
+  "params": {
+   "title": "SINCLAIR TO EDEN · 15 JULY 1944",
+   "body": "Interrupting the railways;at this distance;is beyond our capacity.;Perhaps the Americans;could bomb the camp by day"
+  },
+  "text": "On the fifteenth of July, Sinclair replies: breaking the railways at that distance is beyond the capacity of the Royal Air Force. British bombers flew mostly at night. Perhaps the Americans could bomb by day, he writes. And so the question is passed on to the allies."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "THE LETTERS CONTINUE."
+  },
+  "text": "The correspondence between ministries goes on for weeks. Officials ask for maps of the camp, and for the exact location of the gas chambers. Meanwhile, the Hungarian trains have already stopped, for other reasons, which we will come to. Inside the Foreign Office, one official writes in the margin that a disproportionate amount of time is being wasted on these \"wailing Jews\"."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "1 SEPTEMBER: \"TECHNICAL DIFFICULTIES\"."
+  },
+  "text": "On the first of September, the Foreign Office informs Weizmann of the final decision: because of the very great technical difficulties involved, the idea has to be dropped. Churchill's note never became an order."
+ },
+ {
+  "id": 69,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE ·",
+   "b": "WHY \"NO\""
+  },
+  "text": "Act three. Why \"no\"."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "WASHINGTON."
+  },
+  "text": "And in America? Requests to bomb the railways had been reaching the US War Department since June. From the War Refugee Board, from Jewish organizations, and from American diplomats in Switzerland."
+ },
+ {
+  "id": 71,
+  "type": "photo",
+  "params": {
+   "q": "John J. McCloy",
+   "cap": "John J. McCloy",
+   "orig": "John J. McCloy",
+   "sub": "US Assistant Secretary of War"
+  },
+  "text": "All of these requests land on the desk of one man: the Assistant Secretary of War, John McCloy. The same McCloy who, after the war, would become High Commissioner in Germany, as we saw in the previous film."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "THE FEBRUARY 1944 DECISION."
+  },
+  "text": "Back in February 1944, the War Department had adopted an internal rule: the army would not use military units to rescue victims of the enemy, unless it happened as a direct result of military operations. Every request was checked against this rule. Several were turned down without any operational study at all."
+ },
+ {
+  "id": 73,
+  "type": "doc",
+  "params": {
+   "title": "McCLOY TO KUBOWITZKI · 14 AUGUST 1944",
+   "body": "Such an operation is impracticable.;It could be executed only by the diversion;of considerable air support;essential to the success of our forces.;It might provoke even more vindictive action;by the Germans."
+  },
+  "text": "On the fourteenth of August, McCloy replies to Leon Kubowitzki of the World Jewish Congress. Such an operation is impracticable. It could be carried out only by diverting considerable air support essential to the success of our forces. And it might provoke even more vindictive action by the Germans."
+ },
+ {
+  "id": 74,
+  "type": "say",
+  "params": {
+   "t": "EVEN MORE VINDICTIVE?"
+  },
+  "text": "Even more vindictive action, than gas chambers that were killing thousands of people a day. This phrase from McCloy's letter became one of the best-known quotations in the history of the Holocaust."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "WERE THE PLANES FAR AWAY?"
+  },
+  "text": "But was it true that bombing would have meant diverting forces? Let's look at the map."
+ },
+ {
+  "id": 76,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "From the end of 1943, the Allies have airfields around Foggia, in southern Italy. The American Fifteenth Air Force operates from there. Its bombers regularly fly to the oil plants of Silesia and Poland: Blechhammer, Czechowice, Trzebinia. All of them lie within a few dozen kilometers of Auschwitz."
+ },
+ {
+  "id": 77,
+  "type": "foot",
+  "params": {
+   "q": "Fifteenth Air Force B-24 Italy 1944",
+   "tag": "US FIFTEENTH AIR FORCE · ITALY · 1944"
+  },
+  "text": "In the summer of 1944, the main target of the Fifteenth Air Force is oil. From July onward, Blechhammer alone is attacked again and again. Without fuel, planes cannot fly and tanks cannot move. And the IG Farben plant at Monowitz goes onto the target list precisely as a future producer of synthetic fuel."
+ },
+ {
+  "id": 78,
+  "type": "say",
+  "params": {
+   "t": "THE OIL WAR."
+  },
+  "text": "The oil campaign cost the Allies dearly: hundreds of bombers shot down and thousands of airmen. But it worked. By the autumn, Germany's production of aviation fuel had collapsed several times over. In other words, American bombers could hit targets in exactly this region, again and again."
+ },
+ {
+  "id": 79,
+  "type": "foot",
+  "params": {
+   "q": "B-17 bombing raid 1944",
+   "tag": "BOMBING RAID · 1944"
+  },
+  "text": "The twentieth of August: the same mission we started with. A hundred and twenty-seven Flying Fortresses drop more than a thousand three hundred bombs on the plant."
+ },
+ {
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "ELIE WIESEL HEARD THESE BOMBS."
+  },
+  "text": "That day, in Monowitz, there was a fifteen-year-old prisoner from Sighet in Romania, Elie Wiesel, the future winner of the Nobel Peace Prize. He would later recall that the prisoners rejoiced at the bombs. They were no longer afraid of death, at least not of that death. He wrote about it in his memoir, \"Night\"."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "13 SEPTEMBER: BOMBS ON THE CAMP.",
+   "date": "13 SEPTEMBER 1944",
+   "dat": "september",
+   "dnote": "AUSCHWITZ"
+  },
+  "text": "On the thirteenth of September, the Americans bomb the plant again. A few bombs accidentally fall on the main camp. SS men are killed, and so are prisoners. Later, the plant was bombed twice more, in December."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "BUT NOT BIRKENAU."
+  },
+  "text": "So American planes were over Auschwitz at least four times. But not once were the gas chambers, or the railway leading to them, the target. The operation McCloy called too costly would have required little more than changing the target of a mission that was already planned."
+ },
+ {
+  "id": 83,
+  "type": "ledger",
+  "params": {
+   "title": "THE COST OF ONE MISSION · 1944",
+   "rows": "One B-17 bomber:≈ $200,000;Crew:10 men;Bombers over the IG Farben plant:127;Bombs on the gas chambers:0"
+  },
+  "text": "Here is the price. One B-17 bomber cost the American budget around two hundred thousand dollars. Its crew was ten men. On the twentieth of August, a hundred and twenty-seven of these aircraft were over the plant. Not one was ordered to bomb the gas chambers."
+ },
+ {
+  "id": 84,
+  "type": "cards",
+  "params": {
+   "title": "OBJECT 3",
+   "items": "3 A PHOTOGRAPH FROM THE AIR"
+  },
+  "text": "Now, our third object. A photograph from the air."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "4 APRIL 1944."
+  },
+  "text": "On the fourth of April, 1944, three days before Vrba and Wetzler escape, a reconnaissance Mosquito of the South African Air Force flies over Auschwitz. It is photographing the construction of the IG Farben plant."
+ },
+ {
+  "id": 86,
+  "type": "foot",
+  "params": {
+   "q": "reconnaissance aircraft aerial photo 1944",
+   "tag": "ALLIED AERIAL RECONNAISSANCE · 1944"
+  },
+  "text": "The camera happens to capture the main camp as well. Later, in the summer, reconnaissance flights also photograph Birkenau. The pictures show barracks, crematoria, freight cars on the ramp. One frame from August shows a column of people being led to a gas chamber."
+ },
+ {
+  "id": 87,
+  "type": "say",
+  "params": {
+   "t": "NOBODY LOOKED."
+  },
+  "text": "But the photo interpreters were looking for other things: workshops, oil tanks, anti-aircraft guns. Nobody had asked them to look for a death camp. The photographs went into the archive."
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "1979 · THE CIA."
+  },
+  "text": "They were only examined properly in 1979. Two CIA analysts, Dino Brugioni and Robert Poirier, decided to check the old pictures after watching the television series \"Holocaust\". They published their findings in a short report called \"The Holocaust Revisited\". They found the gas chambers on them, and the people."
+ },
+ {
+  "id": 89,
+  "type": "say",
+  "params": {
+   "t": "WARSAW · AUGUST 1944."
+  },
+  "text": "And one more comparison. In August 1944, the Warsaw Uprising breaks out. British, Polish and South African crews fly from Italy to Warsaw, more than a thousand kilometers each way, to drop weapons to the insurgents. The flights continue for weeks, through the sixty-three days of the uprising."
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "FLYING OVER AUSCHWITZ."
+  },
+  "text": "The route of these flights passed not far from Auschwitz. Losses were heavy: dozens of aircraft. And on the eighteenth of September, more than a hundred American Flying Fortresses drop supplies over Warsaw. Most of the containers fall into German hands."
+ },
+ {
+  "id": 91,
+  "type": "say",
+  "params": {
+   "t": "A POLITICAL DECISION."
+  },
+  "text": "So there was the political will to fly long distances and take risks for an ally. For Warsaw, which was fighting, it was found. For Auschwitz, where people could not fight, it was not."
+ },
+ {
+  "id": 92,
+  "type": "title",
+  "params": {
+   "a": "ACT FOUR ·",
+   "b": "COULD BOMBS HAVE SAVED LIVES?"
+  },
+  "text": "Act four. Could bombs have saved lives?"
+ },
+ {
+  "id": 93,
+  "type": "say",
+  "params": {
+   "t": "BUDAPEST · 2 JULY 1944.",
+   "date": "2 JULY 1944",
+   "dat": "july",
+   "dnote": "BUDAPEST"
+  },
+  "text": "Remember that the Hungarian trains stopped? Here is how it happened. On the second of July, 1944, American bombers strike Budapest hard. The targets are military factories and railways. But rumors spread through the city that this is punishment for the deportations."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "PRESSURE FROM EVERY SIDE."
+  },
+  "text": "Regent Horthy is under pressure from every side. President Roosevelt publicly warns Hungary that it will be held responsible. Pope Pius the Twelfth protests. King Gustaf the Fifth of Sweden sends a personal appeal. The Vrba and Wetzler report is already being printed in Swiss newspapers."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "6 JULY: HORTHY STOPS THE TRAINS."
+  },
+  "text": "And Horthy orders the deportations to stop. The last trains leave on the ninth of July. Around two hundred thousand Jews in Budapest, for now, remain alive. That same month, the Swedish diplomat Raoul Wallenberg arrives in Budapest, sent with money from the War Refugee Board, to begin issuing protective passes. He saves thousands of lives. In January 1945, he is detained by the Soviets, and he never comes back."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "PRESSURE WORKS."
+  },
+  "text": "Historians argue over what exactly persuaded Horthy. But the conclusion is simple: pressure from outside, diplomatic, public and military, worked. Even an ally of Hitler cared that the world was watching."
+ },
+ {
+  "id": 97,
+  "type": "ledger",
+  "params": {
+   "title": "THE PRICE OF A LIFE · BUDAPEST 1944",
+   "rows": "The Kasztner train:1,684 people;Price per person:≈ $1,000;Paid with:money, gold, jewelry;Where the train arrived:Switzerland"
+  },
+  "text": "Now, about money. On the thirtieth of June, a special train leaves Budapest. The lawyer Rezső Kasztner has made a deal with the SS: one thousand six hundred and eighty-four people will be taken to safety. Among them are rabbis, writers, Zionist activists, children, and members of Kasztner's own family. For a ransom of about a thousand dollars a person, paid in cash, gold and jewelry."
+ },
+ {
+  "id": 98,
+  "type": "say",
+  "params": {
+   "t": "VIA BERGEN-BELSEN."
+  },
+  "text": "The train is taken not to Switzerland but to the Bergen-Belsen concentration camp. The passengers wait for months. Only in December 1944 do they reach Switzerland. After the war, in Israel, Kasztner would be accused of collaborating with the Nazis, and in 1957 he was assassinated. A year later, Israel's Supreme Court largely cleared his name."
+ },
+ {
+  "id": 99,
+  "type": "say",
+  "params": {
+   "t": "LIVES FOR MONEY."
+  },
+  "text": "This was the reality of 1944. The SS was selling lives for money. The Allies refused to pay Hitler, and that was the right position. But they also refused to bomb."
+ },
+ {
+  "id": 100,
+  "type": "say",
+  "params": {
+   "t": "WHAT IF THEY HAD BOMBED?"
+  },
+  "text": "Now an honest question. What if the Americans had bombed? Historians' answers differ."
+ },
+ {
+  "id": 101,
+  "type": "say",
+  "params": {
+   "t": "VIEW ONE: THE RAILWAYS."
+  },
+  "text": "The first view: bombing the railways would have been pointless. Tracks were repaired within days. The Allies knew this from their own bombing of Germany. To stop the traffic, you would have had to bomb constantly."
+ },
+ {
+  "id": 102,
+  "type": "say",
+  "params": {
+   "t": "VIEW TWO: THE GAS CHAMBERS."
+  },
+  "text": "The second view: the target should have been the gas chambers and crematoria themselves. They were not so easy to rebuild. But high-altitude bombing was not accurate. The bombs would almost certainly have killed prisoners in the nearby barracks too. On a typical mission, many bombs fell hundreds of meters from the aiming point."
+ },
+ {
+  "id": 103,
+  "type": "say",
+  "params": {
+   "t": "THE NUMBERS OF THE DEBATE."
+  },
+  "text": "Supporters of bombing reply that the people in Birkenau were doomed anyway. In the summer of 1944, the gas chambers were killing up to ten thousand people a day. Destroying the crematoria, even for a few weeks, could have saved tens of thousands."
+ },
+ {
+  "id": 104,
+  "type": "say",
+  "params": {
+   "t": "7 OCTOBER 1944: THE UPRISING.",
+   "date": "7 OCTOBER 1944",
+   "dat": "october",
+   "dnote": "BIRKENAU"
+  },
+  "text": "And there is one more argument: Birkenau itself. On the seventh of October, 1944, prisoners of the Sonderkommando, who were forced to work in the crematoria, rise up. They set fire to Crematorium Four and wreck it. The explosives had been smuggled out of a munitions factory by women prisoners."
+ },
+ {
+  "id": 105,
+  "type": "say",
+  "params": {
+   "t": "ROZA ROBOTA."
+  },
+  "text": "Most of the rebels were killed that same day. About two hundred and fifty prisoners died in the fighting, and around two hundred more were shot afterward. Four women who had passed on the explosives, among them Roza Robota, were hanged in front of the whole camp in January 1945. Crematorium Four was never rebuilt. What the Allied air forces never did, the prisoners did themselves, with stolen gunpowder."
+ },
+ {
+  "id": 106,
+  "type": "say",
+  "params": {
+   "t": "NOVEMBER 1944."
+  },
+  "text": "At the beginning of November 1944, the gas chambers of Birkenau stop working. Himmler orders the traces to be covered up. The SS blows up the crematoria, burns documents and ships out the loot."
+ },
+ {
+  "id": 107,
+  "type": "say",
+  "params": {
+   "t": "DEATH MARCH."
+  },
+  "text": "In mid-January 1945, the Red Army is approaching. The SS has already sent tens of thousands of prisoners deeper into the Reich during the autumn. The SS drives around fifty-eight thousand prisoners west on foot, through the frost. Those who fall are shot. These will be called the death marches. Many thousands die on the roads, or later in camps deep inside Germany."
+ },
+ {
+  "id": 108,
+  "type": "foot",
+  "params": {
+   "q": "liberation of Auschwitz 1945",
+   "tag": "AUSCHWITZ · AFTER LIBERATION · 1945"
+  },
+  "text": "On the twenty-seventh of January, 1945, Soviet troops enter Auschwitz. They are soldiers of the Sixtieth Army of the First Ukrainian Front. In the camp they find around seven thousand exhausted people who were unable to walk. And the Kanada warehouses, which the SS had not had time to burn. Today, the twenty-seventh of January is International Holocaust Remembrance Day."
+ },
+ {
+  "id": 109,
+  "type": "ledger",
+  "params": {
+   "title": "WHAT WAS FOUND IN THE WAREHOUSES · JANUARY 1945",
+   "rows": "Men's clothing:≈ 370,000 suits;Women's clothing:≈ 837,000 garments;Hair:≈ 7 tonnes;The rest of the warehouses:burned by the SS"
+  },
+  "text": "In the surviving warehouses, they found hundreds of thousands of men's suits, more than eight hundred thousand women's garments, and about seven tonnes of human hair. And that was only what the SS had not managed to burn."
+ },
+ {
+  "id": 110,
+  "type": "title",
+  "params": {
+   "a": "THE ANSWER ·",
+   "b": "WHY DIDN'T THE ALLIES BOMB AUSCHWITZ?"
+  },
+  "text": "So why didn't the Allies bomb Auschwitz?"
+ },
+ {
+  "id": 111,
+  "type": "cards",
+  "params": {
+   "title": "THE PRICE OF A DECISION",
+   "items": "1 A REPORT THAT CAME TOO LATE;2 A NOTE THAT NEVER BECAME AN ORDER;3 A PHOTOGRAPH NOBODY LOOKED AT"
+  },
+  "text": "Let's return to our three objects. A report that came too late. A note that never became an order. And a photograph that nobody looked at."
+ },
+ {
+  "id": 112,
+  "type": "say",
+  "params": {
+   "t": "NOT TECHNOLOGY. PRIORITIES."
+  },
+  "text": "Technically, the Allies could have bombed Auschwitz from the summer of 1944 at the latest. Their aircraft were already over it. But for the military, saving civilians was not a military objective. And the politicians, even Churchill, never pushed their decisions through to the end."
+ },
+ {
+  "id": 113,
+  "type": "say",
+  "params": {
+   "t": "NOT ONLY ANTISEMITISM."
+  },
+  "text": "Was there antisemitism in this? In part, yes. In the State Department, officials like Breckinridge Long had spent years blocking visas for refugees. Indifference, distrust of Jewish organizations, and fear that rescue would bring a flood of refugees. But there was also the simple logic of war: every resource for victory, everything else later."
+ },
+ {
+  "id": 114,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE OF \"LATER\"."
+  },
+  "text": "And the price of that \"later\" was hundreds of thousands of Hungarian Jews murdered in Birkenau in just a few months of 1944. When the Allies already knew everything. And when their aircraft were flying eight kilometers away."
+ },
+ {
+  "id": 115,
+  "type": "title",
+  "params": {
+   "a": "TO UNDERSTAND HISTORY,",
+   "b": "FOLLOW WHO PAYS"
+  },
+  "text": "To understand history, follow who pays."
+ },
+ {
+  "id": 116,
+  "type": "title",
+  "params": {
+   "a": "EPILOGUE ·",
+   "b": "WASHINGTON, 1978"
+  },
+  "text": "Epilogue. Washington, 1978."
+ },
+ {
+  "id": 117,
+  "type": "say",
+  "params": {
+   "t": "\"WHY AUSCHWITZ WAS NEVER BOMBED\"."
+  },
+  "text": "In May 1978, the American historian David Wyman publishes an article called \"Why Auschwitz Was Never Bombed\". In 1984 comes his book, \"The Abandonment of the Jews\". He was the first to show, from the documents, how the refusals were made in Washington. Other historians have since challenged parts of his argument, and the debate continues to this day."
+ },
+ {
+  "id": 118,
+  "type": "say",
+  "params": {
+   "t": "McCLOY ANSWERS."
+  },
+  "text": "John McCloy lived until 1989. In an interview, he would say that he had discussed the bombing question with Roosevelt himself, and that the president had been against it. No documents confirming that conversation have been found."
+ },
+ {
+  "id": 119,
+  "type": "say",
+  "params": {
+   "t": "RUDOLF VRBA."
+  },
+  "text": "After the war, Rudolf Vrba became a biochemist and lived in Canada. To the end of his life he repeated that if Hungary's Jews had been warned in time, many would not have boarded the trains. He died in 2006. His memoir, published in 1963, was called \"I Cannot Forgive\". Alfréd Wetzler died in Bratislava in 1988."
+ },
+ {
+  "id": 120,
+  "type": "say",
+  "params": {
+   "t": "WHAT'S NEXT?"
+  },
+  "text": "This is the last film in our series on the Holocaust and money. But the bill for this war is far from settled. In the next films, we will follow more of the money the war moved, stole and hid. Subscribe so you don't miss them."
+ },
+ {
+  "id": 121,
+  "type": "say",
+  "params": {
+   "t": "WHAT DO YOU THINK?"
+  },
+  "text": "What do you think: should the Allies have bombed Auschwitz, knowing that the bombs would also kill prisoners? Tell us in the comments."
+ }
+]
