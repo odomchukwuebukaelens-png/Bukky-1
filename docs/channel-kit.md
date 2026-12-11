@@ -100,3 +100,4 @@ Sources for the safe-zone figures:
   - Jewish #1 Holocaust plunder (EN): 26:07 (rendered before the 30–35 min rule; next must not be 26 min)
   - Jewish #2 St. Louis (EN): 30:38 (next must not be 30 min)
   - Jewish #3 Swiss banks (EN): 32:21 (next must not be 32 min)
+  - Jewish #4 Luxembourg 1952 (EN): 31:28 (next must not be 31 min)
