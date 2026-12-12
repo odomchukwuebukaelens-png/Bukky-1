@@ -1,11 +1,11 @@
 # YouTube upload: One million Jews for 10,000 trucks (English, The Debt of War)
 
 ## Title
-1 Million Jews for 10,000 Trucks: The Deal Nobody Accepted
+1 Million Jews for 10,000 Trucks: Why the Allies Refused Eichmann's Offer
 
 ## Description
 ```
-Budapest, April 1944. In the Hotel Majestic, Adolf Eichmann makes an offer to a Jewish rescue activist named Joel Brand: one million Jews, in exchange for 10,000 trucks equipped for winter, plus coffee, tea, cocoa and soap. Blood for goods. One truck for every hundred human beings. Brand flew to Istanbul to carry the offer to the Allies. Meanwhile about 437,000 Jews were deported from Hungary in less than eight weeks. Why did nobody accept the deal?
+Budapest, April 1944. In the Hotel Majestic, Adolf Eichmann makes an offer to a Jewish rescue activist named Joel Brand: one million Jews, in exchange for 10,000 trucks equipped for winter, plus coffee, tea, cocoa and soap. Blood for goods. One truck for every hundred human beings. Brand flew to Istanbul to carry the offer to the Allies. Meanwhile about 437,000 Jews were deported from Hungary in less than eight weeks. Why did the Allies refuse?
 
 Three objects: a truck equipped for winter, a train with 1,684 passengers and a courtroom in Jerusalem. Hungary and Horthy; the German occupation of March 1944; Eichmann's team and the Hungarian gendarmerie; the Aid and Rescue Committee; Himmler's plan to split the Allies; Bandi Grosz; Brand's arrest in Aleppo; "what shall I do with a million Jews?"; the Auschwitz report and the bombing debate; Kurt Becher and the Weiss Manfréd deal; the Kasztner train and Bergen-Belsen; Saly Mayer and the bridge at St Margrethen; Wallenberg and Lutz; the Arrow Cross; the Hungarian Gold Train; the Kasztner trial; Eichmann in Jerusalem.
 
