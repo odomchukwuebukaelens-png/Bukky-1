@@ -1,0 +1,844 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "MUNICH · 1922"
+  },
+  "text": "Munich, 1922. A reporter from the New York Times visits the headquarters of a small, noisy political party in Bavaria. Its leader is a former army corporal named Adolf Hitler. On the wall behind his desk hangs a large portrait. It is not a picture of a German general or a German king. It is a portrait of an American businessman."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "THE PORTRAIT"
+  },
+  "text": "In the room outside, the reporter notices piles of a book translated into German. The book is a collection of articles that first appeared in an American newspaper. The newspaper belonged to the man in the portrait. His name was Henry Ford."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "THE RICHEST MAN"
+  },
+  "text": "In the early 1920s, Henry Ford was one of the richest men in the world and perhaps the most admired. His Model T had put America on wheels. Millions of ordinary people saw him as a genius, a friend of the working man. And for seven years, he used his fortune to spread a lie about the Jews."
+ },
+ {
+  "id": 3,
+  "type": "photo",
+  "params": {
+   "q": "Henry Ford 1919",
+   "cap": "Henry Ford",
+   "orig": "Henry Ford",
+   "sub": "American industrialist, founder of the Ford Motor Company"
+  },
+  "text": "He bought a newspaper. He printed ninety-one articles accusing the Jews of plotting to control the world. He had the articles collected into books, which were translated into at least sixteen languages. And in Germany, the young Nazi movement read them."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · HENRY FORD'S CAMPAIGN · 1920–1927",
+   "rows": "Anti-Jewish articles in his newspaper:91;Peak circulation claimed:700,000–900,000;Languages of The International Jew:at least 16;Damages claimed in the libel suit that ended it:$1,000,000"
+  },
+  "text": "Here is the bill. Ninety-one articles. A newspaper that claimed up to nine hundred thousand readers. A book translated into at least sixteen languages. And one lawsuit for a million dollars that finally made Henry Ford stop."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "WHY DID HENRY FORD PAY",
+   "b": "TO SPREAD HATRED OF THE JEWS?"
+  },
+  "text": "Why did Henry Ford pay to spread hatred of the Jews? The portrait on Hitler's wall."
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "FOLLOW THE MONEY"
+  },
+  "text": "Today we will follow the money. The fortune Ford made from the Model T. The money he spent on a newspaper that his own car dealers were made to sell. The libel case that could have cost him a million dollars. And the money his German company made in Hitler's war, with the help of forced labour."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A NEWSPAPER SOLD BY CAR DEALERS;2 A PORTRAIT ON A WALL IN MUNICH;3 A MEDAL FOR A 75TH BIRTHDAY"
+  },
+  "text": "Three objects tell this story. A newspaper, sold by car dealers across America. A portrait on a wall in Munich. And a medal, the highest that Nazi Germany could give to a foreigner, presented to Henry Ford on his seventy-fifth birthday."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "As always on this channel, we look at history through money. A lie costs money to spread. It needs paper, printing presses, salaries and trucks. In the 1920s, the most famous lie about the Jews had a very rich sponsor. This is the story of what he paid, and what the world paid for it."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE",
+   "b": "THE CAR THAT MADE A FORTUNE"
+  },
+  "text": "Act one. The car that made a fortune."
+ },
+ {
+  "id": 10,
+  "type": "say",
+  "params": {
+   "t": "DEARBORN · 1863"
+  },
+  "text": "Henry Ford was born on a farm in Dearborn, Michigan, in 1863, during the American Civil War. He hated farm work and loved machines. As a young man he worked as an engineer for the Edison electric company in Detroit, and in his spare time he built engines and his first car."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "THE QUADRICYCLE · 1896"
+  },
+  "text": "In 1896 he finished his first vehicle, a light four-wheeled machine he called the Quadricycle. That same year he met Thomas Edison, the most famous inventor in America, and described his gasoline engine. Edison encouraged him to keep going. Ford never forgot it, and the two men became lifelong friends."
+ },
+ {
+  "id": 12,
+  "type": "say",
+  "params": {
+   "t": "1903"
+  },
+  "text": "In 1903, after two failed attempts, he founded the Ford Motor Company. In 1908 it launched the Model T. It was simple, tough and cheap. Ford's idea was revolutionary: he did not want to build cars for the rich. He wanted to build a car that his own workers could afford."
+ },
+ {
+  "id": 13,
+  "type": "foot",
+  "params": {
+   "q": "Ford Model T assembly line Highland Park",
+   "tag": "HIGHLAND PARK, MICHIGAN · FORD ASSEMBLY LINE"
+  },
+  "text": "In 1913, at his factory in Highland Park, Ford introduced the moving assembly line. Instead of workers walking around a car, the car moved past the workers. The time needed to build a Model T fell from more than twelve hours to about an hour and a half."
+ },
+ {
+  "id": 14,
+  "type": "ledger",
+  "params": {
+   "title": "THE MODEL T · 1908–1927",
+   "rows": "Model Ts built:more than 15 million;Price in 1908:$850;Price of a runabout in 1925:$260;Ford's wage from 1914:$5 a day"
+  },
+  "text": "The results were astonishing. Over nineteen years, Ford built more than fifteen million Model Ts. The price of the cheapest version fell from eight hundred and fifty dollars to two hundred and sixty. And in 1914 Ford announced that his workers would earn five dollars a day, about twice the usual wage."
+ },
+ {
+  "id": 15,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE OF FIVE DOLLARS"
+  },
+  "text": "The five dollars came with conditions. Ford set up a Sociological Department, whose inspectors visited workers' homes. They checked whether the men drank, gambled, kept their homes clean and lived in what the company considered a proper family. Those who failed could lose the extra money. Henry Ford believed that he knew how people should live, and he was prepared to pay to make them live that way."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "THE FOLK HERO"
+  },
+  "text": "The five-dollar day made Henry Ford a folk hero. Newspapers called him the man who had solved the problem of the working class. People wrote to him for advice on everything. Some wanted him to run for president. In 1918 he ran for the United States Senate in Michigan, and lost only narrowly."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "THE SOLE OWNER"
+  },
+  "text": "By 1920, Ford had bought out the other shareholders of his company. He and his son Edsel now owned it outright. It was one of the largest private fortunes in the world, and it answered to no board, no shareholders and no one but Henry Ford."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "THE PEACE SHIP · 1915"
+  },
+  "text": "Ford had opinions about everything, and he believed that his success in business proved he was right. In 1915, during the First World War, he chartered an ocean liner and sailed to Europe with a group of peace activists, promising to get the soldiers out of the trenches by Christmas. The mission failed and was mocked around the world."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "\"I KNOW WHO CAUSED THE WAR\""
+  },
+  "text": "Ford came back with an explanation for the war. According to people who spoke with him, he said he knew who had caused it: German Jewish bankers. It was the beginning of an obsession. Ford had little formal education and read little history. But he had money, and he wanted a way to tell America what he thought."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "1919 · SIX CENTS"
+  },
+  "text": "In 1919, Ford sued the Chicago Tribune for calling him an anarchist. In court, the newspaper's lawyers exposed his ignorance of history. He could not say when the American Revolution had taken place. The jury found for Ford, but awarded him damages of just six cents. He was humiliated, and he blamed the press."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "A MAN WHO WAS NEVER WRONG"
+  },
+  "text": "By now, Ford was surrounded by people who told him what he wanted to hear. He was the richest self-made man in the world, and he had proved the experts wrong about cars, about wages and about mass production. He began to believe that he could prove them wrong about history, economics and politics too."
+ },
+ {
+  "id": 22,
+  "type": "title",
+  "params": {
+   "a": "OBJECT ONE",
+   "b": "A NEWSPAPER SOLD BY CAR DEALERS"
+  },
+  "text": "Object one. A newspaper sold by car dealers."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "THE DEARBORN INDEPENDENT"
+  },
+  "text": "In 1918, Henry Ford bought a small weekly newspaper in his home town, the Dearborn Independent. He wanted his own voice, a paper that would print his views without interference from the big city press. Its masthead carried the slogan: The Ford International Weekly."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "ERNEST LIEBOLD"
+  },
+  "text": "The paper was run by Ford's private secretary, Ernest Liebold, a man with strong anti-Jewish views, and edited by a former Detroit newspaper journalist, William Cameron. At first it sold badly. Few people wanted to read Henry Ford's thoughts on farming, alcohol and education."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "22 MAY 1920",
+   "date": "22 MAY 1920",
+   "dat": "may",
+   "dnote": "DEARBORN, MICHIGAN"
+  },
+  "text": "Then, on the twenty-second of May 1920, the paper published a front-page article with the title The International Jew: The World's Problem. It was the first of ninety-one articles that would run, week after week, for almost two years."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "THE PROTOCOLS"
+  },
+  "text": "The articles accused the Jews of controlling banking, the press, the film industry and the theatre. They blamed Jews for the war, for communism, for jazz and for the decline of morals. And they promoted a document called the Protocols of the Elders of Zion, which claimed to be the secret plan of Jewish leaders to rule the world."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "A FORGERY"
+  },
+  "text": "The Protocols were a forgery. They had been concocted in Russia at the start of the century, partly copied from an old French satire that had nothing to do with the Jews. In August 1921, the Times of London published proof that they were a fake. The Dearborn Independent kept printing articles based on them. @say t=THE TOPICS Week after week, the articles found new targets. Jewish influence in Hollywood. Jewish influence in the theatre. Jewish bankers behind the gold standard. Jewish songwriters behind popular music. Some headlines were simply questions, designed to plant suspicion without proof. The tone was that of a respectable investigation. The method was the old one: take a whole people and blame it for everything."
+ },
+ {
+  "id": 28,
+  "type": "say",
+  "params": {
+   "t": "THE DEALERS"
+  },
+  "text": "How did a failing weekly reach hundreds of thousands of readers? Through the Ford dealers. Ford's dealership contracts required them to promote the paper. Dealers across the country were given quotas of subscriptions to sell. The paper was sold or handed out at Ford showrooms across America."
+ },
+ {
+  "id": 29,
+  "type": "ledger",
+  "params": {
+   "title": "THE DEARBORN INDEPENDENT · 1919–1927",
+   "rows": "Owner:Henry Ford;Anti-Jewish articles:91;Circulation claimed in the mid-1920s:700,000–900,000;Sold through:Ford dealers, on quotas"
+  },
+  "text": "By the mid-1920s, the paper claimed a circulation of between seven hundred thousand and nine hundred thousand. That made it one of the most widely distributed papers in the United States. A car company had turned its sales network into a distribution network for hatred."
+ },
+ {
+  "id": 30,
+  "type": "say",
+  "params": {
+   "t": "THE COST"
+  },
+  "text": "The Dearborn Independent never made a profit. It did not need to. It was paid for by the Ford fortune, the money that came from millions of Model Ts. Every family that bought a Ford was, without knowing it, helping to pay for the paper."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "THE INTERNATIONAL JEW"
+  },
+  "text": "Between 1920 and 1922, the articles were collected and reprinted in four cheap volumes under the title The International Jew. Hundreds of thousands of copies were printed and distributed in the United States, published by Ford's own Dearborn Publishing Company."
+ },
+ {
+  "id": 32,
+  "type": "say",
+  "params": {
+   "t": "16 LANGUAGES"
+  },
+  "text": "And then the books went abroad. According to the United States Holocaust Memorial Museum, The International Jew was translated into at least sixteen languages. The most important translation was the German one. In Germany, it appeared in 1922 as Der internationale Jude, with Henry Ford named as the author on the cover, and it was published again and again."
+ },
+ {
+  "id": 33,
+  "type": "say",
+  "params": {
+   "t": "WHY IT MATTERED"
+  },
+  "text": "In Germany, the book carried a special authority. The Protocols of the Elders of Zion could be dismissed as a Russian fantasy. But this book bore the name of Henry Ford, the most famous businessman in the world, the man who had built a modern industrial empire. If Ford said the Jews were a danger, many Germans asked, how could it be untrue?"
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "A BESTSELLER"
+  },
+  "text": "In the early 1920s, Der internationale Jude became one of the most widely read antisemitic books in Germany. It was sold in bookshops and at political meetings, and it was quoted in pamphlets and speeches. Its German publisher was one of the most notorious antisemitic publishers of the time, who had spent decades spreading hatred of Jews."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "THE JEWS OF AMERICA"
+  },
+  "text": "In America, Jewish organisations protested, and so did many Christians. More than a hundred prominent Americans, including former presidents Woodrow Wilson and William Howard Taft, signed a statement condemning the campaign. Some public libraries refused to take the paper. A rabbi in Detroit, Leo Franklin, a neighbour of Ford's, sent back the new car that Ford had given him as a gift."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "THE BOYCOTT"
+  },
+  "text": "Some Jewish families stopped buying Ford cars. Ford's sales were not seriously damaged in the early 1920s, because demand for the Model T was so strong. But the company's managers began to worry. The Ford name was becoming linked to hatred, and competitors like General Motors were catching up."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "THE PAUSE · 1922"
+  },
+  "text": "In January 1922, the series about the International Jew suddenly stopped. Ford gave no full explanation. Some historians believe that his managers had warned him about the damage to sales. Others point to his political ambitions. In 1923, Ford for President clubs appeared across the country, and polls showed him as one of the most popular possible candidates. A presidential campaign and an antisemitic newspaper were hard to combine."
+ },
+ {
+  "id": 38,
+  "type": "say",
+  "params": {
+   "t": "THE CAMPAIGN RETURNS"
+  },
+  "text": "But the paper did not change its nature. In 1924, it returned to attacking Jews, this time in a long series of articles about Jewish influence in American agriculture. That series would finally cost Henry Ford dearly."
+ },
+ {
+  "id": 39,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO",
+   "b": "THE PORTRAIT ON THE WALL"
+  },
+  "text": "Act two. The portrait on the wall."
+ },
+ {
+  "id": 40,
+  "type": "foot",
+  "params": {
+   "q": "Munich 1923 Nazi party rally Hitler",
+   "tag": "MUNICH · 1920s"
+  },
+  "text": "In Munich, a young party was growing on exactly these ideas. The National Socialist German Workers' Party, the Nazi party, blamed the Jews for Germany's defeat in the war and for the inflation that was destroying people's savings. Its speakers needed arguments, and Ford's book provided them."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "GERMANY · 1923"
+  },
+  "text": "In 1923, Germany was in chaos. Inflation had made the currency worthless. In November, Hitler tried to seize power in Munich, in what became known as the Beer Hall Putsch. The coup failed, and Hitler went to prison, where he dictated his book. In Germany's darkest year, Ford's name was already part of the Nazi vocabulary."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "20 DECEMBER 1922"
+  },
+  "text": "On the twentieth of December 1922, the New York Times published a report from Berlin. It said that Adolf Hitler's office in Munich was decorated with a large portrait of Henry Ford, and that the outer room was stacked with copies of Ford's book in German. The report also repeated rumours that Ford was financing the Nazi movement."
+ },
+ {
+  "id": 43,
+  "type": "say",
+  "params": {
+   "t": "DID FORD PAY HITLER?"
+  },
+  "text": "Did he? This question has been asked for a hundred years. In 1923, a Bavarian politician claimed in public that Ford money was helping the Nazis. Hitler's party was certainly looking for rich foreign supporters. But no historian has ever found proof that Henry Ford gave money to Hitler. The connection was not cash. It was ideas."
+ },
+ {
+  "id": 44,
+  "type": "photo",
+  "params": {
+   "q": "Mein Kampf first edition 1925",
+   "cap": "Mein Kampf",
+   "orig": "Mein Kampf",
+   "sub": "Adolf Hitler's book, first volume published in 1925"
+  },
+  "text": "In 1925, Hitler published Mein Kampf. In it, he mentions Henry Ford only once. He complains that Jews are the masters of America's producers, and that only a single great man, Ford, still maintains his independence. Of all the Americans alive, Hitler singled out one for praise."
+ },
+ {
+  "id": 45,
+  "type": "say",
+  "params": {
+   "t": "BALDUR VON SCHIRACH"
+  },
+  "text": "At the Nuremberg trials after the Second World War, the leader of the Hitler Youth, Baldur von Schirach, told the court how he had become an antisemite. He said that as a young man, at about the age of seventeen, he had read Henry Ford's book The International Jew, and that it had made a deep impression on him and his friends."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "AN AMERICAN EXPORT"
+  },
+  "text": "That is the uncomfortable truth. Some of the hatred that would later be used to justify the murder of the Jews of Europe was imported. It came in cheap paperback volumes, with an American name on the cover, paid for by the profits of the most popular car in the world."
+ },
+ {
+  "id": 47,
+  "type": "title",
+  "params": {
+   "a": "OBJECT TWO",
+   "b": "THE LAWSUIT"
+  },
+  "text": "Object two. The lawsuit."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "AARON SAPIRO"
+  },
+  "text": "In 1924, the Dearborn Independent attacked a Jewish lawyer from Chicago named Aaron Sapiro. Sapiro organised farmers' cooperatives, helping farmers sell their crops together and get better prices. The paper accused him of leading a Jewish conspiracy to take over American agriculture."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "$1,000,000"
+  },
+  "text": "Sapiro demanded a retraction. Ford refused. So Sapiro sued Henry Ford personally for libel, and asked for one million dollars in damages. For the first time, Ford himself could be forced to stand in a witness box and answer for what his newspaper had printed."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "DETROIT · 1927"
+  },
+  "text": "The trial opened in Detroit in March 1927. Ford's lawyers argued that he had nothing to do with the paper's content and had never read the articles. Ford avoided being served with a subpoena. Then, just before he was due to testify, he was injured in a mysterious car accident and taken to hospital."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "MISTRIAL"
+  },
+  "text": "In April, the trial collapsed. A juror had given an interview to a newspaper, and the judge declared a mistrial. A new trial was scheduled. Ford now faced the prospect of standing in court before the whole country."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "30 JUNE 1927"
+  },
+  "text": "He chose to give up. On the thirtieth of June 1927, Henry Ford signed a public apology. He said he had been shocked to learn what the paper had printed in his name. He asked Jews for forgiveness, promised to withdraw the books, and settled with Sapiro privately. The terms of the settlement were never made public."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "THE IRONY"
+  },
+  "text": "The apology itself was drafted by Louis Marshall, the leader of the American Jewish Committee, one of the most prominent Jewish lawyers in America. At the end of 1927, the Dearborn Independent was closed down. Seven years of propaganda ended with a signature. @say t=WHAT IT COST FORD How much did the campaign cost Henry Ford? The exact losses of the Dearborn Independent are not known. The settlement with Sapiro was kept secret. But the real price was paid by others. The articles had already been printed, read and translated. An apology in an American newspaper could not recall a book that was already on sale in Berlin and Munich."
+ },
+ {
+  "id": 54,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE",
+   "b": "THE BOOK THAT WOULD NOT DIE"
+  },
+  "text": "Act three. The book that would not die."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "TOO LATE"
+  },
+  "text": "Henry Ford had promised to withdraw The International Jew. In America, the remaining copies were collected and destroyed. But it was too late. The book was out of his control. Translations were already circulating in Europe and South America, and publishers there had no intention of stopping."
+ },
+ {
+  "id": 56,
+  "type": "say",
+  "params": {
+   "t": "THE GERMAN EDITION"
+  },
+  "text": "In Germany, the publisher of the German edition refused to stop printing it. Ford asked for the book to be withdrawn, and his requests were ignored. Through the late 1920s and the 1930s, new German editions appeared, still carrying the name of the famous American on the cover. After 1933, the Nazi state used it in its propaganda."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "THE MODEL OF A NEW AGE"
+  },
+  "text": "In Nazi Germany, Henry Ford was admired for more than his book. The regime wanted to build a car for the masses, just as Ford had done in America. In 1938, the foundation stone was laid for the factory that would build the Volkswagen, the people's car. German engineers had studied Ford's methods, and the plant in Wolfsburg was planned on the American model."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "1933"
+  },
+  "text": "In January 1933, Adolf Hitler became Chancellor of Germany. Within weeks, the persecution of the Jews began. Jewish shops were boycotted, Jewish civil servants were dismissed, and in 1935 the Nuremberg Laws stripped Jews of their citizenship. The ideas that Ford's newspaper had spread across the world were now the law of a modern European state."
+ },
+ {
+  "id": 59,
+  "type": "title",
+  "params": {
+   "a": "FORD-WERKE",
+   "b": "COLOGNE"
+  },
+  "text": "Ford in Germany."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "COLOGNE · 1930"
+  },
+  "text": "Henry Ford's business in Germany was growing at the same time. In 1930, the mayor of Cologne, Konrad Adenauer, laid the foundation stone of a large new Ford factory on the Rhine. It opened in 1931. The German company, Ford-Werke, was controlled by the Ford Motor Company in America."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "BUSINESS AS USUAL"
+  },
+  "text": "For an American company, Nazi Germany was a difficult but profitable market. The regime wanted cars and trucks, and it wanted them built in Germany by German workers. Ford-Werke adapted. It presented itself as a German company, and it began to supply vehicles to the German army as rearmament gathered pace."
+ },
+ {
+  "id": 62,
+  "type": "title",
+  "params": {
+   "a": "OBJECT THREE",
+   "b": "A MEDAL FOR A 75TH BIRTHDAY"
+  },
+  "text": "Object three. A medal for a seventy-fifth birthday."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "30 JULY 1938",
+   "date": "30 JULY 1938",
+   "dat": "july",
+   "dnote": "DEARBORN, MICHIGAN"
+  },
+  "text": "On the thirtieth of July 1938, Henry Ford celebrated his seventy-fifth birthday in Dearborn. Four months earlier, Germany had annexed Austria. That day, two German diplomats came to his office and presented him with the Grand Cross of the German Eagle, the highest honour that Nazi Germany could award to a foreigner."
+ },
+ {
+  "id": 64,
+  "type": "photo",
+  "params": {
+   "q": "Henry Ford Grand Cross German Eagle 1938",
+   "cap": "The Grand Cross of the German Eagle",
+   "orig": "Verdienstorden vom Deutschen Adler",
+   "sub": "Henry Ford receives the Nazi decoration in Dearborn on his 75th birthday, 30 July 1938"
+  },
+  "text": "Ford was the first American to receive it. A photograph shows him sitting at his desk, with the German consul pinning the decoration on him. The award came with a personal message of congratulations from Adolf Hitler."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "THE MEDAL KEPT"
+  },
+  "text": "The award caused an outcry in America. Ford's friends said that accepting it did not mean he supported the Nazis, only that he was polite to a country where he did business. Four months later, in November 1938, came the Kristallnacht pogrom in Germany. Ford did not return the medal."
+ },
+ {
+  "id": 66,
+  "type": "say",
+  "params": {
+   "t": "THE OTHER MEDALS"
+  },
+  "text": "He was not the only one. In the same months, an executive of General Motors, which owned the German carmaker Opel, received a German decoration. So did the aviator Charles Lindbergh, the most famous American isolationist. For Nazi Germany, these medals were cheap. For the men who took them, they were a sign that business with Hitler was still respectable."
+ },
+ {
+  "id": 67,
+  "type": "title",
+  "params": {
+   "a": "THE WAR",
+   "b": "FORCED LABOUR"
+  },
+  "text": "The war."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "SEPTEMBER 1939"
+  },
+  "text": "In September 1939, Germany invaded Poland and the Second World War began. In America, Henry Ford was a leading voice of those who wanted the United States to stay out. In 1940, his company refused an order to build aircraft engines for Britain, which was fighting Germany alone."
+ },
+ {
+  "id": 69,
+  "type": "say",
+  "params": {
+   "t": "THE ARSENAL"
+  },
+  "text": "After Pearl Harbor in December 1941, everything changed. Ford's factories became a central part of the American war effort. At a huge new plant at Willow Run in Michigan, Ford built thousands of B-24 Liberator bombers. The man who had praised the peace ship now ran one of the largest arms factories in the world."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "AMERICA FIRST"
+  },
+  "text": "Before Pearl Harbor, Ford had also lent his name to the America First Committee, the movement that campaigned to keep the United States out of the war. His friend Charles Lindbergh was its most famous speaker. In September 1941, Lindbergh gave a speech in which he named the Jews as one of the groups pushing America towards war. The speech caused outrage."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "TWO SIDES"
+  },
+  "text": "And in Cologne, Ford-Werke was building trucks for the German army. When Germany declared war on the United States, the American owners lost control of their German subsidiary. It was placed under a German custodian, and its production went to the Wehrmacht for the rest of the war."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "THE V3000"
+  },
+  "text": "The main product of the Cologne plant was a three-ton truck known as the V3000. Many thousands of trucks and other vehicles left the factory during the war. The German army was never fully motorised, and it depended heavily on trucks from companies like Ford and Opel to carry supplies to the front."
+ },
+ {
+  "id": 73,
+  "type": "foot",
+  "params": {
+   "q": "German army trucks 1941 Eastern Front",
+   "tag": "GERMAN ARMY TRUCKS · 1941"
+  },
+  "text": "The trucks rolled east with the German armies into the Soviet Union. Behind those armies came the mobile killing units that murdered Jews by the hundreds of thousands, and the trains that carried the Jews of Europe to the death camps. The ideology on the wall in Munich and the trucks from the factory in Cologne had met."
+ },
+ {
+  "id": 74,
+  "type": "say",
+  "params": {
+   "t": "FORCED LABOUR"
+  },
+  "text": "To keep production going, Ford-Werke used forced labour. Men and women were brought from occupied countries, especially from the Soviet Union, to work in its factory. According to the company's own later research, at its peak about two thousand foreign and forced workers were employed there. In 1944, prisoners from the Buchenwald concentration camp were also put to work at the Cologne plant."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "ELSA IWANOWA"
+  },
+  "text": "One of them was a girl named Elsa Iwanowa. In 1942, when she was sixteen, she was taken from her home in Rostov-on-Don in the Soviet Union and sent to Germany. She was put to work at the Ford factory in Cologne, where she worked for years without pay, under guard. @say t=THE BARRACKS She later described sleeping in a barracks behind barbed wire, working long shifts on the production line, and receiving little food. The workers from the East were treated worst of all. They wore badges marking them as Ostarbeiter, Eastern workers, and they were not allowed to leave the camp except under guard."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "WHO PROFITED?"
+  },
+  "text": "Who profited from her labour? The German company that paid her nothing. The German state that bought its trucks. And, according to critics, the American parent company, which owned the shares of Ford-Werke and would get its property back after the war. Ford has always rejected that last claim. This question would end up in an American court."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "1945"
+  },
+  "text": "The Cologne plant survived the war. After the war, Ford-Werke was returned to the control of its American parent company. It became one of the pillars of West Germany's economic recovery. The forced labourers who had worked there went home, many to the Soviet Union, with nothing."
+ },
+ {
+  "id": 78,
+  "type": "say",
+  "params": {
+   "t": "7 APRIL 1947"
+  },
+  "text": "Henry Ford died at his home in Dearborn on the seventh of April 1947, at the age of eighty-three. He never publicly returned the German medal. His fortune passed largely to the Ford Foundation, which became one of the largest charitable foundations in the world."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "THE LETTER · 1942"
+  },
+  "text": "In January 1942, a few weeks after Pearl Harbor, Henry Ford signed a letter to the Anti-Defamation League. In it, he condemned hatred against the Jews and said he hoped that the war would see an end to it. Critics noted that the letter came only when America was at war with Germany."
+ },
+ {
+  "id": 80,
+  "type": "title",
+  "params": {
+   "a": "THE OTHER BILL",
+   "b": "WHO PAID?"
+  },
+  "text": "The other bill."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "1998 · THE LAWSUIT"
+  },
+  "text": "Half a century later, the bill arrived. In 1998, Elsa Iwanowa, by then an old woman living in Belgium, sued the Ford Motor Company in an American court. She asked to be paid for the work she had done as a teenager in the Cologne factory, and for the profits the company had made from it."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "DISMISSED"
+  },
+  "text": "In 1999, the court dismissed her case. The judge ruled that such claims belonged to the agreements between governments after the war, and that too much time had passed. But the case, and others like it against German and American companies, created enormous pressure."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "THE FOUNDATION · 2000"
+  },
+  "text": "In 2000, the German government and German industry created a foundation called Remembrance, Responsibility and Future, with a fund of about five billion dollars, to make payments to surviving forced and slave labourers. Ford's German company agreed to contribute about thirteen million dollars."
+ },
+ {
+  "id": 84,
+  "type": "say",
+  "params": {
+   "t": "1.6 MILLION PEOPLE"
+  },
+  "text": "Over the following years, the foundation made payments to more than one and a half million surviving forced and slave labourers in many countries. For most of them, the sum was a few thousand euros. It came more than half a century after their labour, and long after many of their fellow workers had died."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "2001 · THE REPORT"
+  },
+  "text": "In December 2001, the Ford Motor Company published the results of more than three years of research into Ford-Werke under the Nazis, based on nearly one hundred thousand pages of documents. The report said that the use of forced labour had been wrong and could not be justified. But it concluded that the American parent company had not controlled its German subsidiary during the war, and had not profited from it."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "BEFORE 1941"
+  },
+  "text": "The most difficult questions concerned the years before December 1941, when the American company still owned and could influence Ford-Werke. In those years, the German plant was already building trucks for the German army, and after the war began in 1939 it was already using foreign labourers. What did the managers in Dearborn know, and what did they choose not to ask?"
+ },
+ {
+  "id": 87,
+  "type": "say",
+  "params": {
+   "t": "$4 MILLION"
+  },
+  "text": "Ford also announced four million dollars for research into forced labour and for humanitarian aid. Critics, and some historians, questioned the report's conclusions about the parent company's knowledge and profits before 1941. The argument has never been settled."
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "THE TRUCKS AND THE TRAINS"
+  },
+  "text": "No one suggests that Henry Ford planned the Holocaust or knew what his German company's trucks would be used for. But the story shows how a lie and a business can travel side by side. The lie went to Germany as a book in 1922. The business went as a factory in 1931. Both ended up serving the same regime."
+ },
+ {
+  "id": 89,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILLS · FORD AND THE THIRD REICH",
+   "rows": "Libel damages Sapiro demanded (1927):$1,000,000;Peak forced workers at Ford-Werke:about 2,000;Ford-Werke payment to the German forced labour fund (2000):about $13 million;Ford's research and aid grant (2001):$4 million"
+  },
+  "text": "Here is the final ledger. A libel suit for one million dollars that silenced a newspaper. About two thousand forced workers at the Cologne plant. Thirteen million dollars paid into a compensation fund, fifty-five years after the war. And four million dollars for research."
+ },
+ {
+  "id": 90,
+  "type": "title",
+  "params": {
+   "a": "WHY DID HENRY FORD PAY",
+   "b": "THE ANSWER"
+  },
+  "text": "Why did Henry Ford pay to spread hatred of the Jews? The answer."
+ },
+ {
+  "id": 91,
+  "type": "say",
+  "params": {
+   "t": "WHY?"
+  },
+  "text": "Historians still argue about why one of the most successful businessmen in history spent his money on a conspiracy theory. Part of the answer lies in Ford's own world view. He was a farm boy who distrusted cities, bankers and Wall Street. He believed that honest work produced wealth, and that finance only stole it."
+ },
+ {
+  "id": 92,
+  "type": "say",
+  "params": {
+   "t": "THE SCAPEGOAT"
+  },
+  "text": "The International Jew gave him a simple explanation for everything he disliked: banks, wars, unions, alcohol, jazz and the changing morals of the age. Behind all of it, it said, stood one group of people. It was the same explanation that Hitler was offering in Munich. A complicated modern world reduced to a single enemy."
+ },
+ {
+  "id": 93,
+  "type": "say",
+  "params": {
+   "t": "THE BUSINESSMAN'S LOGIC"
+  },
+  "text": "There is also a darker kind of business logic in the story. A conspiracy theory flatters its readers. It tells them that their problems are someone else's fault. In the 1920s, that message sold newspapers. In the 1930s, in Germany, it won elections. Henry Ford understood mass markets better than anyone alive. He applied the same methods to an idea."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "THE MEN AROUND HIM"
+  },
+  "text": "Part of the answer lies in the men around him. Ernest Liebold, his secretary, controlled access to Ford and ran the newspaper. He shared and encouraged Ford's views. And because Ford owned his company outright, there was no board of directors and no shareholder to tell him to stop."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "THE MONEY"
+  },
+  "text": "And part of the answer is simply money. Henry Ford was rich enough to buy a newspaper, rich enough to lose money on it for years, and rich enough to make thousands of car dealers sell it for him. A conspiracy theory became a mass medium because the most successful company in America paid for it."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "WHAT IT BOUGHT"
+  },
+  "text": "What did Ford's money buy? It bought ninety-one articles and millions of printed pages. It bought a book that crossed the ocean and carried his name into the libraries of the Nazi movement. It bought respect for a lie, because the lie came from the man who had built the Model T."
+ },
+ {
+  "id": 97,
+  "type": "say",
+  "params": {
+   "t": "A CENTURY LATER"
+  },
+  "text": "A century later, The International Jew is still in circulation. Copies are sold on the internet and quoted by extremists, often with Henry Ford's name in large letters on the cover. The apology he signed in 1927 is far less well known than the book it was meant to withdraw."
+ },
+ {
+  "id": 98,
+  "type": "say",
+  "params": {
+   "t": "THE NAME"
+  },
+  "text": "Today, the Ford name stands for cars, trucks and one of the largest charitable foundations in the world, which has given away billions of dollars for education, civil rights and the fight against poverty. The Henry Ford museum in Dearborn openly describes its founder's antisemitism. The company and the foundation have long distanced themselves from his views. But the book carries his name, and the name cannot be taken back."
+ },
+ {
+  "id": 99,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE"
+  },
+  "text": "Henry Ford built cars that changed the world. He also paid for a lie that helped poison it. The cars wore out long ago. The lie is still with us."
+ },
+ {
+  "id": 100,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "Every war sends a bill. Sometimes the bill begins long before the shooting starts, with a printing press, a sales network and a rich man's certainty that he knows who the enemy is. This has been The Debt of War. Every war sends a bill."
+ }
+]
