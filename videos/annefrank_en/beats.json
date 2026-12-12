@@ -1,0 +1,948 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "AMSTERDAM · PRINSENGRACHT 263 · 1944"
+  },
+  "text": "Amsterdam, a summer morning in 1944. A car stops outside a narrow canal house on the Prinsengracht. A German police sergeant and several Dutch policemen walk into the office of a small firm that sells pectin for making jam. Within minutes, they are upstairs, standing in front of a bookcase on a landing. Behind the bookcase there is a door. Behind the door, eight people have been hiding for more than two years."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "ƒ7.50"
+  },
+  "text": "In occupied Holland, every one of those eight people had a price. From the spring of 1943, the German authorities paid a reward for every Jew in hiding who was handed over. The standard rate was seven guilders and fifty cents a head. Not a fortune. But paid again and again, it added up."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "WHO MADE THE CALL?"
+  },
+  "text": "For eighty years, people have asked the same question. Who told the Germans where to look? A warehouse worker? A neighbour? A Dutch Nazi? A Jewish notary, trying to save his own family? Or nobody at all?"
+ },
+ {
+  "id": 3,
+  "type": "photo",
+  "params": {
+   "q": "Anne Frank 1940 school photo",
+   "cap": "Anne Frank",
+   "orig": "Annelies Marie Frank",
+   "sub": "Born in Frankfurt am Main, 12 June 1929. Photograph c. 1940"
+  },
+  "text": "Her name was Anne Frank. She was fifteen years old. In the hiding place she kept a diary, and that diary has since sold tens of millions of copies around the world. But the story of how she was found is a story about money. About the rewards paid for Jews, about the property taken from them, and about who profited before, during and after her death."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE PRICE OF A HIDDEN JEW · AMSTERDAM · 1943–1944",
+   "rows": "Reward for each Jew handed over:ƒ7.50;People hiding in the Secret Annex:8;Their value at that rate:ƒ60;Jews caught by one bounty unit alone:8,000–9,000"
+  },
+  "text": "Here is the bill. Seven guilders and fifty cents for every Jew. Eight people in the Secret Annex. At the standard rate, the whole hiding place was worth sixty guilders. And a single unit of bounty hunters in Amsterdam is thought to have caught between eight and nine thousand people."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "WHO BETRAYED ANNE FRANK?",
+   "b": "THE 7.50 GUILDER BOUNTY ON EVERY HIDDEN JEW"
+  },
+  "text": "Who betrayed Anne Frank? The seven-fifty guilder bounty on every hidden Jew."
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "FOLLOW THE MONEY"
+  },
+  "text": "Today we will follow the money. The visa money that Otto Frank tried to raise to get his family to America. The bank that the Germans set up in Amsterdam to strip the Jews of their savings. The bounty hunters who were paid by the head. And the strange afterlife of a diary that became one of the most valuable books of the twentieth century."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A RECEIPT FOR 37.50 GUILDERS;2 A BRIEFCASE EMPTIED ON THE FLOOR;3 A FIRST EDITION OF 3,036 COPIES"
+  },
+  "text": "Three objects tell this story. A receipt for thirty-seven guilders and fifty cents, the bounty for five human beings. A briefcase, emptied onto the floor of the hiding place to make room for valuables. And a small book, printed in Amsterdam in 1947, in a first edition of three thousand and thirty-six copies."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "As always on this channel, we look at history through money. Money leaves receipts, and receipts survive when people do not. Most of the people in this story left no diary. But many of them left a trace in a ledger: a bank account frozen, a house emptied, a bounty paid."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE",
+   "b": "THE PRICE OF ESCAPE"
+  },
+  "text": "Act one. The price of escape."
+ },
+ {
+  "id": 10,
+  "type": "say",
+  "params": {
+   "t": "FRANKFURT"
+  },
+  "text": "The Frank family came from Frankfurt, in Germany. They were an old Jewish family of bankers and businessmen. Otto Frank, Anne's father, had served as an officer in the German army in the First World War. Like millions of Germans, the family lost much of its money in the inflation and the depression that followed."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "1933"
+  },
+  "text": "In 1933, Adolf Hitler came to power. Jews were pushed out of public life, out of schools and out of business. Otto Frank decided to leave. That same year he moved to Amsterdam, and his wife Edith and their two daughters, Margot and Anne, followed him. Anne was four years old when she arrived in the Netherlands."
+ },
+ {
+  "id": 12,
+  "type": "say",
+  "params": {
+   "t": "OPEKTA · PECTIN"
+  },
+  "text": "In Amsterdam, Otto started a small company called Opekta. It sold pectin, a powder made from fruit, that housewives used to make jam set. Later he started a second firm, Pectacon, which sold herbs and spices for butchers. The businesses were modest, but they paid for a flat on the Merwedeplein, a quiet square in the south of the city."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "MERWEDEPLEIN"
+  },
+  "text": "Anne grew up there like any Amsterdam child. She went to a Montessori school, rode her bicycle, and collected pictures of film stars. Her friends remembered a lively, talkative girl who liked to be the centre of attention. Her older sister Margot was quiet and studious. Their father's firms were small, but the family lived comfortably."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "A SAFE COUNTRY"
+  },
+  "text": "For a few years, the Netherlands seemed safe. The country had stayed neutral in the First World War, and many German Jews believed it would stay neutral again. Tens of thousands of Jewish refugees from Germany and Austria found a home there in the 1930s."
+ },
+ {
+  "id": 15,
+  "type": "foot",
+  "params": {
+   "q": "German invasion of the Netherlands May 1940 Rotterdam",
+   "tag": "ROTTERDAM · MAY 1940"
+  },
+  "text": "On the tenth of May 1940, Germany invaded. Four days later, German bombers destroyed the centre of Rotterdam. The Dutch army surrendered the next day. The queen and the government escaped to London. The Frank family was trapped."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "REGISTRATION"
+  },
+  "text": "The occupation began quietly. Then, step by step, the rules arrived. Jews had to register. Jewish civil servants were dismissed. Jewish businesses had to be declared to the authorities. In 1941, Jewish children were forced out of ordinary schools, and Anne and Margot had to move to a Jewish school."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "THE BUSINESS"
+  },
+  "text": "Otto Frank understood what was coming. A Jewish-owned business would be taken over. So he handed formal control of his firms to people he trusted. His employee Victor Kugler and Jan Gies, the husband of his secretary Miep, set up a new company on paper. Otto's name disappeared from the register. The business survived, and that decision would later keep his family alive."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "THE YELLOW STAR"
+  },
+  "text": "In May 1942, every Jew in the Netherlands over the age of six had to wear a yellow star with the word Jood, Jew. Jews were banned from parks, cinemas, trams and swimming pools. They could shop only in certain hours. Even the stars were sold, not given. Each Jew had to pay four cents and hand over a textile coupon for each star."
+ },
+ {
+  "id": 19,
+  "type": "title",
+  "params": {
+   "a": "OBJECT ONE",
+   "b": "THE BANK"
+  },
+  "text": "The bank on the Sarphatistraat."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "LIPPMANN, ROSENTHAL & CO."
+  },
+  "text": "In August 1941, a bank opened on the Sarphatistraat in Amsterdam under a respectable old name: Lippmann, Rosenthal and Company. The real Lippmann Rosenthal was a Jewish bank. This was something else. The Germans had borrowed its name to create a looting office."
+ },
+ {
+  "id": 21,
+  "type": "doc",
+  "params": {
+   "title": "THE LIRO DECREES · NETHERLANDS · 1941–1942",
+   "body": "Cash and bank balances over ƒ1,000 to be deposited;Shares and bonds to be handed over;Gold, jewellery and art to be surrendered;Withdrawals limited to a small monthly allowance"
+  },
+  "text": "The rules were simple. Jews had to deposit their cash and bank balances above a small limit. Then their shares and bonds. Then their gold, their jewellery and their art. In return they received a bank account from which they could withdraw only a small monthly allowance. The money was never coming back."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "HUNDREDS OF MILLIONS"
+  },
+  "text": "Historians estimate that hundreds of millions of guilders were taken from Dutch Jews through the Liro bank and other channels. The shares were sold on the Amsterdam stock exchange, often to Dutch buyers. The account books were kept with German precision. Every guilder was written down."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "WHO BOUGHT?"
+  },
+  "text": "Somebody had to buy what was being sold. Jewish businesses were handed to trustees and sold off, often far below their value. Houses, shops and furniture changed hands. Thousands of ordinary Dutch people took over a flat, a shop, a piano or a set of dining chairs that had belonged to a deported family. Few of them asked where it came from."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "THE WAY OUT"
+  },
+  "text": "For a family like the Franks, the only real defence was to leave. And leaving, in 1941, was a question of money and paperwork. Otto Frank had been trying for years to get his family to the United States."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "ROTTERDAM CONSULATE"
+  },
+  "text": "His first application had been filed at the American consulate in Rotterdam. In May 1940, German bombs destroyed the consulate, and the files with it. Otto had to start again. To get an American visa, a refugee needed sponsors in the United States, affidavits proving that the family would never become a burden on the state, and money for the journey."
+ },
+ {
+  "id": 26,
+  "type": "photo",
+  "params": {
+   "q": "Nathan Straus Jr.",
+   "cap": "Nathan Straus Jr.",
+   "orig": "Nathan Straus Jr.",
+   "sub": "American businessman and official, Otto Frank's friend from university"
+  },
+  "text": "In the spring of 1941, Otto wrote to an old friend from his student days, Nathan Straus Junior, the son of one of the owners of Macy's department store in New York. On the eleventh of June 1941, Straus signed affidavits to sponsor the Frank family."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "THE DOOR CLOSES"
+  },
+  "text": "It was too late. Within days, the American State Department changed its rules. Every application from Nazi-controlled territory would now be checked in Washington. Then, in the summer of 1941, the American consulates in occupied Europe were closed. The road to America was shut."
+ },
+ {
+  "id": 28,
+  "type": "ledger",
+  "params": {
+   "title": "THE PRICE OF A CUBAN VISA · 1941",
+   "rows": "Visa fees and deposit required:at least $2,825;In today's money:about $50,000;Visa issued to Otto Frank:1 December 1941;Germany declares war on the USA:11 December 1941"
+  },
+  "text": "Otto tried Cuba instead. A Cuban visa needed fees and a cash deposit, at least two thousand eight hundred and twenty-five dollars, around fifty thousand dollars in today's money. Edith's brothers in America and Nathan Straus offered to pay. On the first of December 1941, a Cuban visa was issued to Otto Frank. Ten days later, Germany declared war on the United States, and the visa was cancelled."
+ },
+ {
+  "id": 29,
+  "type": "say",
+  "params": {
+   "t": "TRAPPED"
+  },
+  "text": "So the family stayed in Amsterdam. Not because they did not try to leave, and not because they had no friends abroad. They stayed because the world's doors closed faster than the money could be found and the forms could be stamped."
+ },
+ {
+  "id": 30,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO",
+   "b": "THE HIDING PLACE"
+  },
+  "text": "Act two. The hiding place."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "5 JULY 1942",
+   "date": "5 JULY 1942",
+   "dat": "july",
+   "dnote": "AMSTERDAM, NETHERLANDS"
+  },
+  "text": "Amsterdam, the fifth of July 1942. A letter arrives at the Frank family's flat. It is addressed to Margot, who is sixteen. She is ordered to report for what the Germans call labour service in Germany. Everyone knows what such a call-up can mean. The next morning, the whole family disappears."
+ },
+ {
+  "id": 32,
+  "type": "say",
+  "params": {
+   "t": "THE SECRET ANNEX"
+  },
+  "text": "Otto Frank had been preparing for months. At the back of his company's building on the Prinsengracht there was an empty annex, a set of rooms over the warehouse that could not be seen from the street. Piece by piece, furniture and food had been carried in. On the sixth of July 1942, the Franks moved in."
+ },
+ {
+  "id": 33,
+  "type": "say",
+  "params": {
+   "t": "EIGHT PEOPLE"
+  },
+  "text": "A week later, they were joined by Otto's business partner Hermann van Pels, his wife Auguste and their son Peter. In November, a dentist named Fritz Pfeffer moved in as well. Eight people in a few small rooms. During the day, while the warehouse workers were below, they had to whisper and could not flush the toilet."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "THE BOOKCASE"
+  },
+  "text": "In August 1942, a movable bookcase was built in front of the door to the annex. It was made by Johan Voskuijl, the father of one of Otto's young office workers. From the landing, it looked like an ordinary set of shelves full of files."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "THE HELPERS"
+  },
+  "text": "The people in hiding depended completely on their helpers. Miep Gies and her husband Jan. Johannes Kleiman and Victor Kugler, who ran the business. And Bep Voskuijl, who was twenty-three when the hiding began. Every day, they brought food, books and news. If they had been caught, they faced prison or a concentration camp."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "THE COST OF HIDING"
+  },
+  "text": "Hiding cost money. Food was rationed, and eight people who officially did not exist had no ration cards of their own. The helpers bought ration coupons on the black market and shopped in different stores so that no one would notice how much they were buying. Otto's business, now on paper in other people's names, kept running downstairs. Its income helped to feed the hiding place."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "TWO YEARS"
+  },
+  "text": "For more than two years, the eight people lived in the annex. They argued, they studied, they listened to the BBC on the radio downstairs in the evening. Anne fell in love with Peter. Outside, they heard the bells of the Westertoren church, and at night the Allied bombers flying over towards Germany. Burglars broke into the warehouse more than once, and each time the people in hiding feared they would be discovered."
+ },
+ {
+  "id": 38,
+  "type": "say",
+  "params": {
+   "t": "THE DIARY"
+  },
+  "text": "Anne had received a diary for her thirteenth birthday, a few weeks before the family went into hiding. In the annex she wrote almost every day. In the spring of 1944, she heard on a radio broadcast from London that a Dutch minister wanted people to keep their wartime diaries. She began to rewrite hers, hoping to publish it as a book after the war."
+ },
+ {
+  "id": 39,
+  "type": "title",
+  "params": {
+   "a": "OBJECT TWO",
+   "b": "A RECEIPT FOR 37.50 GUILDERS"
+  },
+  "text": "Object two. A receipt for thirty-seven guilders and fifty cents."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "THE DEPORTATIONS"
+  },
+  "text": "While the Franks were hiding, the deportations from the Netherlands ran almost every week. From the summer of 1942, trains left the transit camp at Westerbork, in the north-east of the country, for Auschwitz and later for Sobibor. Dutch trains, run by Dutch railway staff, carried them across the country to the German border. There, German trains took them further east."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "THE JEWISH COUNCIL"
+  },
+  "text": "The Germans forced the Jewish community to help organise its own destruction. A Jewish Council was set up in Amsterdam, which had to pass on German orders, draw up lists and distribute exemptions. Thousands of Jews were held for a time in a former theatre, the Hollandsche Schouwburg, before being taken to the station. Their children were held across the street."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "THE LAST GUILDER"
+  },
+  "text": "Even at Westerbork the robbery continued. New arrivals had to hand over whatever money and valuables they still had to an office of the Liro bank inside the camp. They were given receipts. On paper, it was still their money, held in an account in their name. In reality, by the time they boarded the train east, they owned nothing at all."
+ },
+ {
+  "id": 43,
+  "type": "foot",
+  "params": {
+   "q": "Westerbork transit camp deportation train 1944",
+   "tag": "WESTERBORK · 1944"
+  },
+  "text": "By the spring of 1943, most of the Jews who had not gone into hiding had already been deported. But thousands were still missing from the lists. The German office in charge of emigration, which in reality organised the deportations, needed a new way to find them."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "HEAD MONEY"
+  },
+  "text": "The answer was money. From March 1943, the German authorities paid a reward for every Jew in hiding who was tracked down and handed over. The Dutch called it kopgeld, head money. The rate was seven guilders and fifty cents a person."
+ },
+ {
+  "id": 45,
+  "type": "photo",
+  "params": {
+   "q": "Henneicke Column receipt bounty",
+   "cap": "Bounty receipt",
+   "orig": "Kolonne Henneicke",
+   "sub": "Receipt for the reward paid for five Jews, Amsterdam, 1943"
+  },
+  "text": "Receipts for these payments have survived. One of them, from 1943, shows a payment of thirty-seven guilders and fifty cents for five Jews. Seven fifty times five. Five human beings, written down on a form like a delivery of goods."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "KOLONNE HENNEICKE"
+  },
+  "text": "The most notorious hunters belonged to a unit known as the Henneicke Column, named after one of its leaders, Wim Henneicke. Its members were Dutch. Many of them had worked for a German office that seized Jewish property, and they knew the city and its streets."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "8,000–9,000"
+  },
+  "text": "The Dutch historian Ad van Liempt studied their records. He concluded that the Henneicke Column alone may have caught between eight and nine thousand Jews. They searched houses, followed tips from neighbours, and used informers, among them Jews who had been caught and were forced to betray others to save themselves."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "THE HIDDEN"
+  },
+  "text": "Historians estimate that around twenty-five to thirty thousand Jews went into hiding in the Netherlands. They were called onderduikers, people who dived under. Many paid their hosts for food and shelter, and when their money ran out, some were thrown out or betrayed. Thousands were caught. Every hiding place that was found meant a payment for someone."
+ },
+ {
+  "id": 49,
+  "type": "ledger",
+  "params": {
+   "title": "THE BOUNTY ECONOMY · NETHERLANDS · 1943",
+   "rows": "Reward per Jew:ƒ7.50;Receipt for five Jews:ƒ37.50;Jews caught by the Henneicke Column:8,000–9,000;Bounties at the standard rate:about ƒ60,000–ƒ67,500"
+  },
+  "text": "Put the numbers together. Eight to nine thousand people at seven guilders fifty. Somewhere between sixty and sixty-seven thousand guilders, if every one of them was paid at the standard rate. That is what the lives of thousands of people were worth to the system that hunted them."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "WHY IT WORKED"
+  },
+  "text": "The bounty was small, but it did not need to be large. It turned a hunt into a job. The men were paid for results, and every hiding place they found meant money. The Henneicke Column was disbanded in the autumn of 1943. But arrests of hidden Jews continued, by German police and by Dutch policemen who worked with them."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "THE NETHERLANDS"
+  },
+  "text": "The result was a catastrophe. Of the roughly one hundred and forty thousand Jews who lived in the Netherlands in 1940, about one hundred and seven thousand were deported. Only about five thousand of them came back. Three quarters of the Jews of the Netherlands were murdered, a higher share than anywhere else in Western Europe."
+ },
+ {
+  "id": 52,
+  "type": "title",
+  "params": {
+   "a": "4 AUGUST 1944",
+   "b": "THE ARREST"
+  },
+  "text": "The fourth of August 1944."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "4 AUGUST 1944",
+   "date": "4 AUGUST 1944",
+   "dat": "august",
+   "dnote": "AMSTERDAM, PRINSENGRACHT 263"
+  },
+  "text": "On the morning of the fourth of August 1944, the people in the annex had been in hiding for two years and one month. The Allies had landed in Normandy two months earlier. Anne had written, only three days before, about who she really was. They were beginning to believe they might survive."
+ },
+ {
+  "id": 54,
+  "type": "photo",
+  "params": {
+   "q": "Karl Silberbauer",
+   "cap": "Karl Silberbauer",
+   "orig": "Karl Josef Silberbauer",
+   "sub": "Austrian SS sergeant of the Sicherheitsdienst in Amsterdam, who led the arrest"
+  },
+  "text": "The arrest team was led by an Austrian SS sergeant named Karl Silberbauer, who worked for the German security service in Amsterdam. With him were several Dutch policemen. Silberbauer later said that his superior had received a telephone tip that morning, and had sent him to the Prinsengracht."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "THE ANNEX"
+  },
+  "text": "They found the eight people in hiding. They also arrested two of the helpers, Victor Kugler and Johannes Kleiman. Miep Gies and Bep Voskuijl were not taken. No official German report of the arrest has ever been found."
+ },
+ {
+  "id": 56,
+  "type": "title",
+  "params": {
+   "a": "THE BRIEFCASE",
+   "b": "OBJECT THREE"
+  },
+  "text": "The briefcase."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "THE BRIEFCASE"
+  },
+  "text": "Otto Frank later remembered what Silberbauer did next. He demanded to know where the family kept its valuables. He picked up Otto's briefcase, turned it upside down, and shook its contents onto the floor. Then he filled it with the money and jewellery he had found."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "WHAT FELL OUT"
+  },
+  "text": "What fell out of the briefcase were Anne's papers. Notebooks, loose sheets, the diary itself. To the SS sergeant they were worthless. He was looking for money. He left the papers lying where they fell."
+ },
+ {
+  "id": 59,
+  "type": "say",
+  "params": {
+   "t": "MIEP GIES"
+  },
+  "text": "After the police left, Miep Gies and Bep Voskuijl went up into the annex. They gathered up Anne's writings from the floor. Miep put them in a drawer of her desk, without reading them, and decided to give them back to Anne when she returned."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "PULS"
+  },
+  "text": "A few days later, the German authorities sent a removal company to empty the hiding place. The Amsterdam firm of Abraham Puls cleared the homes of deported Jews across the city. The furniture, the clothes, the household goods were taken away and sent to Germany. In Amsterdam, the firm's name became a verb. To be pulsed meant to have your home emptied."
+ },
+ {
+  "id": 61,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE",
+   "b": "THE LAST TRAIN"
+  },
+  "text": "Act three. The last train."
+ },
+ {
+  "id": 62,
+  "type": "say",
+  "params": {
+   "t": "WESTERBORK"
+  },
+  "text": "On the eighth of August 1944, the eight people from the annex were taken by train to Westerbork. Because they had been caught in hiding, they were classed as criminal cases and put in the punishment barracks. Their heads were shaved. The men and women were separated, and they were set to work breaking open old batteries."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "3 SEPTEMBER 1944",
+   "date": "3 SEPTEMBER 1944",
+   "dat": "september",
+   "dnote": "WESTERBORK, NETHERLANDS"
+  },
+  "text": "On the third of September 1944, a train left Westerbork for Auschwitz with just over one thousand people on board. It was the last transport from Westerbork to Auschwitz. All eight people from the annex were on it. That same day, British troops liberated Brussels. The south of the Netherlands would be free within weeks."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "AUSCHWITZ"
+  },
+  "text": "The train reached Auschwitz-Birkenau after three days. On the ramp, the men and women were separated. Otto Frank never saw his wife and daughters again. Hermann van Pels was murdered in the gas chambers that autumn."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "BERGEN-BELSEN"
+  },
+  "text": "At the end of October 1944, Margot and Anne were sent from Auschwitz to the Bergen-Belsen camp in northern Germany. Their mother, Edith, stayed behind. She died in Auschwitz in January 1945, from hunger and exhaustion."
+ },
+ {
+  "id": 66,
+  "type": "foot",
+  "params": {
+   "q": "Bergen-Belsen liberation April 1945",
+   "tag": "BERGEN-BELSEN · APRIL 1945"
+  },
+  "text": "Bergen-Belsen had no gas chambers, but in the winter of 1944 and 1945 it became a place of mass death. Tens of thousands of prisoners were crowded into the camp, with almost no food and no clean water. Typhus spread through the barracks. Margot and Anne both fell ill. They died in February 1945, Margot first, and Anne a short time after."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "APRIL 1945"
+  },
+  "text": "On the fifteenth of April 1945, British troops entered Bergen-Belsen. They found thousands of unburied bodies, and tens of thousands of starving prisoners. Anne Frank had died only weeks before."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "THE EIGHT"
+  },
+  "text": "Of the eight people from the Secret Annex, only one survived. Otto Frank was found alive in Auschwitz when the Soviet army arrived there on the twenty-seventh of January 1945. Peter van Pels died in the Mauthausen camp in May 1945. His mother Auguste died in Germany or Czechoslovakia that spring. Fritz Pfeffer died in the Neuengamme camp in December 1944. Both helpers who had been arrested, Kugler and Kleiman, survived."
+ },
+ {
+  "id": 69,
+  "type": "say",
+  "params": {
+   "t": "KUGLER AND KLEIMAN"
+  },
+  "text": "After the arrest, Johannes Kleiman and Victor Kugler were held in Amsterdam and then sent to a camp at Amersfoort. Kleiman was released in September 1944 because of his poor health, after help from the Red Cross. Kugler was sent to forced labour. In the spring of 1945, during a march to Germany, he escaped, and hid until the liberation."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "JUNE 1945"
+  },
+  "text": "In June 1945, Otto Frank returned to Amsterdam. He went to the only people he still had, the helpers. He moved in with Miep and Jan Gies. For weeks he searched for news of his daughters. In July 1945, he learned that Margot and Anne were dead."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "THE ANNEX, EMPTY"
+  },
+  "text": "When Otto returned to the Prinsengracht, the business was still there. Kugler, Kleiman and Miep had kept it running. But the annex upstairs was bare. The removal men had taken the furniture, the beds and the clothes. Only a few things were left on the walls: the pencil marks where Otto had measured his daughters' height, and the pictures of film stars that Anne had glued up beside her bed."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "THE DRAWER"
+  },
+  "text": "That day, Miep Gies opened her desk drawer and gave Otto Anne's papers. She had kept them, unread, for almost a year. Here is your daughter Anne's legacy to you, she said."
+ },
+ {
+  "id": 73,
+  "type": "title",
+  "params": {
+   "a": "WHO MADE THE CALL?",
+   "b": "THE INVESTIGATIONS"
+  },
+  "text": "Who made the call?"
+ },
+ {
+  "id": 74,
+  "type": "say",
+  "params": {
+   "t": "THE QUESTION"
+  },
+  "text": "Otto Frank was a careful man. When the war ended, he wanted to know who had betrayed them. In August 1944, someone had told the Germans to look at Prinsengracht two hundred and sixty-three. And if that person had been paid at the standard rate, the eight lives in the annex had earned them sixty guilders."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "WILLEM VAN MAAREN"
+  },
+  "text": "The first suspect was a man named Willem van Maaren. He had started work in the company's warehouse in 1943, after the hiding began. He was curious, he asked questions, and things went missing from the warehouse. The helpers had never trusted him. Anne mentions him in her diary."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "1948"
+  },
+  "text": "In 1948, the Dutch police opened an investigation. Van Maaren denied everything. There was no evidence against him, and the case was closed. In the years that followed, he lived under suspicion until his death."
+ },
+ {
+  "id": 77,
+  "type": "photo",
+  "params": {
+   "q": "Simon Wiesenthal",
+   "cap": "Simon Wiesenthal",
+   "orig": "Simon Wiesenthal",
+   "sub": "Holocaust survivor and Nazi hunter, Vienna"
+  },
+  "text": "Then, in 1958, in the Austrian city of Linz, young protesters disrupted a performance of the play based on the diary, claiming that the whole story was a forgery. The Nazi hunter Simon Wiesenthal decided to find the man who had arrested Anne Frank. If he was alive, nobody could say that the story was invented."
+ },
+ {
+  "id": 78,
+  "type": "say",
+  "params": {
+   "t": "VIENNA · 1963"
+  },
+  "text": "In 1963, Wiesenthal found him. Karl Silberbauer was working as a police inspector in Vienna. When journalists came to his door, he admitted at once that he had arrested Anne Frank. He was suspended from the police, and an investigation was opened. But he was cleared and allowed to return to work."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "\"ONLY HIS DUTY\""
+  },
+  "text": "Silberbauer said he did not know who had made the phone call. Otto Frank, when he was asked, said that Silberbauer had behaved correctly during the arrest. A second Dutch police investigation, in 1963 and 1964, also failed to identify the betrayer."
+ },
+ {
+  "id": 80,
+  "type": "cards",
+  "params": {
+   "title": "THE SUSPECTS",
+   "items": "1 WILLEM VAN MAAREN;2 LENA HARTOG;3 TONNY AHLERS;4 ANS VAN DIJK;5 ARNOLD VAN DEN BERGH"
+  },
+  "text": "Over the decades, the list of suspects grew. Willem van Maaren, the warehouse man. Lena Hartog, the wife of a warehouse worker, who was said to have gossiped about Jews in the building. Tonny Ahlers, a Dutch Nazi who had known Otto Frank. Ans van Dijk, a Jewish woman who worked for the Germans as an informer, and who was executed after the war. And Arnold van den Bergh, a Jewish notary in Amsterdam."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "TONNY AHLERS"
+  },
+  "text": "In 2002, a British writer argued that Tonny Ahlers was the betrayer, and his son said that he believed his father had done it. But in 2003, the Dutch Institute for War Documentation examined the theories about van Maaren, Hartog and Ahlers. Its researchers concluded that none of them stood up to scrutiny."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "ANS VAN DIJK"
+  },
+  "text": "Ans van Dijk was a real informer. After she was caught by the Germans herself, she worked for them, betraying more than a hundred people who were hiding. In 1948 she was executed, the only Dutch woman put to death for war crimes. But no document links her to the Prinsengracht."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "2016 · RATION COUPONS"
+  },
+  "text": "In 2016, the Anne Frank House published a new study. Its researchers pointed out that two men who sold forged ration coupons had worked in the building, and had been arrested in March 1944. Perhaps, they suggested, the police came on the fourth of August to investigate ration fraud or illegal work, and found the people in hiding by chance. The study did not claim to be the final answer. It only showed that betrayal was not the only possibility."
+ },
+ {
+  "id": 84,
+  "type": "say",
+  "params": {
+   "t": "THE PHONE CALL"
+  },
+  "text": "Even the famous telephone call is uncertain. The story comes from Silberbauer himself, told almost twenty years after the war. No record of such a call has ever been found, and nobody else ever confirmed it. The one firm fact is the arrest itself."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "THE COLD CASE · 2022"
+  },
+  "text": "In January 2022, a team led by a retired FBI agent published the results of a six-year cold case investigation. They named a suspect: Arnold van den Bergh, a Jewish notary and a member of the Jewish Council. They argued that he had given the Germans a list of addresses to protect his own family."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "THE BOOK WITHDRAWN"
+  },
+  "text": "The claim went around the world. Then historians took it apart. They showed, among other things, that van den Bergh had himself been in hiding when the Franks were arrested. In March 2022, the Dutch publisher apologised and withdrew the book. The cold case team stood by its work, but said that its conclusion had never been certain."
+ },
+ {
+  "id": 87,
+  "type": "say",
+  "params": {
+   "t": "NOBODY KNOWS"
+  },
+  "text": "So, after eighty years, the honest answer is this. We do not know who betrayed Anne Frank. We do not even know for certain that anyone did. What we do know is how the system worked. It paid by the head, it kept receipts, and it made sure that someone, somewhere, always had a reason to make a phone call."
+ },
+ {
+  "id": 88,
+  "type": "title",
+  "params": {
+   "a": "OBJECT THREE",
+   "b": "A FIRST EDITION OF 3,036 COPIES"
+  },
+  "text": "Object three. A first edition of three thousand and thirty-six copies."
+ },
+ {
+  "id": 89,
+  "type": "say",
+  "params": {
+   "t": "THE MANUSCRIPT"
+  },
+  "text": "Otto Frank read his daughter's diary slowly, a few pages at a time. He had not known her, he said later, the way she appeared in those pages. Friends who read his typed copy told him it had to be published. Several Dutch publishers turned it down."
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "25 JUNE 1947",
+   "date": "25 JUNE 1947",
+   "dat": "june",
+   "dnote": "AMSTERDAM, NETHERLANDS"
+  },
+  "text": "On the twenty-fifth of June 1947, a small Amsterdam publisher called Contact brought out the book under the title Anne had chosen herself: Het Achterhuis, The Secret Annex. The first edition was three thousand and thirty-six copies. It sold out within weeks. A second edition of almost seven thousand copies followed that December."
+ },
+ {
+  "id": 91,
+  "type": "ledger",
+  "params": {
+   "title": "THE DIARY'S AFTERLIFE",
+   "rows": "First Dutch edition, 1947:3,036 copies;Second edition, December 1947:6,830 copies;Translations today:more than 70 languages;Copies sold worldwide:tens of millions"
+  },
+  "text": "Then the book crossed borders. German and French editions appeared in 1950. In 1952, it was published in English as The Diary of a Young Girl. Today it has been translated into more than seventy languages, and tens of millions of copies have been sold. Few books written in the twentieth century have been read by more people."
+ },
+ {
+  "id": 92,
+  "type": "say",
+  "params": {
+   "t": "BROADWAY · 1955"
+  },
+  "text": "In 1955, a play based on the diary opened on Broadway. It won the Pulitzer Prize for drama. In 1959, Hollywood released a film version, which won three Academy Awards. The girl who had whispered for two years in a hidden room became one of the most famous people of the century."
+ },
+ {
+  "id": 93,
+  "type": "say",
+  "params": {
+   "t": "OTTO FRANK"
+  },
+  "text": "Otto Frank devoted the rest of his life to his daughter's diary. He answered thousands of letters from readers around the world. He married again, to Fritzi Geiringer, a survivor of Auschwitz who had lost her own husband and son. In 1952 he moved to Basel, in Switzerland, where his mother and sister lived."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "THE BUSINESS AFTER"
+  },
+  "text": "Otto went back to running his business for a few years after the war. But in the end, his work was the diary. He spent his last decades answering letters, meeting readers and speaking to young people about prejudice."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "ANNE FRANK FONDS · 1963"
+  },
+  "text": "In 1963, Otto set up a charitable foundation in Basel, the Anne Frank Fonds. He left it the copyright in his daughter's writings. The income from the book went to the foundation, and from the foundation to charitable work."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "THE MUSEUM · 1960"
+  },
+  "text": "The building on the Prinsengracht was almost demolished in the 1950s. A campaign saved it. On the third of May 1960, the Anne Frank House opened as a museum. Before the pandemic, it welcomed more than a million visitors a year. Otto asked for the Secret Annex to be left empty, the way it was after the removal men had taken everything away."
+ },
+ {
+  "id": 97,
+  "type": "say",
+  "params": {
+   "t": "WHO OWNS ANNE FRANK?"
+  },
+  "text": "And then came the question that every valuable piece of property eventually raises. Who owns it? In much of Europe, copyright lasts for seventy years after the author's death. Anne Frank died in 1945. By that rule, her diary should have entered the public domain at the start of 2016."
+ },
+ {
+  "id": 98,
+  "type": "say",
+  "params": {
+   "t": "THE CO-AUTHOR"
+  },
+  "text": "The Anne Frank Fonds disagreed. It argued that Otto Frank, who had selected and edited his daughter's texts for the first edition, should be regarded as a co-author of the published book. Otto died in 1980. On that reading, the rights would last far longer. Critics accused the foundation of trying to extend a monopoly. The foundation said it was protecting the integrity of the text."
+ },
+ {
+  "id": 99,
+  "type": "say",
+  "params": {
+   "t": "THE COURTS"
+  },
+  "text": "On the first of January 2016, the original Dutch text was published online anyway, in defiance of the foundation. The disputes went to court in several countries. In 2022, a Dutch court ruled in favour of the Anne Frank House and a Dutch research institute in a case brought by the foundation over a scholarly edition. Eight decades after her death, lawyers were still arguing over who owns Anne Frank's words."
+ },
+ {
+  "id": 100,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE OF A WORD"
+  },
+  "text": "Why does it matter so much? Because Anne Frank's name is now worth money. Her diary sells every year in dozens of countries. There are films, plays, graphic novels and school editions. Each of them needs permission, and each permission has a price. A girl who was priced at seven guilders fifty became the centre of a global publishing business."
+ },
+ {
+  "id": 101,
+  "type": "title",
+  "params": {
+   "a": "THE OTHER BILL",
+   "b": "RESTITUTION"
+  },
+  "text": "The other bill."
+ },
+ {
+  "id": 102,
+  "type": "say",
+  "params": {
+   "t": "AFTER THE WAR"
+  },
+  "text": "What about the money that was taken? After the war, the Dutch state set up procedures for Jews and their heirs to reclaim their property. The process was slow and bureaucratic. Some survivors returning from the camps were even charged arrears of ground rent and fines on homes that had been taken from them while they were away."
+ },
+ {
+  "id": 103,
+  "type": "say",
+  "params": {
+   "t": "THE LIRO AFFAIR"
+  },
+  "text": "In the 1990s, it emerged that officials of the Dutch body that had taken over the Liro records had kept some looted valuables for themselves. The scandal led to new investigations. In the late 1990s and early 2000s, the Dutch government, banks, insurers and the stock exchange agreed to pay restitution to the Jewish community, more than half a century after the theft."
+ },
+ {
+  "id": 104,
+  "type": "say",
+  "params": {
+   "t": "THE RAILWAYS"
+  },
+  "text": "And the trains? For decades, the Dutch railway company said little about its role. Then a Holocaust survivor named Salo Muller, whose parents had been deported on Dutch trains, demanded compensation. In 2018, the railway company agreed to pay. Each survivor of the transports was offered fifteen thousand euros. The company had earned, by one estimate, the equivalent of about two and a half million euros from the transports during the war."
+ },
+ {
+  "id": 105,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILLS, PAID AND UNPAID",
+   "rows": "Bounty for each hidden Jew:ƒ7.50;Cuban visa, fees and deposit:$2,825;Dutch Jews murdered:about 102,000;Railway compensation per survivor (2018):€15,000"
+  },
+  "text": "Here is the final ledger. Seven fifty for every hidden Jew. A Cuban visa costing more than two thousand eight hundred dollars, cancelled ten days after it was issued. About one hundred and two thousand Dutch Jews murdered. And, more than seventy years later, fifteen thousand euros for each survivor of the trains."
+ },
+ {
+  "id": 106,
+  "type": "title",
+  "params": {
+   "a": "WHO BETRAYED ANNE FRANK?",
+   "b": "THE ANSWER"
+  },
+  "text": "Who betrayed Anne Frank? The answer."
+ },
+ {
+  "id": 107,
+  "type": "say",
+  "params": {
+   "t": "NOT ONE PERSON"
+  },
+  "text": "Perhaps one person made a phone call on the morning of the fourth of August 1944. Perhaps nobody did, and the police came for something else. We may never know. But the question, who betrayed Anne Frank, may be too small for what really happened."
+ },
+ {
+  "id": 108,
+  "type": "say",
+  "params": {
+   "t": "A SYSTEM"
+  },
+  "text": "She was betrayed by a system. By a law that made her a criminal for being born. By a bank that took her family's savings, and a market that bought the shares. By a reward of seven guilders fifty that turned neighbours into hunters. By trains that ran on time. And by the countries that closed their doors when her father was still trying to buy his family a way out."
+ },
+ {
+  "id": 109,
+  "type": "say",
+  "params": {
+   "t": "THE HELPERS"
+  },
+  "text": "And yet the same story has another side. Miep Gies, Jan Gies, Johannes Kleiman, Victor Kugler, Bep Voskuijl and her father risked their lives for two years, for no reward at all. In the economy of occupation, where a Jew had a price, they paid with their own safety to keep eight people alive. Miep Gies, for the rest of her life, refused to be called a hero."
+ },
+ {
+  "id": 110,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE"
+  },
+  "text": "The Germans priced Anne Frank at seven guilders and fifty cents. Her diary has since earned more than any bounty hunter could have imagined, and it has been read by more people than any order that condemned her. The receipts of the hunters are kept in archives. Her words are read in schools across the world."
+ },
+ {
+  "id": 111,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "Every war sends a bill. Some of it is paid in money, years later, by governments and companies who say they are sorry. But most of it is paid at the time, by people like a fifteen-year-old girl in a hidden room, who wanted to be a writer, and who wrote in her diary that she wanted to go on living even after her death. This has been The Debt of War. Every war sends a bill."
+ }
+]
