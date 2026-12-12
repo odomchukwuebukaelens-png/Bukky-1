@@ -1,0 +1,888 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "BERLIN · NOVEMBER 1923",
+   "date": "NOVEMBER 1923",
+   "dat": "november",
+   "dnote": "BERLIN, WEIMAR REPUBLIC"
+  },
+  "text": "Berlin, November 1923. A woman walks into a bakery with a laundry basket full of banknotes. She wants one loaf of bread. The price this morning is two hundred billion marks. By the evening it will be higher. Before the war, the same loaf cost less than one mark."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "4,200,000,000,000"
+  },
+  "text": "On the twentieth of November, one American dollar costs four point two trillion marks. Four, followed by twelve digits. Factory workers are paid twice a day and run to the shops during their lunch break, before their wages lose half their value. Children build towers out of bundles of money. Housewives burn banknotes in the stove, because they are cheaper than firewood."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "WHO IS TO BLAME?"
+  },
+  "text": "In a country where money has turned into paper, everyone is looking for someone to blame. The government blames France and the reparations. The French blame German cheating. And on the streets of Munich, a thirty-four-year-old war veteran with a small moustache has a simpler answer. He tells the crowds in the beer halls that all of this is the work of the Jews."
+ },
+ {
+  "id": 3,
+  "type": "photo",
+  "params": {
+   "q": "Adolf Hitler 1923",
+   "cap": "Adolf Hitler",
+   "orig": "Adolf Hitler",
+   "sub": "Leader of the National Socialist German Workers' Party, 1923"
+  },
+  "text": "His name is Adolf Hitler. In November 1923, his party is still a regional sect in Bavaria. But the inflation gives him an audience. Millions of Germans have lost their savings, and they want to know who stole them. Hitler gives them a name. That name is a lie. And this film is about how that lie was built, out of real numbers."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · 1914–1923",
+   "rows": "Dollar in July 1914:4.2 marks;Dollar in January 1923:about 17,000 marks;Dollar on 20 November 1923:4,200,000,000,000 marks;Share of Jews in Germany's population:less than 1%"
+  },
+  "text": "Here is the bill. In July 1914, one dollar cost four point two marks. In January 1923, about seventeen thousand. On the twentieth of November, four point two trillion. And the people blamed for it made up less than one percent of the population."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "WHY DID HITLER BLAME",
+   "b": "THE JEWS FOR GERMANY'S MONEY?"
+  },
+  "text": "Why did Hitler blame the Jews for Germany's money? And who really emptied the savings of a nation?"
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "FOLLOW THE MONEY"
+  },
+  "text": "Today we will follow the money. How Germany paid for the First World War. Who printed the banknotes, and why. Who lost everything in 1923, and who got rich. And how a story about Jewish bankers became the founding myth of a movement that would murder six million people. This is The Debt of War."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A WAR BOND;2 A BANKNOTE FOR ONE HUNDRED TRILLION;3 A PAMPHLET ABOUT INTEREST"
+  },
+  "text": "Three objects tell this story. A war bond, bought by a patriotic family in 1916. A banknote for one hundred trillion marks, printed in 1924. And a pamphlet about interest, written by a Munich engineer, which Hitler read in 1919."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "HOW TO READ THIS FILM"
+  },
+  "text": "As always, we look at history through money. Money leaves a trail: debts, printing orders, exchange rates and price lists. That trail leads somewhere very different from where Hitler pointed. Behind every number in this story there are real people, and real victims."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE ·",
+   "b": "THE WAR ON CREDIT"
+  },
+  "text": "Act one. The war on credit."
+ },
+ {
+  "id": 10,
+  "type": "foot",
+  "params": {
+   "q": "German army 1914 mobilization",
+   "tag": "GERMANY · 1914"
+  },
+  "text": "August 1914. Germany goes to war expecting to be home by Christmas. Nobody has planned for a war that will last four years and cost more than any war in history. The question of how to pay for it is answered in the simplest way possible: borrow now, and make the enemy pay later."
+ },
+ {
+  "id": 11,
+  "type": "photo",
+  "params": {
+   "q": "Karl Helfferich",
+   "cap": "Karl Helfferich",
+   "orig": "Karl Theodor Helfferich",
+   "sub": "State Secretary of the Treasury, 1915–1916"
+  },
+  "text": "Karl Helfferich, the state secretary of the Treasury, says it openly in parliament. The burden of the war should fall on the defeated enemies. Germany will not raise its taxes much. Instead, it will sell bonds to its own citizens, and the Reichsbank will cover the rest by printing money."
+ },
+ {
+  "id": 12,
+  "type": "doc",
+  "params": {
+   "title": "KARL HELFFERICH IN THE REICHSTAG · AUGUST 1915",
+   "body": "The instigators of this war;have earned the lead weight of billions;may they drag it through the decades;not we"
+  },
+  "text": "In August 1915 he puts it even more bluntly. The instigators of this war, he tells the Reichstag, have earned the lead weight of billions. Let them, not us, drag it through the decades to come. The whole financial plan of the German Empire rests on one assumption: victory. Nobody prepares a plan for defeat."
+ },
+ {
+  "id": 13,
+  "type": "title",
+  "params": {
+   "a": "OBJECT 1 ·",
+   "b": "A WAR BOND"
+  },
+  "text": "Our first object. A war bond."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "NINE WAR LOANS"
+  },
+  "text": "Between 1914 and 1918, the German government issues nine war loans. Posters show soldiers, eagles and steel helmets. Schoolchildren collect money in their classrooms. Churches, banks and town halls urge everyone to subscribe. Buying a war bond is a patriotic duty. It is also, people are told, a safe investment: five percent interest, guaranteed by the Reich."
+ },
+ {
+  "id": 15,
+  "type": "ledger",
+  "params": {
+   "title": "THE WAR LOANS · 1914–1918",
+   "rows": "Number of war loans:9;Raised from German citizens:about 98 billion marks;Interest promised:5%;Share of war costs covered by taxes:roughly one tenth"
+  },
+  "text": "Nine loans. Around ninety-eight billion marks raised from ordinary Germans. Five percent interest a year. Only a small share of the war, roughly a tenth by most estimates, is paid for with taxes. The rest is debt: owed by the state to its own people."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "THE PRINTING PRESS"
+  },
+  "text": "And whatever the bonds cannot cover, the Reichsbank prints. The law that tied the mark to gold is suspended on the fourth of August, 1914. From then on, government debt can simply be turned into banknotes. By the end of the war, the amount of money in circulation has grown about fivefold. Prices have roughly doubled, and the mark has lost half its value against the dollar."
+ },
+ {
+  "id": 17,
+  "type": "foot",
+  "params": {
+   "q": "World War I trench warfare Somme 1916",
+   "tag": "THE SOMME · 1916"
+  },
+  "text": "At the front, the war turns into a slaughter. At the Somme, at Verdun, in Flanders. Two million German soldiers will not come home. One of the men who survive is an Austrian-born corporal in a Bavarian regiment, a messenger on the Western Front. His name is Adolf Hitler."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "THE JEWISH CENSUS · 1916"
+  },
+  "text": "In October 1916, the Prussian War Ministry orders a count of how many Jews are serving at the front. Antisemitic politicians claim that Jews are shirking, hiding in offices and getting rich on war contracts. The census is a humiliation for German Jews. Its results are never published."
+ },
+ {
+  "id": 19,
+  "type": "ledger",
+  "params": {
+   "title": "GERMAN JEWS IN THE WAR",
+   "rows": "Jews who served:about 100,000;Served at the front:about 80,000;Killed:about 12,000;Decorated for bravery:more than 30,000"
+  },
+  "text": "Later research gives the real numbers. About a hundred thousand German Jews serve in the war, some eighty thousand of them at the front. Around twelve thousand are killed. Many thousands are decorated. Among them is Lieutenant Hugo Gutmann, the Jewish officer who recommended a corporal named Hitler for the Iron Cross, First Class."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "THE JEWS AND THE WAR ECONOMY"
+  },
+  "text": "At the same time, some Jewish businessmen do hold important posts in the war economy. Walther Rathenau, head of the electrical giant AEG, organizes the supply of raw materials for the army. Albert Ballin runs the great Hamburg shipping line. For antisemites, this is proof enough. Every shortage, every high price, every war profit is blamed on the Jews."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "THE HINDENBURG PROGRAM · 1916"
+  },
+  "text": "In 1916, the new army leadership under Hindenburg and Ludendorff demands that armaments production be doubled, whatever the cost. Factories receive enormous contracts with generous prices. Some industrialists make fortunes. Steel, coal and chemical companies report record profits, while ordinary families queue for turnips in the winter of 1916."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "NOVEMBER 1918"
+  },
+  "text": "In the autumn of 1918, the German army collapses. On the ninth of November, the Kaiser abdicates and flees to the Netherlands. A republic is proclaimed in Berlin. Two days later, an armistice is signed in a railway carriage in the forest of Compiègne. Germany has lost the war."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "THE STAB IN THE BACK"
+  },
+  "text": "But German soil was never occupied. Many soldiers march home in good order, and they are greeted as undefeated. Soon a legend spreads: the army was never beaten in the field. It was stabbed in the back at home, by socialists, by strikers, by profiteers. And above all, the legend says, by the Jews."
+ },
+ {
+  "id": 24,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO ·",
+   "b": "THE PAMPHLET"
+  },
+  "text": "Act two. The pamphlet."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "MUNICH · 1919",
+   "date": "1919",
+   "dat": "year",
+   "dnote": "MUNICH, BAVARIA"
+  },
+  "text": "Munich, 1919. The city is in chaos. In November 1918, a revolution has overthrown the Bavarian king. In the spring of 1919, a short-lived Soviet republic is crushed by the army and the right-wing Freikorps, with hundreds killed. Several of the revolutionary leaders were Jews, and the right never lets anyone forget it."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "CORPORAL HITLER"
+  },
+  "text": "Adolf Hitler is still in the army, with nowhere else to go. In the summer of 1919, the army's political department sends him on a training course. He is to learn how to lecture soldiers against Bolshevism. One of the speakers on that course is a civil engineer named Gottfried Feder."
+ },
+ {
+  "id": 27,
+  "type": "title",
+  "params": {
+   "a": "OBJECT 3 ·",
+   "b": "A PAMPHLET ABOUT INTEREST"
+  },
+  "text": "Our third object, out of order, because this is where Hitler's version of the story begins. A pamphlet about interest."
+ },
+ {
+  "id": 28,
+  "type": "doc",
+  "params": {
+   "title": "GOTTFRIED FEDER · 1919",
+   "body": "Manifesto for the Breaking;of the Bondage of Interest;Productive capital: good;Grasping capital: evil"
+  },
+  "text": "Feder's pamphlet has a long title: Manifesto for the Breaking of the Bondage of Interest. His idea sounds simple. There are two kinds of capital. Productive capital, which builds factories and farms. And grasping capital, which lives on interest and speculation. The first, Feder says, is German. The second, by implication, is Jewish."
+ },
+ {
+  "id": 29,
+  "type": "say",
+  "params": {
+   "t": "AN OLD LIE IN A NEW SUIT"
+  },
+  "text": "It is an ancient prejudice in modern clothes. For centuries, Christian Europe had barred Jews from owning land and joining guilds, and then condemned them for working in moneylending and trade, the jobs they were allowed to do. Feder turns that history into an economic theory. Hitler later writes that, after hearing Feder, he knew he had found the key to the whole problem."
+ },
+ {
+  "id": 30,
+  "type": "doc",
+  "params": {
+   "title": "HITLER'S FIRST POLITICAL LETTER · 16 SEPTEMBER 1919",
+   "body": "Antisemitism of reason;The power of money;The dance around the golden calf;Final aim: the removal of the Jews altogether"
+  },
+  "text": "On the sixteenth of September, 1919, Hitler writes a letter for his army superiors, in reply to a question from another soldier. It is the first political text we have from him. He calls for an antisemitism of reason. He accuses the Jews of worshipping money, the dance around the golden calf. And he names his final aim: the removal of the Jews altogether."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "THE GERMAN WORKERS' PARTY"
+  },
+  "text": "That same September, the army sends him to observe a tiny group called the German Workers' Party. Feder is one of its speakers. Hitler joins. Within months, he is its star orator. In February 1920, in the great hall of the Hofbräuhaus in Munich, he presents the party's program. The party is renamed the National Socialist German Workers' Party."
+ },
+ {
+  "id": 32,
+  "type": "photo",
+  "params": {
+   "q": "Paul von Hindenburg 1919",
+   "cap": "Paul von Hindenburg",
+   "orig": "Paul von Beneckendorff und von Hindenburg",
+   "sub": "Field Marshal, Chief of the General Staff 1916–1919"
+  },
+  "text": "In November 1919, the stab-in-the-back legend receives its most powerful voice. Field Marshal Paul von Hindenburg, the hero of the war, testifies before a parliamentary committee investigating the defeat. Reading from a prepared statement, he declares that the German army was stabbed in the back. He names no Jews. He does not need to. The far right fills in the blank."
+ },
+ {
+  "id": 33,
+  "type": "ledger",
+  "params": {
+   "title": "THE NSDAP PROGRAM · 24 FEBRUARY 1920",
+   "rows": "Point 4:No Jew can be a member of the nation;Point 11:Abolition of unearned income · breaking of interest slavery;Point 12:Confiscation of all war profits;Point 18:Death penalty for usurers and profiteers"
+  },
+  "text": "Look at the program. Point four: no Jew can be a member of the nation. Point eleven: the abolition of income not earned by work, the breaking of interest slavery, Feder's slogan. Point twelve: confiscation of war profits. Point eighteen: the death penalty for usurers and profiteers. Money and Jews are tied together from the very first page."
+ },
+ {
+  "id": 34,
+  "type": "foot",
+  "params": {
+   "q": "Treaty of Versailles signing 1919",
+   "tag": "VERSAILLES · 28 JUNE 1919"
+  },
+  "text": "Meanwhile, the victorious Allies present their bill. On the twenty-eighth of June, 1919, in the Hall of Mirrors at Versailles, German delegates sign the peace treaty. Germany loses territory, its colonies, most of its army and navy. And Article 231 declares Germany and its allies responsible for the loss and damage of the war."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "ARTICLE 231"
+  },
+  "text": "In Germany it is called the war guilt clause, and it is hated across the whole political spectrum. It is the legal basis for reparations. But the treaty does not yet say how much Germany will have to pay. That number is left to a special commission. For two years, nobody knows the size of the bill."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "THE MARK SLIDES"
+  },
+  "text": "The mark keeps sliding. In 1919 and 1920, the new republic has to pay for demobilization, for war pensions, for millions of widows and invalids, for food imports. Taxes are raised, but never enough. The deficit is covered, again, by the Reichsbank. At the start of 1920, the dollar costs around sixty marks."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "THE KAPP PUTSCH · MARCH 1920",
+   "date": "13 MARCH 1920",
+   "dat": "march",
+   "dnote": "BERLIN"
+  },
+  "text": "In March 1920, Freikorps troops march into Berlin and try to overthrow the republic, in what becomes known as the Kapp Putsch. The army refuses to defend the government. It is saved by a general strike: millions of workers simply stop working, and after four days the putsch collapses. Hitler, who flies to Berlin during the putsch and arrives just as it collapses, draws a lesson. Next time, he will need the masses on his side."
+ },
+ {
+  "id": 38,
+  "type": "photo",
+  "params": {
+   "q": "Matthias Erzberger",
+   "cap": "Matthias Erzberger",
+   "orig": "Matthias Erzberger",
+   "sub": "Reich Minister of Finance, 1919–1920"
+  },
+  "text": "One man tries to stop the slide with taxes. Matthias Erzberger, a Catholic politician, becomes finance minister in 1919. He creates a national tax system, raises taxes on income and wealth, and makes the rich pay for the war at last. The right hates him for it, and for having signed the armistice of 1918."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "26 AUGUST 1921",
+   "date": "26 AUGUST 1921",
+   "dat": "august",
+   "dnote": "BAD GRIESBACH, BLACK FOREST"
+  },
+  "text": "On the twenty-sixth of August, 1921, while out walking in the Black Forest, Erzberger is shot dead by two former naval officers. They belong to the same terror group that will kill Rathenau ten months later. The man who tried to pay for the war with taxes is murdered first."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "THE LONDON SCHEDULE · MAY 1921",
+   "date": "5 MAY 1921",
+   "dat": "may",
+   "dnote": "LONDON"
+  },
+  "text": "In May 1921, the Allies finally send the bill. It is called the London Schedule of Payments. Germany is given an ultimatum: accept within six days, or the Ruhr, the industrial heart of the country, will be occupied. The German government accepts."
+ },
+ {
+  "id": 41,
+  "type": "ledger",
+  "params": {
+   "title": "THE LONDON SCHEDULE · 1921",
+   "rows": "Total nominally:132 billion gold marks;A and B bonds (to be paid):50 billion;C bonds (largely on paper):82 billion;Annual payments:2 billion plus 26% of exports"
+  },
+  "text": "The headline figure is a hundred and thirty-two billion gold marks. In reality, most of it is a political fiction. Eighty-two billion are in so-called C bonds, which nobody expects ever to be issued. The real debt is about fifty billion, payable at around two billion gold marks a year, plus a quarter of the value of German exports."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "WAS IT PAYABLE?"
+  },
+  "text": "Historians still argue about whether Germany could have paid. The real burden was heavy, but not impossible: a few percent of national income each year. But almost nobody in Germany is willing to pay. Every political party, from the Communists to the far right, treats reparations as an injustice to be resisted."
+ },
+ {
+  "id": 43,
+  "type": "photo",
+  "params": {
+   "q": "Walther Rathenau",
+   "cap": "Walther Rathenau",
+   "orig": "Walther Rathenau",
+   "sub": "Minister of Reconstruction 1921, Foreign Minister 1922"
+  },
+  "text": "The man who tries to make the system work is Walther Rathenau, the industrialist who had organized raw materials in the war. He becomes minister of reconstruction, and then foreign minister. His policy is called fulfilment: pay what can be paid, and prove that the rest is impossible. He is also the most prominent Jew in German politics."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "\"THE GOD-DAMNED JEWISH SOW\""
+  },
+  "text": "The far right hates him for both reasons. In beer halls and student fraternities, they sing a song calling for his murder, with a line about shooting down Walther Rathenau, the god-damned Jewish sow. For the antisemites, a Jewish foreign minister paying reparations is the proof of everything they believe."
+ },
+ {
+  "id": 45,
+  "type": "say",
+  "params": {
+   "t": "24 JUNE 1922",
+   "date": "24 JUNE 1922",
+   "dat": "june",
+   "dnote": "BERLIN-GRUNEWALD"
+  },
+  "text": "On the morning of the twenty-fourth of June, 1922, Rathenau is driven to work in an open car through the Berlin suburb of Grunewald. Another car pulls alongside. One young man fires a submachine gun. Another throws a hand grenade. Rathenau dies within minutes. The killers belong to a secret right-wing terror group called Organisation Consul."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "THE MARKET'S VERDICT"
+  },
+  "text": "Hundreds of thousands march in protest across Germany. But the money markets give their own verdict. If Germany's foreign minister can be murdered in broad daylight, who will lend to this country? In the months after the assassination, the mark goes into free fall."
+ },
+ {
+  "id": 47,
+  "type": "ledger",
+  "params": {
+   "title": "THE COLLAPSE BEGINS · 1922",
+   "rows": "Dollar in January 1922:about 190 marks;Dollar in July 1922:about 490 marks;Dollar in December 1922:about 7,600 marks;Change in one year:about 40 times"
+  },
+  "text": "In January 1922, a dollar costs about a hundred and ninety marks. By July, almost five hundred. By December, around seven thousand six hundred. In one year, the mark has lost about ninety-seven percent of its value. And the worst is still to come."
+ },
+ {
+  "id": 48,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE ·",
+   "b": "THE YEAR OF ZEROS"
+  },
+  "text": "Act three. The year of zeros."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "11 JANUARY 1923",
+   "date": "11 JANUARY 1923",
+   "dat": "january",
+   "dnote": "ESSEN, THE RUHR"
+  },
+  "text": "On the eleventh of January, 1923, French and Belgian troops march into the Ruhr. The official reason: Germany has fallen behind on its deliveries of coal and timber, including a shortfall of telegraph poles. The real aim is to take the payments by force, straight from the mines and the steelworks."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "PASSIVE RESISTANCE"
+  },
+  "text": "Berlin answers with passive resistance. Miners, railway workers and officials in the Ruhr are told to stop working for the occupiers. The government promises to keep paying their wages. But the Ruhr produces most of Germany's coal and steel. Now it produces nothing, and the state has to support millions of people with no income at all."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "ESSEN · 31 MARCH 1923",
+   "date": "31 MARCH 1923",
+   "dat": "march",
+   "dnote": "ESSEN, KRUPP WORKS"
+  },
+  "text": "On the thirty-first of March, 1923, French soldiers arrive at the Krupp works in Essen to requisition vehicles. Thousands of workers gather in protest. The soldiers open fire. Thirteen workers are killed. Their funeral becomes a national day of mourning, and the hatred of France reaches its peak."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "SCHLAGETER"
+  },
+  "text": "In May, the French execute a former Freikorps fighter named Albert Leo Schlageter for sabotaging railway lines in the Ruhr. He had been a member of a Nazi front organisation. The Nazis turn him into their first great martyr. The occupation feeds nationalism, and nationalism feeds the extremists."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "HOW DO YOU PAY FOR IT?"
+  },
+  "text": "How do you pay for that? With taxes that nobody can collect? With loans that nobody will give? There is only one way left. The Reichsbank prints. And in 1923, it prints on a scale the world has never seen."
+ },
+ {
+  "id": 54,
+  "type": "photo",
+  "params": {
+   "q": "Rudolf Havenstein",
+   "cap": "Rudolf Havenstein",
+   "orig": "Rudolf von Havenstein",
+   "sub": "President of the Reichsbank, 1908–1923"
+  },
+  "text": "The president of the Reichsbank is Rudolf Havenstein, a conscientious Prussian civil servant who has run the bank since before the war. He proudly reports to parliament that the bank's printing capacity is being expanded, so that it can keep up with demand. He sees no contradiction. Prices are rising, so people need more money."
+ },
+ {
+  "id": 55,
+  "type": "ledger",
+  "params": {
+   "title": "THE MONEY FACTORY · 1923",
+   "rows": "Printing firms working for the Reichsbank:more than 130;Paper mills supplying banknote paper:about 30;Printing presses running day and night:about 1,700;Highest banknote issued:100 trillion marks"
+  },
+  "text": "By the autumn of 1923, more than a hundred and thirty private printing firms are working for the Reichsbank, alongside its own presses. Some thirty paper mills supply the paper. Around seventeen hundred presses run day and night. Banknotes are printed on one side only, to save time. The highest denomination will be one hundred trillion marks."
+ },
+ {
+  "id": 56,
+  "type": "title",
+  "params": {
+   "a": "OBJECT 2 ·",
+   "b": "100 TRILLION MARKS"
+  },
+  "text": "Our second object. A banknote for one hundred trillion marks."
+ },
+ {
+  "id": 57,
+  "type": "photo",
+  "params": {
+   "q": "100 trillion mark banknote 1924",
+   "cap": "Reichsbanknote · 100 Billionen Mark",
+   "orig": "Hundert Billionen Mark",
+   "sub": "Printed February 1924, the highest denomination ever issued in Germany"
+  },
+  "text": "Look at it. One hundred trillion marks. In German, hundert Billionen. Printed in February 1924, it is the largest banknote ever issued in Germany. By then, after the currency reform, it was worth about twenty-four American dollars. A few years earlier, it would have bought the entire German economy many times over."
+ },
+ {
+  "id": 58,
+  "type": "foot",
+  "params": {
+   "q": "Berlin street life 1920s",
+   "tag": "BERLIN · 1927"
+  },
+  "text": "In the cities, life becomes a race against the clock. Wages are paid daily, then twice a day. Workers hand bundles of notes over the factory fence to their wives, who run to buy whatever they can before the next price rise. Restaurant prices change between ordering and paying. People buy anything that keeps its value: furniture, pianos, tools, jewellery."
+ },
+ {
+  "id": 59,
+  "type": "ledger",
+  "params": {
+   "title": "THE PRICE OF BREAD IN BERLIN",
+   "rows": "1918:0.63 marks;End of 1922:about 160 marks;January 1923:about 250 marks;November 1923:about 200,000,000,000 marks"
+  },
+  "text": "The price of a loaf of bread in Berlin tells the story. Sixty-three pfennigs in 1918. Around a hundred and sixty marks at the end of 1922. About two hundred and fifty in January 1923. And two hundred billion marks in November. The postage for a single letter rises into the billions."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "THE MIDDLE CLASS"
+  },
+  "text": "For the middle class, it is a catastrophe. Teachers, officials, doctors, small shopkeepers, pensioners. People who had saved all their lives, who had bought war bonds out of patriotism, who had put money aside for their daughters' dowries. Their savings are wiped out. A lifetime of thrift now buys a tram ticket."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "DOLLAR TOURISTS"
+  },
+  "text": "For anyone with foreign currency, Germany becomes absurdly cheap. Foreign visitors stay in luxury hotels, eat in the best restaurants and buy antiques for a few dollars. One American journalist, Ernest Hemingway, writes from across the border about Frenchmen crossing over to Germany to eat cheap pastries. Germans watch foreigners buy up their country, and their anger grows."
+ },
+ {
+  "id": 62,
+  "type": "say",
+  "params": {
+   "t": "WHAT HAPPENED TO THE WAR BOND"
+  },
+  "text": "Remember our first object, the war bond. A family that put ten thousand marks into war loans in 1916 still owns, on paper, ten thousand marks, plus interest. In November 1923, that sum would not buy a single match. The Reich has repaid its debt to its own citizens in worthless paper."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "EMERGENCY MONEY"
+  },
+  "text": "Towns, companies and even churches start printing their own emergency money, called Notgeld. There are thousands of different issues: paper, cardboard, leather, silk, porcelain, even coins made of coal. Some are beautifully designed, and collectors buy them abroad. Shopkeepers refuse paper money altogether and ask for butter, eggs or dollars."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "JEWISH SAVERS"
+  },
+  "text": "And here is a detail Hitler never mentioned. Jewish families lost their savings too. Most German Jews were not bankers. They were shopkeepers, doctors, lawyers, clerks, craftsmen: exactly the middle class that the inflation destroyed. The endowments of Jewish communities, which paid for schools, hospitals and old people's homes, were wiped out like everyone else's."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "THE WINNERS"
+  },
+  "text": "But inflation does not destroy everyone. It moves wealth. Anyone who owes money in marks sees the debt melt away. Farmers pay off their mortgages with a few sacks of grain. Landlords pay off their buildings. Companies that borrowed from the Reichsbank repay their loans in worthless paper months later. And the biggest debtor of all is the German state."
+ },
+ {
+  "id": 66,
+  "type": "photo",
+  "params": {
+   "q": "Hugo Stinnes",
+   "cap": "Hugo Stinnes",
+   "orig": "Hugo Dieter Stinnes",
+   "sub": "Industrialist, the \"King of the Ruhr\""
+  },
+  "text": "The most famous winner is Hugo Stinnes, an industrialist from the Ruhr. He borrows heavily in marks, buys real assets, and repays the loans when the money is worthless. By 1923 he controls well over a thousand companies: mines, steelworks, shipping lines, hotels, newspapers, paper mills. Foreign newspapers call him the new emperor of Germany. Hugo Stinnes was not Jewish."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "THE SPECULATORS"
+  },
+  "text": "Of course, there are speculators everywhere. Currency dealers, black marketeers, foreign tourists buying up Germany for a handful of dollars. Some of them are Jews. Most of them are not. But the antisemitic press, and the Nazi Party above all, points only at the Jews, and especially at the poor Jewish refugees from Eastern Europe living in the crowded streets of Berlin."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "THE JEWISH BANKERS"
+  },
+  "text": "Were there Jewish bankers? Yes. Jews had been prominent in German private banking for more than a century: the Warburgs in Hamburg, the Mendelssohns and the Bleichröders in Berlin. But by the 1920s, German finance was dominated by large joint-stock banks like the Deutsche Bank and the Dresdner Bank. And the institution that printed the money, the Reichsbank, was a state bank, run by a Prussian civil servant."
+ },
+ {
+  "id": 69,
+  "type": "photo",
+  "params": {
+   "q": "Max Warburg",
+   "cap": "Max Warburg",
+   "orig": "Max Moritz Warburg",
+   "sub": "Hamburg banker, M. M. Warburg & Co."
+  },
+  "text": "The most famous Jewish banker of the time, Max Warburg of Hamburg, had been an adviser to the German delegation at Versailles, fighting against the reparations. Less than twenty years later, the Nazis would force him out of his own bank and drive him into exile in New York."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "THE SCHEUNENVIERTEL · 5 NOVEMBER 1923",
+   "date": "5 NOVEMBER 1923",
+   "dat": "november",
+   "dnote": "BERLIN, SCHEUNENVIERTEL"
+  },
+  "text": "On the fifth of November, 1923, a rumor spreads among the unemployed waiting for their benefit money in Berlin. They are told that Eastern European Jews have bought up the money meant for them. Thousands of people storm into the Scheunenviertel, a poor Jewish quarter near Alexanderplatz."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "THE FIRST POGROM"
+  },
+  "text": "They loot Jewish shops, beat men with long beards and tear off their clothes. The police arrive late. For two days, the violence continues. At least one person is killed and many are injured. It is one of the worst antisemitic riots in modern German history, and it happens not in a village, but in the capital of a democratic republic."
+ },
+ {
+  "id": 72,
+  "type": "foot",
+  "params": {
+   "q": "Nazi party rally Munich 1923",
+   "tag": "NAZI PARTY · MUNICH · EARLY 1920s"
+  },
+  "text": "In Bavaria, Hitler's party is growing fast on the anger of the inflation. Membership rises from a few thousand to around fifty-five thousand in 1923. His speeches attack the Weimar Republic, the November criminals who signed the armistice, the reparations, and the Jews. The inflation, he says, is a deliberate plot to ruin the German people."
+ },
+ {
+  "id": 73,
+  "type": "title",
+  "params": {
+   "a": "ACT FOUR ·",
+   "b": "THE BEER HALL"
+  },
+  "text": "Act four. The beer hall."
+ },
+ {
+  "id": 74,
+  "type": "say",
+  "params": {
+   "t": "8 NOVEMBER 1923",
+   "date": "8 NOVEMBER 1923",
+   "dat": "november",
+   "dnote": "MUNICH, BÜRGERBRÄUKELLER"
+  },
+  "text": "On the evening of the eighth of November, 1923, three thousand people are listening to a speech by the head of the Bavarian government in a Munich beer hall, the Bürgerbräukeller. Suddenly, armed storm troopers surround the building. Hitler bursts into the hall, fires a pistol into the ceiling, and declares that the national revolution has begun."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "THE MARCH"
+  },
+  "text": "He has the support of General Erich Ludendorff, the most famous German commander of the war. Hitler's plan is to take Munich, and then march on Berlin, like Mussolini's march on Rome a year earlier. But during the night, the Bavarian leaders slip away and turn against him."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "9 NOVEMBER 1923",
+   "date": "9 NOVEMBER 1923",
+   "dat": "november",
+   "dnote": "MUNICH, ODEONSPLATZ"
+  },
+  "text": "On the morning of the ninth of November, Hitler, Ludendorff and some two thousand supporters march through the centre of Munich. At the Odeonsplatz, a line of Bavarian state police blocks their way. Shots are fired. Within a minute, fourteen putschists and four policemen lie dead. Hitler falls to the ground, dislocates his shoulder, and flees. Two days later he is arrested."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "THE RENTENMARK · 15 NOVEMBER 1923",
+   "date": "15 NOVEMBER 1923",
+   "dat": "november",
+   "dnote": "BERLIN"
+  },
+  "text": "Six days after the putsch, in Berlin, the government does something that will remove Hitler's best argument for years. On the fifteenth of November, 1923, it introduces a new currency, the Rentenmark. It is backed, on paper, by a mortgage on German land and industry. Its supply is strictly limited."
+ },
+ {
+  "id": 78,
+  "type": "ledger",
+  "params": {
+   "title": "THE CURRENCY REFORM · NOVEMBER 1923",
+   "rows": "1 Rentenmark:1,000,000,000,000 paper marks;1 US dollar:4.2 Rentenmark;Rentenmarks issued:capped at 2.4 billion;Credit to the government:strictly limited"
+  },
+  "text": "The exchange rate is staggering in its simplicity. One Rentenmark equals one trillion old paper marks. And a dollar costs four point two Rentenmarks: exactly what it had cost in marks in 1914. The printing presses stop. The government's credit is capped. Almost overnight, prices stabilize."
+ },
+ {
+  "id": 79,
+  "type": "photo",
+  "params": {
+   "q": "Hjalmar Schacht",
+   "cap": "Hjalmar Schacht",
+   "orig": "Hjalmar Horace Greeley Schacht",
+   "sub": "Currency commissioner 1923, President of the Reichsbank from 1924"
+  },
+  "text": "The man in charge is a banker named Hjalmar Schacht, appointed currency commissioner. Rudolf Havenstein, the Reichsbank president who had printed the money, dies suddenly on the twentieth of November, the very day the rate is fixed. Schacht replaces him. Years later, Schacht will finance Hitler's rearmament."
+ },
+ {
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "THE TRIAL"
+  },
+  "text": "In February 1924, Hitler goes on trial for high treason in Munich. The judges are sympathetic. He turns the courtroom into a stage, attacking the November criminals and the Jews, and the newspapers print every word. He is sentenced to five years in a fortress prison, the minimum. He serves about nine months."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "THE RENTENMARK MIRACLE"
+  },
+  "text": "The stabilization works far better than anyone expected. Within weeks, there is food in the shops again. People who hoarded goods start selling. Workers are paid weekly again, in money that keeps its value. The miracle has a cost: unemployment rises, and the savings that were lost are never restored. But the inflation is over."
+ },
+ {
+  "id": 82,
+  "type": "photo",
+  "params": {
+   "q": "Landsberg prison Hitler cell 1924",
+   "cap": "Landsberg am Lech · 1924",
+   "orig": "Festung Landsberg",
+   "sub": "Hitler's prison, where he dictated Mein Kampf"
+  },
+  "text": "In his comfortable cell at Landsberg, receiving visitors and gifts, Hitler dictates a book. It will be called Mein Kampf, My Struggle. In it, the inflation, the war, the defeat, the revolution and the reparations are all woven into one story, with one villain. The Jew, he writes, is behind the stock exchange and behind Bolshevism at the same time."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "THE CONTRADICTION"
+  },
+  "text": "The contradiction does not bother him. The Jews, in his telling, are both capitalist bankers and communist revolutionaries. Both the rich who exploit the workers and the agitators who incite them. A conspiracy theory does not need to be consistent. It needs to explain everything, and to point at someone."
+ },
+ {
+  "id": 84,
+  "type": "title",
+  "params": {
+   "a": "ACT FIVE ·",
+   "b": "THE LIE THAT PAID"
+  },
+  "text": "Act five. The lie that paid."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "THE GOLDEN TWENTIES"
+  },
+  "text": "For the next five years, the lie does not sell. With the Dawes Plan of 1924, reparations are reduced and spread out, and American loans pour into Germany. The economy recovers. Berlin becomes the capital of cinema, cabaret and modern architecture. In the election of 1928, the Nazis win just two point six percent of the vote."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "THE YOUNG PLAN · 1929"
+  },
+  "text": "In 1929, a new agreement, the Young Plan, cuts reparations again and spreads the payments over fifty-nine years, until 1988. The nationalist right launches a referendum against it, calling it the enslavement of the German people. The referendum fails badly. But it gives Hitler national publicity, money from conservative allies, and respectability among the old elites."
+ },
+ {
+  "id": 87,
+  "type": "foot",
+  "params": {
+   "q": "Berlin Symphony of a Great City 1927",
+   "tag": "BERLIN · 1927 · \"SYMPHONY OF A GREAT CITY\""
+  },
+  "text": "These are the years of the film Berlin, Symphony of a Great City: crowded streets, trams, factories and dance halls. A modern country, in a hurry to forget the war. But the prosperity rests on short-term American credit. If the Americans ever want their money back, it can collapse."
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "OCTOBER 1929"
+  },
+  "text": "In October 1929, Wall Street crashes. American banks recall their loans. German companies go bankrupt, banks fail, and unemployment rises to six million. This time there is no inflation. Prices fall. But the fear that the money could vanish again, as it did in 1923, haunts every German family."
+ },
+ {
+  "id": 89,
+  "type": "ledger",
+  "params": {
+   "title": "THE NAZI VOTE · 1928–1932",
+   "rows": "May 1928:2.6%;September 1930:18.3%;July 1932:37.3%;November 1932:33.1%"
+  },
+  "text": "Now the lie pays. Two point six percent in 1928. Eighteen point three percent in 1930. Thirty-seven point three percent in July 1932, making the Nazis the largest party in the Reichstag. On the thirtieth of January, 1933, Adolf Hitler is appointed chancellor of Germany."
+ },
+ {
+  "id": 90,
+  "type": "foot",
+  "params": {
+   "q": "Nazi boycott of Jewish shops 1 April 1933",
+   "tag": "GERMANY · APRIL 1933 · BOYCOTT OF JEWISH SHOPS"
+  },
+  "text": "Two months later, on the first of April, 1933, storm troopers stand outside Jewish shops across Germany with signs telling Germans not to buy from Jews. It is the first nationwide action against the Jews. The economic war that Feder's pamphlet had promised has begun."
+ },
+ {
+  "id": 91,
+  "type": "say",
+  "params": {
+   "t": "THE BILL REVERSED"
+  },
+  "text": "In the years that follow, the Nazi state does to German Jews exactly what it accused them of doing to Germany. It takes their savings, their businesses, their homes, their art and their gold. Through special taxes, forced sales and confiscations, it strips more than half a million people of almost everything they own. We told that story in the first film of this series."
+ },
+ {
+  "id": 92,
+  "type": "doc",
+  "params": {
+   "title": "HITLER IN THE REICHSTAG · 30 JANUARY 1939",
+   "body": "If international finance Jewry;inside and outside Europe;should succeed in plunging the nations;once more into a world war;the result will be;the annihilation of the Jewish race in Europe"
+  },
+  "text": "On the thirtieth of January, 1939, Hitler stands in the Reichstag and makes what he calls a prophecy. If international finance Jewry should plunge the nations into another world war, the result will be the annihilation of the Jewish race in Europe. Twenty years after Feder's pamphlet, the lie about money has become a death sentence."
+ },
+ {
+  "id": 93,
+  "type": "title",
+  "params": {
+   "a": "WHO REALLY",
+   "b": "EMPTIED THE SAVINGS?"
+  },
+  "text": "So, who really emptied the savings of a nation?"
+ },
+ {
+  "id": 94,
+  "type": "ledger",
+  "params": {
+   "title": "WHO PAID FOR 1923",
+   "rows": "War paid for by:loans and the printing press;Biggest debtor freed of debts:the German state;Biggest private winners:industrialists like Hugo Stinnes;Blamed:less than 1% of the population"
+  },
+  "text": "The money trail is clear. The war was paid for with loans and the printing press. The largest debtor freed by the inflation was the German state itself. The largest private winners were industrialists with debts in marks, like Hugo Stinnes. And the blame fell on a minority of less than one percent."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "THE ANSWER"
+  },
+  "text": "Why did Hitler blame the Jews for Germany's money? Because the truth was unbearable. The truth was that the German Empire had gambled the savings of its own citizens on winning the war, lost the bet, and then let its currency burn rather than admit it. A villain was easier to accept than that. And the Jews had been cast as that villain for centuries."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "THE COST OF A LIE"
+  },
+  "text": "The inflation of 1923 cost German families their savings. The lie about it cost six million Jewish lives, and the lives of tens of millions more in the war it helped to start. No reparations bill in history ever came close to that."
+ },
+ {
+  "id": 97,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "This was The Debt of War. If you want to see more stories about the money behind history, subscribe to the channel. And tell us in the comments: in your country, who gets blamed when the money stops working?"
+ }
+]

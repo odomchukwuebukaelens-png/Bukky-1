@@ -57,7 +57,7 @@ if __name__ == "__main__":
         for i, r in enumerate(res[:NDL]):
             fn = f"{outdir}/{re.sub(r'[^A-Za-z0-9]+', '_', q)[:50]}_{i}.jpg"
             if not (os.path.exists(fn) and valid(fn)):
-                time.sleep(2.5)
+                time.sleep(PAUSE)
                 try:
                     open(fn, "wb").write(get(r["thumb"]))
                     if not valid(fn): os.remove(fn); print("bad img", q); continue
