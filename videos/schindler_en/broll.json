@@ -219,32 +219,32 @@
     "cropb": 0.08
    },
    {
-    "foot": [
-     "sudeten38.mp4",
-     349
-    ],
-    "cropb": 0.08
+    "file": "Sudetenland_1938_Hitler_0.jpg",
+    "title": "File:Sudetenland Medal.PNG",
+    "page": "https://commons.wikimedia.org/wiki/File:Sudetenland_Medal.PNG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Realismadder 15:10, December 31, 2007(UTC)"
    }
   ]
  },
  "14": {
   "foot": [
    "sudeten38.mp4",
-   358
+   349
   ],
   "cropb": 0.08,
   "more": [
    {
     "foot": [
      "sudeten38.mp4",
-     367
+     358
     ],
     "cropb": 0.08
    },
    {
     "foot": [
      "sudeten38.mp4",
-     376
+     367
     ],
     "cropb": 0.08
    }
@@ -255,14 +255,14 @@
    {
     "foot": [
      "sudeten38.mp4",
-     421
+     376
     ],
     "cropb": 0.08
    },
    {
     "foot": [
      "sudeten38.mp4",
-     430
+     421
     ],
     "cropb": 0.08
    }
@@ -271,21 +271,21 @@
  "16": {
   "foot": [
    "sudeten38.mp4",
-   439
+   430
   ],
   "cropb": 0.08,
   "more": [
    {
     "foot": [
      "sudeten38.mp4",
-     448
+     439
     ],
     "cropb": 0.08
    },
    {
     "foot": [
      "sudeten38.mp4",
-     457
+     448
     ],
     "cropb": 0.08
    }
@@ -294,21 +294,21 @@
  "17": {
   "foot": [
    "sudeten38.mp4",
-   466
+   457
   ],
   "cropb": 0.08,
   "more": [
    {
     "foot": [
      "sudeten38.mp4",
-     475
+     466
     ],
     "cropb": 0.08
    },
    {
     "foot": [
      "sudeten38.mp4",
-     484
+     475
     ],
     "cropb": 0.08
    }
@@ -338,9 +338,9 @@
   ],
   "more": [
    {
-    "file": "Hans_Frank_1.jpg",
-    "title": "File:Hans Frank en Friedrich Alpers.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Hans_Frank_en_Friedrich_Alpers.jpg",
+    "file": "Wawel_castle_1940_German_0.jpg",
+    "title": "File:Wehrmacht soldiers with Teutonic banners, Wawel Castle 1940.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wehrmacht_soldiers_with_Teutonic_banners,_Wawel_Castle_1940.jpg",
     "license": "Public domain",
     "artist": "Unknown author"
    },
@@ -353,11 +353,11 @@
   ]
  },
  "20": {
-  "file": "Krakow_1939_German_occupation_1.jpg",
-  "title": "File:01940 3 2 0 - 2869 53050 Członkowie zarządu Polskiego Banku Emisyjnego u gubernatora Hansa Franka.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:01940_3_2_0_-_2869_53050_Cz%C5%82onkowie_zarz%C4%85du_Polskiego_Banku_Emisyjnego_u_gubernatora_Hansa_Franka.jpg",
-  "license": "CC0",
-  "artist": "Otto Rosner",
+  "file": "Hans_Frank_1.jpg",
+  "title": "File:Hans Frank en Friedrich Alpers.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hans_Frank_en_Friedrich_Alpers.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author",
   "more": [
    {
     "foot": [
@@ -366,11 +366,11 @@
     ]
    },
    {
-    "file": "Hans_Frank_2.jpg",
-    "title": "File:General Siegfried Haenicke and Governor Hans Frank in Spala.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:General_Siegfried_Haenicke_and_Governor_Hans_Frank_in_Spala.jpg",
-    "license": "Public domain",
-    "artist": "Onbekend."
+    "file": "Krakow_1939_German_occupation_1.jpg",
+    "title": "File:01940 3 2 0 - 2869 53050 Członkowie zarządu Polskiego Banku Emisyjnego u gubernatora Hansa Franka.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:01940_3_2_0_-_2869_53050_Cz%C5%82onkowie_zarz%C4%85du_Polskiego_Banku_Emisyjnego_u_gubernatora_Hansa_Franka.jpg",
+    "license": "CC0",
+    "artist": "Otto Rosner"
    }
   ]
  },
@@ -381,15 +381,16 @@
   ],
   "more": [
    {
-    "foot": [
-     "nazistrike43.mp4",
-     1742
-    ]
+    "file": "Hans_Frank_2.jpg",
+    "title": "File:General Siegfried Haenicke and Governor Hans Frank in Spala.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:General_Siegfried_Haenicke_and_Governor_Hans_Frank_in_Spala.jpg",
+    "license": "Public domain",
+    "artist": "Onbekend."
    },
    {
     "foot": [
      "nazistrike43.mp4",
-     1750
+     1742
     ]
    }
   ]
@@ -397,19 +398,19 @@
  "22": {
   "foot": [
    "nazistrike43.mp4",
-   1758
+   1750
   ],
   "more": [
    {
     "foot": [
      "nazistrike43.mp4",
-     1766
+     1758
     ]
    },
    {
     "foot": [
      "nazistrike43.mp4",
-     1774
+     1766
     ]
    }
   ]
@@ -417,19 +418,19 @@
  "23": {
   "foot": [
    "nazistrike43.mp4",
-   1854
+   1774
   ],
   "more": [
    {
     "foot": [
      "nazistrike43.mp4",
-     1862
+     1854
     ]
    },
    {
     "foot": [
      "nazistrike43.mp4",
-     1870
+     1862
     ]
    }
   ]
@@ -437,13 +438,13 @@
  "24": {
   "foot": [
    "nazistrike43.mp4",
-   1878
+   1870
   ],
   "more": [
    {
     "foot": [
      "nazistrike43.mp4",
-     1886
+     1878
     ]
    }
   ]
@@ -451,13 +452,13 @@
  "25": {
   "foot": [
    "nazistrike43.mp4",
-   1894
+   1886
   ],
   "more": [
    {
     "foot": [
      "nazistrike43.mp4",
-     1902
+     1894
     ]
    }
   ]
@@ -470,41 +471,41 @@
   "artist": "Pymouss",
   "more": [
    {
-    "file": "Krakow_Lipowa_street_0.jpg",
-    "title": "File:Lipowa Street, Kraków, 2013.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Lipowa_Street,_Krak%C3%B3w,_2013.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Slawojar2"
+    "file": "Schindler_factory_museum_Krakow_1.jpg",
+    "title": "File:Names of Jews Saved by Schindler with Items of Metalware - Krakow 1939-1945 Museum - In Oskar Schindler's Factory - Krakow - Poland (9192848553).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Names_of_Jews_Saved_by_Schindler_with_Items_of_Metalware_-_Krakow_1939-1945_Museum_-_In_Oskar_Schindler%27s_Factory_-_Krakow_-_Poland_(9192848553).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Adam Jones from Kelowna, BC, Canada"
    },
+   {
+    "file": "Schindler_factory_museum_Krakow_2.jpg",
+    "title": "File:Oskar Schindler's Desk - Krakow 1939-1945 Museum - In Oskar Schindler's Factory - Krakow - Poland (9192803985).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oskar_Schindler%27s_Desk_-_Krakow_1939-1945_Museum_-_In_Oskar_Schindler%27s_Factory_-_Krakow_-_Poland_(9192803985).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Adam Jones from Kelowna, BC, Canada"
+   }
+  ]
+ },
+ "28": {
+  "file": "Krakow_Lipowa_street_0.jpg",
+  "title": "File:Lipowa Street, Kraków, 2013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lipowa_Street,_Krak%C3%B3w,_2013.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Slawojar2",
+  "more": [
    {
     "file": "Krakow_ghetto_1941_1.jpg",
     "title": "File:German plan of the ghetto, Preserved parts of the ghetto wall, Kraków, Poland.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:German_plan_of_the_ghetto,_Preserved_parts_of_the_ghetto_wall,_Krak%C3%B3w,_Poland.jpg",
     "license": "CC0",
     "artist": "Generalgouvernement"
-   }
-  ]
- },
- "28": {
-  "file": "Krakow_ghetto_wall_0.jpg",
-  "title": "File:Kraków Ghetto wall 62 Limanowskiego Street.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Ghetto_wall_62_Limanowskiego_Street.jpg",
-  "license": "CC BY-SA 3.0 pl",
-  "artist": "Adrian Grycuk",
-  "more": [
-   {
-    "file": "Krakow_ghetto_1942_1.jpg",
-    "title": "File:020220316 194316 Jüdischer Wohnbezirk in Krakau, 1942.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:020220316_194316_J%C3%BCdischer_Wohnbezirk_in_Krakau,_1942.jpg",
-    "license": "CC0",
-    "artist": "Generalgouvernement"
    },
    {
-    "file": "Krakow_Podgorze_Ghetto_Heroes_Square_1.jpg",
-    "title": "File:Pharmacy Pod Orłem, Tadeusz Pankiewicz commemorative plaque, 18 Bohaterów Getta (Ghetto Heroes) square, Podgórze, Kraków, Poland.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Pharmacy_Pod_Or%C5%82em,_Tadeusz_Pankiewicz_commemorative_plaque,_18_Bohater%C3%B3w_Getta_(Ghetto_Heroes)_square,_Podg%C3%B3rze,_Krak%C3%B3w,_Poland.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Zygmunt Put"
+    "file": "Krakow_ghetto_wall_0.jpg",
+    "title": "File:Kraków Ghetto wall 62 Limanowskiego Street.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Ghetto_wall_62_Limanowskiego_Street.jpg",
+    "license": "CC BY-SA 3.0 pl",
+    "artist": "Adrian Grycuk"
    }
   ]
  },
@@ -515,11 +516,11 @@
   ],
   "more": [
    {
-    "file": "Leopold_Pfefferberg_2.jpg",
-    "title": "File:Jewish Police Węgrów.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Jewish_Police_W%C4%99gr%C3%B3w.jpg",
-    "license": "Public domain",
-    "artist": "unknown"
+    "file": "Krakow_ghetto_1942_1.jpg",
+    "title": "File:020220316 194316 Jüdischer Wohnbezirk in Krakau, 1942.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:020220316_194316_J%C3%BCdischer_Wohnbezirk_in_Krakau,_1942.jpg",
+    "license": "CC0",
+    "artist": "Generalgouvernement"
    },
    {
     "foot": [
@@ -530,11 +531,11 @@
   ]
  },
  "30": {
-  "file": "Krakow_ghetto_1942_2.jpg",
-  "title": "File:Ghetto Krakau.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ghetto_Krakau.jpg",
-  "license": "Public domain",
-  "artist": "Scanned von Benutzer--Radzuweit",
+  "file": "Krakow_Podgorze_Ghetto_Heroes_Square_1.jpg",
+  "title": "File:Pharmacy Pod Orłem, Tadeusz Pankiewicz commemorative plaque, 18 Bohaterów Getta (Ghetto Heroes) square, Podgórze, Kraków, Poland.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pharmacy_Pod_Or%C5%82em,_Tadeusz_Pankiewicz_commemorative_plaque,_18_Bohater%C3%B3w_Getta_(Ghetto_Heroes)_square,_Podg%C3%B3rze,_Krak%C3%B3w,_Poland.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Zygmunt Put",
   "more": [
    {
     "foot": [
@@ -543,11 +544,11 @@
     ]
    },
    {
-    "file": "Krakow_ghetto_1941_2.jpg",
-    "title": "File:020220313 111916 Judenwohngebiet, 1941, Krakau.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:020220313_111916_Judenwohngebiet,_1941,_Krakau.jpg",
-    "license": "CC0",
-    "artist": "Generalgouvernement"
+    "file": "Leopold_Pfefferberg_2.jpg",
+    "title": "File:Jewish Police Węgrów.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jewish_Police_W%C4%99gr%C3%B3w.jpg",
+    "license": "Public domain",
+    "artist": "unknown"
    }
   ]
  },
@@ -560,11 +561,11 @@
     ]
    },
    {
-    "file": "Krakow_Podgorze_Ghetto_Heroes_Square_0.jpg",
-    "title": "File:Pharmacy Pod Orlem (under the Eagle), 18 Bohaterow Getta (Ghetto Heroes) square, Podgórze, Krakow, Poland.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Pharmacy_Pod_Orlem_(under_the_Eagle),_18_Bohaterow_Getta_(Ghetto_Heroes)_square,_Podg%C3%B3rze,_Krakow,_Poland.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Zygmunt Put Zetpe0202"
+    "file": "Krakow_ghetto_1942_2.jpg",
+    "title": "File:Ghetto Krakau.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ghetto_Krakau.jpg",
+    "license": "Public domain",
+    "artist": "Scanned von Benutzer--Radzuweit"
    }
   ]
  },
@@ -575,79 +576,81 @@
   ],
   "more": [
    {
-    "foot": [
-     "westerbork44.mp4",
-     624
-    ]
+    "file": "Krakow_ghetto_1941_2.jpg",
+    "title": "File:020220313 111916 Judenwohngebiet, 1941, Krakau.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:020220313_111916_Judenwohngebiet,_1941,_Krakau.jpg",
+    "license": "CC0",
+    "artist": "Generalgouvernement"
    }
   ]
  },
  "33": {
   "foot": [
    "westerbork44.mp4",
-   638
+   624
   ],
   "more": [
    {
+    "file": "Krakow_Podgorze_Ghetto_Heroes_Square_0.jpg",
+    "title": "File:Pharmacy Pod Orlem (under the Eagle), 18 Bohaterow Getta (Ghetto Heroes) square, Podgórze, Krakow, Poland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pharmacy_Pod_Orlem_(under_the_Eagle),_18_Bohaterow_Getta_(Ghetto_Heroes)_square,_Podg%C3%B3rze,_Krakow,_Poland.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Zygmunt Put Zetpe0202"
+   },
+   {
     "foot": [
      "westerbork44.mp4",
-     652
+     638
     ]
-   },
+   }
+  ]
+ },
+ "34": {
+  "foot": [
+   "westerbork44.mp4",
+   652
+  ],
+  "more": [
    {
     "foot": [
      "krakow3641.mp4",
      51
     ],
     "cropb": 0.2
-   }
-  ]
- },
- "34": {
-  "foot": [
-   "krakow3641.mp4",
-   58
-  ],
-  "cropb": 0.2,
-  "more": [
+   },
+   {
+    "foot": [
+     "krakow3641.mp4",
+     58
+    ],
+    "cropb": 0.2
+   },
    {
     "foot": [
      "krakow3641.mp4",
      65
     ],
     "cropb": 0.2
-   },
-   {
-    "foot": [
-     "krakow3641.mp4",
-     72
-    ],
-    "cropb": 0.2
-   },
-   {
-    "foot": [
-     "westerbork44.mp4",
-     90
-    ]
    }
   ]
  },
  "35": {
   "foot": [
-   "westerbork44.mp4",
-   104
+   "krakow3641.mp4",
+   72
   ],
+  "cropb": 0.2,
   "more": [
    {
     "foot": [
      "westerbork44.mp4",
-     118
+     90
     ]
    },
    {
     "foot": [
      "westerbork44.mp4",
-     132
+     104
     ]
    }
   ]
@@ -655,21 +658,35 @@
  "36": {
   "foot": [
    "westerbork44.mp4",
-   146
+   118
   ],
   "more": [
    {
     "foot": [
      "westerbork44.mp4",
-     160
+     132
     ]
    },
    {
     "foot": [
-     "dw538.mp4",
-     186
+     "westerbork44.mp4",
+     146
     ]
    },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     160
+    ]
+   }
+  ]
+ },
+ "37": {
+  "foot": [
+   "dw538.mp4",
+   186
+  ],
+  "more": [
    {
     "foot": [
      "dw538.mp4",
@@ -678,7 +695,7 @@
    }
   ]
  },
- "37": {
+ "38": {
   "foot": [
    "westerbork44.mp4",
    266
@@ -689,25 +706,11 @@
      "westerbork44.mp4",
      280
     ]
-   }
-  ]
- },
- "38": {
-  "foot": [
-   "westerbork44.mp4",
-   294
-  ],
-  "more": [
-   {
-    "foot": [
-     "westerbork44.mp4",
-     308
-    ]
    },
    {
     "foot": [
      "westerbork44.mp4",
-     322
+     294
     ]
    }
   ]
@@ -715,19 +718,19 @@
  "39": {
   "foot": [
    "westerbork44.mp4",
-   336
+   308
   ],
   "more": [
    {
     "foot": [
      "westerbork44.mp4",
-     350
+     322
     ]
    },
    {
     "foot": [
      "westerbork44.mp4",
-     364
+     336
     ]
    }
   ]
@@ -735,13 +738,33 @@
  "40": {
   "foot": [
    "westerbork44.mp4",
-   378
+   350
   ],
   "more": [
    {
     "foot": [
      "westerbork44.mp4",
-     392
+     364
+    ]
+   },
+   {
+    "foot": [
+     "westerbork44.mp4",
+     378
+    ]
+   }
+  ]
+ },
+ "41": {
+  "foot": [
+   "westerbork44.mp4",
+   392
+  ],
+  "more": [
+   {
+    "foot": [
+     "nazistrike43.mp4",
+     1902
     ]
    },
    {
@@ -752,12 +775,14 @@
    }
   ]
  },
- "41": {
-  "foot": [
-   "westerbork44.mp4",
-   200
-  ],
+ "42": {
   "more": [
+   {
+    "foot": [
+     "westerbork44.mp4",
+     200
+    ]
+   },
    {
     "foot": [
      "westerbork44.mp4",
@@ -769,33 +794,11 @@
      "westerbork44.mp4",
      228
     ]
-   }
-  ]
- },
- "42": {
-  "more": [
+   },
    {
     "foot": [
      "westerbork44.mp4",
      242
-    ]
-   },
-   {
-    "foot": [
-     "dw538.mp4",
-     150
-    ]
-   },
-   {
-    "foot": [
-     "dw538.mp4",
-     159
-    ]
-   },
-   {
-    "foot": [
-     "dw538.mp4",
-     168
     ]
    }
   ]
@@ -803,13 +806,13 @@
  "43": {
   "foot": [
    "dw538.mp4",
-   177
+   150
   ],
   "more": [
    {
     "foot": [
-     "westerbork44.mp4",
-     170
+     "dw538.mp4",
+     159
     ]
    }
   ]
@@ -1079,41 +1082,41 @@
   "artist": "photo taken by Miaow Miaow in August 2004",
   "more": [
    {
+    "file": "Schindler_s_list_document_1.jpg",
+    "title": "File:Schindler's List as of April 18th, 1945 Page 15.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Schindler%27s_List_as_of_April_18th,_1945_Page_15.jpg",
+    "license": "Public domain",
+    "artist": "Administration of Brünnlitz labor camp"
+   },
+   {
     "file": "Gross_Rosen_concentration_camp_0.jpg",
     "title": "File:Gross Rosen 3.JPG",
     "page": "https://commons.wikimedia.org/wiki/File:Gross_Rosen_3.JPG",
     "license": "CC BY-SA 3.0",
     "artist": "No machine-readable author provided. Lzur assumed (based on copyright claims)."
-   },
-   {
-    "file": "Josef_Leipold_2.jpg",
-    "title": "File:Schindler's List as of April 18th, 1945 Page 17.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Schindler%27s_List_as_of_April_18th,_1945_Page_17.jpg",
-    "license": "Public domain",
-    "artist": "Administration of Brünnlitz labor camp"
    }
   ]
  },
  "61": {
-  "file": "Gross_Rosen_concentration_camp_1.jpg",
-  "title": "File:Gross-Rosen Haupteingang.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Gross-Rosen_Haupteingang.jpg",
-  "license": "CC BY-SA 4.0",
-  "artist": "Gordon Roemhild",
+  "file": "Josef_Leipold_2.jpg",
+  "title": "File:Schindler's List as of April 18th, 1945 Page 17.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Schindler%27s_List_as_of_April_18th,_1945_Page_17.jpg",
+  "license": "Public domain",
+  "artist": "Administration of Brünnlitz labor camp",
   "more": [
+   {
+    "file": "Gross_Rosen_concentration_camp_1.jpg",
+    "title": "File:Gross-Rosen Haupteingang.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gross-Rosen_Haupteingang.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Gordon Roemhild"
+   },
    {
     "file": "Auschwitz_Birkenau_women_1944_0.jpg",
     "title": "File:Bundesarchiv Bild 183-74237-004, KZ Auschwitz-Birkenau, alte Frau und Kinder.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-74237-004,_KZ_Auschwitz-Birkenau,_alte_Frau_und_Kinder.jpg",
     "license": "Public domain",
     "artist": ""
-   },
-   {
-    "file": "Gross_Rosen_concentration_camp_2.jpg",
-    "title": "File:Gross-Rosen Model.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Gross-Rosen_Model.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Gordon Roemhild"
    }
   ]
  },
@@ -1124,11 +1127,11 @@
   ],
   "more": [
    {
-    "file": "Auschwitz_Birkenau_women_1944_2.jpg",
-    "title": "File:Jewish women from Subcarpathian Rus who have been selected for forced labor at Auschwitz-Birkenau.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Jewish_women_from_Subcarpathian_Rus_who_have_been_selected_for_forced_labor_at_Auschwitz-Birkenau.jpg",
-    "license": "Public domain",
-    "artist": "SS photographers Bernhardt Walter/Ernst Hofmann"
+    "file": "Gross_Rosen_concentration_camp_2.jpg",
+    "title": "File:Gross-Rosen Model.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gross-Rosen_Model.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Gordon Roemhild"
    },
    {
     "foot": [
@@ -1139,11 +1142,11 @@
   ]
  },
  "64": {
-  "file": "Auschwitz_Birkenau_women_1944_1.jpg",
-  "title": "File:KZ Auschwitz-Birkenau (Block 10)-01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:KZ_Auschwitz-Birkenau_(Block_10)-01.jpg",
-  "license": "CC BY 2.0",
-  "artist": "Bill Hunt from London, UK",
+  "file": "Auschwitz_Birkenau_women_1944_2.jpg",
+  "title": "File:Jewish women from Subcarpathian Rus who have been selected for forced labor at Auschwitz-Birkenau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jewish_women_from_Subcarpathian_Rus_who_have_been_selected_for_forced_labor_at_Auschwitz-Birkenau.jpg",
+  "license": "Public domain",
+  "artist": "SS photographers Bernhardt Walter/Ernst Hofmann",
   "more": [
    {
     "foot": [
@@ -1152,11 +1155,11 @@
     ]
    },
    {
-    "file": "Brnenec_factory_2.jpg",
-    "title": "File:Vitka 2019 (1) 01.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Vitka_2019_(1)_01.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Jiří Janíček"
+    "file": "Auschwitz_Birkenau_women_1944_1.jpg",
+    "title": "File:KZ Auschwitz-Birkenau (Block 10)-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KZ_Auschwitz-Birkenau_(Block_10)-01.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Bill Hunt from London, UK"
    }
   ]
  },
@@ -1167,15 +1170,16 @@
   ],
   "more": [
    {
-    "foot": [
-     "ausch_ex8556.mp4",
-     288
-    ]
+    "file": "Brnenec_factory_2.jpg",
+    "title": "File:Vitka 2019 (1) 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitka_2019_(1)_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jiří Janíček"
    },
    {
     "foot": [
      "ausch_ex8556.mp4",
-     296
+     288
     ]
    }
   ]
@@ -1183,19 +1187,19 @@
  "66": {
   "foot": [
    "ausch_ex8556.mp4",
-   304
+   296
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8556.mp4",
-     312
+     304
     ]
    },
    {
     "foot": [
      "ausch_ex8556.mp4",
-     320
+     312
     ]
    }
   ]
@@ -1203,19 +1207,19 @@
  "67": {
   "foot": [
    "ausch_ex8556.mp4",
-   352
+   320
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8556.mp4",
-     360
+     352
     ]
    },
    {
     "foot": [
      "ausch_ex8556.mp4",
-     368
+     360
     ]
    }
   ]
@@ -1223,19 +1227,19 @@
  "68": {
   "foot": [
    "ausch_ex8556.mp4",
-   376
+   368
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8556.mp4",
-     384
+     376
     ]
    },
    {
     "foot": [
      "ausch_ex8556.mp4",
-     392
+     384
     ]
    }
   ]
@@ -1245,7 +1249,7 @@
    {
     "foot": [
      "ausch_ex8556.mp4",
-     400
+     392
     ]
    }
   ]
@@ -1253,19 +1257,19 @@
  "70": {
   "foot": [
    "ausch_ex8556.mp4",
-   408
+   400
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8556.mp4",
-     416
+     408
     ]
    },
    {
     "foot": [
      "ausch_ex8556.mp4",
-     432
+     416
     ]
    }
   ]
@@ -1273,13 +1277,13 @@
  "71": {
   "foot": [
    "ausch_ex8556.mp4",
-   440
+   432
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8556.mp4",
-     448
+     440
     ]
    }
   ]
@@ -1287,39 +1291,39 @@
  "72": {
   "foot": [
    "ausch_ex8556.mp4",
-   456
+   448
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8556.mp4",
-     464
+     456
     ]
    },
    {
     "foot": [
      "ausch_ex8556.mp4",
-     472
+     464
     ]
    }
   ]
  },
  "73": {
   "foot": [
-   "ausch_ex8557.mp4",
-   288
+   "ausch_ex8556.mp4",
+   472
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     296
+     288
     ]
    },
    {
     "foot": [
      "ausch_ex8557.mp4",
-     304
+     296
     ]
    }
   ]
@@ -1327,19 +1331,19 @@
  "74": {
   "foot": [
    "ausch_ex8557.mp4",
-   312
+   304
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     320
+     312
     ]
    },
    {
     "foot": [
      "ausch_ex8557.mp4",
-     328
+     320
     ]
    }
   ]
@@ -1347,19 +1351,19 @@
  "75": {
   "foot": [
    "ausch_ex8557.mp4",
-   336
+   328
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     344
+     336
     ]
    },
    {
     "foot": [
      "ausch_ex8557.mp4",
-     352
+     344
     ]
    }
   ]
@@ -1367,19 +1371,19 @@
  "76": {
   "foot": [
    "ausch_ex8557.mp4",
-   360
+   352
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     368
+     360
     ]
    },
    {
     "foot": [
      "ausch_ex8557.mp4",
-     392
+     368
     ]
    }
   ]
@@ -1387,19 +1391,19 @@
  "77": {
   "foot": [
    "ausch_ex8557.mp4",
-   472
+   392
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     480
+     472
     ]
    },
    {
     "foot": [
      "ausch_ex8557.mp4",
-     488
+     480
     ]
    }
   ]
@@ -1409,7 +1413,7 @@
    {
     "foot": [
      "ausch_ex8557.mp4",
-     496
+     488
     ]
    }
   ]
@@ -1417,19 +1421,19 @@
  "79": {
   "foot": [
    "ausch_ex8557.mp4",
-   504
+   496
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     512
+     504
     ]
    },
    {
     "foot": [
      "ausch_ex8557.mp4",
-     520
+     512
     ]
    }
   ]
@@ -1437,19 +1441,19 @@
  "81": {
   "foot": [
    "ausch_ex8557.mp4",
-   528
+   520
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     600
+     528
     ]
    },
    {
     "foot": [
      "ausch_ex8557.mp4",
-     608
+     600
     ]
    }
   ]
@@ -1457,19 +1461,19 @@
  "82": {
   "foot": [
    "ausch_ex8557.mp4",
-   616
+   608
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     624
+     616
     ]
    },
    {
     "foot": [
      "ausch_ex8557.mp4",
-     632
+     624
     ]
    }
   ]
@@ -1477,19 +1481,19 @@
  "83": {
   "foot": [
    "ausch_ex8557.mp4",
-   640
+   632
   ],
   "more": [
    {
     "foot": [
      "ausch_ex8557.mp4",
-     648
+     640
     ]
    },
    {
     "foot": [
-     "dw531.mp4",
-     530
+     "ausch_ex8557.mp4",
+     648
     ]
    }
   ]
@@ -1535,11 +1539,11 @@
     ]
    },
    {
-    "file": "Buenos_Aires_1950s_0.jpg",
-    "title": "File:Newspaper stand in Buenos Aires, by Grete Stern.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Newspaper_stand_in_Buenos_Aires,_by_Grete_Stern.jpg",
+    "file": "Regensburg_1945_1.jpg",
+    "title": "File:Luftbild - Regensburg Bahnhof - 20 April 1945.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Luftbild_-_Regensburg_Bahnhof_-_20_April_1945.jpg",
     "license": "Public domain",
-    "artist": "Grete Stern (1904-1999), from: Buenos Aires Moderno, Ediciones Peuser, Buenos Aires, 1956"
+    "artist": "Unknown author"
    }
   ]
  },
@@ -1550,11 +1554,11 @@
   ],
   "more": [
    {
-    "file": "Buenos_Aires_1950s_1.jpg",
-    "title": "File:Buenos Aires - Retiro - Pasaje Seaver 2.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Retiro_-_Pasaje_Seaver_2.jpg",
+    "file": "Buenos_Aires_1950s_0.jpg",
+    "title": "File:Newspaper stand in Buenos Aires, by Grete Stern.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Newspaper_stand_in_Buenos_Aires,_by_Grete_Stern.jpg",
     "license": "Public domain",
-    "artist": "Unknown author"
+    "artist": "Grete Stern (1904-1999), from: Buenos Aires Moderno, Ediciones Peuser, Buenos Aires, 1956"
    },
    {
     "foot": [
@@ -1565,11 +1569,11 @@
   ]
  },
  "89": {
-  "file": "Mount_Zion_Jerusalem_Catholic_cemetery_0.jpg",
-  "title": "File:Mount Zion Franciscan Cemetery Jerusalem 03326.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Mount_Zion_Franciscan_Cemetery_Jerusalem_03326.JPG",
-  "license": "CC BY-SA 3.0",
-  "artist": "Kenyh",
+  "file": "Buenos_Aires_1950s_1.jpg",
+  "title": "File:Buenos Aires - Retiro - Pasaje Seaver 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Retiro_-_Pasaje_Seaver_2.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author",
   "more": [
    {
     "foot": [
@@ -1578,11 +1582,11 @@
     ]
    },
    {
-    "file": "Oskar_Schindler_grave_Mount_Zion_0.jpg",
-    "title": "File:109162 oskar schindler's grave on mount zion PikiWiki Israel.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:109162_oskar_schindler%27s_grave_on_mount_zion_PikiWiki_Israel.jpg",
-    "license": "CC BY 2.5",
-    "artist": "שלמה רודד"
+    "file": "Yad_Vashem_Avenue_of_the_Righteous_2.jpg",
+    "title": "File:Yad Vashem Holocaust Memorial Avenue of the Righteous Among the Nations (42555601064).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yad_Vashem_Holocaust_Memorial_Avenue_of_the_Righteous_Among_the_Nations_(42555601064).jpg",
+    "license": "CC0",
+    "artist": "Gary Todd from Xinzheng, China"
    }
   ]
  },
@@ -1593,11 +1597,11 @@
   ],
   "more": [
    {
-    "file": "Mount_Zion_Jerusalem_Catholic_cemetery_2.jpg",
-    "title": "File:Holy Land 2022 (1) P341 Mount Zion Franciscan Cemetery polish quarter.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Holy_Land_2022_(1)_P341_Mount_Zion_Franciscan_Cemetery_polish_quarter.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Fallaner"
+    "file": "Svitavy_Schindler_house_1.jpg",
+    "title": "File:Svitavy-Schindler2015c.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Svitavy-Schindler2015c.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ben Skála, Benfoto"
    }
   ]
  },
@@ -1608,10 +1612,28 @@
   ],
   "more": [
    {
+    "file": "Mount_Zion_Jerusalem_Catholic_cemetery_0.jpg",
+    "title": "File:Mount Zion Franciscan Cemetery Jerusalem 03326.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Zion_Franciscan_Cemetery_Jerusalem_03326.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Kenyh"
+   },
+   {
     "foot": [
      "postwar47.mp4",
      108
     ]
+   }
+  ]
+ },
+ "92": {
+  "more": [
+   {
+    "file": "Oskar_Schindler_grave_Mount_Zion_0.jpg",
+    "title": "File:109162 oskar schindler's grave on mount zion PikiWiki Israel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:109162_oskar_schindler%27s_grave_on_mount_zion_PikiWiki_Israel.jpg",
+    "license": "CC BY 2.5",
+    "artist": "שלמה רודד"
    },
    {
     "foot": [
@@ -1621,28 +1643,33 @@
    }
   ]
  },
- "92": {
+ "93": {
+  "file": "Mount_Zion_Jerusalem_Catholic_cemetery_2.jpg",
+  "title": "File:Holy Land 2022 (1) P341 Mount Zion Franciscan Cemetery polish quarter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Holy_Land_2022_(1)_P341_Mount_Zion_Franciscan_Cemetery_polish_quarter.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Fallaner",
   "more": [
    {
     "foot": [
      "postwar47.mp4",
      132
     ]
-   },
-   {
-    "foot": [
-     "postwar47.mp4",
-     144
-    ]
    }
   ]
  },
- "93": {
+ "94": {
   "foot": [
    "postwar47.mp4",
-   156
+   144
   ],
   "more": [
+   {
+    "foot": [
+     "postwar47.mp4",
+     156
+    ]
+   },
    {
     "foot": [
      "postwar47.mp4",
@@ -1651,7 +1678,7 @@
    }
   ]
  },
- "94": {
+ "95": {
   "foot": [
    "postwar47.mp4",
    180
@@ -1662,21 +1689,21 @@
      "postwar47.mp4",
      192
     ]
-   },
-   {
-    "foot": [
-     "postwar47.mp4",
-     204
-    ]
    }
   ]
  },
- "95": {
+ "96": {
   "foot": [
    "postwar47.mp4",
-   216
+   204
   ],
   "more": [
+   {
+    "foot": [
+     "postwar47.mp4",
+     216
+    ]
+   },
    {
     "foot": [
      "postwar47.mp4",
@@ -1685,7 +1712,7 @@
    }
   ]
  },
- "96": {
+ "97": {
   "foot": [
    "postwar47.mp4",
    240
@@ -1705,7 +1732,7 @@
    }
   ]
  },
- "97": {
+ "98": {
   "foot": [
    "postwar47.mp4",
    276
@@ -1725,7 +1752,7 @@
    }
   ]
  },
- "98": {
+ "99": {
   "foot": [
    "postwar47.mp4",
    420
@@ -1736,39 +1763,19 @@
      "postwar47.mp4",
      432
     ]
-   },
-   {
-    "foot": [
-     "postwar47.mp4",
-     444
-    ]
-   }
-  ]
- },
- "99": {
-  "foot": [
-   "postwar47.mp4",
-   456
-  ],
-  "more": [
-   {
-    "foot": [
-     "postwar47.mp4",
-     468
-    ]
    }
   ]
  },
  "100": {
   "foot": [
    "postwar47.mp4",
-   480
+   444
   ],
   "more": [
    {
     "foot": [
      "postwar47.mp4",
-     492
+     456
     ]
    }
   ]
@@ -1780,11 +1787,11 @@
   ],
   "more": [
    {
-    "file": "Leopold_Pfefferberg_0.jpg",
-    "title": "File:Faculty and students in the Jewish high school in Czestochowa, June 1939.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Faculty_and_students_in_the_Jewish_high_school_in_Czestochowa,_June_1939.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Author Unknown; this photo was also given to Yad Vashem and United States Holoucast Memorial Museum"
+    "file": "Thomas_Keneally_0.jpg",
+    "title": "File:Thomas Keneally Festival Cine Sidney (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Thomas_Keneally_Festival_Cine_Sidney_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Eva Rinaldi"
    },
    {
     "foot": [
@@ -1795,11 +1802,11 @@
   ]
  },
  "103": {
-  "file": "Emilie_Schindler_0.jpg",
-  "title": "File:Emilie Schindler.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Emilie_Schindler.jpg",
-  "license": "Attribution",
-  "artist": "Dr. José Rosenberg",
+  "file": "Leopold_Pfefferberg_0.jpg",
+  "title": "File:Faculty and students in the Jewish high school in Czestochowa, June 1939.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Faculty_and_students_in_the_Jewish_high_school_in_Czestochowa,_June_1939.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Author Unknown; this photo was also given to Yad Vashem and United States Holoucast Memorial Museum",
   "more": [
    {
     "foot": [
@@ -1808,20 +1815,20 @@
     ]
    },
    {
-    "file": "Emilie_Schindler_2.jpg",
-    "title": "File:ErikaRosenbergmitEmilieSchindler.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:ErikaRosenbergmitEmilieSchindler.jpg",
-    "license": "Attribution",
-    "artist": "Dr. José Rosenberg"
+    "file": "Steven_Spielberg_1.jpg",
+    "title": "File:MKr25402 Steven Spielberg (Berlinale 2023).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MKr25402_Steven_Spielberg_(Berlinale_2023).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Martin Kraft"
    }
   ]
  },
  "104": {
-  "file": "Oskar_Schindler_grave_Mount_Zion_1.jpg",
-  "title": "File:109163 oskar schindler's grave on mount zion PikiWiki Israel.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:109163_oskar_schindler%27s_grave_on_mount_zion_PikiWiki_Israel.jpg",
-  "license": "CC BY 2.5",
-  "artist": "שלמה רודד",
+  "file": "Schindler_s_list_document_2.jpg",
+  "title": "File:Schindler's List as of April 18th, 1945 Page 4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Schindler%27s_List_as_of_April_18th,_1945_Page_4.jpg",
+  "license": "Public domain",
+  "artist": "Administration of Brünnlitz labor camp",
   "more": [
    {
     "foot": [
@@ -1829,6 +1836,37 @@
      290
     ]
    },
+   {
+    "file": "Emilie_Schindler_0.jpg",
+    "title": "File:Emilie Schindler.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Emilie_Schindler.jpg",
+    "license": "Attribution",
+    "artist": "Dr. José Rosenberg"
+   }
+  ]
+ },
+ "105": {
+  "file": "Emilie_Schindler_2.jpg",
+  "title": "File:ErikaRosenbergmitEmilieSchindler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ErikaRosenbergmitEmilieSchindler.jpg",
+  "license": "Attribution",
+  "artist": "Dr. José Rosenberg",
+  "more": [
+   {
+    "file": "Oskar_Schindler_grave_Mount_Zion_1.jpg",
+    "title": "File:109163 oskar schindler's grave on mount zion PikiWiki Israel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:109163_oskar_schindler%27s_grave_on_mount_zion_PikiWiki_Israel.jpg",
+    "license": "CC BY 2.5",
+    "artist": "שלמה רודד"
+   }
+  ]
+ },
+ "106": {
+  "foot": [
+   "pampas.mp4",
+   332
+  ],
+  "more": [
    {
     "file": "Mount_Zion_Jerusalem_Catholic_cemetery_1.jpg",
     "title": "File:Mount Zion Franciscan Cemetery Schindler 03319.JPG",
@@ -1838,27 +1876,19 @@
    }
   ]
  },
- "105": {
-  "file": "Oskar_Schindler_2.jpg",
-  "title": "File:Schindler, Oskar (cropped).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Schindler,_Oskar_(cropped).jpg",
-  "license": "Public domain",
-  "artist": "Unknown author",
-  "more": [
-   {
-    "foot": [
-     "pampas.mp4",
-     332
-    ]
-   }
-  ]
- },
- "106": {
+ "107": {
   "foot": [
    "pampas.mp4",
    346
   ],
   "more": [
+   {
+    "file": "Oskar_Schindler_2.jpg",
+    "title": "File:Schindler, Oskar (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Schindler,_Oskar_(cropped).jpg",
+    "license": "Public domain",
+    "artist": "Unknown author"
+   },
    {
     "foot": [
      "pampas.mp4",
@@ -1867,7 +1897,7 @@
    }
   ]
  },
- "107": {
+ "108": {
   "foot": [
    "pampas.mp4",
    374
@@ -1887,7 +1917,7 @@
    }
   ]
  },
- "108": {
+ "109": {
   "foot": [
    "pampas.mp4",
    416
@@ -1907,7 +1937,7 @@
    }
   ]
  },
- "109": {
+ "111": {
   "foot": [
    "pampas.mp4",
    458
@@ -1927,7 +1957,7 @@
    }
   ]
  },
- "111": {
+ "112": {
   "foot": [
    "pampas.mp4",
    500
@@ -1944,21 +1974,21 @@
      "pampas.mp4",
      528
     ]
-   }
-  ]
- },
- "112": {
-  "foot": [
-   "pampas.mp4",
-   542
-  ],
-  "more": [
+   },
    {
     "foot": [
      "pampas.mp4",
-     556
+     542
     ]
-   },
+   }
+  ]
+ },
+ "113": {
+  "foot": [
+   "pampas.mp4",
+   556
+  ],
+  "more": [
    {
     "foot": [
      "pampas.mp4",
@@ -1973,7 +2003,7 @@
    }
   ]
  },
- "113": {
+ "114": {
   "foot": [
    "pampas.mp4",
    700
@@ -1984,39 +2014,19 @@
      "pampas.mp4",
      714
     ]
-   },
-   {
-    "foot": [
-     "pampas.mp4",
-     728
-    ]
-   }
-  ]
- },
- "114": {
-  "foot": [
-   "pampas.mp4",
-   742
-  ],
-  "more": [
-   {
-    "foot": [
-     "pampas.mp4",
-     756
-    ]
    }
   ]
  },
  "115": {
   "foot": [
    "pampas.mp4",
-   770
+   728
   ],
   "more": [
    {
     "foot": [
      "pampas.mp4",
-     784
+     742
     ]
    }
   ]
