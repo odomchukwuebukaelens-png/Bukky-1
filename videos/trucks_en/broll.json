@@ -298,6 +298,13 @@
    }
   ]
  },
+ "40": {
+  "file": "Ira_Hirschmann_0.jpg",
+  "title": "File:Ira Hirschmann.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AIra_Hirschmann.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
  "41": {
   "foot": [
    "cairo43.mp4",
@@ -460,6 +467,22 @@
   "license": "?",
   "artist": "?"
  },
+ "56": {
+  "file": "Joel_Teitelbaum_0.jpg",
+  "title": "File:JTeitelbaum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AJTeitelbaum.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Kolozsv_r_1944_0.jpg",
+    "title": "File:Cluj-bombings-1944.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACluj-bombings-1944.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
+ },
  "67": {
   "file": "Siege_of_Budapest_1945_2.jpg",
   "title": "File:Bundesarchiv Bild 101I-680-8282A-12A, Budapest, SS-Männer auf der Burg.jpg",
@@ -495,6 +518,13 @@
     "title": "File:Fotoportrait Carl Lutz (ca. 1913-1920).jpg",
     "page": "https://commons.wikimedia.org/wiki/File%3AFotoportrait_Carl_Lutz_%28ca._1913-1920%29.jpg",
     "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Schutzpass_Wallenberg_0.jpg",
+    "title": "File:Raoul Wallenberg Schutzpass 29. September 1944.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARaoul_Wallenberg_Schutzpass_29._September_1944.jpg",
+    "license": "Public domain",
     "artist": "?"
    }
   ]
@@ -588,12 +618,49 @@
    }
   ]
  },
+ "78": {
+  "file": "Jean_Marie_Musy_0.jpg",
+  "title": "File:Jean-Marie Musy CE.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AJean-Marie_Musy_CE.jpg",
+  "license": "?",
+  "artist": "?"
+ },
+ "83": {
+  "file": "Malchiel_Gruenwald_0.jpg",
+  "title": "File:Malchiel Gruenwald.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMalchiel_Gruenwald.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
+ "84": {
+  "file": "Malchiel_Gruenwald_1.jpg",
+  "title": "File:Gruenwald in courthouse.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AGruenwald_in_courthouse.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
  "85": {
   "file": "Rudolf_Kasztner_2.jpg",
   "title": "File:Kasztner Bericht.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AKasztner_Bericht.jpg",
   "license": "?",
   "artist": "?"
+ },
+ "86": {
+  "file": "Benjamin_Halevi_0.jpg",
+  "title": "File:Benjamin Halevi, 1969. D710-075.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABenjamin_Halevi%2C_1969._D710-075.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Benjamin_Halevi_1.jpg",
+    "title": "File:Benjamin Halevy (997009452161005171).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABenjamin_Halevy_%28997009452161005171%29.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "90": {
   "foot": [

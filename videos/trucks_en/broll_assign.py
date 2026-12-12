@@ -94,7 +94,7 @@ plan = {
  78: Q('Jean_Marie_Musy_0', 'Theresienstadt_Switzerland_February_1945_0', 'Theresienstadt_Switzerland_February_1945_1'),
  79: Q('Norbert_Masur_0', 'Norbert_Masur_1'),
  83: Q('Malchiel_Gruenwald_0'),
- 84: Q('Shmuel_Tamir_0', 'Kasztner_trial_1954_Jerusalem_0', 'Kasztner_trial_1954_Jerusalem_1'),
+ 84: Q('Malchiel_Gruenwald_1', 'Kasztner_trial_1954_Jerusalem_0', 'Kasztner_trial_1954_Jerusalem_1'),
  85: P('Rudolf_Kasztner_2'),
  86: Q('Benjamin_Halevi_0', 'Benjamin_Halevi_1'),
  89: Q('Advocate_for_the_Dead_Joel_Brand_0'),
