@@ -1,0 +1,739 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "BUENOS AIRES · 11 MAY 1960",
+   "date": "11 MAY 1960",
+   "dat": "may",
+   "dnote": "BUENOS AIRES"
+  },
+  "text": "Buenos Aires, the evening of the eleventh of May 1960. In the suburb of San Fernando, a bus stops on a dark road, and a thin, balding man in his fifties steps off. He works at the Mercedes-Benz factory and is coming home, as he does every night, to a small brick house on Garibaldi Street. A car is parked near the road with its bonnet up, as if it has broken down."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "RICARDO KLEMENT"
+  },
+  "text": "His papers say his name is Ricardo Klement. His neighbours know him as a quiet foreign worker with a wife and four sons, who keeps to himself. As he walks past the car, a man steps out and grabs him. Within seconds, he is pushed onto the back seat, a hand over his mouth, and the car drives away into the night."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "THE MAN ON THE BACK SEAT"
+  },
+  "text": "That night, in a safe house on the edge of the city, the men question him. He gives them his old SS number. And then he says, in German: I am Adolf Eichmann. The men in the car are agents of Israel's intelligence service, the Mossad. They have just captured one of the chief organisers of the Holocaust."
+ },
+ {
+  "id": 3,
+  "type": "photo",
+  "params": {
+   "q": "Adolf Eichmann 1942",
+   "cap": "Adolf Eichmann",
+   "orig": "Otto Adolf Eichmann",
+   "sub": "SS officer, head of the Gestapo office for Jewish affairs, organiser of the deportations"
+  },
+  "text": "Fifteen years earlier, Adolf Eichmann had organised the deportation of millions of Jews from across Europe to the ghettos and the death camps. He had arranged the trains, negotiated with foreign governments and counted the numbers. At the end of the war, he vanished. Now he had been found, living under a false name, on the other side of the world."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · ONE ESCAPE",
+   "rows": "Years Eichmann lived in hiding:15;Years he lived in Argentina:almost 10;Price of a Red Cross travel document:nothing;Country that let him in:Argentina"
+  },
+  "text": "Here is the bill for one escape. Fifteen years in hiding. Almost ten of them in Argentina. A travel document from the Red Cross that cost him nothing. And a country that opened its doors to him, and to many men like him."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "WHO PAID FOR THE NAZIS' ESCAPE?",
+   "b": "THE RATLINES, EICHMANN AND THE HUNT IN ARGENTINA"
+  },
+  "text": "Who paid for the Nazis' escape? The ratlines, Eichmann, and the hunt in Argentina."
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "FOLLOW THE MONEY"
+  },
+  "text": "Today we will follow the escape routes. Thousands of Nazis and their collaborators slipped out of Europe after the war, many of them to South America. They needed false papers, safe houses, ship tickets, visas and jobs. Somebody had to provide all of that. We will look at who did, and why."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A RED CROSS TRAVEL DOCUMENT;2 A LANDING PERMIT FOR ARGENTINA;3 A GLASS BOOTH IN JERUSALEM"
+  },
+  "text": "Three objects tell this story. A travel document issued by the Red Cross in Geneva. A landing permit for Argentina. And a glass booth in a courtroom in Jerusalem."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "As always on this channel, we look at history through money. Escapes are not free. Someone pays for the forged papers, the passage across the ocean, the first months in a new country. Sometimes it was the fugitive's family. Sometimes it was a church network, a secret service or a foreign government. And sometimes the price was paid much later, by those who had to hunt them down."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE",
+   "b": "THE ROAD TO ROME"
+  },
+  "text": "Act one. The road to Rome."
+ },
+ {
+  "id": 10,
+  "type": "say",
+  "params": {
+   "t": "MAY 1945"
+  },
+  "text": "In May 1945, Germany surrendered. Across Europe, millions of people were on the move: freed prisoners, forced labourers, refugees, soldiers going home. The Allies held hundreds of thousands of Germans in camps. Among them were many men who had committed terrible crimes, and who now tried very hard to look like ordinary soldiers."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "OTTO ECKMANN"
+  },
+  "text": "Adolf Eichmann was one of them. He was captured by American troops, but he gave a false name, Otto Eckmann, and claimed to be a junior officer. For months, nobody realised who he was. But at the first Nuremberg trial, other Nazis began to mention his name. Eichmann understood that he would soon be recognised. Early in 1946, he escaped from the camp."
+ },
+ {
+  "id": 12,
+  "type": "say",
+  "params": {
+   "t": "THE WITNESS AT NUREMBERG"
+  },
+  "text": "The man who named him was one of his own former deputies, Dieter Wisliceny. In January 1946, Wisliceny testified at Nuremberg about the deportations of the Jews of Slovakia, Greece and Hungary, and about the role of his old chief. He told the court that, near the end of the war, Eichmann had said he would leap into his grave laughing, because the knowledge that he had millions of people on his conscience gave him great satisfaction. From that day, Adolf Eichmann was one of the most wanted men in the world."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "THE CHICKEN FARMER"
+  },
+  "text": "For the next four years, Eichmann lived in a small village on the Lüneburg Heath in northern Germany, under the name Otto Heninger. He worked as a forestry labourer, and when the work ran out, he rented a plot of land and kept chickens. He sold eggs to the neighbours. Meanwhile, the Allies and the new German authorities were looking for him, without success."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "THE LISTS"
+  },
+  "text": "Eichmann was not alone. The Allies had drawn up long lists of wanted war criminals. Some were tried and executed. But the lists were huge, the investigators were few, and the camps were full. Many men simply walked away with false papers. In the chaos of the first post-war years, a new identity could be bought, borrowed or invented."
+ },
+ {
+  "id": 15,
+  "type": "say",
+  "params": {
+   "t": "WHY LEAVE EUROPE?"
+  },
+  "text": "Still, many of the most wanted men knew that Europe was not safe for long. Their faces might be recognised. Old comrades might talk. They needed to get as far away as possible, to a country that did not ask questions. And the easiest way out of Europe ran through one country: Italy, and its great port of Genoa."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "THE RATLINES"
+  },
+  "text": "The escape routes became known as the ratlines. The word was used by American intelligence officers after the war. It was an old sailors' term for the rope ladders on a ship's rigging. To the officers who used it, it meant the paths by which the rats left the sinking ship."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "ACROSS THE ALPS"
+  },
+  "text": "The routes usually began in Austria or southern Germany. Fugitives crossed the Alps on foot, or by train, into the South Tyrol, a German-speaking region of northern Italy. There, many local people were sympathetic, and papers could be arranged. From the Tyrol, they travelled on to Rome or to Genoa, where the ships left for South America."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "THE SOUTH TYROL"
+  },
+  "text": "In the South Tyrol, German speakers had been given a choice before the war: move to the Reich, or stay in Italy. Thousands had registered to leave, and many were left without clear citizenship after 1945. Local town halls issued identity papers to people who claimed to be from the region. For a Nazi on the run, a South Tyrolean identity card was a valuable first step."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "THE ODESSA MYTH"
+  },
+  "text": "Many people believe that the escapes were run by a single secret organisation of former SS men, called ODESSA, with hidden funds and agents everywhere. The idea became famous through novels and films. Historians who have studied the archives have found something less dramatic, and in some ways more disturbing. There was no single master plan. There were many separate networks, of old comrades, priests, officials and spies, who helped for different reasons, and often knew each other."
+ },
+ {
+  "id": 20,
+  "type": "title",
+  "params": {
+   "a": "OBJECT ONE",
+   "b": "A RED CROSS TRAVEL DOCUMENT"
+  },
+  "text": "Object one. A Red Cross travel document."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "THE STATELESS"
+  },
+  "text": "After the war, millions of people in Europe had no valid passport. Their countries had been destroyed, occupied or redrawn. Many refugees from Eastern Europe refused to go home to countries now ruled by the Soviets. To help them travel and emigrate, the International Committee of the Red Cross in Geneva began to issue a simple travel document, a few pages with a photograph and a stamp."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "FORM 10.100"
+  },
+  "text": "The document was known by its form number, ten one hundred. It was meant as a temporary paper for displaced people who could not get a passport from any state. It was free. To get one, an applicant usually needed a supporting letter from a recognised organisation, often a church charity or a refugee committee. The Red Cross offices were overwhelmed, and the checks were minimal."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "A PAPER WITH NO QUESTIONS"
+  },
+  "text": "For a Nazi on the run, this was a gift. With a false name, a story about being a refugee from the South Tyrol or from Eastern Europe, and a letter from a helpful priest, he could obtain a genuine international document in a new name. With that document, he could apply for a visa, and buy a ticket to the other side of the world. The Red Cross later admitted that its papers had been misused by war criminals."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "THE VATICAN CHARITIES"
+  },
+  "text": "The letters of support often came from Catholic charities in Rome. After the war, the Vatican set up a relief commission to help refugees, and many national groups had their own priests and offices in the city: Germans and Austrians, Croatians, Hungarians, Slovaks, Ukrainians. Most of the people they helped were ordinary refugees. But some of the priests knowingly helped wanted men as well."
+ },
+ {
+  "id": 25,
+  "type": "photo",
+  "params": {
+   "q": "Alois Hudal",
+   "cap": "Bishop Alois Hudal",
+   "orig": "Alois Karl Hudal",
+   "sub": "Rector of the German national church of Santa Maria dell'Anima in Rome"
+  },
+  "text": "The most notorious was an Austrian bishop named Alois Hudal, the rector of the German national church in Rome, Santa Maria dell'Anima. Before the war, Hudal had written a book praising parts of the Nazi ideology. After the war, he made it his mission to help German and Austrian prisoners and fugitives. He wrote letters, found papers, arranged lodging and raised money."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "HUDAL'S CONFESSION"
+  },
+  "text": "Hudal never hid what he had done. In his memoirs, written years later, he said that he had helped many National Socialists and fascists escape with false identity papers, and that he was proud of it. He saw it as Christian charity towards defeated men. To the victims and their families, it was something else: the rescue of murderers."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "FRANZ STANGL"
+  },
+  "text": "One of the men Hudal helped was Franz Stangl, the former commandant of the Sobibor and Treblinka death camps, where hundreds of thousands of Jews were murdered. In 1948, Stangl escaped from an Austrian prison and made his way to Rome. According to his own account, Hudal found him a place to stay, and helped him obtain a Red Cross passport and an entry visa for Syria."
+ },
+ {
+  "id": 28,
+  "type": "say",
+  "params": {
+   "t": "A LITTLE MONEY"
+  },
+  "text": "Stangl later said that the bishop had also given him a little money for the journey. He sailed to Syria, worked there for a few years, and in 1951 moved with his family to Brazil. In São Paulo, he got a job at the Volkswagen factory, under his own name. Nobody came for him for many years."
+ },
+ {
+  "id": 29,
+  "type": "say",
+  "params": {
+   "t": "SAN GIROLAMO"
+  },
+  "text": "Another network operated from the Croatian college of San Girolamo in Rome. It was run by a Croatian priest, Father Krunoslav Draganović. During the war, Croatia had been ruled by the fascist Ustasha movement, which murdered Serbs, Jews and Roma in camps like Jasenovac. After 1945, Draganović helped hundreds of Ustasha members escape to South America."
+ },
+ {
+  "id": 30,
+  "type": "say",
+  "params": {
+   "t": "ANTE PAVELIĆ"
+  },
+  "text": "The most important was the Ustasha leader himself, Ante Pavelić. After the war, he hid in Austria and then in Rome, protected by Croatian priests. In 1948, he sailed from Genoa to Buenos Aires with a Red Cross passport in a false name. In Argentina, he lived openly for years among other Croatian exiles, until he was shot and wounded in 1957. He died in Spain two years later."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "THE USTASHA GOLD"
+  },
+  "text": "The Croatian escape network raised another question: who paid for it? In 1946, an agent of the American Treasury reported that the Ustasha regime had taken a large treasure in gold and valuables out of Croatia at the end of the war, and that part of it might have been hidden in Rome. The report caused a sensation decades later, when it was declassified. But what happened to the gold, and whether it financed the escapes, has never been proven."
+ },
+ {
+  "id": 32,
+  "type": "say",
+  "params": {
+   "t": "THE AMERICANS"
+  },
+  "text": "Then there were the Americans. After the war, the United States Army's Counter Intelligence Corps in Austria had used former Nazis as informants against the Soviets. When some of those informants became an embarrassment, the officers needed a way to get them out of Europe quietly. They found it in Father Draganović's network."
+ },
+ {
+  "id": 33,
+  "type": "photo",
+  "params": {
+   "q": "Klaus Barbie",
+   "cap": "Klaus Barbie",
+   "orig": "Nikolaus Barbie",
+   "sub": "Head of the Gestapo in Lyon, 1942–1944"
+  },
+  "text": "The best-known case was Klaus Barbie, the head of the Gestapo in Lyon, known as the Butcher of Lyon. He had tortured members of the French Resistance and deported Jewish children to Auschwitz. After the war, he worked for American intelligence. When France demanded his arrest, the Americans hid him. In 1951, they sent him through the ratline to Bolivia, under the name Klaus Altmann."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "PAID PER PERSON"
+  },
+  "text": "The American officers paid Draganović for his services, a fee for each person he moved. The money covered papers, lodging and passage. In 1983, after Barbie was finally expelled from Bolivia to France, an official American investigation confirmed the story. The United States government formally apologised to France. It was one of the few times a government admitted that it had paid to help a war criminal escape."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "OPERATION PAPERCLIP"
+  },
+  "text": "The Americans also recruited Germans openly. Under a programme known as Operation Paperclip, the United States brought more than a thousand German scientists and engineers to America after the war, among them the rocket designer Wernher von Braun. Some of them had been members of the Nazi Party or the SS, and some had used concentration camp prisoners in their factories. Their pasts were cleaned up in official files, because their knowledge was worth more to Washington than their history. The Soviet Union did the same."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "GENOA"
+  },
+  "text": "Most of the ratlines ended in the same place: the port of Genoa. From there, passenger ships left every week for Buenos Aires, crowded with Italian emigrants and refugees. A fugitive with a Red Cross document, a visa and a ticket could walk up the gangway with thousands of others. Nobody looked very closely. The last step was the visa. And one country was handing them out more generously than any other."
+ },
+ {
+  "id": 37,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO",
+   "b": "THE ARGENTINE CONNECTION"
+  },
+  "text": "Act two. The Argentine connection."
+ },
+ {
+  "id": 38,
+  "type": "photo",
+  "params": {
+   "q": "Juan Perón",
+   "cap": "Juan Domingo Perón",
+   "orig": "Juan Domingo Perón",
+   "sub": "President of Argentina, 1946–1955"
+  },
+  "text": "In 1946, Argentina elected a new president, Juan Domingo Perón. Perón was a former army officer who had served in Mussolini's Italy before the war and admired its order and discipline. He wanted to turn Argentina into an industrial power, with its own aircraft, weapons and factories. For that, he needed engineers, scientists and skilled workers. Europe was full of them, and many were desperate to leave."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "THE RECRUITERS"
+  },
+  "text": "Perón's government set up immigration offices in Europe to recruit workers and technicians. One of the most important was in Genoa. Among the men who ran this recruitment were Germans and German-Argentines with Nazi pasts. The best known was Carlos Fuldner, an Argentine-born former SS captain, who travelled between Argentina, Spain, Switzerland and Italy, arranging papers and passages."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "WHO WAS WELCOME"
+  },
+  "text": "Officially, the recruitment was for useful immigrants. In practice, the offices also helped men wanted for war crimes, including German and Austrian SS officers, French and Belgian collaborators, and Croatian Ustasha members. The Argentine historian Uki Goñi, who studied the immigration files, concluded that the escape of many of these men was organised with the knowledge of Perón's government, and from inside the presidential palace."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "THE AIRCRAFT DESIGNER"
+  },
+  "text": "Some of the Germans were exactly the experts Perón wanted. Kurt Tank, the chief designer of the Focke-Wulf aircraft company, came to Argentina with a team of engineers. In Córdoba, they built a jet fighter called the Pulqui Two, one of the first swept-wing jets in the world. It flew, but Argentina did not have the money or the industry to produce it in large numbers."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "THE ATOMIC DREAM"
+  },
+  "text": "Other experts were less useful. An Austrian-born physicist named Ronald Richter convinced Perón that he could produce energy from nuclear fusion. The government built him a secret laboratory on an island in a lake near Bariloche, in Patagonia. In 1951, Perón announced to the world that Argentina had achieved controlled fusion. It had not. The project was later investigated and shut down, after enormous sums had been spent."
+ },
+ {
+  "id": 43,
+  "type": "title",
+  "params": {
+   "a": "OBJECT TWO",
+   "b": "A LANDING PERMIT FOR ARGENTINA"
+  },
+  "text": "Object two. A landing permit for Argentina."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "THE LANDING PERMIT"
+  },
+  "text": "To enter Argentina, an immigrant needed a landing permit, issued by the immigration authorities in Buenos Aires. With a permit in hand, the Argentine consulate in Genoa would issue a visa, and the shipping companies would sell a ticket. For the fugitives, the permit was the key that opened the door. And the recruiters knew how to obtain them, in whatever name was needed."
+ },
+ {
+  "id": 45,
+  "type": "say",
+  "params": {
+   "t": "JOSEF MENGELE"
+  },
+  "text": "In 1949, one of the most notorious doctors of Auschwitz used this route. Josef Mengele had carried out selections on the ramp at Birkenau and cruel experiments on prisoners, especially on twins. After the war, he worked on a farm in Bavaria under a false name. In 1949, he crossed the Alps into Italy and sailed from Genoa to Buenos Aires with a Red Cross document in the name of Helmut Gregor."
+ },
+ {
+  "id": 46,
+  "type": "photo",
+  "params": {
+   "q": "Josef Mengele",
+   "cap": "Josef Mengele",
+   "orig": "Josef Rudolf Mengele",
+   "sub": "SS doctor at Auschwitz-Birkenau, 1943–1945"
+  },
+  "text": "Mengele had something most fugitives lacked: a rich family. His father owned a successful company in the Bavarian town of Günzburg, making farm machinery. The family sent him money for years, and helped him start businesses in South America. In the 1950s, he even travelled back to Europe, and in 1958 he married his late brother's widow in Uruguay."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "ADOLF EICHMANN SAILS"
+  },
+  "text": "In 1950, it was Eichmann's turn. He left the Lüneburg Heath and crossed into Italy along the old routes, helped by contacts from the Nazi network and by Catholic priests in the South Tyrol. In Genoa, he received a Red Cross travel document in the name of Ricardo Klement, and an Argentine landing permit in the same name. In June 1950, he boarded the ship Giovanna C, bound for Buenos Aires."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "14 JULY 1950",
+   "date": "14 JULY 1950",
+   "dat": "july",
+   "dnote": "BUENOS AIRES"
+  },
+  "text": "On the fourteenth of July 1950, the ship docked in Buenos Aires. Ricardo Klement walked off it as a free man. He was met by friends, and given a job almost at once. The man who had organised the deportation of millions now had a new name, a new country and a new start."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "CAPRI"
+  },
+  "text": "His first job was with a company called CAPRI, which carried out engineering projects for the Argentine state. CAPRI had been set up with the help of Carlos Fuldner, and it employed so many German immigrants with Nazi pasts that some of them joked that its name stood for something else. Eichmann worked in the remote northern province of Tucumán, surveying rivers for a hydroelectric project."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "THE FAMILY ARRIVES"
+  },
+  "text": "In 1952, Eichmann's wife Vera and their three sons joined him in Argentina. She had told the German authorities that her husband was dead. In Buenos Aires, the boys used the name Eichmann, but their father remained Ricardo Klement. A fourth son was born in Argentina. The family moved several times, and Eichmann worked at a series of jobs, including a laundry and a rabbit farm, before he joined the Mercedes-Benz factory near Buenos Aires."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "THE FACTORY JOB"
+  },
+  "text": "By the late 1950s, Eichmann had found steady work at the Mercedes-Benz truck factory in González Catán, outside Buenos Aires. German companies in Argentina often employed German immigrants, and few questions were asked about their past. He earned a modest wage, and built the small brick house on Garibaldi Street, in a half-empty suburb with no electricity at first and no paved roads. It was not a life of hidden riches. It was the life of an ordinary worker, which was exactly the point."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "THE SASSEN INTERVIEWS"
+  },
+  "text": "In the late 1950s, Eichmann met regularly with a Dutch former SS volunteer named Willem Sassen, a journalist who lived in Buenos Aires. Together with other Nazis, they recorded hours of conversations about the war. Eichmann spoke openly about the deportations. He did not regret them. His only regret, he said, was that the job had not been finished."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "SOLD TO LIFE"
+  },
+  "text": "The Sassen tapes had a value of their own. After Eichmann's capture, Sassen sold parts of the transcripts to the American magazine Life, which published them at the end of 1960 under Eichmann's name. The money went to Sassen. Even the confessions of the organiser of the deportations had become a commodity, bought and sold on the open market."
+ },
+ {
+  "id": 54,
+  "type": "say",
+  "params": {
+   "t": "A COMMUNITY OF EXILES"
+  },
+  "text": "Eichmann was part of a whole community. In Buenos Aires and in the mountain town of Bariloche, there were German clubs, newspapers and schools. Some members of this world were simply emigrants. Others were men with blood on their hands. In Bariloche, an SS officer named Erich Priebke, who had taken part in the massacre of three hundred and thirty-five Italian civilians in the Ardeatine Caves near Rome, ran a delicatessen and became a respected local figure."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "ACROSS THE CONTINENT"
+  },
+  "text": "Other fugitives spread across the continent. Mengele moved to Paraguay and then to Brazil. Franz Stangl worked at Volkswagen in Brazil. Gustav Wagner, Stangl's deputy at Sobibor, also lived in Brazil. Walter Rauff, who had developed the gas vans used to murder Jews in the East, ended up in Chile. Klaus Barbie became a businessman in Bolivia, and even advised the country's military rulers."
+ },
+ {
+  "id": 56,
+  "type": "say",
+  "params": {
+   "t": "1955"
+  },
+  "text": "In 1955, Perón was overthrown in a military coup. But the fugitives were not handed over. The governments that followed in Argentina, Paraguay, Brazil, Chile and Bolivia rarely showed any interest in finding them. Some requests for extradition were refused. Others were never made. By the late 1950s, many of the men who had escaped through the ratlines believed that they were safe for good."
+ },
+ {
+  "id": 57,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE",
+   "b": "THE HUNT"
+  },
+  "text": "Act three. The hunt."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "A LETTER FROM ARGENTINA"
+  },
+  "text": "The trail to Eichmann began with a teenage romance. In Buenos Aires, one of Eichmann's sons, Klaus, went out with a girl named Silvia Hermann. Her father, Lothar Hermann, was a half-Jewish German who had been imprisoned in Dachau before the war and had emigrated to Argentina. When Klaus boasted about his father's past, Lothar Hermann began to suspect who the family really was."
+ },
+ {
+  "id": 59,
+  "type": "photo",
+  "params": {
+   "q": "Fritz Bauer",
+   "cap": "Fritz Bauer",
+   "orig": "Fritz Bauer",
+   "sub": "Attorney General of the German state of Hesse, 1956–1968"
+  },
+  "text": "In 1957, the information reached Fritz Bauer, the attorney general of the West German state of Hesse. Bauer was a Jewish lawyer who had survived the war in exile. He was determined to bring Nazi criminals to justice. But he did not trust the West German police and secret services, where many former Nazis still worked. He was afraid that someone would warn Eichmann. So he did something extraordinary. He passed the information to Israel."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "THE MOSSAD"
+  },
+  "text": "At first, the Israelis were sceptical. An agent who visited the house in Buenos Aires found a poor neighbourhood and doubted that a senior SS officer would live there. But Bauer insisted, and gave them a new name: Ricardo Klement. In early 1960, the head of the Mossad, Isser Harel, decided to act. A team of agents, many of them survivors or relatives of victims, travelled to Argentina in secret."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "THE FLOWERS"
+  },
+  "text": "The agents watched the house on Garibaldi Street for weeks. On the twenty-first of March 1960, they saw Klement come home with a bunch of flowers. That day was the silver wedding anniversary of Adolf and Vera Eichmann. For the agents, it was the final confirmation. The man on Garibaldi Street was the man they were looking for."
+ },
+ {
+  "id": 62,
+  "type": "say",
+  "params": {
+   "t": "THE TEAM"
+  },
+  "text": "The field team was led by Rafi Eitan, an experienced operations officer. Another agent, Zvi Aharoni, had followed Klement and confirmed his identity. The man who grabbed Eichmann on the road was Peter Malkin, an agent whose sister and her children had been murdered in the Holocaust. The orders from Jerusalem were strict. Eichmann was not to be harmed. He was to be brought to Israel alive, to stand trial."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "THE CAPTURE"
+  },
+  "text": "On the evening of the eleventh of May, they took him. After he was identified at the safe house, the team kept him hidden for more than a week, while they waited for a way to get him out of the country. The opportunity came from an unexpected source. Argentina was celebrating the one hundred and fiftieth anniversary of its revolution, and Israel was sending an official delegation, on a special flight of the national airline, El Al."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "THE FLIGHT"
+  },
+  "text": "On the night of the twentieth of May 1960, Eichmann was driven to the airport in Buenos Aires, dressed in an El Al crew uniform and drugged, so that he appeared drunk and sleepy. The agents told the officials that he was a crew member who was unwell. The plane took off shortly after midnight. After a refuelling stop in Dakar, in West Africa, it landed in Israel on the twenty-second of May."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "23 MAY 1960",
+   "date": "23 MAY 1960",
+   "dat": "may",
+   "dnote": "JERUSALEM"
+  },
+  "text": "On the twenty-third of May 1960, Prime Minister David Ben-Gurion rose in the Israeli parliament, the Knesset. In a short statement, he announced that Adolf Eichmann had been found by the Israeli security services, that he was already under arrest in Israel, and that he would soon be put on trial. The members of the Knesset sat in stunned silence. Then the news spread around the world."
+ },
+ {
+  "id": 66,
+  "type": "say",
+  "params": {
+   "t": "THE PROTEST"
+  },
+  "text": "Argentina was furious. Its sovereignty had been violated, and it demanded that Eichmann be returned. It took its complaint to the United Nations Security Council, which asked Israel to make appropriate reparation. Argentina expelled Israel's ambassador. In August 1960, they issued a joint statement and closed the matter. Eichmann stayed in Israel."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "THE INTERROGATION"
+  },
+  "text": "In Israel, Eichmann was questioned by a police officer named Avner Less, whose own father had been deported and murdered. Over many months, Less interrogated him for around two hundred and seventy-five hours. The transcripts filled thousands of pages. Eichmann was polite and talkative. He corrected details, explained the bureaucracy of the deportations, and insisted again and again that he had only been a small cog."
+ },
+ {
+  "id": 68,
+  "type": "title",
+  "params": {
+   "a": "OBJECT THREE",
+   "b": "A GLASS BOOTH IN JERUSALEM"
+  },
+  "text": "Object three. A glass booth in Jerusalem."
+ },
+ {
+  "id": 69,
+  "type": "say",
+  "params": {
+   "t": "11 APRIL 1961",
+   "date": "11 APRIL 1961",
+   "dat": "april",
+   "dnote": "JERUSALEM"
+  },
+  "text": "On the eleventh of April 1961, the trial of Adolf Eichmann opened in Jerusalem, in a large hall converted into a courtroom. Eichmann sat in a booth of bulletproof glass, built to protect him from anyone who might try to kill him. He wore headphones, listened to the translation, and took careful notes. He looked like a clerk."
+ },
+ {
+  "id": 70,
+  "type": "foot",
+  "params": {
+   "q": "Eichmann trial Jerusalem 1961",
+   "tag": "JERUSALEM · 1961 · THE EICHMANN TRIAL"
+  },
+  "text": "The trial was filmed and broadcast around the world. The prosecutor, Gideon Hausner, called more than one hundred witnesses. Many of them were survivors who described the ghettos, the trains and the camps. For many people in Israel and abroad, it was the first time they heard the story of the Holocaust told in full, by those who had lived through it."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "ONLY FOLLOWING ORDERS"
+  },
+  "text": "Eichmann's defence was simple. He said he had been a small official who followed orders and organised transport. He had not killed anyone with his own hands. He had no power over the decisions. The philosopher Hannah Arendt, who covered the trial for an American magazine, wrote about what she called the banality of evil. Historians later showed that Eichmann had been far more active and enthusiastic than he claimed."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "THE VERDICT"
+  },
+  "text": "In December 1961, the court found Eichmann guilty of crimes against the Jewish people, crimes against humanity and war crimes. He was sentenced to death. His appeal was rejected, and the President of Israel refused his request for clemency. Around midnight between the thirty-first of May and the first of June 1962, Adolf Eichmann was hanged in Ramla prison. His body was cremated, and his ashes were scattered at sea, outside Israel's waters."
+ },
+ {
+  "id": 73,
+  "type": "say",
+  "params": {
+   "t": "AFTER JERUSALEM"
+  },
+  "text": "The trial in Jerusalem changed how the world spoke about the Holocaust. In West Germany, Fritz Bauer used the momentum to bring former Auschwitz guards and officers to court in Frankfurt, in a trial that lasted from 1963 to 1965. Hundreds of witnesses testified. For the first time, a generation of young Germans heard in detail what had been done in their name, and began to ask their parents what they had done."
+ },
+ {
+  "id": 74,
+  "type": "say",
+  "params": {
+   "t": "THE MAN WHO GOT AWAY"
+  },
+  "text": "Eichmann was caught. Mengele was not. After the capture, he fled from Argentina to Paraguay and then to Brazil, where he lived in hiding with the help of a small circle of friends and money from his family. In February 1979, he suffered a stroke while swimming at a beach near São Paulo and drowned. He was buried under a false name. Only in 1985 did investigators find the grave, and DNA tests later confirmed that it was him."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "HERBERTS CUKURS"
+  },
+  "text": "The Mossad captured Eichmann alive. With one other fugitive, it chose a different way. Herberts Cukurs was a Latvian aviator who had taken part in the murder of the Jews of Riga during the war. He settled in Brazil, where he ran a small flying business. In 1965, Mossad agents lured him to Montevideo, in Uruguay, with the offer of a business deal, and killed him. It is the only known case of the Mossad killing a Nazi fugitive."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "THE OTHERS"
+  },
+  "text": "Some of the others were found. Franz Stangl was tracked down in Brazil, extradited to West Germany in 1967, and sentenced to life in prison. He died in a cell in 1971. Brazil refused to extradite Gustav Wagner, who died there in 1980. Chile refused to hand over Walter Rauff, who died in Santiago in 1984. Klaus Barbie was expelled from Bolivia in 1983, tried in Lyon, and sentenced to life. Erich Priebke was found in Bariloche by an American television crew in 1994, extradited to Italy, and sentenced to life. He died in Rome in 2013, at the age of one hundred."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "THE KLARSFELDS AND BARBIE"
+  },
+  "text": "Klaus Barbie was found by private citizens. In 1971, the Nazi hunters Serge and Beate Klarsfeld identified a businessman in Bolivia named Klaus Altmann as the former Gestapo chief of Lyon. For more than ten years, Bolivia's military rulers protected him. Only after a civilian government came to power was he expelled to France. In 1987, a court in Lyon sentenced him to life in prison for crimes against humanity, including the deportation of forty-four Jewish children from a children's home in the village of Izieu."
+ },
+ {
+  "id": 78,
+  "type": "say",
+  "params": {
+   "t": "THE COST OF THE HUNT"
+  },
+  "text": "Hunting the fugitives was expensive and slow. It took years of work by a handful of prosecutors like Fritz Bauer, private investigators like Simon Wiesenthal in Vienna and Serge and Beate Klarsfeld in Paris, journalists and secret services. Many governments had no interest in paying for it. By the time most of the fugitives were found, they were old men, and many had already died in their beds."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "THE FILES OPEN"
+  },
+  "text": "Later, the archives began to open. In 1992, Argentina declassified files about the Nazis who had entered the country. In 2020, the Vatican opened the archives of Pope Pius the Twelfth to researchers. Historians are still studying what these papers reveal about who knew what, and who helped whom. Each new file adds names to the list of those who helped the fugitives escape."
+ },
+ {
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "WHO KNEW"
+  },
+  "text": "One of the most uncomfortable discoveries came in 2011. Files released from West Germany's foreign intelligence service showed that it had known as early as 1952 that Eichmann was living in Argentina, under a name close to Klement. Nobody acted on the information. In those years, many former Nazis worked in West German ministries and agencies, and a public trial of Eichmann could have embarrassed people in high places."
+ },
+ {
+  "id": 81,
+  "type": "title",
+  "params": {
+   "a": "THE ANSWER",
+   "b": "WHO PAID FOR THE NAZIS' ESCAPE?"
+  },
+  "text": "So, who paid for the Nazis' escape?"
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "THE HELPERS"
+  },
+  "text": "The answer is that many hands paid, each for its own reasons. Bishops and priests in Rome, who saw the fugitives as Christians to be saved, or as allies against communism. The Red Cross, which issued documents without checking who received them. American intelligence officers, who used former Nazis as informants and then paid to get rid of them. And the Argentine state under Perón, which wanted German skills and did not care where they came from."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "THE FAMILIES"
+  },
+  "text": "And the families. Mengele's escape and his years in hiding were paid for by his family's company in Günzburg. Other fugitives were supported by wives, brothers and old comrades. A fugitive did not need a vast secret organisation with hidden gold. He needed a few people willing to help, a few documents, and a world that was looking the other way."
+ },
+ {
+  "id": 84,
+  "type": "say",
+  "params": {
+   "t": "THE COLD WAR"
+  },
+  "text": "Above all, the escape was paid for by the Cold War. Within a few years of the war, the West's main enemy was no longer Nazi Germany, but the Soviet Union. Former Nazis were useful as anti-communists, as informants and as experts. Catching them was expensive, and politically inconvenient. Letting them go was cheap."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE"
+  },
+  "text": "But the real price was paid by the victims. By survivors who knew that the men who had murdered their families were living freely in the sun. By the families of the dead, who waited decades for justice, and often never saw it. And by the idea that crimes on that scale would always be punished."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "Every war sends a bill. After the Second World War, the bill for the escape of the murderers was split between bishops, spies, governments and families, and most of it was paid quietly. The capture of one man in a dark street in Buenos Aires showed that the bill could still be presented, even fifteen years later. For most of the others, it never was."
+ }
+]
