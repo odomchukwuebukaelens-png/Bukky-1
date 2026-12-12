@@ -23,7 +23,7 @@ CHAPTERS
 [6] Erinnerungsort Topf & Söhne, Erfurt: exhibition and documents
 [7] Benjamin B. Ferencz, Less Than Slaves: Jewish Forced Labor and the Quest for Compensation (1979)
 [8] Thomas Alan Schwartz, America's Germany: John J. McCloy and the Federal Republic of Germany (1991)
-[9] Harold James, Jonathan Steinberg et al., The Deutsche Bank and the Nazi Economic War Against the Jews (2001); Foundation Remembrance, Responsibility and Future (EVZ)
+[9] Harold James, The Deutsche Bank and the Nazi Economic War Against the Jews (2001); Foundation Remembrance, Responsibility and Future (EVZ)
 
 🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
 PHOTOCREDITS
