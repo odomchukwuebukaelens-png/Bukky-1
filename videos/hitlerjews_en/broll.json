@@ -80,6 +80,13 @@
    }
   ]
  },
+ "8": {
+  "file": "Mainz_Jewish_cemetery_Judensand_0.jpg",
+  "title": "File:Judensand.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AJudensand.jpg",
+  "license": "?",
+  "artist": "?"
+ },
  "9": {
   "file": "Jewish_badge_medieval_0.jpg",
   "title": "File:Jewish man - worms - 16th century.jpg",
@@ -167,16 +174,48 @@
     "license": "Public domain",
     "artist": "?",
     "closeup": 1
+   },
+   {
+    "file": "Strasbourg_1349_pogrom_0.jpg",
+    "title": "File:Pogrom de Strasbourg 1349.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APogrom_de_Strasbourg_1349.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Strasbourg_1349_pogrom_0.jpg",
+    "title": "File:Pogrom de Strasbourg 1349.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APogrom_de_Strasbourg_1349.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
    }
   ]
  },
  "14": {
-  "file": "l_shylock.jpg",
-  "title": "[Macklin and Mrs. Pope as Shylock and Portia]",
-  "page": "https://www.loc.gov/pictures/item/2003674173/",
-  "license": "Library of Congress, Prints & Photographs Division (no known restrictions / public domain by age)",
-  "artist": "Nutter, William, 1754-1802",
-  "closeup": 1
+  "file": "Shylock_Merchant_of_Venice_0.jpg",
+  "title": "File:Peggy Wood as Portia and George Arliss as Shylock in The Merchant of Venice-Drawing by Edwin Marcus.png",
+  "page": "https://commons.wikimedia.org/wiki/File%3APeggy_Wood_as_Portia_and_George_Arliss_as_Shylock_in_The_Merchant_of_Venice-Drawing_by_Edwin_Marcus.png",
+  "license": "Public domain",
+  "artist": "?",
+  "closeup": 1,
+  "more": [
+   {
+    "file": "l_shylock.jpg",
+    "title": "[Macklin and Mrs. Pope as Shylock and Portia]",
+    "page": "https://www.loc.gov/pictures/item/2003674173/",
+    "license": "Library of Congress, Prints & Photographs Division (no known restrictions / public domain by age)",
+    "artist": "Nutter, William, 1754-1802"
+   },
+   {
+    "file": "l_shylock.jpg",
+    "title": "[Macklin and Mrs. Pope as Shylock and Portia]",
+    "page": "https://www.loc.gov/pictures/item/2003674173/",
+    "license": "Library of Congress, Prints & Photographs Division (no known restrictions / public domain by age)",
+    "artist": "Nutter, William, 1754-1802",
+    "closeup": 1
+   }
+  ]
  },
  "15": {
   "file": "r_Frankfurt_Judengasse_0.jpg",
@@ -200,6 +239,13 @@
     "license": "Public domain",
     "artist": "?",
     "closeup": 1
+   },
+   {
+    "file": "Frankfurt_Judengasse_1.jpg",
+    "title": "File:Frankfurt am Main, Judengasse, Hauptsynagoge (01).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFrankfurt_am_Main%2C_Judengasse%2C_Hauptsynagoge_%2801%29.jpg",
+    "license": "Public domain",
+    "artist": "?"
    }
   ]
  },
@@ -221,11 +267,28 @@
   ]
  },
  "17": {
-  "file": "Martin_Luther_On_the_Jews_and_Their_Lies_1543_1.jpg",
-  "title": "File:On the Jews and Their Lies, p443.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AOn_the_Jews_and_Their_Lies%2C_p443.jpg",
+  "file": "Martin_Luther_Cranach_portrait_0.jpg",
+  "title": "File:Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ALucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg",
   "license": "Public domain",
-  "artist": "?"
+  "artist": "?",
+  "more": [
+   {
+    "file": "Martin_Luther_Cranach_portrait_0.jpg",
+    "title": "File:Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
+   },
+   {
+    "file": "Martin_Luther_On_the_Jews_and_Their_Lies_1543_1.jpg",
+    "title": "File:On the Jews and Their Lies, p443.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOn_the_Jews_and_Their_Lies%2C_p443.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
  },
  "18": {
   "file": "r_Kristallnacht_synagogue_1.jpg",
@@ -233,7 +296,31 @@
   "page": "https://commons.wikimedia.org/wiki/File%3AView_of_the_old_synagogue_in_Aachen_after_its_destruction_during_Kristallnacht_03.jpg",
   "license": "Public domain",
   "artist": "?",
-  "closeup": 1
+  "closeup": 1,
+  "more": [
+   {
+    "file": "Martin_Luther_Cranach_portrait_1.jpg",
+    "title": "File:Lucas Cranach (I) - Bildnis Martin Luthers 1532 (Eremitage).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALucas_Cranach_%28I%29_-_Bildnis_Martin_Luthers_1532_%28Eremitage%29.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Martin_Luther_Cranach_portrait_1.jpg",
+    "title": "File:Lucas Cranach (I) - Bildnis Martin Luthers 1532 (Eremitage).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALucas_Cranach_%28I%29_-_Bildnis_Martin_Luthers_1532_%28Eremitage%29.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
+   },
+   {
+    "file": "Von_den_Juden_und_ihren_L_gen_1.jpg",
+    "title": "File:1543 On the Jews and Their Lies by Martin Luther.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A1543_On_the_Jews_and_Their_Lies_by_Martin_Luther.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
  },
  "19": {
   "file": "Moses_Mendelssohn_0.jpg",
@@ -363,15 +450,46 @@
     "license": "Public domain",
     "artist": "?",
     "closeup": 1
+   },
+   {
+    "file": "Der_St_rmer_Die_Juden_sind_unser_Ungl_ck_0.jpg",
+    "title": "File:3 1 0 17 12296 6 1 34196 NSDAP anti-Semitic Nazi propagandist Julius Streicher Speech Sportpalast Berlin Die Juden sind unser Unglück 1935-08-15 Robert Sennecke Narodowe Archiwum Cyfrowe Public domain.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A3_1_0_17_12296_6_1_34196_NSDAP_anti-Semitic_Nazi_propagandist_Julius_Streicher_Speech_Sportpalast_Berlin_Die_Juden_sind_unser_Ungl%C3%BCck_1935-08-15_Robert_Sennecke_Narodowe_Archiwum_Cyfrowe_Public_domain.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Der_St_rmer_Die_Juden_sind_unser_Ungl_ck_1.jpg",
+    "title": "File:Bundesarchiv Bild 133-075, Worms, Antisemitische Presse, \"Stürmerkasten\".jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_133-075%2C_Worms%2C_Antisemitische_Presse%2C_%22St%C3%BCrmerkasten%22.jpg",
+    "license": "?",
+    "artist": "?"
    }
   ]
  },
  "26": {
-  "file": "Arthur_de_Gobineau_1.jpg",
-  "title": "File:Arthur de Gobineau c.(1865).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AArthur_de_Gobineau_c.%281865%29.jpg",
+  "file": "Charles_Darwin_1880_0.jpg",
+  "title": "File:Charles Darwin in 1881.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ACharles_Darwin_in_1881.jpg",
   "license": "Public domain",
-  "artist": "?"
+  "artist": "?",
+  "more": [
+   {
+    "file": "Charles_Darwin_1880_0.jpg",
+    "title": "File:Charles Darwin in 1881.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACharles_Darwin_in_1881.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
+   },
+   {
+    "file": "Arthur_de_Gobineau_1.jpg",
+    "title": "File:Arthur de Gobineau c.(1865).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AArthur_de_Gobineau_c.%281865%29.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
  },
  "27": {
   "file": "Houston_Stewart_Chamberlain_1.jpg",
@@ -390,12 +508,34 @@
   ]
  },
  "28": {
-  "file": "l_kishinev_cartoon.jpg",
-  "title": "The crime of the new century",
-  "page": "https://www.loc.gov/pictures/item/2016681279/",
-  "license": "Library of Congress, Prints & Photographs Division (no known restrictions / public domain by age)",
-  "artist": "Davenport, Homer, 1867-1912",
+  "file": "Alfred_Dreyfus_degradation_1895_0.jpg",
+  "title": "File:Degradation alfred dreyfus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ADegradation_alfred_dreyfus.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "closeup": 1,
   "more": [
+   {
+    "file": "l_dreyfus_officers.jpg",
+    "title": "[Capt. Alfred Dreyfus, full-length portrait, standing, facing left, with three other French military officers, all in uniform]",
+    "page": "https://www.loc.gov/pictures/item/89714533/",
+    "license": "Library of Congress, Prints & Photographs Division (no known restrictions / public domain by age)",
+    "artist": "?"
+   },
+   {
+    "file": "Kishinev_pogrom_1903_0.jpg",
+    "title": "File:Pogrom de Chisinau - 1903 - 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APogrom_de_Chisinau_-_1903_-_2.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "l_kishinev_cartoon.jpg",
+    "title": "The crime of the new century",
+    "page": "https://www.loc.gov/pictures/item/2016681279/",
+    "license": "Library of Congress, Prints & Photographs Division (no known restrictions / public domain by age)",
+    "artist": "Davenport, Homer, 1867-1912"
+   },
    {
     "file": "l_kishinev_cartoon.jpg",
     "title": "The crime of the new century",
@@ -411,7 +551,39 @@
   "title": "File:1934 Protocols Patriotic Pub.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3A1934_Protocols_Patriotic_Pub.jpg",
   "license": "Public domain",
-  "artist": "?"
+  "artist": "?",
+  "more": [
+   {
+    "file": "Maurice_Joly_Dialogue_aux_enfers_0.jpg",
+    "title": "File:M. Joly. Dialogue aux enfers. Title page, 1864.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AM._Joly._Dialogue_aux_enfers._Title_page%2C_1864.jpeg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Maurice_Joly_Dialogue_aux_enfers_0.jpg",
+    "title": "File:M. Joly. Dialogue aux enfers. Title page, 1864.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AM._Joly._Dialogue_aux_enfers._Title_page%2C_1864.jpeg",
+    "license": "?",
+    "artist": "?",
+    "closeup": 1
+   }
+  ]
+ },
+ "30": {
+  "file": "Maurice_Joly_Dialogue_aux_enfers_2.jpg",
+  "title": "File:TheTimes exposes TheProtocols as a forgery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ATheTimes_exposes_TheProtocols_as_a_forgery.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "more": [
+   {
+    "foot": [
+     "somme16.mp4",
+     1990
+    ]
+   }
+  ]
  },
  "32": {
   "file": "Hitler_birth_house_Braunau_0.jpg",
@@ -489,7 +661,16 @@
   "page": "https://commons.wikimedia.org/wiki/File%3ARichard_Wagner._Franz_Hanfstaengl%2C_M%C3%BCnchen%2C_1871.jpg",
   "license": "Public domain",
   "artist": "?",
-  "closeup": 1
+  "closeup": 1,
+  "more": [
+   {
+    "file": "Das_Judenthum_in_der_Musik_0.jpg",
+    "title": "File:Wagner Das Judenthum in der Musik 1869.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWagner_Das_Judenthum_in_der_Musik_1869.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "37": {
   "file": "Alois_Hitler_1.jpg",
@@ -657,6 +838,13 @@
   "artist": "?",
   "closeup": 1
  },
+ "52": {
+  "file": "Munich_Marienplatz_1910_0.jpg",
+  "title": "File:AK - München - Künstlerkarte - Marienplatz - um 1900.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAK_-_M%C3%BCnchen_-_K%C3%BCnstlerkarte_-_Marienplatz_-_um_1900.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
  "53": {
   "file": "r_Odeonsplatz_Munich_1923_1.jpg",
   "title": "File:Charles Vetter München Odeonsplatz im Regen.jpg",
@@ -697,6 +885,21 @@
   "artist": "?",
   "closeup": 1,
   "more": [
+   {
+    "file": "German_Jewish_soldiers_First_World_War_1.jpg",
+    "title": "File:H0171-L314896559 original Adolf Hitler im Kreise der Meldegänger des List-Regiments German World War I soldiers group photograph (7th Division, 16th Bavarian Reserve Regiment) Unknown photographer No known copyright restrictions.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AH0171-L314896559_original_Adolf_Hitler_im_Kreise_der_Meldeg%C3%A4nger_des_List-Regiments_German_World_War_I_soldiers_group_photograph_%287th_Division%2C_16th_Bavarian_Reserve_Regiment%29_Unknown_photographer_No_known_copyright_restrictions.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "German_Jewish_soldiers_First_World_War_1.jpg",
+    "title": "File:H0171-L314896559 original Adolf Hitler im Kreise der Meldegänger des List-Regiments German World War I soldiers group photograph (7th Division, 16th Bavarian Reserve Regiment) Unknown photographer No known copyright restrictions.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AH0171-L314896559_original_Adolf_Hitler_im_Kreise_der_Meldeg%C3%A4nger_des_List-Regiments_German_World_War_I_soldiers_group_photograph_%287th_Division%2C_16th_Bavarian_Reserve_Regiment%29_Unknown_photographer_No_known_copyright_restrictions.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
+   },
    {
     "foot": [
      "yourjob45.mp4",
@@ -820,6 +1023,30 @@
    }
   ]
  },
+ "66": {
+  "file": "Gustav_Landauer_0.jpg",
+  "title": "File:Gustav Landauer 189x.png",
+  "page": "https://commons.wikimedia.org/wiki/File%3AGustav_Landauer_189x.png",
+  "license": "Public domain",
+  "artist": "?",
+  "closeup": 1,
+  "more": [
+   {
+    "file": "Eugen_Levin__0.jpg",
+    "title": "File:Eugene Levine1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEugene_Levine1.jpg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Bavarian_Soviet_Republic_1919_1.jpg",
+    "title": "File:Carte de la République des Conseils de Bavière.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACarte_de_la_R%C3%A9publique_des_Conseils_de_Bavi%C3%A8re.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
+ },
  "67": {
   "more": [
    {
@@ -877,7 +1104,31 @@
   "page": "https://commons.wikimedia.org/wiki/File%3AHitler%27s_original_DAP_membership_card.png",
   "license": "Public domain",
   "artist": "?",
-  "closeup": 1
+  "closeup": 1,
+  "more": [
+   {
+    "file": "Anton_Drexler_0.jpg",
+    "title": "File:Anton Drexler.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAnton_Drexler.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Anton_Drexler_1.jpg",
+    "title": "File:Anton Drexler at desk.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAnton_Drexler_at_desk.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Anton_Drexler_1.jpg",
+    "title": "File:Anton Drexler at desk.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAnton_Drexler_at_desk.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
+   }
+  ]
  },
  "74": {
   "file": "Hofbr_uhaus_Festsaal_0.jpg",
@@ -1172,6 +1423,21 @@
      "naziplan45.mp4",
      1184
     ]
+   },
+   {
+    "file": "Heinrich_Heine_portrait_0.jpg",
+    "title": "File:Heinrich Heine-Oppenheim.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHeinrich_Heine-Oppenheim.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Heinrich_Heine_portrait_0.jpg",
+    "title": "File:Heinrich Heine-Oppenheim.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHeinrich_Heine-Oppenheim.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
    }
   ]
  },
@@ -1183,6 +1449,21 @@
   "artist": "?",
   "closeup": 1,
   "more": [
+   {
+    "file": "Reichstag_Nuremberg_1935_0.jpg",
+    "title": "File:Nürnberger Gesetze vom 15 September 1935 Reichsbürgergesetz Schutze des deutschen Blutes Antisemitic Nuremberg Laws in Nazi Germany depriving Jews of rights Book Nürnberglovene. Holocaust exhibition HL-senteret Norway (2021) 03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AN%C3%BCrnberger_Gesetze_vom_15_September_1935_Reichsb%C3%BCrgergesetz_Schutze_des_deutschen_Blutes_Antisemitic_Nuremberg_Laws_in_Nazi_Germany_depriving_Jews_of_rights_Book_N%C3%BCrnberglovene._Holocaust_exhibition_HL-senteret_Norway_%282021%29_03.jpg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Reichstag_Nuremberg_1935_0.jpg",
+    "title": "File:Nürnberger Gesetze vom 15 September 1935 Reichsbürgergesetz Schutze des deutschen Blutes Antisemitic Nuremberg Laws in Nazi Germany depriving Jews of rights Book Nürnberglovene. Holocaust exhibition HL-senteret Norway (2021) 03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AN%C3%BCrnberger_Gesetze_vom_15_September_1935_Reichsb%C3%BCrgergesetz_Schutze_des_deutschen_Blutes_Antisemitic_Nuremberg_Laws_in_Nazi_Germany_depriving_Jews_of_rights_Book_N%C3%BCrnberglovene._Holocaust_exhibition_HL-senteret_Norway_%282021%29_03.jpg",
+    "license": "?",
+    "artist": "?",
+    "closeup": 1
+   },
    {
     "foot": [
      "naziplan45.mp4",
@@ -1197,7 +1478,24 @@
   "page": "https://commons.wikimedia.org/wiki/File%3ANuremberg_Laws_English.jpg",
   "license": "Public domain",
   "artist": "?",
-  "closeup": 1
+  "closeup": 1,
+  "more": [
+   {
+    "file": "Reichstag_Nuremberg_1935_1.jpg",
+    "title": "File:Nürnberger Gesetze vom 15 September 1935 Reichsbürgergesetz Schutze des deutschen Blutes Antisemitic Nuremberg Laws in Nazi Germany depriving Jews of rights Book Nürnberglovene. Holocaust exhibition HL-senteret Norway (2021) 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AN%C3%BCrnberger_Gesetze_vom_15_September_1935_Reichsb%C3%BCrgergesetz_Schutze_des_deutschen_Blutes_Antisemitic_Nuremberg_Laws_in_Nazi_Germany_depriving_Jews_of_rights_Book_N%C3%BCrnberglovene._Holocaust_exhibition_HL-senteret_Norway_%282021%29_01.jpg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Reichstag_Nuremberg_1935_1.jpg",
+    "title": "File:Nürnberger Gesetze vom 15 September 1935 Reichsbürgergesetz Schutze des deutschen Blutes Antisemitic Nuremberg Laws in Nazi Germany depriving Jews of rights Book Nürnberglovene. Holocaust exhibition HL-senteret Norway (2021) 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AN%C3%BCrnberger_Gesetze_vom_15_September_1935_Reichsb%C3%BCrgergesetz_Schutze_des_deutschen_Blutes_Antisemitic_Nuremberg_Laws_in_Nazi_Germany_depriving_Jews_of_rights_Book_N%C3%BCrnberglovene._Holocaust_exhibition_HL-senteret_Norway_%282021%29_01.jpg",
+    "license": "?",
+    "artist": "?",
+    "closeup": 1
+   }
+  ]
  },
  "100": {
   "file": "r_German_passport_J_stamp_1938_0.jpg",
@@ -1315,6 +1613,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L22985,_Polen,_Ghetto_Krakau,_Ausweiskontrolle.jpg",
     "license": "CC BY-SA 3.0 de",
     "artist": "Lutz Koch"
+   },
+   {
+    "file": "_d_Ghetto_1940_0.jpg",
+    "title": "File:Bundesarchiv Bild 137-051639A, Polen, Ghetto Litzmannstadt, Deportation.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_137-051639A%2C_Polen%2C_Ghetto_Litzmannstadt%2C_Deportation.jpg",
+    "license": "?",
+    "artist": "?"
    }
   ]
  },
@@ -1530,6 +1835,13 @@
     "license": "Public domain",
     "artist": "?",
     "closeup": 1
+   },
+   {
+    "file": "Warsaw_Ghetto_1941_1.jpg",
+    "title": "File:Warsaw Ghetto 1941.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWarsaw_Ghetto_1941.jpg",
+    "license": "Public domain",
+    "artist": "?"
    }
   ]
  },
@@ -1663,12 +1975,11 @@
   ]
  },
  "132": {
-  "file": "r_Memorial_to_the_Murdered_Jews_of_Europe_0.jpg",
-  "title": "File:Denkmal für die ermordeten Juden Europas .jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ADenkmal_f%C3%BCr_die_ermordeten_Juden_Europas_.jpg",
+  "file": "Yad_Vashem_Hall_of_Names_0.jpg",
+  "title": "File:Yad Vashem Hall of Names by David Shankbone.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AYad_Vashem_Hall_of_Names_by_David_Shankbone.jpg",
   "license": "?",
   "artist": "?",
-  "closeup": 1,
   "more": [
    {
     "file": "r_Pinkas_Synagogue_names_1.jpg",

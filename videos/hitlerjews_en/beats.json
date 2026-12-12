@@ -124,10 +124,7 @@
   "id": 14,
   "type": "photo",
   "params": {
-   "t": "THE STEREOTYPE",
-   "cap": "Shylock",
-   "orig": "Macklin as Shylock",
-   "sub": "The Merchant of Venice, engraving c. 1789"
+   "t": "THE STEREOTYPE"
   },
   "text": "Out of this grew a stereotype that never disappeared: the Jew as a greedy usurer, a man who produces nothing and lives off the work of others. Shakespeare's Shylock is its most famous image. The real Jewish communities of Europe were mostly poor: pedlars, craftsmen, small traders. But the image of the Jewish moneylender would outlive the Middle Ages, and it would sit at the centre of Hitler's view of the world."
  },
@@ -277,7 +274,7 @@
  },
  {
   "id": 30,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE PERFECT CONSPIRACY"
   },

@@ -26,7 +26,7 @@ CHAPTERS
 [9] Richard J. Evans, The Coming of the Third Reich (2003)
 [10] United States Holocaust Memorial Museum, Holocaust Encyclopedia (ushmm.org)
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): The Nazi Plan (IMT exhibit, 1945); The Nazis Strike (1943); The Battle of Russia (1943); The Battle of the Somme (1916); Treaty of Versailles signing newsreel (1919); Vienna, March 1938 newsreel; Soviet film of the liberation of Auschwitz (1945); Death Mills (1945); International Military Tribunal, Nuremberg (1945); Freikorps photographs, 1919.
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives / Wikimedia Commons): The Nazi Plan (IMT exhibit, 1945); Prelude to War (1942); The Nazis Strike (1943); The Battle of Russia (1943); Your Job in Germany (1945); The Battle of the Somme (1916); Treaty of Versailles signing newsreel (1919); Freikorps photographs, 1919; Vienna, March 1938 newsreel; amateur film of Havana harbour (1939); "Deportation of Jews" (Poland, 1942, author unknown); Westerbork Film, Rudolf Breslauer (1944); Soviet film of Auschwitz (1945, NARA ADC-8557); Universal Newsreel "Nazi Murder Mills" (1945); Death Mills (1945); International Military Tribunal, Nuremberg (1945). Madagascar map made for this video on NASA Blue Marble imagery.
 PHOTOCREDITS
 🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
 
