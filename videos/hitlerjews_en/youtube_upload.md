@@ -12,7 +12,67 @@ This documentary follows the trail in three layers. First, a hatred far older th
 No single answer, and we test the popular myths against the evidence.
 
 ⏱ Chapters
-CHAPTERS
+0:00 Berlin, 30 January 1939
+0:45 Why did Hitler hate the Jews?
+1:39 Part 1: An old hatred
+2:30 The First Crusade, 1096
+3:38 The blood libel
+4:04 The Black Death
+4:28 Money and the moneylender
+5:40 Expulsions
+6:09 Martin Luther
+7:02 Emancipation and success
+8:17 Wilhelm Marr and 'antisemitism'
+10:05 Race science
+11:03 Dreyfus and Kishinev
+11:32 The Protocols of the Elders of Zion
+12:27 Part 2: The young man
+12:54 The 'Jewish grandfather' myth
+13:46 Linz and Wagner
+15:07 Dr Eduard Bloch
+16:12 Vienna
+16:32 Rejected by the Academy
+17:56 Karl Lueger's Vienna
+19:39 The 'apparition in a black caftan'
+20:32 Munich, 1913
+21:21 Part 3: War, defeat and a legend
+21:51 Hugo Gutmann and the Jewish soldiers
+22:36 The Jewish census, 1916
+23:02 Pasewalk, November 1918
+23:46 The stab-in-the-back legend
+24:32 Versailles
+24:55 Part 4: Munich, 1919
+25:21 The Bavarian Soviet Republic
+26:36 Captain Mayr's speaker
+27:29 The Gemlich letter
+28:14 The German Workers' Party
+29:32 Eckart, Rosenberg and Ford
+30:50 'Jewish Bolshevism'
+31:40 Inflation and the Beer Hall Putsch
+32:50 Mein Kampf
+34:28 Part 5: From words to laws
+35:19 The Depression and the vote
+36:14 Chancellor, 1933
+36:37 Boycott, laws and book burning
+38:08 The Nuremberg Laws
+39:42 Vienna, March 1938
+40:08 Kristallnacht
+41:00 The prophecy and the St. Louis
+42:02 Part 6: From laws to murder
+42:30 The Madagascar Plan
+42:54 Aktion T4
+43:22 Barbarossa and Babi Yar
+44:11 The decision
+44:39 Wannsee
+45:04 The death camps
+45:53 Ordinary men
+47:10 Working towards the Führer
+48:04 Liberation
+48:29 The last words
+48:57 Nuremberg
+49:24 So why?
+49:50 Four causes
+51:27 The warning
 
 📚 Sources
 [1] Ian Kershaw, Hitler: 1889–1936 Hubris and Hitler: 1936–1945 Nemesis (1998/2000)
