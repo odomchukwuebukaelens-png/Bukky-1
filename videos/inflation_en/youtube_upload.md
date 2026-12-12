@@ -80,7 +80,7 @@ The Debt of War: history told through money. Every war sends someone the bill.
 [9] Ian Kershaw, Hitler 1889–1936: Hubris (1998); Richard J. Evans, The Coming of the Third Reich (2003)
 [10] Hitler, speech in the Reichstag, 30 Jan 1939; Reichstag election results 1928–1933
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Your Job in Germany (1945); The Battle of the Somme (1916); Versailles peace treaty newsreel (1919); Berlin street scenes (1927); The Nazi Plan (1945); Prelude to War (1942); The Nazis Strike (1943).
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Your Job in Germany (1945); The Battle of the Somme (1916); Versailles peace treaty newsreel (1919); Berlin street scenes (1927); The Nazi Plan (1945); Prelude to War (1942); The Nazis Strike (1943); Universal Newsreel, "Allies Seize German Loot and Criminals" (1945).
 🖼 Photos: Wikimedia Commons, Bundesarchiv and Library of Congress, public domain or CC0, except (author, license): Thomas Quine (CC BY 2.0); Alankazame, Kim Traynor, Weners (CC BY-SA 3.0); Bundesarchiv Bild 102-00104, 119-1486, 146-1973-026-43, 146-1978-004-12A, 146-1989-072-16, 183-C06886, 183-R09876, 183-R1215-506, 183-R16259 (CC BY-SA 3.0 DE); Babewyn, Encik Tekateki, Georg Longino, Jl FilpoC, Pierre André Leclercq, Plakatsammlung Karl Fritz, Ulli 2mecs, Wolfmann and unknown photographers (CC BY-SA 4.0).
 🎵 Music: "Long Note Four", "Ossuary 5 - Rest", "Ossuary 6 - Air" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
