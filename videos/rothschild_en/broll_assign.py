@@ -83,7 +83,7 @@ plan = {
  64: Q('Hitler_Linz_model_2'),
  66: P('Ch_teau_Lafite_Rothschild_0', 'Ch_teau_Lafite_Rothschild_1', 'Ch_teau_Mouton_Rothschild_0'),
  67: P('Philippe_de_Rothschild_1', 'Philippe_de_Rothschild_0'),
- 68: Q('Ravensbr_ck_0', 'Ravensbr_ck_1', 'Ravensbr_ck_2'),
+ 68: Q('Ravensbr_ck_concentration_camp_0', 'Ravensbr_ck_concentration_camp_2'),
  69: KIN(8, 16) + Q('Lionel_Nathan_de_Rothschild_1882_0'),
  70: P('Waddesdon_Manor_0') + KIN(72),
  71: Q('Joseph_Goebbels_1'),
