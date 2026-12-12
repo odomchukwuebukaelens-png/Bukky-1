@@ -2,7 +2,7 @@
  "0": {
   "foot": [
    "oudams20.mp4",
-   128
+   122
   ],
   "more": [
    {
@@ -59,7 +59,7 @@
    {
     "foot": [
      "oudams20.mp4",
-     62
+     60
     ]
    }
   ]
@@ -139,7 +139,7 @@
  "12": {
   "foot": [
    "oudams20.mp4",
-   140
+   132
   ],
   "more": [
    {
@@ -177,13 +177,13 @@
  "14": {
   "foot": [
    "oudams20.mp4",
-   152
+   144
   ],
   "more": [
    {
     "foot": [
      "oudams20.mp4",
-     98
+     95
     ]
    }
   ]
@@ -232,18 +232,43 @@
   "title": "File:Exterieur van het gebouw van de bank Lippmann Rosenthal Sarphatistraat.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AExterieur_van_het_gebouw_van_de_bank_Lippmann_Rosenthal_Sarphatistraat.jpg",
   "license": "Public domain",
-  "artist": "?"
+  "artist": "?",
+  "more": [
+   {
+    "file": "Lippmann_Rosenthal_bank_1.jpg",
+    "title": "File:Bank Lippmann, Rosenthal en Co Nieuwe Spiegelstraat 6.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABank_Lippmann%2C_Rosenthal_en_Co_Nieuwe_Spiegelstraat_6.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Lippmann_Rosenthal_bank_2.jpg",
+    "title": "File:Handtekeningen van de bankiers Leo Lippmann en George Rosenthal van de bank Lippmann, Rosenthal & Comp. te Amsterdam, RP-P-OB-30.452.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHandtekeningen_van_de_bankiers_Leo_Lippmann_en_George_Rosenthal_van_de_bank_Lippmann%2C_Rosenthal_%26_Comp._te_Amsterdam%2C_RP-P-OB-30.452.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "22": {
-  "foot": [
-   "westerbork44.mp4",
-   216
+  "file": "Beurs_van_Berlage_0.jpg",
+  "title": "File:Beurs van Berlage 2506.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABeurs_van_Berlage_2506.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "foot": [
+     "westerbork44.mp4",
+     216
+    ]
+   }
   ]
  },
  "23": {
   "foot": [
    "oudams20.mp4",
-   110
+   108
   ]
  },
  "24": {
@@ -279,7 +304,7 @@
  "29": {
   "foot": [
    "oudams20.mp4",
-   50
+   48
   ]
  },
  "31": {
@@ -303,6 +328,13 @@
   "title": "File:Amsterdam (NL), Anne-Frank-Huis -- 2015 -- 7185.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AAmsterdam_%28NL%29%2C_Anne-Frank-Huis_--_2015_--_7185.jpg",
   "license": "?",
+  "artist": "?"
+ },
+ "33": {
+  "file": "Fritz_Pfeffer_0.jpg",
+  "title": "File:Fritz Pfeffer 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AFritz_Pfeffer_1.jpg",
+  "license": "Public domain",
   "artist": "?"
  },
  "34": {
@@ -345,12 +377,19 @@
   ]
  },
  "37": {
-  "file": "Westerkerk_Amsterdam_0.jpg",
-  "title": "File:Amsterdam (NL), Westerkerk -- 2015 -- 7179.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AAmsterdam_%28NL%29%2C_Westerkerk_--_2015_--_7179.jpg",
-  "license": "?",
+  "file": "Peter_van_Pels_0.jpg",
+  "title": "File:Peter van Pels, Amsterdam, 1942.tif",
+  "page": "https://commons.wikimedia.org/wiki/File%3APeter_van_Pels%2C_Amsterdam%2C_1942.tif",
+  "license": "Public domain",
   "artist": "?",
   "more": [
+   {
+    "file": "Westerkerk_Amsterdam_0.jpg",
+    "title": "File:Amsterdam (NL), Westerkerk -- 2015 -- 7179.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAmsterdam_%28NL%29%2C_Westerkerk_--_2015_--_7179.jpg",
+    "license": "?",
+    "artist": "?"
+   },
    {
     "file": "Westerkerk_Amsterdam_1.jpg",
     "title": "File:Westerkerk tower, Amsterdam 2505.jpg",
@@ -361,12 +400,19 @@
   ]
  },
  "38": {
-  "file": "Anne_Frank_diary_1.jpg",
-  "title": "File:The Diary of a Young Girl at the Anne Frank Zentrum.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AThe_Diary_of_a_Young_Girl_at_the_Anne_Frank_Zentrum.jpg",
-  "license": "?",
+  "file": "Anne_Frank_diary_translations_0.jpg",
+  "title": "File:Ana Frank escritura1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAna_Frank_escritura1.jpg",
+  "license": "Public domain",
   "artist": "?",
   "more": [
+   {
+    "file": "Anne_Frank_diary_1.jpg",
+    "title": "File:The Diary of a Young Girl at the Anne Frank Zentrum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThe_Diary_of_a_Young_Girl_at_the_Anne_Frank_Zentrum.jpg",
+    "license": "?",
+    "artist": "?"
+   },
    {
     "file": "Anne_Frank_diary_2.jpg",
     "title": "File:Anne Frank Diary at Anne Frank Museum in Berlin-pages-92-93.jpg",
@@ -467,7 +513,7 @@
  "46": {
   "foot": [
    "oudams20.mp4",
-   164
+   162
   ]
  },
  "47": {
@@ -533,6 +579,13 @@
   "title": "File:Amsterdam (NL), Anne-Frank-Huis, 2022 (2).jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AAmsterdam_%28NL%29%2C_Anne-Frank-Huis%2C_2022_%282%29.jpg",
   "license": "?",
+  "artist": "?"
+ },
+ "54": {
+  "file": "Karl_Silberbauer_0.jpg",
+  "title": "File:Karl Josef Silberbauer, member of SD, SS and Gestapo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AKarl_Josef_Silberbauer%2C_member_of_SD%2C_SS_and_Gestapo.jpg",
+  "license": "Public domain",
   "artist": "?"
  },
  "55": {
@@ -654,10 +707,48 @@
   ],
   "more": [
    {
-    "foot": [
-     "deathmills45.mp4",
-     636
-    ]
+    "file": "Hermann_van_Pels_1.jpg",
+    "title": "File:StolpersteinOS01.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStolpersteinOS01.JPG",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Mauthausen_1945_0.jpg",
+    "title": "File:Bundesarchiv Bild 192-269, KZ Mauthausen, Häftlinge im Steinbruch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_192-269%2C_KZ_Mauthausen%2C_H%C3%A4ftlinge_im_Steinbruch.jpg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Fritz_Pfeffer_1.jpg",
+    "title": "File:Stolperstein für Dr. Fritz Pfeffer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStolperstein_f%C3%BCr_Dr._Fritz_Pfeffer.jpg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Neuengamme_concentration_camp_2.jpg",
+    "title": "File:Forced labor at Neuengamme concentration camp.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AForced_labor_at_Neuengamme_concentration_camp.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
+ },
+ "69": {
+  "file": "Amersfoort_concentration_camp_1.jpg",
+  "title": "File:Kamp Amersfoort, Bestanddeelnr 255-9382.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AKamp_Amersfoort%2C_Bestanddeelnr_255-9382.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Amersfoort_concentration_camp_2.jpg",
+    "title": "File:Kamp Amersfoort, Bestanddeelnr 255-9398.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKamp_Amersfoort%2C_Bestanddeelnr_255-9398.jpg",
+    "license": "?",
+    "artist": "?"
    }
   ]
  },
@@ -678,11 +769,43 @@
   ]
  },
  "77": {
-  "file": "Simon_Wiesenthal_2.jpg",
-  "title": "File:Simon Wiesenthal (1940-1945).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ASimon_Wiesenthal_%281940-1945%29.jpg",
-  "license": "Public domain",
+  "file": "Linz_Landestheater_1.jpg",
+  "title": "File:Linz Landestheater 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ALinz_Landestheater_2.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Simon_Wiesenthal_2.jpg",
+    "title": "File:Simon Wiesenthal (1940-1945).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASimon_Wiesenthal_%281940-1945%29.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
+ },
+ "78": {
+  "file": "Simon_Wiesenthal_office_Vienna_0.jpg",
+  "title": "File:Replica of the Simon Wiesenthal's office in Vienna, Museum of Tolerance.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AReplica_of_the_Simon_Wiesenthal%27s_office_in_Vienna%2C_Museum_of_Tolerance.jpg",
+  "license": "?",
   "artist": "?"
+ },
+ "81": {
+  "file": "NIOD_Herengracht_Amsterdam_1.jpg",
+  "title": "File:NIOD Amsterdam Herengracht 380 - juni 2014.png",
+  "page": "https://commons.wikimedia.org/wiki/File%3ANIOD_Amsterdam_Herengracht_380_-_juni_2014.png",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "NIOD_Herengracht_Amsterdam_0.jpg",
+    "title": "File:06 (NIOD) 2016 (Herengracht 380-382, Amsterdam).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A06_%28NIOD%29_2016_%28Herengracht_380-382%2C_Amsterdam%29.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "82": {
   "file": "Ans_van_Dijk_0.jpg",
@@ -691,6 +814,22 @@
   "license": "?",
   "artist": "?"
  },
+ "85": {
+  "file": "Arnold_van_den_Bergh_notaris_0.jpg",
+  "title": "File:ArnoldvandenBergh1947.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AArnoldvandenBergh1947.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Arnold_van_den_Bergh_notaris_1.jpg",
+    "title": "File:JoodseInvalide1947.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJoodseInvalide1947.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
+ },
  "87": {
   "file": "Anne_Frank_statue_Westerkerk_0.jpg",
   "title": "File:Anne Frank beeld Westerkerk (7).jpg",
@@ -698,10 +837,88 @@
   "license": "?",
   "artist": "?"
  },
+ "92": {
+  "file": "Diary_of_Anne_Frank_1959_film_Millie_Perkins_0.jpg",
+  "title": "File:Millie Perkins in The Diary of Anne Frank (1959).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMillie_Perkins_in_The_Diary_of_Anne_Frank_%281959%29.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Diary_of_Anne_Frank_1959_film_Millie_Perkins_1.jpg",
+    "title": "File:Millie Perkins and Joseph Schildkraut in The Diary of Anne Frank (1959).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMillie_Perkins_and_Joseph_Schildkraut_in_The_Diary_of_Anne_Frank_%281959%29.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Anne_Frank_tree_Prinsengracht_1.jpg",
+    "title": "File:Milly Perkins bezoekt het Achterhuis aan de Prinsengracht, Bestanddeelnr 910-3996.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMilly_Perkins_bezoekt_het_Achterhuis_aan_de_Prinsengracht%2C_Bestanddeelnr_910-3996.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
+ },
+ "93": {
+  "file": "Fritzi_Frank_Otto_Frank_0.jpg",
+  "title": "File:Elfriede Geiringer (1989).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AElfriede_Geiringer_%281989%29.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Basel_1950s_0.jpg",
+    "title": "File:Basel Mittlere Brücke 1950er.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABasel_Mittlere_Br%C3%BCcke_1950er.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
+ },
+ "96": {
+  "file": "Anne_Frank_Huis_1957_0.jpg",
+  "title": "File:Huis van Anne Frank, Bestanddeelnr 908-4126.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AHuis_van_Anne_Frank%2C_Bestanddeelnr_908-4126.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Anne_Frank_Huis_1960_2.jpg",
+    "title": "File:05-02-1960 17230 4 Anne Frank Huis (4157504541).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A05-02-1960_17230_4_Anne_Frank_Huis_%284157504541%29.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
+ },
+ "103": {
+  "file": "Beurs_van_Berlage_1.jpg",
+  "title": "File:Beurs van Berlage 2508.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABeurs_van_Berlage_2508.jpg",
+  "license": "?",
+  "artist": "?"
+ },
  "104": {
   "foot": [
    "westerbork44.mp4",
    480
+  ],
+  "more": [
+   {
+    "file": "Salo_Muller_0.jpg",
+    "title": "File:Salo Muller (1969).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASalo_Muller_%281969%29.jpg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Westerbork_memorial_1.jpg",
+    "title": "File:Monument appelplaats Kamp Westerbork2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMonument_appelplaats_Kamp_Westerbork2.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
   ]
  },
  "108": {
@@ -719,12 +936,19 @@
   ]
  },
  "110": {
-  "file": "Anne_Frank_statue_Westerkerk_1.jpg",
-  "title": "File:Anne Frank beeld Westerkerk (2).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AAnne_Frank_beeld_Westerkerk_%282%29.jpg",
+  "file": "Het_Achterhuis_first_edition_1947_2.jpg",
+  "title": "File:2024 Niersstraat 41-43, Asd-Dagboekfragment Het Achterhuis (D).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A2024_Niersstraat_41-43%2C_Asd-Dagboekfragment_Het_Achterhuis_%28D%29.jpg",
   "license": "?",
   "artist": "?",
   "more": [
+   {
+    "file": "Anne_Frank_statue_Westerkerk_1.jpg",
+    "title": "File:Anne Frank beeld Westerkerk (2).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAnne_Frank_beeld_Westerkerk_%282%29.jpg",
+    "license": "?",
+    "artist": "?"
+   },
    {
     "file": "Anne_Frank_statue_Westerkerk_2.jpg",
     "title": "File:Anne Frank beeld Westerkerk (4).jpg",
