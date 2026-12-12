@@ -29,22 +29,6 @@
   "license": "Public domain",
   "artist": "?"
  },
- "2": {
-  "foot": [
-   "sudeten38.mp4",
-   580
-  ],
-  "cropb": 0.2,
-  "more": [
-   {
-    "foot": [
-     "sudeten38.mp4",
-     594
-    ],
-    "cropb": 0.2
-   }
-  ]
- },
  "3": {
   "foot": [
    "naziplan45.mp4",
@@ -119,10 +103,17 @@
   "artist": "?",
   "more": [
    {
-    "file": "V_tkovice_ironworks_0.jpg",
-    "title": "File:ÖNB 3476673, Eisenwerk Witkowitz.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3A%C3%96NB_3476673%2C_Eisenwerk_Witkowitz.jpg",
+    "file": "Kaiser_Ferdinands_Nordbahn_1.jpg",
+    "title": "File:K.k. priv. Kaiser Ferdinands-& mahr. sehles. Nordbahn (1879).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AK.k._priv._Kaiser_Ferdinands-%26_mahr._sehles._Nordbahn_%281879%29.jpg",
     "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Kaiser_Ferdinands_Nordbahn_2.jpg",
+    "title": "File:Kaiser Ferdinands-Nordbahn „Fulton“.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKaiser_Ferdinands-Nordbahn_%E2%80%9EFulton%E2%80%9C.jpg",
+    "license": "?",
     "artist": "?"
    }
   ]
@@ -137,20 +128,21 @@
  "16": {
   "foot": [
    "naziplan45.mp4",
-   1126
+   798
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     798
+     966
     ]
    },
    {
-    "foot": [
-     "naziplan45.mp4",
-     966
-    ]
+    "file": "Joseph_Goebbels_0.jpg",
+    "title": "File:Bundesarchiv Bild 146-1968-101-20A, Joseph Goebbels.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1968-101-20A%2C_Joseph_Goebbels.jpg",
+    "license": "?",
+    "artist": "?"
    }
   ]
  },
@@ -173,7 +165,7 @@
  "20": {
   "foot": [
    "anschluss38.mp4",
-   80
+   128
   ],
   "cropb": 0.2,
   "more": [
@@ -185,6 +177,13 @@
     "cropb": 0.2
    }
   ]
+ },
+ "28": {
+  "file": "Alphonse_de_Rothschild_Vienna_0.jpg",
+  "title": "File:Baron Alphonse de Rothschild.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABaron_Alphonse_de_Rothschild.JPG",
+  "license": "Public domain",
+  "artist": "?"
  },
  "31": {
   "file": "Neue_Burg_Wien_0.jpg",
@@ -202,13 +201,13 @@
    {
     "foot": [
      "czech51.mp4",
-     270
+     428
     ]
    },
    {
     "foot": [
      "czech51.mp4",
-     290
+     446
     ]
    }
   ]
@@ -242,12 +241,49 @@
    }
   ]
  },
+ "39": {
+  "file": "Jamaica_1955_1.jpg",
+  "title": "File:Politieagent en paard en wagen in Kingston op Jamaica. Op de achtergrond in wink, Bestanddeelnr 252-5387.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APolitieagent_en_paard_en_wagen_in_Kingston_op_Jamaica._Op_de_achtergrond_in_wink%2C_Bestanddeelnr_252-5387.jpg",
+  "license": "?",
+  "artist": "?"
+ },
  "41": {
   "file": "Palais_Albert_Rothschild_Wien_0.jpg",
   "title": "File:Palais Albert Rothschild perspective view entrance front - Kortz 1906 p397 (adjusted).jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3APalais_Albert_Rothschild_perspective_view_entrance_front_-_Kortz_1906_p397_%28adjusted%29.jpg",
   "license": "Public domain",
   "artist": "?"
+ },
+ "42": {
+  "file": "Central_Office_for_Jewish_Emigration_Vienna_2.jpg",
+  "title": "File:Zeitungsausschnitt Zentralstelle für jüdische Auswanderung in Wien.png",
+  "page": "https://commons.wikimedia.org/wiki/File%3AZeitungsausschnitt_Zentralstelle_f%C3%BCr_j%C3%BCdische_Auswanderung_in_Wien.png",
+  "license": "Public domain",
+  "artist": "?"
+ },
+ "43": {
+  "file": "Central_Office_for_Jewish_Emigration_Vienna_0.jpg",
+  "title": "File:1939 German passport issued to a Jewish woman at the Central Agency for Jewish Emigration in Vienna.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A1939_German_passport_issued_to_a_Jewish_woman_at_the_Central_Agency_for_Jewish_Emigration_in_Vienna.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
+ "45": {
+  "file": "Leopoldst_dter_Tempel_0.jpg",
+  "title": "File:Leopoldstädter Tempel 1858.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ALeopoldst%C3%A4dter_Tempel_1858.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Leopoldst_dter_Tempel_2.jpg",
+    "title": "File:Leopoldstädter Tempel Gedenktafel, Vienna.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALeopoldst%C3%A4dter_Tempel_Gedenktafel%2C_Vienna.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
  },
  "46": {
   "foot": [
@@ -265,20 +301,12 @@
    }
   ]
  },
- "48": {
-  "foot": [
-   "sudeten38.mp4",
-   680
-  ],
-  "cropb": 0.2,
-  "more": [
-   {
-    "foot": [
-     "nazistrike43.mp4",
-     1394
-    ]
-   }
-  ]
+ "47": {
+  "file": "American_Jewish_Joint_Distribution_Committee_1.jpg",
+  "title": "File:1914 telegram that prompted the establishment of the Joint Distribution Committee (JDC).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A1914_telegram_that_prompted_the_establishment_of_the_Joint_Distribution_Committee_%28JDC%29.jpg",
+  "license": "Public domain",
+  "artist": "?"
  },
  "49": {
   "file": "Waddesdon_Manor_1.jpg",
@@ -411,11 +439,27 @@
   ]
  },
  "63": {
-  "file": "Hermann_G_ring_2.jpg",
-  "title": "File:Hermann Göring in May 1945.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AHermann_G%C3%B6ring_in_May_1945.jpg",
+  "file": "Carinhall_1.jpg",
+  "title": "File:Goering Carinhall 1938.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AGoering_Carinhall_1938.jpg",
   "license": "Public domain",
-  "artist": "?"
+  "artist": "?",
+  "more": [
+   {
+    "file": "Carinhall_0.jpg",
+    "title": "File:Bundesarchiv Bild 146-1979-175-10, Carinhall, Göring begrüßt SS-Führer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1979-175-10%2C_Carinhall%2C_G%C3%B6ring_begr%C3%BC%C3%9Ft_SS-F%C3%BChrer.jpg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Hermann_G_ring_2.jpg",
+    "title": "File:Hermann Göring in May 1945.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHermann_G%C3%B6ring_in_May_1945.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
  },
  "66": {
   "file": "Ch_teau_Lafite_Rothschild_0.jpg",
@@ -456,6 +500,22 @@
    }
   ]
  },
+ "68": {
+  "file": "Ravensbr_ck_concentration_camp_0.jpg",
+  "title": "File:Ravensbruck Concentration Camp Memorial Main Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ARavensbruck_Concentration_Camp_Memorial_Main_Building.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Ravensbr_ck_concentration_camp_2.jpg",
+    "title": "File:Coat from Truus Gelsing, prisoner in concentration camp Ravensbrück en Dachau. Surviver of the death march.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACoat_from_Truus_Gelsing%2C_prisoner_in_concentration_camp_Ravensbr%C3%BCck_en_Dachau._Surviver_of_the_death_march.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
+ },
  "69": {
   "foot": [
    "kinder38.mp4",
@@ -485,6 +545,22 @@
      72
     ],
     "cropb": 0.2
+   }
+  ]
+ },
+ "72": {
+  "file": "Joseph_Goebbels_2.jpg",
+  "title": "File:Bundesarchiv Bild 102-17049, Joseph Goebbels spricht.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_102-17049%2C_Joseph_Goebbels_spricht.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Joseph_Goebbels_1.jpg",
+    "title": "File:Joseph Goebbels and Kintomo Mushanokōji.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJoseph_Goebbels_and_Kintomo_Mushanok%C5%8Dji.jpg",
+    "license": "Public domain",
+    "artist": "?"
    }
   ]
  },
@@ -536,13 +612,6 @@
    }
   ]
  },
- "78": {
-  "file": "Johannes_Vermeer_The_Astronomer_Louvre_1.jpg",
-  "title": "File:Johannes Vermeer - The Astronomer - WGA24685FXD.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AJohannes_Vermeer_-_The_Astronomer_-_WGA24685FXD.jpg",
-  "license": "Public domain",
-  "artist": "?"
- },
  "81": {
   "foot": [
    "czech51.mp4",
@@ -552,14 +621,30 @@
    {
     "foot": [
      "czech51.mp4",
-     430
+     412
     ]
    },
    {
     "foot": [
      "czech51.mp4",
-     452
+     436
     ]
+   }
+  ]
+ },
+ "83": {
+  "file": "Christie_s_London_King_Street_0.jpg",
+  "title": "File:Christie's King Street London.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AChristie%27s_King_Street_London.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Christie_s_London_King_Street_1.jpg",
+    "title": "File:Christie's King Street.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChristie%27s_King_Street.jpg",
+    "license": "?",
+    "artist": "?"
    }
   ]
  },
@@ -635,5 +720,19 @@
     "artist": "?"
    }
   ]
+ },
+ "89": {
+  "file": "Egon_Schiele_Portrait_of_Wally_0.jpg",
+  "title": "File:Egon Schiele - Portrait of Wally Neuzil - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AEgon_Schiele_-_Portrait_of_Wally_Neuzil_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
+ "93": {
+  "file": "Fran_ois_Mitterrand_1981_0.jpg",
+  "title": "File:François Mitterrand 1981 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AFran%C3%A7ois_Mitterrand_1981_%28cropped%29.jpg",
+  "license": "?",
+  "artist": "?"
  }
 }
