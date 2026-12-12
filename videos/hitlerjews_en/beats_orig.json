@@ -1,0 +1,1165 @@
+[
+ {
+  "id": 0,
+  "type": "foot",
+  "params": {
+   "q": "Hitler Reichstag speech 30 January 1939",
+   "tag": "BERLIN · REICHSTAG · 30 JANUARY 1939"
+  },
+  "text": "Berlin, the thirtieth of January 1939. In the Reichstag, Adolf Hitler is speaking for more than two hours. Near the end, he makes what he calls a prophecy. If international Jewry, he says, should once again plunge the nations into a world war, the result will not be the victory of Jewry, but the annihilation of the Jewish race in Europe. The deputies stand and applaud."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "THE QUESTION"
+  },
+  "text": "Within six years, around six million Jewish men, women and children were dead. Most of them had never been to Germany. Many had never heard Hitler's voice. So how does one man come to hate an entire people so much that he wants them gone from the face of the earth? And why did so many others follow him?"
+ },
+ {
+  "id": 2,
+  "type": "title",
+  "params": {
+   "a": "WHY DID HITLER HATE THE JEWS?",
+   "b": "THE ORIGINS OF THE HOLOCAUST"
+  },
+  "text": "Why did Hitler hate the Jews? The origins of the Holocaust."
+ },
+ {
+  "id": 3,
+  "type": "say",
+  "params": {
+   "t": "NO SIMPLE ANSWER"
+  },
+  "text": "There is no single answer, and anyone who offers you one is selling something. Hitler himself told a story about how he became an antisemite, in his book Mein Kampf. Much of that story is unreliable. Historians have spent eighty years checking it against letters, police files, army records and the memories of people who knew him. What they found is more disturbing than any simple explanation."
+ },
+ {
+  "id": 4,
+  "type": "say",
+  "params": {
+   "t": "THREE LAYERS"
+  },
+  "text": "In this video, we will follow the trail in three layers. First, a hatred that is far older than Hitler: two thousand years of accusations against the Jews of Europe. Second, the life of one young man, from a provincial town in Austria to the trenches of the First World War and the streets of Munich. And third, how his ideas became laws, and how those laws became murder."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "PART ONE",
+   "b": "AN OLD HATRED"
+  },
+  "text": "Part one. An old hatred."
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "THE JEWS OF EUROPE"
+  },
+  "text": "Jews had lived in Europe since Roman times, long before there was a Germany or a France. There were Jewish communities in Cologne in the fourth century, and in the cities along the Rhine for most of the Middle Ages. For much of that history, they lived as a small religious minority among Christians, tolerated in some periods, persecuted in others."
+ },
+ {
+  "id": 7,
+  "type": "say",
+  "params": {
+   "t": "THE CHARGE OF DEICIDE"
+  },
+  "text": "The oldest accusation was religious. For centuries, many Christian preachers taught that the Jews as a people were responsible for the death of Jesus. The charge of deicide, the killing of God, was repeated in sermons, plays and paintings. It was only formally rejected by the Catholic Church in 1965. For more than a thousand years, it gave ordinary people a reason to see their Jewish neighbours as enemies."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "THE FIRST CRUSADE · 1096"
+  },
+  "text": "In 1096, bands of crusaders on their way to Jerusalem stopped in the cities of the Rhineland. In Speyer, Worms and Mainz, they attacked the Jewish communities and gave them a choice: baptism or death. Thousands were killed, and many chose to kill themselves and their children rather than convert. The massacres of 1096 were remembered in Jewish prayers for centuries."
+ },
+ {
+  "id": 9,
+  "type": "say",
+  "params": {
+   "t": "MARKED AND SEPARATED"
+  },
+  "text": "In 1215, the Fourth Lateran Council of the Catholic Church ruled that Jews and Muslims in Christian lands must wear clothing that set them apart. In many places, this became a yellow badge or a pointed hat. Jews were increasingly forced to live in separate streets and quarters. Seven centuries later, the Nazis would bring back the yellow badge."
+ },
+ {
+  "id": 10,
+  "type": "photo",
+  "params": {
+   "q": "Judensau Wittenberg Stadtkirche relief",
+   "cap": "The \"Judensau\" relief, Wittenberg",
+   "orig": "Wittenberger Judensau",
+   "sub": "Town Church of St. Mary, Wittenberg, about 1305"
+  },
+  "text": "Hatred was carved in stone. On the walls of dozens of churches in the German lands, medieval sculptors placed an image known as the Judensau: Jews shown sucking at the teats of a sow, the animal their religion forbids. One of these carvings, from around 1305, still hangs on the town church of Wittenberg, the church where Martin Luther preached. Ordinary Christians walked past these images every Sunday for centuries."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "THE BLOOD LIBEL"
+  },
+  "text": "Then came the most poisonous lie of all. In the English town of Norwich in 1144, a boy named William was found dead, and a monk later claimed that the local Jews had murdered him in a religious ritual. The story spread across Europe. It became known as the blood libel: the claim that Jews killed Christian children to use their blood. It was completely false, and it led to trials, torture and massacres for hundreds of years."
+ },
+ {
+  "id": 12,
+  "type": "say",
+  "params": {
+   "t": "THE BLACK DEATH · 1348–1349"
+  },
+  "text": "When the Black Death swept across Europe in 1348 and 1349, killing perhaps a third of the population, people looked for someone to blame. Rumours spread that the Jews had poisoned the wells. In hundreds of towns across the German lands, Jewish communities were destroyed. In Strasbourg, in February 1349, hundreds of Jews were burned to death, before the plague had even reached the city."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "MONEY AND MONEYLENDING"
+  },
+  "text": "There was also an accusation about money. The Church forbade Christians to lend money at interest, and in many places Jews were barred from owning land and from joining the craft guilds. Moneylending was one of the few trades left open to them. Kings and princes taxed them heavily and used them as a source of cash. When debts grew too large, the easiest way to cancel them was to expel or kill the lenders."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "THE STEREOTYPE"
+  },
+  "text": "Out of this grew a stereotype that never disappeared: the Jew as a greedy usurer, a man who produces nothing and lives off the work of others. Shakespeare's Shylock is its most famous image. The real Jewish communities of Europe were mostly poor: pedlars, craftsmen, small traders. But the image of the Jewish moneylender would outlive the Middle Ages, and it would sit at the centre of Hitler's view of the world."
+ },
+ {
+  "id": 15,
+  "type": "say",
+  "params": {
+   "t": "THE FRANKFURT GHETTO · 1462"
+  },
+  "text": "In 1462, the city of Frankfurt forced its Jews into a single narrow street outside the old city wall, the Judengasse. For more than three hundred years, several thousand people lived crammed into about two hundred houses, locked in at night and on Christian holidays. Jews could not leave the street on Sundays, and needed permission to marry. The ghetto was finally opened only in the age of Napoleon."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "EXPULSIONS"
+  },
+  "text": "One kingdom after another drove its Jews out. England expelled them in 1290. France did so several times, finally in 1394. Spain expelled them in 1492, the same year Columbus sailed. Many German cities did the same. By the end of the Middle Ages, much of Western Europe's Jewish population had moved east, to Poland and Lithuania, where rulers welcomed them. That is why, by the twentieth century, most of Europe's Jews lived in the east."
+ },
+ {
+  "id": 17,
+  "type": "photo",
+  "params": {
+   "q": "Martin Luther On the Jews and Their Lies 1543",
+   "cap": "On the Jews and Their Lies",
+   "orig": "Von den Juden und ihren Lügen",
+   "sub": "Martin Luther, Wittenberg, 1543"
+  },
+  "text": "In Germany, one voice carried special weight. Martin Luther, the founder of the Reformation, at first hoped the Jews would convert to his new church. When they did not, he turned on them. In 1543, he published a pamphlet called On the Jews and Their Lies. He urged rulers to burn synagogues and Jewish schools, destroy Jewish homes, take away their money and drive them out like mad dogs."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "LUTHER'S SHADOW"
+  },
+  "text": "For centuries, the pamphlet was little read. But the Nazis rediscovered it. They reprinted it and quoted it. After the pogrom of November 1938, a Protestant bishop in Thuringia, Martin Sasse, published extracts and noted with satisfaction that the synagogues had burned on the night of Luther's birthday. Luther did not cause the Holocaust. But the Nazis could claim that they were only finishing what Germany's greatest religious reformer had demanded."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "THE AGE OF EMANCIPATION"
+  },
+  "text": "Then, in the age of the Enlightenment, something changed. Thinkers argued that Jews should be equal citizens. Revolutionary France granted them full civil rights in 1791. Prussia gave them partial rights in 1812. And in 1871, when Germany was united into one empire, Jews became equal citizens by law. For the first time, they could live where they liked, study what they liked and work in almost any profession."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "SUCCESS"
+  },
+  "text": "Many seized the opportunity. Within a few generations, German Jews had moved into the middle class. They became doctors, lawyers, journalists, bankers, scientists, merchants and owners of department stores. They were never more than about one percent of the population. But by the 1930s, roughly one in six German lawyers and one in ten doctors was Jewish. Most German Jews were deeply patriotic. Many no longer practised their religion at all."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "SUCCESS AS SUSPICION"
+  },
+  "text": "For their enemies, this success was itself the proof of a conspiracy. How, they asked, could such a small group become so visible, unless they were working together in secret? The old religious hatred did not disappear. It changed its shape. In the second half of the nineteenth century, a new word appeared to describe it."
+ },
+ {
+  "id": 22,
+  "type": "photo",
+  "params": {
+   "q": "Wilhelm Marr",
+   "cap": "Wilhelm Marr",
+   "orig": "Wilhelm Marr",
+   "sub": "German journalist, founder of the League of Antisemites, 1879"
+  },
+  "text": "In 1879, a German journalist named Wilhelm Marr founded the League of Antisemites. Marr made a crucial claim. The problem with the Jews, he said, was not their religion. It was their race. A Jew who converted to Christianity remained a Jew. Baptism could not change his blood. In that one idea lay the seed of something new and far more dangerous."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "THE CRASH OF 1873"
+  },
+  "text": "Marr's ideas found an audience because Germans were frightened. In 1873, a stock market crash ended a wild boom of speculation. Thousands of investors lost their savings, and a long depression followed. Antisemitic writers blamed Jewish bankers and speculators. Modern capitalism, with its banks, shares and department stores, felt to many people like a strange and hostile force. It was easier to give that force a face."
+ },
+ {
+  "id": 24,
+  "type": "photo",
+  "params": {
+   "q": "Mayer Amschel Rothschild",
+   "cap": "Mayer Amschel Rothschild",
+   "orig": "Mayer Amschel Rothschild",
+   "sub": "banker, born in the Frankfurt Judengasse, 1744"
+  },
+  "text": "The face they chose most often was the Rothschild family. Mayer Amschel Rothschild was born in the Frankfurt Judengasse in 1744, and his five sons built the most famous banking house of the nineteenth century, with branches in Frankfurt, London, Paris, Vienna and Naples. To antisemites, the Rothschilds became a symbol of a secret Jewish power over kings and governments. Myths about them, many invented, circulated for generations and are still repeated today."
+ },
+ {
+  "id": 25,
+  "type": "photo",
+  "params": {
+   "q": "Heinrich von Treitschke",
+   "cap": "Heinrich von Treitschke",
+   "orig": "Heinrich von Treitschke",
+   "sub": "historian, University of Berlin"
+  },
+  "text": "In the same year, 1879, one of Germany's most respected historians, Heinrich von Treitschke of the University of Berlin, wrote a sentence that would become famous: the Jews are our misfortune. Coming from a professor, not a street agitator, it made antisemitism respectable among educated Germans. Fifty years later, the Nazi newspaper Der Stürmer printed that sentence at the bottom of every front page."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "RACE SCIENCE"
+  },
+  "text": "At the same time, a pseudo-science of race was spreading across Europe. The French writer Arthur de Gobineau claimed that history was a struggle between superior and inferior races, and that mixing destroyed civilisations. Others twisted Charles Darwin's ideas about natural selection into a theory of nations fighting for survival. In this new language, the Jews were described not as believers in a different faith, but as a foreign race living inside the nation's body."
+ },
+ {
+  "id": 27,
+  "type": "photo",
+  "params": {
+   "q": "Houston Stewart Chamberlain",
+   "cap": "Houston Stewart Chamberlain",
+   "orig": "Houston Stewart Chamberlain",
+   "sub": "author of The Foundations of the Nineteenth Century, 1899"
+  },
+  "text": "In 1899, an Englishman living in Germany, Houston Stewart Chamberlain, the son-in-law of the composer Richard Wagner, published a long book called The Foundations of the Nineteenth Century. It presented history as a battle between the creative Aryan race, led by the Germans, and the destructive Jews. The book sold more than a hundred thousand copies. The Kaiser loved it. In 1923, the elderly Chamberlain received a young admirer at his house in Bayreuth. His name was Adolf Hitler."
+ },
+ {
+  "id": 28,
+  "type": "say",
+  "params": {
+   "t": "FRANCE AND RUSSIA"
+  },
+  "text": "Antisemitism was not only German. In France in 1894, a Jewish army officer, Alfred Dreyfus, was falsely convicted of spying for Germany, and crowds in Paris shouted death to the Jews. In the Russian Empire, waves of pogroms began in 1881. In Kishinev in 1903, mobs killed forty-nine Jews over two days. Hundreds of thousands of Jews fled west, many through Germany and Austria, and many to America."
+ },
+ {
+  "id": 29,
+  "type": "photo",
+  "params": {
+   "q": "Protocols of the Elders of Zion 1912 Nilus",
+   "cap": "The Protocols of the Elders of Zion",
+   "orig": "Протоколы сионских мудрецов",
+   "sub": "Russian edition, 1912"
+  },
+  "text": "And in Russia, around the turn of the century, someone produced a forgery that would travel the world: The Protocols of the Elders of Zion. It claimed to be the secret minutes of Jewish leaders plotting to take over the world through banks, newspapers, revolutions and wars. It was first published in a Russian newspaper in 1903. In 1921, the London Times showed that much of it had been copied from a French satire about Napoleon the Third that had nothing to do with Jews."
+ },
+ {
+  "id": 30,
+  "type": "say",
+  "params": {
+   "t": "THE PERFECT CONSPIRACY"
+  },
+  "text": "By then it did not matter. The Protocols explained everything at once: capitalism and communism, war and revolution, inflation and defeat. Whatever went wrong, there was a hidden hand behind it. By 1900, all the pieces of Hitler's later worldview already existed in Europe: the religious hatred, the image of the Jewish moneylender, the theory of race and the myth of a world conspiracy. What was missing was a man, and a catastrophe, to bring them together."
+ },
+ {
+  "id": 31,
+  "type": "title",
+  "params": {
+   "a": "PART TWO",
+   "b": "THE YOUNG MAN"
+  },
+  "text": "Part two. The young man."
+ },
+ {
+  "id": 32,
+  "type": "photo",
+  "params": {
+   "q": "Adolf Hitler as infant",
+   "cap": "Adolf Hitler, about one year old",
+   "orig": "Adolf Hitler",
+   "sub": "born 20 April 1889, Braunau am Inn, Austria-Hungary"
+  },
+  "text": "Adolf Hitler was born on the twentieth of April 1889, in Braunau am Inn, a small town on the border between Austria-Hungary and Germany. His father, Alois, was a customs official, strict and often violent. His mother, Klara, was more than twenty years younger than her husband, and devoted to her son. Of her six children, only Adolf and his sister Paula lived to adulthood."
+ },
+ {
+  "id": 33,
+  "type": "say",
+  "params": {
+   "t": "THE MYSTERY GRANDFATHER"
+  },
+  "text": "There is a famous rumour about Hitler's family. His father Alois was born in 1837 to an unmarried woman, Maria Anna Schicklgruber, and the name of his father was never recorded. After the war, Hitler's lawyer Hans Frank, waiting to be hanged at Nuremberg, claimed that the unknown grandfather was a Jew named Frankenberger, from the city of Graz. If true, it would make Hitler's hatred a kind of self-hatred."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "A MYTH"
+  },
+  "text": "Historians have checked this story, and it collapses. No Jewish family named Frankenberger can be found in Graz at that time. In fact, Jews had been banned from living in that part of Austria for centuries, and were only allowed back in the 1850s and 60s. Hitler almost certainly had no Jewish grandfather. The rumour tells us more about the wish for a simple explanation than about Hitler."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "LINZ"
+  },
+  "text": "The family settled near the city of Linz in Upper Austria. Young Adolf was a poor student who dreamed of becoming an artist. At school, he was influenced by a history teacher, Leopold Pötsch, a passionate German nationalist. In multi-ethnic Austria-Hungary, many German-speaking Austrians felt threatened by Czechs, Poles and other peoples, and dreamed of joining the German Reich. Hitler absorbed this nationalism as a teenager."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "WAGNER AND KUBIZEK"
+  },
+  "text": "In Linz, Hitler's only real friend was a young musician named August Kubizek. Together they went to the opera, above all to the works of Richard Wagner, whom Hitler worshipped. Wagner was also the author of an antisemitic essay, Jewishness in Music, which claimed that Jews could imitate culture but never create it. Kubizek later wrote that the teenage Hitler already disliked Jews, but he wrote his memoir after the war, and historians treat it with caution."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "FEW JEWS IN LINZ"
+  },
+  "text": "In Mein Kampf, Hitler wrote that in Linz he hardly noticed the Jews. There were very few of them in the city, perhaps a few hundred, and he said he saw them simply as Germans of a different religion. His father, he claimed, regarded antisemitism as backward. There is no reliable evidence that the teenage Hitler hated Jews. In fact, one of the most important people in his youth was Jewish."
+ },
+ {
+  "id": 38,
+  "type": "photo",
+  "params": {
+   "q": "Eduard Bloch physician Linz",
+   "cap": "Dr. Eduard Bloch",
+   "orig": "Eduard Bloch",
+   "sub": "Jewish family doctor of the Hitlers in Linz"
+  },
+  "text": "In 1907, Hitler's mother Klara was diagnosed with breast cancer. She was treated by the family doctor, Eduard Bloch, a Jewish physician in Linz. Bloch did everything he could, but Klara died on the twenty-first of December 1907. Bloch later remembered that he had never seen anyone so overcome by grief as the eighteen-year-old Adolf. Hitler thanked him, and sent him postcards from Vienna."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "THE NOBLE JEW"
+  },
+  "text": "Decades later, Hitler had not forgotten. After Germany annexed Austria in 1938, Bloch, by then an old man, was placed under the protection of the Gestapo on Hitler's orders. Hitler reportedly called him a noble Jew. Bloch was allowed to keep his home for a time and to emigrate to the United States in 1940. Hitler's hatred of the Jews as a people did not prevent him from making personal exceptions."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "ANOTHER MYTH"
+  },
+  "text": "Some writers later claimed that Hitler blamed the Jewish doctor for his mother's death, and that this was the root of his hatred. There is no evidence for this either. Everything we know points the other way. The real story is less dramatic. To find it, we have to follow Hitler to the capital of the empire."
+ },
+ {
+  "id": 41,
+  "type": "foot",
+  "params": {
+   "q": "Vienna 1900s street scenes",
+   "tag": "VIENNA"
+  },
+  "text": "In 1907, Hitler moved to Vienna, the capital of Austria-Hungary, a city of two million people. It was one of the most brilliant cities in Europe, home to Freud, Mahler and Klimt. It was also a city of deep poverty, crowded with migrants from every corner of the empire. Hitler went there to become a painter."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "REJECTED"
+  },
+  "text": "In October 1907, he took the entrance examination of the Academy of Fine Arts. He failed. The examiners judged that his drawings were not good enough, and suggested he try architecture instead. He tried again the following year, and was not even admitted to the examination. It was a humiliation he never forgot."
+ },
+ {
+  "id": 43,
+  "type": "say",
+  "params": {
+   "t": "THE JEWISH PROFESSORS MYTH"
+  },
+  "text": "Another myth claims that Hitler was rejected by Jewish professors, and that this turned him against the Jews. Historians who examined the academy's records found no evidence for this: the professors who judged his drawings were not Jewish. Hitler himself never made this claim in Mein Kampf. Once again, the simple explanation does not hold up."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "DOWN AND OUT"
+  },
+  "text": "After his mother's death, his money ran out. By 1909, Hitler was sleeping in a homeless shelter. In 1910, he moved into a men's hostel on the Meldemannstrasse, a large dormitory for single working men. He made a living by copying postcards of Vienna's famous buildings in watercolour. A fellow resident sold them for him in taverns and to picture framers."
+ },
+ {
+  "id": 45,
+  "type": "say",
+  "params": {
+   "t": "JEWISH DEALERS AND FRIENDS"
+  },
+  "text": "And here is a striking fact. Many of the dealers who bought his paintings were Jewish, among them a frame maker named Samuel Morgenstern, who paid him fairly and found him customers. One of his closest companions in the hostel was a Jewish copper polisher named Josef Neumann. According to witnesses, Hitler was on good terms with Jewish residents, and sometimes even spoke admiringly of Jewish culture."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "THE CITY OF LUEGER"
+  },
+  "text": "Yet Vienna was also the most openly antisemitic big city in Europe. For thirteen years, from 1897 to 1910, its mayor was Karl Lueger, the leader of the Christian Social Party. Lueger was an effective, popular mayor who built gas works, trams and hospitals. He also won elections by attacking Jews, especially Jewish businessmen and bankers. Hitler admired him deeply, and called him the greatest German mayor of all time."
+ },
+ {
+  "id": 47,
+  "type": "photo",
+  "params": {
+   "q": "Georg von Schönerer",
+   "cap": "Georg von Schönerer",
+   "orig": "Georg Ritter von Schönerer",
+   "sub": "leader of the Pan-German movement in Austria"
+  },
+  "text": "Hitler also admired another politician, Georg von Schönerer, the leader of the Pan-German movement. Schönerer wanted the German-speaking Austrians to join the German Reich, and he preached a racial antisemitism: religion is the same, his followers chanted, but in the race lies the filth. From Lueger, Hitler later said, he learned how to win the masses. From Schönerer, he took the goals."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "THE LEOPOLDSTADT"
+  },
+  "text": "Vienna's Jewish population had grown fast, to about one hundred and seventy-five thousand people, almost nine percent of the city. Many recent arrivals were poor, religious Jews from Galicia, in the east of the empire, who wore traditional black coats and lived in the district of Leopoldstadt. Antisemitic newspapers and pamphlets were sold on every corner. Hitler said he bought them for a few coins."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "OSTARA"
+  },
+  "text": "One of the publications sold in Vienna was a magazine called Ostara, edited by a former monk who called himself Jörg Lanz von Liebenfels. It preached a bizarre racial mysticism: blond Aryan heroes against dark, ape-like lower races, with breeding programmes and sterilisation for the inferior. Lanz later claimed that the young Hitler had visited him to ask for back issues. There is no proof, but the ideas in Ostara were part of the poisonous atmosphere of the city."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "THE APPARITION IN A BLACK CAFTAN"
+  },
+  "text": "In Mein Kampf, Hitler describes a moment of revelation. Walking through the inner city one day, he wrote, he suddenly encountered an apparition in a black caftan with black curls. Is this a Jew, he asked himself. Is this a German? He began to read antisemitic pamphlets, and step by step, he claimed, he became an antisemite. Vienna, he wrote, was the hardest school of his life."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "WHAT THE EVIDENCE SAYS"
+  },
+  "text": "The Austrian historian Brigitte Hamann studied the Vienna years in great detail. She found that Hitler certainly absorbed the antisemitic ideas that filled the city. But there is little evidence from the time itself that he was already a fanatical Jew-hater. His conversion story was written in prison in 1924, by a politician who wanted to present himself as a man who had always seen the truth. Many historians believe his hatred hardened much later, after the First World War."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "MUNICH 1913"
+  },
+  "text": "In May 1913, Hitler left Vienna for Munich, the capital of Bavaria, in Germany. Part of the reason was to escape service in the Austrian army, which he despised as a mixture of nationalities. In Munich, he continued to paint and sell his pictures. He was twenty-four, with no profession, no family of his own and no future that anyone could see. Then the world went to war."
+ },
+ {
+  "id": 53,
+  "type": "foot",
+  "params": {
+   "q": "Munich Odeonsplatz August 1914 crowd",
+   "tag": "MUNICH · 2 AUGUST 1914"
+  },
+  "text": "On the second of August 1914, a huge crowd gathered on the Odeonsplatz in Munich to celebrate the declaration of war. A photograph taken that day was later said to show the young Hitler in the crowd, his face shining with joy. Whether or not it really is him, his joy was real. He volunteered at once for the Bavarian army. For the first time in his life, he belonged to something."
+ },
+ {
+  "id": 54,
+  "type": "title",
+  "params": {
+   "a": "PART THREE",
+   "b": "WAR, DEFEAT AND A LEGEND"
+  },
+  "text": "Part three. War, defeat and a legend."
+ },
+ {
+  "id": 55,
+  "type": "foot",
+  "params": {
+   "q": "German infantry Western Front trenches 1916",
+   "tag": "WESTERN FRONT · 1914–1918"
+  },
+  "text": "Hitler served for four years on the Western Front with the 16th Bavarian Reserve Infantry Regiment, known as the List Regiment. He was a dispatch runner, carrying messages between headquarters and the front line. It was dangerous work. He was wounded in 1916 at the Battle of the Somme. His comrades found him odd: he did not drink, did not chase women and never asked for leave. The army was his home."
+ },
+ {
+  "id": 56,
+  "type": "say",
+  "params": {
+   "t": "HUGO GUTMANN"
+  },
+  "text": "In August 1918, Hitler was awarded the Iron Cross First Class, a rare honour for a corporal. The officer who recommended him for it was the regiment's adjutant, Lieutenant Hugo Gutmann. Gutmann was Jewish. In later years, Hitler almost never spoke about how he had won the medal. Gutmann survived the Nazi period and emigrated to the United States, where he lived under the name Henry Grant."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "JEWISH SOLDIERS"
+  },
+  "text": "Gutmann was not unusual. About one hundred thousand German Jews served in the army during the First World War, out of a Jewish population of around half a million. About twelve thousand of them were killed. Thousands were decorated for bravery. For German Jews, the war was a chance to prove, once and for all, that they were loyal Germans."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "THE JEWISH CENSUS · 1916"
+  },
+  "text": "Instead, they were insulted. In October 1916, as the war dragged on and casualties mounted, antisemitic groups claimed that Jews were avoiding the front. The Prussian War Ministry ordered a census of Jewish soldiers, to count how many were really serving at the front. When the figures did not support the accusation, the results were not published. Jewish veterans never forgot the humiliation of being counted."
+ },
+ {
+  "id": 59,
+  "type": "say",
+  "params": {
+   "t": "PASEWALK · NOVEMBER 1918"
+  },
+  "text": "In October 1918, Hitler was temporarily blinded in a British gas attack near Ypres. He was sent to a military hospital in Pasewalk, in Pomerania. There, on the tenth of November, a pastor told the wounded men that the Kaiser had abdicated, that Germany was now a republic, and that the war was lost. Hitler later wrote that everything went black before his eyes, and that he buried his face in his pillow and wept."
+ },
+ {
+  "id": 60,
+  "type": "foot",
+  "params": {
+   "q": "Armistice November 1918 Germany revolution soldiers",
+   "tag": "GERMANY · NOVEMBER 1918"
+  },
+  "text": "For millions of Germans, the defeat came as a shock. Their armies were still standing on foreign soil. Their newspapers had promised victory almost until the end. They had not seen the collapse of the front in the summer of 1918, or the generals' own admission that the war could not be won. So how could Germany have lost?"
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "THE STAB IN THE BACK"
+  },
+  "text": "The generals provided an answer. In 1919, Field Marshal Paul von Hindenburg told a parliamentary inquiry that the German army had been stabbed in the back. The army, in this story, had never been defeated in the field. It had been betrayed at home by strikers, socialists, profiteers and politicians. In the version that spread on the right, the traitors had a single identity. They were the Jews."
+ },
+ {
+  "id": 62,
+  "type": "say",
+  "params": {
+   "t": "WHY THE LEGEND WORKED"
+  },
+  "text": "It was a lie, but it was a comforting lie. It allowed the army to escape the blame for defeat. It allowed millions of ordinary Germans to believe that their sacrifice had not been in vain. And it gave all the bitterness of a lost war a target. For Hitler, the legend became an article of faith. He would repeat it for the rest of his life."
+ },
+ {
+  "id": 63,
+  "type": "foot",
+  "params": {
+   "q": "Treaty of Versailles signing 1919 Hall of Mirrors",
+   "tag": "VERSAILLES · 28 JUNE 1919"
+  },
+  "text": "Then came the peace. Under the Treaty of Versailles, signed on the twenty-eighth of June 1919, Germany lost territory, its colonies and most of its army, and accepted responsibility for the war. It was ordered to pay reparations. Almost every German, from left to right, saw the treaty as a humiliation. The new democratic republic, which had signed it, was hated from its first day."
+ },
+ {
+  "id": 64,
+  "type": "title",
+  "params": {
+   "a": "PART FOUR",
+   "b": "MUNICH, 1919"
+  },
+  "text": "Part four. Munich, 1919."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "REVOLUTION IN BAVARIA"
+  },
+  "text": "When Hitler returned to Munich at the end of 1918, the city was in turmoil. In November, a socialist journalist named Kurt Eisner had overthrown the Bavarian monarchy and proclaimed a republic. Eisner was Jewish. On the twenty-first of February 1919, he was shot dead in the street by a young right-wing aristocrat, Anton von Arco auf Valley."
+ },
+ {
+  "id": 66,
+  "type": "say",
+  "params": {
+   "t": "THE SOVIET REPUBLIC"
+  },
+  "text": "In April 1919, radicals proclaimed a Bavarian Soviet Republic, inspired by the Bolshevik revolution in Russia. Several of its best-known leaders were Jewish intellectuals: the writers Ernst Toller, Gustav Landauer and Erich Mühsam, and the Russian-born communist Eugen Leviné. Most Jews in Munich wanted nothing to do with them. But to the right, the lesson seemed obvious: revolution was Jewish."
+ },
+ {
+  "id": 67,
+  "type": "foot",
+  "params": {
+   "q": "Freikorps Munich May 1919",
+   "tag": "MUNICH · MAY 1919"
+  },
+  "text": "In early May 1919, the Soviet Republic was crushed by government troops and right-wing volunteer units called the Freikorps. More than six hundred people were killed. Landauer was beaten to death by soldiers. Leviné was executed. Munich, which had been a left-wing city, became the capital of the German radical right. It was the perfect place for a movement like Hitler's to be born."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "HITLER'S STRANGE SPRING"
+  },
+  "text": "And where was Hitler during the revolution? Surprisingly, he stayed in his unit, which served the new socialist governments. In April 1919, his fellow soldiers even elected him as one of their representatives. The historian Thomas Weber, who studied these months closely, argues that Hitler in early 1919 was still a political drifter. His radical worldview, Weber believes, was forged in the months that followed."
+ },
+ {
+  "id": 69,
+  "type": "photo",
+  "params": {
+   "q": "Karl Mayr Reichswehr officer",
+   "cap": "Captain Karl Mayr",
+   "orig": "Karl Mayr",
+   "sub": "head of the Reichswehr propaganda department in Munich, 1919"
+  },
+  "text": "After the revolution, the army in Bavaria set up a programme to fight left-wing ideas among its soldiers. Its head, Captain Karl Mayr, picked Hitler as a promising speaker. In the summer of 1919, Hitler attended political courses at the University of Munich, where nationalist professors lectured on history and economics. For the first time, someone discovered that the lonely corporal could talk."
+ },
+ {
+  "id": 70,
+  "type": "photo",
+  "params": {
+   "q": "Gottfried Feder",
+   "cap": "Gottfried Feder",
+   "orig": "Gottfried Feder",
+   "sub": "engineer and economic theorist, early Nazi ideologue"
+  },
+  "text": "One of the lecturers was an engineer named Gottfried Feder. Feder had a theory about money. There was good, productive capital, he said, the capital of factories and workshops. And there was evil, rapacious capital, the capital of banks and interest. He demanded the breaking of interest slavery. Hitler was electrified. In Feder's simple economics, the old image of the Jewish moneylender found a modern form."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "THE GEMLICH LETTER · 16 SEPTEMBER 1919"
+  },
+  "text": "On the sixteenth of September 1919, Captain Mayr asked Hitler to answer a letter from a soldier named Adolf Gemlich, who wanted to know the army's position on the Jewish question. Hitler's reply is the first surviving document in which he writes about the Jews. It is chilling to read, because almost everything that followed is already there."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "ANTISEMITISM OF REASON"
+  },
+  "text": "Antisemitism, Hitler wrote, should not be based on emotion, which leads only to pogroms. It must be based on reason, and on facts. The Jews, he claimed, were a race, not a religion. Their power was the power of money. An antisemitism of reason must lead to the systematic, legal removal of the privileges of the Jews. And its final aim, he wrote, must be the removal of the Jews altogether."
+ },
+ {
+  "id": 73,
+  "type": "say",
+  "params": {
+   "t": "THE GERMAN WORKERS' PARTY"
+  },
+  "text": "Four days earlier, on the twelfth of September 1919, Captain Mayr had sent Hitler to observe a meeting of a tiny group called the German Workers' Party, one of dozens of small nationalist parties in Munich. Hitler stood up and spoke against a speaker in the audience, and the party's founder, a railway locksmith named Anton Drexler, pressed a pamphlet into his hand. Within days, Hitler joined."
+ },
+ {
+  "id": 74,
+  "type": "photo",
+  "params": {
+   "q": "Hofbräuhaus Munich",
+   "cap": "The Hofbräuhaus, Munich",
+   "orig": "Hofbräuhaus am Platzl",
+   "sub": "where the party's programme was presented, 24 February 1920"
+  },
+  "text": "He quickly became its star speaker. On the twenty-fourth of February 1920, in the festival hall of the Hofbräuhaus, in front of about two thousand people, Hitler presented the party's programme of twenty-five points. Point four declared that only those of German blood could be citizens, and that no Jew could therefore be a member of the nation. Soon afterwards, the party took a new name: the National Socialist German Workers' Party."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "WHY WE ARE ANTISEMITES"
+  },
+  "text": "In August 1920, in the same hall, Hitler gave a two-hour speech with the title: Why are we antisemites? He told his audience that the Jews were incapable of honest work, that they lived as parasites on other nations, and that they were behind both capitalism and Marxism. The speech was interrupted again and again by applause. The police officers who filed reports on these meetings noted that the crowds loved it."
+ },
+ {
+  "id": 76,
+  "type": "photo",
+  "params": {
+   "q": "Dietrich Eckart",
+   "cap": "Dietrich Eckart",
+   "orig": "Dietrich Eckart",
+   "sub": "poet and journalist, Hitler's early mentor"
+  },
+  "text": "Hitler found mentors. The most important was Dietrich Eckart, a poet, journalist and morphine addict who had been preaching against the Jews for years. Eckart introduced Hitler to wealthy patrons in Munich society, lent him books and polished his manners. Hitler later dedicated the second volume of Mein Kampf to him. Eckart, Hitler said, had been like a father to him."
+ },
+ {
+  "id": 77,
+  "type": "photo",
+  "params": {
+   "q": "Alfred Rosenberg 1930s",
+   "cap": "Alfred Rosenberg",
+   "orig": "Alfred Rosenberg",
+   "sub": "Baltic German, chief ideologist of the Nazi Party"
+  },
+  "text": "Another was Alfred Rosenberg, a young Baltic German who had lived through the Russian Revolution in Moscow and fled to Munich. Rosenberg brought with him an idea that would shape Hitler's thinking more than any other: that Bolshevism was a Jewish plot. In his telling, the revolution in Russia, with its terror and famine, was the work of the Jews. Rosenberg also helped to spread The Protocols of the Elders of Zion in Germany."
+ },
+ {
+  "id": 78,
+  "type": "photo",
+  "params": {
+   "q": "The International Jew Henry Ford German edition",
+   "cap": "The International Jew, German edition",
+   "orig": "Der internationale Jude",
+   "sub": "articles from Henry Ford's Dearborn Independent, published in Germany from 1921"
+  },
+  "text": "Help also came from America. From 1920, the newspaper of the car maker Henry Ford, the Dearborn Independent, published a long series of antisemitic articles, later collected as The International Jew. The German translation went through many editions. Hitler admired Ford, kept his portrait in his office in Munich, and mentioned him by name in Mein Kampf. The richest industrialist in the world seemed to confirm everything the Nazis said."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "JEWISH BOLSHEVISM"
+  },
+  "text": "This was the decisive step. The old antisemitism had accused the Jews of being greedy capitalists. Now they were also accused of being communist revolutionaries. The two accusations contradicted each other, but that did not matter. In Hitler's mind, the Jewish banker in New York and the Jewish commissar in Moscow were working for the same goal: the destruction of the nations and the rule of the Jews over the world."
+ },
+ {
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "THE RUSSIAN ÉMIGRÉS"
+  },
+  "text": "Munich was full of refugees from the Russian Revolution: aristocrats, officers and Baltic Germans who had lost everything. They brought with them the bitter antisemitism of the Russian right, and the conviction that the revolution had been a Jewish crime. One of them, Max Erwin von Scheubner-Richter, raised money for the party and became one of Hitler's closest advisers. He was shot dead at Hitler's side in November 1923."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "INFLATION · 1923"
+  },
+  "text": "In 1923, the German currency collapsed. Prices doubled every few days. By November, one American dollar was worth more than four trillion marks. Savings, pensions and salaries were wiped out. Antisemitic propaganda blamed Jewish speculators and bankers. For millions of middle-class Germans, the inflation was proof that the world had gone mad, and that someone must be responsible."
+ },
+ {
+  "id": 82,
+  "type": "foot",
+  "params": {
+   "q": "Beer Hall Putsch Munich November 1923",
+   "tag": "MUNICH · 9 NOVEMBER 1923"
+  },
+  "text": "On the eighth of November 1923, Hitler tried to seize power in Bavaria. With his followers, he stormed a meeting in a Munich beer hall and declared a national revolution. The next day, they marched through the city towards the Odeonsplatz, where the Bavarian police opened fire. Over the two days, sixteen of Hitler's men and four policemen were killed. Hitler fled, and was arrested two days later."
+ },
+ {
+  "id": 83,
+  "type": "photo",
+  "params": {
+   "q": "Landsberg prison Hitler cell 1924",
+   "cap": "Landsberg Prison, 1924",
+   "orig": "Festung Landsberg",
+   "sub": "where Hitler dictated Mein Kampf"
+  },
+  "text": "His trial turned into a propaganda show. The judges were sympathetic, and he was sentenced to five years, the minimum for high treason, but served only nine months in the fortress prison of Landsberg. He had a comfortable room, visitors and a secretary. There, he dictated the book that would set out his worldview in full: Mein Kampf, my struggle."
+ },
+ {
+  "id": 84,
+  "type": "photo",
+  "params": {
+   "q": "Mein Kampf first edition 1925",
+   "cap": "Mein Kampf, first edition",
+   "orig": "Mein Kampf",
+   "sub": "volume one, 1925"
+  },
+  "text": "Mein Kampf is long, repetitive and badly written. But it is clear about one thing. History, Hitler wrote, is a struggle between races for living space. The highest race is the Aryan, the creator of all culture. And its deadly enemy is the Jew, who has no state of his own and lives as a parasite inside other nations, poisoning their blood and destroying them from within."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "THE LANGUAGE OF DISEASE"
+  },
+  "text": "Hitler described the Jews not as people but as a disease. He called them a bacillus, a plague, a poison, a parasite. Germany's defeat, the revolution, the Treaty of Versailles, democracy, the press, modern art, prostitution and the inflation: all of it, in Hitler's account, was the work of the Jews. And if the Jews were a disease, then the cure was not to argue with them. It was to remove them."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "TWELVE OR FIFTEEN THOUSAND"
+  },
+  "text": "In one passage, he wrote about the First World War. If at the beginning of the war, he wrote, twelve or fifteen thousand of these Hebrew corrupters of the people had been held under poison gas, as hundreds of thousands of our best German workers had to endure in the field, then the sacrifice of millions at the front would not have been in vain. The book appeared in two volumes, in 1925 and 1926. Few people took it seriously."
+ },
+ {
+  "id": 87,
+  "type": "say",
+  "params": {
+   "t": "I AM FIGHTING FOR THE WORK OF THE LORD"
+  },
+  "text": "Hitler also gave his hatred a religious mission. In defending myself against the Jew, he wrote, I am fighting for the work of the Lord. The historian Saul Friedländer called this redemptive antisemitism: the belief that Germany, and the whole world, could only be saved by the removal of the Jews. It was no longer prejudice. It was a promise of salvation through destruction."
+ },
+ {
+  "id": 88,
+  "type": "title",
+  "params": {
+   "a": "PART FIVE",
+   "b": "FROM WORDS TO LAWS"
+  },
+  "text": "Part five. From words to laws."
+ },
+ {
+  "id": 89,
+  "type": "say",
+  "params": {
+   "t": "THE QUIET YEARS"
+  },
+  "text": "When Hitler left prison in December 1924, his party was banned and almost forgotten. In the middle of the 1920s, the German economy recovered, and the Nazis won only two point six percent of the vote in the election of 1928. If the good years had continued, Hitler might be remembered today only as a failed agitator from Munich."
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "THE SECOND BOOK · 1928"
+  },
+  "text": "In those quiet years, Hitler wrote a second book, mainly about foreign policy. It was never published in his lifetime, and was found in a safe after the war. In it, his ideas fit together into a system. Germany needed living space in the East, in Russia. Russia was ruled by Jewish Bolshevism. So the war for land and the war against the Jews would be one and the same war."
+ },
+ {
+  "id": 91,
+  "type": "foot",
+  "params": {
+   "q": "Great Depression Germany unemployed 1930",
+   "tag": "GERMANY · 1930–1932"
+  },
+  "text": "Then came the Great Depression. After the Wall Street crash of October 1929, American loans to Germany dried up. Factories closed, banks failed, and by early 1932 about six million Germans were officially unemployed. Democracy seemed helpless. In September 1930, the Nazi vote jumped to eighteen percent. In July 1932, it reached thirty-seven percent, and the Nazis became the largest party in the Reichstag."
+ },
+ {
+  "id": 92,
+  "type": "say",
+  "params": {
+   "t": "WHAT THE VOTERS HEARD"
+  },
+  "text": "Did Germans vote for Hitler because they hated the Jews? Historians are cautious here. In the campaigns of the early 1930s, the Nazis often played down their antisemitism and spoke instead about jobs, national pride, order and the fight against communism. Many voters were attracted by those promises. But nobody could say they had not been warned. The hatred was in the party programme, in Mein Kampf and on the front page of every Nazi newspaper."
+ },
+ {
+  "id": 93,
+  "type": "foot",
+  "params": {
+   "q": "Hitler appointed chancellor 30 January 1933 torchlight parade Berlin",
+   "tag": "BERLIN · 30 JANUARY 1933"
+  },
+  "text": "On the thirtieth of January 1933, President Hindenburg appointed Hitler chancellor of Germany. That night, tens of thousands of stormtroopers marched with torches through the Brandenburg Gate. There were about five hundred and twenty-five thousand Jews in Germany, less than one percent of the population. Within weeks, they discovered what Hitler's words meant in practice."
+ },
+ {
+  "id": 94,
+  "type": "foot",
+  "params": {
+   "q": "Nazi boycott of Jewish shops 1 April 1933",
+   "tag": "GERMANY · 1 APRIL 1933"
+  },
+  "text": "On the first of April 1933, the Nazis organised a national boycott of Jewish shops, doctors and lawyers. Stormtroopers stood outside Jewish businesses with signs that read: Germans, defend yourselves, don't buy from Jews. Some Germans ignored the boycott and shopped anyway. But the message was clear. The Jews were no longer protected by the state."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "THE CIVIL SERVICE LAW · 7 APRIL 1933"
+  },
+  "text": "Six days later came the first law. The Law for the Restoration of the Professional Civil Service ordered that officials of non-Aryan descent be retired. Jewish teachers, judges and university professors lost their jobs. At first, President Hindenburg insisted on an exception for Jews who had fought at the front in the First World War. The veterans of 1914 were still protected, for now."
+ },
+ {
+  "id": 96,
+  "type": "photo",
+  "params": {
+   "q": "Albert Einstein 1930s",
+   "cap": "Albert Einstein",
+   "orig": "Albert Einstein",
+   "sub": "physicist, Nobel Prize 1921; left Germany in 1933"
+  },
+  "text": "Some of the most famous scientists in the world left Germany in that first year, among them Albert Einstein, who was in America when Hitler came to power and never returned. Thousands of others followed: writers, musicians, doctors, scientists. Many of them made their new countries richer. Germany would later feel the loss, not least in the race to build an atomic bomb."
+ },
+ {
+  "id": 97,
+  "type": "foot",
+  "params": {
+   "q": "Nazi book burning Berlin 10 May 1933",
+   "tag": "BERLIN · 10 MAY 1933"
+  },
+  "text": "On the tenth of May 1933, students in Berlin and other university towns burned tens of thousands of books by Jewish and other banned authors: Heinrich Heine, Sigmund Freud, Karl Marx and many more. More than a century earlier, Heine had written a line that now sounded like a prophecy: where they burn books, they will in the end burn people too."
+ },
+ {
+  "id": 98,
+  "type": "photo",
+  "params": {
+   "q": "Nuremberg Laws chart 1935",
+   "cap": "Chart explaining the Nuremberg Laws, 1935",
+   "orig": "Die Nürnberger Gesetze",
+   "sub": "official chart classifying Germans by their grandparents"
+  },
+  "text": "On the fifteenth of September 1935, at the party rally in Nuremberg, the Reichstag passed two new laws. Jews lost their German citizenship and became mere subjects of the state. Marriage and sexual relations between Jews and Germans were forbidden. Because there was no scientific way to define a race, the officials used religion after all: a Jew was a person with three or four Jewish grandparents, defined by the grandparents' faith."
+ },
+ {
+  "id": 99,
+  "type": "say",
+  "params": {
+   "t": "THE CONTRADICTION"
+  },
+  "text": "This was the great absurdity of Nazi racial thinking. The Nazis claimed that the Jews were a biological race. But when they had to write the law, they could only identify them by the religion of their ancestors, recorded in church and synagogue registers. Race was not a fact that the state discovered. It was a category that the state invented, and then enforced."
+ },
+ {
+  "id": 100,
+  "type": "say",
+  "params": {
+   "t": "ROBBERY BY LAW"
+  },
+  "text": "Step by step, German Jews were pushed out of economic life. Jewish businesses were taken over by non-Jewish owners in a process called Aryanisation, usually at a fraction of their value. Jews who wanted to emigrate had to pay a huge flight tax and could take almost nothing with them. Hatred and greed now worked together. Many ordinary Germans profited, buying Jewish homes, shops and furniture cheaply."
+ },
+ {
+  "id": 101,
+  "type": "foot",
+  "params": {
+   "q": "Berlin Olympics 1936 opening ceremony",
+   "tag": "BERLIN · AUGUST 1936"
+  },
+  "text": "Sometimes the persecution paused, when the regime needed to impress the world. In the summer of 1936, Berlin hosted the Olympic Games. For a few weeks, the signs saying Jews not welcome disappeared from shop windows and holiday resorts, and foreign visitors saw a clean, orderly, friendly Germany. When the visitors went home, the signs came back."
+ },
+ {
+  "id": 102,
+  "type": "foot",
+  "params": {
+   "q": "Anschluss Vienna March 1938 Jews forced to scrub streets",
+   "tag": "VIENNA · MARCH 1938"
+  },
+  "text": "In March 1938, Germany annexed Austria. In Vienna, the city of Hitler's youth, crowds turned on the Jews within hours. Jewish men and women were forced to scrub pro-Austrian slogans off the pavements with brushes, while onlookers laughed. In a few weeks, the Jews of Vienna suffered what German Jews had experienced over five years. Many left. Others killed themselves."
+ },
+ {
+  "id": 103,
+  "type": "foot",
+  "params": {
+   "q": "Kristallnacht November 1938 synagogue burning",
+   "tag": "GERMANY · 9–10 NOVEMBER 1938"
+  },
+  "text": "On the night of the ninth of November 1938, after a young Jew shot a German diplomat in Paris, the Nazis unleashed a pogrom across Germany and Austria. More than a thousand synagogues were burned or damaged. Some seventy-five hundred Jewish shops were wrecked. At least ninety-one Jews were murdered, and about thirty thousand Jewish men were sent to concentration camps. The Nazis called it Kristallnacht, the night of broken glass."
+ },
+ {
+  "id": 104,
+  "type": "say",
+  "params": {
+   "t": "THE BILL FOR THE POGROM"
+  },
+  "text": "Then the state sent the victims the bill. At a meeting chaired by Hermann Göring, it was decided that the Jews of Germany must pay a collective fine of one billion Reichsmarks. The insurance payments for the damage were confiscated by the state. Afterwards, Jews were excluded from almost all remaining businesses. The message was unmistakable: there was no future for Jews in Germany."
+ },
+ {
+  "id": 105,
+  "type": "say",
+  "params": {
+   "t": "THE PROPHECY"
+  },
+  "text": "That is the background to the speech of the thirtieth of January 1939, with which we began. By then, hundreds of thousands of Jews had fled Germany and Austria, and most of those who remained were desperately trying to leave. But few countries wanted them. At a conference in Évian in July 1938, thirty-two nations had discussed the refugees, and almost all of them refused to take more. Hitler mocked them. Now he warned that a new war would mean the annihilation of the Jews of Europe."
+ },
+ {
+  "id": 106,
+  "type": "photo",
+  "params": {
+   "q": "MS St. Louis 1939 Hamburg",
+   "cap": "The liner St. Louis, Hamburg",
+   "orig": "MS St. Louis",
+   "sub": "sailed from Hamburg to Havana with 937 passengers, May 1939"
+  },
+  "text": "Four months later, in May 1939, the German liner St. Louis left Hamburg for Cuba with nine hundred and thirty-seven passengers, almost all of them Jewish refugees. In Havana, the Cuban government refused to let most of them land. The United States and Canada also turned them away. The ship sailed back to Europe. Britain, France, Belgium and the Netherlands took the passengers in. Of those who went to the continent, more than two hundred and fifty were later murdered in the Holocaust."
+ },
+ {
+  "id": 107,
+  "type": "title",
+  "params": {
+   "a": "PART SIX",
+   "b": "FROM LAWS TO MURDER"
+  },
+  "text": "Part six. From laws to murder."
+ },
+ {
+  "id": 108,
+  "type": "foot",
+  "params": {
+   "q": "German invasion of Poland September 1939",
+   "tag": "POLAND · SEPTEMBER 1939"
+  },
+  "text": "On the first of September 1939, Germany invaded Poland. With Poland came almost two million Jews, more than lived in Germany and Austria combined. The SS and police began shooting Polish leaders, priests and Jews within days. Jews were forced into ghettos, sealed districts of cities like Łódź and Warsaw, where hunger and disease killed tens of thousands."
+ },
+ {
+  "id": 109,
+  "type": "say",
+  "params": {
+   "t": "THE MADAGASCAR PLAN"
+  },
+  "text": "At first, the Nazis still talked about expelling the Jews rather than killing them. In 1940, after the fall of France, officials in Berlin drew up a plan to ship four million Jews to the French island colony of Madagascar, off the coast of Africa, under SS control. It would itself have been a death sentence for many. But Britain still ruled the seas, and the plan was abandoned."
+ },
+ {
+  "id": 110,
+  "type": "say",
+  "params": {
+   "t": "THE REHEARSAL · AKTION T4"
+  },
+  "text": "Meanwhile, inside Germany, the regime was already killing with gas. From 1939, under a secret programme later called Aktion T4, doctors and nurses murdered around seventy thousand disabled and mentally ill Germans in gas chambers disguised as showers, by Hitler's personal authorisation. The programme was officially stopped in 1941 after protests by church leaders. Many of its staff were then sent east, to build and run the death camps."
+ },
+ {
+  "id": 111,
+  "type": "foot",
+  "params": {
+   "q": "Operation Barbarossa June 1941 German invasion Soviet Union",
+   "tag": "SOVIET UNION · 22 JUNE 1941"
+  },
+  "text": "On the twenty-second of June 1941, Germany invaded the Soviet Union. For Hitler, this was the decisive war, against what he called Jewish Bolshevism. Behind the army came four mobile killing units of the SS and police, the Einsatzgruppen. At first, they shot Jewish men. By August 1941, they were killing women and children too, entire communities in a single day."
+ },
+ {
+  "id": 112,
+  "type": "say",
+  "params": {
+   "t": "BABI YAR · 29–30 SEPTEMBER 1941"
+  },
+  "text": "At the end of September 1941, in a ravine called Babi Yar on the edge of Kyiv, German units shot thirty-three thousand seven hundred and seventy-one Jews in two days. The number comes from their own report. By the end of the war, around two million Jews had been murdered by shooting in the occupied Soviet territories, in Poland and the Baltic states, often with the help of local collaborators."
+ },
+ {
+  "id": 113,
+  "type": "say",
+  "params": {
+   "t": "DECEMBER 1941"
+  },
+  "text": "Historians have never found a written order from Hitler to murder the Jews of Europe. He was careful to avoid putting it on paper. But the evidence of his role is overwhelming. On the eleventh of December 1941, Germany declared war on the United States. The next day, Hitler spoke to the party leaders in Berlin. Joseph Goebbels wrote in his diary that Hitler had declared that the world war had come, and the annihilation of the Jews must be the necessary consequence."
+ },
+ {
+  "id": 114,
+  "type": "photo",
+  "params": {
+   "q": "Wannsee Conference house villa",
+   "cap": "The villa at Wannsee, Berlin",
+   "orig": "Haus der Wannsee-Konferenz",
+   "sub": "site of the conference of 20 January 1942"
+  },
+  "text": "On the twentieth of January 1942, fifteen senior officials met at a lakeside villa in the Berlin suburb of Wannsee. Chaired by Reinhard Heydrich of the SS, they discussed the coordination of what they called the Final Solution of the Jewish Question, involving some eleven million Jews across Europe. The minutes were taken by Adolf Eichmann. The killing had already begun. Wannsee organised it."
+ },
+ {
+  "id": 115,
+  "type": "foot",
+  "params": {
+   "q": "Auschwitz Birkenau Soviet film 1945",
+   "tag": "AUSCHWITZ-BIRKENAU"
+  },
+  "text": "In 1942, the murder became industrial. At death camps in occupied Poland, Bełżec, Sobibór and Treblinka, around one and a half million Jews were killed with engine exhaust gas in less than two years. At Auschwitz-Birkenau, the largest camp, about one million Jews were murdered, most of them in gas chambers with the pesticide Zyklon B. They came by train from every corner of Europe, from Norway to Greece."
+ },
+ {
+  "id": 116,
+  "type": "photo",
+  "params": {
+   "q": "Heinrich Himmler 1942",
+   "cap": "Heinrich Himmler",
+   "orig": "Heinrich Himmler",
+   "sub": "Reichsführer-SS, head of the SS and the German police"
+  },
+  "text": "In October 1943, in the city of Posen, Heinrich Himmler, the head of the SS, spoke to a gathering of senior SS officers. His words were recorded. I mean the extermination of the Jewish people, he said. It is a page of glory in our history, which has never been written and shall never be written. The men who carried it out, he told them, had remained decent."
+ },
+ {
+  "id": 117,
+  "type": "say",
+  "params": {
+   "t": "ORDINARY MEN"
+  },
+  "text": "Hitler did not do this alone. It required the work of hundreds of thousands of people: soldiers, policemen, railway officials, civil servants, doctors, engineers and companies. The historian Christopher Browning studied one unit of middle-aged reserve policemen from Hamburg who shot thousands of Jews in Poland. Their commander offered them the chance to step aside. Only a handful did. Browning called his book Ordinary Men."
+ },
+ {
+  "id": 118,
+  "type": "foot",
+  "params": {
+   "q": "Warsaw Ghetto Uprising 1943",
+   "tag": "WARSAW · APRIL–MAY 1943"
+  },
+  "text": "The Jews did not go to their deaths without resistance. On the nineteenth of April 1943, when German troops entered the Warsaw ghetto to deport its last inhabitants, a few hundred young Jewish fighters opened fire with pistols, homemade bombs and a handful of rifles. They held out for almost a month. The Germans burned the ghetto building by building. There were uprisings too at Treblinka, Sobibór and Auschwitz."
+ },
+ {
+  "id": 119,
+  "type": "foot",
+  "params": {
+   "q": "Hungarian Jews arrival Auschwitz 1944",
+   "tag": "AUSCHWITZ · MAY–JULY 1944"
+  },
+  "text": "Even when the war was clearly lost, the killing went on. In the spring of 1944, after Germany occupied its ally Hungary, about four hundred and thirty-seven thousand Hungarian Jews were deported in less than two months, almost all of them to Auschwitz. Trains that the army badly needed were used to carry Jews to the gas chambers. For Hitler, the war against the Jews was not a side effect of the war. It was one of its purposes."
+ },
+ {
+  "id": 120,
+  "type": "say",
+  "params": {
+   "t": "WORKING TOWARDS THE FÜHRER"
+  },
+  "text": "How did Hitler's hatred become the policy of a whole state? The British historian Ian Kershaw described it with a phrase used by a Nazi official at the time: working towards the Führer. Officials did not wait for detailed orders. They tried to guess what Hitler wanted, and competed to deliver it. Because everyone knew how much Hitler hated the Jews, the most radical solution was always the one most likely to be rewarded."
+ },
+ {
+  "id": 121,
+  "type": "say",
+  "params": {
+   "t": "THE HISTORIANS' DEBATE"
+  },
+  "text": "For decades, historians argued about this. Some, called intentionalists, believed that Hitler had planned the murder of the Jews from the beginning, and simply waited for the right moment. Others, called functionalists, argued that the Holocaust grew step by step out of the chaos of the Nazi state and the war, as each solution failed. Today, most historians combine both views: Hitler's hatred set the direction, and the war and the machinery of the state determined the speed."
+ },
+ {
+  "id": 122,
+  "type": "foot",
+  "params": {
+   "q": "liberation of concentration camps 1945",
+   "tag": "GERMANY · 1945"
+  },
+  "text": "By the time the camps were liberated in 1945, around six million Jews had been murdered, about two out of every three Jews in Europe. In Poland, the figure was about nine in ten. A million and a half of the victims were children. Whole worlds disappeared: the Yiddish-speaking towns of Eastern Europe, the old communities of Salonica, Vilna and Amsterdam, families that had lived in Europe for a thousand years."
+ },
+ {
+  "id": 123,
+  "type": "say",
+  "params": {
+   "t": "THE LAST WORDS"
+  },
+  "text": "On the twenty-ninth of April 1945, in his bunker beneath Berlin, with the Red Army only streets away, Hitler dictated his political testament. Even then, facing total defeat, he blamed the Jews for the war. In its last sentence, he ordered the leaders of the nation to resist mercilessly the poisoner of all peoples, international Jewry. The next afternoon, he shot himself. His hatred was the last thing he gave up. In fact, he never gave it up at all."
+ },
+ {
+  "id": 124,
+  "type": "foot",
+  "params": {
+   "q": "Nuremberg trials 1945 International Military Tribunal",
+   "tag": "NUREMBERG · 1945–1946"
+  },
+  "text": "In November 1945, the surviving leaders of the Nazi regime went on trial before an international tribunal in Nuremberg, the city of the race laws. The prosecutors showed films of the camps and read the Nazis' own documents aloud. Göring, Ribbentrop, Rosenberg and others were sentenced to death. But the man who had driven it all was already dead, and so were Himmler and Goebbels. Most of the people who had carried out the killings were never tried at all."
+ },
+ {
+  "id": 125,
+  "type": "title",
+  "params": {
+   "a": "SO WHY?",
+   "b": "WHAT THE HISTORIANS CONCLUDE"
+  },
+  "text": "So why did Hitler hate the Jews?"
+ },
+ {
+  "id": 126,
+  "type": "say",
+  "params": {
+   "t": "NOT ONE CAUSE"
+  },
+  "text": "The honest answer is that there was no single moment and no single cause. Not a Jewish grandfather, who never existed. Not a Jewish doctor, whom Hitler in fact thanked. Not Jewish professors at the art academy, who were not the ones who rejected him. These stories are popular because they make the Holocaust look like the result of one man's personal grudge. The truth is wider, and more frightening."
+ },
+ {
+  "id": 127,
+  "type": "say",
+  "params": {
+   "t": "AN INHERITED HATRED"
+  },
+  "text": "First, Hitler inherited a hatred that was centuries old. The religious charges of the Middle Ages, the image of the Jewish moneylender, the racial theories of the nineteenth century and the forged Protocols were all available, ready to use. He did not invent antisemitism. He gave it its most radical form, and the power of a modern state."
+ },
+ {
+  "id": 128,
+  "type": "say",
+  "params": {
+   "t": "A CATASTROPHE THAT NEEDED A CULPRIT"
+  },
+  "text": "Second, a catastrophe. The defeat of 1918, the revolutions, the humiliation of Versailles, the inflation and the Depression shattered Hitler's world, and the world of millions of Germans. Most of the evidence suggests that Hitler's hatred became fanatical in 1919, in the chaos of Munich, when he found in the Jews an explanation for everything that had gone wrong. The stab in the back became the key to his whole life."
+ },
+ {
+  "id": 129,
+  "type": "say",
+  "params": {
+   "t": "A THEORY OF EVERYTHING"
+  },
+  "text": "Third, an ideology. Antisemitism gave Hitler a theory of everything. It explained capitalism and communism, defeat and revolution, democracy and modern art. Above all, it turned a political enemy into a biological one. You can argue with an opponent, or make peace with him. But in Hitler's mind, you cannot make peace with a disease. That is why his hatred did not stop at discrimination. It led logically, step by step, to extermination."
+ },
+ {
+  "id": 130,
+  "type": "say",
+  "params": {
+   "t": "A STATE AND ITS HELPERS"
+  },
+  "text": "And fourth, power. Many people in history have hated the Jews. What made Hitler different was that he controlled one of the most advanced states in the world, and that millions of people were willing to help him, to look away or to profit. The war gave him the cover, and the occupied territories gave him the victims. Without that state and those helpers, his hatred would have remained words in a badly written book."
+ },
+ {
+  "id": 131,
+  "type": "say",
+  "params": {
+   "t": "THE WARNING"
+  },
+  "text": "Hitler announced exactly what he intended to do. He wrote it in 1919 in a letter, in 1925 in a book, and in 1939 in a speech to the world. Few people believed him until it was too late. Perhaps that is the most important lesson of all: when someone tells you that an entire people is the source of all evil, believe that they mean it, and do not wait to find out how far they will go."
+ },
+ {
+  "id": 132,
+  "type": "say",
+  "params": {
+   "t": "REMEMBRANCE"
+  },
+  "text": "Six million Jewish lives, each with a name, a family and a story. The hatred that killed them was far older than Hitler, and it did not die with him. Understanding where it came from is not only a lesson about the past. It is a responsibility for the present. Thank you for watching."
+ }
+]

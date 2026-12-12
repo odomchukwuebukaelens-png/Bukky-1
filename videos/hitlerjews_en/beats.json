@@ -119,15 +119,18 @@
  },
  {
   "id": 14,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE STEREOTYPE"
+   "t": "THE STEREOTYPE",
+   "cap": "Shylock",
+   "orig": "Macklin as Shylock",
+   "sub": "The Merchant of Venice, engraving c. 1789"
   },
   "text": "Out of this grew a stereotype that never disappeared: the Jew as a greedy usurer, a man who produces nothing and lives off the work of others. Shakespeare's Shylock is its most famous image. The real Jewish communities of Europe were mostly poor: pedlars, craftsmen, small traders. But the image of the Jewish moneylender would outlive the Middle Ages, and it would sit at the centre of Hitler's view of the world."
  },
  {
   "id": 15,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE FRANKFURT GHETTO · 1462"
   },
@@ -154,7 +157,7 @@
  },
  {
   "id": 18,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "LUTHER'S SHADOW"
   },
@@ -178,7 +181,7 @@
  },
  {
   "id": 21,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "SUCCESS AS SUSPICION"
   },
@@ -246,7 +249,7 @@
  },
  {
   "id": 28,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "FRANCE AND RUSSIA"
   },
@@ -293,9 +296,12 @@
  },
  {
   "id": 33,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE MYSTERY GRANDFATHER"
+   "t": "THE MYSTERY GRANDFATHER",
+   "cap": "Hans Frank",
+   "orig": "Hans Frank",
+   "sub": "Hitler's lawyer, later Governor-General of occupied Poland"
   },
   "text": "There is a famous rumour about Hitler's family. His father Alois was born in 1837 to an unmarried woman, Maria Anna Schicklgruber, and the name of his father was never recorded. After the war, Hitler's lawyer Hans Frank, waiting to be hanged at Nuremberg, claimed that the unknown grandfather was a Jew named Frankenberger, from the city of Graz. If true, it would make Hitler's hatred a kind of self-hatred."
  },
@@ -309,9 +315,12 @@
  },
  {
   "id": 35,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "LINZ"
+   "t": "LINZ",
+   "cap": "Linz",
+   "orig": "Linz, Franz-Josefs-Platz",
+   "sub": "Upper Austria, 1898"
   },
   "text": "The family settled near the city of Linz in Upper Austria. Young Adolf was a poor student who dreamed of becoming an artist. At school, he was influenced by a history teacher, Leopold Pötsch, a passionate German nationalist. In multi-ethnic Austria-Hungary, many German-speaking Austrians felt threatened by Czechs, Poles and other peoples, and dreamed of joining the German Reich. Hitler absorbed this nationalism as a teenager."
  },
@@ -325,7 +334,7 @@
  },
  {
   "id": 37,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "FEW JEWS IN LINZ"
   },
@@ -344,7 +353,7 @@
  },
  {
   "id": 39,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE NOBLE JEW"
   },
@@ -352,7 +361,7 @@
  },
  {
   "id": 40,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "ANOTHER MYTH"
   },
@@ -360,7 +369,7 @@
  },
  {
   "id": 41,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Vienna 1900s street scenes",
    "tag": "VIENNA"
@@ -369,7 +378,7 @@
  },
  {
   "id": 42,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "REJECTED"
   },
@@ -377,7 +386,7 @@
  },
  {
   "id": 43,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE JEWISH PROFESSORS MYTH"
   },
@@ -385,7 +394,7 @@
  },
  {
   "id": 44,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "DOWN AND OUT"
   },
@@ -393,7 +402,7 @@
  },
  {
   "id": 45,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "JEWISH DEALERS AND FRIENDS"
   },
@@ -401,9 +410,12 @@
  },
  {
   "id": 46,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE CITY OF LUEGER"
+   "t": "THE CITY OF LUEGER",
+   "cap": "Karl Lueger",
+   "orig": "Dr. Karl Lueger",
+   "sub": "Mayor of Vienna 1897–1910"
   },
   "text": "Yet Vienna was also the most openly antisemitic big city in Europe. For thirteen years, from 1897 to 1910, its mayor was Karl Lueger, the leader of the Christian Social Party. Lueger was an effective, popular mayor who built gas works, trams and hospitals. He also won elections by attacking Jews, especially Jewish businessmen and bankers. Hitler admired him deeply, and called him the greatest German mayor of all time."
  },
@@ -420,7 +432,7 @@
  },
  {
   "id": 48,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE LEOPOLDSTADT"
   },
@@ -428,7 +440,7 @@
  },
  {
   "id": 49,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "OSTARA"
   },
@@ -444,7 +456,7 @@
  },
  {
   "id": 51,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "WHAT THE EVIDENCE SAYS"
   },
@@ -452,15 +464,18 @@
  },
  {
   "id": 52,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "MUNICH 1913"
+   "t": "MUNICH 1913",
+   "cap": "Hofbräuhaus, Munich",
+   "orig": "Hofbräuhaus",
+   "sub": "watercolour by Adolf Hitler"
   },
   "text": "In May 1913, Hitler left Vienna for Munich, the capital of Bavaria, in Germany. Part of the reason was to escape service in the Austrian army, which he despised as a mixture of nationalities. In Munich, he continued to paint and sell his pictures. He was twenty-four, with no profession, no family of his own and no future that anyone could see. Then the world went to war."
  },
  {
   "id": 53,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Munich Odeonsplatz August 1914 crowd",
    "tag": "MUNICH · 2 AUGUST 1914"
@@ -478,7 +493,7 @@
  },
  {
   "id": 55,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "German infantry Western Front trenches 1916",
    "tag": "WESTERN FRONT · 1914–1918"
@@ -487,15 +502,18 @@
  },
  {
   "id": 56,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "HUGO GUTMANN"
+   "t": "HUGO GUTMANN",
+   "cap": "Hugo Gutmann",
+   "orig": "Hugo Gutmann",
+   "sub": "adjutant, 16th Bavarian Reserve Infantry Regiment"
   },
   "text": "In August 1918, Hitler was awarded the Iron Cross First Class, a rare honour for a corporal. The officer who recommended him for it was the regiment's adjutant, Lieutenant Hugo Gutmann. Gutmann was Jewish. In later years, Hitler almost never spoke about how he had won the medal. Gutmann survived the Nazi period and emigrated to the United States, where he lived under the name Henry Grant."
  },
  {
   "id": 57,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "JEWISH SOLDIERS"
   },
@@ -503,9 +521,12 @@
  },
  {
   "id": 58,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE JEWISH CENSUS · 1916"
+   "t": "THE JEWISH CENSUS · 1916",
+   "cap": "Adolf Wild von Hohenborn",
+   "orig": "Adolf Wild von Hohenborn",
+   "sub": "Prussian War Minister, ordered the 1916 census"
   },
   "text": "Instead, they were insulted. In October 1916, as the war dragged on and casualties mounted, antisemitic groups claimed that Jews were avoiding the front. The Prussian War Ministry ordered a census of Jewish soldiers, to count how many were really serving at the front. When the figures did not support the accusation, the results were not published. Jewish veterans never forgot the humiliation of being counted."
  },
@@ -519,7 +540,7 @@
  },
  {
   "id": 60,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Armistice November 1918 Germany revolution soldiers",
    "tag": "GERMANY · NOVEMBER 1918"
@@ -528,7 +549,7 @@
  },
  {
   "id": 61,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE STAB IN THE BACK"
   },
@@ -536,7 +557,7 @@
  },
  {
   "id": 62,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "WHY THE LEGEND WORKED"
   },
@@ -562,15 +583,18 @@
  },
  {
   "id": 65,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "REVOLUTION IN BAVARIA"
+   "t": "REVOLUTION IN BAVARIA",
+   "cap": "Kurt Eisner",
+   "orig": "Kurt Eisner",
+   "sub": "Bavarian prime minister 1918–1919"
   },
   "text": "When Hitler returned to Munich at the end of 1918, the city was in turmoil. In November, a socialist journalist named Kurt Eisner had overthrown the Bavarian monarchy and proclaimed a republic. Eisner was Jewish. On the twenty-first of February 1919, he was shot dead in the street by a young right-wing aristocrat, Anton von Arco auf Valley."
  },
  {
   "id": 66,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE SOVIET REPUBLIC"
   },
@@ -633,7 +657,7 @@
  },
  {
   "id": 73,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE GERMAN WORKERS' PARTY"
   },
@@ -709,7 +733,7 @@
  },
  {
   "id": 81,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "INFLATION · 1923"
   },
@@ -797,7 +821,7 @@
  },
  {
   "id": 91,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Great Depression Germany unemployed 1930",
    "tag": "GERMANY · 1930–1932"
@@ -814,7 +838,7 @@
  },
  {
   "id": 93,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Hitler appointed chancellor 30 January 1933 torchlight parade Berlin",
    "tag": "BERLIN · 30 JANUARY 1933"
@@ -871,7 +895,7 @@
  },
  {
   "id": 99,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE CONTRADICTION"
   },
@@ -879,7 +903,7 @@
  },
  {
   "id": 100,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "ROBBERY BY LAW"
   },
@@ -887,7 +911,7 @@
  },
  {
   "id": 101,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Berlin Olympics 1936 opening ceremony",
    "tag": "BERLIN · AUGUST 1936"
@@ -905,7 +929,7 @@
  },
  {
   "id": 103,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Kristallnacht November 1938 synagogue burning",
    "tag": "GERMANY · 9–10 NOVEMBER 1938"
@@ -914,7 +938,7 @@
  },
  {
   "id": 104,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE BILL FOR THE POGROM"
   },
@@ -922,7 +946,7 @@
  },
  {
   "id": 105,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE PROPHECY"
   },
@@ -984,7 +1008,7 @@
  },
  {
   "id": 112,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "BABI YAR · 29–30 SEPTEMBER 1941"
   },
@@ -1039,7 +1063,7 @@
  },
  {
   "id": 118,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Warsaw Ghetto Uprising 1943",
    "tag": "WARSAW · APRIL–MAY 1943"
@@ -1048,7 +1072,7 @@
  },
  {
   "id": 119,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Hungarian Jews arrival Auschwitz 1944",
    "tag": "AUSCHWITZ · MAY–JULY 1944"
@@ -1156,7 +1180,7 @@
  },
  {
   "id": 132,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "REMEMBRANCE"
   },
