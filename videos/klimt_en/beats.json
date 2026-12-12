@@ -1,0 +1,780 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "NEW YORK · JUNE 2006"
+  },
+  "text": "New York, June 2006. A painting arrives at a small museum on Fifth Avenue. It shows a pale woman with dark hair, almost swallowed by a shimmering sea of gold. The buyer, the cosmetics heir Ronald Lauder, has just paid one hundred and thirty-five million dollars for it. At that moment, it is the most expensive painting ever sold."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "THE LADY IN GOLD"
+  },
+  "text": "For more than sixty years, the painting had hung in a museum in Vienna, under a simple title: the Lady in Gold. Austrians called it their Mona Lisa. It was printed on posters, postcards and chocolate boxes. Millions of visitors stood in front of it. Very few of them knew the woman's name."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "HER NAME"
+  },
+  "text": "Her name was Adele Bloch-Bauer. She was Jewish. And the reason the painting had hung in an Austrian state museum all those years was that, in 1938, the Nazis had taken everything her family owned."
+ },
+ {
+  "id": 3,
+  "type": "photo",
+  "params": {
+   "q": "Gustav Klimt Portrait of Adele Bloch-Bauer I",
+   "cap": "Portrait of Adele Bloch-Bauer I · Gustav Klimt · 1907",
+   "orig": "Bildnis Adele Bloch-Bauer I",
+   "sub": "Commissioned by Ferdinand Bloch-Bauer, seized after 1938, returned to the family in 2006"
+  },
+  "text": "The painting is Gustav Klimt's Portrait of Adele Bloch-Bauer, finished in 1907. Its return to Adele's family, after a legal battle that went all the way to the Supreme Court of the United States, became one of the most famous art restitution cases in history."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · ONE PORTRAIT",
+   "rows": "Year Klimt finished it:1907;Years in an Austrian state museum:about 65;Price paid in New York (2006):$135 million;Age of the heir who won it back:89"
+  },
+  "text": "Here is the bill. One portrait. Painted in 1907. Held by the Austrian state for some sixty-five years. Sold for one hundred and thirty-five million dollars. Won back by a woman who was eighty-nine years old when the judges finally decided in her favour."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "WOMAN IN GOLD",
+   "b": "THE $135 MILLION PAINTING HITLER'S AUSTRIA KEPT"
+  },
+  "text": "The woman in gold. How did a stolen portrait become a one hundred and thirty-five million dollar painting?"
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "FOLLOW THE MONEY"
+  },
+  "text": "Today we will follow the money behind the gold. A sugar fortune that paid for the painting. A Nazi lawyer who sold off a family's life. A museum that changed a Jewish woman's name. And an old lady in Los Angeles who took on a whole country, and won."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A SHEET OF GOLD LEAF;2 A WILL WRITTEN IN 1923;3 A DECISION OF THE U.S. SUPREME COURT"
+  },
+  "text": "Three objects tell this story. A sheet of gold leaf, the material of the most famous painting in Vienna. A will, written by a dying woman in 1923. And a decision of the United States Supreme Court, which opened the door to a country's museums."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "As always on this channel, we look at history through money. Stolen art is not only a story of beauty and loss. It is a story about who keeps the profits of a crime, and for how long. In this case, the answer was a state, for more than half a century."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE",
+   "b": "SUGAR AND GOLD"
+  },
+  "text": "Act one. Sugar and gold."
+ },
+ {
+  "id": 10,
+  "type": "say",
+  "params": {
+   "t": "VIENNA · 1900"
+  },
+  "text": "Vienna, around 1900. The capital of the Austro-Hungarian Empire is one of the great cities of the world: a centre of music, medicine, architecture and new ideas. Freud is developing psychoanalysis. Mahler conducts the opera. And many of the people who pay for this golden age are Jewish families who have made fortunes in banking, industry and trade."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "THE BLOCH-BAUERS"
+  },
+  "text": "Two of these families were the Blochs and the Bauers. Ferdinand Bloch made his fortune in sugar, the white gold of the nineteenth century. His company processed sugar beet in factories in Bohemia and Moravia, in what is today the Czech Republic. In 1899, he married Adele Bauer, the daughter of a banker and railway director. The couple joined their names: Bloch-Bauer."
+ },
+ {
+  "id": 12,
+  "type": "photo",
+  "params": {
+   "q": "Ferdinand Bloch-Bauer",
+   "cap": "Ferdinand Bloch-Bauer",
+   "orig": "Ferdinand Bloch-Bauer",
+   "sub": "Sugar industrialist and art collector, Vienna"
+  },
+  "text": "Ferdinand was eighteen years older than his wife. He was a serious businessman and a passionate collector of porcelain and art. Adele was clever, ambitious and bored by the narrow life expected of a rich woman. She hosted a salon in their apartment where artists, writers and politicians met."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "GUSTAV KLIMT"
+  },
+  "text": "One of the artists she knew best was Gustav Klimt. By 1900, Klimt was the most talked-about painter in Vienna, the leader of the Secession, a group of artists who had broken away from the old academy. His paintings shocked the city with their sensuality and delighted the rich families who could afford them."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "THE SECESSION"
+  },
+  "text": "In 1897, Klimt and his friends founded the Vienna Secession. Their exhibition building, with its dome of gilded laurel leaves, still stands near the city centre. Above its entrance are the words: to every age its art, to art its freedom. The new art was expensive, daring and fashionable, and it needed rich patrons. Many of them were Jewish."
+ },
+ {
+  "id": 15,
+  "type": "say",
+  "params": {
+   "t": "THE FACULTY PAINTINGS"
+  },
+  "text": "Klimt also knew what it meant to fight the state over a painting. In the 1890s, the Ministry of Education commissioned him to paint three huge ceiling pictures for the University of Vienna: Philosophy, Medicine and Jurisprudence. When they were shown, professors protested and politicians attacked them as obscene. In 1905, Klimt gave back the fee and bought his paintings back, with the help of a wealthy patron, August Lederer."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "THE KISS"
+  },
+  "text": "Three years later, the state changed its mind about Klimt. In 1908, at an exhibition in Vienna, the Austrian government bought his painting The Kiss for its modern gallery, for twenty-five thousand crowns. It is one of the few great Klimt paintings that has always belonged to the Austrian state legally. It still hangs in the Belvedere today."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "THE SALON"
+  },
+  "text": "Adele's salon was one of the meeting places of this world. Writers, composers and politicians came to the Bloch-Bauer apartment. Adele read widely and held strong political views, unusual for a woman of her class at the time. For Klimt, the Bloch-Bauers were ideal patrons: wealthy, cultured and willing to pay for something new."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "THE COMMISSION"
+  },
+  "text": "In 1903, Ferdinand commissioned Klimt to paint his wife's portrait. Klimt worked on it for years. He made more than a hundred preparatory drawings. The portrait was finished only in 1907, and it was unlike anything he had painted before."
+ },
+ {
+  "id": 19,
+  "type": "title",
+  "params": {
+   "a": "OBJECT ONE",
+   "b": "A SHEET OF GOLD LEAF"
+  },
+  "text": "Object one. A sheet of gold leaf."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "THE GOLDEN PHASE"
+  },
+  "text": "Klimt was the son of a gold engraver. In 1903, he had travelled to Ravenna, in Italy, and seen the shimmering Byzantine mosaics in its churches, where saints and empresses stand on fields of gold. Back in Vienna, he began to use real gold and silver leaf in his paintings. Historians call it his golden phase."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "THE PORTRAIT"
+  },
+  "text": "In Adele's portrait, the gold is everywhere. Only her face, her shoulders and her hands are painted in the usual way. The rest is a dazzling surface of gold and silver leaf, covered in spirals, eyes and symbols. The woman seems to float inside a precious object, like a jewel in a box. Many consider it the high point of Klimt's golden phase."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "HOW THIN IS GOLD"
+  },
+  "text": "Gold leaf is gold hammered so thin that light can almost shine through it, less than a thousandth of a millimetre thick. A tiny amount of metal can cover a large surface. The gold on Klimt's canvas, as metal, was worth very little. Its value lay entirely in what the artist did with it, and in the fame that would grow around it."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "WHAT IT COST"
+  },
+  "text": "We do not know exactly what Ferdinand paid Klimt for the portrait. But for the Bloch-Bauers, it was an investment in prestige. Klimt painted Adele again in 1912, in a second, very different portrait. The family came to own several of his works: the two portraits of Adele and a group of landscapes."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "ADELE"
+  },
+  "text": "Adele's life was not as golden as her portrait. She had no surviving children. Her letters show a woman of strong opinions, interested in politics and progressive ideas. In January 1925, she died of meningitis, at the age of forty-three. Ferdinand turned her bedroom into a kind of shrine, where the Klimt portraits hung."
+ },
+ {
+  "id": 25,
+  "type": "title",
+  "params": {
+   "a": "OBJECT TWO",
+   "b": "A WILL WRITTEN IN 1923"
+  },
+  "text": "Object two. A will written in 1923."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "19 JANUARY 1923"
+  },
+  "text": "Two years before her death, in January 1923, Adele wrote her will. In it, she made a request about the Klimt paintings. She asked her husband, after his own death, to leave her two portraits and the landscapes to the Austrian State Gallery in Vienna. This sentence would be argued over by lawyers for eighty years."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "A REQUEST, NOT A GIFT"
+  },
+  "text": "The key word was \"asked\". The paintings did not belong to Adele. Ferdinand had paid for them, and they were his property. Adele could not give them away. She could only express a wish. And Ferdinand, after her death, said that he would respect it, when the time came."
+ },
+ {
+  "id": 28,
+  "type": "say",
+  "params": {
+   "t": "THE GIFT OF 1936"
+  },
+  "text": "In 1936, Ferdinand did give one Klimt landscape to the gallery, as a gesture. The rest stayed on the walls of his home, in Adele's room. He was over seventy, one of the richest men in Austria, and he had no reason to think he would not die in his own house."
+ },
+ {
+  "id": 29,
+  "type": "say",
+  "params": {
+   "t": "12 MARCH 1938",
+   "date": "12 MARCH 1938",
+   "dat": "march",
+   "dnote": "AUSTRIA"
+  },
+  "text": "Then, on the twelfth of March 1938, German troops crossed into Austria. Within days, the country became part of Hitler's Reich, and the persecution of its Jews began in the streets of Vienna. Ferdinand Bloch-Bauer had already left. He was at his castle in Czechoslovakia, and he never returned to Austria."
+ },
+ {
+  "id": 30,
+  "type": "foot",
+  "params": {
+   "q": "Anschluss Vienna 1938 crowds",
+   "tag": "VIENNA · MARCH 1938"
+  },
+  "text": "In Vienna, the Nazi state moved quickly against him. The authorities accused him of tax evasion, a charge used again and again to strip wealthy Jews of their property. His assets were frozen. His sugar company was taken over and Aryanised. His palace and everything inside it were now at the disposal of the new regime."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "THE NIECE"
+  },
+  "text": "In Vienna, Ferdinand's family suffered too. His niece, Maria, a young woman of twenty-two, had just married an opera singer named Fritz Altmann. Days after the Anschluss, Nazi officials took the diamond necklace and earrings that Ferdinand had given her as a wedding present. The necklace had once belonged to Adele. Then Fritz was arrested and sent to the Dachau concentration camp."
+ },
+ {
+  "id": 32,
+  "type": "say",
+  "params": {
+   "t": "THE RANSOM"
+  },
+  "text": "Fritz Altmann was held as a hostage. His brother Bernhard owned a successful textile business, and the Nazis wanted it. Fritz was released only after Bernhard agreed to hand over the company. It was the same method used against the Rothschilds and thousands of other families: a prisoner in exchange for property."
+ },
+ {
+  "id": 33,
+  "type": "say",
+  "params": {
+   "t": "GUSTAV"
+  },
+  "text": "Maria's father, Gustav Bloch-Bauer, Ferdinand's brother, was a lawyer and an amateur cellist. He died in Vienna in the summer of 1938, a few months after the Anschluss. His family believed that the shock of the Nazi takeover hastened his death. Maria's sister Luise had already fled to Yugoslavia."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "THE ESCAPE"
+  },
+  "text": "Maria and Fritz knew they had to get out. In a famous escape, Maria pretended that Fritz needed to visit a doctor, and they slipped away from the Gestapo man who watched him. They fled to the Netherlands, then to Britain, and in 1940 to the United States. They settled in Los Angeles, where Maria later ran a clothing business."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "DR. ERICH FÜHRER"
+  },
+  "text": "Back in Vienna, Ferdinand's property was placed in the hands of a Nazi lawyer named Erich Führer, appointed to manage and liquidate the estate. Führer's job was to turn a Jewish family's possessions into money and political favours for the regime. He did it thoroughly."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "THE TAX BILL"
+  },
+  "text": "The tax claim was a weapon. The authorities demanded enormous sums in alleged back taxes and penalties, and then seized his property to pay them. On top of that came the special taxes imposed on all Jews: the Reich flight tax on those who left, and, after November 1938, the collective atonement levy. A fortune built over decades could be wiped out on paper in a few months."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "THE LIQUIDATION"
+  },
+  "text": "Ferdinand's famous porcelain collection was sold off. Some of his finest paintings were reserved for Hitler's planned museum in Linz. Others were sold to museums, dealers and Nazi officials. His palace in Vienna was taken over by the German state railway company."
+ },
+ {
+  "id": 38,
+  "type": "say",
+  "params": {
+   "t": "THE NECKLACE"
+  },
+  "text": "Even the family's jewellery was distributed. According to the family, Adele's diamond necklace, taken from Maria, ended up as a gift to Emmy Göring, the wife of Hermann Göring. It has never been found."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "THE LEDERER KLIMTS"
+  },
+  "text": "Other Klimt collections fared even worse. The largest of all belonged to the Lederer family, the patrons who had helped Klimt buy back his university paintings. Their collection was seized after 1938. In May 1945, many of the Lederer Klimts, including the university paintings, were stored in a castle in Lower Austria, Schloss Immendorf. Retreating SS troops set the castle on fire. The paintings were destroyed."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "THE GALLERY"
+  },
+  "text": "And the two portraits of Adele? In 1941, Erich Führer sold the first portrait, together with a landscape, to the Austrian Gallery in Vienna, the state museum. In exchange, the gallery handed over another Klimt work it owned. Führer referred to Adele's will to justify the deal, as if he were fulfilling her wish. The second portrait was sold to the gallery two years later."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "THE DIRECTOR"
+  },
+  "text": "The Austrian Gallery was a willing buyer. Its director from 1938, the art historian Bruno Grimschitz, was a member of the Nazi party. Under his leadership, the museum acquired works of art confiscated from Jewish collectors, often at low prices, through dealers, auctions and lawyers like Erich Führer. For a state museum, the persecution of the Jews was a buying opportunity."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "THE LADY IN GOLD"
+  },
+  "text": "There was one problem. The portrait of a Jewish woman, painted by an artist the Nazis considered decadent, could not be shown under her real name. So when the painting was exhibited in 1943, it was given a new title: Dame mit Goldhintergrund, the Lady with the Gold Background. Adele Bloch-Bauer's name disappeared from her own portrait."
+ },
+ {
+  "id": 43,
+  "type": "ledger",
+  "params": {
+   "title": "FERDINAND BLOCH-BAUER · WHAT WAS TAKEN",
+   "rows": "Sugar company:Aryanised;Palace in Vienna:taken over by the state railways;Porcelain collection:sold off;Klimt paintings:sold to the state gallery and Nazi officials"
+  },
+  "text": "Here is the ledger. A sugar company, Aryanised. A palace, handed to the state railways. A porcelain collection, sold off piece by piece. And the Klimt paintings, sold to the Austrian state gallery and to the men who carried out the plunder."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "ZURICH"
+  },
+  "text": "In the autumn of 1938, as Czechoslovakia was broken up after the Munich Agreement, Ferdinand fled again, and ended up in Switzerland. His castle near Prague was confiscated, and later became the country residence of Reinhard Heydrich, the SS leader who ruled the occupied Czech lands. He lived his last years in a hotel in Zurich, a rich man reduced to modest means, writing letters about the property he had lost."
+ },
+ {
+  "id": 45,
+  "type": "say",
+  "params": {
+   "t": "THE JEWS OF VIENNA"
+  },
+  "text": "Ferdinand was one of the lucky ones. In 1938, about two hundred thousand Jews lived in Austria, almost all of them in Vienna. More than half managed to emigrate, stripped of nearly everything they owned. About sixty-five thousand Austrian Jews were murdered in the Holocaust. Their apartments, businesses and paintings stayed behind."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "NOVEMBER 1945"
+  },
+  "text": "Ferdinand Bloch-Bauer died in Zurich in November 1945, a few months after the end of the war. In his final will, written shortly before his death, he did not leave his paintings to the Austrian Gallery. He left his entire estate to his nephew and two nieces. One of them was Maria Altmann, in Los Angeles."
+ },
+ {
+  "id": 47,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO",
+   "b": "THE SECOND THEFT"
+  },
+  "text": "Act two. The second theft."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "AFTER THE WAR"
+  },
+  "text": "After 1945, Austria presented itself to the world as the first victim of Nazi Germany. The new republic passed laws that allowed some stolen property to be reclaimed. In practice, the process was slow, expensive and humiliating for the families. The burden of proof was on the victims, and many of the officials who decided the claims had served the Nazi state."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "THE EXPORT BAN"
+  },
+  "text": "Austria had a powerful tool. A law from 1918 banned the export of important works of art without permission. Families who wanted to take their recovered paintings abroad, to the countries where they now lived, needed an export licence. And the licence often came at a price."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "1948"
+  },
+  "text": "In 1948, the Bloch-Bauer heirs were represented in Vienna by a lawyer named Gustav Rinesch. The Austrian Gallery claimed the Klimt paintings on the basis of Adele's will. Rinesch, hoping to obtain export permits for other parts of Ferdinand's property, accepted the gallery's claim on behalf of the family. The Klimts stayed in Vienna."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "A FORCED DONATION"
+  },
+  "text": "For decades, this was presented as a voluntary decision. Later, historians and courts would describe it differently: as part of a system in which Jewish families were pressured to give away some of their art in order to recover the rest. It was not a theft with a gun. It was a theft with a signature."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "THE MONA LISA OF VIENNA"
+  },
+  "text": "Meanwhile, the Lady in Gold became a national symbol. The portrait hung in the Belvedere palace, home of the Austrian Gallery. Its image appeared on posters, scarves, mugs and calendars. Klimt became one of the best-selling artists in the world, and his gold portraits a pillar of Vienna's tourist industry. The museum's label said that the painting had been bequeathed by Adele Bloch-Bauer."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "MARIA IN LOS ANGELES"
+  },
+  "text": "In Los Angeles, Maria Altmann knew the family story. She had grown up with the portraits of her aunt. But like most refugees, she had built a new life and did not imagine that the Austrian state could be made to give anything back. For fifty years, she did nothing about the paintings."
+ },
+ {
+  "id": 54,
+  "type": "say",
+  "params": {
+   "t": "1998"
+  },
+  "text": "Then, in 1998, everything changed. In New York, two paintings by Egon Schiele, lent by an Austrian museum, were seized on the claim that they had been looted from Jewish owners. Austria was embarrassed in front of the world. The government opened its museum archives to researchers and promised to return art that had been obtained unjustly."
+ },
+ {
+  "id": 55,
+  "type": "photo",
+  "params": {
+   "q": "Hubertus Czernin",
+   "cap": "Hubertus Czernin",
+   "orig": "Hubertus Czernin",
+   "sub": "Austrian investigative journalist who uncovered the Bloch-Bauer documents, 1998"
+  },
+  "text": "An Austrian investigative journalist, Hubertus Czernin, went into those archives. He found the documents about the Bloch-Bauer collection: the will of 1923, Ferdinand's final will of 1945, the 1941 deal between Erich Führer and the gallery. His conclusion was explosive. The gallery's claim to the Klimts rested on a request that had never been legally binding."
+ },
+ {
+  "id": 56,
+  "type": "say",
+  "params": {
+   "t": "THE FORGERY"
+  },
+  "text": "Czernin published his findings in newspaper articles and then in a book about the case, which he called The Forgery. He did not mean that any document was faked. He meant that Austria had built a false story: that Adele had given her portrait to the nation, and that the family had agreed. Austria's museums, he argued, had hidden the truth for half a century."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "THE ART RESTITUTION ACT"
+  },
+  "text": "In December 1998, Austria passed the Art Restitution Act, allowing works in federal museums to be returned to their rightful owners. In 1999, an advisory committee examined the Bloch-Bauer case. It recommended the return of some porcelain and drawings. But it ruled that the five Klimt paintings should stay, because of Adele's will."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "AUSTRIA'S ARGUMENT"
+  },
+  "text": "Austria had its arguments. Ferdinand, it said, had promised to respect his wife's wish, and had shown it by giving one landscape in 1936. The family's lawyer had recognised the gallery's claim in 1948. And the paintings had been on public view, cared for at public expense, for decades. In the eyes of many Austrians, the Lady in Gold simply belonged to Austria."
+ },
+ {
+  "id": 59,
+  "type": "say",
+  "params": {
+   "t": "RANDOL SCHOENBERG"
+  },
+  "text": "Maria Altmann was by then eighty-three years old. She found a young lawyer in Los Angeles, Randol Schoenberg, a family friend and the grandson of two Austrian refugee composers, one of them the famous Arnold Schoenberg. He had little experience of cases like this. He believed she was right."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE OF JUSTICE"
+  },
+  "text": "They first tried to sue in Austria. But under Austrian law, the court fee for a claim was calculated as a percentage of the value of what was claimed. For paintings worth well over one hundred million dollars, the fee would have run into the hundreds of thousands, even after it was reduced. To ask for her own family's property, Maria would first have had to pay the country that held it."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "LOS ANGELES · 2000"
+  },
+  "text": "So in 2000, Schoenberg did something unusual. He sued the Republic of Austria and the Austrian Gallery in a federal court in Los Angeles. Austria replied that, as a sovereign state, it could not be sued in an American court, and certainly not for events that had happened in the 1940s."
+ },
+ {
+  "id": 62,
+  "type": "title",
+  "params": {
+   "a": "OBJECT THREE",
+   "b": "A DECISION OF THE U.S. SUPREME COURT"
+  },
+  "text": "Object three. A decision of the United States Supreme Court."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "SOVEREIGN IMMUNITY"
+  },
+  "text": "The legal question was technical, but enormously important. In 1976, the United States had passed a law setting out when foreign states could be sued in American courts. One exception covered property taken in violation of international law. But did that law apply to events that took place long before 1976?"
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "THE HEARING"
+  },
+  "text": "In February 2004, Randol Schoenberg stood before the nine justices of the Supreme Court in Washington. It was his first case before the court. On the other side were Austria's lawyers and the government of the United States, which supported Austria's position. Maria Altmann, eighty-eight years old, sat in the courtroom and listened."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "7 JUNE 2004",
+   "date": "7 JUNE 2004",
+   "dat": "june",
+   "dnote": "WASHINGTON, D.C."
+  },
+  "text": "The case went all the way to the Supreme Court of the United States. On the seventh of June 2004, the court ruled, by six votes to three, in Republic of Austria versus Altmann, that the law could apply to the seizure of the paintings. Maria Altmann could sue Austria in an American court."
+ },
+ {
+  "id": 66,
+  "type": "say",
+  "params": {
+   "t": "THE DISSENT"
+  },
+  "text": "The decision was close. Three justices disagreed, warning that the ruling could expose foreign governments to lawsuits about events long in the past. But the majority held that Congress had meant the law to apply to claims like Maria's. For an eighty-eight-year-old woman in Los Angeles, it was an extraordinary victory over a European state."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "ARBITRATION"
+  },
+  "text": "Faced with a long and very public trial in the United States, Austria agreed to a different path. In 2005, both sides accepted binding arbitration in Austria, before a panel of three Austrian arbitrators. Austria seemed confident. The arbitrators were Austrian, the law was Austrian, and the paintings were in Vienna."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "JANUARY 2006"
+  },
+  "text": "In January 2006, the panel gave its decision. Adele's will, it found, had been only a request, not a binding gift. The paintings had belonged to Ferdinand, and Ferdinand's heirs had never truly given them up. Austria was obliged to return all five Klimt paintings to Maria Altmann and the other heirs."
+ },
+ {
+  "id": 69,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE",
+   "b": "THE PRICE OF GOLD"
+  },
+  "text": "Act three. The price of gold."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "A NATIONAL SHOCK"
+  },
+  "text": "In Austria, the decision was a national shock. Newspapers wrote of a loss for the whole country. People queued for hours at the Belvedere to see the Lady in Gold one last time. Some politicians demanded that the state buy the paintings back. The heirs offered to sell them to Austria. But the price ran into hundreds of millions of dollars, and the government said it could not afford it."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "THE OPTION TO BUY"
+  },
+  "text": "Under the agreement, Austria had the right to buy the paintings back at their market value. Experts estimated the five Klimts at around three hundred million dollars. The government considered raising the money from banks, sponsors and the public. In the end, it decided not to. A state that had kept the paintings for nothing would not pay their price."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "THE LAST LOOK"
+  },
+  "text": "The posters at the Belvedere carried a simple message: Ciao Adele. In March 2006, the five paintings were packed into crates and left Vienna. For the first time since 1938, the portrait of Adele Bloch-Bauer belonged to her family."
+ },
+ {
+  "id": 73,
+  "type": "say",
+  "params": {
+   "t": "LOS ANGELES · 2006"
+  },
+  "text": "In April 2006, the paintings went on show at the Los Angeles County Museum of Art, the city where Maria had lived for more than sixty years. Thousands of visitors came to see them. Maria, now ninety, said that she had never wanted revenge. She had wanted justice, and her aunt's name back on her portrait."
+ },
+ {
+  "id": 74,
+  "type": "photo",
+  "params": {
+   "q": "Neue Galerie New York",
+   "cap": "Neue Galerie · Fifth Avenue · New York",
+   "orig": "Neue Galerie New York",
+   "sub": "Museum for German and Austrian art, opened in 2001"
+  },
+  "text": "In June 2006, the first portrait was sold to Ronald Lauder for his museum of German and Austrian art in New York, the Neue Galerie. The reported price, one hundred and thirty-five million dollars, made it the most expensive painting ever sold at the time. Lauder promised that it would always be on public view."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "RONALD LAUDER"
+  },
+  "text": "Lauder was not an ordinary buyer. The son of the cosmetics founder Estée Lauder, he had served as American ambassador to Austria in the 1980s, and he had founded a commission to help families recover art looted by the Nazis. He had loved the Klimt portrait since he first saw it in Vienna as a teenager. Now it would hang in his museum, a few blocks from Central Park."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "8 NOVEMBER 2006",
+   "date": "8 NOVEMBER 2006",
+   "dat": "november",
+   "dnote": "CHRISTIE'S, NEW YORK"
+  },
+  "text": "The other four paintings were sold at auction at Christie's in New York on the eighth of November 2006. The second portrait of Adele fetched about eighty-eight million dollars. The three landscapes together brought in more than a hundred million. In a single evening, the four Klimts sold for close to one hundred and ninety-three million dollars."
+ },
+ {
+  "id": 77,
+  "type": "ledger",
+  "params": {
+   "title": "THE FIVE KLIMTS · 2006",
+   "rows": "Portrait of Adele Bloch-Bauer I:$135 million;Portrait of Adele Bloch-Bauer II:about $88 million;Three landscapes:about $105 million;Total:about $327 million"
+  },
+  "text": "Here is the ledger. The first portrait: one hundred and thirty-five million dollars. The second portrait: about eighty-eight million. Three landscapes: about one hundred and five million. In total, the paintings that Austria had kept for sixty years were worth around three hundred and twenty-seven million dollars."
+ },
+ {
+  "id": 78,
+  "type": "say",
+  "params": {
+   "t": "THE SECOND PORTRAIT"
+  },
+  "text": "The paintings did not stop moving. The buyer of the second portrait of Adele at Christie's was later reported to be the American television host Oprah Winfrey. In 2016, she reportedly sold it to an unnamed buyer in China for about one hundred and fifty million dollars. In ten years, the portrait had almost doubled in value."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "WHO GOT THE MONEY"
+  },
+  "text": "The money was divided among the heirs of Ferdinand Bloch-Bauer, most of whom lived in the United States and Canada. Randol Schoenberg had worked on a contingency basis, and he became a very rich man. He gave part of his fee to build a new home for the Los Angeles Museum of the Holocaust. Maria Altmann gave money to charities, and kept living in her small house in Los Angeles."
+ },
+ {
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "CRITICS"
+  },
+  "text": "Not everyone was pleased. Critics in Austria and elsewhere said the heirs had simply cashed in, and that great works of art had been turned into trophies for billionaires. The heirs replied that the paintings had been stolen from their family, and that what they did with their own property was their choice. Nobody, they said, asked Austria why it had kept them."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "7 FEBRUARY 2011"
+  },
+  "text": "Maria Altmann died in Los Angeles on the seventh of February 2011, at the age of ninety-four. Four years later, her story became a Hollywood film, Woman in Gold, with Helen Mirren as Maria. Millions of people who had never heard of Adele Bloch-Bauer learned her name."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "THE WASHINGTON PRINCIPLES"
+  },
+  "text": "The case was part of a wider reckoning. In 1998, forty-four countries signed the Washington Principles on Nazi-Confiscated Art, promising to identify looted works in their collections and find just and fair solutions with the heirs. The principles are not binding laws. Some countries have followed them seriously. Others have done very little."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "PORTRAIT OF WALLY"
+  },
+  "text": "Other cases followed the same pattern. One of the two Schiele paintings seized in New York in 1998, the Portrait of Wally, became the subject of a twelve-year legal battle. In 2010, the Leopold Museum in Vienna agreed to pay nineteen million dollars to the heirs of its original Jewish owner, Lea Bondi Jaray, in order to keep it."
+ },
+ {
+  "id": 84,
+  "type": "say",
+  "params": {
+   "t": "THE GURLITT HOARD"
+  },
+  "text": "And in 2012, German customs investigators searching the Munich apartment of an elderly recluse, Cornelius Gurlitt, found more than a thousand works of art. His father, Hildebrand Gurlitt, had been one of the art dealers who traded for the Nazis. Some of the works had been stolen from Jewish families. The discovery showed the world how much looted art was still hidden, seventy years after the war."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "STILL MISSING"
+  },
+  "text": "Nobody knows exactly how many works of art the Nazis stole. Estimates run to hundreds of thousands of objects, taken from Jewish families across Europe. Many were returned after the war. Many were not. Even today, thousands of looted paintings are believed to hang in museums, private homes and bank vaults around the world, often with their history hidden."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "AUSTRIA RETURNS"
+  },
+  "text": "The Bloch-Bauer case changed Austria. Since the Art Restitution Act of 1998, Austrian federal museums have returned thousands of objects to the heirs of their original owners, among them paintings, drawings, books and porcelain. Provenance researchers now work inside the museums, tracing where each work came from. Many of the restitutions were quiet. The Lady in Gold was the loudest."
+ },
+ {
+  "id": 87,
+  "type": "title",
+  "params": {
+   "a": "THE ANSWER",
+   "b": "HOW DID A STOLEN PORTRAIT BECOME A $135 MILLION PAINTING?"
+  },
+  "text": "So, how did a stolen portrait become a one hundred and thirty-five million dollar painting?"
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "THE FIRST THEFT"
+  },
+  "text": "The first theft happened in 1938. The Nazi state accused a Jewish industrialist of tax evasion, seized his company and his palace, and handed his life's collection to a lawyer who sold it off. The portrait of his dead wife was traded to a state museum, and her name was removed from it because she was Jewish."
+ },
+ {
+  "id": 89,
+  "type": "say",
+  "params": {
+   "t": "THE SECOND THEFT"
+  },
+  "text": "The second theft happened after the war, when there were no more Nazis in power. A democratic Austria kept the paintings, used an export law to pressure the family, and told the world for half a century that Adele had given her portrait to the nation. It was legal. It was polite. And it lasted much longer than the first."
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "THE VALUE"
+  },
+  "text": "And while the painting hung in the Belvedere, its value grew. Every poster, every postcard, every tourist who came to Vienna to see the Lady in Gold made Klimt more famous, and the portrait more valuable. By the time Austria was forced to give it back, the gold on the canvas was worth almost nothing. The fame was worth one hundred and thirty-five million dollars."
+ },
+ {
+  "id": 91,
+  "type": "say",
+  "params": {
+   "t": "THE NAME"
+  },
+  "text": "Today, in New York, the label beside the painting carries Adele Bloch-Bauer's name. She asked, in 1923, for her portraits to go to the Austrian Gallery one day. She could not have imagined the regime that would take them, or the republic that would keep them. The woman in gold had to cross an ocean to get her name back."
+ },
+ {
+  "id": 92,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "Every war sends a bill. For the Bloch-Bauer family, it took sixty-eight years to collect. The gold was always on the canvas. What was missing was the name of the woman inside it."
+ }
+]
