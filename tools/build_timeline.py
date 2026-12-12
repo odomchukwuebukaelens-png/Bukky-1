@@ -312,3 +312,10 @@ gaps = [sc["dur"] for sc in scenes]
 print(f"total {total/60:.2f} min, {len(scenes)} scenes, mean {sum(gaps)/len(gaps):.2f}s, max {max(gaps):.2f}s, >7s: {sum(g>7 for g in gaps)}")
 print("missing photos:", missing)
 print("unsplit long:", [x["id"] for x in scenes if x["dur"] > SPLIT])
+
+# ---- drop cached clips/photos that this timeline does not use (every render copies public/ in full)
+_refs = set(re.findall(r'media/(?:clips|photos)/[^"]+', open(f"{pub}/data/timeline.json", encoding="utf-8").read()))
+for _d in ("media/clips", "media/photos"):
+    for _f in os.listdir(f"{pub}/{_d}"):
+        if f"{_d}/{_f}" not in _refs:
+            os.remove(f"{pub}/{_d}/{_f}")

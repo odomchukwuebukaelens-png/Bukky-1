@@ -11,6 +11,7 @@ for ((s=0; s<TOTAL; s+=CH)); do
   f=$CHD/c_$(printf %03d $i).mp4
   if [ ! -s $f ]; then
     npx remotion render src/index.ts Main $f --frames=$s-$e --concurrency=4 --muted --crf=20 --log=error > /dev/null 2>&1
+    rm -rf /tmp/remotion-webpack-bundle-*
   fi
   echo "file '$ENG/$f'" >> $CHD/list.txt
   echo "chunk $i done ($s-$e of $TOTAL) $(date +%T)"

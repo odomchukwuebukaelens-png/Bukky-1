@@ -1,0 +1,1026 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "BRÜNNLITZ · 8 MAY 1945",
+   "date": "8 MAY 1945",
+   "dat": "may",
+   "dnote": "BRÜNNLITZ, BOHEMIA AND MORAVIA"
+  },
+  "text": "The eighth of May, 1945. A small factory town in the hills of Moravia. Earlier that day, on the radio, Winston Churchill announced that the war in Europe was over. It is now evening. In a workshop full of silent machines, more than a thousand Jewish prisoners are listening to a German factory owner. He is a member of the Nazi Party. And tonight he is saying goodbye to them."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "A RING MADE OF TEETH"
+  },
+  "text": "Before he leaves, the prisoners give him a present. A gold ring. The gold came from a dental bridge, taken out of the mouth of one of the prisoners, a man named Simon Jereth. A jeweller among the workers melted it down and engraved one sentence from the Talmud on the inside."
+ },
+ {
+  "id": 2,
+  "type": "doc",
+  "params": {
+   "title": "THE INSCRIPTION ON THE RING · MAY 1945",
+   "body": "Whoever saves one life;saves the world entire"
+  },
+  "text": "Whoever saves one life saves the world entire. The man who received this ring had arrived in occupied Poland six years earlier with almost nothing, to get rich on the war. He did get rich. And then he spent every last coin on the people standing in front of him."
+ },
+ {
+  "id": 3,
+  "type": "photo",
+  "params": {
+   "q": "Oskar Schindler",
+   "cap": "Oskar Schindler",
+   "orig": "Oskar Schindler",
+   "sub": "Industrialist, member of the Nazi Party"
+  },
+  "text": "His name was Oskar Schindler. Today the whole world knows it, thanks to one book and one film. But the film tells the story of a conscience. We are going to tell the story of a bill. Because every one of those lives had a price, and somebody had to pay it."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · 1939–1945",
+   "rows": "Jews on Schindler's lists:about 1,200;Money he claimed to have spent:2,640,000 Reichsmarks;In dollars at the time:about $1,056,000;What he was paid back:$15,000"
+  },
+  "text": "Here is the bill. About twelve hundred people saved. Two million six hundred and forty thousand Reichsmarks, the sum Schindler later said he had spent, roughly a million dollars at the time. And fifteen thousand dollars, the amount he was given back after the war."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "HOW MUCH DID SCHINDLER PAY",
+   "b": "TO SAVE 1,200 JEWS?"
+  },
+  "text": "How much did Oskar Schindler pay to save twelve hundred Jews? And who, in the end, paid him back?"
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "WHERE DID THE MONEY GO?"
+  },
+  "text": "Today we will follow the money. Where Schindler's fortune came from. Who he bribed, with what, and how much. What a place on his list was really worth. And how the man who saved twelve hundred lives ended up living in a small rented room, on handouts from the people he had saved. This is The Debt of War."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 AN ENAMEL POT;2 A TYPED LIST;3 A GOLD RING"
+  },
+  "text": "Three objects tell this story. An enamel cooking pot, the cheap kitchenware that made Schindler rich. A typed list of names. And the gold ring, made from a prisoner's teeth."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "HOW TO READ THIS FILM"
+  },
+  "text": "As always, we look at history through money. Not because money explains everything, but because money leaves a trail. Invoices, bribes, black market prices, compensation claims. Behind every one of these numbers there is a human being."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE ·",
+   "b": "THE SALESMAN"
+  },
+  "text": "Act one. The salesman."
+ },
+ {
+  "id": 10,
+  "type": "say",
+  "params": {
+   "t": "ZWITTAU · 1908",
+   "date": "28 APRIL 1908",
+   "dat": "april",
+   "dnote": "ZWITTAU, AUSTRIA-HUNGARY"
+  },
+  "text": "Oskar Schindler is born on the twenty-eighth of April, 1908, in Zwittau, a textile town in Moravia, then part of the Austro-Hungarian Empire. Today the town is called Svitavy and lies in the Czech Republic. The family is German-speaking and Catholic. His father Hans sells farm machinery."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "A COMFORTABLE CHILDHOOD"
+  },
+  "text": "It is a comfortable childhood. Oskar loves motorcycles, races them, and spends money faster than he earns it. Next door lives the family of a rabbi, and Oskar plays with their two sons. Nobody in Zwittau imagines what this friendship will one day be worth."
+ },
+ {
+  "id": 12,
+  "type": "photo",
+  "params": {
+   "q": "Svitavy town square",
+   "cap": "Zwittau · Svitavy",
+   "orig": "Svitavy",
+   "sub": "Schindler's home town in Moravia"
+  },
+  "text": "After the First World War, the empire falls apart, and Zwittau suddenly finds itself in a new country, Czechoslovakia. Some three million Germans now live inside its borders, in the regions that come to be known as the Sudetenland. Many of them never accept the new state."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "1928 · EMILIE"
+  },
+  "text": "In 1928, Oskar marries Emilie Pelzl, the daughter of a well-off farmer. Her dowry is a considerable sum. Oskar spends much of it, on cars and on his own pleasures. He is unfaithful almost from the start. Emilie stays. She will stay through everything that follows."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "THE DEPRESSION"
+  },
+  "text": "Then comes the Great Depression. Czech industry collapses, and the German-speaking border regions are hit hardest. In 1935, Hans Schindler's machinery business goes bankrupt. Oskar drifts from job to job, selling, drinking, borrowing. He is twenty-seven, charming, and broke."
+ },
+ {
+  "id": 15,
+  "type": "foot",
+  "params": {
+   "q": "Sudetenland 1938 German troops welcomed",
+   "tag": "SUDETENLAND · OCTOBER 1938"
+  },
+  "text": "That same year he joins the Sudeten German Party of Konrad Henlein, which is financed from Berlin and demands that the Sudetenland be handed to Germany. Soon afterwards, he starts working for the Abwehr, German military intelligence. He collects information about Czech railways and army movements."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "ARRESTED AS A SPY"
+  },
+  "text": "In July 1938, the Czech police arrest him as a German spy. He faces a long prison sentence, perhaps worse. But in September, at the Munich conference, Britain and France agree to give the Sudetenland to Hitler. In October the German army marches in, and Schindler walks out of prison a free man."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "A PARTY CARD · 1939"
+  },
+  "text": "In early 1939 he applies to join the Nazi Party and is accepted. It is not a matter of conviction. Schindler drinks, gambles and chases women, and has little interest in ideology. A party card is simply useful. It opens doors. And Schindler is about to walk through a very big one."
+ },
+ {
+  "id": 18,
+  "type": "foot",
+  "params": {
+   "q": "German invasion of Poland 1939",
+   "tag": "POLAND · SEPTEMBER 1939"
+  },
+  "text": "On the first of September, 1939, Germany invades Poland. Within weeks, the country is divided between Germany and the Soviet Union. The western regions are annexed to the Reich. The rest becomes a colony called the General Government, ruled from the royal castle in Kraków."
+ },
+ {
+  "id": 19,
+  "type": "photo",
+  "params": {
+   "q": "Hans Frank",
+   "cap": "Hans Frank",
+   "orig": "Hans Frank",
+   "sub": "Governor-General of occupied Poland"
+  },
+  "text": "The new governor-general, Hans Frank, makes no secret of what the colony is for. Poland is to supply labor, grain and goods to the Reich. Its property is there for the taking. For a German with a party card and good connections, Kraków in the autumn of 1939 is a gold rush."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "KRAKÓW · 1939",
+   "date": "OCTOBER 1939",
+   "dat": "october",
+   "dnote": "KRAKÓW, GENERAL GOVERNMENT"
+  },
+  "text": "Schindler arrives in Kraków in October 1939. He is thirty-one. Officially he is still working for the Abwehr. Unofficially, he is looking for a business. The city is full of German officials, carpetbaggers and speculators. All of them are looking for the same thing: a Jewish or Polish company they can take over."
+ },
+ {
+  "id": 21,
+  "type": "photo",
+  "params": {
+   "q": "Krakow Kazimierz 1930s",
+   "tag": "KAZIMIERZ · KRAKÓW'S JEWISH QUARTER"
+  },
+  "text": "Kraków has one of the oldest Jewish communities in Europe. About sixty thousand Jews live here, a quarter of the city's population. They are merchants, doctors, lawyers, tailors, craftsmen. Their district, Kazimierz, has stood for five hundred years. Within weeks, all of them are being robbed by law."
+ },
+ {
+  "id": 22,
+  "type": "ledger",
+  "params": {
+   "title": "THE FIRST DECREES · 1939",
+   "rows": "Jewish bank accounts:frozen;Cash a Jewish family could keep:2,000 złoty;Withdrawals allowed per week:250 złoty;Armband with the Star of David:compulsory from age 10"
+  },
+  "text": "The decrees come one after another. Jewish bank accounts are frozen. A Jewish family may hold no more than two thousand złoty in cash, and may withdraw only a small sum each week. From the first of December, every Jew over the age of ten must wear a white armband with a blue Star of David."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "THE TRUSTEES"
+  },
+  "text": "Jewish businesses are placed under German trustees, the so-called Treuhänder. The owners lose control of their own companies overnight. Often they are kept on as unpaid advisers, to explain to the new German manager how the business works. It is theft, organized on paper, with stamps and signatures."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "ITZHAK STERN"
+  },
+  "text": "One of those Jewish employees is an accountant named Itzhak Stern. He works for a firm that has just been handed to a German trustee. One day, the trustee brings a visitor into the office. A tall, well-dressed German with a party badge on his lapel. It is Oskar Schindler."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "\"I AM A JEW\""
+  },
+  "text": "Stern later remembered the first thing he said to him. I must tell you, I am a Jew. Schindler waved it away. He wanted advice about a business. Stern gave it to him. It was the beginning of a partnership that would last until the end of the war."
+ },
+ {
+  "id": 26,
+  "type": "title",
+  "params": {
+   "a": "OBJECT 1 ·",
+   "b": "AN ENAMEL POT"
+  },
+  "text": "Our first object. An enamel pot."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "LIPOWA STREET NO. 4"
+  },
+  "text": "On Lipowa Street, in the industrial district of Zabłocie, stands a bankrupt factory called Rekord. Before the war it made enamel kitchenware, pots, pans, bowls and mugs. It belonged to a group of Jewish businessmen. Now it is idle, and the court is looking for someone to lease it."
+ },
+ {
+  "id": 28,
+  "type": "photo",
+  "params": {
+   "q": "Oskar Schindler's Enamel Factory Krakow",
+   "cap": "Lipowa Street 4 · Kraków",
+   "orig": "Fabryka Emalia Oskara Schindlera",
+   "sub": "Schindler's factory building today"
+  },
+  "text": "In November 1939, Schindler takes it over, first as a lease. He renames it Deutsche Emailwarenfabrik, the German Enamelware Factory. The Poles call it simply Emalia. The money to start comes partly from Jewish investors, people who are no longer allowed to own a business themselves."
+ },
+ {
+  "id": 29,
+  "type": "say",
+  "params": {
+   "t": "ABRAHAM BANKIER"
+  },
+  "text": "One of them is Abraham Bankier, who had been a manager of the old company. He stays on to run the business side. In return, he and his partners hope for protection. It is a bargain typical of occupied Kraków: Jewish money, a German name on the door, and nobody saying out loud who really owns what."
+ },
+ {
+  "id": 30,
+  "type": "say",
+  "params": {
+   "t": "WHY POTS?"
+  },
+  "text": "Why enamel pots? Because an army needs them. Mess tins, field kitchens, cooking pots for millions of soldiers. Schindler has excellent contacts in the Wehrmacht's procurement offices. With a bottle of cognac and an envelope, the orders begin to arrive."
+ },
+ {
+  "id": 31,
+  "type": "foot",
+  "params": {
+   "q": "German factory production 1940",
+   "tag": "GERMAN WAR INDUSTRY · 1940"
+  },
+  "text": "Within a year, the factory is booming. But it has a second, more profitable customer: the black market. Under occupation, everything is rationed. A cooking pot that left the factory unrecorded could be swapped for butter, coffee, cigarettes or cognac, worth far more than its official price."
+ },
+ {
+  "id": 32,
+  "type": "ledger",
+  "params": {
+   "title": "EMALIA · THE WORKFORCE",
+   "rows": "Workers in early 1940:about 100;Workers in 1942:about 800;Workers in 1944:about 1,700;Of them Jewish:about 1,000"
+  },
+  "text": "The workforce grows fast. Around a hundred workers at the start. About eight hundred by 1942. By 1944, some seventeen hundred, and roughly a thousand of them are Jews. The question is why a German factory owner would choose Jewish workers at all."
+ },
+ {
+  "id": 33,
+  "type": "say",
+  "params": {
+   "t": "THE CHEAPEST LABOR IN EUROPE"
+  },
+  "text": "The first answer is money. Jewish workers in the General Government receive no proper wage. The factory pays a fee for them, first to the Jewish community and later to the SS, a few złoty or Reichsmarks a day per person, far below what a Polish worker would cost. For an industrialist, it is the cheapest labor in Europe."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "THE SECOND ANSWER"
+  },
+  "text": "The second answer came later. A job at Emalia becomes a lifeline. A work card from a factory serving the army can protect its holder from deportation. Itzhak Stern and Abraham Bankier begin to bring in people who need that protection: relatives, friends, children, the elderly, people with no factory skills at all."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "A TEACHER, A MUSICIAN, A LAWYER"
+  },
+  "text": "Teachers are registered as metalworkers. A violinist becomes a machine fitter. Ages are changed on the forms, ten years added for a teenager, ten years taken away for an old man. Schindler signs the papers. At first, it may simply be the easy thing to do. Later it becomes the point."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "THE GHETTO · MARCH 1941",
+   "date": "3 MARCH 1941",
+   "dat": "march",
+   "dnote": "PODGÓRZE, KRAKÓW"
+  },
+  "text": "In the spring of 1940, the Germans begin expelling Jews from Kraków. Tens of thousands are forced to leave. Then, in March 1941, those who remain are ordered into a ghetto in the district of Podgórze, across the Vistula river. A walled area meant for a few thousand people is crammed with more than fifteen thousand."
+ },
+ {
+  "id": 37,
+  "type": "photo",
+  "params": {
+   "q": "Krakow ghetto 1941",
+   "tag": "KRAKÓW GHETTO · 1941"
+  },
+  "text": "Families push carts loaded with furniture, bedding and pots across the bridge. Everything they cannot carry, they have to leave behind. Their flats, their shops and their workshops in the city are handed to Germans and Poles."
+ },
+ {
+  "id": 38,
+  "type": "photo",
+  "params": {
+   "q": "Krakow ghetto wall",
+   "cap": "The ghetto wall · Kraków",
+   "orig": "Mur getta w Krakowie",
+   "sub": "Podgórze district, built 1941"
+  },
+  "text": "The ghetto wall is built in a strange shape, with rounded tops that look like Jewish gravestones. A fragment of it still stands today. From the ghetto, the workers of Emalia march every morning through the streets to Lipowa Street, about a kilometer away, and every evening they march back."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "SCHINDLER'S WAR ECONOMY"
+  },
+  "text": "Schindler's business keeps growing. In 1942 he adds a department that makes shell casings for the army. That makes Emalia an armaments plant, and an armaments plant is harder for the SS to strip of its workers. Every order from the Wehrmacht is also a shield."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "COGNAC, CIGARS, DIAMONDS"
+  },
+  "text": "And the shield needs maintenance. Schindler throws parties for officers and officials. He gives presents. Cognac, cigars, chocolate, women's stockings, jewellery, cash. The black market supplies it all. The profits from that same black market pay for it. It is a closed circle of bribery, and Schindler is very good at it."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "ARRESTED THREE TIMES"
+  },
+  "text": "It is also dangerous. Schindler is arrested at least three times during the war. Once on suspicion of black market dealing. Once, in April 1942, after he kisses a young Jewish woman at his own birthday party in front of everyone. Every time, his friends in high places get him out, and every time it costs money."
+ },
+ {
+  "id": 42,
+  "type": "foot",
+  "params": {
+   "q": "deportation of Jews Poland 1942",
+   "tag": "OCCUPIED POLAND · 1942 · DEPORTATION"
+  },
+  "text": "In June 1942, the deportations from the Kraków ghetto begin. Thousands of people are herded to the railway station in Prokocim and loaded into freight wagons. The trains go to Bełżec. There are no factories at Bełżec, and no barracks. Almost nobody who arrives there survives. Among those caught in the round-up are Abraham Bankier and several other Emalia workers. Witnesses later said Schindler went to the station himself, argued with the SS, and brought them back from the wagons."
+ },
+ {
+  "id": 43,
+  "type": "say",
+  "params": {
+   "t": "THE SECOND ACTION · OCTOBER 1942"
+  },
+  "text": "In October comes a second deportation. Again the trains go to Bełżec. A work card does not protect everyone, only those whom a German employer will claim as essential to the war effort. Schindler claims as many as he can. It is never enough."
+ },
+ {
+  "id": 44,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO ·",
+   "b": "THE COMMANDANT"
+  },
+  "text": "Act two. The commandant."
+ },
+ {
+  "id": 45,
+  "type": "photo",
+  "params": {
+   "q": "Amon Göth",
+   "cap": "Amon Göth",
+   "orig": "Amon Leopold Göth",
+   "sub": "SS-Hauptsturmführer, commandant of Płaszów"
+  },
+  "text": "In February 1943, a new SS officer arrives in Kraków. Amon Göth, thirty-four years old, Austrian, a veteran of the operations that emptied the ghettos of eastern Poland. His task is to finish the Kraków ghetto, and to run a new forced labor camp on the edge of the city, in Płaszów."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "13 MARCH 1943",
+   "date": "13 MARCH 1943",
+   "dat": "march",
+   "dnote": "KRAKÓW GHETTO"
+  },
+  "text": "On the thirteenth and fourteenth of March, 1943, the ghetto is liquidated. Those able to work are marched to Płaszów. The sick, the old and many children are shot in the streets, in their homes, in the hospital. About two thousand people die in the ghetto itself. Thousands more are sent to Auschwitz."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "PŁASZÓW"
+  },
+  "text": "Płaszów is built on top of two Jewish cemeteries. The paths are paved with gravestones. Göth lives in a villa above the camp. Survivors testified that he shot prisoners from his balcony, for working too slowly, for nothing at all. At its peak, Płaszów held more than twenty thousand prisoners."
+ },
+ {
+  "id": 48,
+  "type": "photo",
+  "params": {
+   "q": "Plaszow concentration camp",
+   "cap": "Płaszów camp · Kraków",
+   "orig": "KL Plaszow",
+   "sub": "Forced labor camp, later a concentration camp, 1942–1945"
+  },
+  "text": "Schindler's Jewish workers are now camp prisoners. Each morning they walk under guard from Płaszów to Lipowa Street, several kilometers, and each evening they walk back. Every day, someone does not return. Every day, the camp can decide to keep them."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "A DEAL WITH THE DEVIL"
+  },
+  "text": "So Schindler does something that very few German industrialists ever did. He goes to Göth and asks to build a sub-camp next to his own factory, at his own expense. Barracks, a kitchen, a fence, watchtowers. The official reason: the long marches waste working hours. The real reason: to get his workers out of Göth's reach."
+ },
+ {
+  "id": 50,
+  "type": "ledger",
+  "params": {
+   "title": "THE PRICE OF A SUB-CAMP · 1943",
+   "rows": "Barracks, fences, watchtowers:paid by Schindler;Prisoners moved to Emalia:about 1,000;Fee to the SS per prisoner:paid daily;Gifts for the commandant:cognac, cash, goods"
+  },
+  "text": "He pays for the construction. He keeps paying the SS a daily fee for every prisoner. And he pays Göth, in cognac, in luxury goods, in cash. Around a thousand people, his own workers and those of neighbouring factories, move into the camp on Lipowa Street."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "SOUP AND SILENCE"
+  },
+  "text": "Inside the Emalia camp, there are no gallows and no random shootings. SS guards are not allowed into the factory without Schindler's permission. The food is still poor, but far better than in Płaszów. Schindler buys extra bread and vegetables on the black market, to add to the official rations."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "CARD GAMES WITH GÖTH"
+  },
+  "text": "Survivors later described Schindler playing cards and drinking with Göth for hours. According to one account, he even won a prisoner from him in a game of cards: Göth's Jewish housemaid, Helen Hirsch. Whether every detail is true, nobody can prove. But the logic is clear. Lives were for sale, and Schindler was buying."
+ },
+ {
+  "id": 53,
+  "type": "photo",
+  "params": {
+   "q": "Mietek Pemper",
+   "cap": "Mietek Pemper",
+   "orig": "Mieczysław Pemper",
+   "sub": "Prisoner, Göth's stenographer at Płaszów"
+  },
+  "text": "In Göth's own office sits a Jewish prisoner, Mietek Pemper, forced to work as the commandant's stenographer. Pemper reads the secret orders that cross Göth's desk. He passes information to Schindler. He learns early which kinds of factories the SS plans to keep, and which ones will be closed."
+ },
+ {
+  "id": 54,
+  "type": "say",
+  "params": {
+   "t": "MAKE IT ARMAMENTS"
+  },
+  "text": "That information is priceless. Pemper realizes that only factories making weapons and ammunition will survive. Factories making pots will not. So Schindler shifts more and more of his production to munitions. On paper, Emalia becomes indispensable to the war. In the files, it is a defense plant."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "THE MONEY RUNS OUT"
+  },
+  "text": "By 1944, the economics have turned upside down. Schindler is no longer making money from his Jews. He is spending it on them. Every month, the bribes, the extra food and the payments to the SS grow. The black market profits are going straight back out of the door."
+ },
+ {
+  "id": 56,
+  "type": "foot",
+  "params": {
+   "q": "Red Army offensive 1944",
+   "tag": "EASTERN FRONT · 1944"
+  },
+  "text": "And then the war begins to come back. In the summer of 1944, the Red Army reaches the Vistula. The SS starts emptying the camps in the east and sending their prisoners west, to Gross-Rosen, to Auschwitz, to Germany. Płaszów is to be closed. And so is the sub-camp at Emalia."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "ALL TO AUSCHWITZ?"
+  },
+  "text": "For Schindler's workers, that means one thing. Closure means transport, and transport, in the autumn of 1944, means Auschwitz. Unless the factory moves with them. Unless somebody can find a new place, a new contract, and a new set of officials willing to sign."
+ },
+ {
+  "id": 58,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE ·",
+   "b": "THE LIST"
+  },
+  "text": "Act three. The list."
+ },
+ {
+  "id": 59,
+  "type": "say",
+  "params": {
+   "t": "BRÜNNLITZ"
+  },
+  "text": "Schindler finds his new place close to home. In Brünnlitz, a village in the Sudetenland about ten kilometers from his native Zwittau, stands a textile mill owned by a Jewish family, seized by the Germans. Schindler proposes to move his armaments department there, machines, workers and all."
+ },
+ {
+  "id": 60,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "Look at the map. Kraków, where it all began. Płaszów, on its southern edge. To the west, Auschwitz, where most transports from Płaszów are now going. Further northwest, the concentration camp of Gross-Rosen. And to the southwest, across the old Czech border, Brünnlitz, a few kilometers from Zwittau, where Oskar Schindler was born."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "PAPERS, STAMPS, ENVELOPES"
+  },
+  "text": "To make it happen, he needs permission from Berlin, from the armaments inspectorate, from the SS, and from the local Nazi officials in the Sudetenland, who do not want a camp full of Jews in their district. Each signature has a price. Schindler travels, persuades, flatters and pays."
+ },
+ {
+  "id": 62,
+  "type": "title",
+  "params": {
+   "a": "OBJECT 2 ·",
+   "b": "A TYPED LIST"
+  },
+  "text": "Our second object. A typed list."
+ },
+ {
+  "id": 63,
+  "type": "doc",
+  "params": {
+   "title": "LIST OF MALE PRISONERS · OCTOBER 1944",
+   "body": "Labor camp Brünnlitz;List of male prisoners;Prisoner number · Name · Date of birth · Occupation;about 700 names"
+  },
+  "text": "In October 1944, the lists are typed up in the office at Płaszów. Columns of numbers, names, dates of birth and professions. Itzhak Stern is on it, his profession given as accountant. Mietek Pemper is on it. So is almost everyone who worked at Emalia, and many who never did."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "WHO TYPED IT?"
+  },
+  "text": "The film shows Schindler and Stern composing the list together, late at night. Reality was messier. Schindler gave names, Pemper and others suggested names, and a Jewish clerk in the Płaszów camp office, Marcel Goldberg, did much of the typing. Several survivors later said Goldberg sold places on the list for money and diamonds."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE OF A NAME"
+  },
+  "text": "This is one of the darkest corners of the story. A place on the list was not only a gift. Sometimes it was a purchase. And for every name added, another was left off. Nobody will ever know how many people were saved by the list and how many lost their place because someone else could pay."
+ },
+ {
+  "id": 66,
+  "type": "ledger",
+  "params": {
+   "title": "THE LISTS · OCTOBER 1944",
+   "rows": "Men on the list:about 700;Women on the list:about 300;Destination:Brünnlitz;Route of the men:via Gross-Rosen"
+  },
+  "text": "In the end, roughly seven hundred men and three hundred women are on Schindler's lists. On the fifteenth of October, 1944, the men are loaded into freight wagons. But the train does not go straight to Brünnlitz. It goes first to the concentration camp of Gross-Rosen."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "GROSS-ROSEN"
+  },
+  "text": "At Gross-Rosen, the men are stripped, shaved and made to stand naked in the cold for hours. They spend several days there, not knowing whether they will ever leave. Then they are put back on a train. Around the twenty-first of October, they arrive in Brünnlitz. The factory is still being built."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "THE WOMEN"
+  },
+  "text": "The women's train leaves Płaszów a week later. It does not go to Brünnlitz either. It goes to Auschwitz-Birkenau. Three hundred women on Schindler's list are marched through the gate, shaved, registered and sent into the barracks. Every day, they watch the smoke from the crematoria."
+ },
+ {
+  "id": 69,
+  "type": "foot",
+  "params": {
+   "q": "Auschwitz Birkenau 1945 women barracks",
+   "tag": "AUSCHWITZ-BIRKENAU · 1945 · SOVIET FILM"
+  },
+  "text": "For almost three weeks they wait in Birkenau. Nobody can explain to them why their train went the wrong way, or whether anyone is coming. For most Jews who arrived at Auschwitz, there was no way out. These women had a name on a list, and a man who had promised to get them back."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "HOW THEY GOT OUT"
+  },
+  "text": "How exactly they got out has been told in many versions. Schindler sent a trusted assistant to Auschwitz with a black market suitcase. Some accounts speak of diamonds, others of food and alcohol. Schindler himself said he had negotiated for weeks. What is certain is that in November 1944, the women were released."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "THE ONLY TRAIN BACK"
+  },
+  "text": "It is one of the very few cases in the history of Auschwitz when a group of Jewish prisoners was let out of the camp alive and sent to a better place. The women arrive in Brünnlitz in the middle of November, thin, shaved, in rags. The men are waiting at the factory gate."
+ },
+ {
+  "id": 72,
+  "type": "ledger",
+  "params": {
+   "title": "WHAT A LIFE COST IN BRÜNNLITZ",
+   "rows": "Daily SS fee per prisoner:paid by Schindler;Extra food bought on the black market:paid by Schindler;Medicine, clothes, glasses:paid by Schindler;Bribes to SS inspectors:paid by Schindler"
+  },
+  "text": "Now Schindler is paying for everything. The daily fee to the SS for each prisoner. Food bought illegally, on top of the starvation rations. Medicine, clothing, spectacles. And above all, bribes for the inspectors who come to check what the factory is actually producing."
+ },
+ {
+  "id": 73,
+  "type": "say",
+  "params": {
+   "t": "WHAT DID BRÜNNLITZ MAKE?"
+  },
+  "text": "Because the factory is supposed to produce shells and parts for rockets. According to Schindler and the survivors, hardly any of its production was ever of use to the German army. Whether it was deliberate sabotage or simply chaos, the result was the same. Schindler earned almost nothing, and spent everything."
+ },
+ {
+  "id": 74,
+  "type": "say",
+  "params": {
+   "t": "EMILIE"
+  },
+  "text": "In Brünnlitz, Emilie Schindler arrives to join her husband. She runs the camp kitchen and the infirmary, finds food for the sick, and argues with suppliers. For decades, her role was forgotten. Many survivors later said that without her, many more of them would have died that winter."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "GOLESZÓW · JANUARY 1945",
+   "date": "JANUARY 1945",
+   "dat": "january",
+   "dnote": "BRÜNNLITZ STATION"
+  },
+  "text": "In January 1945, two sealed freight wagons are left at the Brünnlitz station. Inside are more than a hundred Jewish men, evacuated from Goleszów, a sub-camp of Auschwitz. They have been travelling for days in the frost, without food or water. Nobody wants them."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "THE WAGONS"
+  },
+  "text": "Schindler has the wagons brought into the factory and the frozen doors opened. More than a dozen men are already dead. The survivors weigh almost nothing. Emilie and the prisoners nurse them back to life in the factory halls. Schindler persuades the SS to register them as his workers."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "A JEWISH CEMETERY"
+  },
+  "text": "The dead are buried in a small plot that Schindler buys for the purpose, with a Jewish ceremony. In the middle of the collapse of the Reich, a German factory owner pays for Jewish graves. The SS commandant of the camp, who is supposed to be in charge, does nothing to stop him."
+ },
+ {
+  "id": 78,
+  "type": "foot",
+  "params": {
+   "q": "liberation of Czechoslovakia 1945 Red Army",
+   "tag": "CZECHOSLOVAKIA · MAY 1945"
+  },
+  "text": "In the spring of 1945, the front comes closer every week. There are rumors that the SS plans to kill all the prisoners before the end. Schindler keeps the guards supplied with alcohol and promises. He keeps the commandant drunk and happy. And he waits."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "8 MAY 1945"
+  },
+  "text": "On the eighth of May, Germany surrenders. That night, Schindler gathers everyone in the factory hall. He asks the SS guards to leave quietly, and they do. He asks the prisoners not to take revenge on them. He thanks them. And he tells them that he must now flee, because to the Soviets he is a Nazi and a slave-owner."
+ },
+ {
+  "id": 80,
+  "type": "title",
+  "params": {
+   "a": "OBJECT 3 ·",
+   "b": "A GOLD RING"
+  },
+  "text": "Our third object. The gold ring."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "THE LETTER"
+  },
+  "text": "The prisoners give him two things. The ring made from Simon Jereth's dental gold. And a letter, in Hebrew and in German, signed by hundreds of them, explaining who he is and what he did. It is meant to protect him if he is captured. Then Oskar and Emilie leave in the night, wearing prisoners' striped clothes."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "LIBERATION · 9 MAY 1945",
+   "date": "9 MAY 1945",
+   "dat": "may",
+   "dnote": "BRÜNNLITZ"
+  },
+  "text": "The next day, the ninth of May, a single Soviet officer rides into Brünnlitz on horseback. He tells the prisoners that they are free. Then he asks them why they are still standing there, and where they plan to go. Most of them have nowhere to go. Their families are dead. Their homes have been taken."
+ },
+ {
+  "id": 83,
+  "type": "ledger",
+  "params": {
+   "title": "THE FINAL COUNT · MAY 1945",
+   "rows": "Men and women on the lists:about 1,000;Goleszów prisoners:more than 100;Others added along the way:dozens;Saved in total:about 1,200"
+  },
+  "text": "Count them up. About a thousand people from the October lists. More than a hundred from the Goleszów wagons. Dozens of others added along the way. In all, about twelve hundred people. Almost all of them survived the war. In occupied Poland, nine out of ten Jews did not."
+ },
+ {
+  "id": 84,
+  "type": "title",
+  "params": {
+   "a": "ACT FOUR ·",
+   "b": "THE BILL COMES DUE"
+  },
+  "text": "Act four. The bill comes due."
+ },
+ {
+  "id": 85,
+  "type": "foot",
+  "params": {
+   "q": "Germany 1945 ruins refugees",
+   "tag": "GERMANY · 1945"
+  },
+  "text": "Oskar and Emilie reach the American zone in Bavaria. They arrive with almost nothing. The factory in Kraków is gone. The factory in Brünnlitz now belongs to Czechoslovakia, which expels its Germans and confiscates their property. Schindler's fortune, legal and illegal, has evaporated."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "A NAZI WITH A LETTER"
+  },
+  "text": "He is a Nazi Party member and a war profiteer, the kind of man the Allies are looking for. The letter from his Jewish workers saves him more than once. Survivors in the displaced persons camps vouch for him. Some of them share their rations with the man who once shared his bread with them."
+ },
+ {
+  "id": 87,
+  "type": "foot",
+  "params": {
+   "q": "Jewish displaced persons camp 1945",
+   "tag": "JEWISH DISPLACED PERSONS · GERMANY · 1945"
+  },
+  "text": "For a few years, the Schindlers live in Regensburg and Munich, in poverty. Many of the people Oskar saved are in the same cities, waiting for visas to Palestine, America or Australia. They visit him, bring him food, and invite him to their weddings. He is their guest of honor, and their dependant."
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "THE CLAIM · 1948"
+  },
+  "text": "In 1948, Schindler submits a claim to the American Jewish Joint Distribution Committee, the great Jewish relief organization. He lists what he says he spent on his Jews during the war. Bribes, food, medicine, payments to the SS, the cost of moving the factory. The total is enormous."
+ },
+ {
+  "id": 89,
+  "type": "ledger",
+  "params": {
+   "title": "SCHINDLER'S CLAIM · 1948",
+   "rows": "Total claimed:2,640,000 Reichsmarks;Equivalent at the time:about $1,056,000;Paid by the Joint:$15,000;Share of the claim repaid:about 1.4%"
+  },
+  "text": "Two million, six hundred and forty thousand Reichsmarks. At the time, roughly a million dollars. The Joint does not pay it. It cannot. It is feeding hundreds of thousands of survivors. It gives him fifteen thousand dollars, and a letter of recognition. About one and a half percent of what he claimed."
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "IS THE NUMBER TRUE?"
+  },
+  "text": "Was the figure real? Nobody can check it. Most of the money passed through the black market and left no receipts. Historians treat it with caution. But no one doubts the core of it: by 1945, the man who had arrived in Kraków to get rich had nothing left."
+ },
+ {
+  "id": 91,
+  "type": "say",
+  "params": {
+   "t": "ARGENTINA · 1949",
+   "date": "1949",
+   "dat": "year",
+   "dnote": "BUENOS AIRES"
+  },
+  "text": "In 1949, with the help of the Joint and of survivors, Oskar and Emilie emigrate to Argentina. Some of his former workers come too. Ironically, Argentina is also where hundreds of real Nazi criminals are hiding at the same time, under false names, with the blessing of the Perón government."
+ },
+ {
+  "id": 92,
+  "type": "foot",
+  "params": {
+   "q": "Argentina pampas 1940s farm",
+   "tag": "ARGENTINA · 1940s"
+  },
+  "text": "Schindler buys a farm near Buenos Aires and tries to breed nutria, for their fur. The business fails. The fur market collapses, the animals die, and the money runs out. By 1957, he is bankrupt again. He has always been a brilliant salesman in a crisis, and a hopeless businessman in peacetime."
+ },
+ {
+  "id": 93,
+  "type": "say",
+  "params": {
+   "t": "ALONE · 1958"
+  },
+  "text": "In 1958 Oskar goes back to Germany alone, to chase compensation from the West German government for the property he lost. Emilie stays in Argentina. They never divorce. But they never see each other again."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "FRANKFURT"
+  },
+  "text": "In West Germany, he tries again. A cement business in Frankfurt, financed partly by money from survivors. It too goes bankrupt. By the early 1960s, Oskar Schindler lives in a small flat near Frankfurt's main railway station. He drinks heavily. His health is failing."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "SHUNNED AT HOME"
+  },
+  "text": "In Germany, he is not a hero. To many of his countrymen he is a traitor, the man who helped Jews. Some refuse to do business with him. Once, in a street in Frankfurt, a man calls him a Jew-lover, and Schindler knocks him down. The court fines Schindler."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "THE SCHINDLERJUDEN"
+  },
+  "text": "The people who keep him alive are the ones he saved. The Schindlerjuden, as they call themselves. They are scattered across the world, in Israel, America, Australia, Argentina. They send him money every month. They pay for his tickets to visit them. For the rest of his life, Oskar Schindler lives on their generosity."
+ },
+ {
+  "id": 97,
+  "type": "photo",
+  "params": {
+   "q": "Yad Vashem Avenue of the Righteous",
+   "cap": "Yad Vashem · Jerusalem",
+   "orig": "יד ושם",
+   "sub": "Avenue of the Righteous Among the Nations"
+  },
+  "text": "In 1961, he visits Israel for the first time. Crowds of survivors meet him at the airport. He plants a carob tree in the Avenue of the Righteous at Yad Vashem. In 1963, he is recognized as Righteous Among the Nations, the highest honor Israel gives to non-Jews who saved Jews."
+ },
+ {
+  "id": 98,
+  "type": "say",
+  "params": {
+   "t": "THE WORLD, NOT ONE LIFE"
+  },
+  "text": "In 1966 West Germany awards him its Federal Cross of Merit. The medal does not pay the rent. Schindler spends half of each year in Israel, at the expense of his survivors, and half in Frankfurt. The man who kept twelve hundred people alive cannot keep himself."
+ },
+ {
+  "id": 99,
+  "type": "say",
+  "params": {
+   "t": "9 OCTOBER 1974",
+   "date": "9 OCTOBER 1974",
+   "dat": "october",
+   "dnote": "HILDESHEIM, WEST GERMANY"
+  },
+  "text": "On the ninth of October, 1974, Oskar Schindler dies in Hildesheim, at the age of sixty-six. He leaves almost nothing. His last wish is to be buried in Jerusalem. His survivors bring his body to Jerusalem."
+ },
+ {
+  "id": 100,
+  "type": "photo",
+  "params": {
+   "q": "Oskar Schindler grave Mount Zion",
+   "cap": "The grave of Oskar Schindler",
+   "orig": "Mount Zion, Jerusalem",
+   "sub": "Catholic cemetery, buried October 1974"
+  },
+  "text": "He is buried in the Catholic cemetery on Mount Zion, in Jerusalem. According to Jewish custom, visitors leave small stones on his grave. On the tombstone there is a line in German: The unforgettable rescuer of twelve hundred persecuted Jews."
+ },
+ {
+  "id": 101,
+  "type": "title",
+  "params": {
+   "a": "ACT FIVE ·",
+   "b": "THE SECOND FORTUNE"
+  },
+  "text": "Act five. The second fortune."
+ },
+ {
+  "id": 102,
+  "type": "say",
+  "params": {
+   "t": "BEVERLY HILLS · 1980"
+  },
+  "text": "For years, the world knows almost nothing about him. Then, in 1980, an Australian novelist named Thomas Keneally walks into a luggage shop in Beverly Hills to buy a briefcase. The owner is a Holocaust survivor named Leopold Pfefferberg, one of the Schindlerjuden. He has been trying to tell Schindler's story for decades."
+ },
+ {
+  "id": 103,
+  "type": "say",
+  "params": {
+   "t": "SCHINDLER'S ARK · 1982"
+  },
+  "text": "Pfefferberg talks Keneally into writing the book. He gives him his files and puts him in touch with dozens of survivors. In 1982, Keneally publishes Schindler's Ark, which wins the Booker Prize. In America it is called Schindler's List. Hollywood buys the rights almost immediately."
+ },
+ {
+  "id": 104,
+  "type": "photo",
+  "params": {
+   "q": "Steven Spielberg",
+   "cap": "Steven Spielberg",
+   "orig": "Steven Spielberg",
+   "sub": "Director of Schindler's List (1993)"
+  },
+  "text": "For more than ten years, Steven Spielberg hesitates. He offers the film to other directors. Finally, in 1993, he shoots it himself, in black and white, largely in Kraków, close to the real locations. He takes no salary, and no share of the profits. He calls any money he might make from it blood money."
+ },
+ {
+  "id": 105,
+  "type": "ledger",
+  "params": {
+   "title": "THE SECOND BILL · 1993",
+   "rows": "Budget of the film:about $22 million;Box office worldwide:about $322 million;Academy Awards:7;Spielberg's personal fee:$0"
+  },
+  "text": "The film costs about twenty-two million dollars. It takes more than three hundred million at the box office worldwide, and wins seven Oscars, including best picture. Oskar Schindler, who died almost penniless, becomes one of the most famous Germans of the twentieth century."
+ },
+ {
+  "id": 106,
+  "type": "say",
+  "params": {
+   "t": "THE SHOAH FOUNDATION"
+  },
+  "text": "Spielberg uses his share to set up a foundation that records the testimony of Holocaust survivors on video. Over the following years, it collects more than fifty thousand interviews, in dozens of languages, among them the voices of many of the Schindlerjuden."
+ },
+ {
+  "id": 107,
+  "type": "say",
+  "params": {
+   "t": "THE SUITCASE · 1999"
+  },
+  "text": "In 1999, in Hildesheim, the son of friends who had looked after Schindler in his last years clears out his late parents' attic. He finds a suitcase. Inside are Schindler's letters, photographs, documents, and a copy of one of the lists. Today the papers are kept in the German Federal Archives."
+ },
+ {
+  "id": 108,
+  "type": "say",
+  "params": {
+   "t": "THE LIST AT AUCTION"
+  },
+  "text": "Copies of the lists have since appeared on the market. In 2010, a dealer in New York offered one for more than two million dollars. In 2013, another copy was put up for sale online, with a reserve price of three million. In death, Schindler's paperwork has become worth more than he ever was in life."
+ },
+ {
+  "id": 109,
+  "type": "say",
+  "params": {
+   "t": "EMILIE"
+  },
+  "text": "Emilie Schindler lived on in Argentina in poverty, on a small pension from Israel and Germany. In 1993 she too was recognized as Righteous Among the Nations. She died in Germany in 2001, at the age of ninety-three. She was critical of the film, and bluntly honest about her husband's failings. But she never denied what he did."
+ },
+ {
+  "id": 110,
+  "type": "title",
+  "params": {
+   "a": "WHAT WAS A LIFE",
+   "b": "WORTH?"
+  },
+  "text": "So, what was a life worth?"
+ },
+ {
+  "id": 111,
+  "type": "ledger",
+  "params": {
+   "title": "THE PRICE OF A LIFE",
+   "rows": "Claimed spending:2,640,000 Reichsmarks;People saved:about 1,200;Cost per life:about 2,200 Reichsmarks;In dollars at the time:about $880"
+  },
+  "text": "Do the arithmetic, and it is almost obscene. Two million six hundred and forty thousand Reichsmarks, divided by twelve hundred people. About two thousand two hundred Reichsmarks per life. Less than nine hundred dollars at the time. That was the price of a human being in occupied Poland, if somebody was willing to pay it."
+ },
+ {
+  "id": 112,
+  "type": "say",
+  "params": {
+   "t": "THE ANSWER"
+  },
+  "text": "How much did Oskar Schindler pay to save twelve hundred Jews? Everything he had. His factory, his fortune, his reputation in his own country, his marriage. He was not a saint. He was a drinker, a cheat and a profiteer who joined the Nazi Party. But when the moment came, he spent his money on people, when almost everyone else was spending people to make money."
+ },
+ {
+  "id": 113,
+  "type": "say",
+  "params": {
+   "t": "THE DESCENDANTS"
+  },
+  "text": "And here is the other side of the bill. The descendants of the Schindlerjuden are counted today in the thousands, by some estimates more than eight thousand people, in Israel, America, Australia and Europe. Doctors, teachers, engineers, grandchildren. None of them would exist without that typed list."
+ },
+ {
+  "id": 114,
+  "type": "doc",
+  "params": {
+   "title": "THE TALMUD · ON THE RING",
+   "body": "Whoever saves one life;saves the world entire"
+  },
+  "text": "Whoever saves one life saves the world entire. The prisoners engraved those words on a ring made of their own gold. It was the only payment Oskar Schindler ever received that was worth what he spent."
+ },
+ {
+  "id": 115,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "This was The Debt of War. If you want to see more stories about the money behind history, subscribe to the channel. And tell us in the comments: would you have paid, if the price was everything you owned?"
+ }
+]
