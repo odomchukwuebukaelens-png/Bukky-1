@@ -67,8 +67,8 @@ The Debt of War: history told through money. Every war sends someone the bill.
 [9] Box Office Mojo and Academy of Motion Picture Arts and Sciences records for Schindler's List (1993)
 
 🎬 Archive film (public domain; Internet Archive / U.S. National Archives): The Nazis Strike (1943); German newsreels Die Deutsche Wochenschau (1940–41); Sudetenland newsreel (1938); Kraków under occupation (1939–41); Westerbork Film (1944); Soviet film of Auschwitz, Jan–Feb 1945 (NARA ADC-8556, ADC-8557); The Battle of Russia (1943); Czechs Fight for Freedom (1945); Germany in color (1947); D P Zionist Demonstration, Frankfurt (1945); Argentina: The Pampas (Encyclopaedia Britannica Films); Eichmann trial newsreel (1961).
-PHOTOCREDITS
-🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
+🖼 Photos: Wikimedia Commons, Bundesarchiv, Yad Vashem, USHMM and Library of Congress, public domain or CC0, except (author, license): Bill Hunt, Fred Romero, Jason M Ramos (CC BY 2.0); שלמה רודד (CC BY 2.5); Adam Jones, Eva Rinaldi (CC BY-SA 2.0); Ben Skála, Kenyh, Magnus96, Lzur, Realismadder, Romain Dubois (CC BY-SA 3.0); Bundesarchiv Bild 121-0008, 146-1989-011-13, 183-L22985, 183-R69173 (CC BY-SA 3.0 DE); Adrian Grycuk (CC BY-SA 3.0 PL); Batusaurus, Esperanto-klubo Písek, Esther1956, Fallaner, Godot13, Gordon Roemhild, Jiří Janíček, Martin Kraft, Pymouss, Slawojar2, Zala, Zygmunt Put, Yad Vashem/USHMM (CC BY-SA 4.0); Dr. José Rosenberg (attribution).
+🎵 Music: "Lightless Dawn", "Long Note Three", "Long Note Two" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #Schindler #Holocaust #WW2 #TheDebtOfWar
 ```
