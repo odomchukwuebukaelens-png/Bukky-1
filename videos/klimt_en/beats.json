@@ -48,7 +48,7 @@
   "type": "title",
   "params": {
    "a": "WOMAN IN GOLD",
-   "b": "THE $135 MILLION PAINTING HITLER'S AUSTRIA KEPT"
+   "b": "THE $135 MILLION PAINTING THE NAZIS STOLE"
   },
   "text": "The woman in gold. How did a stolen portrait become a one hundred and thirty-five million dollar painting?"
  },
@@ -676,12 +676,20 @@
   "id": 80,
   "type": "say",
   "params": {
+   "t": "THE FILM"
+  },
+  "text": "In 2015, the story reached cinemas around the world. The film Woman in Gold starred Helen Mirren as Maria Altmann and Ryan Reynolds as Randol Schoenberg. Like most Hollywood films, it simplified the story and invented some scenes. But it brought the case to millions of people who had never heard of the Bloch-Bauers, or of the long fight to recover what the Nazis took. For many viewers, it was the first time they asked where the paintings in their own museums had come from."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
    "t": "CRITICS"
   },
   "text": "Not everyone was pleased. Critics in Austria and elsewhere said the heirs had simply cashed in, and that great works of art had been turned into trophies for billionaires. The heirs replied that the paintings had been stolen from their family, and that what they did with their own property was their choice. Nobody, they said, asked Austria why it had kept them."
  },
  {
-  "id": 81,
+  "id": 82,
   "type": "say",
   "params": {
    "t": "7 FEBRUARY 2011"
@@ -689,7 +697,7 @@
   "text": "Maria Altmann died in Los Angeles on the seventh of February 2011, at the age of ninety-four. Four years later, her story became a Hollywood film, Woman in Gold, with Helen Mirren as Maria. Millions of people who had never heard of Adele Bloch-Bauer learned her name."
  },
  {
-  "id": 82,
+  "id": 83,
   "type": "say",
   "params": {
    "t": "THE WASHINGTON PRINCIPLES"
@@ -697,7 +705,7 @@
   "text": "The case was part of a wider reckoning. In 1998, forty-four countries signed the Washington Principles on Nazi-Confiscated Art, promising to identify looted works in their collections and find just and fair solutions with the heirs. The principles are not binding laws. Some countries have followed them seriously. Others have done very little."
  },
  {
-  "id": 83,
+  "id": 84,
   "type": "say",
   "params": {
    "t": "PORTRAIT OF WALLY"
@@ -705,7 +713,7 @@
   "text": "Other cases followed the same pattern. One of the two Schiele paintings seized in New York in 1998, the Portrait of Wally, became the subject of a twelve-year legal battle. In 2010, the Leopold Museum in Vienna agreed to pay nineteen million dollars to the heirs of its original Jewish owner, Lea Bondi Jaray, in order to keep it."
  },
  {
-  "id": 84,
+  "id": 85,
   "type": "say",
   "params": {
    "t": "THE GURLITT HOARD"
@@ -713,7 +721,7 @@
   "text": "And in 2012, German customs investigators searching the Munich apartment of an elderly recluse, Cornelius Gurlitt, found more than a thousand works of art. His father, Hildebrand Gurlitt, had been one of the art dealers who traded for the Nazis. Some of the works had been stolen from Jewish families. The discovery showed the world how much looted art was still hidden, seventy years after the war."
  },
  {
-  "id": 85,
+  "id": 86,
   "type": "say",
   "params": {
    "t": "STILL MISSING"
@@ -721,7 +729,7 @@
   "text": "Nobody knows exactly how many works of art the Nazis stole. Estimates run to hundreds of thousands of objects, taken from Jewish families across Europe. Many were returned after the war. Many were not. Even today, thousands of looted paintings are believed to hang in museums, private homes and bank vaults around the world, often with their history hidden."
  },
  {
-  "id": 86,
+  "id": 87,
   "type": "say",
   "params": {
    "t": "AUSTRIA RETURNS"
@@ -729,7 +737,7 @@
   "text": "The Bloch-Bauer case changed Austria. Since the Art Restitution Act of 1998, Austrian federal museums have returned thousands of objects to the heirs of their original owners, among them paintings, drawings, books and porcelain. Provenance researchers now work inside the museums, tracing where each work came from. Many of the restitutions were quiet. The Lady in Gold was the loudest."
  },
  {
-  "id": 87,
+  "id": 88,
   "type": "title",
   "params": {
    "a": "THE ANSWER",
@@ -738,7 +746,7 @@
   "text": "So, how did a stolen portrait become a one hundred and thirty-five million dollar painting?"
  },
  {
-  "id": 88,
+  "id": 89,
   "type": "say",
   "params": {
    "t": "THE FIRST THEFT"
@@ -746,7 +754,7 @@
   "text": "The first theft happened in 1938. The Nazi state accused a Jewish industrialist of tax evasion, seized his company and his palace, and handed his life's collection to a lawyer who sold it off. The portrait of his dead wife was traded to a state museum, and her name was removed from it because she was Jewish."
  },
  {
-  "id": 89,
+  "id": 90,
   "type": "say",
   "params": {
    "t": "THE SECOND THEFT"
@@ -754,7 +762,7 @@
   "text": "The second theft happened after the war, when there were no more Nazis in power. A democratic Austria kept the paintings, used an export law to pressure the family, and told the world for half a century that Adele had given her portrait to the nation. It was legal. It was polite. And it lasted much longer than the first."
  },
  {
-  "id": 90,
+  "id": 91,
   "type": "say",
   "params": {
    "t": "THE VALUE"
@@ -762,7 +770,7 @@
   "text": "And while the painting hung in the Belvedere, its value grew. Every poster, every postcard, every tourist who came to Vienna to see the Lady in Gold made Klimt more famous, and the portrait more valuable. By the time Austria was forced to give it back, the gold on the canvas was worth almost nothing. The fame was worth one hundred and thirty-five million dollars."
  },
  {
-  "id": 91,
+  "id": 92,
   "type": "say",
   "params": {
    "t": "THE NAME"
@@ -770,7 +778,7 @@
   "text": "Today, in New York, the label beside the painting carries Adele Bloch-Bauer's name. She asked, in 1923, for her portraits to go to the Austrian Gallery one day. She could not have imagined the regime that would take them, or the republic that would keep them. The woman in gold had to cross an ocean to get her name back."
  },
  {
-  "id": 92,
+  "id": 93,
   "type": "say",
   "params": {
    "t": "THE DEBT OF WAR"
