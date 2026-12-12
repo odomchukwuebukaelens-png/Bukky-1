@@ -83,6 +83,29 @@
    }
   ]
  },
+ "15": {
+  "file": "Edmund_Veesenmayer_1.jpg",
+  "title": "File:Bundesarchiv Bild 146-1993-021-20, Edmund Veesenmayer (3x4 cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1993-021-20%2C_Edmund_Veesenmayer_%283x4_cropped%29.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "D_me_Szt_jay_0.jpg",
+    "title": "File:Sztojay-official portrait 1944.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASztojay-official_portrait_1944.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "D_me_Szt_jay_1.jpg",
+    "title": "File:SztójayMeissner.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASzt%C3%B3jayMeissner.jpeg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
+ },
  "16": {
   "file": "Budapest_1944_yellow_star_1.jpg",
   "title": "File:Yellow Star House Bp03 Nagyszombat6.jpg",
@@ -213,6 +236,13 @@
      "westerbork44.mp4",
      416
     ]
+   },
+   {
+    "file": "Hungarian_deportation_1944_Kom_rom_0.jpg",
+    "title": "File:Tata vasútállomás, zsidó emléktábla.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATata_vas%C3%BAt%C3%A1llom%C3%A1s%2C_zsid%C3%B3_eml%C3%A9kt%C3%A1bla.jpg",
+    "license": "?",
+    "artist": "?"
    }
   ]
  },
@@ -245,16 +275,16 @@
   "artist": "?",
   "more": [
    {
-    "file": "Auschwitz_Album_Hungarian_Jews_2.jpg",
-    "title": "File:Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1a.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3ASelection_on_the_ramp_at_Auschwitz-Birkenau%2C_1944_%28Auschwitz_Album%29_1a.jpg",
+    "file": "Hungarian_Jews_ghetto_1944_2.jpg",
+    "title": "File:Birkenau Women and children from the ghetto on the platform.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABirkenau_Women_and_children_from_the_ghetto_on_the_platform.jpg",
     "license": "Public domain",
     "artist": "?"
    },
    {
-    "file": "Hungarian_Jews_ghetto_1944_2.jpg",
-    "title": "File:Birkenau Women and children from the ghetto on the platform.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3ABirkenau_Women_and_children_from_the_ghetto_on_the_platform.jpg",
+    "file": "Auschwitz_Album_1944_1.jpg",
+    "title": "File:Hungarian jews on the Birkenau arrival platform - Auschwitz.png",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHungarian_jews_on_the_Birkenau_arrival_platform_-_Auschwitz.png",
     "license": "Public domain",
     "artist": "?"
    }
@@ -265,7 +295,16 @@
   "title": "File:Moshe Sharett Portrait cropped.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AMoshe_Sharett_Portrait_cropped.jpg",
   "license": "Public domain",
-  "artist": "?"
+  "artist": "?",
+  "more": [
+   {
+    "file": "Aleppo_railway_station_0.jpg",
+    "title": "File:Aleppo Bagdad Railway Station, cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAleppo_Bagdad_Railway_Station%2C_cropped.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "38": {
   "file": "Moshe_Sharett_1.jpg",
@@ -506,6 +545,13 @@
    }
   ]
  },
+ "68": {
+  "file": "Wehrmacht_Budapest_March_1944_0.jpg",
+  "title": "File:Bundesarchiv Bild 101I-680-8283A-13A, Budapest, marschierende Pfeilkreuzler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_101I-680-8283A-13A%2C_Budapest%2C_marschierende_Pfeilkreuzler.jpg",
+  "license": "?",
+  "artist": "?"
+ },
  "69": {
   "file": "Raoul_Wallenberg_1.jpg",
   "title": "File:Raoul Wallenberg 214082a.jpg",
@@ -595,6 +641,13 @@
     "page": "https://commons.wikimedia.org/wiki/File%3ABUDAPEST_45_II.jpg",
     "license": "Public domain",
     "artist": "?"
+   },
+   {
+    "file": "Danube_Budapest_1944_bridge_1.jpg",
+    "title": "File:1944-es budapesti honvédségi légifotó, középen az áradó Duna a Széchenyi Lánchíddal és az Erzsébet híddal - Fortepan 109128.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A1944-es_budapesti_honv%C3%A9ds%C3%A9gi_l%C3%A9gifot%C3%B3%2C_k%C3%B6z%C3%A9pen_az_%C3%A1rad%C3%B3_Duna_a_Sz%C3%A9chenyi_L%C3%A1nch%C3%ADddal_%C3%A9s_az_Erzs%C3%A9bet_h%C3%ADddal_-_Fortepan_109128.jpg",
+    "license": "Public domain",
+    "artist": "?"
    }
   ]
  },
@@ -623,7 +676,23 @@
   "title": "File:Jean-Marie Musy CE.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AJean-Marie_Musy_CE.jpg",
   "license": "?",
-  "artist": "?"
+  "artist": "?",
+  "more": [
+   {
+    "file": "Theresienstadt_Switzerland_February_1945_0.jpg",
+    "title": "File:Elderly Jews rescued from Theresienstadt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AElderly_Jews_rescued_from_Theresienstadt.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Theresienstadt_Switzerland_February_1945_1.jpg",
+    "title": "File:Three Jewish children rescued from Theresienstadt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThree_Jewish_children_rescued_from_Theresienstadt.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
  },
  "83": {
   "file": "Malchiel_Gruenwald_0.jpg",

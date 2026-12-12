@@ -48,7 +48,7 @@ plan = {
  11: HU(752) + NS(1080),
  13: BU(42, 228) + HU(776),
  14: P('Kamianets_Podilskyi_massacre_0', 'Kamianets_Podilskyi_massacre_1'),
- 15: Q('Wehrmacht_Budapest_March_1944_0', 'Wehrmacht_Budapest_March_1944_1', 'Edmund_Veesenmayer_0', 'D_me_Szt_jay_0'),
+ 15: Q('Edmund_Veesenmayer_1', 'D_me_Szt_jay_0', 'D_me_Szt_jay_1'),
  16: P('Budapest_1944_yellow_star_1'),
  18: P('Hungarian_Jews_ghetto_1944_1'),
  20: P('Rudolf_Kasztner_0', 'Joel_Brand_1'),
@@ -60,9 +60,9 @@ plan = {
  30: TU(40) + ME(536),
  31: ME(560),
  32: WB(400, 480),
- 33: HU(80) + WB(416),
- 34: P('Auschwitz_Album_Hungarian_Jews_1') + A6(96, 112),
- 35: P('Auschwitz_Album_Hungarian_Jews_0', 'Auschwitz_Album_Hungarian_Jews_2', 'Hungarian_Jews_ghetto_1944_2'),
+ 33: HU(80) + WB(416) + Q('Hungarian_deportation_1944_Kom_rom_0'),
+ 34: P('Auschwitz_Album_Hungarian_Jews_1') + A6(96, 112) + Q('Auschwitz_Album_1944_2'),
+ 35: P('Auschwitz_Album_Hungarian_Jews_0', 'Hungarian_Jews_ghetto_1944_2') + Q('Auschwitz_Album_1944_1'),
  37: P('Moshe_Sharett_0') + Q('Aleppo_railway_station_0'),
  38: P('Moshe_Sharett_1') + CA(352),
  39: P('Anthony_Eden_1944_1', 'Winston_Churchill_1944_0'),
@@ -82,13 +82,13 @@ plan = {
  61: Q('Bergen_Belsen_1944_Hungarian_camp_0'),
  62: Q('Bergen_Belsen_1944_Hungarian_camp_1', 'Bergen_Belsen_1944_Hungarian_camp_2'),
  63: Q('St_Margrethen_bridge_0', 'St_Margrethen_bridge_1'),
- 67: P('Siege_of_Budapest_1945_2', 'Ferenc_Sz_lasi_0', 'Ferenc_Sz_lasi_1') + Q('Arrow_Cross_Budapest_1944_0', 'Arrow_Cross_Budapest_1944_1'),
- 68: Q('Arrow_Cross_Budapest_1944_2', 'Budapest_1944_deportation_Jews_0', 'Budapest_1944_deportation_Jews_1'),
+ 67: P('Siege_of_Budapest_1945_2', 'Ferenc_Sz_lasi_0', 'Ferenc_Sz_lasi_1') + Q('Arrow_Cross_Budapest_1944_0', 'Arrow_Cross_Budapest_1944_1', 'Ferenc_Sz_lasi_Arrow_Cross_1944_2'),
+ 68: Q('Wehrmacht_Budapest_March_1944_0'),
  69: P('Raoul_Wallenberg_1', 'Carl_Lutz_2') + Q('Schutzpass_Wallenberg_0', 'Schutzpass_Wallenberg_1'),
  70: P('Ott_Komoly_0'),
  71: P('Carl_Lutz_1', 'Budapest_1944_yellow_star_0', 'Glass_House_Budapest_Vad_sz_1'),
  72: P('Shoes_on_the_Danube_Bank_0', 'Shoes_on_the_Danube_Bank_1', 'Shoes_on_the_Danube_Bank_2'),
- 73: P('Siege_of_Budapest_1945_0', 'Siege_of_Budapest_1945_1'),
+ 73: P('Siege_of_Budapest_1945_0', 'Siege_of_Budapest_1945_1') + Q('Danube_Budapest_1944_bridge_1'),
  75: LOOT(110) + Q('Werfen_gold_train_1945_0', 'Werfen_gold_train_1945_1'),
  76: ENNS(40) + SAL(230),
  78: Q('Jean_Marie_Musy_0', 'Theresienstadt_Switzerland_February_1945_0', 'Theresienstadt_Switzerland_February_1945_1'),
@@ -105,7 +105,7 @@ plan = {
 }
 # same picture as another file, or unrelated / wrong subject
 DUP = {'Birkenau_ramp_1944_0.jpg', 'Birkenau_ramp_1944_1.jpg', 'Birkenau_ramp_1944_2.jpg', 'Kasztner_train_1.jpg', 'Kasztner_train_2.jpg',
-       'Glass_House_Budapest_Vad_sz_2.jpg', 'Raoul_Wallenberg_2.jpg', 'Kamianets_Podilskyi_massacre_2.jpg', 'Ott_Komoly_1.jpg'}
+       'Glass_House_Budapest_Vad_sz_2.jpg', 'Raoul_Wallenberg_2.jpg', 'Kamianets_Podilskyi_massacre_2.jpg', 'Ott_Komoly_1.jpg', 'Kasztner_trial_1954_Jerusalem_0.jpg', 'Auschwitz_Album_1944_0.jpg', 'Auschwitz_Album_Hungarian_Jews_2.jpg'}
 taken = [(v['src'], v['t']) for v in fp.values()] + [(v['src'], v['t2']) for v in fp.values() if 't2' in v]
 def dur(i):
     return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/beats/beat_{i:03d}.mp3'])) + GAP
