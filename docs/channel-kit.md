@@ -102,3 +102,17 @@ Sources for the safe-zone figures:
   - Jewish #3 Swiss banks (EN): 32:21 (next must not be 32 min)
   - Jewish #4 Luxembourg 1952 (EN): 31:28 (next must not be 31 min)
   - Jewish #5 Auschwitz 1944 (EN): 33:19 (English Jewish series #1–#5 complete)
+
+## Jewish series #6–#15 (EN, from 12 Dec 2026)
+Chosen after a YouTube view-count scan (most-viewed formats: "Why did X hate the Jews", famous names — Schindler,
+Winton, Anne Frank, Ford, Rothschild, Eichmann/Mengele — and big numbers). Each one is told through the bill / the money.
+6. How Much Did Oskar Schindler Pay to Save 1,200 Jews? The Real Price of the List
+7. Why Did Hitler Blame the Jews for Germany's Money? The Hyperinflation Lie of 1923
+8. The £50 Price of a Child: How Nicholas Winton Saved 669 Children From the Nazis
+9. Who Betrayed Anne Frank? The 7.50 Guilder Bounty on Every Hidden Jew
+10. Why Did Henry Ford Pay to Spread Hatred of the Jews? The Portrait on Hitler's Wall
+11. The Biggest Ransom in History: What Hitler Took From the Rothschilds
+12. 1 Million Jews for 10,000 Trucks: Why the Allies Refused Eichmann's Offer
+13. The $135 Million Painting the Nazis Stole: The True Story of the Woman in Gold
+14. The Companies That Profited From Auschwitz — And Why America Set Their Owners Free
+15. Who Paid for the Nazis' Escape? The Ratlines, Eichmann and the Hunt in Argentina
