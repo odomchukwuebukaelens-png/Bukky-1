@@ -35,7 +35,7 @@
  },
  {
   "id": 4,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THREE LAYERS"
   },
@@ -60,7 +60,7 @@
  },
  {
   "id": 7,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE CHARGE OF DEICIDE"
   },
@@ -68,7 +68,7 @@
  },
  {
   "id": 8,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE FIRST CRUSADE · 1096"
   },
@@ -76,7 +76,7 @@
  },
  {
   "id": 9,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "MARKED AND SEPARATED"
   },
@@ -95,7 +95,7 @@
  },
  {
   "id": 11,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE BLOOD LIBEL"
   },
@@ -103,15 +103,18 @@
  },
  {
   "id": 12,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE BLACK DEATH · 1348–1349"
+   "t": "THE BLACK DEATH · 1348–1349",
+   "cap": "Strasbourg, 1349",
+   "orig": "Burning of the Jews of Strasbourg",
+   "sub": "14 February 1349"
   },
   "text": "When the Black Death swept across Europe in 1348 and 1349, killing perhaps a third of the population, people looked for someone to blame. Rumours spread that the Jews had poisoned the wells. In hundreds of towns across the German lands, Jewish communities were destroyed. In Strasbourg, in February 1349, hundreds of Jews were burned to death, before the plague had even reached the city."
  },
  {
   "id": 13,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "MONEY AND MONEYLENDING"
   },
@@ -138,7 +141,7 @@
  },
  {
   "id": 16,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "EXPULSIONS"
   },
@@ -165,15 +168,18 @@
  },
  {
   "id": 19,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE AGE OF EMANCIPATION"
+   "t": "THE AGE OF EMANCIPATION",
+   "cap": "Moses Mendelssohn",
+   "orig": "Moses Mendelssohn",
+   "sub": "philosopher of the Jewish Enlightenment"
   },
   "text": "Then, in the age of the Enlightenment, something changed. Thinkers argued that Jews should be equal citizens. Revolutionary France granted them full civil rights in 1791. Prussia gave them partial rights in 1812. And in 1871, when Germany was united into one empire, Jews became equal citizens by law. For the first time, they could live where they liked, study what they liked and work in almost any profession."
  },
  {
   "id": 20,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "SUCCESS"
   },
@@ -200,7 +206,7 @@
  },
  {
   "id": 23,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE CRASH OF 1873"
   },
@@ -230,9 +236,12 @@
  },
  {
   "id": 26,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "RACE SCIENCE"
+   "t": "RACE SCIENCE",
+   "cap": "Arthur de Gobineau",
+   "orig": "Joseph Arthur de Gobineau",
+   "sub": "French writer on race"
   },
   "text": "At the same time, a pseudo-science of race was spreading across Europe. The French writer Arthur de Gobineau claimed that history was a struggle between superior and inferior races, and that mixing destroyed civilisations. Others twisted Charles Darwin's ideas about natural selection into a theory of nations fighting for survival. In this new language, the Jews were described not as believers in a different faith, but as a foreign race living inside the nation's body."
  },
@@ -307,9 +316,12 @@
  },
  {
   "id": 34,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "A MYTH"
+   "t": "A MYTH",
+   "cap": "Graz",
+   "orig": "Graz, Hauptplatz",
+   "sub": "Styria, c. 1910"
   },
   "text": "Historians have checked this story, and it collapses. No Jewish family named Frankenberger can be found in Graz at that time. In fact, Jews had been banned from living in that part of Austria for centuries, and were only allowed back in the 1850s and 60s. Hitler almost certainly had no Jewish grandfather. The rumour tells us more about the wish for a simple explanation than about Hitler."
  },
@@ -326,9 +338,12 @@
  },
  {
   "id": 36,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "WAGNER AND KUBIZEK"
+   "t": "WAGNER AND KUBIZEK",
+   "cap": "Richard Wagner",
+   "orig": "Richard Wagner",
+   "sub": "composer"
   },
   "text": "In Linz, Hitler's only real friend was a young musician named August Kubizek. Together they went to the opera, above all to the works of Richard Wagner, whom Hitler worshipped. Wagner was also the author of an antisemitic essay, Jewishness in Music, which claimed that Jews could imitate culture but never create it. Kubizek later wrote that the teenage Hitler already disliked Jews, but he wrote his memoir after the war, and historians treat it with caution."
  },
@@ -380,7 +395,10 @@
   "id": 42,
   "type": "photo",
   "params": {
-   "t": "REJECTED"
+   "t": "REJECTED",
+   "cap": "Academy of Fine Arts",
+   "orig": "Akademie der bildenden Künste",
+   "sub": "Vienna"
   },
   "text": "In October 1907, he took the entrance examination of the Academy of Fine Arts. He failed. The examiners judged that his drawings were not good enough, and suggested he try architecture instead. He tried again the following year, and was not even admitted to the examination. It was a humiliation he never forgot."
  },
@@ -991,9 +1009,12 @@
  },
  {
   "id": 110,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE REHEARSAL · AKTION T4"
+   "t": "THE REHEARSAL · AKTION T4",
+   "cap": "Hadamar",
+   "orig": "Hadamar, Hesse",
+   "sub": "town of a T4 killing centre (view c. 1900)"
   },
   "text": "Meanwhile, inside Germany, the regime was already killing with gas. From 1939, under a secret programme later called Aktion T4, doctors and nurses murdered around seventy thousand disabled and mentally ill Germans in gas chambers disguised as showers, by Hitler's personal authorisation. The programme was officially stopped in 1941 after protests by church leaders. Many of its staff were then sent east, to build and run the death camps."
  },
@@ -1132,7 +1153,7 @@
  },
  {
   "id": 126,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "NOT ONE CAUSE"
   },
@@ -1140,7 +1161,7 @@
  },
  {
   "id": 127,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "AN INHERITED HATRED"
   },

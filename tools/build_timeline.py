@@ -199,6 +199,7 @@ for b, s, d in zip(beats, starts, durs):
             ok = True
         elif br and "file" in br:
             attach_photo(sub, f"{vid}/media/photos/{br['file']}", br, f"{b['id']:03d}b"); ok = True
+            if br.get("closeup"): sub["params"]["closeup"] = "1"
         elif overrides.get(f"{b['id']}b", {}).get("file"):
             o = overrides[f"{b['id']}b"]
             attach_photo(sub, f"{vid}/media/photos/{o['file']}", o, f"{b['id']:03d}b"); ok = True
@@ -232,6 +233,7 @@ for b, s, d in zip(beats, starts, durs):
                     ex["media"], ex["aspect"] = make_clip(key, extra["foot"][0], extra["foot"][1], total_d / (len(br["more"]) + 2) + 0.5, extra.get("cropb", 0))
                 elif "file" in extra:
                     attach_photo(ex, f"{vid}/media/photos/{extra['file']}", extra, key)
+                    if extra.get("closeup"): ex["params"]["closeup"] = "1"
                 else:
                     continue
                 parts.append(ex)

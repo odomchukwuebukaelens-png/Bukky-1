@@ -55,7 +55,8 @@ DUP = {'Alfred_Rosenberg_1930s_0.jpg', 'Gottfried_Feder_2.jpg', 'Adolf_Hitler_as
        'Hofbr_uhaus_Munich_0.jpg', 'Hofbr_uhaus_Munich_1.jpg', 'r_Gottfried_Feder_0.jpg', 'r_Mein_Kampf_first_edition_1925_0.jpg',
        'Mayer_Amschel_Rothschild_1.jpg', 'Hitler_DAP_membership_card_1.jpg', 'Dietrich_Eckart_1.jpg', 'Georg_von_Sch_nerer_1.jpg',
        'Landsberg_prison_Hitler_cell_1924_0.jpg', 'Olympic_Games_Berlin_1936_opening_1.jpg', 'r_Mayer_Amschel_Rothschild_1.jpg',
-       'Bavarian_Soviet_Republic_1919_0.jpg', 'Freikorps_Munich_1919_1.jpg', 'Hitler_List_Regiment_1914_1.jpg', 'Hindenburg_Hitler_1933_Potsdam_0.jpg',
+       'Expulsion_of_the_Jews_from_Spain_painting_1.jpg', 'Expulsion_of_the_Jews_from_Spain_painting_2.jpg', 'Rhineland_massacres_1096_1.jpg', 'Leopoldstadt_Vienna_1910_1.jpg', 'Black_Death_Jews_burned_1349_1.jpg', 'Edict_of_Expulsion_1290_1.jpg', 'Nuremberg_Chronicle_burning_of_Jews_1.jpg', 'Nuremberg_Chronicle_burning_of_Jews_2.jpg', 'Proclamation_of_the_German_Empire_1871_Versailles_1.jpg', 'German_revolution_November_1918_Berlin_0.jpg', 'Adolf_Hitler_watercolour_Vienna_0.jpg', 'Adolf_Hitler_watercolour_Vienna_1.jpg', 'Adolf_Hitler_watercolour_Vienna_2.jpg',
+       'Graz_historical_view_0.jpg', 'Graz_historical_view_1.jpg', 'Graz_historical_view_2.jpg', 'Richard_Wagner_1871_2.jpg', 'Arthur_de_Gobineau_2.jpg', 'Bavarian_Soviet_Republic_1919_0.jpg', 'Freikorps_Munich_1919_1.jpg', 'Hitler_List_Regiment_1914_1.jpg', 'Hindenburg_Hitler_1933_Potsdam_0.jpg',
        'Karl_Mayr_1919_0.jpg', 'Karl_Mayr_1919_1.jpg', 'Klara_Hitler_0.jpg', 'Klara_Hitler_1.jpg', 'Leopold_P_tsch_0.jpg', 'Leopold_P_tsch_1.jpg',
        'Linz_Landstrasse_1900_0.jpg', 'Linz_Landstrasse_1900_1.jpg', 'Linz_Landstrasse_1900_2.jpg', 'Juden_unerw_nscht_sign_1.jpg'}
 
@@ -64,14 +65,14 @@ plan = {
  0: NP(5104),
  1: A57(8) + WB(276) + NP(1395) + NP(1335),
  3: NP(1945) + NP(1485),
- 4: SO(1956) + P('r_Frankfurt_Judengasse_2') + WB(300),
+ 4: P('r_Frankfurt_Judengasse_2') + WB(300),
  6: Q('Worms synagogue Rashi', 0) + PR(928) + Q('Speyer Judenhof mikveh', 0) + Q('Worms synagogue Rashi', 1),
  7: Q('medieval Jews pointed hat manuscript', 0) + PR(936) + Q('medieval Jews pointed hat manuscript', 1),
  8: Q('Rhineland massacres 1096', 0) + Q('Speyer Judenhof mikveh', 1) + Q('Mainz Jewish cemetery Judensand', 0) + Q('Rhineland massacres 1096', 1),
  9: Q('Fourth Lateran Council', 0) + Q('Jewish badge medieval', 0) + Q('medieval Jews pointed hat manuscript', 2) + Q('Jewish badge medieval', 1),
  10: P('Judensau_Wittenberg_Stadtkirche_relief_1', 'Judensau_Wittenberg_Stadtkirche_relief_2'),
  11: Q('William of Norwich', 0) + Q('Simon of Trent blood libel woodcut', 0) + Q('William of Norwich', 1) + Q('Simon of Trent blood libel woodcut', 1),
- 12: Q('Black Death Jews burned 1349', 0) + Q('Nuremberg Chronicle burning of Jews', 0) + Q('Black Death Jews burned 1349', 1) + Q('Strasbourg 1349 pogrom', 0),
+ 12: Q('Black Death Jews burned 1349', 0, cap=('Strasbourg, 1349', 'Burning of the Jews of Strasbourg', '14 February 1349')) + Q('Jewish badge medieval', 1) + Q('Nuremberg Chronicle burning of Jews', 0) + Q('Black Death Jews burned 1349', 1) + Q('Strasbourg 1349 pogrom', 0),
  13: Q('medieval Jewish moneylender', 0) + Q('medieval Jewish moneylender', 1) + Q('Edict of Expulsion 1290', 1),
  14: Q('Shylock Merchant of Venice', 0) + P('l_shylock', cap=('Shylock', 'Macklin as Shylock', 'The Merchant of Venice, engraving c. 1789')) + Q('Shylock Merchant of Venice', 1) + Q('medieval Jewish moneylender', 2),
  15: P('r_Frankfurt_Judengasse_0', 'r_Frankfurt_Judengasse_1') + Q('Frankfurt Judengasse', 1),
@@ -92,7 +93,7 @@ plan = {
  30: Q('Maurice Joly Dialogue aux enfers', 1) + SO(1990) + NP(1960),
  32: Q('Hitler birth house Braunau', 0) + Q('Alois Hitler', 0, cap=('Alois Hitler', 'Alois Hitler', "Hitler's father, Austrian customs official")) + Q('Hitler birth house Braunau', 1),
  33: P('r_Hans_Frank_0', cap=('Hans Frank', 'Hans Frank', "Hitler's lawyer, later Governor-General of occupied Poland")) + NU(68),
- 34: Q('Graz historical view', 0) + Q('Graz historical view', 1),
+ 34: P('l_graz1910', cap=('Graz', 'Graz, Hauptplatz', 'Styria, c. 1910')) + P('l_grazmur') + Q('Graz historical view', 0) + Q('Graz historical view', 1),
  35: P('l_linz1898', cap=('Linz', 'Linz, Franz-Josefs-Platz', 'Upper Austria, 1898')) + Q('Linz Landstrasse 1900', 0) + Q('Leopold Pötsch', 0, cap=('Leopold Pötsch', 'Leopold Pötsch', "Hitler's history teacher in Linz")) + Q('Linz Landstrasse 1900', 1),
  36: Q('Richard Wagner 1871', 0, cap=('Richard Wagner', 'Richard Wagner', 'composer')) + Q('Das Judenthum in der Musik', 0) + Q('Richard Wagner 1871', 1),
  37: Q('Alois Hitler', 1) + Q('Linz Landstrasse 1900', 2),
@@ -100,8 +101,8 @@ plan = {
  39: Q('Eduard Bloch', 2) + P('r_Central_Office_for_Jewish_Emigration_Vienna_0'),
  40: P('r_Ringstrasse_Vienna_1900_1'),
  41: P('r_Sigmund_Freud_1900_0', 'r_Gustav_Mahler_1907_2') + Q('Leopoldstadt Vienna 1910', 0),
- 42: Q('Academy of Fine Arts Vienna building', 0) + Q('Adolf Hitler watercolour Vienna', 0) + Q('Academy of Fine Arts Vienna building', 1),
- 43: Q('Adolf Hitler watercolour Vienna', 1) + Q('Academy of Fine Arts Vienna building', 2),
+ 42: Q('Academy of Fine Arts Vienna building', 0, cap=('Academy of Fine Arts', 'Akademie der bildenden Künste', 'Vienna')),
+ 43: Q('Academy of Fine Arts Vienna building', 1) + Q('Academy of Fine Arts Vienna building', 2),
  44: Q('Männerheim Meldemannstraße', 0) + Q('Adolf Hitler watercolour Vienna', 2) + Q('Männerheim Meldemannstraße', 1),
  45: P('r_Ringstrasse_Vienna_1900_0') + Q('Männerheim Meldemannstraße', 2),
  46: P('Karl_Lueger_0', cap=('Karl Lueger', 'Dr. Karl Lueger', 'Mayor of Vienna 1897–1910')) + P('Karl_Lueger_1'),
@@ -112,9 +113,9 @@ plan = {
  51: Q('Brigitte Hamann', 0) + P('r_Landsberg_prison_1'),
  52: P('Hofbr_uhaus_Munich_2', cap=('Hofbräuhaus, Munich', 'Hofbräuhaus', 'watercolour by Adolf Hitler')) + Q('Munich Marienplatz 1910', 0),
  53: P('r_Berlin_1914_mobilization_crowd_0', 'r_Berlin_1914_mobilization_crowd_1'),
- 55: Q('Hitler List Regiment 1914', 1) + SO(1940) + SO(2092) + YJ(244),
+ 55: Q('Hitler List Regiment 1914', 1) + YJ(244),
  56: P('Hugo_Gutmann_0', cap=('Hugo Gutmann', 'Hugo Gutmann', 'adjutant, 16th Bavarian Reserve Infantry Regiment')) + P('Hugo_Gutmann_1'),
- 57: Q('Judenzählung 1916', 0) + Q('German Jewish soldiers First World War', 0) + Q('German Jewish soldiers First World War', 1) + SO(2120),
+ 57: Q('Judenzählung 1916', 0) + Q('German Jewish soldiers First World War', 0) + Q('German Jewish soldiers First World War', 1),
  58: Q('Judenzählung 1916', 1, cap=('Adolf Wild von Hohenborn', 'Adolf Wild von Hohenborn', 'Prussian War Minister, ordered the 1916 census')) + P('r_Kriegsanleihe_poster_1'),
  59: Q('Pasewalk Lazarett', 0) + SO(2100) + Q('German revolution November 1918 Berlin', 0),
  60: P('l_kaiser_hind_lud', 'r_Erich_Ludendorff_1'),
@@ -128,14 +129,14 @@ plan = {
  69: P('r_Adolf_Hitler_1921_1'),
  70: P('Gottfried_Feder_1'),
  71: Q('Gemlich Brief Hitler', 0) + Q('Gemlich letter Hitler 1919', 0) + Q('Gemlich letter Hitler 1919', 1),
- 72: NP(1410),
+ 72: NP(1100),
  73: P('Hitler_DAP_membership_card_0') + Q('Anton Drexler', 0, cap=('Anton Drexler', 'Anton Drexler', "founder of the German Workers' Party")) + Q('Anton Drexler', 1),
  74: P('Hofbr_uhaus_Festsaal_1') + Q('NSDAP 25 point programme', 0),
  75: NP(340, 432),
  76: P('Dietrich_Eckart_2'),
  77: PR(968),
  78: P('r_Henry_Ford_1919_0', 'r_Der_internationale_Jude_Ford_2', 'r_The_International_Jew_Dearborn_0'),
- 79: NP(1215, 1495),
+ 79: NP(1495),
  80: Q('Max Erwin von Scheubner-Richter', 0, cap=('Max Erwin von Scheubner-Richter', 'Max Erwin von Scheubner-Richter', 'early Nazi financier, killed 9 Nov 1923')) + Q('Max Erwin von Scheubner-Richter', 1),
  81: P('r_German_inflation_1923_banknotes_2', 'r_German_inflation_1923_banknotes_0'),
  82: P('r_Beer_Hall_Putsch_1923_0', 'r_B_rgerbr_ukeller_Munich_0', 'r_Erich_Ludendorff_1'),
@@ -143,7 +144,7 @@ plan = {
  84: PR(1608),
  85: NP(1325),
  86: SO(2140, 2156),
- 87: NP(1112) + Q('Saul Friedländer', 0),
+ 87: NP(1120) + Q('Saul Friedländer', 0),
  89: NP(390, 445),
  90: NP(530, 1350),
  91: P('r_Wall_Street_crash_1929_2') + Q('unemployed Germany 1932', 0) + NP(625, 640),
@@ -164,7 +165,7 @@ plan = {
  106: HAV(496) + P('r_StLouisHamburg'),
  108: NP(5780) + P('r_Bundesarchiv_Krakau_Ghetto_1') + Q('Łódź Ghetto 1940', 0) + Q('Warsaw Ghetto 1941', 0),
  109: Q('Madagascar map', 0) + Q('Madagascar map', 1),
- 110: Q('Hadamar euthanasia centre', 0) + Q('Hartheim Castle', 0) + Q('Hadamar euthanasia centre', 1),
+ 110: P('l_hadamar', cap=('Hadamar', 'Hadamar, Hesse', 'town of a T4 killing centre (view c. 1900)')) + Q('Hadamar euthanasia centre', 0) + Q('Hartheim Castle', 0) + Q('Hadamar euthanasia centre', 1),
  111: BOR(1620, 1632),
  112: Q('Babi Yar', 0) + Q('Einsatzgruppen shooting 1941', 0) + Q('Babi Yar', 1) + Q('Einsatzgruppen shooting 1941', 1),
  113: NP(6924) + P('r_Joseph_Goebbels_0') + NP(1046),
@@ -179,9 +180,9 @@ plan = {
  122: ML(252) + P('r_Bergen_Belsen_1945_1', 'r_Elie_Wiesel_Buchenwald_1945_0'),
  123: Q('Führerbunker', 0) + Q('Hitler political testament 1945', 0) + Q('Führerbunker', 1),
  124: NU(68) + P('r_Nuremberg_trial_1946_0'),
- 126: NP(1088) + Q('Eduard Bloch', 1) + Q('Academy of Fine Arts Vienna building', 1),
- 127: Q('Nuremberg Chronicle burning of Jews', 1) + P('Judensau_Wittenberg_Stadtkirche_relief_0'),
- 128: SO(2172),
+ 126: Q('Academy of Fine Arts Vienna building', 1) + Q('Eduard Bloch', 1) + NP(1088),
+ 127: Q('Jewish badge medieval', 2) + Q('Rhineland massacres 1096', 2) + Q('Der Stürmer Die Juden sind unser Unglück', 1),
+ 128: F('versailles19', 320) + P('r_Wall_Street_crash_1929_2'),
  129: NP(1965),
  130: NP(1345) + WB(484),
  131: NP(5112),
@@ -208,6 +209,9 @@ fp["77"] = {"src": "naziplan45.mp4", "t": 266, "t2": 292, "tag": "ALFRED ROSENBE
 for k in ('53', '55', '60', '93', '101', '103', '41', '106', '118', '119', '91'):
     fp.pop(k, None)
 
+from PIL import Image
+def big(f):
+    with Image.open('media/photos/' + f) as im: return min(im.size) >= 700
 def dur(i):
     return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/beats/beat_{i:03d}.mp3'])) + GAP
 used_files, used_foot = set(), []
@@ -264,6 +268,16 @@ for b in beats:
         if len(got) >= need: break
         if not ok(x): skipped.append((i, x.get('file') or tuple(x['foot']))); continue
         got.append({k: v for k, v in x.items() if k != '_cap'}); use(x)
+    # still short: add a close-up (detail framing) right after a photo already in this beat
+    if len(got) < need:
+        room = need - len(got); out = []
+        cu = lambda x: {**{kk: vv for kk, vv in x.items() if kk != '_cap'}, 'closeup': 1}
+        lead = overrides.get(str(i)) if not infp else None
+        if lead and big(lead['file']): out.append(cu(lead)); room -= 1
+        for x in got:
+            out.append(x)
+            if room > 0 and 'file' in x and big(x['file']): out.append(cu(x)); room -= 1
+        got = out
     if len(got) < need: short.append((i, need - len(got)))
     if got:
         if infp:
