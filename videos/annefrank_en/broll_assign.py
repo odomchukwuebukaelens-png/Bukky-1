@@ -39,7 +39,7 @@ plan = {
  1: A40(38) + A40(182) + P('Jodenster_yellow_star_Netherlands_0'),
  2: P('Prinsengracht_263_1') + OUD(60),
  3: P('Anne_Frank_0', 'Anne_Frank_diary_0', 'Anne_Frank_House_Amsterdam_0'),
- 6: P('Otto_Frank_1') + Q('Lippmann_Rosenthal_bank_0', 'Lippmann_Rosenthal_bank_1') + Q('Het_Achterhuis_first_edition_1947_2'),
+ 6: P('Otto_Frank_1'),
  8: WB(200, 230) + P('Westerbork_1942_2'),
  10: Q('Frankfurt_am_Main_1920s_0', 'Frankfurt_am_Main_1920s_1', 'Frankfurt_am_Main_1920s_2'),
  11: NP(862, 998) + P('Edith_Frank_0'),
@@ -51,7 +51,7 @@ plan = {
  17: P('Victor_Kugler_2'),
  18: P('Jodenster_yellow_star_Netherlands_0') + Q('Jewish_children_Amsterdam_1942_0', 'Jewish_children_Amsterdam_1942_1', 'Jewish_children_Amsterdam_1942_2'),
  20: P('Lippmann_Rosenthal_Sarphatistraat_0') + Q('Lippmann_Rosenthal_bank_0', 'Lippmann_Rosenthal_bank_1', 'Lippmann_Rosenthal_bank_2'),
- 22: Q('Beurs_van_Berlage_0', 'Beurs_van_Berlage_1') + WB(216),
+ 22: Q('Beurs_van_Berlage_0') + WB(216),
  23: OUD(108) + Q('Puls_verhuizing_Amsterdam_1943_2'),
  24: P('Otto_Frank_0'),
  25: HOL(240, 250),
@@ -98,18 +98,18 @@ plan = {
  92: Q('Susan_Strasberg_Anne_Frank_1955_1', 'Diary_of_Anne_Frank_1959_film_Millie_Perkins_0', 'Diary_of_Anne_Frank_1959_film_Millie_Perkins_1'),
  93: Q('Otto_Frank_1960s_2', 'Basel_1950s_0'),
  95: Q('Anne_Frank_Fonds_Basel_0', 'Basel_1950s_1'),
- 96: Q('Anne_Frank_Huis_1960_0', 'Anne_Frank_Huis_1960_1'),
- 103: Q('Beurs_van_Berlage_2'),
+ 96: Q('Anne_Frank_Huis_1960_2'),
+ 103: Q('Beurs_van_Berlage_1'),
  104: WB(480) + Q('Salo_Muller_0', 'Salo_Muller_1'),
- 108: P('Lippmann_Rosenthal_Sarphatistraat_0')[:0] + Q('Beurs_van_Berlage_2') + WB(424, 536),
+ 108: WB(424, 536),
  109: P('Miep_Gies_0')[:0],
- 110: P('Anne_Frank_statue_Westerkerk_1', 'Anne_Frank_statue_Westerkerk_2'),
+ 110: Q('Het_Achterhuis_first_edition_1947_2') + P('Anne_Frank_statue_Westerkerk_1', 'Anne_Frank_statue_Westerkerk_2'),
  111: P('Anne_Frank_grave_Bergen_Belsen_1', 'Anne_Frank_grave_Bergen_Belsen_2'),
 }
 # same picture as another file, or a crowd snapshot rather than a subject photo
 DUP = {'Anne_Frank_1940_school_photo_0.jpg', 'Montessori_school_Amsterdam_Niersstraat_0.jpg', 'Anne_Frank_2.jpg',
        'Simon_Wiesenthal_1.jpg', 'Nathan_Straus_Jr__2.jpg', 'Edith_Frank_2.jpg', 'Merwedeplein_Amsterdam_2.jpg',
-       'Westerkerk_Amsterdam_2.jpg'}
+       'Westerkerk_Amsterdam_2.jpg', 'Lippmann_Rosenthal_bank_0.jpg'}
 taken = [(v['src'], v['t']) for v in fp.values()] + [(v['src'], v['t2']) for v in fp.values() if 't2' in v]
 def dur(i):
     return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/beats/beat_{i:03d}.mp3'])) + GAP
