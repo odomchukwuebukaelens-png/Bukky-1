@@ -19,42 +19,42 @@ The Debt of War: history told through money. Every war sends someone the bill.
 2:28 Act 1: The car that made a fortune
 3:30 The assembly line
 4:07 The price of five dollars
-5:07 The Peace Ship, 1915
-5:47 1919: six cents
-6:26 Object 1: A newspaper sold by car dealers
-7:07 22 May 1920
-7:23 The Protocols
-8:27 The dealers
-9:15 The International Jew
-9:54 Why it mattered in Germany
-10:36 The Jews of America
-11:18 The pause, 1922
-12:03 Act 2: The portrait on the wall
-12:49 20 December 1922
-13:09 Did Ford pay Hitler?
-13:33 Mein Kampf
-13:53 Baldur von Schirach
-14:26 Object 2: The lawsuit
-15:03 Detroit, 1927
-15:36 30 June 1927: the apology
-16:32 Act 3: The book that would not die
-17:37 1933
+5:06 The Peace Ship, 1915
+5:46 1919: six cents
+6:25 Object 1: A newspaper sold by car dealers
+7:06 22 May 1920
+7:22 The Protocols
+8:26 The dealers
+9:14 The International Jew
+9:53 Why it mattered in Germany
+10:35 The Jews of America
+11:17 The pause, 1922
+12:02 Act 2: The portrait on the wall
+12:47 20 December 1922
+13:07 Did Ford pay Hitler?
+13:31 Mein Kampf
+13:51 Baldur von Schirach
+14:24 Object 2: The lawsuit
+15:01 Detroit, 1927
+15:34 30 June 1927: the apology
+16:30 Act 3: The book that would not die
+17:35 1933
 18:00 Ford-Werke Cologne
-18:42 Object 3: A medal for a 75th birthday
-19:39 The other medals
-20:00 The war
-21:17 The V3000
-21:56 Forced labour
-22:20 Elsa Iwanowa
-23:35 7 April 1947
-24:09 The other bill
-24:46 The foundation, 2000
-25:20 2001: the report
-26:45 The final ledger
-27:03 The answer
-28:30 The money
-29:08 A century later
-30:02 Epilogue
+18:39 Object 3: A medal for a 75th birthday
+19:35 The other medals
+19:59 The war
+21:13 The V3000
+21:52 Forced labour
+22:16 Elsa Iwanowa
+23:28 7 April 1947
+24:04 The other bill
+24:39 The foundation, 2000
+25:13 2001: the report
+26:38 The final ledger
+27:02 The answer
+28:23 The money
+29:00 A century later
+29:55 Epilogue
 
 📚 Sources
 [1] USHMM Holocaust Encyclopedia: "Henry Ford"; "The International Jew"; "Protocols of the Elders of Zion"
@@ -67,9 +67,9 @@ The Debt of War: history told through money. Every war sends someone the bill.
 [8] Trial of the Major War Criminals, Nuremberg, testimony of Baldur von Schirach (May 1946)
 [9] The Henry Ford (museum) and Benson Ford Research Center: Ford chronology, Model T production and prices
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
-PHOTOCREDITS
-🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Henry Ford's Mirror of America (Ford Motor Company films, 1914–1945); Ford Film Collection selects (NARA); Ford Motor Company footage (1920s–1930s); Henry Ford at Fair Lane newsreel footage; Willow Run Liberator Bomber Plant (1943); Berlin street scenes (1927); The Nazi Plan (1945); Why We Fight: The Nazis Strike (1943) and The Battle of Russia (1943); Your Job in Germany (1945); Postwar Germany (1947).
+🖼 Photos: Wikimedia Commons, Library of Congress and Bundesarchiv, public domain, except (author, license): Bundesarchiv Bild 119-1486 (CC BY-SA 3.0 DE); w_lemay (CC BY-SA 2.0); Doc.Heintz (CC BY-SA 3.0); Raimond Spekking, Stefan Oemisch, The Henry Ford (CC BY-SA 4.0); Armémuseum (Swedish Army Museum), Verein der Freunde und Förderer der Wehrtechnischen Studiensammlung (CC BY 4.0); Jerry Jones (copyrighted free use).
+🎵 Music: "Lightless Dawn", "Long Note Three", "Long Note Two" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #HenryFord #Holocaust #WW2 #TheDebtOfWar
 ```
