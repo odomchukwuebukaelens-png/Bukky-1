@@ -225,8 +225,8 @@ for b, s, d in zip(beats, starts, durs):
             total_d = sc["dur"]
             parts = [sc, sub]
             for n, extra in enumerate((br or {}).get("more", [])):
-                ex = {"id": f"{b['id']}{'cdefg'[n]}", "type": "photo", "params": {}, "start": 0, "dur": 0}
-                key = f"{b['id']:03d}{'cdefg'[n]}"
+                ex = {"id": f"{b['id']}{'cdefghijkl'[n]}", "type": "photo", "params": {}, "start": 0, "dur": 0}
+                key = f"{b['id']:03d}{'cdefghijkl'[n]}"
                 if "foot" in extra:
                     ex["type"] = "foot"
                     ex["media"], ex["aspect"] = make_clip(key, extra["foot"][0], extra["foot"][1], total_d / (len(br["more"]) + 2) + 0.5, extra.get("cropb", 0))
