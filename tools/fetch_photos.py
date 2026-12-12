@@ -26,7 +26,7 @@ def get(url):
 def search(q, n=6):
     params = {"action": "query", "format": "json", "generator": "search",
               "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": n,
-              "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1280}
+              "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 960}
     d = json.loads(get(API + "?" + urllib.parse.urlencode(params)))
     pages = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
@@ -63,7 +63,7 @@ if __name__ == "__main__":
                     if not valid(fn): os.remove(fn); print("bad img", q); continue
                 except Exception as e: print("dl fail", q, e); continue
             r["file"] = os.path.basename(fn)
-        cache.setdefault("__full__", {})[q] = True
+        if all(r.get("file") for r in res[:NDL]): cache.setdefault("__full__", {})[q] = True
         return q, res
     with cf.ThreadPoolExecutor(1) as ex:
         for q, res in ex.map(work, queries):

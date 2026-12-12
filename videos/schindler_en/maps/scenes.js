@@ -9,7 +9,7 @@ window.buildScenes = ({ C }) => {
   const lab = (text, ll, at, until, o = {}) => ({ type: 'lab', text, ll, at, until, ...o });
   const co = (text, at, until, o = {}) => ({ type: 'callout', text, at, until, size: 52, bg: RED, y: 150, ...o });
   return [
-    { seg: 'm1', cam: [['start', 18.2, 50.2, 2600], ['began', 19.9, 50.05, 9000, 2.2], ['west', 19.0, 50.2, 4200, 2.2], ['northwest', 17.6, 50.4, 3400, 2.4], ['southwest', 17.4, 50.1, 3200, 2.4]],
+    { seg: 'm1', cam: [['start', 18.2, 50.2, 6000], ['began', 19.9, 50.05, 32000, 2.2], ['west', 19.55, 50.1, 18000, 2.2], ['northwest', 18.1, 50.4, 11000, 2.4], ['southwest', 18.0, 50.25, 10500, 2.4]],
       items: [
         yr('1944'),
         ic('euro_city', L.KRK, 'began', 'end+0.5', { size: 70 }),
