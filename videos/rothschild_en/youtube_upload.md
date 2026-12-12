@@ -12,7 +12,61 @@ Three objects: a room in the Hotel Metropole, a palace on the Prinz-Eugen-Strass
 The Debt of War: history told through money. Every war sends someone the bill.
 
 ⏱ Chapters
-CHAPTERS
+0:00 Vienna, March 1938
+0:41 The price of one man
+1:29 The bill: $10 million or $21 million?
+2:08 Three objects
+2:42 Act 1: The name
+2:45 Frankfurt and the five sons
+3:44 The Waterloo myth
+4:45 The Nazi version
+5:08 The Creditanstalt crash, 1931
+5:47 Act 2: The hostage
+6:43 Register everything
+7:32 Object 1: A room in the Hotel Metropole
+8:36 What the Nazis wanted
+8:57 The Führer reserve
+9:42 The ironworks: Vítkovice
+10:29 The bargain
+11:09 The release
+11:31 The Vítkovice deal: £2.9 million
+12:16 Object 2: A palace on the Prinz-Eugen-Strasse
+12:43 Adolf Eichmann
+13:00 The conveyor belt
+13:22 The cost of leaving
+13:44 Kristallnacht in Vienna
+14:25 The rich pay for the poor
+15:09 Paris
+15:29 10 May 1940
+16:07 Stripped of France
+17:01 Ferrières
+17:20 Object 3: A painting by Vermeer
+17:45 The ERR
+18:23 The Jeu de Paume
+18:39 Rose Valland
+19:13 Hermann Göring
+19:32 The Führer Museum in Linz
+20:09 The vineyards
+20:27 Élisabeth de Rothschild and Ravensbrück
+21:03 London and Waddesdon
+21:42 The film "Die Rothschilds"
+22:21 Act 3: The reckoning
+22:25 Altaussee
+23:25 Berchtesgaden
+23:40 The Astronomer returns
+24:13 Vermont
+24:34 Vítkovice after the war
+25:32 Austria's story
+25:51 The export trap
+26:11 1954: the palace demolished
+27:14 1998
+27:52 The return, 1999
+28:26 1981
+28:48 The answer
+29:17 What the Nazis took
+29:55 Who could not pay
+30:13 The legend
+30:54 Epilogue
 
 📚 Sources
 [1] Niall Ferguson, The House of Rothschild, vol. 2: The World's Banker 1849–1999 (1999)
