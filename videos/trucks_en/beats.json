@@ -1,0 +1,850 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "BUDAPEST · APRIL 1944"
+  },
+  "text": "Budapest, April 1944. In a room at the Hotel Majestic, in the hills above the city, an SS officer sits behind a desk. Opposite him stands a Jewish man from Budapest named Joel Brand. The officer is Adolf Eichmann, the man who organises the deportation of the Jews of Europe. He has an offer to make."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "THE OFFER"
+  },
+  "text": "According to Brand's own account, Eichmann came straight to the point. He was prepared, he said, to sell one million Jews. Not for money. For goods. Blood for goods, goods for blood. Brand was to travel abroad, to the Jewish organisations and to the Allies, and bring back the answer."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE"
+  },
+  "text": "And Eichmann named the price. Ten thousand trucks, new and equipped for winter, which he promised would be used only on the Eastern Front, against the Soviet Union. Together with them, tons of coffee, tea, cocoa and soap. For every hundred Jews, one truck."
+ },
+ {
+  "id": 3,
+  "type": "photo",
+  "params": {
+   "q": "Joel Brand",
+   "cap": "Joel Brand",
+   "orig": "Joel Brand",
+   "sub": "Member of the Budapest Aid and Rescue Committee, sent abroad by Eichmann in May 1944"
+  },
+  "text": "Joel Brand was not a diplomat. He was a member of a small Zionist rescue committee in Budapest that smuggled refugees across borders and bribed officials. Now, overnight, he had become the messenger in the strangest negotiation of the Second World War."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · BUDAPEST · 1944",
+   "rows": "Jews offered:1,000,000;Trucks demanded:10,000;Price of one truck:100 human lives;Jews deported from Hungary, May–July 1944:about 437,000"
+  },
+  "text": "Here is the bill. One million lives. Ten thousand trucks. One truck for every hundred people. And while the offer was being discussed, the trains did not stop. Between May and July 1944, about four hundred and thirty-seven thousand Jews were deported from Hungary, most of them to Auschwitz."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "ONE MILLION JEWS FOR 10,000 TRUCKS",
+   "b": "THE DEAL NOBODY ACCEPTED"
+  },
+  "text": "One million Jews for ten thousand trucks. Why did nobody accept the deal?"
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "FOLLOW THE MONEY"
+  },
+  "text": "Today we will follow the price tag. The offer Eichmann made. The journey of the man who carried it. The governments that refused it. And the one deal that did go through, a train that left Budapest with more than sixteen hundred people, each of whom had been paid for."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A TRUCK EQUIPPED FOR WINTER;2 A TRAIN WITH 1,684 PASSENGERS;3 A COURTROOM IN JERUSALEM"
+  },
+  "text": "Three objects tell this story. A truck equipped for winter, the price of a hundred human beings. A train with sixteen hundred and eighty-four passengers. And a courtroom in Jerusalem, where years after the war, Jews put the rescue itself on trial."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "As always on this channel, we look at history through money. Most of the time, the Nazis took what they wanted without paying for it. But in 1944, with the war being lost, some of them began to treat human lives as something that could be sold. This is the story of what happened when the price was finally named."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE",
+   "b": "THE LAST JEWS OF EUROPE"
+  },
+  "text": "Act one. The last Jews of Europe."
+ },
+ {
+  "id": 10,
+  "type": "say",
+  "params": {
+   "t": "HUNGARY"
+  },
+  "text": "By the spring of 1944, most of the Jews of occupied Europe had already been murdered. Poland, the Netherlands, Greece, the Baltic states: one community after another had been destroyed. But in one country, a large Jewish population was still alive. Hungary."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "AN ALLY OF HITLER"
+  },
+  "text": "Hungary was an ally of Nazi Germany. It had passed its own anti-Jewish laws, pushed Jews out of the professions and the economy, and sent Jewish men into brutal labour battalions. Tens of thousands of Jews had already died. But the Hungarian government of Admiral Miklós Horthy had refused German demands to deport its Jews to the camps."
+ },
+ {
+  "id": 12,
+  "type": "photo",
+  "params": {
+   "q": "Miklós Horthy",
+   "cap": "Miklós Horthy",
+   "orig": "Horthy Miklós",
+   "sub": "Regent of Hungary, 1920–1944"
+  },
+  "text": "Horthy was no friend of the Jews. He had called himself an antisemite all his life. But he was a cautious politician. By 1943, he could see that Germany was going to lose the war, and his government had begun secret contacts with the Western Allies, looking for a way out."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "ABOUT 800,000"
+  },
+  "text": "Inside Hungary's borders, including the territories it had taken from its neighbours since 1938, lived around eight hundred thousand people that the state classified as Jews. It was the largest Jewish community left in Nazi-dominated Europe. In Budapest, there were Jewish banks, newspapers, theatres and synagogues. Life was hard, but it went on."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "KAMENETS-PODOLSKY · 1941"
+  },
+  "text": "Hungary had already shown what it was capable of. In the summer of 1941, its authorities rounded up thousands of Jews they classified as foreigners and expelled them across the border into German-occupied Ukraine. At the end of August 1941, near the town of Kamenets-Podolsky, German police units and their helpers shot more than twenty thousand Jews, most of them deportees from Hungary."
+ },
+ {
+  "id": 15,
+  "type": "say",
+  "params": {
+   "t": "19 MARCH 1944",
+   "date": "19 MARCH 1944",
+   "dat": "march",
+   "dnote": "HUNGARY"
+  },
+  "text": "Then, on the nineteenth of March 1944, Hitler lost patience. German troops occupied Hungary. Horthy stayed in office, but a new pro-German government was installed. And with the German army came a small team of SS specialists, led by Adolf Eichmann."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "THE SPECIALISTS"
+  },
+  "text": "Eichmann's team was small, no more than a couple of hundred men. They did not need more. The Hungarian gendarmerie and the Hungarian state did most of the work for them. Within weeks, Jews were forced to wear the yellow star. Their businesses were closed, their bank accounts frozen, their radios, cars and telephones confiscated."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "THE JEWISH COUNCIL"
+  },
+  "text": "On the day after the invasion, the SS ordered the Jewish leaders of Budapest to form a Jewish Council. Eichmann met its members and told them to stay calm. Nothing would happen to the Jews, he said, if they obeyed orders. It was the same method he had used in Vienna, Prague and Amsterdam: reassure the victims, and use their own leaders to pass on the orders."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "THE GHETTOS"
+  },
+  "text": "In April, in the provinces, the Jews were driven into ghettos: brick factories, timber yards, empty fields. Their homes were sealed and their property was listed. Gendarmes interrogated and tortured Jews to make them reveal where they had hidden money and jewellery. The plunder came first. The deportations would follow."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "THE INVENTORY"
+  },
+  "text": "Every Jewish family had to declare its property. Money above a small sum had to be handed in. Jewellery, gold and valuables were collected at banks and police stations. Shops and workshops were sealed, their stock listed, and their keys handed to the authorities. The Hungarian state treated the property of its Jewish citizens as its own, even before their owners were gone."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "THE COMMITTEE"
+  },
+  "text": "In Budapest, a small group of Jewish activists watched all this with growing terror. They called themselves the Aid and Rescue Committee. For two years, they had helped Jewish refugees from Poland and Slovakia escape to Hungary, paying smugglers and bribing officials. Among its leaders were a journalist and lawyer named Rudolf Kasztner, and Joel Brand."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "THE SLOVAK PRECEDENT"
+  },
+  "text": "They believed something that may sound strange today: that some SS officers could be bought. In Slovakia, Jewish leaders had paid bribes to an SS officer, Dieter Wisliceny, in 1942, and deportations from Slovakia had stopped for two years. Historians still argue whether the money had anything to do with it. But the rescuers in Budapest believed it had."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "WISLICENY"
+  },
+  "text": "And now Wisliceny was in Budapest, as a member of Eichmann's team. In early April 1944, the committee made contact with him. They offered money, a great deal of money, in exchange for a promise: no ghettos, no deportations. The SS took the first payments. The ghettos were set up anyway."
+ },
+ {
+  "id": 23,
+  "type": "title",
+  "params": {
+   "a": "OBJECT ONE",
+   "b": "A TRUCK EQUIPPED FOR WINTER"
+  },
+  "text": "Object one. A truck equipped for winter."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "25 APRIL 1944",
+   "date": "25 APRIL 1944",
+   "dat": "april",
+   "dnote": "BUDAPEST"
+  },
+  "text": "On the twenty-fifth of April 1944, Joel Brand was summoned to meet Eichmann. What happened in that room is known mainly from Brand's own testimony, given after the war and repeated at Eichmann's trial in Jerusalem in 1961. Eichmann, he said, asked him what he wanted to save: women who could bear children, men who could work, old people, children?"
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "BLOOD FOR GOODS"
+  },
+  "text": "The offer was called, in German, Blut gegen Ware. Blood for goods. In the days that followed, the terms became more precise. Ten thousand trucks. Two hundred tons of tea, eight hundred tons of coffee, two million cases of soap and other goods. In return, according to Brand, a million Jews would be allowed to leave, to anywhere except Palestine, so as not to anger Hitler's Arab allies."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "THE DOWN PAYMENT"
+  },
+  "text": "According to Brand, Eichmann also offered a gesture of good faith. If the Allies agreed in principle, he would release a first group of Jews before any goods were delivered, and the rest would follow as the trucks arrived. But Brand had to hurry. The deportations, Eichmann made clear, would begin while he was away."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "WHO WAS BEHIND IT?"
+  },
+  "text": "Eichmann did not invent the offer himself. It almost certainly came from Heinrich Himmler, the head of the SS. By 1944, Himmler knew that Germany was losing. Through secret channels, he was looking for contacts with the Western Allies, perhaps for a separate peace that would let Germany keep fighting the Soviet Union. A deal over the Jews could open that door."
+ },
+ {
+  "id": 28,
+  "type": "say",
+  "params": {
+   "t": "A WEDGE"
+  },
+  "text": "That is why the trucks were to be used only in the East. The offer was designed to divide the Allies. If Britain and America sent trucks to the German army, they would be helping it to fight their own ally, Stalin. If they refused, the Nazis could say that the Allies did not want the Jews either. Either way, the SS would gain something."
+ },
+ {
+  "id": 29,
+  "type": "say",
+  "params": {
+   "t": "THE COMPANION"
+  },
+  "text": "Brand did not travel alone. The SS sent with him a strange companion, a smuggler and multiple agent named Bandi Grosz, who worked for several intelligence services at once. Grosz had his own secret mission: to put out feelers for a meeting between SS officers and Allied officials. Brand's mission and Grosz's mission were tied together from the start."
+ },
+ {
+  "id": 30,
+  "type": "say",
+  "params": {
+   "t": "19 MAY 1944",
+   "date": "19 MAY 1944",
+   "dat": "may",
+   "dnote": "VIENNA → ISTANBUL"
+  },
+  "text": "On the nineteenth of May 1944, Brand and Grosz flew from Vienna to Istanbul in a German aircraft. Neutral Turkey was the only place where Jewish organisations, Allied diplomats and German agents all worked side by side. Brand expected to meet the leaders of the Jewish Agency for Palestine and carry the offer straight to the Allies."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "ISTANBUL"
+  },
+  "text": "It did not go as he hoped. The senior leaders he expected were not there, and the Jewish Agency's representatives in Istanbul could do little without permission from Jerusalem and London. The Turkish authorities threatened to send him back. Days passed. Brand understood that every day he waited, more trains were leaving Hungary."
+ },
+ {
+  "id": 32,
+  "type": "foot",
+  "params": {
+   "q": "Hungarian Jews deportation 1944 train",
+   "tag": "DEPORTATION TRAIN · 1944"
+  },
+  "text": "Because by then the deportations had begun. On the fifteenth of May 1944, the first trains left the ghettos of eastern Hungary for Auschwitz. Every day, around three or four trains, each crammed with three thousand people or more, crossed the border into occupied Poland."
+ },
+ {
+  "id": 33,
+  "type": "say",
+  "params": {
+   "t": "ZONE BY ZONE"
+  },
+  "text": "The country was divided into zones, and they were emptied one after another. First Carpathian Ruthenia and northern Transylvania, in the north-east, where many of the poorest and most religious Jewish communities lived. Then northern Hungary, then the south and the west, and finally the towns around Budapest. The capital itself was to be last."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "THE FASTEST DEPORTATION"
+  },
+  "text": "It was the fastest deportation of the Holocaust. In less than eight weeks, about four hundred and thirty-seven thousand Jews were sent away from Hungary. At Auschwitz, a new railway spur had been built into the camp so that the trains could run right up to the gas chambers. Most of those who arrived were murdered within hours."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "THE AUSCHWITZ ALBUM"
+  },
+  "text": "We know what the arrivals looked like, because the SS photographed them. In May and June 1944, SS photographers at Auschwitz-Birkenau took almost two hundred pictures of a transport of Hungarian Jews: families stepping down from the wagons, the selection on the ramp, women and children walking towards the gas chambers. The photographs survived in an album, found after the war by a survivor named Lili Jacob, who recognised her own family in it."
+ },
+ {
+  "id": 36,
+  "type": "ledger",
+  "params": {
+   "title": "HUNGARY · 15 MAY – 9 JULY 1944",
+   "rows": "Days of deportations:about 55;Deportation trains:about 147;Jews deported:about 437,000;Murdered on arrival at Auschwitz:the majority"
+  },
+  "text": "The numbers are in the German records. About one hundred and forty-seven trains. About four hundred and thirty-seven thousand people. The great majority were murdered on arrival. Their property stayed behind in Hungary: homes, shops, furniture, savings, wedding rings. Much of it was taken by the Hungarian state and by their neighbours."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "ALEPPO"
+  },
+  "text": "In Istanbul, Brand was told that a senior Jewish Agency leader, Moshe Shertok, would meet him in Syria, which was under British control. Brand set out by train. On the seventh of June 1944, at the railway station in Aleppo, British officers arrested him. He would not see Budapest again during the war."
+ },
+ {
+  "id": 38,
+  "type": "say",
+  "params": {
+   "t": "SHERTOK"
+  },
+  "text": "Shertok did meet him in Aleppo, in British custody, and spent hours listening to his story. He believed Brand was telling the truth, and that the offer, however monstrous, might buy time. He travelled to London to press the British government. But Brand himself was taken to Cairo and held there for months, while the Allies decided what to do."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "THE ALLIES DECIDE"
+  },
+  "text": "The British and the Americans studied the offer. The Soviet Union was informed, and opposed any negotiation. In London, the government saw the proposal as a Nazi trick to divide the Allies, and an impossible one: sending ten thousand trucks to the German army was out of the question. There was also an unspoken fear. What would be done with a million refugees, in the middle of the war?"
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "IRA HIRSCHMANN"
+  },
+  "text": "Not everyone dismissed it. In June 1944, Ira Hirschmann, the representative of the American War Refugee Board in Turkey, interviewed Brand in Cairo. He came away convinced that Brand was honest, and that the offer, whatever the Nazis' real motives, might be used to stall the deportations. He urged Washington to keep the channel open."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "THE SOVIET VETO"
+  },
+  "text": "But the decision was not America's alone. The Soviet government, informed of the offer, replied that it considered any talks with the Germans on this subject impermissible. For Moscow, the trucks were not an abstraction. They would be used against the Red Army. For London and Washington, keeping the alliance with Stalin came first."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "\"A MILLION JEWS\""
+  },
+  "text": "Brand later claimed that a British official in Cairo had said exactly that: what shall I do with a million Jews? Brand believed the man was Lord Moyne, the British Minister in the Middle East. The story has been repeated many times, but it has never been confirmed. Whoever said it, the words captured the real problem. No country was offering to take them."
+ },
+ {
+  "id": 43,
+  "type": "say",
+  "params": {
+   "t": "THE LEAK"
+  },
+  "text": "In July 1944, the story reached the press. The BBC and British newspapers reported the offer and condemned it as a monstrous attempt at blackmail. Any hope of using the negotiations to buy time was over. In public, the Allies had said no."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "CHURCHILL"
+  },
+  "text": "In London, Winston Churchill read the reports from Hungary. On the eleventh of July 1944, he wrote to his Foreign Secretary, Anthony Eden, that what was happening was probably the greatest and most horrible crime ever committed in the whole history of the world. But he also wrote that there should be no negotiations with the Nazis on the subject."
+ },
+ {
+  "id": 45,
+  "type": "say",
+  "params": {
+   "t": "THE AUSCHWITZ REPORT"
+  },
+  "text": "At the same moment, the world was learning exactly what happened at Auschwitz. In April 1944, two prisoners, Rudolf Vrba and Alfred Wetzler, had escaped from the camp and written a detailed report on the gas chambers. In June and July, its contents reached Switzerland, London and Washington, and appeared in newspapers."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "THE COST OF A BOMB"
+  },
+  "text": "Jewish organisations asked the Allies to bomb the railway lines from Hungary to Auschwitz, or the gas chambers themselves. The requests were turned down. In August 1944, the United States War Department replied that such an operation would divert air power needed elsewhere. American bombers were already attacking industrial targets only a few kilometres from the gas chambers."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "7 JULY 1944"
+  },
+  "text": "In the end, it was not the Allies who stopped the trains to Auschwitz. Under pressure from neutral countries, the Pope, the King of Sweden and President Roosevelt, and after an American air raid on Budapest, Horthy ordered the deportations to stop in early July 1944. The Jews of the countryside were gone. But about two hundred thousand Jews in Budapest were still alive."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "THE HORTHY OFFER"
+  },
+  "text": "Later that month, the Hungarian government made an offer of its own through the International Red Cross. Jews holding visas for other countries, and several thousand children, would be allowed to leave Hungary. Britain and the United States accepted in principle. But the Germans had to agree to let them pass, and they demanded that the rest of Budapest's Jews be handed over in return. Almost no one left."
+ },
+ {
+  "id": 49,
+  "type": "title",
+  "params": {
+   "a": "ACT TWO",
+   "b": "THE PRICE LIST"
+  },
+  "text": "Act two. The price list."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "THE OTHER NEGOTIATOR"
+  },
+  "text": "While Brand waited in Istanbul and Cairo, the negotiations in Budapest went on without him. Rudolf Kasztner, his colleague on the rescue committee, kept meeting the SS. And Kasztner found a new partner, more interested in money than in trucks: an SS officer named Kurt Becher."
+ },
+ {
+  "id": 51,
+  "type": "photo",
+  "params": {
+   "q": "Kurt Becher SS",
+   "cap": "Kurt Becher",
+   "orig": "Kurt Andreas Ernst Becher",
+   "sub": "SS officer, Himmler's economic agent in Hungary, 1944"
+  },
+  "text": "Becher had come to Hungary as Himmler's economic agent, to buy horses and equipment for the SS. He soon found a much bigger prize. Becher's speciality was simple. He turned Jewish property into SS property, and he was willing to turn Jewish lives into a source of income."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "THE WEISS WORKS"
+  },
+  "text": "In May 1944, Becher made a deal with one of the richest families in Hungary, the owners of the Weiss Manfréd works, the largest industrial company in the country, which made steel, aircraft and weapons. The families were Jewish or of Jewish origin. In exchange for handing control of their industrial empire to the SS, about forty-five family members were allowed to leave for Portugal and Switzerland."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "A PRECEDENT"
+  },
+  "text": "For Himmler, it was a remarkable deal. The SS gained control of one of the biggest arms factories in Central Europe, without asking Hitler or the German state. For the families, it was their lives in exchange for everything they owned. And for Kasztner, it was proof that the SS would sell Jews, if the price was right."
+ },
+ {
+  "id": 54,
+  "type": "title",
+  "params": {
+   "a": "OBJECT TWO",
+   "b": "A TRAIN WITH 1,684 PASSENGERS"
+  },
+  "text": "Object two. A train with sixteen hundred and eighty-four passengers."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "THE LIST"
+  },
+  "text": "Kasztner's goal was a single train. Eichmann had agreed, as a sign of good will in the Brand negotiations, to let a group of Jews leave Hungary. The number grew from a few hundred to more than sixteen hundred. Now someone had to decide who would get a place. That job fell to Kasztner and his committee."
+ },
+ {
+  "id": 56,
+  "type": "say",
+  "params": {
+   "t": "WHO GOT A SEAT"
+  },
+  "text": "The list was a portrait of a community. There were Zionist youth leaders and orthodox rabbis, among them the Rebbe of Satmar, Joel Teitelbaum. There were doctors, writers, artists and scientists, refugees from Poland and Slovakia, orphans. There were many people from Kasztner's home town of Kolozsvár, today Cluj in Romania. And there were members of his own family."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "KOLOZSVÁR"
+  },
+  "text": "The choice was agonising, and it still divides people today. From Kolozsvár, Kasztner's home town, about three hundred and eighty-eight people were brought to Budapest to join the train. The other Jews of the Kolozsvár ghetto, around eighteen thousand men, women and children, were deported to Auschwitz in May and June 1944."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "$1,000 A HEAD"
+  },
+  "text": "And there was a price. Becher demanded about one thousand dollars per person. Most passengers could not pay anything. So around one hundred and fifty places were sold to wealthy families at much higher prices, to pay for the rest. The money, gold, jewellery and foreign currency was collected and handed over to the SS, in suitcases."
+ },
+ {
+  "id": 59,
+  "type": "ledger",
+  "params": {
+   "title": "THE KASZTNER TRAIN · 1944",
+   "rows": "Departure from Budapest:30 June 1944;Passengers:about 1,684;Price set by the SS:about $1,000 per person;Paid in:cash, gold, diamonds and securities"
+  },
+  "text": "Here is the bill. About sixteen hundred and eighty-four people. A price of about one thousand dollars a head. Cash, gold, diamonds and securities, packed into suitcases. It was, in the most literal sense, a ransom."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "30 JUNE 1944",
+   "date": "30 JUNE 1944",
+   "dat": "june",
+   "dnote": "BUDAPEST"
+  },
+  "text": "On the night of the thirtieth of June 1944, the train left Budapest. The passengers had been told it would take them to a neutral country, perhaps Spain. Instead, after days of travelling through Austria and Germany, it stopped somewhere they had all heard of with dread: a concentration camp."
+ },
+ {
+  "id": 61,
+  "type": "foot",
+  "params": {
+   "q": "Bergen-Belsen 1945 camp",
+   "tag": "BERGEN-BELSEN · GERMANY"
+  },
+  "text": "The train had been sent to Bergen-Belsen, in northern Germany. The passengers were held in a special section of the camp, separated from the other prisoners. They were not gassed, and they were not sent to work. They were hostages, kept as a guarantee while the SS waited to see what more money the negotiations would bring."
+ },
+ {
+  "id": 62,
+  "type": "say",
+  "params": {
+   "t": "THE HUNGARIAN CAMP"
+  },
+  "text": "In the Hungarian camp at Bergen-Belsen, the passengers lived in barracks behind barbed wire. They were hungry and frightened, but they were alive. They organised lessons for the children, lectures and religious services. Around them, in the rest of the camp, other prisoners were dying of starvation and disease. Every week, they did not know whether the SS would let them go, or send them east."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "THE BRIDGE AT ST MARGRETHEN"
+  },
+  "text": "The negotiations moved to the Swiss border. From August 1944, Becher met a Swiss Jewish representative, Saly Mayer of the American Jewish Joint Distribution Committee, on a bridge at St Margrethen, between Switzerland and Austria. The SS wanted goods and money. Mayer's strategy was to talk, promise and delay, without ever paying for the trucks."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "TO SWITZERLAND"
+  },
+  "text": "In August 1944, a first group of three hundred and eighteen passengers from Bergen-Belsen was released to Switzerland. In December, the rest of the train followed. Almost all of the Kasztner train passengers survived the war. In a year when hundreds of thousands of Hungarian Jews were murdered, sixteen hundred people had been bought out of the Holocaust."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "THE WAR REFUGEE BOARD"
+  },
+  "text": "The Americans knew about the talks. In January 1944, President Roosevelt had created the War Refugee Board, the first American agency with the task of rescuing Jews. Its representative in Switzerland, Roswell McClelland, even met Becher in November 1944. The United States did not pay a ransom. But it allowed the talks to continue, because every week of talking might mean lives saved."
+ },
+ {
+  "id": 66,
+  "type": "say",
+  "params": {
+   "t": "THE SWISS ACCOUNT"
+  },
+  "text": "To keep Becher talking, Saly Mayer needed something to show him. In early 1945, the American government allowed the Joint Distribution Committee to transfer five million dollars to Switzerland, about twenty million Swiss francs, to be used as a bargaining chip. The money was shown, discussed and promised. It was never handed to the SS."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "15 OCTOBER 1944",
+   "date": "15 OCTOBER 1944",
+   "dat": "october",
+   "dnote": "BUDAPEST"
+  },
+  "text": "In Budapest, the worst was not over. On the fifteenth of October 1944, Horthy announced that Hungary was leaving the war. The Germans arrested him, and the next day handed power to the Arrow Cross, the Hungarian fascist party. Its gangs began to murder Jews in the streets of Budapest and shoot them into the Danube."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "THE DEATH MARCHES"
+  },
+  "text": "Eichmann returned to the city. With the trains no longer available, in November 1944 tens of thousands of Budapest Jews were forced to march on foot towards the Austrian border, to dig fortifications for the Reich. Thousands died on the road from cold, hunger and shooting."
+ },
+ {
+  "id": 69,
+  "type": "photo",
+  "params": {
+   "q": "Raoul Wallenberg",
+   "cap": "Raoul Wallenberg",
+   "orig": "Raoul Gustaf Wallenberg",
+   "sub": "Swedish diplomat in Budapest, 1944–1945"
+  },
+  "text": "In those months, a different kind of paper saved lives. Diplomats from neutral countries, among them the Swedish diplomat Raoul Wallenberg and the Swiss consul Carl Lutz, issued protective passports and set up safe houses under their flags. Those documents cost almost nothing to print. Tens of thousands of Jews in Budapest survived behind them."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "THE CHILDREN'S HOMES"
+  },
+  "text": "Jews also rescued Jews. Young members of Zionist youth movements forged thousands of documents and smuggled people out of the ghetto. Under the protection of the International Red Cross, the Jewish engineer Ottó Komoly organised children's homes across Budapest, where thousands of children were hidden and fed during the worst months of the Arrow Cross terror."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "CARL LUTZ"
+  },
+  "text": "Carl Lutz, the Swiss vice-consul, had been issuing protective letters since the spring. He turned a building in Budapest, a former glass warehouse known as the Glass House, into a refuge where thousands of Jews sheltered. The Arrow Cross raided some safe houses and dragged people to the river. But the diplomats kept writing papers, and some of the killers respected them."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "THE SHOES ON THE DANUBE"
+  },
+  "text": "Today, on the bank of the Danube in Budapest, there is a memorial made of sixty pairs of iron shoes: men's shoes, women's shoes, children's shoes. They mark the place where Arrow Cross militiamen made Jews take off their shoes before shooting them into the river. Shoes were valuable in the winter of 1944. The victims were not."
+ },
+ {
+  "id": 73,
+  "type": "say",
+  "params": {
+   "t": "LIBERATION"
+  },
+  "text": "In January and February 1945, the Soviet army took Budapest after a long and terrible siege. More than one hundred thousand Jews were still alive in the city. But in all, around half a million Hungarian Jews had been murdered. The million Jews that Eichmann had offered to sell were, for the most part, already dead."
+ },
+ {
+  "id": 74,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE",
+   "b": "THE RECKONING"
+  },
+  "text": "Act three. The reckoning."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "THE GOLD TRAIN"
+  },
+  "text": "The plunder of the Hungarian Jews did not end with the deportations. In December 1944, as the Red Army approached Budapest, a train left Hungary for the west, loaded with property taken from Jews: gold, jewellery, watches, paintings, carpets, silver and furs. It became known as the Hungarian Gold Train."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "CAPTURED IN AUSTRIA"
+  },
+  "text": "In May 1945, American troops took control of the train in Austria. The valuables were stored in warehouses near Salzburg. But they were never returned to their owners. Some items were taken by American officers to furnish their homes and offices. Much of the rest was sold, and the proceeds went to international aid for refugees."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "2005"
+  },
+  "text": "More than fifty years later, Hungarian Holocaust survivors in the United States sued the American government. In 2005, the case was settled. The United States agreed to pay twenty-five and a half million dollars, to be spent on care for elderly Hungarian survivors, and to acknowledge publicly what had happened to the train."
+ },
+ {
+  "id": 78,
+  "type": "say",
+  "params": {
+   "t": "HIMMLER'S LAST DEALS"
+  },
+  "text": "In the last months of the war, Himmler went on trying to trade Jews for money and for contacts with the West. In February 1945, after negotiations with a former Swiss president, Jean-Marie Musy, a train carrying about twelve hundred Jews from the Theresienstadt ghetto arrived in Switzerland. As part of the deal, five million Swiss francs were deposited in a Swiss bank account."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "21 APRIL 1945"
+  },
+  "text": "In April 1945, with Berlin surrounded, Himmler even met a representative of the World Jewish Congress, Norbert Masur, at a farmhouse north of Berlin. He promised to release Jewish women from the Ravensbrück camp, and some were taken to Sweden. Nine days later, Hitler was dead. The SS had run out of time to sell what was left."
+ },
+ {
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "KURT BECHER"
+  },
+  "text": "And what happened to the men who set the prices? Kurt Becher was arrested after the war. He was never put on trial. He told the Allies that he had saved Jews, and at Nuremberg, a sworn statement in his favour was submitted by an unexpected witness: Rudolf Kasztner. Becher was released, and became a wealthy businessman in the grain trade in Bremen."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "WHY KASZTNER?"
+  },
+  "text": "Why did Kasztner help him? He said that Becher had saved lives at the end of the war, and that he was keeping a promise. His critics said he was protecting a business partner, a man who had taken Jewish valuables for the SS. That statement would come back to destroy him."
+ },
+ {
+  "id": 82,
+  "type": "title",
+  "params": {
+   "a": "OBJECT THREE",
+   "b": "A COURTROOM IN JERUSALEM"
+  },
+  "text": "Object three. A courtroom in Jerusalem."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "THE PAMPHLET"
+  },
+  "text": "In 1952, in the new State of Israel, an elderly Hungarian immigrant named Malchiel Gruenwald published a pamphlet accusing Rudolf Kasztner, then a government official, of collaboration with the Nazis. Kasztner, he wrote, had saved his family and friends, and kept silent while the rest of Hungary's Jews were sent to their deaths."
+ },
+ {
+  "id": 84,
+  "type": "say",
+  "params": {
+   "t": "THE LIBEL CASE"
+  },
+  "text": "Because Kasztner was a government employee, the State of Israel sued Gruenwald for criminal libel. The trial began in 1954. But Gruenwald's lawyer, Shmuel Tamir, turned it around. Week by week, the courtroom became a trial not of the pamphlet, but of Kasztner himself, of the negotiations, of the train, and of the Jewish leadership that had failed to save the Jews of Europe."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "THE QUESTION"
+  },
+  "text": "The central question was terrible. Kasztner had known, by the spring of 1944, what deportation to Auschwitz meant. Did the leaders who negotiated with the SS warn the Jews in the ghettos to resist, to flee, to hide? Or did they keep quiet, so as not to endanger the deal, while the trains filled up? Historians still debate how much a warning could have changed."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "22 JUNE 1955",
+   "date": "22 JUNE 1955",
+   "dat": "june",
+   "dnote": "JERUSALEM"
+  },
+  "text": "On the twenty-second of June 1955, Judge Benjamin Halevi gave his verdict. He found that most of Gruenwald's accusations had been proved. And he used a phrase that became famous in Israel: by accepting the Nazis' gift of the train, Kasztner had sold his soul to the devil. The verdict shook the government, which soon fell."
+ },
+ {
+  "id": 87,
+  "type": "say",
+  "params": {
+   "t": "3 MARCH 1957"
+  },
+  "text": "The state appealed. But Kasztner did not live to see the result. On the night of the third of March 1957, he was shot outside his home in Tel Aviv by young men linked to a right-wing underground group. He died twelve days later. In January 1958, Israel's Supreme Court overturned most of the verdict against him."
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "A NATION'S QUESTION"
+  },
+  "text": "The Kasztner affair forced the young State of Israel to face a painful question: what should the Jewish leaders of Europe have done, faced with an enemy determined to murder them all? Negotiate, bribe, warn, resist? Survivors accused leaders, and leaders defended themselves. The debate has never really ended."
+ },
+ {
+  "id": 89,
+  "type": "say",
+  "params": {
+   "t": "JOEL BRAND"
+  },
+  "text": "Joel Brand, the messenger, was released by the British in the autumn of 1944 and settled in Palestine, later Israel. He spent the rest of his life convinced that the offer had been a real chance, and that the Allies and the Jewish leadership had thrown it away. He wrote a book about it, called Advocate for the Dead. In 1964, he died in Germany, where he had travelled to give evidence against members of Eichmann's staff."
+ },
+ {
+  "id": 90,
+  "type": "photo",
+  "params": {
+   "q": "Adolf Eichmann trial 1961",
+   "cap": "Adolf Eichmann on trial · Jerusalem · 1961",
+   "orig": "Otto Adolf Eichmann",
+   "sub": "Captured in Argentina in 1960, executed in Israel in 1962"
+  },
+  "text": "And Eichmann himself? He escaped to Argentina. In 1960, Israeli agents captured him in Buenos Aires and brought him to Jerusalem. In 1961, at his trial, Joel Brand stood in the witness box and told the court about the offer of a million lives for ten thousand trucks. Eichmann was sentenced to death and hanged in 1962."
+ },
+ {
+  "id": 91,
+  "type": "ledger",
+  "params": {
+   "title": "THE FINAL LEDGER",
+   "rows": "Lives offered for trucks:1,000,000;Trucks delivered:0;Lives bought on the Kasztner train:about 1,684;U.S. settlement for the Gold Train (2005):$25.5 million"
+  },
+  "text": "Here is the final ledger. One million lives offered. Not a single truck delivered. About sixteen hundred and eighty-four lives bought for cash. And sixty years later, twenty-five and a half million dollars paid by the United States for property that had been stolen from the dead."
+ },
+ {
+  "id": 92,
+  "type": "title",
+  "params": {
+   "a": "THE ANSWER",
+   "b": "WHY DID NOBODY ACCEPT THE DEAL?"
+  },
+  "text": "So why did nobody accept the deal?"
+ },
+ {
+  "id": 93,
+  "type": "say",
+  "params": {
+   "t": "WAS IT REAL?"
+  },
+  "text": "First, because it may never have been a real offer. Most historians believe that Himmler used the Jews as bait, to open a channel to the West and split the Allies. Eichmann kept deporting while the talks went on. Even if trucks had arrived, there is no reason to believe a million people would have been released."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "EICHMANN'S VERSION"
+  },
+  "text": "At his trial in Jerusalem, Eichmann himself confirmed that the offer had come from above, from Himmler. He insisted he had only been a messenger, a small official following orders. The court did not believe him. It found that Eichmann had pushed the deportations from Hungary forward with energy and zeal, while the talks about trucks were still going on."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "TRUCKS FOR THE WEHRMACHT"
+  },
+  "text": "Second, because the price was impossible. In 1944, Britain and America were fighting their way across France and Italy, at a terrible cost in lives. They had promised Stalin there would be no separate deals with Germany. To send ten thousand trucks to the German army, in the middle of the war, was something no Allied government would ever do."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "NOWHERE TO GO"
+  },
+  "text": "But there is a third reason, and it is the hardest one. Even if the trucks were never possible, other ways to save Jews were. Visas. Open borders. Places of refuge. Bombing the railway lines. Few countries wanted to take large numbers of Jewish refugees, in 1944 or before. The question \"what shall I do with a million Jews?\" was not only one man's words. It was a policy."
+ },
+ {
+  "id": 97,
+  "type": "say",
+  "params": {
+   "t": "WHAT MONEY COULD BUY"
+  },
+  "text": "And yet, money did buy some lives. The Weiss family bought theirs with a steelworks. The Kasztner train bought sixteen hundred lives with suitcases of gold and diamonds. Negotiations that dragged on for months, with promises that were never kept, may have saved more. Every one of those lives was paid for by Jews, out of their own pockets."
+ },
+ {
+  "id": 98,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE"
+  },
+  "text": "In the spring of 1944, Adolf Eichmann named a price for a human being: one hundredth of a truck. The world did not pay it. Perhaps it could not. But the real tragedy of the offer is not that the price was too high. It is that, by 1944, almost nobody was willing to take the people who were being sold."
+ },
+ {
+  "id": 99,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "Every war sends a bill. In Hungary in 1944, the bill was paid in full, by the people who had no say in the deal: four hundred and thirty-seven thousand men, women and children on the trains, while the rest of the world was still arguing about the trucks."
+ }
+]
