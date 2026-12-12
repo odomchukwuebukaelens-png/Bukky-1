@@ -52,7 +52,7 @@
  },
  {
   "id": 6,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE JEWS OF EUROPE"
   },
@@ -466,9 +466,12 @@
  },
  {
   "id": 50,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE APPARITION IN A BLACK CAFTAN"
+   "t": "THE APPARITION IN A BLACK CAFTAN",
+   "cap": "Leopoldstadt",
+   "orig": "Vienna-Leopoldstadt",
+   "sub": "the Jewish quarter, c. 1910"
   },
   "text": "In Mein Kampf, Hitler describes a moment of revelation. Walking through the inner city one day, he wrote, he suddenly encountered an apparition in a black caftan with black curls. Is this a Jew, he asked himself. Is this a German? He began to read antisemitic pamphlets, and step by step, he claimed, he became an antisemite. Vienna, he wrote, was the hardest school of his life."
  },
@@ -659,9 +662,12 @@
  },
  {
   "id": 71,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE GEMLICH LETTER · 16 SEPTEMBER 1919"
+   "t": "THE GEMLICH LETTER · 16 SEPTEMBER 1919",
+   "cap": "Munich, 1919",
+   "orig": "Munich, 1919",
+   "sub": "armed volunteers in the streets"
   },
   "text": "On the sixteenth of September 1919, Captain Mayr asked Hitler to answer a letter from a soldier named Adolf Gemlich, who wanted to know the army's position on the Jewish question. Hitler's reply is the first surviving document in which he writes about the Jews. It is chilling to read, because almost everything that followed is already there."
  },
@@ -743,9 +749,12 @@
  },
  {
   "id": 80,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE RUSSIAN ÉMIGRÉS"
+   "t": "THE RUSSIAN ÉMIGRÉS",
+   "cap": "Max Erwin von Scheubner-Richter",
+   "orig": "Max Erwin von Scheubner-Richter",
+   "sub": "Baltic German, early Nazi fundraiser"
   },
   "text": "Munich was full of refugees from the Russian Revolution: aristocrats, officers and Baltic Germans who had lost everything. They brought with them the bitter antisemitism of the Russian right, and the conviction that the revolution had been a Jewish crime. One of them, Max Erwin von Scheubner-Richter, raised money for the party and became one of Hitler's closest advisers. He was shot dead at Hitler's side in November 1923."
  },
@@ -1001,7 +1010,7 @@
  },
  {
   "id": 109,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE MADAGASCAR PLAN"
   },
@@ -1127,7 +1136,7 @@
  },
  {
   "id": 123,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE LAST WORDS"
   },
@@ -1153,7 +1162,7 @@
  },
  {
   "id": 126,
-  "type": "photo",
+  "type": "say",
   "params": {
    "t": "NOT ONE CAUSE"
   },

@@ -41,13 +41,44 @@
    }
   ]
  },
+ "6": {
+  "file": "Worms_synagogue_Rashi_0.jpg",
+  "title": "File:Anbau des vormaligen Frauenbethauses der Synagoge Worms (a).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAnbau_des_vormaligen_Frauenbethauses_der_Synagoge_Worms_%28a%29.jpg",
+  "license": "?",
+  "artist": "?",
+  "closeup": 1,
+  "more": [
+   {
+    "foot": [
+     "prelude42.mp4",
+     928
+    ]
+   },
+   {
+    "file": "Worms_synagogue_Rashi_1.jpg",
+    "title": "File:V10p325001 Rashi Synagogue.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AV10p325001_Rashi_Synagogue.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
+ },
  "7": {
   "file": "medieval_Jews_pointed_hat_manuscript_0.jpg",
   "title": "File:German - Crucifixion - Walters 5352.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AGerman_-_Crucifixion_-_Walters_5352.jpg",
   "license": "Public domain",
   "artist": "?",
-  "closeup": 1
+  "closeup": 1,
+  "more": [
+   {
+    "foot": [
+     "prelude42.mp4",
+     936
+    ]
+   }
+  ]
  },
  "9": {
   "file": "Jewish_badge_medieval_0.jpg",
@@ -473,7 +504,16 @@
   "title": "File:Eduard Bloch (1872-1945).jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AEduard_Bloch_%281872-1945%29.jpg",
   "license": "Public domain",
-  "artist": "?"
+  "artist": "?",
+  "more": [
+   {
+    "file": "Eduard_Bloch_1.jpg",
+    "title": "File:Bundesarchiv Bild 146-1975-096-33A, Dr. Eduard Bloch in Arztpraxis.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1975-096-33A%2C_Dr._Eduard_Bloch_in_Arztpraxis.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "39": {
   "file": "r_Central_Office_for_Jewish_Emigration_Vienna_0.jpg",
@@ -492,23 +532,24 @@
   "closeup": 1
  },
  "41": {
-  "file": "r_Sigmund_Freud_1900_0.jpg",
-  "title": "File:Sigmund freud um 1905.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ASigmund_freud_um_1905.jpg",
+  "file": "r_Ringstrasse_Vienna_1900_2.jpg",
+  "title": "File:6336 P.Z. Francis Joseph Quay, Vienna, Austria-Hungary, 1890s.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A6336_P.Z._Francis_Joseph_Quay%2C_Vienna%2C_Austria-Hungary%2C_1890s.jpg",
   "license": "Public domain",
   "artist": "?",
+  "closeup": 1,
   "more": [
    {
-    "file": "r_Gustav_Mahler_1907_2.jpg",
-    "title": "File:Gustav Mahler 1904 01.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AGustav_Mahler_1904_01.jpg",
+    "file": "r_Sigmund_Freud_1900_0.jpg",
+    "title": "File:Sigmund freud um 1905.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASigmund_freud_um_1905.jpg",
     "license": "Public domain",
     "artist": "?"
    },
    {
-    "file": "Leopoldstadt_Vienna_1910_0.jpg",
-    "title": "File:Dianabad-um-1910.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3ADianabad-um-1910.jpg",
+    "file": "r_Gustav_Mahler_1907_2.jpg",
+    "title": "File:Gustav Mahler 1904 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGustav_Mahler_1904_01.jpg",
     "license": "Public domain",
     "artist": "?"
    }
@@ -577,6 +618,28 @@
   "artist": "?",
   "closeup": 1,
   "more": [
+   {
+    "file": "J_rg_Lanz_von_Liebenfels_0.jpg",
+    "title": "File:Jörg Lanz von Liebenfels.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJ%C3%B6rg_Lanz_von_Liebenfels.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "J_rg_Lanz_von_Liebenfels_1.jpg",
+    "title": "File:Dr. Jörg Lanz-Liebenfels - Die Archäologie und Anthropologie und die assyrischen Menschentiere, 1904.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADr._J%C3%B6rg_Lanz-Liebenfels_-_Die_Arch%C3%A4ologie_und_Anthropologie_und_die_assyrischen_Menschentiere%2C_1904.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "J_rg_Lanz_von_Liebenfels_1.jpg",
+    "title": "File:Dr. Jörg Lanz-Liebenfels - Die Archäologie und Anthropologie und die assyrischen Menschentiere, 1904.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADr._J%C3%B6rg_Lanz-Liebenfels_-_Die_Arch%C3%A4ologie_und_Anthropologie_und_die_assyrischen_Menschentiere%2C_1904.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
+   },
    {
     "file": "Ostara_Lanz_von_Liebenfels_1.jpg",
     "title": "File:Ostara, no. 101 cover.jpg",
@@ -760,13 +823,6 @@
  "67": {
   "more": [
    {
-    "file": "Freikorps_Munich_1919_0.jpg",
-    "title": "File:Photo - München - Bewaffnete eines Freikorps in Straße - 1919.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3APhoto_-_M%C3%BCnchen_-_Bewaffnete_eines_Freikorps_in_Stra%C3%9Fe_-_1919.jpg",
-    "license": "Public domain",
-    "artist": "?"
-   },
-   {
     "foot": [
      "freik19.mp4",
      18
@@ -806,6 +862,14 @@
     "closeup": 1
    }
   ]
+ },
+ "71": {
+  "file": "Freikorps_Munich_1919_0.jpg",
+  "title": "File:Photo - München - Bewaffnete eines Freikorps in Straße - 1919.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APhoto_-_M%C3%BCnchen_-_Bewaffnete_eines_Freikorps_in_Stra%C3%9Fe_-_1919.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "closeup": 1
  },
  "73": {
   "file": "Hitler_DAP_membership_card_0.jpg",
@@ -1254,13 +1318,50 @@
    }
   ]
  },
- "110": {
-  "file": "l_hadamar.jpg",
-  "title": "[Hadamar, Frankfort on Main (i.e. Frankfurt am Main), Germany]",
-  "page": "https://www.loc.gov/pictures/item/2002713673/",
-  "license": "Library of Congress, Prints & Photographs Division (no known restrictions / public domain by age)",
-  "artist": "?",
+ "109": {
+  "file": "m_madagascar_plan.jpg",
+  "title": "Map: the Madagascar Plan, 1940 (made for this video)",
+  "page": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
+  "license": "Public domain (NASA Blue Marble base)",
+  "artist": "NASA / The Debt of War",
   "closeup": 1
+ },
+ "110": {
+  "file": "Hadamar_euthanasia_centre_0.jpg",
+  "title": "File:Hadamar 012.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File%3AHadamar_012.JPG",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Hartheim_Castle_0.jpg",
+    "title": "File:Alkoven Hartheim Schloss Hartheim Ansicht Südwest-1984.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAlkoven_Hartheim_Schloss_Hartheim_Ansicht_S%C3%BCdwest-1984.jpg",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Hadamar_euthanasia_centre_1.jpg",
+    "title": "File:Hadamar May 4 1945.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHadamar_May_4_1945.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Hadamar_euthanasia_centre_2.jpg",
+    "title": "File:Hadamar Gedenkstätte Schuppen.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHadamar_Gedenkst%C3%A4tte_Schuppen.JPG",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Hartheim_Castle_1.jpg",
+    "title": "File:Schloss Hartheim, Ansicht von Südwesten.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASchloss_Hartheim%2C_Ansicht_von_S%C3%BCdwesten.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "111": {
   "more": [
@@ -1486,6 +1587,45 @@
    }
   ]
  },
+ "123": {
+  "file": "Hitler_political_testament_1945_0.jpg",
+  "title": "File:Political Testament of Adolph Hitler 1945 page 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APolitical_Testament_of_Adolph_Hitler_1945_page_1.jpg",
+  "license": "Public domain",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Hitler_political_testament_1945_0.jpg",
+    "title": "File:Political Testament of Adolph Hitler 1945 page 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APolitical_Testament_of_Adolph_Hitler_1945_page_1.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
+   },
+   {
+    "file": "Hitler_political_testament_1945_2.jpg",
+    "title": "File:Political Testament of Adolph Hitler 1945 page 4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APolitical_Testament_of_Adolph_Hitler_1945_page_4.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Hitler_political_testament_1945_2.jpg",
+    "title": "File:Political Testament of Adolph Hitler 1945 page 4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APolitical_Testament_of_Adolph_Hitler_1945_page_4.jpg",
+    "license": "Public domain",
+    "artist": "?",
+    "closeup": 1
+   },
+   {
+    "file": "Hitler_political_testament_1945_1.jpg",
+    "title": "File:Political Testament of Adolph Hitler 1945 page 8.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APolitical_Testament_of_Adolph_Hitler_1945_page_8.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   }
+  ]
+ },
  "124": {
   "more": [
    {
@@ -1503,12 +1643,6 @@
     "artist": "Ray D'Addario",
     "closeup": 1
    }
-  ]
- },
- "126": {
-  "foot": [
-   "naziplan45.mp4",
-   1088
   ]
  },
  "127": {
