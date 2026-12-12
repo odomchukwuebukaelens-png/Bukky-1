@@ -1,0 +1,46 @@
+{
+ "10": {
+  "src": "yourjob45.mp4",
+  "t": 252,
+  "t2": 266,
+  "tag": "GERMAN ARMY · FIRST WORLD WAR"
+ },
+ "17": {
+  "src": "somme16.mp4",
+  "t": 1944,
+  "t2": 2160,
+  "tag": "THE SOMME · 1916 · BRITISH OFFICIAL FILM"
+ },
+ "34": {
+  "src": "versailles19.mp4",
+  "t": 288,
+  "t2": 360,
+  "tag": "VERSAILLES · HALL OF MIRRORS · 28 JUNE 1919"
+ },
+ "58": {
+  "src": "berlin27a.mp4",
+  "t": 816,
+  "t2": 840,
+  "cropb": 0.18,
+  "tag": "BERLIN · 1927"
+ },
+ "72": {
+  "src": "naziplan45.mp4",
+  "t": 340,
+  "t2": 500,
+  "tag": "NAZI PARTY · THE EARLY YEARS"
+ },
+ "87": {
+  "src": "berlin27a.mp4",
+  "t": 1152,
+  "t2": 1200,
+  "cropb": 0.18,
+  "tag": "BERLIN · 1927 · \"SYMPHONY OF A GREAT CITY\""
+ },
+ "90": {
+  "src": "naziplan45.mp4",
+  "t": 996,
+  "t2": 1004,
+  "tag": "GERMANY · APRIL 1933 · BOYCOTT OF JEWISH SHOPS"
+ }
+}
