@@ -1,4 +1,11 @@
 {
+ "3": {
+  "file": "Adolf_Hitler_1921_1.jpg",
+  "title": "File:Hitler 1921.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hitler_1921.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author"
+ },
  "11": {
   "file": "Karl_Helfferich_1.jpg",
   "title": "File:Karl Theodor Helfferich circa 1915.jpg",
@@ -7,11 +14,11 @@
   "artist": "Bain"
  },
  "32": {
-  "file": "Erich_Ludendorff_0.jpg",
-  "title": "File:Hindenburg, Kaiser, Ludendorff HD-SN-99-02150.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Hindenburg,_Kaiser,_Ludendorff_HD-SN-99-02150.JPG",
-  "license": "Public domain",
-  "artist": "Robert Sennecke"
+  "file": "Hindenburg_portrait_BA.jpg",
+  "title": "File:Bundesarchiv Bild 183-C06886, Paul v. Hindenburg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-C06886,_Paul_v._Hindenburg.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Bundesarchiv Bild 183-C06886"
  },
  "38": {
   "file": "Matthias_Erzberger_0.jpg",
@@ -19,6 +26,20 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1989-072-16,_Matthias_Erzberger.jpg",
   "license": "CC BY-SA 3.0 de",
   "artist": ""
+ },
+ "43": {
+  "file": "Walther_Rathenau_0.jpg",
+  "title": "File:Walther Rathenau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walther_Rathenau.jpg",
+  "license": "Public domain",
+  "artist": "Bain News Service"
+ },
+ "54": {
+  "file": "Reichsbank_Berlin_1923_0.jpg",
+  "title": "File:Bundesarchiv Bild 183-R1215-506, Berlin, Reichsbank, Geldauflieferungsstelle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1215-506,_Berlin,_Reichsbank,_Geldauflieferungsstelle.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "artist": "Bundesarchiv Bild 183-R1215-506"
  },
  "57": {
   "file": "100_trillion_mark_banknote_1924_1.jpg",
@@ -47,5 +68,12 @@
   "page": "https://commons.wikimedia.org/wiki/File:Hjalmar_Schacht.jpg",
   "license": "Public domain",
   "artist": "Bain News Service, publisher"
+ },
+ "82": {
+  "file": "Mein_Kampf_first_edition_0.jpg",
+  "title": "File:Erstausgabe von Mein Kampf.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erstausgabe_von_Mein_Kampf.jpg",
+  "license": "Public domain",
+  "artist": "Anton Huttenlocher"
  }
 }

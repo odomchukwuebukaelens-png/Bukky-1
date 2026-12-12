@@ -67,82 +67,82 @@
     "cropb": 0.18
    },
    {
-    "foot": [
-     "berlin27a.mp4",
-     190
-    ],
-    "cropb": 0.18
+    "file": "War_bond_poster_Germany_1917_0.jpg",
+    "title": "File:Your Liberty Bond will help stop this Crisco restoration and colours.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Your_Liberty_Bond_will_help_stop_this_Crisco_restoration_and_colours.jpg",
+    "license": "Public domain",
+    "artist": "Fernando Amorsolo"
    }
   ]
  },
  "3": {
   "foot": [
    "berlin27a.mp4",
-   200
+   190
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27a.mp4",
-     210
+     200
     ],
     "cropb": 0.18
    },
    {
     "foot": [
-     "naziplan45.mp4",
-     360
-    ]
+     "berlin27a.mp4",
+     210
+    ],
+    "cropb": 0.18
    }
   ]
  },
  "4": {
   "foot": [
    "naziplan45.mp4",
-   368
+   360
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     384
+     368
     ]
    },
    {
     "foot": [
-     "berlin27b.mp4",
-     20
-    ],
-    "cropb": 0.18
+     "naziplan45.mp4",
+     384
+    ]
    }
   ]
  },
  "5": {
   "foot": [
    "berlin27b.mp4",
-   30
+   20
   ],
   "cropb": 0.18
  },
  "6": {
   "foot": [
    "berlin27b.mp4",
-   40
+   30
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27b.mp4",
-     50
+     40
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27b.mp4",
-     60
+     50
     ],
     "cropb": 0.18
    }
@@ -151,21 +151,21 @@
  "7": {
   "foot": [
    "berlin27b.mp4",
-   70
+   60
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
-     "berlin27a.mp4",
-     1296
+     "berlin27b.mp4",
+     70
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     1308
+     1296
     ],
     "cropb": 0.18
    }
@@ -174,21 +174,21 @@
  "8": {
   "foot": [
    "berlin27a.mp4",
-   1320
+   1308
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27a.mp4",
-     1332
+     1320
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     1344
+     1332
     ],
     "cropb": 0.18
    }
@@ -274,11 +274,11 @@
     ]
    },
    {
-    "file": "Erich_Ludendorff_1.jpg",
-    "title": "File:Erich Ludendorff.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Erich_Ludendorff.jpg",
+    "file": "War_bond_poster_Germany_1917_1.jpg",
+    "title": "File:Kameraden, Zeichnet die 7te Kriegsanleihe. Plakat Leo Schnug 1917. German WWI war bond poster.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kameraden,_Zeichnet_die_7te_Kriegsanleihe._Plakat_Leo_Schnug_1917._German_WWI_war_bond_poster.jpg",
     "license": "Public domain",
-    "artist": "Alexander Binder"
+    "artist": "Léo Schnug"
    },
    {
     "foot": [
@@ -289,9 +289,31 @@
   ]
  },
  "15": {
+  "file": "Erich_Ludendorff_1.jpg",
+  "title": "File:Erich Ludendorff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Erich_Ludendorff.jpg",
+  "license": "Public domain",
+  "artist": "Alexander Binder",
+  "more": [
+   {
+    "foot": [
+     "yourjob45.mp4",
+     236
+    ]
+   },
+   {
+    "file": "Erich_Ludendorff_0.jpg",
+    "title": "File:Hindenburg, Kaiser, Ludendorff HD-SN-99-02150.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Hindenburg,_Kaiser,_Ludendorff_HD-SN-99-02150.JPG",
+    "license": "Public domain",
+    "artist": "Robert Sennecke"
+   }
+  ]
+ },
+ "16": {
   "foot": [
-   "yourjob45.mp4",
-   236
+   "somme16.mp4",
+   1500
   ],
   "more": [
    {
@@ -304,36 +326,15 @@
    {
     "foot": [
      "somme16.mp4",
-     1500
-    ]
-   }
-  ]
- },
- "16": {
-  "file": "German_soldiers_1918_return_0.jpg",
-  "title": "File:German and Austro-Hungarian soldiers returning from Russian captivity on their way to Kyiv.png",
-  "page": "https://commons.wikimedia.org/wiki/File:German_and_Austro-Hungarian_soldiers_returning_from_Russian_captivity_on_their_way_to_Kyiv.png",
-  "license": "Public domain",
-  "artist": "Atelier Bild-und Filmamt., Berlin",
-  "more": [
-   {
-    "foot": [
-     "somme16.mp4",
      1512
     ]
    },
    {
-    "file": "German_soldiers_1918_return_2.jpg",
-    "title": "File:Enemy Activities - German Revolution Continued - German soldiers return to Berlin. German troops just back from war, already loyal supporters of Ebert Government, passing through Brandenburger Gate on Paris Squar(...) - NARA - 31478547.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Enemy_Activities_-_German_Revolution_Continued_-_German_soldiers_return_to_Berlin._German_troops_just_back_from_war,_already_loyal_supporters_of_Ebert_Government,_passing_through_Brandenburger_Gate_on_Paris_Squar(...)_-_NARA_-_31478547.jpg",
+    "file": "German_soldiers_1918_return_0.jpg",
+    "title": "File:German and Austro-Hungarian soldiers returning from Russian captivity on their way to Kyiv.png",
+    "page": "https://commons.wikimedia.org/wiki/File:German_and_Austro-Hungarian_soldiers_returning_from_Russian_captivity_on_their_way_to_Kyiv.png",
     "license": "Public domain",
-    "artist": ""
-   },
-   {
-    "foot": [
-     "somme16.mp4",
-     1524
-    ]
+    "artist": "Atelier Bild-und Filmamt., Berlin"
    }
   ]
  },
@@ -342,8 +343,30 @@
    {
     "foot": [
      "somme16.mp4",
-     1536
+     1524
     ]
+   },
+   {
+    "file": "German_soldiers_1918_return_2.jpg",
+    "title": "File:Enemy Activities - German Revolution Continued - German soldiers return to Berlin. German troops just back from war, already loyal supporters of Ebert Government, passing through Brandenburger Gate on Paris Squar(...) - NARA - 31478547.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enemy_Activities_-_German_Revolution_Continued_-_German_soldiers_return_to_Berlin._German_troops_just_back_from_war,_already_loyal_supporters_of_Ebert_Government,_passing_through_Brandenburger_Gate_on_Paris_Squar(...)_-_NARA_-_31478547.jpg",
+    "license": "Public domain",
+    "artist": ""
+   }
+  ]
+ },
+ "18": {
+  "foot": [
+   "somme16.mp4",
+   1536
+  ],
+  "more": [
+   {
+    "file": "Stab_in_the_back_cartoon_0.jpg",
+    "title": "File:Stab-in-the-back cartoon 1924.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stab-in-the-back_cartoon_1924.jpg",
+    "license": "Public domain",
+    "artist": "Unknown author"
    },
    {
     "foot": [
@@ -353,32 +376,39 @@
    }
   ]
  },
- "18": {
-  "foot": [
-   "somme16.mp4",
-   1560
-  ],
+ "19": {
+  "file": "Stab_in_the_back_cartoon_1.jpg",
+  "title": "File:Stab-in-the-back postcard.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stab-in-the-back_postcard.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author",
   "more": [
    {
     "foot": [
      "somme16.mp4",
-     1572
+     1560
     ]
    },
    {
     "foot": [
      "somme16.mp4",
-     1584
+     1572
     ]
    }
   ]
  },
- "19": {
+ "20": {
   "foot": [
    "somme16.mp4",
-   1596
+   1584
   ],
   "more": [
+   {
+    "foot": [
+     "somme16.mp4",
+     1596
+    ]
+   },
    {
     "foot": [
      "somme16.mp4",
@@ -393,7 +423,7 @@
    }
   ]
  },
- "20": {
+ "21": {
   "foot": [
    "somme16.mp4",
    1632
@@ -419,7 +449,7 @@
    }
   ]
  },
- "21": {
+ "22": {
   "foot": [
    "somme16.mp4",
    1712
@@ -436,51 +466,25 @@
      "somme16.mp4",
      1736
     ]
-   },
-   {
-    "foot": [
-     "somme16.mp4",
-     1748
-    ]
-   }
-  ]
- },
- "22": {
-  "foot": [
-   "somme16.mp4",
-   1760
-  ],
-  "more": [
-   {
-    "foot": [
-     "somme16.mp4",
-     1772
-    ]
-   },
-   {
-    "foot": [
-     "somme16.mp4",
-     1784
-    ]
    }
   ]
  },
  "23": {
   "foot": [
    "somme16.mp4",
-   1796
+   1748
   ],
   "more": [
    {
     "foot": [
      "somme16.mp4",
-     1808
+     1760
     ]
    },
    {
     "foot": [
      "somme16.mp4",
-     1820
+     1772
     ]
    }
   ]
@@ -535,11 +539,11 @@
   ]
  },
  "28": {
-  "file": "Matthias_Erzberger_2.jpg",
-  "title": "File:Matthias Erzberger birthplace, Buttenhausen.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Matthias_Erzberger_birthplace,_Buttenhausen.JPG",
+  "file": "Reichstag_1932_0.jpg",
+  "title": "File:Reichstag - 1932-jui.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Reichstag_-_1932-jui.png",
   "license": "CC BY-SA 3.0",
-  "artist": "Kim Traynor",
+  "artist": "Alankazame",
   "more": [
    {
     "foot": [
@@ -548,11 +552,11 @@
     ]
    },
    {
-    "file": "Organisation_Consul_0.jpg",
-    "title": "File:Cámara Dorada, Consulado del Mar (Valencia).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:C%C3%A1mara_Dorada,_Consulado_del_Mar_(Valencia).jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Jl FilpoC"
+    "file": "Matthias_Erzberger_2.jpg",
+    "title": "File:Matthias Erzberger birthplace, Buttenhausen.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Matthias_Erzberger_birthplace,_Buttenhausen.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Kim Traynor"
    }
   ]
  },
@@ -563,47 +567,49 @@
   ],
   "more": [
    {
+    "file": "Organisation_Consul_0.jpg",
+    "title": "File:Cámara Dorada, Consulado del Mar (Valencia).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:C%C3%A1mara_Dorada,_Consulado_del_Mar_(Valencia).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jl FilpoC"
+   },
+   {
     "foot": [
      "naziplan45.mp4",
      477
     ]
    },
    {
-    "foot": [
-     "naziplan45.mp4",
-     486
-    ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     522
-    ]
+    "file": "Walther_Rathenau_1.jpg",
+    "title": "File:Gedenkstein Walter Rathenau.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gedenkstein_Walter_Rathenau.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ulli 2mecs"
    }
   ]
  },
  "30": {
   "foot": [
    "naziplan45.mp4",
-   531
+   486
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
+     522
+    ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     531
+    ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
      540
-    ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     549
-    ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     558
     ]
    }
   ]
@@ -611,25 +617,25 @@
  "31": {
   "foot": [
    "naziplan45.mp4",
-   567
+   549
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
+     558
+    ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     567
+    ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
      588
-    ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     597
-    ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     606
     ]
    }
   ]
@@ -637,25 +643,25 @@
  "32": {
   "foot": [
    "naziplan45.mp4",
-   615
+   597
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
+     606
+    ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     615
+    ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
      624
-    ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     633
-    ]
-   },
-   {
-    "foot": [
-     "naziplan45.mp4",
-     642
     ]
    }
   ]
@@ -663,15 +669,31 @@
  "33": {
   "foot": [
    "naziplan45.mp4",
-   651
+   633
   ],
   "more": [
    {
     "foot": [
      "naziplan45.mp4",
-     660
+     642
     ]
    },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     651
+    ]
+   },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     660
+    ]
+   }
+  ]
+ },
+ "34": {
+  "more": [
    {
     "foot": [
      "naziplan45.mp4",
@@ -686,38 +708,22 @@
    }
   ]
  },
- "34": {
-  "more": [
-   {
-    "foot": [
-     "versailles19.mp4",
-     18
-    ]
-   },
-   {
-    "foot": [
-     "versailles19.mp4",
-     28
-    ]
-   }
-  ]
- },
  "35": {
   "foot": [
    "versailles19.mp4",
-   38
+   18
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
-     48
+     28
     ]
    },
    {
     "foot": [
      "versailles19.mp4",
-     58
+     38
     ]
    }
   ]
@@ -725,19 +731,19 @@
  "36": {
   "foot": [
    "versailles19.mp4",
-   68
+   48
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
-     78
+     58
     ]
    },
    {
     "foot": [
      "versailles19.mp4",
-     88
+     68
     ]
    }
   ]
@@ -745,25 +751,25 @@
  "37": {
   "foot": [
    "versailles19.mp4",
-   98
+   78
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
+     88
+    ]
+   },
+   {
+    "foot": [
+     "versailles19.mp4",
+     98
+    ]
+   },
+   {
+    "foot": [
+     "versailles19.mp4",
      108
-    ]
-   },
-   {
-    "foot": [
-     "versailles19.mp4",
-     118
-    ]
-   },
-   {
-    "foot": [
-     "versailles19.mp4",
-     128
     ]
    }
   ]
@@ -771,19 +777,19 @@
  "38": {
   "foot": [
    "versailles19.mp4",
-   138
+   118
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
-     148
+     128
     ]
    },
    {
     "foot": [
      "versailles19.mp4",
-     158
+     138
     ]
    }
   ]
@@ -791,15 +797,29 @@
  "39": {
   "foot": [
    "versailles19.mp4",
-   168
+   148
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
-     178
+     158
     ]
    },
+   {
+    "foot": [
+     "versailles19.mp4",
+     168
+    ]
+   }
+  ]
+ },
+ "40": {
+  "foot": [
+   "versailles19.mp4",
+   178
+  ],
+  "more": [
    {
     "foot": [
      "versailles19.mp4",
@@ -808,7 +828,7 @@
    }
   ]
  },
- "40": {
+ "41": {
   "foot": [
    "versailles19.mp4",
    198
@@ -819,25 +839,11 @@
      "versailles19.mp4",
      208
     ]
-   }
-  ]
- },
- "41": {
-  "foot": [
-   "versailles19.mp4",
-   218
-  ],
-  "more": [
-   {
-    "foot": [
-     "versailles19.mp4",
-     228
-    ]
    },
    {
     "foot": [
      "versailles19.mp4",
-     238
+     218
     ]
    }
   ]
@@ -845,19 +851,19 @@
  "42": {
   "foot": [
    "versailles19.mp4",
-   248
+   228
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
-     258
+     238
     ]
    },
    {
     "foot": [
      "versailles19.mp4",
-     268
+     248
     ]
    }
   ]
@@ -865,19 +871,19 @@
  "43": {
   "foot": [
    "versailles19.mp4",
-   380
+   258
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
-     390
+     268
     ]
    },
    {
     "foot": [
      "versailles19.mp4",
-     400
+     380
     ]
    }
   ]
@@ -885,19 +891,19 @@
  "44": {
   "foot": [
    "versailles19.mp4",
-   410
+   390
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
-     420
+     400
     ]
    },
    {
     "foot": [
      "versailles19.mp4",
-     430
+     410
     ]
    }
   ]
@@ -905,21 +911,35 @@
  "45": {
   "foot": [
    "versailles19.mp4",
-   440
+   420
   ],
   "more": [
    {
     "foot": [
      "versailles19.mp4",
-     450
+     430
     ]
    },
    {
     "foot": [
-     "yourjob45.mp4",
-     672
+     "versailles19.mp4",
+     440
     ]
    },
+   {
+    "foot": [
+     "versailles19.mp4",
+     450
+    ]
+   }
+  ]
+ },
+ "46": {
+  "foot": [
+   "yourjob45.mp4",
+   672
+  ],
+  "more": [
    {
     "foot": [
      "yourjob45.mp4",
@@ -928,7 +948,7 @@
    }
   ]
  },
- "46": {
+ "47": {
   "foot": [
    "yourjob45.mp4",
    480
@@ -939,25 +959,11 @@
      "yourjob45.mp4",
      488
     ]
-   }
-  ]
- },
- "47": {
-  "foot": [
-   "yourjob45.mp4",
-   496
-  ],
-  "more": [
-   {
-    "foot": [
-     "yourjob45.mp4",
-     504
-    ]
    },
    {
     "foot": [
      "yourjob45.mp4",
-     512
+     496
     ]
    }
   ]
@@ -970,11 +976,11 @@
   "cropb": 0.18,
   "more": [
    {
-    "file": "Krupp_Essen_1923_1.jpg",
-    "title": "File:French at Krupp statue, Essen LCCN2014715608.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:French_at_Krupp_statue,_Essen_LCCN2014715608.jpg",
-    "license": "Public domain",
-    "artist": "Bain News Service, publisher"
+    "file": "Ruhr_occupation_1923_French_soldiers_0.jpg",
+    "title": "File:Bundesarchiv Bild 183-R09876, Ruhrbesetzung.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R09876,_Ruhrbesetzung.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "artist": ""
    },
    {
     "foot": [
@@ -986,11 +992,11 @@
   ]
  },
  "50": {
-  "file": "Krupp_Essen_1923_0.jpg",
-  "title": "File:Essen - vue d'une fabrique Krupp - btv1b9022535d.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Essen_-_vue_d%27une_fabrique_Krupp_-_btv1b9022535d.jpg",
+  "file": "Krupp_Essen_1923_1.jpg",
+  "title": "File:French at Krupp statue, Essen LCCN2014715608.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:French_at_Krupp_statue,_Essen_LCCN2014715608.jpg",
   "license": "Public domain",
-  "artist": "",
+  "artist": "Bain News Service, publisher",
   "more": [
    {
     "foot": [
@@ -1000,11 +1006,11 @@
     "cropb": 0.18
    },
    {
-    "file": "Albert_Leo_Schlageter_2.jpg",
-    "title": "File:Schlageter - Eine Auseinandersetzung.png",
-    "page": "https://commons.wikimedia.org/wiki/File:Schlageter_-_Eine_Auseinandersetzung.png",
+    "file": "Krupp_Essen_1923_0.jpg",
+    "title": "File:Essen - vue d'une fabrique Krupp - btv1b9022535d.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Essen_-_vue_d%27une_fabrique_Krupp_-_btv1b9022535d.jpg",
     "license": "Public domain",
-    "artist": "Unknown author"
+    "artist": ""
    }
   ]
  },
@@ -1016,11 +1022,11 @@
   "cropb": 0.18,
   "more": [
    {
-    "file": "Krupp_Essen_1923_2.jpg",
-    "title": "File:Essen, vue des forges Krupp - btv1b9022976q.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Essen,_vue_des_forges_Krupp_-_btv1b9022976q.jpg",
+    "file": "Albert_Leo_Schlageter_2.jpg",
+    "title": "File:Schlageter - Eine Auseinandersetzung.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Schlageter_-_Eine_Auseinandersetzung.png",
     "license": "Public domain",
-    "artist": ""
+    "artist": "Unknown author"
    },
    {
     "foot": [
@@ -1032,6 +1038,45 @@
   ]
  },
  "52": {
+  "file": "Krupp_Essen_1923_2.jpg",
+  "title": "File:Essen, vue des forges Krupp - btv1b9022976q.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Essen,_vue_des_forges_Krupp_-_btv1b9022976q.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "more": [
+   {
+    "foot": [
+     "berlin27a.mp4",
+     270
+    ],
+    "cropb": 0.18
+   },
+   {
+    "foot": [
+     "berlin27a.mp4",
+     280
+    ],
+    "cropb": 0.18
+   }
+  ]
+ },
+ "53": {
+  "file": "Rudolf_Havenstein_1.jpg",
+  "title": "File:Havenstein Rudolf Grab auf dem Friedhof Berlin-Dahlem.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Havenstein_Rudolf_Grab_auf_dem_Friedhof_Berlin-Dahlem.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Georg Longino",
+  "more": [
+   {
+    "foot": [
+     "berlin27a.mp4",
+     290
+    ],
+    "cropb": 0.18
+   }
+  ]
+ },
+ "54": {
   "file": "German_inflation_1923_banknotes_0.jpg",
   "title": "File:Eintausend Mark Reichsbanknote 15. Dezember 1922 Eine Milliarde Mark German Weimar Republic 1000 marks bill overprinted overstamped mar1 billion inflation period 1923 Portrait mintmaster J Herz (Holocaust exhibition HL-senteret Oslo 20.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Eintausend_Mark_Reichsbanknote_15._Dezember_1922_Eine_Milliarde_Mark_German_Weimar_Republic_1000_marks_bill_overprinted_overstamped_mar1_billion_inflation_period_1923_Portrait_mintmaster_J_Herz_(Holocaust_exhibition_HL-senteret_Oslo_20.jpg",
@@ -1041,7 +1086,7 @@
    {
     "foot": [
      "berlin27a.mp4",
-     270
+     500
     ],
     "cropb": 0.18
    },
@@ -1054,10 +1099,10 @@
    }
   ]
  },
- "53": {
+ "55": {
   "foot": [
    "berlin27a.mp4",
-   280
+   510
   ],
   "cropb": 0.18,
   "more": [
@@ -1067,43 +1112,41 @@
     "page": "https://commons.wikimedia.org/wiki/File:1923_Germany_rampant_Inflation_Medal,_Mittweida,_Saxony,_obverse.jpg",
     "license": "Public domain",
     "artist": "Berlin-George"
-   }
-  ]
- },
- "54": {
-  "foot": [
-   "berlin27a.mp4",
-   290
-  ],
-  "cropb": 0.18,
-  "more": [
-   {
-    "file": "Notgeld_1923_1.jpg",
-    "title": "File:Trier 10 million Mark 1923.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Trier_10_million_Mark_1923.jpg",
-    "license": "Public domain",
-    "artist": "Palauenc05"
    },
    {
     "foot": [
      "berlin27a.mp4",
-     500
+     520
     ],
     "cropb": 0.18
    }
   ]
  },
- "55": {
-  "file": "Notgeld_1923_2.jpg",
-  "title": "File:Trier 1 million Mark 1923.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Trier_1_million_Mark_1923.jpg",
+ "56": {
+  "file": "Notgeld_1923_1.jpg",
+  "title": "File:Trier 10 million Mark 1923.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trier_10_million_Mark_1923.jpg",
   "license": "Public domain",
-  "artist": "Issued by the City of Trier (1923), reproduced from an original banknote by Palauenc05",
+  "artist": "Palauenc05"
+ },
+ "57": {
+  "foot": [
+   "berlin27a.mp4",
+   530
+  ],
+  "cropb": 0.18,
   "more": [
+   {
+    "file": "Notgeld_1923_2.jpg",
+    "title": "File:Trier 1 million Mark 1923.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Trier_1_million_Mark_1923.jpg",
+    "license": "Public domain",
+    "artist": "Issued by the City of Trier (1923), reproduced from an original banknote by Palauenc05"
+   },
    {
     "foot": [
      "berlin27a.mp4",
-     510
+     540
     ],
     "cropb": 0.18
    },
@@ -1116,52 +1159,38 @@
    }
   ]
  },
- "56": {
-  "foot": [
-   "berlin27a.mp4",
-   520
-  ],
-  "cropb": 0.18
- },
- "57": {
-  "file": "Hugo_Stinnes_0.jpg",
-  "title": "File:Hugo Stinnes ca1890.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hugo_Stinnes_ca1890.jpg",
-  "license": "Public domain",
-  "artist": "?",
+ "58": {
   "more": [
-   {
-    "foot": [
-     "berlin27a.mp4",
-     530
-    ],
-    "cropb": 0.18
-   },
-   {
-    "foot": [
-     "berlin27a.mp4",
-     540
-    ],
-    "cropb": 0.18
-   },
    {
     "foot": [
      "berlin27a.mp4",
      550
     ],
     "cropb": 0.18
-   }
-  ]
- },
- "58": {
-  "more": [
+   },
+   {
+    "file": "Hugo_Stinnes_0.jpg",
+    "title": "File:Hugo Stinnes ca1890.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hugo_Stinnes_ca1890.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
    {
     "foot": [
      "berlin27a.mp4",
      560
     ],
     "cropb": 0.18
-   },
+   }
+  ]
+ },
+ "59": {
+  "file": "Scheunenviertel_Berlin_0.jpg",
+  "title": "File:Tukadu rosenthalerstr 2017 04 18.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tukadu_rosenthalerstr_2017_04_18.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Babewyn",
+  "more": [
    {
     "foot": [
      "berlin27a.mp4",
@@ -1170,44 +1199,51 @@
     "cropb": 0.18
    },
    {
-    "foot": [
-     "berlin27a.mp4",
-     580
-    ],
-    "cropb": 0.18
-   }
-  ]
- },
- "59": {
-  "foot": [
-   "berlin27a.mp4",
-   590
-  ],
-  "cropb": 0.18,
-  "more": [
-   {
-    "foot": [
-     "berlin27a.mp4",
-     600
-    ],
-    "cropb": 0.18
-   },
-   {
-    "foot": [
-     "berlin27a.mp4",
-     610
-    ],
-    "cropb": 0.18
+    "file": "Scheunenviertel_Berlin_1.jpg",
+    "title": "File:Berlin Beseitigung Scheunenviertel 1907-09-20 Geräumter Bauplatz Blick von der Füsilierstraße zur Linienstraße.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Beseitigung_Scheunenviertel_1907-09-20_Ger%C3%A4umter_Bauplatz_Blick_von_der_F%C3%BCsilierstra%C3%9Fe_zur_Linienstra%C3%9Fe.jpg",
+    "license": "Public domain",
+    "artist": "Unknown author"
    }
   ]
  },
  "60": {
   "foot": [
    "berlin27a.mp4",
-   620
+   580
   ],
   "cropb": 0.18,
   "more": [
+   {
+    "foot": [
+     "berlin27a.mp4",
+     590
+    ],
+    "cropb": 0.18
+   },
+   {
+    "foot": [
+     "berlin27a.mp4",
+     600
+    ],
+    "cropb": 0.18
+   }
+  ]
+ },
+ "61": {
+  "foot": [
+   "berlin27a.mp4",
+   610
+  ],
+  "cropb": 0.18,
+  "more": [
+   {
+    "foot": [
+     "berlin27a.mp4",
+     620
+    ],
+    "cropb": 0.18
+   },
    {
     "foot": [
      "berlin27a.mp4",
@@ -1224,7 +1260,7 @@
    }
   ]
  },
- "61": {
+ "62": {
   "foot": [
    "berlin27a.mp4",
    650
@@ -1244,57 +1280,27 @@
      670
     ],
     "cropb": 0.18
-   },
-   {
-    "foot": [
-     "berlin27a.mp4",
-     680
-    ],
-    "cropb": 0.18
-   }
-  ]
- },
- "62": {
-  "foot": [
-   "berlin27a.mp4",
-   690
-  ],
-  "cropb": 0.18,
-  "more": [
-   {
-    "foot": [
-     "berlin27a.mp4",
-     700
-    ],
-    "cropb": 0.18
-   },
-   {
-    "foot": [
-     "berlin27a.mp4",
-     710
-    ],
-    "cropb": 0.18
    }
   ]
  },
  "63": {
   "foot": [
    "berlin27a.mp4",
-   720
+   680
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27a.mp4",
-     730
+     690
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     740
+     700
     ],
     "cropb": 0.18
    }
@@ -1303,21 +1309,21 @@
  "64": {
   "foot": [
    "berlin27a.mp4",
-   750
+   710
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27a.mp4",
-     760
+     720
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     770
+     730
     ],
     "cropb": 0.18
    }
@@ -1326,21 +1332,21 @@
  "65": {
   "foot": [
    "berlin27a.mp4",
-   780
+   740
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27a.mp4",
-     790
+     750
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     800
+     760
     ],
     "cropb": 0.18
    }
@@ -1349,21 +1355,21 @@
  "66": {
   "foot": [
    "berlin27a.mp4",
-   860
+   770
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27a.mp4",
-     870
+     780
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     880
+     790
     ],
     "cropb": 0.18
    }
@@ -1372,10 +1378,40 @@
  "67": {
   "foot": [
    "berlin27a.mp4",
-   890
+   800
   ],
   "cropb": 0.18,
   "more": [
+   {
+    "foot": [
+     "berlin27a.mp4",
+     860
+    ],
+    "cropb": 0.18
+   },
+   {
+    "foot": [
+     "berlin27a.mp4",
+     870
+    ],
+    "cropb": 0.18
+   }
+  ]
+ },
+ "68": {
+  "foot": [
+   "berlin27a.mp4",
+   880
+  ],
+  "cropb": 0.18,
+  "more": [
+   {
+    "foot": [
+     "berlin27a.mp4",
+     890
+    ],
+    "cropb": 0.18
+   },
    {
     "foot": [
      "berlin27a.mp4",
@@ -1392,7 +1428,7 @@
    }
   ]
  },
- "68": {
+ "69": {
   "foot": [
    "berlin27a.mp4",
    920
@@ -1405,57 +1441,27 @@
      930
     ],
     "cropb": 0.18
-   },
-   {
-    "foot": [
-     "berlin27a.mp4",
-     940
-    ],
-    "cropb": 0.18
-   },
-   {
-    "foot": [
-     "berlin27a.mp4",
-     950
-    ],
-    "cropb": 0.18
-   }
-  ]
- },
- "69": {
-  "foot": [
-   "berlin27a.mp4",
-   960
-  ],
-  "cropb": 0.18,
-  "more": [
-   {
-    "foot": [
-     "berlin27a.mp4",
-     970
-    ],
-    "cropb": 0.18
    }
   ]
  },
  "70": {
   "foot": [
    "berlin27a.mp4",
-   980
+   940
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27a.mp4",
-     990
+     950
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     1000
+     960
     ],
     "cropb": 0.18
    }
@@ -1464,21 +1470,21 @@
  "71": {
   "foot": [
    "berlin27a.mp4",
-   1010
+   970
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27a.mp4",
-     1020
+     980
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     1030
+     990
     ],
     "cropb": 0.18
    }
@@ -1489,14 +1495,14 @@
    {
     "foot": [
      "berlin27a.mp4",
-     1040
+     1000
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27a.mp4",
-     1050
+     1010
     ],
     "cropb": 0.18
    }
@@ -1560,11 +1566,11 @@
     ]
    },
    {
-    "file": "Mein_Kampf_first_edition_0.jpg",
-    "title": "File:Erstausgabe von Mein Kampf.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Erstausgabe_von_Mein_Kampf.jpg",
+    "file": "Rentenmark_1923_1.jpg",
+    "title": "File:500 Rentenmark 1923-11-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:500_Rentenmark_1923-11-01.jpg",
     "license": "Public domain",
-    "artist": "Anton Huttenlocher"
+    "artist": "Deutsche Rentenbank"
    },
    {
     "foot": [
@@ -1810,11 +1816,11 @@
     "cropb": 0.18
    },
    {
-    "file": "Nazi_election_poster_1932_2.jpg",
-    "title": "File:Nazi Party (NSDAP) election poster Germany 1932. Adolf Hitler portrait. Nazi Party NSDAP. Heeresgeschichtliches Museum, Wien (Museum of Military History, Vienna) 2014.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Nazi_Party_(NSDAP)_election_poster_Germany_1932._Adolf_Hitler_portrait._Nazi_Party_NSDAP._Heeresgeschichtliches_Museum,_Wien_(Museum_of_Military_History,_Vienna)_2014.jpg",
-    "license": "CC BY 2.0",
-    "artist": "Thomas Quine"
+    "file": "Wall_Street_crash_1929_0.jpg",
+    "title": "File:Harga Saham Wall Street 1929 - 1932 menjunam.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Harga_Saham_Wall_Street_1929_-_1932_menjunam.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Encik Tekateki"
    }
   ]
  },
@@ -1826,11 +1832,11 @@
   "cropb": 0.18,
   "more": [
    {
-    "file": "Nazi_election_poster_1932_0.jpg",
-    "title": "File:Three Arrows election poster of the Social Democratic Party of Germany, 1932 - Gegen Papen, Hitler, Thälmann.png",
-    "page": "https://commons.wikimedia.org/wiki/File:Three_Arrows_election_poster_of_the_Social_Democratic_Party_of_Germany,_1932_-_Gegen_Papen,_Hitler,_Th%C3%A4lmann.png",
-    "license": "CC BY-SA 4.0",
-    "artist": "Plakatsammlung Karl Fritz"
+    "file": "Wall_Street_crash_1929_1.jpg",
+    "title": "File:Crowd outside nyse.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg",
+    "license": "Public domain",
+    "artist": "US-gov"
    },
    {
     "foot": [
@@ -1842,11 +1848,11 @@
   ]
  },
  "89": {
-  "file": "Nazi_election_poster_1932_1.jpg",
-  "title": "File:\"Das System des dritten Reichs!\" 1932 SPD Wahlplakat. Anti-Nazi election poster containing quotes from the Boxheim Documents.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%22Das_System_des_dritten_Reichs!%22_1932_SPD_Wahlplakat._Anti-Nazi_election_poster_containing_quotes_from_the_Boxheim_Documents.jpg",
-  "license": "Public domain",
-  "artist": "Sozialdemokratische Partei Deutschlands",
+  "file": "Nazi_election_poster_1932_2.jpg",
+  "title": "File:Nazi Party (NSDAP) election poster Germany 1932. Adolf Hitler portrait. Nazi Party NSDAP. Heeresgeschichtliches Museum, Wien (Museum of Military History, Vienna) 2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nazi_Party_(NSDAP)_election_poster_Germany_1932._Adolf_Hitler_portrait._Nazi_Party_NSDAP._Heeresgeschichtliches_Museum,_Wien_(Museum_of_Military_History,_Vienna)_2014.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Thomas Quine",
   "more": [
    {
     "foot": [
@@ -1856,11 +1862,11 @@
     "cropb": 0.18
    },
    {
-    "file": "Boycott_Jewish_shops_1933_2.jpg",
-    "title": "File:Judenboykott 1933-04-01 Berlin Anti-Semitic Anti-Jewish Nazi boycott Jewish businesses shops in Germany SA NSDAP brownshirts singing chanting blocking allegedly Jewish-founded FW Woolworth Koningstr Bundesarchiv Low res No known copyrig.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Judenboykott_1933-04-01_Berlin_Anti-Semitic_Anti-Jewish_Nazi_boycott_Jewish_businesses_shops_in_Germany_SA_NSDAP_brownshirts_singing_chanting_blocking_allegedly_Jewish-founded_FW_Woolworth_Koningstr_Bundesarchiv_Low_res_No_known_copyrig.jpg",
+    "file": "Nazi_election_poster_1932_0.jpg",
+    "title": "File:Three Arrows election poster of the Social Democratic Party of Germany, 1932 - Gegen Papen, Hitler, Thälmann.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Three_Arrows_election_poster_of_the_Social_Democratic_Party_of_Germany,_1932_-_Gegen_Papen,_Hitler,_Th%C3%A4lmann.png",
     "license": "CC BY-SA 4.0",
-    "artist": "Uncredited photographer; unidentified, anonymous or unknown author. No known copyright restrictions."
+    "artist": "Plakatsammlung Karl Fritz"
    }
   ]
  },
@@ -1874,11 +1880,11 @@
     "cropb": 0.18
    },
    {
-    "file": "Charles_G_Dawes_2.jpg",
-    "title": "File:Charles G. Dawes, left LCCN2016894406.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Charles_G._Dawes,_left_LCCN2016894406.jpg",
+    "file": "Nazi_election_poster_1932_1.jpg",
+    "title": "File:\"Das System des dritten Reichs!\" 1932 SPD Wahlplakat. Anti-Nazi election poster containing quotes from the Boxheim Documents.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Das_System_des_dritten_Reichs!%22_1932_SPD_Wahlplakat._Anti-Nazi_election_poster_containing_quotes_from_the_Boxheim_Documents.jpg",
     "license": "Public domain",
-    "artist": "Harris &amp; Ewing, photographer"
+    "artist": "Sozialdemokratische Partei Deutschlands"
    }
   ]
  },
@@ -1890,6 +1896,13 @@
   "cropb": 0.18,
   "more": [
    {
+    "file": "Boycott_Jewish_shops_1933_2.jpg",
+    "title": "File:Judenboykott 1933-04-01 Berlin Anti-Semitic Anti-Jewish Nazi boycott Jewish businesses shops in Germany SA NSDAP brownshirts singing chanting blocking allegedly Jewish-founded FW Woolworth Koningstr Bundesarchiv Low res No known copyrig.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Judenboykott_1933-04-01_Berlin_Anti-Semitic_Anti-Jewish_Nazi_boycott_Jewish_businesses_shops_in_Germany_SA_NSDAP_brownshirts_singing_chanting_blocking_allegedly_Jewish-founded_FW_Woolworth_Koningstr_Bundesarchiv_Low_res_No_known_copyrig.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Uncredited photographer; unidentified, anonymous or unknown author. No known copyright restrictions."
+   },
+   {
     "foot": [
      "berlin27b.mp4",
      1304
@@ -1897,39 +1910,32 @@
     "cropb": 0.18
    },
    {
-    "foot": [
-     "berlin27b.mp4",
-     1316
-    ],
-    "cropb": 0.18
-   },
-   {
-    "foot": [
-     "berlin27b.mp4",
-     1328
-    ],
-    "cropb": 0.18
+    "file": "Charles_G_Dawes_2.jpg",
+    "title": "File:Charles G. Dawes, left LCCN2016894406.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_G._Dawes,_left_LCCN2016894406.jpg",
+    "license": "Public domain",
+    "artist": "Harris &amp; Ewing, photographer"
    }
   ]
  },
  "92": {
   "foot": [
    "berlin27b.mp4",
-   1340
+   1316
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27b.mp4",
-     1380
+     1328
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27b.mp4",
-     1392
+     1340
     ],
     "cropb": 0.18
    }
@@ -1938,21 +1944,21 @@
  "94": {
   "foot": [
    "berlin27b.mp4",
-   1404
+   1380
   ],
   "cropb": 0.18,
   "more": [
    {
     "foot": [
      "berlin27b.mp4",
-     1416
+     1392
     ],
     "cropb": 0.18
    },
    {
     "foot": [
      "berlin27b.mp4",
-     1428
+     1404
     ],
     "cropb": 0.18
    }
@@ -1960,16 +1966,32 @@
  },
  "95": {
   "foot": [
-   "naziplan45.mp4",
-   790
+   "berlin27b.mp4",
+   1416
   ],
+  "cropb": 0.18,
   "more": [
    {
     "foot": [
-     "naziplan45.mp4",
-     798
-    ]
+     "berlin27b.mp4",
+     1428
+    ],
+    "cropb": 0.18
    },
+   {
+    "foot": [
+     "naziplan45.mp4",
+     790
+    ]
+   }
+  ]
+ },
+ "96": {
+  "foot": [
+   "naziplan45.mp4",
+   798
+  ],
+  "more": [
    {
     "foot": [
      "naziplan45.mp4",
@@ -1978,7 +2000,7 @@
    }
   ]
  },
- "96": {
+ "97": {
   "foot": [
    "naziplan45.mp4",
    814
@@ -1988,20 +2010,6 @@
     "foot": [
      "naziplan45.mp4",
      822
-    ]
-   }
-  ]
- },
- "97": {
-  "foot": [
-   "naziplan45.mp4",
-   830
-  ],
-  "more": [
-   {
-    "foot": [
-     "naziplan45.mp4",
-     838
     ]
    }
   ]
