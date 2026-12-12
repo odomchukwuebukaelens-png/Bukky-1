@@ -103,6 +103,7 @@ Sources for the safe-zone figures:
   - Jewish #4 Luxembourg 1952 (EN): 31:28 (next must not be 31 min)
   - Jewish #5 Auschwitz 1944 (EN): 33:19 (English Jewish series #1–#5 complete)
   - Jewish #6 Schindler (EN): 32:42 (next must not be 32 min)
+  - Jewish #7 Inflation (EN): 31:11 (next must not be 31 min)
 
 ## Jewish series #6–#15 (EN, from 12 Dec 2026)
 Chosen after a YouTube view-count scan (most-viewed formats: "Why did X hate the Jews", famous names — Schindler,
