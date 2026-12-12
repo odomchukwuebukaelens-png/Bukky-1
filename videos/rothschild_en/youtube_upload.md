@@ -79,7 +79,7 @@ The Debt of War: history told through money. Every war sends someone the bill.
 [8] USHMM Holocaust Encyclopedia: Austria; Kristallnacht; Adolf Eichmann
 [9] Musée du Louvre, Johannes Vermeer, The Astronomer
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Nazi Occupation of Austria (1938, NARA); Anschluss newsreel (1938); Sudetenland newsreel (1938); German newsreel, Paris (1940); Refugees (1938, NARA); The Nazi Plan (1945); Why We Fight: The Nazis Strike (1943) and Divide and Conquer (1943); Last of the German Army Surrenders, Enns, Austria (1945); recovered looted valuables, U.S. Army film (1945); Czechoslovakia (1951, U.S. Army); Eichmann trial newsreel (1961).
 PHOTOCREDITS
 🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
 

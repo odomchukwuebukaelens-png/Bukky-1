@@ -67,7 +67,7 @@ The Debt of War: history told through money. Every war sends someone the bill.
 [8] NIOD, deported and surviving Jews in numbers; Gerard Aalders, Nazi Looting (2004)
 [9] Commissie Individuele Tegemoetkoming NS (2019); Anne Frank Fonds, copyright Q&A
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Schilderachtig Oud Amsterdam (1920); Intocht Duitsers (German troops enter Amsterdam, 1940); German newsreel of the invasion of the Netherlands (1940); The Nazi Plan (1945); Westerbork Film, Rudolf Breslauer (1944); Death Mills (1945).
 PHOTOCREDITS
 🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
 

@@ -25,7 +25,7 @@ CHAPTERS
 [8] Thomas Alan Schwartz, America's Germany: John J. McCloy and the Federal Republic of Germany (1991)
 [9] Harold James, The Deutsche Bank and the Nazi Economic War Against the Jews (2001); Foundation Remembrance, Responsibility and Future (EVZ)
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Soviet film of Auschwitz, Jan–Feb 1945, Nuremberg evidence (NARA ADC-8556, ADC-8557); Death Mills (1945); The Air Force Story: Ploesti and Victory in Europe (1944–45); Why We Fight: The Nazis Strike (1943); Westerbork Film (1944); recovered looted valuables (1945); International Military Tribunal, Nuremberg (1945); U.S. Army Signal Corps, War Crimes Trials: Pohl case, Flick case, Krupp case (1947); Industrial Activity in the Ruhr Area (1948).
 PHOTOCREDITS
 🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
 

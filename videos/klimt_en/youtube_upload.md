@@ -25,7 +25,7 @@ CHAPTERS
 [8] Washington Conference Principles on Nazi-Confiscated Art (1998)
 [9] USHMM Holocaust Encyclopedia: "Austria"; "Nazi Looted Art"
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Danube and Vienna travel film (1930s); Nazi Occupation of Austria (1938, NARA); Anschluss newsreel (1938); recovered looted art and valuables, U.S. Army film (1945); U.S. Army Signal Corps, Salzburg (1945); Austria (c. 1950).
 PHOTOCREDITS
 🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
 

@@ -61,7 +61,7 @@ The Debt of War: history told through money. Every war sends someone the bill.
 [8] BBC, That's Life! (1988); BBC News obituary, 1 July 2015
 [9] Matej Mináč, Nicky's Family (2011); One Life (2023)
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Universal Newsreel: "Czech Crisis" (19.09.1938) and "Special Release: Europe At War!" (04.09.1939); Sudetenland and Bohemia–Moravia newsreel (1938–39); Modern Czechoslovakia: city of Prague travelogue (1930s); A Day in London (1936); Refugees (1938, the first Kindertransport at Harwich; NARA); Nazi Cruise Ships, Hamburg (1938–39); The World at War (1942); Why We Fight: The Nazis Strike (1943); Westerbork Film (1944).
 PHOTOCREDITS
 🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
 

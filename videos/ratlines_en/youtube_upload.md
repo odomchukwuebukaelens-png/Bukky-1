@@ -25,7 +25,7 @@ CHAPTERS
 [8] The Trial of Adolf Eichmann: record of proceedings in the District Court of Jerusalem (1961); UN Security Council Resolution 138 (1960)
 [9] Ronen Steinke, Fritz Bauer: oder Auschwitz vor Gericht (2013)
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): A Defeated People (1946); Last of the German Army Surrenders, Enns, Austria (1945); International Military Tribunal, Nuremberg (1945); Displaced Persons Zionist Demonstration, Frankfurt (1945); Pope Pius XII newsreel (1954); South America travel film (1941); Universal Newsreel, June 1946: "V-2 Rockets in Virginia; Perón Inaugurated"; Argentina: People of the Pampas (Encyclopaedia Britannica Films); Eichmann trial newsreel (1961).
 PHOTOCREDITS
 🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
 

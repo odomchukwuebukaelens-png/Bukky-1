@@ -25,7 +25,7 @@ CHAPTERS
 [8] Presidential Advisory Commission on Holocaust Assets in the U.S., report on the Hungarian Gold Train (1999); Rosner v. United States settlement (2005)
 [9] State of Israel, Attorney General v. Gruenwald (1955) and Supreme Court appeal (1958)
 
-🎬 Archive film (public domain; Internet Archive / U.S. National Archives): ARCHIVEFILM
+🎬 Archive film (public domain; Internet Archive / U.S. National Archives): Budapest and Hungary travel films (1930s); Middle East travel film (c. 1940); Universal Newsreel, Cairo Conference (November 1943); "Turkey Breaks With Germany" (1944); The Air Force Story (1944); Soviet film of Auschwitz, Jan–Feb 1945 (NARA ADC-8556); Westerbork Film (1944); Death Mills (1945); Why We Fight: The Nazis Strike (1943) and The Battle of Russia (1943); U.S. Army Signal Corps films of Austria (1945); recovered looted valuables (1945); Eichmann trial newsreel (1961).
 PHOTOCREDITS
 🎵 Music: MUSICCREDITS by Kevin MacLeod (incompetech.com), CC BY 4.0
 
