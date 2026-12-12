@@ -472,10 +472,19 @@
   "params": {
    "t": "FERRIÈRES"
   },
-  "text": "Ferrières had been built in the 1850s for James de Rothschild, the founder of the French branch, by Joseph Paxton, the architect of the Crystal Palace in London. Emperors and kings had dined there. In 1870, during an earlier war, the Prussian king had used it as his headquarters. Now German soldiers moved in again. @title a=OBJECT THREE | b=A PAINTING BY VERMEER Object three. A painting by Vermeer."
+  "text": "Ferrières had been built in the 1850s for James de Rothschild, the founder of the French branch, by Joseph Paxton, the architect of the Crystal Palace in London. Emperors and kings had dined there. In 1870, during an earlier war, the Prussian king had used it as his headquarters. Now German soldiers moved in again."
  },
  {
   "id": 56,
+  "type": "title",
+  "params": {
+   "a": "OBJECT THREE",
+   "b": "A PAINTING BY VERMEER"
+  },
+  "text": "Object three. A painting by Vermeer."
+ },
+ {
+  "id": 57,
   "type": "photo",
   "params": {
    "q": "Johannes Vermeer The Astronomer Louvre",
@@ -486,7 +495,7 @@
   "text": "The Astronomer was painted by Johannes Vermeer in 1668. It shows a scholar in a quiet room, his hand reaching for a celestial globe. Only about thirty-five paintings by Vermeer are known to exist. This one belonged to Baron Édouard de Rothschild. It was one of the most valuable paintings in private hands anywhere in the world."
  },
  {
-  "id": 57,
+  "id": 58,
   "type": "say",
   "params": {
    "t": "THE ERR"
@@ -494,7 +503,7 @@
   "text": "The organisation that came for it had a long name: the Einsatzstab Reichsleiter Rosenberg, the Reichsleiter Rosenberg Taskforce, known as the ERR. Officially, it collected material for research into the so-called Jewish question. In reality, it became the largest art-looting operation in history."
  },
  {
-  "id": 58,
+  "id": 59,
   "type": "say",
   "params": {
    "t": "HIDDEN COLLECTIONS"
@@ -502,7 +511,7 @@
   "text": "The Rothschilds had tried to hide their collections. Paintings had been packed into crates and sent to châteaux in the countryside. It did not help. Informers and officials revealed where the crates were. In the autumn of 1940, the ERR seized the hidden collections of Édouard, Maurice and other members of the family."
  },
  {
-  "id": 59,
+  "id": 60,
   "type": "say",
   "params": {
    "t": "THE JEU DE PAUME"
@@ -510,7 +519,7 @@
   "text": "The looted art was brought to a small museum in the Tuileries gardens in Paris, the Jeu de Paume. There it was sorted, photographed and catalogued. Rothschild collections were among the largest and most important of all the Jewish collections taken in France."
  },
  {
-  "id": 60,
+  "id": 61,
   "type": "say",
   "params": {
    "t": "ROSE VALLAND"
@@ -518,7 +527,7 @@
   "text": "But the Nazis made one mistake at the Jeu de Paume. They kept a French curator in the building, a quiet woman named Rose Valland. They did not know she understood German. For four years, she secretly recorded what came in, where it went and who took it, at the risk of her life."
  },
  {
-  "id": 61,
+  "id": 62,
   "type": "say",
   "params": {
    "t": "THE SECRET NOTES"
@@ -526,7 +535,7 @@
   "text": "Valland noted the names of the owners, the numbers on the crates and the destinations of the trains. After the liberation, her notes helped the Allies find the hidden stores in Germany and Austria. Many Rothschild paintings came home because one curator wrote down what the thieves did."
  },
  {
-  "id": 62,
+  "id": 63,
   "type": "photo",
   "params": {
    "q": "Hermann Göring 1940 portrait",
@@ -537,7 +546,7 @@
   "text": "One man came again and again. Hermann Göring visited the Jeu de Paume about twenty times. He walked through the rooms of stolen paintings and chose what he wanted for his own collection at Carinhall, his country estate north of Berlin. Many of the works he picked had belonged to the Rothschilds."
  },
  {
-  "id": 63,
+  "id": 64,
   "type": "say",
   "params": {
    "t": "THE FÜHRER MUSEUM"
@@ -545,7 +554,7 @@
   "text": "But some paintings were reserved for someone even higher. Hitler planned to build a giant museum in Linz, the Austrian town where he grew up. It was to be one of the greatest art museums in the world, filled with masterpieces taken from all over Europe. The Astronomer by Vermeer was chosen for it."
  },
  {
-  "id": 64,
+  "id": 65,
   "type": "doc",
   "params": {
    "title": "WHAT THE ERR TOOK IN FRANCE",
@@ -554,7 +563,7 @@
   "text": "By the end of the occupation, the ERR had catalogued more than twenty thousand looted objects in France. Paintings, sculptures, furniture, tapestries, jewellery and books were sent to Germany by train. The families who owned them had fled, been arrested, or been deported to their deaths."
  },
  {
-  "id": 65,
+  "id": 66,
   "type": "say",
   "params": {
    "t": "THE VINEYARDS"
@@ -562,7 +571,7 @@
   "text": "Even the family's vineyards in Bordeaux were seized. Château Lafite and Château Mouton, two of the most famous wine estates in the world, were confiscated as Jewish property. German forces occupied the estates during the war. The Rothschild name on the bottles became one more thing that the occupiers controlled."
  },
  {
-  "id": 66,
+  "id": 67,
   "type": "say",
   "params": {
    "t": "THE COST IN LIVES"
@@ -570,7 +579,7 @@
   "text": "For most of the Rothschilds, the losses were money and art. But not for all. Philippe de Rothschild, the owner of the Mouton vineyard in Bordeaux, escaped and joined the Free French. His wife, Élisabeth, stayed in France. She was not Jewish by birth, but she carried the Rothschild name."
  },
  {
-  "id": 67,
+  "id": 68,
   "type": "say",
   "params": {
    "t": "RAVENSBRÜCK"
@@ -578,7 +587,7 @@
   "text": "Élisabeth de Rothschild was arrested by the Gestapo and deported to the Ravensbrück concentration camp for women, north of Berlin. She died there in the spring of 1945, only weeks before the end of the war. She is remembered as the only member of the family to die in a Nazi camp."
  },
  {
-  "id": 68,
+  "id": 69,
   "type": "say",
   "params": {
    "t": "LONDON"
@@ -586,7 +595,7 @@
   "text": "Across the Channel, the British Rothschilds were safe, and they used their money to help others. In 1933, Lionel de Rothschild was one of the founders of the Central British Fund for German Jewry, which helped tens of thousands of Jewish refugees reach Britain, including children of the Kindertransport."
  },
  {
-  "id": 69,
+  "id": 70,
   "type": "say",
   "params": {
    "t": "WADDESDON"
@@ -594,7 +603,7 @@
   "text": "At Waddesdon Manor, the family estate in Buckinghamshire, James de Rothschild and his wife Dorothy took in a group of Jewish refugee boys from Frankfurt. During the war, the great house also sheltered small children evacuated from London to escape the bombing. The family name that Nazi propaganda used as a symbol of Jewish greed was, in England, a name on a refuge."
  },
  {
-  "id": 70,
+  "id": 71,
   "type": "say",
   "params": {
    "t": "17 JULY 1940",
@@ -605,7 +614,7 @@
   "text": "Because that is what the Nazis did with the name. In July 1940, while the ERR was hunting Rothschild paintings in France, a feature film called Die Rothschilds opened in German cinemas. It retold the old legend of Waterloo, showing Nathan Rothschild growing rich from the deaths of British soldiers."
  },
  {
-  "id": 71,
+  "id": 72,
   "type": "say",
   "params": {
    "t": "THE PROPAGANDA"
@@ -613,7 +622,7 @@
   "text": "The film was produced with the approval of Joseph Goebbels's propaganda ministry. Its message was simple. The Rothschilds were the enemy. Jewish money, it claimed, had caused the war. The same regime that held a Rothschild hostage for ransom, and stole their palaces, factories and paintings, told its people that the Rothschilds were the thieves."
  },
  {
-  "id": 72,
+  "id": 73,
   "type": "title",
   "params": {
    "a": "ACT THREE",
@@ -622,7 +631,7 @@
   "text": "Act three. The reckoning."
  },
  {
-  "id": 73,
+  "id": 74,
   "type": "say",
   "params": {
    "t": "ALTAUSSEE"
@@ -630,7 +639,7 @@
   "text": "In the spring of 1945, American soldiers entered a salt mine high in the Austrian Alps, at Altaussee. Deep inside the mountain, the Nazis had hidden thousands of looted works of art, the treasure intended for Hitler's museum in Linz. Among them was the Astronomer by Johannes Vermeer."
  },
  {
-  "id": 74,
+  "id": 75,
   "type": "foot",
   "params": {
    "q": "Monuments Men recovered art 1945 salt mine",
@@ -639,7 +648,7 @@
   "text": "The Allied officers who recovered the art, later known as the Monuments Men, found it stacked in tunnels and chambers, still in crates, many with inventory numbers from the Jeu de Paume. Some carried the letter code the ERR used for the Rothschild collections, R. Piece by piece, the paintings were sent back to France."
  },
  {
-  "id": 75,
+  "id": 76,
   "type": "say",
   "params": {
    "t": "THE MINE"
@@ -647,7 +656,7 @@
   "text": "Altaussee had been chosen because it was safe from bombing. The salt kept the air cool and dry, perfect for storing paintings. But in the last days of the war, the local Nazi governor wanted to destroy the mine rather than let the treasure fall into enemy hands. Bombs were brought into the tunnels. Local miners and officials made sure they never exploded."
  },
  {
-  "id": 76,
+  "id": 77,
   "type": "say",
   "params": {
    "t": "BERCHTESGADEN"
@@ -655,7 +664,7 @@
   "text": "Göring's collection was found too. He had tried to move it by train to Bavaria as the Allies advanced, and American troops recovered much of it near Berchtesgaden. Wagons full of paintings, many of them taken from the Rothschilds in Paris, stood on the tracks."
  },
  {
-  "id": 77,
+  "id": 78,
   "type": "say",
   "params": {
    "t": "THE ASTRONOMER RETURNS"
@@ -663,15 +672,23 @@
   "text": "The Astronomer went home to the Rothschilds. It stayed in the family for almost four decades. In 1983, it entered the Louvre in Paris, accepted by the French state in payment of inheritance tax. Today anyone can see it there. Very few visitors know where it spent the war."
  },
  {
-  "id": 78,
+  "id": 79,
   "type": "say",
   "params": {
    "t": "LINZ"
   },
-  "text": "The museum in Linz was never built. In the last weeks of the war, deep in his bunker under Berlin, Hitler still spent hours staring at an architectural model of his home town, with its great galleries for the stolen masterpieces. The paintings meant for those walls were by then in a salt mine, waiting for the Americans. @say t=VERMONT Louis Rothschild built a new life far from Vienna. He became an American citizen and bought a farm in the hills of Vermont, where he lived quietly and worked in forestry. In 1946, he married Countess Hilda Auersperg. He never rebuilt the bank. In January 1955, he died while swimming off the coast of Jamaica, at the age of seventy-two."
+  "text": "The museum in Linz was never built. In the last weeks of the war, deep in his bunker under Berlin, Hitler still spent hours staring at an architectural model of his home town, with its great galleries for the stolen masterpieces. The paintings meant for those walls were by then in a salt mine, waiting for the Americans."
  },
  {
-  "id": 79,
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "VERMONT"
+  },
+  "text": "Louis Rothschild built a new life far from Vienna. He became an American citizen and bought a farm in the hills of Vermont, where he lived quietly and worked in forestry. In 1946, he married Countess Hilda Auersperg. He never rebuilt the bank. In January 1955, he died while swimming off the coast of Jamaica, at the age of seventy-two."
+ },
+ {
+  "id": 81,
   "type": "say",
   "params": {
    "t": "VÍTKOVICE AFTER THE WAR"
@@ -679,7 +696,7 @@
   "text": "The ironworks for which his freedom had been traded never came back to the family. In 1945, liberated Czechoslovakia nationalised its heavy industry, and Vítkovice became state property. After the Communists took power in 1948, it became one of the giant factories of the Eastern Bloc. The Rothschilds had lost it twice, first to Hitler, then to history."
  },
  {
-  "id": 80,
+  "id": 82,
   "type": "say",
   "params": {
    "t": "VIENNA AFTER THE WAR"
@@ -687,7 +704,7 @@
   "text": "In Vienna, the story was harder. The Hotel Metropole had been destroyed by bombing and fighting in 1945. The Rothschild bank never reopened. Louis did not return to live in the city where he had been held hostage. And the palaces and paintings of the Austrian Rothschilds were now in the hands of a new Austrian republic."
  },
  {
-  "id": 81,
+  "id": 83,
   "type": "say",
   "params": {
    "t": "STILL MISSING"
@@ -695,7 +712,7 @@
   "text": "Not everything came back. Some works had been sold on the art market during the war and disappeared into private collections. Some were destroyed. Some are still missing today, and from time to time a painting looted from the Rothschilds appears at an auction or in a museum catalogue, and the questions begin again."
  },
  {
-  "id": 82,
+  "id": 84,
   "type": "say",
   "params": {
    "t": "AUSTRIA'S STORY"
@@ -703,7 +720,7 @@
   "text": "After the war, Austria described itself as Hitler's first victim. It was a convenient story. It allowed the country to avoid asking hard questions about the Austrians who had cheered the Anschluss, looted their Jewish neighbours, and served in the SS. And it made restitution slow, reluctant and incomplete."
  },
  {
-  "id": 83,
+  "id": 85,
   "type": "say",
   "params": {
    "t": "THE EXPORT TRAP"
@@ -711,7 +728,7 @@
   "text": "Some Rothschild paintings were returned on paper. But Austrian law prohibited the export of important works of art. To get permission to take part of their property out of the country, families like the Rothschilds were pressured to give other works to Austrian museums as so-called donations. In practice, they had to pay a second time to recover what had been stolen from them."
  },
  {
-  "id": 84,
+  "id": 86,
   "type": "say",
   "params": {
    "t": "1954"
@@ -719,7 +736,7 @@
   "text": "The Palais Albert Rothschild, the palace where Eichmann had stripped the Jews of Vienna, was sold after the war. In 1954, it was demolished. Today an office building stands on the site. For decades, nothing there told passers-by what had happened inside."
  },
  {
-  "id": 85,
+  "id": 87,
   "type": "say",
   "params": {
    "t": "MORZINPLATZ"
@@ -727,7 +744,7 @@
   "text": "Where the Hotel Metropole once stood, on the Morzinplatz, a memorial to the victims of the Gestapo was unveiled in 1985. It shows a figure bent under the weight of stone, and a Star of David and a red triangle, the badges of Jewish and political prisoners. The building that replaced the hotel bears the name of one of its prisoners, Leopold Figl, who later became the Chancellor of Austria."
  },
  {
-  "id": 86,
+  "id": 88,
   "type": "photo",
   "params": {
    "q": "Adolf Eichmann trial 1961",
@@ -738,7 +755,7 @@
   "text": "As for Eichmann, after Vienna he went on to organise the deportation of the Jews of Europe to the death camps. After the war, he escaped to Argentina. In 1960, Israeli agents captured him in Buenos Aires. He was tried in Jerusalem, and in 1962 he was executed. At his trial, his work in Vienna was remembered as the model for everything that followed."
  },
  {
-  "id": 87,
+  "id": 89,
   "type": "say",
   "params": {
    "t": "1998"
@@ -746,7 +763,7 @@
   "text": "Then, in 1998, something changed. Two paintings by Egon Schiele, lent by an Austrian museum to an exhibition in New York, were held there because of claims that they had been looted from Jewish owners. The scandal forced Austria to look again at its museums. Historians went into the archives, and what they found was impossible to ignore."
  },
  {
-  "id": 88,
+  "id": 90,
   "type": "say",
   "params": {
    "t": "THE ART RESTITUTION ACT"
@@ -754,7 +771,7 @@
   "text": "In December 1998, Austria passed a law allowing works of art in its federal museums to be returned if they had been taken from their owners by the Nazis, or acquired through the forced donations of the postwar years. Among the first to benefit were the heirs of the Austrian Rothschilds."
  },
  {
-  "id": 89,
+  "id": 91,
   "type": "ledger",
   "params": {
    "title": "THE RETURN · 1999",
@@ -763,7 +780,7 @@
   "text": "In 1999, Austria returned about two hundred and fifty works of art to Bettina Looram-Rothschild, the daughter of Louis's brother Alphonse and the last heir of the Vienna branch. That July, most of them were sold at Christie's in London. The auction raised about ninety million dollars."
  },
  {
-  "id": 90,
+  "id": 92,
   "type": "say",
   "params": {
    "t": "SIXTY YEARS LATE"
@@ -771,7 +788,7 @@
   "text": "It had taken sixty years. Louis Rothschild, who had paid with his freedom, his bank and his country, had been dead for more than four decades. His brothers were dead too. Most of the art had come home not to the people who lost it, but to the next generation, who sold it."
  },
  {
-  "id": 91,
+  "id": 93,
   "type": "say",
   "params": {
    "t": "1981"
@@ -779,7 +796,7 @@
   "text": "The French Rothschilds rebuilt their bank after the war. In 1981, the new Socialist government of President François Mitterrand nationalised it. Guy de Rothschild, who had fought with the Free French, left for New York. He wrote that he had been a Jew under Pétain, and was now a pariah under Mitterrand. The family later rebuilt its business again, and it survives today."
  },
  {
-  "id": 92,
+  "id": 94,
   "type": "title",
   "params": {
    "a": "THE ANSWER",
@@ -788,7 +805,7 @@
   "text": "So, what did Hitler take from the Rothschilds? And was it really the biggest ransom in history?"
  },
  {
-  "id": 93,
+  "id": 95,
   "type": "say",
   "params": {
    "t": "THE NUMBER"
@@ -796,7 +813,7 @@
   "text": "The famous number is twenty-one million dollars. It appeared in newspapers in 1955, when Louis Rothschild died. Earlier reports in 1938 spoke of about ten million. The family never confirmed any figure, and has always denied that a single ransom was paid. What we can document is a series of losses, not one cheque."
  },
  {
-  "id": 94,
+  "id": 96,
   "type": "cards",
   "params": {
    "title": "WHAT THE NAZIS TOOK",
@@ -805,7 +822,7 @@
   "text": "They took the Vienna bank. They took the palaces and the estates. They took the art collections, in Austria and in France. They forced the sale of the Vítkovice ironworks at a fraction of its value and turned it into a weapons factory. And they took more than a year of a man's life, in a room at the Hotel Metropole."
  },
  {
-  "id": 95,
+  "id": 97,
   "type": "say",
   "params": {
    "t": "THE REAL BILL"
@@ -813,7 +830,7 @@
   "text": "Added together, what was taken from the Vienna branch alone was worth far more than any ransom figure printed in the newspapers. By that measure, it may well have been the largest price ever paid to free a single hostage. But the Rothschilds could pay. That is the difference that matters most in this story."
  },
  {
-  "id": 96,
+  "id": 98,
   "type": "say",
   "params": {
    "t": "WHO COULD NOT PAY"
@@ -821,7 +838,7 @@
   "text": "In the same years that Louis Rothschild sat in the Metropole, tens of thousands of ordinary Jews in Vienna were stripped by the same system, in the same city, by the same men. They had no ironworks to trade. They had no family in London to negotiate for them. Sixty-five thousand Austrian Jews were murdered."
  },
  {
-  "id": 97,
+  "id": 99,
   "type": "say",
   "params": {
    "t": "THE LEGEND"
@@ -829,7 +846,7 @@
   "text": "For two centuries, enemies of the Jews had told a legend about the Rothschilds: that they were secretly richer and more powerful than any king, that they controlled governments, that they profited from war. When the Nazis finally got the Rothschilds in their power, the legend turned out to be false."
  },
  {
-  "id": 98,
+  "id": 100,
   "type": "say",
   "params": {
    "t": "THE TRUTH"
@@ -837,7 +854,7 @@
   "text": "The richest Jewish family in Europe could not stop Hitler. It could not save its bank, its palaces or its art. It could buy the freedom of one man, and the rest of the money ended up in the war chest of the regime that murdered six million Jews. The ransom did not show the power of Jewish money. It showed what happens when a state decides that its Jewish citizens no longer have any rights at all."
  },
  {
-  "id": 99,
+  "id": 101,
   "type": "say",
   "params": {
    "t": "THE DEBT"
