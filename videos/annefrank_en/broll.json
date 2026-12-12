@@ -18,13 +18,6 @@
     "page": "https://commons.wikimedia.org/wiki/File%3AOpekta_logo_%281934%29.jpg",
     "license": "Public domain",
     "artist": "?"
-   },
-   {
-    "file": "Anne_Frank_House_Amsterdam_2.jpg",
-    "title": "File:Amsterdam (NL), Anne-Frank-Huis, 2022 (1).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AAmsterdam_%28NL%29%2C_Anne-Frank-Huis%2C_2022_%281%29.jpg",
-    "license": "?",
-    "artist": "?"
    }
   ]
  },
@@ -39,13 +32,6 @@
      "ams40.mp4",
      182
     ]
-   },
-   {
-    "file": "Jodenster_yellow_star_Netherlands_0.jpg",
-    "title": "File:Star of David Judenstern \"Jood\" Cloth for making antisemitic yellow star badges. Jewish Museum of Amsterdam 2017.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File%3AStar_of_David_Judenstern_%22Jood%22_Cloth_for_making_antisemitic_yellow_star_badges._Jewish_Museum_of_Amsterdam_2017.jpg",
-    "license": "?",
-    "artist": "?"
    }
   ]
  },
@@ -86,13 +72,6 @@
     "artist": "?"
    }
   ]
- },
- "6": {
-  "file": "Otto_Frank_1.jpg",
-  "title": "File:Otto Frank (1968).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AOtto_Frank_%281968%29.jpg",
-  "license": "?",
-  "artist": "?"
  },
  "8": {
   "foot": [
@@ -226,6 +205,22 @@
   "page": "https://commons.wikimedia.org/wiki/File%3AVictor_Kugler.jpg",
   "license": "Public domain",
   "artist": "?"
+ },
+ "18": {
+  "file": "Jodenster_yellow_star_Netherlands_0.jpg",
+  "title": "File:Star of David Judenstern \"Jood\" Cloth for making antisemitic yellow star badges. Jewish Museum of Amsterdam 2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AStar_of_David_Judenstern_%22Jood%22_Cloth_for_making_antisemitic_yellow_star_badges._Jewish_Museum_of_Amsterdam_2017.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "distributiebon_1944_0.jpg",
+    "title": "File:Textiel distributiebon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATextiel_distributiebon.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "20": {
   "file": "Lippmann_Rosenthal_Sarphatistraat_0.jpg",
@@ -375,6 +370,13 @@
     "artist": "?"
    }
   ]
+ },
+ "36": {
+  "file": "distributiebon_1944_1.jpg",
+  "title": "File:Bonnen voor tabak 1944, objectnr 90534-1-2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABonnen_voor_tabak_1944%2C_objectnr_90534-1-2.JPG",
+  "license": "?",
+  "artist": "?"
  },
  "37": {
   "file": "Peter_van_Pels_0.jpg",
@@ -595,6 +597,22 @@
   "license": "?",
   "artist": "?"
  },
+ "60": {
+  "file": "Abraham_Puls_Amsterdam_1.jpg",
+  "title": "File:'Fout' verhuisbedrijf Puls wordt omgedoopt tot Transportonderneming Amsterdam, NG-2004-40-154.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A%27Fout%27_verhuisbedrijf_Puls_wordt_omgedoopt_tot_Transportonderneming_Amsterdam%2C_NG-2004-40-154.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Abraham_Puls_Amsterdam_0.jpg",
+    "title": "File:06-02-1947 01848 Abraham Puls (27957783618).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A06-02-1947_01848_Abraham_Puls_%2827957783618%29.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
+ },
  "62": {
   "foot": [
    "westerbork44.mp4",
@@ -753,9 +771,9 @@
   ]
  },
  "70": {
-  "file": "Amsterdam_liberation_1945_2.jpg",
-  "title": "File:Bevrijdingsfeest in Amsterdam - Liberation party in Amsterdam (4502830208).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3ABevrijdingsfeest_in_Amsterdam_-_Liberation_party_in_Amsterdam_%284502830208%29.jpg",
+  "file": "repatriering_1945_Amsterdam_0.jpg",
+  "title": "File:Repatrierende Nederlanders arriveren te Amsterdam, CS, Bestanddeelnr 900-3445.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ARepatrierende_Nederlanders_arriveren_te_Amsterdam%2C_CS%2C_Bestanddeelnr_900-3445.jpg",
   "license": "?",
   "artist": "?",
   "more": [
@@ -767,6 +785,20 @@
     "artist": "?"
    }
   ]
+ },
+ "71": {
+  "file": "Anne_Frank_Achterhuis_kamer_1.jpg",
+  "title": "File:Plaatjeswand Anne Frank.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3APlaatjeswand_Anne_Frank.jpg",
+  "license": "?",
+  "artist": "?"
+ },
+ "72": {
+  "file": "Miep_Gies_Jan_Gies_1.jpg",
+  "title": "File:Miep Gies en Otto Frank (1961).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMiep_Gies_en_Otto_Frank_%281961%29.jpg",
+  "license": "?",
+  "artist": "?"
  },
  "77": {
   "file": "Linz_Landestheater_1.jpg",
@@ -892,6 +924,29 @@
    }
   ]
  },
+ "98": {
+  "file": "Otto_Frank_1.jpg",
+  "title": "File:Otto Frank (1968).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AOtto_Frank_%281968%29.jpg",
+  "license": "?",
+  "artist": "?"
+ },
+ "102": {
+  "file": "repatriering_1945_Amsterdam_1.jpg",
+  "title": "File:Repatrierende Nederlanders arriveren te Amsterdam, CS, Bestanddeelnr 900-3447.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3ARepatrierende_Nederlanders_arriveren_te_Amsterdam%2C_CS%2C_Bestanddeelnr_900-3447.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "repatriering_1945_Amsterdam_2.jpg",
+    "title": "File:Repatrierende Nederlanders arriveren te Amsterdam, CS, Bestanddeelnr 900-3450.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARepatrierende_Nederlanders_arriveren_te_Amsterdam%2C_CS%2C_Bestanddeelnr_900-3450.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
+ },
  "103": {
   "file": "Beurs_van_Berlage_1.jpg",
   "title": "File:Beurs van Berlage 2508.jpg",
@@ -935,6 +990,13 @@
    }
   ]
  },
+ "109": {
+  "file": "Miep_Gies_Jan_Gies_0.jpg",
+  "title": "File:Miep and Jan Gies with plaque.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMiep_and_Jan_Gies_with_plaque.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
  "110": {
   "file": "Het_Achterhuis_first_edition_1947_2.jpg",
   "title": "File:2024 Niersstraat 41-43, Asd-Dagboekfragment Het Achterhuis (D).jpg",
@@ -959,12 +1021,19 @@
   ]
  },
  "111": {
-  "file": "Anne_Frank_grave_Bergen_Belsen_1.jpg",
-  "title": "File:Anne Frank memorial.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File%3AAnne_Frank_memorial.JPG",
-  "license": "?",
+  "file": "Anne_Frank_Fonds_1.jpg",
+  "title": "File:Anne Frank (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AAnne_Frank_%28cropped%29.jpg",
+  "license": "Public domain",
   "artist": "?",
   "more": [
+   {
+    "file": "Anne_Frank_grave_Bergen_Belsen_1.jpg",
+    "title": "File:Anne Frank memorial.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAnne_Frank_memorial.JPG",
+    "license": "?",
+    "artist": "?"
+   },
    {
     "file": "Anne_Frank_grave_Bergen_Belsen_2.jpg",
     "title": "File:BergenBelsen4.jpg",
