@@ -108,7 +108,7 @@
   ]
  },
  "13": {
-  "file": "Emilie_Fl_ge_2.jpg",
+  "file": "Emilie_Fl_ge_Klimt_Attersee_0.jpg",
   "title": "File:Heinrich Böhler 1909 Emilie Flöge Gustav Klimt 003.jpg",
   "page": "https://commons.wikimedia.org/wiki/File%3AHeinrich_B%C3%B6hler_1909_Emilie_Fl%C3%B6ge_Gustav_Klimt_003.jpg",
   "license": "Public domain",
@@ -147,11 +147,11 @@
   ]
  },
  "15": {
-  "file": "University_of_Vienna_main_building_0.jpg",
-  "title": "File:Universität Wien - Vestibül großer Festsaal Stiegenhaus-2186.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AUniversit%C3%A4t_Wien_-_Vestib%C3%BCl_gro%C3%9Fer_Festsaal_Stiegenhaus-2186.jpg",
-  "license": "?",
-  "artist": "?",
+  "foot": [
+   "danube30.mp4",
+   264
+  ],
+  "cropb": 0.2,
   "more": [
    {
     "file": "Klimt_Jurisprudence_1.jpg",
@@ -164,6 +164,13 @@
     "file": "Klimt_Jurisprudence_0.jpg",
     "title": "File:Gustav Klimt - Jurisprudence (recolored with Artificial Intelligence) - Google Art Project.jpg",
     "page": "https://commons.wikimedia.org/wiki/File%3AGustav_Klimt_-_Jurisprudence_%28recolored_with_Artificial_Intelligence%29_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "file": "Klimt_Medicine_Hygieia_0.jpg",
+    "title": "File:Klimt hygeia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKlimt_hygeia.jpg",
     "license": "Public domain",
     "artist": "?"
    }
@@ -180,22 +187,6 @@
     "file": "Klimt_The_Kiss_1.jpg",
     "title": "File:The Kiss by Gustav Klimt.jpg",
     "page": "https://commons.wikimedia.org/wiki/File%3AThe_Kiss_by_Gustav_Klimt.jpg",
-    "license": "?",
-    "artist": "?"
-   }
-  ]
- },
- "17": {
-  "file": "Emilie_Fl_ge_1.jpg",
-  "title": "File:Emilie Flöge 1906.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File%3AEmilie_Fl%C3%B6ge_1906.jpg",
-  "license": "Public domain",
-  "artist": "?",
-  "more": [
-   {
-    "file": "Gustav_Mahler_1907_0.jpg",
-    "title": "File:Photo of Gustav Mahler by Moritz Nähr 01-removebg-preview.png",
-    "page": "https://commons.wikimedia.org/wiki/File%3APhoto_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01-removebg-preview.png",
     "license": "?",
     "artist": "?"
    }
@@ -369,10 +360,11 @@
   ],
   "more": [
    {
-    "foot": [
-     "loot45.mp4",
-     195
-    ]
+    "file": "Emmy_G_ring_0.jpg",
+    "title": "File:Bundesarchiv Bild 183-1990-0309-506, Eröffnung des Deutsch-Polnischen Instituts cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-1990-0309-506%2C_Er%C3%B6ffnung_des_Deutsch-Polnischen_Instituts_cropped.jpg",
+    "license": "?",
+    "artist": "?"
    }
   ]
  },
@@ -395,6 +387,29 @@
     "title": "File:Philosophy-final-state-1907.jpg",
     "page": "https://commons.wikimedia.org/wiki/File%3APhilosophy-final-state-1907.jpg",
     "license": "Public domain",
+    "artist": "?"
+   }
+  ]
+ },
+ "44": {
+  "file": "Panensk_B_e_any_castle_0.jpg",
+  "title": "File:Horní zámek Panenské Břežany 2021 10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AHorn%C3%AD_z%C3%A1mek_Panensk%C3%A9_B%C5%99e%C5%BEany_2021_10.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Panensk_B_e_any_castle_2.jpg",
+    "title": "File:ZÁMEK PANENSKÉ BŘEŽANY 1.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File%3AZ%C3%81MEK_PANENSK%C3%89_B%C5%98E%C5%BDANY_1.JPG",
+    "license": "?",
+    "artist": "?"
+   },
+   {
+    "file": "Reinhard_Heydrich_0.jpg",
+    "title": "File:Bundesarchiv Bild 146-1969-054-16, Reinhard Heydrich.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_146-1969-054-16%2C_Reinhard_Heydrich.jpg",
+    "license": "?",
     "artist": "?"
    }
   ]
@@ -492,6 +507,36 @@
   "page": "https://commons.wikimedia.org/wiki/File%3AChristie%27s_%28Manhattan%2C_New_York%29_001.jpg",
   "license": "?",
   "artist": "?"
+ },
+ "78": {
+  "file": "Oprah_Winfrey_1.jpg",
+  "title": "File:Oprah Winfrey 2016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AOprah_Winfrey_2016.jpg",
+  "license": "Public domain",
+  "artist": "?"
+ },
+ "80": {
+  "file": "Helen_Mirren_2015_1.jpg",
+  "title": "File:Helen Mirren 2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AHelen_Mirren_2014.jpg",
+  "license": "?",
+  "artist": "?"
+ },
+ "84": {
+  "file": "Leopold_Museum_Vienna_0.jpg",
+  "title": "File:Wien 07 Leopold Museum a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3AWien_07_Leopold_Museum_a.jpg",
+  "license": "?",
+  "artist": "?",
+  "more": [
+   {
+    "file": "Leopold_Museum_Vienna_1.jpg",
+    "title": "File:Egon Schiele - Leopold Museum (2008).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEgon_Schiele_-_Leopold_Museum_%282008%29.jpg",
+    "license": "?",
+    "artist": "?"
+   }
+  ]
  },
  "85": {
   "file": "Hildebrand_Gurlitt_0.jpg",

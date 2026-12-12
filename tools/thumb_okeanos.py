@@ -24,7 +24,7 @@ if sp.get('arrow'):
     d.polygon([p2,(p2[0]-L*math.cos(ang-0.45),p2[1]-L*math.sin(ang-0.45)),(p2[0]-L*math.cos(ang+0.45),p2[1]-L*math.sin(ang+0.45))],fill=(225,30,30,255))
 glow=Image.new('RGBA',(W,H),(0,0,0,0)); ImageDraw.Draw(glow).ellipse((790,10,1290,510),fill=(200,0,0,190)); base=Image.alpha_composite(base,glow.filter(ImageFilter.GaussianBlur(35)))
 circ=Image.new('RGBA',(W,H),(0,0,0,0)); ImageDraw.Draw(circ).ellipse((820,40,1250,470),fill=(165,10,15,255)); base=Image.alpha_composite(base,circ)
-port=ImageOps.autocontrast(Image.open(sp['portrait']).convert('L'),cutoff=1)
+port=ImageOps.autocontrast(Image.open(sp['portrait']).convert('RGB' if sp.get('color') else 'L'),cutoff=1)
 pw,ph=400,560; port=ImageOps.fit(port,(pw,ph),centering=(0.5,sp.get('cy',0.2))).convert('RGB')
 mask=Image.new('L',(pw,ph),0); md=ImageDraw.Draw(mask); md.ellipse((5,0,pw-5,pw-10),fill=255); md.rectangle((5,(pw-10)//2,pw-5,ph),fill=255)
 m=np.asarray(mask).astype(float)/255*np.clip((ph-np.arange(ph)[:,None])/90,0,1)
