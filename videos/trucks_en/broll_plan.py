@@ -69,7 +69,7 @@ ENNS = R('enns45', 17, 130, 9) + R('enns45', 408, 600, 9)
 SAL = R('salzburg45', 12, 264, 10)
 LOOT = R('loot45', 20, 76, 8) + R('loot45', 108, 230, 9)
 EICH = R('eich61', 8, 100, 8) + R('1961-04-13_Eichmann_trial', 12, 100, 9)
-PW = R('postwar47', 12, 290, 14)
+PW = R('postwar47', 84, 174, 14) + R('postwar47', 200, 336, 14) + R('postwar47', 340, 476, 14) + R('postwar47', 558, 806, 14)
 pools = [
  (0, 8, mix1(BUD1[:6] + HPEO[:4] + TRAIN[:4] + A6ok[:4], G('Joel_Brand', 'Sv_bhegy_Budapest', 'Adolf_Eichmann_1942', 'Hungarian_Jews_ghetto_1944'))),
  (9, 22, mix1(HRUR + HPEO[4:] + BUD1[6:] + NSM + DIV[:6], G('Mikl_s_Horthy', 'Budapest_1944_yellow_star', 'Hungarian_Jews_ghetto_1944', 'Kamianets_Podilskyi_massacre', 'Edmund_Veesenmayer', 'Dieter_Wisliceny', 'Rudolf_Kasztner'))),

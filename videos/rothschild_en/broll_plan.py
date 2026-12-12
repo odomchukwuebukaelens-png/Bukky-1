@@ -73,7 +73,7 @@ ENG = R('crisis38', 72, 116, 6)
 ENNS = R('enns45', 17, 130, 9) + R('enns45', 408, 600, 9)
 SAL45 = R('salzburg45', 216, 270, 9)
 A50 = R('austria50', 11, 330, 10) + R('austria50', 341, 470, 10)
-PW = R('postwar47', 12, 290, 14)
+PW = R('postwar47', 84, 174, 14) + R('postwar47', 200, 336, 14) + R('postwar47', 340, 476, 14) + R('postwar47', 558, 806, 14)
 pools = [
  (0, 8, mix1(VCROWD[:8] + ANS2[:6] + NSA, G('Louis_Nathaniel_de_Rothschild', 'Hotel_Metropole_Wien_Gestapo', 'Anschluss_sterreich_1938_Wien', 'Heldenplatz_1938'))),
  (9, 18, mix1(VSTREET + CRI[:4], G('Mayer_Amschel_Rothschild', 'Nathan_Mayer_Rothschild', 'Salomon_Mayer_von_Rothschild', 'Creditanstalt_Wien', 'Palais_Albert_Rothschild_Wien', 'Die_Rothschilds_1940_film'))),

@@ -1,0 +1,621 @@
+[
+ {
+  "id": 0,
+  "type": "say",
+  "params": {
+   "t": "MONOWITZ · 1943"
+  },
+  "text": "Monowitz, near Auschwitz, 1943. Every morning before dawn, thousands of prisoners march out of their camp to a building site the size of a small city. Chimneys, rail lines, power plants and chemical works rise out of the Polish countryside. The prisoners carry cement, dig trenches and lay pipes. Those who collapse are beaten. Those who cannot work are sent to the gas chambers a few kilometres away."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "THE CUSTOMER"
+  },
+  "text": "The site does not belong to the SS. It belongs to a private company, one of the largest corporations in the world: IG Farben, the German chemical giant. And for every prisoner it uses, the company pays the SS a daily fee."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "THE RATE"
+  },
+  "text": "The price was set in the paperwork. Three Reichsmarks a day for an unskilled prisoner. Four Reichsmarks for a skilled worker. Children cost less. The money went to the SS. The prisoners received nothing, except a bowl of watery soup, and the hope of surviving one more day."
+ },
+ {
+  "id": 3,
+  "type": "photo",
+  "params": {
+   "q": "IG Farben Buna Werke Monowitz",
+   "cap": "The IG Farben Buna works · Monowitz",
+   "orig": "IG Farbenindustrie AG, Werk Auschwitz",
+   "sub": "Synthetic rubber and fuel plant built with prisoner labour, 1941–1945"
+  },
+  "text": "The plant was called the Buna works, after the synthetic rubber it was supposed to produce. It was one of the biggest industrial projects in the whole of Nazi-occupied Europe. And it was built, to a large extent, by the prisoners of Auschwitz."
+ },
+ {
+  "id": 4,
+  "type": "ledger",
+  "params": {
+   "title": "THE BILL · AUSCHWITZ AS A BUSINESS",
+   "rows": "Daily fee for an unskilled prisoner:3 Reichsmarks;Daily fee for a skilled prisoner:4 Reichsmarks;Prisoners' wages:0;Settlement IG Farben paid survivors (1957):DM 30 million"
+  },
+  "text": "Here is the bill. Three Reichsmarks a day. Four for a skilled man. Nothing for the prisoner. And more than a decade after the war, a settlement of thirty million Deutschmarks, paid only after a single survivor took the company to court."
+ },
+ {
+  "id": 5,
+  "type": "title",
+  "params": {
+   "a": "THE COMPANIES THAT PROFITED FROM AUSCHWITZ",
+   "b": "AND WHY AMERICA SET THEIR OWNERS FREE"
+  },
+  "text": "The companies that profited from Auschwitz. And why America set their owners free."
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "FOLLOW THE MONEY"
+  },
+  "text": "Today we will follow the invoices. The chemical company that built a factory next to a death camp. The firm that sold the poison gas. The engineers who designed the ovens. The bankers and the metal refiners. And the American officials who, a few years after the war, opened the prison doors for the men who ran them."
+ },
+ {
+  "id": 7,
+  "type": "cards",
+  "params": {
+   "title": "THREE OBJECTS",
+   "items": "1 A DAILY INVOICE FOR 4 REICHSMARKS;2 A TIN OF ZYKLON B;3 A NAMEPLATE ON AN OVEN DOOR"
+  },
+  "text": "Three objects tell this story. A daily invoice for four Reichsmarks. A tin of Zyklon B. And a small metal nameplate on an oven door, bearing the name of a family firm from the German city of Erfurt."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "As always on this channel, we look at history through money. We often imagine the Holocaust as the work of fanatics in uniform. But it was also a business. It needed contracts, suppliers, engineers, accountants and bank accounts. Many of the people who made money from it never wore a uniform, and many of them never paid for it."
+ },
+ {
+  "id": 9,
+  "type": "title",
+  "params": {
+   "a": "ACT ONE",
+   "b": "THE INVOICE"
+  },
+  "text": "Act one. The invoice."
+ },
+ {
+  "id": 10,
+  "type": "say",
+  "params": {
+   "t": "IG FARBEN"
+  },
+  "text": "In 1925, Germany's biggest chemical companies merged into a single giant: BASF, Bayer, Hoechst, Agfa and several others. The new company was called IG Farben. It made dyes, medicines, photographic film, fertilisers and explosives. By the 1930s, it was the largest company in Europe and one of the largest in the world."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "THE CHEMISTRY OF WAR"
+  },
+  "text": "IG Farben had something Hitler badly needed. Germany had almost no oil and no natural rubber. Without them, a modern army could not move. IG Farben's chemists had developed ways to make synthetic fuel from coal and synthetic rubber, which they called Buna. In 1936, the company's interests and the Nazi rearmament plan became almost the same thing."
+ },
+ {
+  "id": 12,
+  "type": "say",
+  "params": {
+   "t": "THE FOUR-YEAR PLAN"
+  },
+  "text": "Hermann Göring was put in charge of preparing the economy for war, under the Four-Year Plan. One of his key advisers was Carl Krauch, a director of IG Farben. The company received huge state contracts and guarantees. Its profits rose year after year. By the time the war began, IG Farben was inseparable from the German war machine."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "WHY AUSCHWITZ?"
+  },
+  "text": "In 1940, IG Farben began looking for a site for a new Buna plant in the east, out of range of British bombers. The site it chose was near the small town of Oświęcim, which the Germans called Auschwitz. It had what the chemists wanted: water from three rivers, coal from nearby mines, good railway connections, flat land. And it had one more advantage. A concentration camp."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "THE MEETING"
+  },
+  "text": "The company's managers knew exactly what that meant. In early 1941, Himmler ordered that the Auschwitz camp should supply prisoners for the construction of the plant. IG Farben's executives met SS officers to agree on the terms. The prisoners would be rented out by the SS, at a daily rate, and marched to the building site under guard."
+ },
+ {
+  "id": 15,
+  "type": "photo",
+  "params": {
+   "q": "Otto Ambros",
+   "cap": "Otto Ambros",
+   "orig": "Otto Ambros",
+   "sub": "IG Farben chemist and board member, responsible for the Buna plant at Auschwitz"
+  },
+  "text": "One of the men responsible for the project was Otto Ambros, a brilliant chemist and member of IG Farben's board. In a letter written in April 1941, he described a dinner with the leaders of the camp, and wrote that the company's new friendship with the SS was proving very profitable. Ambros had played a key role in choosing the site."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "THE INVESTMENT"
+  },
+  "text": "IG Farben invested hundreds of millions of Reichsmarks in the Buna works at Auschwitz. It was the company's largest single investment of the war. For the managers in Frankfurt, it was a strategic bet on Germany's future in the east. The town of Auschwitz was to become a German industrial city, with housing for thousands of German workers and their families."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "THE BUILDING SITE"
+  },
+  "text": "Construction began in the spring of 1941. Prisoners from the main Auschwitz camp were marched several kilometres each way to the site. The work was brutal. Kapos and foremen beat prisoners to make them work faster. Many collapsed from hunger and exhaustion. Every evening, the columns marched back to the camp, carrying the dead."
+ },
+ {
+  "id": 18,
+  "type": "title",
+  "params": {
+   "a": "OBJECT ONE",
+   "b": "A DAILY INVOICE FOR 4 REICHSMARKS"
+  },
+  "text": "Object one. A daily invoice for four Reichsmarks."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "MONOWITZ CAMP"
+  },
+  "text": "The long marches cost time and lives, and the company complained that the prisoners arrived too exhausted to work. So in 1942, IG Farben built its own camp right next to the factory site, with barracks, barbed wire and watchtowers. It was called Monowitz, or Auschwitz the Third. A private company now had its own concentration camp, guarded by the SS."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "THE ACCOUNTING"
+  },
+  "text": "Every day, the SS counted the prisoners sent to work and sent the bill. The company paid for the labour, but it also paid attention to costs. It complained when prisoners were too weak. It provided a thin extra soup, the so-called Buna soup, because starving workers produced less. Those who could no longer work were sent back to Birkenau, and to the gas chambers."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "THE SELECTIONS"
+  },
+  "text": "In Monowitz, selections were held regularly. SS doctors walked along the lines of naked prisoners and picked out those who looked too thin or too sick. They were taken away by truck. New prisoners arrived from the trains to replace them. The workforce was constantly renewed, like a supply of raw material."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "HOW MANY DIED"
+  },
+  "text": "Tens of thousands of prisoners worked for IG Farben at Auschwitz. Historians estimate that many thousands died at Monowitz itself, and many more were sent to the gas chambers when they could no longer work. For most prisoners, a few months at the Buna works were a death sentence."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "PRIMO LEVI"
+  },
+  "text": "One of the prisoners at Monowitz was a young Italian chemist from Turin named Primo Levi. Because he was a chemist, he was eventually put to work in one of the company's laboratories, warm and indoors, during the last winter of the war. It probably saved his life. After the war, he described Monowitz in his book If This Is a Man."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "ELIE WIESEL"
+  },
+  "text": "Another was a teenage boy from Sighet, in northern Transylvania, deported with his family in May 1944: Elie Wiesel. He and his father were sent to the Buna works. His father died after the death march in January 1945. Wiesel survived, and later received the Nobel Peace Prize."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "THE RUBBER THAT NEVER CAME"
+  },
+  "text": "And the strangest fact of all? The Buna works at Auschwitz never produced a single kilogram of synthetic rubber. By the time the Red Army arrived in January 1945, only part of the plant was working, producing fuel and chemicals. All the money, all the deaths, had produced almost nothing for the German war effort."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "OTHER CUSTOMERS"
+  },
+  "text": "IG Farben was not the only company to use Auschwitz prisoners. Around the main camp, a network of more than forty sub-camps grew up. Prisoners worked in coal mines, in steelworks, in cement factories and in arms plants. The SS rented them out to German firms across the region, and kept the money."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "KRUPP AND SIEMENS"
+  },
+  "text": "The arms company Krupp set up a workshop for fuses inside the Auschwitz camp in 1943. Siemens used prisoners at a sub-camp called Bobrek, making electrical parts. Coal mines owned by the state and by private companies used thousands more. For German industry, the concentration camps had become a labour exchange."
+ },
+ {
+  "id": 28,
+  "type": "ledger",
+  "params": {
+   "title": "THE SS LABOUR BUSINESS",
+   "rows": "Owner of the prisoners:the SS;Customers:German state and private companies;Typical daily fee:3–6 Reichsmarks;Paid to the prisoners:nothing"
+  },
+  "text": "Here is the ledger of the camp economy. The prisoners belonged to the SS. The customers were German companies, both state-owned and private. The fees ran from three to six Reichsmarks a day, depending on the skill and the camp. The prisoners were paid nothing."
+ },
+ {
+  "id": 29,
+  "type": "say",
+  "params": {
+   "t": "OSWALD POHL"
+  },
+  "text": "The man who managed this business was Oswald Pohl, the head of the SS Economic and Administrative Main Office. From his office in Berlin, Pohl ran the concentration camps like a corporation, with its own companies making bricks, furniture, uniforms and mineral water. Prisoner labour was one of his main sources of income."
+ },
+ {
+  "id": 30,
+  "type": "say",
+  "params": {
+   "t": "WHAT WAS LEFT"
+  },
+  "text": "And the profit did not end with labour. When people were murdered at Auschwitz, everything they carried was sorted in a warehouse that prisoners called Kanada, because it seemed full of riches. Clothes, shoes, glasses, suitcases, money and jewellery were shipped to Germany. Even the bodies were exploited. Gold teeth were pulled out and melted down. Hair was shaved off and sold."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "HAIR AT FIFTY PFENNIGS"
+  },
+  "text": "The SS ordered that human hair be collected from the camps and used to make felt and textiles. According to documents presented after the war, a company near Nuremberg bought hair from the camps for fifty pfennigs a kilogram. When the Soviet army reached Auschwitz, they found about seven tons of human hair in the warehouses."
+ },
+ {
+  "id": 32,
+  "type": "say",
+  "params": {
+   "t": "DENTAL GOLD"
+  },
+  "text": "The gold taken from the teeth of the dead was melted into bars at the camps and sent to the SS in Berlin. From there, much of it was deposited in the Reichsbank, together with other gold looted from victims across Europe. Some of the gold passed through the refineries of Degussa, a German precious metals company. Degussa would play another role in this story."
+ },
+ {
+  "id": 33,
+  "type": "title",
+  "params": {
+   "a": "OBJECT TWO",
+   "b": "A TIN OF ZYKLON B"
+  },
+  "text": "Object two. A tin of Zyklon B."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "A PESTICIDE"
+  },
+  "text": "Zyklon B began as a pesticide. It was a form of hydrogen cyanide, absorbed into small pellets and sealed in metal tins. When the tins were opened, the pellets released a deadly gas. In the 1920s and 1930s, it was used to kill lice and rats in ships, barracks and warehouses. It was a profitable, ordinary product."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "DEGESCH"
+  },
+  "text": "The rights to Zyklon B belonged to a company called Degesch, the German Company for Pest Control. Degesch was owned by other companies: forty-two and a half percent by Degussa, the precious metals firm, forty-two and a half percent by IG Farben, and the rest by another chemical company, Goldschmidt. IG Farben's managers sat on the Degesch board."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "THE FIRST GASSINGS"
+  },
+  "text": "In September 1941, the SS at Auschwitz tested Zyklon B on human beings for the first time, killing Soviet prisoners of war and sick prisoners in the basement of a camp building. The gas killed quickly. From 1942, it became the main means of murder in the gas chambers of Auschwitz-Birkenau, and it was also used at Majdanek."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "TESCH AND STABENOW"
+  },
+  "text": "The SS did not buy Zyklon B directly from Degesch. In the eastern part of Germany, it was sold through a distributor based in Hamburg, a company called Tesch and Stabenow. Its owner, Bruno Tesch, was a chemist. His company sold the gas to the SS and trained SS men in how to use it, supposedly for disinfection."
+ },
+ {
+  "id": 38,
+  "type": "say",
+  "params": {
+   "t": "THE ORDERS GROW"
+  },
+  "text": "As the deportations to Auschwitz increased, so did the orders. In 1942 and 1943, the camp received many tons of Zyklon B. Far more than any delousing programme could explain. The SS did not even need the warning smell that was normally added to the product. A version without it was supplied to Auschwitz."
+ },
+ {
+  "id": 39,
+  "type": "photo",
+  "params": {
+   "q": "Zyklon B cans Auschwitz museum",
+   "cap": "Tins of Zyklon B · Auschwitz-Birkenau State Museum",
+   "orig": "Zyklon B",
+   "sub": "Found by the Soviet army in the camp in 1945"
+  },
+  "text": "Today, a pile of empty tins stands behind glass at the Auschwitz museum. Each one carries the name of the product and the manufacturer's label. They were found by the Soviet army in 1945. They are among the most terrible objects ever made for sale."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "THE TRIAL IN HAMBURG"
+  },
+  "text": "In March 1946, a British military court in Hamburg put Bruno Tesch and two employees of his company on trial. The prosecution argued that Tesch knew his gas was being used to murder people. A former employee testified that Tesch had seen a report about the use of Zyklon B to kill human beings. Tesch denied it."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "16 MAY 1946"
+  },
+  "text": "The court found Bruno Tesch and his deputy, Karl Weinbacher, guilty of supplying gas to kill Allied nationals, knowing it would be used for that purpose. They were sentenced to death, and hanged in May 1946. A third man, a technician, was acquitted. It was one of the very few times that businessmen were executed for the Holocaust."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "DEGESCH ON TRIAL"
+  },
+  "text": "The director of Degesch, Gerhard Peters, was tried in West Germany years later. After a series of trials and appeals, he was acquitted in 1955. The court accepted that it could not be proven beyond doubt that he knew the gas was being used to kill people. He returned to his career in the chemical industry."
+ },
+ {
+  "id": 43,
+  "type": "title",
+  "params": {
+   "a": "OBJECT THREE",
+   "b": "A NAMEPLATE ON AN OVEN DOOR"
+  },
+  "text": "Object three. A nameplate on an oven door."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "TOPF AND SONS"
+  },
+  "text": "In the city of Erfurt, in central Germany, there was a family company called J. A. Topf and Sons. It had been making brewing equipment, malting machinery and industrial ovens since the nineteenth century. It also made cremation furnaces for municipal cemeteries. In 1939, it began working for the SS."
+ },
+ {
+  "id": 45,
+  "type": "say",
+  "params": {
+   "t": "KURT PRÜFER"
+  },
+  "text": "The company's specialist for crematoria was an engineer named Kurt Prüfer. He designed furnaces for Dachau, Buchenwald and Mauthausen. Then he and his colleagues designed the crematoria of Auschwitz-Birkenau: buildings that combined gas chambers and banks of ovens, built to destroy thousands of bodies a day."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "THE CORRESPONDENCE"
+  },
+  "text": "Topf and Sons was proud of its work. Its engineers travelled to Auschwitz to supervise installation and repairs. They exchanged letters with the SS about capacity, ventilation and fuel consumption. One engineer designed a ventilation system for the gas chambers. The company sent invoices, asked for payment, and tried to patent new designs."
+ },
+ {
+  "id": 47,
+  "type": "photo",
+  "params": {
+   "q": "Topf und Söhne crematorium oven",
+   "cap": "Crematorium oven made by J. A. Topf & Söhne",
+   "orig": "J. A. Topf & Söhne, Erfurt",
+   "sub": "The company's name was cast into the oven doors"
+  },
+  "text": "On many of the ovens, the company's name was cast into the metal: J. A. Topf und Söhne, Erfurt. Survivors and liberating soldiers saw it on the oven doors at Buchenwald and Auschwitz. It is the third object in our story. A brand name on a machine of murder."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "AFTER THE WAR"
+  },
+  "text": "After the war, Erfurt was in the Soviet zone. Kurt Prüfer and other engineers were arrested by the Soviets. In 1948, Prüfer was sentenced to twenty-five years in a labour camp, and he died there in 1952. One of the brothers who owned the company, Ludwig Topf, killed himself in 1945. The other, Ernst Wolfgang Topf, moved to West Germany and started a new firm making crematoria. He was never convicted."
+ },
+ {
+  "id": 49,
+  "type": "say",
+  "params": {
+   "t": "THE MEMORIAL"
+  },
+  "text": "In 2011, a memorial and museum opened in the former Topf and Sons office building in Erfurt. It is called the Place of Remembrance: Topf and Sons, Builders of the Auschwitz Ovens. It is one of the few places in the world that tells the story of the Holocaust from the side of the companies that profited from it."
+ },
+ {
+  "id": 50,
+  "type": "title",
+  "params": {
+   "a": "ACT THREE",
+   "b": "THE VERDICT AND THE PARDON"
+  },
+  "text": "Act three. The verdict and the pardon."
+ },
+ {
+  "id": 51,
+  "type": "say",
+  "params": {
+   "t": "27 JANUARY 1945",
+   "date": "27 JANUARY 1945",
+   "dat": "january",
+   "dnote": "AUSCHWITZ"
+  },
+  "text": "On the twenty-seventh of January 1945, Soviet soldiers reached Auschwitz. A few days earlier, the SS had marched almost sixty thousand prisoners west through the snow. At Monowitz, the IG Farben managers had already left. They took files with them, and burned others."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "NUREMBERG"
+  },
+  "text": "In 1945 and 1946, the leaders of Nazi Germany were tried before the International Military Tribunal at Nuremberg. Afterwards, the Americans held twelve more trials in the same courtroom, against doctors, generals, judges, SS officers and businessmen. Three of these trials were against industrialists: Friedrich Flick, Alfried Krupp and the directors of IG Farben."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "THE IG FARBEN TRIAL"
+  },
+  "text": "The IG Farben trial began in August 1947. Twenty-four directors and managers of the company were accused of preparing aggressive war, of plundering property in occupied countries, and of slavery and mass murder through the use of forced labour, especially at Auschwitz. It was one of the most complex trials in legal history."
+ },
+ {
+  "id": 54,
+  "type": "say",
+  "params": {
+   "t": "THE DEFENCE"
+  },
+  "text": "The defendants said they were businessmen, not Nazis. They had followed the orders of the state. They had used forced labour because they had no choice, and they had not known what happened in the gas chambers. Some even claimed that they had tried to protect the prisoners by giving them extra soup."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "30 JULY 1948",
+   "date": "30 JULY 1948",
+   "dat": "july",
+   "dnote": "NUREMBERG"
+  },
+  "text": "On the thirtieth of July 1948, the judges gave their verdict. Ten defendants were acquitted entirely. Thirteen were convicted, mostly of plunder or of slavery. The heaviest sentences went to the men responsible for Auschwitz, Otto Ambros and the plant manager Walter Dürrfeld: eight years each. The prosecutors were stunned at how light the sentences were."
+ },
+ {
+  "id": 56,
+  "type": "ledger",
+  "params": {
+   "title": "THE IG FARBEN TRIAL · 1948",
+   "rows": "Defendants:24;Acquitted:10;Convicted:13;Longest sentence:8 years"
+  },
+  "text": "Here is the ledger of the IG Farben trial. Twenty-four defendants. Ten acquitted. Thirteen convicted. And for the men who built a factory with the labour of a death camp, the longest sentence was eight years."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "KRUPP"
+  },
+  "text": "In the Krupp trial, also in 1948, the judges were tougher. Alfried Krupp, the head of Germany's most famous arms company, was found guilty of plunder and of using slave labour, including prisoners from Auschwitz and Jewish women from Hungary. He was sentenced to twelve years in prison, and the court ordered the confiscation of all his property."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "THE COLD WAR"
+  },
+  "text": "But the world was changing fast. By 1948, the Soviet Union had become the West's new enemy. In June 1950, war broke out in Korea. The United States wanted West Germany as an ally, with a strong economy and, soon, an army. German politicians and churches campaigned for the release of the war criminals in Allied prisons. To many Germans, the trials had become victors' justice."
+ },
+ {
+  "id": 59,
+  "type": "photo",
+  "params": {
+   "q": "John J. McCloy",
+   "cap": "John J. McCloy",
+   "orig": "John Jay McCloy",
+   "sub": "U.S. High Commissioner for Germany, 1949–1952"
+  },
+  "text": "The man who held the keys was John McCloy, the American High Commissioner for Germany. During the war, as Assistant Secretary of War, he had been one of the officials who turned down the requests to bomb the railway lines to Auschwitz. Now, he had the power to review the sentences of the men convicted at Nuremberg."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "31 JANUARY 1951",
+   "date": "31 JANUARY 1951",
+   "dat": "january",
+   "dnote": "GERMANY"
+  },
+  "text": "On the thirty-first of January 1951, McCloy announced his decisions. Many sentences were reduced. Alfried Krupp was freed, and the order to confiscate his property was cancelled. Most of his fortune was given back. On the third of February 1951, Krupp walked out of Landsberg prison, where he was greeted by family and friends with champagne."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "FREE MEN"
+  },
+  "text": "By then, the IG Farben convicts were already free, released early for good behaviour. Otto Ambros became an adviser to German and foreign companies, including Chemie Grünenthal, the firm that would later produce thalidomide. Fritz ter Meer, convicted of slavery and plunder, became chairman of the supervisory board of Bayer in 1956."
+ },
+ {
+  "id": 62,
+  "type": "say",
+  "params": {
+   "t": "THE BREAK-UP"
+  },
+  "text": "The Allies broke IG Farben into its original parts. BASF, Bayer and Hoechst became separate companies again, and grew into some of the largest chemical and pharmaceutical firms in the world. What remained of IG Farben became a shell company, called IG Farben in liquidation, which held on to some assets and kept paying its shareholders for decades."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "NORBERT WOLLHEIM"
+  },
+  "text": "And the prisoners? In 1951, a survivor of Monowitz named Norbert Wollheim sued IG Farben in liquidation in a court in Frankfurt. He asked for ten thousand Deutschmarks in compensation for his slave labour at the Buna works. In 1953, the court ruled in his favour. It was the first time a German company was ordered to pay a former slave labourer."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "DM 30 MILLION"
+  },
+  "text": "The company appealed. In 1957, it agreed to a settlement with the Jewish Claims Conference. IG Farben in liquidation would pay thirty million Deutschmarks for all its former Jewish slave labourers, in exchange for an end to further claims. Survivors who applied received a few thousand marks each, for years of slavery and the murder of their families."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "THE OTHERS"
+  },
+  "text": "Other firms followed, under pressure and in secret negotiations. Krupp agreed in 1959 to pay millions of marks to its former Jewish forced labourers. AEG, Siemens and Rheinmetall made similar settlements in the 1960s. The payments were small, and the companies made clear that they accepted no legal responsibility."
+ },
+ {
+  "id": 66,
+  "type": "say",
+  "params": {
+   "t": "2000"
+  },
+  "text": "It was only at the end of the twentieth century, facing class-action lawsuits in the United States, that German industry agreed to a broader settlement. In 2000, the German government and German companies created the foundation Remembrance, Responsibility and Future, with ten billion Deutschmarks. More than one and a half million former forced and slave labourers, most of them very old, received payments."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "DEGUSSA AND THE MEMORIAL"
+  },
+  "text": "In 2003, a controversy broke out in Berlin. A subsidiary of Degussa, the company that had co-owned the maker of Zyklon B and refined the gold of the victims, was supplying an anti-graffiti coating for the new Memorial to the Murdered Jews of Europe. Work was halted. After a long debate, the foundation decided to continue with Degussa, arguing that no German company was free of the past."
+ },
+ {
+  "id": 68,
+  "type": "title",
+  "params": {
+   "a": "THE ANSWER",
+   "b": "WHY DID AMERICA SET THEM FREE?"
+  },
+  "text": "So, which companies profited from Auschwitz, and why did America set their owners free?"
+ },
+ {
+  "id": 69,
+  "type": "say",
+  "params": {
+   "t": "WHO PROFITED"
+  },
+  "text": "The list is long. IG Farben, which rented prisoners at three and four marks a day. The SS, which collected the fees. Degesch and Tesch and Stabenow, which sold the gas. Topf and Sons, which built the ovens. Degussa, which refined the gold. Krupp, Siemens and dozens of other firms that used camp labour. And the Reich itself, which took everything that the dead left behind."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "WHY THEY WENT FREE"
+  },
+  "text": "The men who ran these companies went free for a simple reason. After 1948, the West needed Germany more than it needed justice. A strong West German economy, built by the same industrial companies and the same managers, was the front line of the Cold War. Releasing a few dozen convicted businessmen seemed a small price to pay."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE"
+  },
+  "text": "But there was a price, and it was paid by others. By prisoners who were never compensated, or received a few thousand marks fifty years too late. By survivors who saw the men who had bought their labour return to the boardrooms. And by the idea that crimes committed with a pen, an invoice and a contract are less serious than crimes committed with a gun."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "THE DEBT OF WAR"
+  },
+  "text": "Every war sends a bill. Auschwitz sent many: to the SS, for prisoners rented by the day, to a chemical company, for a factory that never made rubber, to a family firm in Erfurt, for ovens. Most of those bills were paid in full, during the war. The bill for the crime itself was mostly never paid at all."
+ }
+]
