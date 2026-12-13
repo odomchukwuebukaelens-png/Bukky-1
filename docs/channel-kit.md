@@ -130,3 +130,10 @@ Apply to every script from Pearl Harbor onward:
 - Tell the story through people (names, faces, choices), not through decrees and lists of laws.
 - Don't give away "the answer" early. Hold the payoff and open a new question at each chapter end.
 - Keep shots changing about every 5–6 s, with no long stretches on a single still.
+
+## B-roll rules (owner's correction after the Switzerland video, Dec 2026)
+- Real archive VIDEO is the default. Photos are only a fallback when no film of the subject exists. Aim for ≥70% of screen time as film, and 100% film for the first 3 minutes.
+- Every shot must show what the narration is saying at that moment. No generic filler.
+- When the narration names a person, show that person: newsreel of them, or failing that their photo.
+- No repeats: each film time range is used once per video.
+- Shots are chosen by hand from a logged shot list of the downloaded films, never auto-filled. Check a frame from every beat against the narration before rendering.
