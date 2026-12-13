@@ -1,0 +1,1235 @@
+[
+ {
+  "id": 0,
+  "type": "foot",
+  "params": {
+   "q": "Japanese aircraft over Oahu December 1941",
+   "tag": "OAHU · 7 DECEMBER 1941"
+  },
+  "text": "Sunday morning, the seventh of December 1941. Just before eight o'clock, a Japanese naval officer named Mitsuo Fuchida looks down from the cockpit of his bomber at the island of Oahu. Below him, the clouds are breaking. The American Pacific Fleet lies at anchor in Pearl Harbor, the battleships moored in pairs, exactly where Japanese spies said they would be."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "TORA TORA TORA"
+  },
+  "text": "Fuchida has a hundred and eighty-three aircraft behind him. At 7:49 he orders the attack. A few minutes later, his radio operator taps out the signal that tells the fleet, three hundred and seventy kilometres to the north, that surprise has been achieved. Tora, tora, tora. Within two hours, more than two thousand four hundred Americans are dead."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "THE QUESTION"
+  },
+  "text": "And here is the strange thing. The men who planned this attack did not believe Japan could win a long war against the United States. America produced roughly ten times as much steel as Japan, and hundreds of times as much oil. Japan's own admirals had studied the numbers for years. The commander of the fleet had told the prime minister exactly how the war would end."
+ },
+ {
+  "id": 3,
+  "type": "title",
+  "params": {
+   "a": "WHY JAPAN ATTACKED PEARL HARBOR",
+   "b": "THE OIL, THE DEADLINE AND THE GAMBLE"
+  },
+  "text": "Why did Japan attack Pearl Harbor? The oil, the deadline and the gamble."
+ },
+ {
+  "id": 4,
+  "type": "say",
+  "params": {
+   "t": "NOT MADNESS"
+  },
+  "text": "It is tempting to explain Pearl Harbor as madness, or as pure treachery. It was not madness. It was a decision taken by intelligent, educated men, after months of meetings, in front of their emperor, with the full knowledge that it might destroy their country. To understand how they got there, we have to follow a chain of choices that began almost ninety years earlier."
+ },
+ {
+  "id": 5,
+  "type": "say",
+  "params": {
+   "t": "THE CHAIN"
+  },
+  "text": "It runs through an American fleet that forced Japan open, a war with Russia that made Japan a great power, an insult at a peace conference in Paris, a bomb on a railway line in Manchuria, a war in China that could not be won or abandoned, and finally a decision in Washington that cut off the one thing Japan's navy could not live without. Oil."
+ },
+ {
+  "id": 6,
+  "type": "foot",
+  "params": {
+   "q": "Commodore Perry black ships 1853 Japan",
+   "tag": "EDO BAY · JULY 1853"
+  },
+  "text": "The chain begins in July 1853, when four American warships steamed into the bay below the city of Edo, today's Tokyo. Two of them were driven by steam, belching black smoke. The Japanese called them the black ships. Their commander, Commodore Matthew Perry, carried a letter from the president of the United States demanding that Japan open its ports to American trade."
+ },
+ {
+  "id": 7,
+  "type": "photo",
+  "params": {
+   "q": "Matthew Perry commodore",
+   "cap": "Matthew C. Perry",
+   "orig": "Matthew Calbraith Perry",
+   "sub": "Commodore of the United States Navy, Japan expedition 1853–1854"
+  },
+  "text": "For more than two centuries Japan had kept the outside world at arm's length. Perry made it clear that refusal was not an option. He promised to return the following year for an answer, with a larger fleet. When he came back in 1854, the Japanese signed. Within a few years, other Western powers had forced similar treaties on Japan, with low tariffs and special legal privileges for foreigners."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "A HUMILIATION"
+  },
+  "text": "To many Japanese, these unequal treaties were a national humiliation. They looked across the sea at China, the ancient giant of Asia, and watched it being carved up by Britain, France and Russia after losing wars to them. The lesson seemed obvious. In this new world, nations that were weak were colonised. Nations that were strong did the colonising."
+ },
+ {
+  "id": 9,
+  "type": "say",
+  "params": {
+   "t": "RICH COUNTRY STRONG ARMY"
+  },
+  "text": "In 1868, a group of young samurai overthrew the old military government and restored power, at least in name, to a teenage emperor called Meiji. Their slogan was four words long: rich country, strong army. Within a single generation, they built railways, factories, schools and telegraph lines. They copied the best of the West. A navy on the British model. An army on the German one."
+ },
+ {
+  "id": 10,
+  "type": "photo",
+  "params": {
+   "q": "Emperor Meiji portrait",
+   "cap": "Emperor Meiji",
+   "orig": "明治天皇",
+   "sub": "Emperor of Japan, 1867–1912"
+  },
+  "text": "The emperor became the sacred centre of the new state. Children bowed to his portrait at school. Soldiers were taught that their lives belonged to him, and that dying for him was the highest honour. Crucially, the new constitution of 1889 made the army and navy answer to the emperor directly, not to the elected government. That one detail would matter enormously fifty years later."
+ },
+ {
+  "id": 11,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "Japan's new army was first tested against China. In 1894 the two countries went to war over influence in Korea. Japan won easily. In the peace treaty of 1895, China handed over the island of Taiwan and a strategic peninsula in Manchuria called Liaodong. For the first time, Japan was an imperial power, with colonies of its own."
+ },
+ {
+  "id": 12,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "It lasted six days. Russia, France and Germany sent a joint note telling Japan to give the Liaodong peninsula back. Japan was too weak to refuse. A few years later, Russia took the same peninsula for itself and built a naval base at Port Arthur. The Japanese never forgot it. The West, it seemed, had one rule for itself and another for Japan."
+ },
+ {
+  "id": 13,
+  "type": "foot",
+  "params": {
+   "q": "Russo-Japanese War 1904",
+   "tag": "MANCHURIA · 1904"
+  },
+  "text": "In 1904, Japan struck back. Without a declaration of war, its navy launched a surprise attack on the Russian fleet at Port Arthur. It was a pattern worth remembering. Over the next year and a half, Japanese troops fought their way across Manchuria in some of the bloodiest battles the world had yet seen, with trenches, machine guns and tens of thousands of dead."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "TSUSHIMA"
+  },
+  "text": "In May 1905, Russia's Baltic Fleet arrived after sailing halfway around the world. In the straits of Tsushima, between Japan and Korea, Admiral Togo Heihachiro destroyed it in a single afternoon. It was the first time in modern history that an Asian nation had defeated a European great power in a major war. Across Asia, and far beyond, people took notice."
+ },
+ {
+  "id": 15,
+  "type": "photo",
+  "params": {
+   "q": "Isoroku Yamamoto young officer",
+   "cap": "Isoroku Takano",
+   "orig": "高野五十六",
+   "sub": "Later Isoroku Yamamoto, cadet of the Imperial Japanese Navy"
+  },
+  "text": "On one of Togo's cruisers that day was a twenty-one-year-old cadet named Isoroku Takano. During the battle, a shell exploded near him and blew off two fingers of his left hand. Years later he was adopted into the Yamamoto family, as was common in Japan, and took its name. Remember him. He is the man who would plan Pearl Harbor."
+ },
+ {
+  "id": 16,
+  "type": "photo",
+  "params": {
+   "q": "Theodore Roosevelt Portsmouth treaty 1905",
+   "cap": "Treaty of Portsmouth, 1905",
+   "orig": "Treaty of Portsmouth",
+   "sub": "Russian and Japanese delegates with President Theodore Roosevelt"
+  },
+  "text": "The war was ended by an American. President Theodore Roosevelt brought the two sides together at Portsmouth, New Hampshire, and won the Nobel Peace Prize for it. Japan gained Korea as a protectorate and Russia's railway rights in southern Manchuria. But it received no money. Japan was nearly bankrupt from the war, and its people had been told to expect much more."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "HIBIYA"
+  },
+  "text": "When the terms were announced, crowds rioted in Tokyo's Hibiya Park. Police stations were burned and churches attacked. Many Japanese blamed the Americans for robbing them of their victory. It was a small thing at the time. But it planted an idea that grew for decades: that Japan won its wars on the battlefield and lost them at the conference table, to Western powers who did not want it to rise."
+ },
+ {
+  "id": 18,
+  "type": "foot",
+  "params": {
+   "q": "Great White Fleet 1908 Yokohama",
+   "tag": "THE GREAT WHITE FLEET · 1908"
+  },
+  "text": "Theodore Roosevelt also wanted Japan to respect American power. In 1907 he sent sixteen battleships, painted white, on a voyage around the world. In October 1908, the Great White Fleet anchored at Yokohama. The Japanese laid on a spectacular welcome, with crowds of schoolchildren singing American songs. Behind the smiles, both navies were measuring each other."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "WAR PLAN ORANGE"
+  },
+  "text": "In Washington, the navy drew its own conclusions. Japan was now the strongest power in the western Pacific, and the United States had just taken the Philippines, right on its doorstep. American planners began work on a war plan against Japan. They gave it a colour code: Orange. For the next thirty-five years, both navies quietly assumed that one day they would fight each other."
+ },
+ {
+  "id": 20,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "In 1910, Japan annexed Korea outright. During the First World War, it joined the Allies, captured Germany's colonies in China and the Pacific, and made huge profits supplying the Allied armies. By 1919, Japan sat at the peace conference in Paris as one of the five great powers that would decide the shape of the world. It seemed to have arrived."
+ },
+ {
+  "id": 21,
+  "type": "foot",
+  "params": {
+   "q": "Paris Peace Conference 1919",
+   "tag": "PARIS · 1919"
+  },
+  "text": "In Paris, the Japanese delegation proposed one simple clause for the charter of the new League of Nations. It stated that all nations were equal and that their citizens should be treated equally, whatever their race. For Japan, whose people faced discrimination across the white-ruled world, it was a matter of national honour."
+ },
+ {
+  "id": 22,
+  "type": "photo",
+  "params": {
+   "q": "Makino Nobuaki",
+   "cap": "Makino Nobuaki",
+   "orig": "牧野伸顕",
+   "sub": "Japanese delegate to the Paris Peace Conference, 1919"
+  },
+  "text": "The delegate who argued for it was Baron Makino Nobuaki. When it came to a vote in April 1919, a clear majority of the committee supported the racial equality proposal. But Australia was firmly against it, and Britain backed Australia. The chairman, President Woodrow Wilson, ruled that on a question this important, the vote had to be unanimous. The clause was dropped."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "THE INSULT"
+  },
+  "text": "For many Japanese, the lesson was bitter. They had played by the West's rules, built a modern state, fought on the winning side, and still they were not considered equals. Five years later, it got worse. In 1924, the United States Congress passed an immigration law that, in practice, banned Japanese immigration completely. In Tokyo, a man killed himself outside the American ambassador's residence in protest."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "5 5 3"
+  },
+  "text": "Meanwhile, the world's navies had agreed to stop an arms race. At a conference in Washington in 1922, Britain, the United States and Japan accepted limits on their battleships in the ratio five, five, three. Japan would have three ships for every five British and five American. Many Japanese officers saw it as yet another insult, a permanent second place written into international law."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "TWO JAPANS"
+  },
+  "text": "And yet the Japan of the 1920s was not a dictatorship marching to war. It had elected governments, political parties, a lively press, jazz clubs and cinemas in Tokyo. In 1925, all men over twenty-five got the vote. Japanese diplomats signed treaties, cut the army and worked with the West. For a few years, it looked as if the moderates had won."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "THE DEPRESSION"
+  },
+  "text": "Then came the Great Depression. In 1929 and 1930, the American market for Japanese silk collapsed, and with it the income of millions of farming families. In the poorest villages of northern Japan, there were reports of families selling their daughters. Many young army officers came from exactly these villages, and they blamed the politicians, the bankers and the big business houses."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "THE YOUNG OFFICERS"
+  },
+  "text": "To these men, the answer seemed obvious. Japan was a small, crowded island nation with almost no natural resources: no oil to speak of, little iron, not enough food. It needed land and raw materials of its own, and the best place to find them was the vast, rich, thinly governed territory just across the sea from Korea. Manchuria."
+ },
+ {
+  "id": 28,
+  "type": "foot",
+  "params": {
+   "q": "Mukden Manchuria 1931 Japanese troops",
+   "tag": "MUKDEN · 18 SEPTEMBER 1931"
+  },
+  "text": "On the night of the eighteenth of September 1931, a small bomb exploded beside a Japanese-owned railway line near the city of Mukden, in Manchuria. The damage was so slight that a train passed over the spot a few minutes later. Japanese officers blamed Chinese soldiers. Within hours, Japan's army in Manchuria, the Kwantung Army, was attacking Chinese garrisons across the region."
+ },
+ {
+  "id": 29,
+  "type": "mapanim",
+  "params": {
+   "m": "m2"
+  },
+  "text": "The bomb had been planted by Japanese officers themselves. The plot was organised by two staff officers of the Kwantung Army, Ishiwara Kanji and Itagaki Seishiro, without the approval of the government in Tokyo. The prime minister and foreign minister tried to stop the fighting. The army simply ignored them. Within five months, it controlled the whole of Manchuria, an area larger than France and Germany combined."
+ },
+ {
+  "id": 30,
+  "type": "photo",
+  "params": {
+   "q": "Puyi Manchukuo emperor",
+   "cap": "Puyi",
+   "orig": "溥儀",
+   "sub": "Last emperor of China, installed by Japan as ruler of Manchukuo"
+  },
+  "text": "In 1932, Japan declared Manchuria an independent state called Manchukuo, and installed as its ruler Puyi, the last emperor of China, who had been deposed as a child. Nobody outside Japan was fooled. The real power lay with the Kwantung Army. For the officers who had done it, the lesson was clear: you could defy your own government, start a war, and be rewarded with promotion."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "THE LEAGUE"
+  },
+  "text": "China appealed to the League of Nations. The League sent a commission under the British Lord Lytton, which reported that Japan's actions were not self-defence and that Manchukuo was not a genuine independent state. In February 1933, the League adopted the report by forty-two votes to one. The one vote against was Japan's."
+ },
+ {
+  "id": 32,
+  "type": "photo",
+  "params": {
+   "q": "Yosuke Matsuoka",
+   "cap": "Yosuke Matsuoka",
+   "orig": "松岡洋右",
+   "sub": "Head of the Japanese delegation to the League of Nations, 1933"
+  },
+  "text": "The head of the Japanese delegation, Yosuke Matsuoka, had grown up partly in the United States, working his way through school in Oregon. He spoke perfect English. After the vote, he gathered his papers, made a short speech and led his delegation out of the hall. Japan left the League of Nations. In Tokyo, he was welcomed home as a hero."
+ },
+ {
+  "id": 33,
+  "type": "say",
+  "params": {
+   "t": "TALKING IS USELESS"
+  },
+  "text": "At home, the moderates were being shot. On the fifteenth of May 1932, a group of young naval officers forced their way into the residence of Prime Minister Inukai Tsuyoshi, a seventy-six-year-old veteran of Japanese democracy. According to accounts of the scene, Inukai told them: if we talk, you will understand. One of the officers replied: talking is useless. Then they shot him."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "A LIGHT SENTENCE"
+  },
+  "text": "At their trial, the assassins became celebrities. Hundreds of thousands of people signed petitions for mercy. Some sent in their own cut-off fingers as a sign of sympathy. The killers received light prison sentences. Inukai was the last party politician to serve as prime minister before the war. From then on, almost every prime minister was an admiral, a general or an aristocrat acceptable to the military."
+ },
+ {
+  "id": 35,
+  "type": "foot",
+  "params": {
+   "q": "Tokyo February 26 1936 incident soldiers snow",
+   "tag": "TOKYO · 26 FEBRUARY 1936"
+  },
+  "text": "On the twenty-sixth of February 1936, it happened again on a much larger scale. Around fourteen hundred soldiers, led by young army officers, occupied the centre of Tokyo in the snow. They murdered the finance minister, Takahashi Korekiyo, and several other senior officials. Takahashi's crime, in their eyes, was that he had tried to cut the military budget."
+ },
+ {
+  "id": 36,
+  "type": "say",
+  "params": {
+   "t": "THE EMPEROR"
+  },
+  "text": "This time the emperor himself, Hirohito, was furious, and ordered the rebellion crushed. Its leaders were executed. But the army used the crisis to strengthen its grip. From now on, the army and navy ministers had to be serving officers. If the army disliked a government, it could simply refuse to provide a minister, and the government would fall."
+ },
+ {
+  "id": 37,
+  "type": "photo",
+  "params": {
+   "q": "Hirohito emperor 1930s",
+   "cap": "Emperor Hirohito",
+   "orig": "昭和天皇",
+   "sub": "Emperor of Japan, 1926–1989"
+  },
+  "text": "Hirohito's role in all of this is still argued about. He was cautious by nature and, at times, privately worried about where the army was taking the country. But he was also the supreme commander, treated as divine, and every major decision on the road to war was approved in his name. He rarely spoke at the formal meetings where those decisions were made. His silence was taken as consent."
+ },
+ {
+  "id": 38,
+  "type": "foot",
+  "params": {
+   "q": "Marco Polo Bridge 1937 Japanese troops China",
+   "tag": "MARCO POLO BRIDGE · 7 JULY 1937"
+  },
+  "text": "On the night of the seventh of July 1937, Japanese troops on manoeuvres near the Marco Polo Bridge, outside Beijing, exchanged fire with Chinese soldiers. A Japanese private went missing for a few hours. He turned up later, unharmed. But by then, the shooting had started, and neither side would back down. A local skirmish became a full-scale war."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "ONE MONTH"
+  },
+  "text": "The Japanese army expected a quick victory. The war minister, General Sugiyama Hajime, reportedly assured the emperor it would be over in about a month. Instead, the Chinese leader Chiang Kai-shek decided to fight. In August 1937, he threw his best divisions into battle at Shanghai. For three months the city was destroyed street by street, and Japan suffered tens of thousands of casualties."
+ },
+ {
+  "id": 40,
+  "type": "foot",
+  "params": {
+   "q": "Shanghai 1937 bombing Japanese invasion",
+   "tag": "SHANGHAI · 1937"
+  },
+  "text": "The war in China was filmed and photographed as no war had been before. Newsreels in American cinemas showed Japanese bombers over Shanghai's crowded streets, and the burning city. One photograph of a crying baby sitting alone in the ruins of Shanghai's South Station was seen by an estimated hundred and thirty-six million people. American opinion began to turn decisively against Japan."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "NANJING"
+  },
+  "text": "In December 1937, Japanese troops captured the Chinese capital, Nanjing. What followed was one of the worst atrocities of the century. Over a period of weeks, Japanese soldiers murdered prisoners and civilians and raped tens of thousands of women. Estimates of the dead range widely, from tens of thousands to the figure of more than two hundred thousand accepted by the postwar Tokyo tribunal."
+ },
+ {
+  "id": 42,
+  "type": "foot",
+  "params": {
+   "q": "USS Panay sinking Yangtze 1937",
+   "tag": "USS PANAY · 12 DECEMBER 1937"
+  },
+  "text": "On the twelfth of December 1937, the day before Nanjing fell, Japanese naval aircraft attacked an American gunboat, the USS Panay, on the Yangtze River, even though it was flying large American flags. The Panay sank. Three people were killed. A newsreel cameraman on board filmed the whole attack, and the footage was shown across the United States."
+ },
+ {
+  "id": 43,
+  "type": "say",
+  "params": {
+   "t": "AN APOLOGY"
+  },
+  "text": "This time, Japan backed down at once. Its government apologised, called the attack a mistake and paid more than two million dollars in compensation. Most Americans were happy to accept it. The country was deeply isolationist and wanted no part in a war in Asia. But in Washington, the Panay was not forgotten. It was the first time Japanese bombs had killed Americans."
+ },
+ {
+  "id": 44,
+  "type": "photo",
+  "params": {
+   "q": "Franklin D. Roosevelt 1937",
+   "cap": "Franklin D. Roosevelt",
+   "orig": "Franklin Delano Roosevelt",
+   "sub": "32nd President of the United States, 1933–1945"
+  },
+  "text": "President Franklin Roosevelt had already warned the country. In a speech in Chicago in October 1937, he said that the world was suffering from an epidemic of lawlessness, and that when an epidemic spreads, the community joins in a quarantine of the patients. He did not name Japan. He did not have to. But the speech was badly received, and for now, he did almost nothing."
+ },
+ {
+  "id": 45,
+  "type": "mapanim",
+  "params": {
+   "m": "m2"
+  },
+  "text": "In Tokyo, the war was officially called the China Incident, as if it were a police action. By 1939, Japan held the coast and the major cities, but Chiang's government had simply retreated deep into the interior and kept fighting. Japan had hundreds of thousands of men tied down in China. Every year more of them died, and every year the army asked for more money, more men and more fuel."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "THE ARMY'S PRIDE"
+  },
+  "text": "This is the heart of the story. The army could not win the war in China. But it could not leave either. Withdrawing would mean admitting that tens of thousands of Japanese soldiers had died for nothing. No general who suggested it would keep his job. Some would not keep their lives. So the war went on, and it consumed resources Japan did not have."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "A NEW ORDER"
+  },
+  "text": "Japan's leaders began to dress up the war in grand language. In 1938, Prime Minister Konoe announced a New Order in East Asia. Two years later, it became the Greater East Asia Co-Prosperity Sphere: Asia for the Asians, freed from Western empires, under Japanese leadership. In practice, it meant Japanese control of Asia's raw materials, and Japanese rule over its peoples."
+ },
+ {
+  "id": 48,
+  "type": "mapanim",
+  "params": {
+   "m": "m3"
+  },
+  "text": "Above all, it consumed oil. Japan produced only a tiny fraction of the oil it needed. Most of it came from one country: the United States. By the late 1930s, around eighty percent of Japan's oil imports came from American suppliers, much of it from California. Japan's bombers over China were flying, in a very real sense, on American fuel. And Washington knew it."
+ },
+ {
+  "id": 49,
+  "type": "foot",
+  "params": {
+   "q": "FDR 1939",
+   "tag": "WASHINGTON · 1939"
+  },
+  "text": "In July 1939, the Roosevelt administration took its first real step. It gave Japan six months' notice that it was ending the commercial treaty between the two countries, which had governed trade since 1911. From January 1940, Washington would be free to restrict trade with Japan whenever it chose. It was a warning shot. In Tokyo, it caused alarm."
+ },
+ {
+  "id": 50,
+  "type": "foot",
+  "params": {
+   "q": "German army western front May 1940",
+   "tag": "WESTERN FRONT · MAY 1940"
+  },
+  "text": "Then, in the spring of 1940, events in Europe changed everything. In six weeks, Germany conquered the Netherlands, Belgium and France. Britain stood alone, fighting for survival. Suddenly the great European colonial empires in Asia were orphans. French Indochina, the Dutch East Indies, British Malaya and Burma were rich, almost undefended, and their mother countries could do nothing to protect them."
+ },
+ {
+  "id": 51,
+  "type": "mapanim",
+  "params": {
+   "m": "m4"
+  },
+  "text": "The Dutch East Indies, today's Indonesia, had exactly what Japan lacked: oil, rubber, tin and bauxite. Its oilfields on Borneo and Sumatra could supply Japan's needs on their own. In Tokyo, a phrase began to appear in the newspapers and in the speeches of the generals: don't miss the bus. If Japan did not grab the southern colonies now, someone else would."
+ },
+ {
+  "id": 52,
+  "type": "mapanim",
+  "params": {
+   "m": "m4"
+  },
+  "text": "In September 1940, Japan forced the defeated French authorities to allow Japanese troops into northern Indochina, today's northern Vietnam. The aim was to cut a supply route to Chiang Kai-shek. Washington answered within days. On the twenty-sixth of September, Roosevelt banned the export of scrap iron and steel to Japan. It was another warning. Japan replied with a much bigger one."
+ },
+ {
+  "id": 53,
+  "type": "foot",
+  "params": {
+   "q": "Tripartite Pact signing Berlin September 1940",
+   "tag": "BERLIN · 27 SEPTEMBER 1940"
+  },
+  "text": "On the twenty-seventh of September 1940, in Berlin, Japan signed the Tripartite Pact with Nazi Germany and Fascist Italy. The three powers promised to come to each other's aid if any of them was attacked by a power not yet in the war. There was only one such power the pact could really mean. It was aimed squarely at the United States."
+ },
+ {
+  "id": 54,
+  "type": "say",
+  "params": {
+   "t": "MATSUOKA'S LOGIC"
+  },
+  "text": "The pact was the work of the same Yosuke Matsuoka who had walked out of the League of Nations, now Japan's foreign minister. He believed that the only thing Americans respected was strength. If Japan stood shoulder to shoulder with Germany, he argued, the United States would not dare to fight. Almost every step of that logic turned out to be wrong."
+ },
+ {
+  "id": 55,
+  "type": "photo",
+  "params": {
+   "q": "Isoroku Yamamoto admiral",
+   "cap": "Isoroku Yamamoto",
+   "orig": "山本五十六",
+   "sub": "Admiral, Commander-in-Chief of the Combined Fleet, 1939–1943"
+  },
+  "text": "One man understood that better than anyone. Admiral Isoroku Yamamoto, the cadet who had lost two fingers at Tsushima, was now commander-in-chief of Japan's Combined Fleet. He had studied at Harvard, served as naval attaché in Washington and travelled across America. He had seen the oilfields of Texas and the car factories of Detroit. He knew what American industry could do."
+ },
+ {
+  "id": 56,
+  "type": "say",
+  "params": {
+   "t": "SIX MONTHS"
+  },
+  "text": "Yamamoto had opposed the pact with Germany so openly that he received death threats from ultranationalists. When Prime Minister Fumimaro Konoe asked him what would happen in a war with America, he gave a famous answer. If ordered to fight, he said, he would run wild for the first six months or a year. But he had no confidence at all about the second or third year."
+ },
+ {
+  "id": 57,
+  "type": "foot",
+  "params": {
+   "q": "US Pacific Fleet battleships 1940",
+   "tag": "THE US PACIFIC FLEET"
+  },
+  "text": "Washington, meanwhile, had made its own move. In the spring of 1940, the American battle fleet sailed from its home ports in California to Hawaii for exercises. Roosevelt ordered it to stay there, at Pearl Harbor, as a deterrent to Japan. Its commander, Admiral James Richardson, protested that the base was exposed and badly equipped. He argued so hard that in early 1941 he was removed."
+ },
+ {
+  "id": 58,
+  "type": "photo",
+  "params": {
+   "q": "Husband E. Kimmel admiral",
+   "cap": "Husband E. Kimmel",
+   "orig": "Husband Edward Kimmel",
+   "sub": "Admiral, Commander-in-Chief of the US Pacific Fleet, February–December 1941"
+  },
+  "text": "His replacement was Admiral Husband Kimmel, a hard-working, respected officer. The fleet that was supposed to frighten Japan into good behaviour was now sitting a few thousand kilometres closer to it. To Yamamoto, it looked like something else. Not a deterrent, but a target. As long as that fleet sat at Pearl Harbor, it could strike any Japanese move to the south."
+ },
+ {
+  "id": 59,
+  "type": "foot",
+  "params": {
+   "q": "British Swordfish Taranto attack 1940 aircraft carrier",
+   "tag": "TARANTO · 11 NOVEMBER 1940"
+  },
+  "text": "On the night of the eleventh of November 1940, twenty-one slow, old-fashioned British biplanes took off from the aircraft carrier HMS Illustrious in the Mediterranean. They flew to the Italian naval base at Taranto and dropped torpedoes into the harbour. In a single night, they put three Italian battleships out of action, for the loss of two aircraft. Navies around the world studied the result. Japan's studied it most closely of all."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "THE IDEA"
+  },
+  "text": "Yamamoto had already been thinking along the same lines. On the seventh of January 1941, he set out his idea in a letter to the navy minister. If war with America came, Japan should not wait for the American fleet to sail across the Pacific, as its admirals had planned for decades. It should strike first, with aircraft carriers, and destroy the fleet at its base on the very first day."
+ },
+ {
+  "id": 61,
+  "type": "photo",
+  "params": {
+   "q": "Minoru Genda",
+   "cap": "Minoru Genda",
+   "orig": "源田実",
+   "sub": "Commander, air staff officer of the First Air Fleet, chief planner of the attack"
+  },
+  "text": "To work out the details, Yamamoto turned to a young aviator called Minoru Genda, one of the navy's most brilliant air tacticians. Genda's draft was bold. Use all six of Japan's large fleet carriers together, as one striking force, something no navy had ever done. Attack at dawn, with torpedo bombers, dive bombers and high-level bombers in waves. Go after the carriers and battleships first."
+ },
+ {
+  "id": 62,
+  "type": "say",
+  "params": {
+   "t": "FORTY FEET"
+  },
+  "text": "There was one serious technical problem. Pearl Harbor was shallow, only about twelve metres deep. Torpedoes dropped from aircraft normally plunged much deeper before levelling out, and would stick in the mud. Japanese engineers fitted wooden fins to their torpedoes to stop them diving, and pilots practised for months, flying extremely low over Kagoshima Bay, in the south of Japan, which looked a little like Pearl Harbor."
+ },
+ {
+  "id": 63,
+  "type": "say",
+  "params": {
+   "t": "OPPOSITION"
+  },
+  "text": "Many senior officers thought the plan was reckless. The Naval General Staff in Tokyo wanted the carriers in the south, to support the invasion of the oil-rich colonies. Sending the whole carrier force thousands of kilometres across the stormy northern Pacific, they argued, risked losing everything before the war had properly begun. The argument went on for most of 1941."
+ },
+ {
+  "id": 64,
+  "type": "say",
+  "params": {
+   "t": "THE THREAT"
+  },
+  "text": "In October 1941, Yamamoto settled it. He let it be known that if the Pearl Harbor attack was not approved, he and his entire staff would resign. The navy could not afford to lose its most famous admiral on the eve of war. The chief of the Naval General Staff, Admiral Nagano Osami, gave way. The man who believed Japan could not win a long war had won the argument to start one."
+ },
+ {
+  "id": 65,
+  "type": "photo",
+  "params": {
+   "q": "Kichisaburo Nomura ambassador Cordell Hull",
+   "cap": "Kichisaburo Nomura",
+   "orig": "野村吉三郎",
+   "sub": "Admiral, Japanese ambassador to the United States, 1941"
+  },
+  "text": "While the navy planned for war, the diplomats tried to prevent it. In early 1941, Japan sent a new ambassador to Washington, Admiral Kichisaburo Nomura. He was a large, friendly, honest man who had known Franklin Roosevelt for years, from the time when Roosevelt was assistant secretary of the navy. He had lost an eye to a bomb in Shanghai in 1932. He did not want war."
+ },
+ {
+  "id": 66,
+  "type": "photo",
+  "params": {
+   "q": "Cordell Hull secretary of state",
+   "cap": "Cordell Hull",
+   "orig": "Cordell Hull",
+   "sub": "United States Secretary of State, 1933–1944"
+  },
+  "text": "His counterpart was the American secretary of state, Cordell Hull, a stern, principled man from Tennessee who had little patience for diplomatic games. Through the spring and summer of 1941, Nomura and Hull met dozens of times, often at Hull's apartment in the evening. Hull's position never really changed. Japan must respect the independence of China, stop expanding by force, and abandon its alliance with Hitler."
+ },
+ {
+  "id": 67,
+  "type": "say",
+  "params": {
+   "t": "A SECRET"
+  },
+  "text": "Hull had an advantage Nomura did not know about. In 1940, a team of American army cryptanalysts led by William Friedman had broken Japan's top diplomatic cipher, which the Americans called Purple. They even built copies of the Japanese cipher machine. The decoded messages were given the code name MAGIC. Hull often read Tokyo's instructions to Nomura before Nomura had delivered them."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "THE FLYING TIGERS"
+  },
+  "text": "America was also helping China more openly. It lent Chiang Kai-shek's government money, and in 1941 extended Lend-Lease aid to China. With Roosevelt's quiet approval, a retired American air officer, Claire Chennault, recruited volunteer pilots to fly American fighters for China. They became famous as the Flying Tigers. To Tokyo, it looked like America was already fighting Japan, without declaring it."
+ },
+ {
+  "id": 69,
+  "type": "foot",
+  "params": {
+   "q": "Matsuoka Moscow April 1941 Stalin neutrality pact",
+   "tag": "MOSCOW · APRIL 1941"
+  },
+  "text": "In April 1941, Foreign Minister Matsuoka travelled to Europe. He met Hitler in Berlin, and on the way home he stopped in Moscow and signed a neutrality pact with Joseph Stalin. Japan's northern border with the Soviet Union was now secure. Stalin was so pleased that he came to the railway station in person to see Matsuoka off. Japan seemed free to turn south."
+ },
+ {
+  "id": 70,
+  "type": "foot",
+  "params": {
+   "q": "Operation Barbarossa June 1941 German invasion Soviet Union",
+   "tag": "SOVIET UNION · 22 JUNE 1941"
+  },
+  "text": "Then, on the twenty-second of June 1941, Hitler invaded the Soviet Union, without telling Japan in advance. Tokyo faced a choice. Should Japan honour the spirit of its alliance, attack the Soviet Union from the east and take Siberia? Or should it ignore Russia and seize the oil of the south? Matsuoka, who had just signed the neutrality pact, now demanded an immediate attack on the Soviet Union."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "2 JULY 1941"
+  },
+  "text": "The decision was made at an imperial conference on the second of July 1941, in the presence of the emperor. Japan would prepare for war in the north, but the main effort would be the southern advance. It would occupy southern Indochina as a base for further moves, and it would not be deterred, the document said, by the possibility of war with Britain and the United States. Matsuoka was dropped from the government soon afterwards."
+ },
+ {
+  "id": 72,
+  "type": "mapanim",
+  "params": {
+   "m": "m4b"
+  },
+  "text": "Washington read the decision through MAGIC within days. In late July, Japanese troops began landing in southern Indochina. From airfields and harbours around Saigon, Japanese bombers could now reach British Malaya, Singapore, the Dutch East Indies and the Philippines. To Roosevelt and his advisers, it was the clearest sign yet that Japan was getting ready to move south."
+ },
+ {
+  "id": 73,
+  "type": "foot",
+  "params": {
+   "q": "Roosevelt 1941 oil embargo Japan freeze assets",
+   "tag": "WASHINGTON · 26 JULY 1941"
+  },
+  "text": "On the twenty-sixth of July 1941, Roosevelt froze all Japanese assets in the United States. Britain and the Dutch government in exile quickly followed. From now on, Japan could only buy American goods, including oil, if it received government licences to release its frozen dollars. Roosevelt seems to have intended to keep the oil flowing in small amounts, as a lever. That is not what happened."
+ },
+ {
+  "id": 74,
+  "type": "photo",
+  "params": {
+   "q": "Dean Acheson 1941",
+   "cap": "Dean Acheson",
+   "orig": "Dean Gooderham Acheson",
+   "sub": "Assistant Secretary of State, 1941"
+  },
+  "text": "The licences were handled by a committee in which a hard-line assistant secretary of state, Dean Acheson, played a leading role. Acheson and his colleagues simply did not approve the payments. By September, while Roosevelt was away meeting Churchill and attending to the war in Europe, the freeze had become a total oil embargo in all but name. Not a single shipment of American oil reached Japan."
+ },
+ {
+  "id": 75,
+  "type": "say",
+  "params": {
+   "t": "THE CLOCK STARTS"
+  },
+  "text": "In Tokyo, the effect was shattering. Japan had oil reserves for perhaps two years in peacetime, much less in war. Every day it waited, its fleet, its army and its factories burned through those reserves, and nothing replaced them. The admirals began to argue that if Japan was going to fight at all, it had to fight soon, while it still had fuel to fight with. A clock had started to tick."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "THE OPERATION"
+  },
+  "text": "The chief of the Naval General Staff, Admiral Nagano, put it to the emperor in medical terms. Japan, he said, was like a gravely ill patient. Without an operation, the patient would certainly die. With an operation, however dangerous, there was at least a chance of survival. For the navy, war had become the operation. And the longer they waited, the weaker the patient became."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "THREE CHOICES"
+  },
+  "text": "Japan's leaders now saw three choices. They could give in to the American demands, pull out of China and Indochina, and accept the humiliation. They could do nothing, and watch their oil run out until their navy was helpless. Or they could seize the oil of the Dutch East Indies by force. But that meant war with Britain, and almost certainly with the United States."
+ },
+ {
+  "id": 78,
+  "type": "photo",
+  "params": {
+   "q": "Fumimaro Konoe prime minister",
+   "cap": "Fumimaro Konoe",
+   "orig": "近衛文麿",
+   "sub": "Prime Minister of Japan, 1937–1939 and 1940–1941"
+  },
+  "text": "The prime minister, Prince Fumimaro Konoe, was an aristocrat, tall, elegant, intelligent and weak. He had presided over the start of the China war and the alliance with Hitler. Now, frightened by where things were heading, he made a dramatic offer. He proposed to meet Roosevelt personally, face to face, perhaps in Alaska or Hawaii, to settle everything at a summit."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "THE SUMMIT"
+  },
+  "text": "Roosevelt was tempted. Hull was not. He insisted that the two sides must first agree on the basic principles, above all on China, before any meeting took place. Otherwise, he argued, Konoe would promise peace and then be unable to deliver it against his own army. Hull may well have been right about that. But the summit never happened, and Konoe's last chance slipped away."
+ },
+ {
+  "id": 80,
+  "type": "foot",
+  "params": {
+   "q": "Imperial conference Tokyo 1941 Hirohito",
+   "tag": "TOKYO · 6 SEPTEMBER 1941"
+  },
+  "text": "On the sixth of September 1941, Japan's leaders met again in front of the emperor. They agreed that Japan would continue to negotiate, but would also complete its preparations for war by the end of October. If by early October there was no prospect of a deal, Japan would decide on war with the United States, Britain and the Netherlands."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "A MONTH"
+  },
+  "text": "The day before, the emperor had questioned the army chief of staff, General Sugiyama Hajime. How long would a war in the Pacific take? Sugiyama said about three months. Hirohito reminded him that, as war minister in 1937, he had said the China Incident would be over in a month. Four years later, it was still going on. Sugiyama replied that China was very large. The emperor answered that the Pacific was larger."
+ },
+ {
+  "id": 82,
+  "type": "say",
+  "params": {
+   "t": "THE POEM"
+  },
+  "text": "At the conference itself, Hirohito did something almost unheard of. He spoke. He took a piece of paper from his pocket and read aloud a poem written by his grandfather, the Emperor Meiji. The four seas, it said, are all brothers. Why then do the winds and waves rise up in such turmoil? The room fell silent. Everyone understood that the emperor wanted peace. Then the conference approved the timetable for war."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "THE VERANDA"
+  },
+  "text": "In October, the army minister, General Hideki Tojo, told Konoe that the army would never agree to withdraw its troops from China. Konoe argued that war with America was too dangerous to risk. Tojo answered with a famous Japanese saying: sometimes a man must close his eyes and jump from the veranda of the Kiyomizu temple. The temple stands on a high wooden platform above a cliff, in Kyoto."
+ },
+ {
+  "id": 84,
+  "type": "photo",
+  "params": {
+   "q": "Hideki Tojo prime minister 1941",
+   "cap": "Hideki Tojo",
+   "orig": "東條英機",
+   "sub": "General, Prime Minister of Japan, October 1941–July 1944"
+  },
+  "text": "On the sixteenth of October, Konoe resigned. Two days later, the emperor appointed Tojo himself as prime minister. He was a disciplined, hard-working staff officer, known in the army as the Razor. The emperor asked him to start again from a clean slate and look for a peaceful solution. Tojo did order a review. But he kept the deadline, and the deadline was close."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "NO WAY TO WIN"
+  },
+  "text": "Japan's planners had already looked into the future. In the summer of 1941, a government think tank, the Total War Research Institute, ran a series of war games with young officials and officers. Their conclusion was that Japan would win early victories but lose a long war, as its shipping and resources were destroyed. Tojo told them that real war was different from war games."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "5 NOVEMBER"
+  },
+  "text": "On the fifth of November 1941, another imperial conference made the final plan. Japan would offer the Americans two last proposals, known simply as Plan A and Plan B. If no agreement was reached by midnight on the thirtieth of November, Japan would go to war in early December. The next day, the navy issued its orders for the Pearl Harbor operation."
+ },
+ {
+  "id": 87,
+  "type": "photo",
+  "params": {
+   "q": "Saburo Kurusu Nomura Hull November 1941",
+   "cap": "Saburo Kurusu",
+   "orig": "来栖三郎",
+   "sub": "Special envoy of Japan to the United States, November 1941"
+  },
+  "text": "To help Nomura, Tokyo sent a second diplomat, Saburo Kurusu, a former ambassador to Germany who had signed the Tripartite Pact in Berlin, which hardly made him popular in Washington. He had an American wife. On the twentieth of November, he and Nomura presented Plan B: Japan would withdraw from southern Indochina, if America resumed supplies of oil."
+ },
+ {
+  "id": 88,
+  "type": "say",
+  "params": {
+   "t": "MODUS VIVENDI"
+  },
+  "text": "For a few days, it looked as if something might come of it. Hull and his staff drafted a temporary agreement of their own, a modus vivendi, that would have allowed limited oil sales for three months while talks went on. But China protested furiously that it was being sold out. Britain was lukewarm. And reports arrived of Japanese troop convoys moving south along the coast of China."
+ },
+ {
+  "id": 89,
+  "type": "foot",
+  "params": {
+   "q": "Cordell Hull Nomura Kurusu State Department November 1941",
+   "tag": "STATE DEPARTMENT · 26 NOVEMBER 1941"
+  },
+  "text": "On the twenty-sixth of November, Hull dropped the temporary deal. Instead he handed Nomura and Kurusu a ten-point document that became known as the Hull Note. It set out America's position in full. Among other things, Japan was to withdraw all its military and police forces from China and from Indochina, and support no government in China other than Chiang Kai-shek's."
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "AN ULTIMATUM"
+  },
+  "text": "The Hull Note had no deadline and no threat. In American eyes, it was a statement of principles for a long-term settlement. In Tokyo, it was read as an ultimatum. It seemed to demand that Japan give up everything it had gained since 1931, possibly including Manchuria. The foreign minister, Togo Shigenori, who had worked hard for peace, later wrote that he was overwhelmed with despair."
+ },
+ {
+  "id": 91,
+  "type": "foot",
+  "params": {
+   "q": "Japanese aircraft carrier Akagi 1941",
+   "tag": "HITOKAPPU BAY · 26 NOVEMBER 1941"
+  },
+  "text": "But the decision did not wait for the Hull Note. On the morning of the twenty-sixth of November, Japan time, before Hull had even handed over his document, a fleet of six aircraft carriers, two battleships, cruisers, destroyers and tankers left a remote, frozen anchorage called Hitokappu Bay, in the Kuril Islands north of Japan. It was commanded by Admiral Chuichi Nagumo."
+ },
+ {
+  "id": 92,
+  "type": "mapanim",
+  "params": {
+   "m": "m5"
+  },
+  "text": "The fleet sailed east into the empty northern Pacific, far from shipping lanes, under strict radio silence. Its radios were sealed. Its operators back home kept up fake radio traffic to make the Americans think the carriers were still in Japanese waters. Nagumo had orders that if he was discovered before a certain point, or if the talks in Washington succeeded, he was to turn back."
+ },
+ {
+  "id": 93,
+  "type": "foot",
+  "params": {
+   "q": "Imperial Japanese Navy 1941 fleet at sea",
+   "tag": "TOKYO · 1 DECEMBER 1941"
+  },
+  "text": "The talks did not succeed. On the first of December 1941, at a final imperial conference, Tojo told the emperor that Japan had no choice but to go to war, to defend its existence. Hirohito said nothing. The decision was approved. The next day, Yamamoto sent a short coded signal to Nagumo's fleet: Climb Mount Niitaka, one two zero eight. The attack would go ahead on the eighth of December, Japan time."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "THE WARNINGS"
+  },
+  "text": "How could a fleet of thirty ships cross half the Pacific without being noticed? The answer is not that America had no warnings. It had plenty. The problem was that it had too many, pointing in too many directions, and the one target almost nobody in Washington or Hawaii took seriously was Pearl Harbor itself."
+ },
+ {
+  "id": 95,
+  "type": "photo",
+  "params": {
+   "q": "Joseph Grew ambassador Tokyo",
+   "cap": "Joseph C. Grew",
+   "orig": "Joseph Clark Grew",
+   "sub": "United States Ambassador to Japan, 1932–1941"
+  },
+  "text": "As early as January 1941, the American ambassador in Tokyo, Joseph Grew, cabled Washington with a rumour he had heard from the Peruvian minister: that in case of trouble, Japan planned a surprise mass attack on Pearl Harbor. Naval intelligence studied it and concluded that it was not credible. Nothing in what they knew about Japanese planning supported it."
+ },
+ {
+  "id": 96,
+  "type": "say",
+  "params": {
+   "t": "THE SPY"
+  },
+  "text": "In March 1941, a young Japanese naval intelligence officer named Takeo Yoshikawa arrived in Honolulu, posing as a junior diplomat at the Japanese consulate under a false name. He spent months taking tourist flights over Oahu, driving around the island and sitting in tea houses on the hills above the harbour, noting which ships were in port, and when."
+ },
+ {
+  "id": 97,
+  "type": "say",
+  "params": {
+   "t": "THE BOMB PLOT"
+  },
+  "text": "In September, Tokyo asked the consulate to report the positions of ships in Pearl Harbor using a grid that divided the harbour into five zones. The Americans intercepted and decoded the message. Some officers later called it the bomb plot message. At the time, it was read as routine Japanese thoroughness. Japan was asking similar questions about other ports, and nobody passed it to Admiral Kimmel."
+ },
+ {
+  "id": 98,
+  "type": "foot",
+  "params": {
+   "q": "US Navy war warning November 1941 Pearl Harbor",
+   "tag": "WASHINGTON · 27 NOVEMBER 1941"
+  },
+  "text": "On the twenty-seventh of November, Washington sent Kimmel a message that began with the words: This dispatch is to be considered a war warning. It said an aggressive move by Japan was expected within the next few days, and named the likely targets: the Philippines, Thailand, Malaya or Borneo. It did not mention Hawaii. The Japanese convoys heading south seemed to confirm it."
+ },
+ {
+  "id": 99,
+  "type": "photo",
+  "params": {
+   "q": "Walter Short general Hawaii",
+   "cap": "Walter C. Short",
+   "orig": "Walter Campbell Short",
+   "sub": "Lieutenant General, commander of the US Army's Hawaiian Department, 1941"
+  },
+  "text": "The army commander in Hawaii, General Walter Short, received a similar warning. He decided the main danger was sabotage by Hawaii's large Japanese population. So he ordered his aircraft to be parked in tight rows in the middle of the airfields, wingtip to wingtip, where they could be guarded easily against saboteurs. It also made them a perfect target from the air."
+ },
+ {
+  "id": 100,
+  "type": "say",
+  "params": {
+   "t": "THE CARRIERS"
+  },
+  "text": "Kimmel had other worries. Washington had told him to reinforce Wake and Midway islands with aircraft. So in late November and early December, he sent out his two carriers in Hawaii, the Enterprise and the Lexington, to deliver planes. His third carrier, the Saratoga, was on the west coast. By pure chance, on the morning of the seventh of December, not a single American carrier was in Pearl Harbor."
+ },
+ {
+  "id": 101,
+  "type": "say",
+  "params": {
+   "t": "SUNDAY MORNING"
+  },
+  "text": "The Japanese had chosen a Sunday on purpose. Their spy's reports showed that the American fleet usually came back into harbour on Friday and stayed over the weekend. On Saturday night, the sixth of December, thousands of sailors were ashore in Honolulu. Many ships had only part of their crews aboard, and on most of them, the ammunition for the anti-aircraft guns was locked away."
+ },
+ {
+  "id": 102,
+  "type": "say",
+  "params": {
+   "t": "FOURTEEN PARTS"
+  },
+  "text": "On the sixth of December, Tokyo began sending its embassy in Washington a long message in fourteen parts, its formal reply to the Hull Note. American codebreakers decoded the first thirteen parts that evening. When Roosevelt read them, he reportedly said: this means war. The fourteenth part came early the next morning. It said Japan was breaking off negotiations."
+ },
+ {
+  "id": 103,
+  "type": "say",
+  "params": {
+   "t": "ONE O'CLOCK"
+  },
+  "text": "A second short message followed. The ambassadors were to deliver the reply to Hull at exactly one o'clock in the afternoon, Washington time. Some American officers noticed that one o'clock in Washington was just after dawn in Hawaii. The army chief of staff, General George Marshall, sent an urgent warning to the Pacific commands. The army's radio link to Hawaii was not working, so it went by commercial telegram. It arrived hours after the attack."
+ },
+ {
+  "id": 104,
+  "type": "say",
+  "params": {
+   "t": "THE MIDGET SUBMARINE"
+  },
+  "text": "At 6:45 that morning, an American destroyer, the USS Ward, fired on a small submarine trying to follow a ship into the entrance of Pearl Harbor. It was one of five Japanese midget submarines sent to join the attack. The Ward sank it and reported the action. The report crawled slowly up the chain of command. There had been false submarine alarms before."
+ },
+ {
+  "id": 105,
+  "type": "mapanim",
+  "params": {
+   "m": "m6"
+  },
+  "text": "At 7:02, two privates operating a new mobile radar set at Opana Point, on the northern tip of Oahu, saw the largest echo they had ever seen, approaching from the north. Joseph Lockard and George Elliott telephoned the information centre. The duty officer, Lieutenant Kermit Tyler, knew that a flight of American B-17 bombers was due in from California that morning. He told them: don't worry about it."
+ },
+ {
+  "id": 106,
+  "type": "foot",
+  "params": {
+   "q": "Japanese planes take off aircraft carrier Pearl Harbor attack",
+   "tag": "FIRST WAVE · 7:49 AM"
+  },
+  "text": "The echo was the first wave of the Japanese attack: a hundred and eighty-three aircraft that had taken off from the carriers before dawn, about three hundred and seventy kilometres north of Oahu. Fuchida led them down the island's west coast. At 7:49 he gave the order to attack. Torpedo bombers swung low over the water towards the battleships moored along Ford Island, in what the navy called Battleship Row."
+ },
+ {
+  "id": 107,
+  "type": "foot",
+  "params": {
+   "q": "Pearl Harbor attack battleship row explosions December 7 1941",
+   "tag": "BATTLESHIP ROW"
+  },
+  "text": "Most of the crews were having breakfast or getting ready for church. The morning colours ceremony was about to begin on the decks. Within minutes, torpedoes were tearing into the West Virginia, the Oklahoma, the California and the Nevada. Dive bombers hit the airfields at Hickam, Wheeler and Ford Island, destroying American planes in their neat rows before most of them could leave the ground."
+ },
+ {
+  "id": 108,
+  "type": "foot",
+  "params": {
+   "q": "USS Arizona explosion Pearl Harbor",
+   "tag": "USS ARIZONA · 8:06 AM"
+  },
+  "text": "At about six minutes past eight, a heavy armour-piercing bomb, converted from a battleship shell, smashed through the decks of the battleship Arizona and exploded near its forward ammunition magazine. The magazine blew up in a fireball hundreds of metres high. The ship's bow was lifted out of the water. One thousand one hundred and seventy-seven men on board the Arizona were killed. Most of them are still inside it."
+ },
+ {
+  "id": 109,
+  "type": "foot",
+  "params": {
+   "q": "USS Oklahoma capsized Pearl Harbor",
+   "tag": "USS OKLAHOMA"
+  },
+  "text": "The Oklahoma was hit by as many as nine torpedoes. It rolled over within about twelve minutes, until its masts stuck in the mud of the harbour, trapping hundreds of men inside. For days afterwards, rescuers cut through the hull to reach sailors tapping for help. They saved thirty-two. Four hundred and twenty-nine of the Oklahoma's crew died."
+ },
+ {
+  "id": 110,
+  "type": "photo",
+  "params": {
+   "q": "Doris Miller Navy Cross",
+   "cap": "Doris \"Dorie\" Miller",
+   "orig": "Doris Miller",
+   "sub": "Mess Attendant Second Class, USS West Virginia, awarded the Navy Cross"
+  },
+  "text": "On the West Virginia, a mess attendant called Doris Miller, known as Dorie, helped carry his mortally wounded captain to shelter. Then he took over an anti-aircraft machine gun he had never been trained to use and fired at the attacking planes until he was ordered to abandon ship. In the segregated navy of 1941, Black sailors were allowed to serve as cooks and stewards. Miller became the first Black American to receive the Navy Cross."
+ },
+ {
+  "id": 111,
+  "type": "say",
+  "params": {
+   "t": "KIMMEL"
+  },
+  "text": "Admiral Kimmel watched the first minutes of the attack from the lawn of a house overlooking the harbour. Later, standing at a window of his headquarters, he was hit in the chest by a spent machine-gun bullet that had come through the glass. It barely bruised him. According to an officer standing beside him, he said it would have been merciful if it had killed him."
+ },
+ {
+  "id": 112,
+  "type": "foot",
+  "params": {
+   "q": "Pearl Harbor second wave burning ships smoke December 1941",
+   "tag": "SECOND WAVE · 8:54 AM"
+  },
+  "text": "At about 8:54, a second wave of a hundred and sixty-seven aircraft arrived. By now the American anti-aircraft guns were firing, and the harbour was covered in thick black smoke from burning oil. The battleship Nevada, the only one to get under way, tried to make for the open sea. Japanese dive bombers went for her, hoping to sink her in the channel and block the harbour. Her crew ran her aground instead."
+ },
+ {
+  "id": 113,
+  "type": "foot",
+  "params": {
+   "q": "Hickam Field destroyed aircraft December 1941",
+   "tag": "HICKAM FIELD"
+  },
+  "text": "By ten o'clock, it was over. Eighteen American ships had been sunk or damaged, including all eight battleships of the Pacific Fleet. One hundred and eighty-eight aircraft were destroyed. Two thousand four hundred and three Americans were dead, among them sixty-eight civilians, and almost twelve hundred were wounded. Japan lost twenty-nine aircraft, five midget submarines and sixty-four men."
+ },
+ {
+  "id": 114,
+  "type": "say",
+  "params": {
+   "t": "HONOLULU"
+  },
+  "text": "Not all the damage came from Japanese bombs. Dozens of American anti-aircraft shells, fired in haste and fitted with faulty fuses, failed to explode in the air and came down on the city of Honolulu. They killed people in their homes and in the streets. Many of the sixty-eight civilians who died that day were killed by American shells."
+ },
+ {
+  "id": 115,
+  "type": "photo",
+  "params": {
+   "q": "Kazuo Sakamaki midget submarine",
+   "cap": "Kazuo Sakamaki",
+   "orig": "酒巻和男",
+   "sub": "Ensign, commander of midget submarine HA-19, first Japanese prisoner of war"
+  },
+  "text": "One of the midget submarine officers, Ensign Kazuo Sakamaki, ran aground off the eastern side of Oahu. He swam ashore and collapsed on the beach, where he was found by an American soldier. Sakamaki became the first Japanese prisoner of the war. Ashamed that he had survived, he asked to be allowed to kill himself. Instead he spent the rest of the war in prison camps in America."
+ },
+ {
+  "id": 116,
+  "type": "say",
+  "params": {
+   "t": "WHAT THEY MISSED"
+  },
+  "text": "On the flagship Akagi, some of Nagumo's officers later said they had urged a third strike, against the dockyards and the huge fuel tanks around the harbour. Nagumo said no. He had achieved his goal at little cost, the American carriers were somewhere at sea, and he did not want to risk his fleet. That afternoon, the Japanese carriers turned for home."
+ },
+ {
+  "id": 117,
+  "type": "say",
+  "params": {
+   "t": "THE TANKS"
+  },
+  "text": "It was a decision that would haunt Japan. The attack had missed the American carriers entirely. It left untouched the repair yards, the submarine base and around four and a half million barrels of fuel oil stored in tanks above ground. Pearl Harbor could go on working as a base. Of the eight battleships hit that day, six were raised, repaired and returned to fight. Only the Arizona and the Oklahoma were lost for good."
+ },
+ {
+  "id": 118,
+  "type": "say",
+  "params": {
+   "t": "TOO LATE"
+  },
+  "text": "In Washington, the Japanese embassy staff were struggling to type up the fourteen-part message, slowly and carefully, because the regular typists had been kept out for security. Nomura and Kurusu finally arrived at Hull's office at about two in the afternoon, more than an hour after the deadline, and after the bombs had begun to fall. Hull had already been told about the attack by Roosevelt."
+ },
+ {
+  "id": 119,
+  "type": "foot",
+  "params": {
+   "q": "Cordell Hull December 7 1941 Japanese envoys",
+   "tag": "STATE DEPARTMENT · 7 DECEMBER 1941"
+  },
+  "text": "Hull read the document, even though he already knew what it said. Then he turned on the two ambassadors. In all his fifty years of public service, he said, he had never seen a document so crowded with infamous falsehoods and distortions. Nomura, who had tried for months to prevent the war, left without a word. It is quite possible he did not know about the attack until after he had left Hull's office."
+ },
+ {
+  "id": 120,
+  "type": "mapanim",
+  "params": {
+   "m": "m7"
+  },
+  "text": "Pearl Harbor was only part of the plan. In fact, it was not even the first attack. More than an hour earlier, Japanese troops had begun landing at Kota Bharu, in British Malaya. Within a day, Japan also attacked the Philippines, Hong Kong, Guam, Wake Island and Thailand. In the Philippines, many of General MacArthur's planes were destroyed on the ground, nine hours after the news of Pearl Harbor had arrived."
+ },
+ {
+  "id": 121,
+  "type": "foot",
+  "params": {
+   "q": "Roosevelt day of infamy speech Congress December 8 1941",
+   "tag": "WASHINGTON · 8 DECEMBER 1941"
+  },
+  "text": "The next day, Roosevelt went to Congress. Yesterday, December seventh, 1941, he said, a date which will live in infamy, the United States of America was suddenly and deliberately attacked by naval and air forces of the Empire of Japan. The Senate voted for war by eighty-two votes to none. The House voted three hundred and eighty-eight to one. The only vote against was the pacifist Jeannette Rankin."
+ },
+ {
+  "id": 122,
+  "type": "foot",
+  "params": {
+   "q": "Americans enlist December 1941 recruiting station",
+   "tag": "AMERICA GOES TO WAR"
+  },
+  "text": "Overnight, the great American argument over whether to join the war simply ended. Isolationist organisations dissolved themselves. Young men queued outside recruiting stations across the country. Japan had hoped to shock America into accepting a settlement. Instead, it had given Roosevelt the one thing he could never create on his own: a united country, determined to fight to the end."
+ },
+ {
+  "id": 123,
+  "type": "foot",
+  "params": {
+   "q": "Tokyo December 8 1941 crowds celebrate war",
+   "tag": "TOKYO · 8 DECEMBER 1941"
+  },
+  "text": "In Japan, the news came over the radio on the morning of the eighth of December. An imperial rescript declared war on the United States and Britain. Crowds gathered outside the imperial palace and bowed. Many Japanese, even writers and intellectuals who had worried about the war in China, said later that they felt a sudden, almost joyful relief. At last, Japan was fighting the real enemy."
+ },
+ {
+  "id": 124,
+  "type": "foot",
+  "params": {
+   "q": "Hitler Reichstag declaration of war December 11 1941",
+   "tag": "BERLIN · 11 DECEMBER 1941"
+  },
+  "text": "Four days later, Hitler did the rest. On the eleventh of December, he declared war on the United States, although the Tripartite Pact did not require him to, because Japan had attacked rather than been attacked. In London, Winston Churchill later wrote that on the night of Pearl Harbor he went to bed and slept the sleep of the saved. So we had won after all, he thought."
+ },
+ {
+  "id": 125,
+  "type": "foot",
+  "params": {
+   "q": "Japanese victories 1942 Singapore surrender",
+   "tag": "SINGAPORE · 15 FEBRUARY 1942"
+  },
+  "text": "For six months, Yamamoto's prediction came true almost to the letter. Japan ran wild. Malaya fell, then Singapore, Britain's great fortress in Asia, where more than eighty thousand British, Australian and Indian troops surrendered in February 1942. The Dutch East Indies fell, with their oilfields. The Philippines fell. Burma fell. Japanese forces reached the borders of India and the waters off Australia."
+ },
+ {
+  "id": 126,
+  "type": "foot",
+  "params": {
+   "q": "Doolittle raid B-25 Hornet April 1942",
+   "tag": "THE DOOLITTLE RAID · 18 APRIL 1942"
+  },
+  "text": "On the eighteenth of April 1942, sixteen American army bombers took off from the carrier Hornet and bombed Tokyo and other Japanese cities. The damage was small. The shock was enormous. The emperor's capital had been hit. Yamamoto, who felt personally responsible for protecting it, pressed even harder for his next plan: a battle to finish off the American carriers for good."
+ },
+ {
+  "id": 127,
+  "type": "foot",
+  "params": {
+   "q": "Battle of Midway 1942 aircraft carrier",
+   "tag": "MIDWAY · 4 JUNE 1942"
+  },
+  "text": "Then, almost exactly six months after Pearl Harbor, it ended. In early June 1942, Yamamoto sent his carriers to capture Midway Island and lure out the American carriers that had escaped on the seventh of December. American codebreakers, the same kind of men who had read Japan's diplomatic messages, had broken enough of the navy's code to know he was coming."
+ },
+ {
+  "id": 128,
+  "type": "foot",
+  "params": {
+   "q": "Battle of Midway burning carrier dive bombers",
+   "tag": "MIDWAY · 1942"
+  },
+  "text": "At Midway, American dive bombers caught the Japanese carriers with their decks full of aircraft and fuel. In a single day, four Japanese fleet carriers were set ablaze and fatally damaged: the Akagi, the Kaga, the Soryu and the Hiryu. All four had taken part in the attack on Pearl Harbor. Japan never recovered the initiative. From then on, it fought a war of retreat against an enemy that grew stronger every month."
+ },
+ {
+  "id": 129,
+  "type": "say",
+  "params": {
+   "t": "OPERATION VENGEANCE"
+  },
+  "text": "Yamamoto did not live to see the end. In April 1943, American codebreakers decoded a message giving the details of an inspection tour he was making in the Solomon Islands. American fighters were sent to intercept his plane over the island of Bougainville. They shot it down over the jungle. The man who had planned Pearl Harbor, and who had warned that Japan could not win, was dead at the age of fifty-nine."
+ },
+ {
+  "id": 130,
+  "type": "foot",
+  "params": {
+   "q": "Japanese American internment 1942 evacuation",
+   "tag": "EXECUTIVE ORDER 9066 · 1942"
+  },
+  "text": "In America, the attack had another bill to pay. In February 1942, Roosevelt signed Executive Order 9066. Around a hundred and twenty thousand people of Japanese descent on the West Coast, two-thirds of them American citizens, were forced from their homes and sent to camps in the interior. No Japanese American was ever convicted of spying for Japan. In Hawaii, where the attack had actually happened, most were never interned at all."
+ },
+ {
+  "id": 131,
+  "type": "foot",
+  "params": {
+   "q": "Admiral Kimmel testifies Pearl Harbor hearings 1946",
+   "tag": "PEARL HARBOR HEARINGS · 1946"
+  },
+  "text": "Someone had to take the blame. Kimmel and Short were removed from command within days. A presidential commission accused them of dereliction of duty. For the rest of their lives, they argued that Washington had held back vital intelligence from them. There were no fewer than nine official investigations of the disaster, the last and largest a joint committee of Congress in 1946."
+ },
+ {
+  "id": 132,
+  "type": "say",
+  "params": {
+   "t": "DID ROOSEVELT KNOW"
+  },
+  "text": "Ever since, some people have claimed that Roosevelt knew the attack was coming and let it happen to drag America into the war. Historians have searched the records for decades. They show a long list of warnings that were missed, misread or never passed on. They do not show that anyone in Washington knew Pearl Harbor was the target. It was a failure of imagination, not a conspiracy."
+ },
+ {
+  "id": 133,
+  "type": "foot",
+  "params": {
+   "q": "Hiroshima atomic bomb 1945",
+   "tag": "HIROSHIMA · 6 AUGUST 1945"
+  },
+  "text": "The war that began at Pearl Harbor ended almost four years later. By the summer of 1945, Japan's cities had been burned by American bombers, its navy was at the bottom of the sea, and its people were starving. In August, atomic bombs destroyed Hiroshima and Nagasaki, and the Soviet Union declared war. On the fifteenth of August, Hirohito broadcast his acceptance of surrender to the Japanese people."
+ },
+ {
+  "id": 134,
+  "type": "foot",
+  "params": {
+   "q": "Japanese surrender USS Missouri September 2 1945",
+   "tag": "USS MISSOURI · 2 SEPTEMBER 1945"
+  },
+  "text": "On the second of September 1945, Japanese officials signed the surrender aboard the battleship USS Missouri, in Tokyo Bay. On the bulkhead near the ceremony hung an old American flag that had been flown out from the naval academy at Annapolis for the occasion. It was the flag Commodore Perry had flown when his black ships entered the same bay, ninety-two years earlier."
+ },
+ {
+  "id": 135,
+  "type": "say",
+  "params": {
+   "t": "THE ANSWER"
+  },
+  "text": "So why did Japan attack Pearl Harbor? Not because its leaders believed they could conquer America. They did not. They attacked because they had trapped themselves. They had started a war in China they could not win and would not end. When America cut off their oil, they faced a choice between a humiliating retreat and a desperate gamble, and they chose the gamble."
+ },
+ {
+  "id": 136,
+  "type": "say",
+  "params": {
+   "t": "THE GAMBLE"
+  },
+  "text": "Their bet was that one crushing blow, followed by the rapid conquest of the south, would leave America shocked and unwilling to fight a long war on the other side of the world, while it worried about Hitler in Europe. They believed Americans were soft, divided and would negotiate. On the seventh of December 1941, they made sure that Americans would never negotiate at all."
+ },
+ {
+  "id": 137,
+  "type": "say",
+  "params": {
+   "t": "THE BILL"
+  },
+  "text": "The bill for that gamble was paid by millions: by the men on the Arizona and the Oklahoma, by the soldiers and civilians of China and the countries Japan occupied, by Japanese Americans behind barbed wire, and in the end by Japan itself, by its sailors and soldiers and the people of its burned cities. Some three million Japanese died in the war that began that morning."
+ },
+ {
+  "id": 138,
+  "type": "photo",
+  "params": {
+   "q": "Mitsuo Fuchida",
+   "cap": "Mitsuo Fuchida",
+   "orig": "淵田美津雄",
+   "sub": "Commander, leader of the air attack on Pearl Harbor"
+  },
+  "text": "And Mitsuo Fuchida, the man who sent the signal tora, tora, tora? He survived the war, partly because an attack of appendicitis kept him out of the air at Midway. After the war, he converted to Christianity, became an evangelist and travelled across the United States, preaching forgiveness to the people whose fleet he had attacked. He died in 1976."
+ },
+ {
+  "id": 139,
+  "type": "foot",
+  "params": {
+   "q": "USS Arizona memorial Pearl Harbor",
+   "tag": "PEARL HARBOR TODAY"
+  },
+  "text": "Today, the Missouri is moored at Pearl Harbor, a few hundred metres from the white memorial built over the wreck of the Arizona. The beginning and the end of America's war with Japan lie almost side by side. And from the hull of the Arizona, more than eighty years later, small drops of oil still rise to the surface, one by one, and spread across the water."
+ }
+]
