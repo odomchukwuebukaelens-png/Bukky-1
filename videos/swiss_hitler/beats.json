@@ -10,7 +10,7 @@
  },
  {
   "id": 1,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "A FEW DAYS"
   },
@@ -35,7 +35,7 @@
  },
  {
   "id": 4,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "TWO ANSWERS"
   },
@@ -43,7 +43,7 @@
  },
  {
   "id": 5,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE REAL STORY"
   },
@@ -51,7 +51,7 @@
  },
  {
   "id": 6,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "WHAT HITLER WANTED"
   },
@@ -68,15 +68,18 @@
  },
  {
   "id": 8,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "1291"
+   "t": "1291",
+   "cap": "The Rütli oath",
+   "orig": "Der Rütlischwur",
+   "sub": "painting by Johann Heinrich Füssli, 1780"
   },
   "text": "The Swiss tell their origin story from a meadow above Lake Lucerne called the Rütli. According to tradition, in 1291 men from three mountain valleys met there and swore an oath to defend each other against outside rulers. Over the following centuries, other cantons joined. Swiss foot soldiers became so feared that kings across Europe hired them as mercenaries."
  },
  {
   "id": 9,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "NEUTRALITY"
   },
@@ -84,7 +87,7 @@
  },
  {
   "id": 10,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "A COUNTRY OF VOTERS"
   },
@@ -92,15 +95,18 @@
  },
  {
   "id": 11,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE FIRST WORLD WAR"
+   "t": "THE FIRST WORLD WAR",
+   "cap": "Swiss border, 1915",
+   "orig": "Swiss soldiers entrenched on the frontier",
+   "sub": "First World War"
   },
   "text": "Swiss neutrality survived the First World War. The French-speaking Swiss sympathised with France, the German-speaking Swiss with Germany, and for a few dangerous years the country was split almost down the middle. But neither side invaded. Switzerland became a haven for refugees, spies and revolutionaries. Lenin lived in Zurich until 1917, when the Germans sent him home to Russia in a sealed train."
  },
  {
   "id": 12,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE HOFFMANN AFFAIR"
   },
@@ -108,7 +114,7 @@
  },
  {
   "id": 13,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "A NATION OF SOLDIERS"
   },
@@ -116,7 +122,7 @@
  },
  {
   "id": 14,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE KAISER'S QUESTION"
   },
@@ -124,7 +130,7 @@
  },
  {
   "id": 15,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE NEIGHBOUR CHANGES"
   },
@@ -148,7 +154,7 @@
  },
  {
   "id": 18,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "SWISS JEWS"
   },
@@ -156,7 +162,7 @@
  },
  {
   "id": 19,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE SPRING FADES"
   },
@@ -167,31 +173,37 @@
   "type": "photo",
   "params": {
    "q": "Wilhelm Gustloff",
-   "cap": "Wilhelm Gustloff",
-   "orig": "Wilhelm Gustloff",
-   "sub": "Head of the Nazi Party's organisation in Switzerland, Davos"
+   "cap": "Davos",
+   "orig": "Davos",
+   "sub": "where Wilhelm Gustloff built the Nazi party organisation in Switzerland"
   },
   "text": "Their leader was a man named Wilhelm Gustloff. He lived in the mountain resort of Davos, where he had first gone to cure his tuberculosis. From there he built up the Nazi Party's organisation in Switzerland, with local groups in dozens of towns. The Swiss authorities watched him closely, but he was a foreign citizen, and they let him work."
  },
  {
   "id": 21,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "DAVOS · 4 FEBRUARY 1936"
+   "t": "DAVOS · 4 FEBRUARY 1936",
+   "cap": "Davos",
+   "orig": "Davos",
+   "sub": "Graubünden"
   },
   "text": "On the fourth of February 1936, a young Jewish medical student named David Frankfurter rang the bell at Gustloff's house in Davos. He was shown into the study. When Gustloff came in, Frankfurter shot him several times, then gave himself up to the police. He said he had acted to strike a blow against Nazism."
  },
  {
   "id": 22,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "A MARTYR FOR BERLIN"
+   "t": "A MARTYR FOR BERLIN",
+   "cap": "Wilhelm Gustloff",
+   "orig": "KdF-Schiff „Wilhelm Gustloff“",
+   "sub": "launched 1937"
   },
   "text": "In Germany, Gustloff became a martyr. Hitler spoke at his funeral in Schwerin. A new cruise ship of the Nazi leisure organisation was named after him: the Wilhelm Gustloff. Nine years later, packed with refugees fleeing the Red Army, it would be sunk in the Baltic, with the greatest loss of life of any single ship in history."
  },
  {
   "id": 23,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE SWISS RESPONSE"
   },
@@ -199,7 +211,7 @@
  },
  {
   "id": 24,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "SPIRITUAL DEFENCE"
   },
@@ -207,15 +219,18 @@
  },
  {
   "id": 25,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE KIDNAPPING IN BASEL"
+   "t": "THE KIDNAPPING IN BASEL",
+   "cap": "Basel",
+   "orig": "Basel, Mittlere Brücke",
+   "sub": "on the German border"
   },
   "text": "The Nazis had already shown how little they respected the Swiss border. In March 1935, a German journalist in exile named Berthold Jacob, who had exposed Germany's secret rearmament, was lured to a meeting in Basel by a Gestapo informer. After lunch, he was pushed into a car and driven straight across the frontier into Germany, where the Gestapo was waiting."
  },
  {
   "id": 26,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "BERLIN BACKS DOWN"
   },
@@ -223,9 +238,12 @@
  },
  {
   "id": 27,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE EXILES"
+   "t": "THE EXILES",
+   "cap": "Thomas Mann",
+   "orig": "Thomas Mann",
+   "sub": "Nobel Prize-winning novelist, in exile from 1933"
   },
   "text": "Switzerland also became a refuge for some of the Germans Hitler hated most. The novelist Thomas Mann lived near Zurich for five years after leaving Germany. The Zurich Schauspielhaus, the city's theatre, filled with actors and writers who had fled the Reich, and staged plays that could never have been performed in Berlin. Nazi newspapers attacked Switzerland as a nest of emigrants and Jews."
  },
@@ -256,9 +274,12 @@
  },
  {
   "id": 31,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE FLOOD AT THE BORDER"
+   "t": "THE FLOOD AT THE BORDER",
+   "cap": "Vienna, March 1938",
+   "orig": "Vienna, März 1938",
+   "sub": "Jews forced to scrub the pavement"
   },
   "text": "The Anschluss also started a flood of refugees. In Vienna, Jews were beaten in the streets, robbed and forced to scrub pavements while crowds jeered. Thousands tried to get out, and one of the closest borders was the Swiss one, across the Rhine valley into the canton of Saint Gallen."
  },
@@ -267,17 +288,20 @@
   "type": "photo",
   "params": {
    "q": "Heinrich Rothmund",
-   "cap": "Heinrich Rothmund",
-   "orig": "Heinrich Rothmund",
-   "sub": "Head of the Federal Police for Foreigners, 1919–1954"
+   "cap": "Bern",
+   "orig": "Federal Palace",
+   "sub": "seat of the Swiss government"
   },
   "text": "In Bern, the man responsible for foreigners was Heinrich Rothmund, head of the federal police for foreigners. Rothmund had spent twenty years warning about what he called the over-foreignisation of Switzerland, and in his internal notes he worried openly about too many Jews. In August 1938, the Swiss closed the border to refugees without visas."
  },
  {
   "id": 33,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE J STAMP"
+   "t": "THE J STAMP",
+   "cap": "The J stamp",
+   "orig": "Reisepass",
+   "sub": "German passport stamped \"J\", 1938"
   },
   "text": "There was a problem. Austrian and German Jews travelled on ordinary German passports, and Swiss border guards could not tell who was Jewish. Swiss officials pressed Berlin for a solution. In October 1938, Germany began stamping the passports of Jews with a large red letter J. The Swiss had not invented the stamp, but they had pushed for it, and they used it to turn people away."
  },
@@ -287,14 +311,14 @@
   "params": {
    "q": "Paul Grüninger",
    "cap": "Paul Grüninger",
-   "orig": "Paul Grüninger",
-   "sub": "Police commander of the canton of Saint Gallen"
+   "orig": "Paul Grüninger (1891–1972)",
+   "sub": "police commander of St. Gallen"
   },
   "text": "Not every Swiss official obeyed. Paul Grüninger was the police commander of the canton of Saint Gallen, on the border with Austria. When the order came to send refugees back, he did the opposite. He falsified their papers, backdating their entry to before the ban, so that they could stay legally. Historians estimate that he saved a few thousand people."
  },
  {
   "id": 35,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE PRICE"
   },
@@ -302,10 +326,13 @@
  },
  {
   "id": 36,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Swiss National Exhibition 1939 Zurich Landi",
-   "tag": "ZURICH · LANDI 1939"
+   "tag": "ZURICH · LANDI 1939",
+   "cap": "Zurich, 1939",
+   "orig": "Landi 39",
+   "sub": "Swiss National Exhibition"
   },
   "text": "In the summer of 1939, Switzerland threw a party. The national exhibition in Zurich, known to every Swiss as the Landi, drew around ten million visits, more than twice the country's population. There were model farms, a cable car across the lake, and a long avenue hung with the flags of every Swiss town and village. It was spiritual national defence turned into a fairground."
  },
@@ -323,14 +350,14 @@
   "params": {
    "q": "Henri Guisan General",
    "cap": "Henri Guisan",
-   "orig": "Henri Guisan",
-   "sub": "General, commander-in-chief of the Swiss Army, 1939–1945"
+   "orig": "General Henri Guisan",
+   "sub": "Commander-in-Chief of the Swiss Army, 1939–1945"
   },
   "text": "Its choice was Henri Guisan, a sixty-five-year-old officer from the French-speaking canton of Vaud. He had trained as a farmer before making a career in the militia army. He was not a brilliant strategist on paper. But he was charming, approachable and deeply Swiss, and he understood that in a citizen army, morale was a weapon."
  },
  {
   "id": 39,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "MOBILISATION"
   },
@@ -338,7 +365,7 @@
  },
  {
   "id": 40,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "SOLDIERS' PAY"
   },
@@ -346,7 +373,7 @@
  },
  {
   "id": 41,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "A WEAK ARMY"
   },
@@ -354,7 +381,7 @@
  },
  {
   "id": 42,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE LIMMAT LINE"
   },
@@ -366,14 +393,14 @@
   "params": {
    "q": "Swiss Air Force Messerschmitt Bf 109",
    "cap": "Messerschmitt Bf 109 E",
-   "orig": "Messerschmitt Bf 109 E",
-   "sub": "Swiss Air Force fighter, bought from Germany in 1939"
+   "orig": "Messerschmitt Bf 109 E-3",
+   "sub": "Swiss Air Force"
   },
   "text": "In 1938 and 1939, Switzerland had bought around ninety Messerschmitt Bf 109 fighters from Germany, the same type that flew with the Luftwaffe. Germany delivered them because it wanted Swiss francs. It was the first sign of a pattern that would run through the whole war. Germany needed Swiss money, and the Swiss needed German goods."
  },
  {
   "id": 44,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "A SECRET WITH FRANCE"
   },
@@ -419,7 +446,7 @@
    "q": "Hermann Göring 1940",
    "cap": "Hermann Göring",
    "orig": "Hermann Göring",
-   "sub": "Commander-in-chief of the Luftwaffe"
+   "sub": "Commander of the Luftwaffe"
   },
   "text": "Hermann Göring, commander of the Luftwaffe, was furious. His planes were being shot down by aircraft he had sold to a country of cheesemakers. He sent a team of saboteurs into Switzerland with explosives, to blow up Swiss airfields and destroy the fighters on the ground. Swiss police arrested them before they could act."
  },
@@ -442,7 +469,7 @@
  },
  {
   "id": 52,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE POLISH ROADS"
   },
@@ -477,9 +504,9 @@
   "type": "photo",
   "params": {
    "q": "Marcel Pilet-Golaz",
-   "cap": "Marcel Pilet-Golaz",
-   "orig": "Marcel Pilet-Golaz",
-   "sub": "President of the Swiss Confederation in 1940 and foreign minister"
+   "cap": "Bern",
+   "orig": "Bern, Zytglogge",
+   "sub": "25 June 1940: President Pilet-Golaz speaks to the nation on the radio"
   },
   "text": "On the twenty-fifth of June 1940, the President of the Confederation, Marcel Pilet-Golaz, spoke to the nation on the radio. He talked of a new Europe, of the need to adapt, of decisions that would have to be taken from on high, without long debates. He never mentioned democracy or resistance. Many listeners heard it as preparation for surrender."
  },
@@ -493,7 +520,7 @@
  },
  {
   "id": 58,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE OFFICERS' CONSPIRACY"
   },
@@ -501,7 +528,7 @@
  },
  {
   "id": 59,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "ARRESTED"
   },
@@ -509,7 +536,7 @@
  },
  {
   "id": 60,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE GOTTHARD LEAGUE"
   },
@@ -517,7 +544,7 @@
  },
  {
   "id": 61,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "TANNENBAUM"
   },
@@ -549,7 +576,7 @@
  },
  {
   "id": 65,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "ITALY'S SHARE"
   },
@@ -557,7 +584,7 @@
  },
  {
   "id": 66,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE ORDER NEVER CAME"
   },
@@ -574,7 +601,7 @@
  },
  {
   "id": 68,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE RÜTLI · 25 JULY 1940"
   },
@@ -582,7 +609,7 @@
  },
  {
   "id": 69,
-  "type": "photo",
+  "type": "foot",
   "params": {
    "q": "Rütli report 1940 Guisan officers",
    "cap": "The Rütli report",
@@ -593,15 +620,18 @@
  },
  {
   "id": 70,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "WE WILL FIGHT"
+   "t": "WE WILL FIGHT",
+   "cap": "General Guisan",
+   "orig": "General Henri Guisan",
+   "sub": "Brunnen, on Lake Lucerne"
   },
   "text": "Switzerland, he told them, would defend itself. Whatever happened, whatever the politicians said on the radio, the army would resist any attack, from any direction. The officers were to pass this on to every soldier. And he explained a new strategy. A strategy so radical that it shocked some of the men listening."
  },
  {
   "id": 71,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE RÉDUIT"
   },
@@ -633,16 +663,19 @@
  },
  {
   "id": 75,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Swiss soldiers mountain fortress 1940",
-   "tag": "THE RÉDUIT · ALPINE FORTRESS"
+   "tag": "THE RÉDUIT · ALPINE FORTRESS",
+   "cap": "The Réduit",
+   "orig": "Aktivdienst",
+   "sub": "Swiss soldiers in the Alps"
   },
   "text": "For a citizen army, this was a terrible thing to ask. A soldier from Zurich was being told that if the Germans came, he would be up in a mountain fort while his wife and children were left behind in an occupied city. Many officers hated the plan. But Guisan argued that it was the only way a small army could make an invasion truly costly."
  },
  {
   "id": 76,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "CHALETS WITH GUNS"
   },
@@ -650,7 +683,7 @@
  },
  {
   "id": 77,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE TUNNELS"
   },
@@ -661,15 +694,15 @@
   "type": "photo",
   "params": {
    "q": "Gotthard railway tunnel portal Göschenen",
-   "cap": "Gotthard tunnel",
-   "orig": "Gotthardtunnel",
-   "sub": "Northern portal at Göschenen, opened 1882"
+   "cap": "Göschenen",
+   "orig": "Göschenen, Gotthard tunnel",
+   "sub": "northern portal of the Gotthard railway tunnel"
   },
   "text": "For the Axis, these tunnels were a lifeline. Italy had very little coal. Germany sent it south by the millions of tonnes, and a large share went by rail through Switzerland. The Brenner Pass through Austria was the other route, but it could not carry everything on its own."
  },
  {
   "id": 79,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "MINED"
   },
@@ -677,7 +710,7 @@
  },
  {
   "id": 80,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE PRICE OF ATTACK"
   },
@@ -685,7 +718,7 @@
  },
  {
   "id": 81,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE LIE OF PROPAGANDA"
   },
@@ -693,16 +726,19 @@
  },
  {
   "id": 82,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "q": "Swiss farmers potato fields Wahlen plan",
-   "tag": "THE WAHLEN PLAN · BATTLE FOR CULTIVATION"
+   "tag": "THE WAHLEN PLAN · BATTLE FOR CULTIVATION",
+   "cap": "The Wahlen Plan",
+   "orig": "Anbauschlacht",
+   "sub": "poster of the battle for cultivation"
   },
   "text": "At home, the country prepared for a long siege. An agronomist named Friedrich Traugott Wahlen launched a plan to make Switzerland feed itself. Meadows were ploughed, forests cleared and city parks turned into potato fields. In Zurich, the square in front of the opera house was planted with crops. The area under cultivation almost doubled."
  },
  {
   "id": 83,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "RATIONING"
   },
@@ -710,7 +746,7 @@
  },
  {
   "id": 84,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "ACCOMMODATION"
   },
@@ -718,7 +754,7 @@
  },
  {
   "id": 85,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE PETITION OF THE 200"
   },
@@ -726,7 +762,7 @@
  },
  {
   "id": 86,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "CENSORSHIP"
   },
@@ -734,7 +770,7 @@
  },
  {
   "id": 87,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE LIMIT"
   },
@@ -745,15 +781,15 @@
   "type": "photo",
   "params": {
    "q": "Franz Riedweg SS",
-   "cap": "Franz Riedweg",
-   "orig": "Franz Riedweg",
-   "sub": "Swiss doctor and SS officer in Berlin"
+   "cap": "Lucerne",
+   "orig": "Luzern",
+   "sub": "home town of SS officer Franz Riedweg"
   },
   "text": "Some Swiss went the other way. Around two thousand Swiss citizens served in the German armed forces, several hundred of them in the Waffen-SS. One of them, a doctor from Lucerne named Franz Riedweg, rose to become a senior SS officer in Berlin, responsible for recruiting volunteers from the so-called Germanic countries. In Himmler's offices, there were already plans for how Switzerland would be run after an annexation."
  },
  {
   "id": 89,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "COAL FOR SWITZERLAND"
   },
@@ -761,7 +797,7 @@
  },
  {
   "id": 90,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "9 AUGUST 1940"
   },
@@ -769,7 +805,7 @@
  },
  {
   "id": 91,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE CREDIT"
   },
@@ -777,7 +813,7 @@
  },
  {
   "id": 92,
-  "type": "photo",
+  "type": "foot",
   "params": {
    "q": "Emil Georg Bührle",
    "cap": "Emil Georg Bührle",
@@ -796,7 +832,7 @@
  },
  {
   "id": 94,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE WATCHMAKERS"
   },
@@ -836,7 +872,7 @@
  },
  {
   "id": 99,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE SWISS FRANC"
   },
@@ -860,7 +896,7 @@
  },
  {
   "id": 102,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "WHOSE GOLD?"
   },
@@ -871,9 +907,9 @@
   "type": "photo",
   "params": {
    "q": "Reichsbank Berlin building",
-   "cap": "Reichsbank",
-   "orig": "Deutsche Reichsbank",
-   "sub": "Berlin, headquarters of the German central bank"
+   "cap": "Berlin",
+   "orig": "Reichsbank",
+   "sub": "the German central bank"
   },
   "text": "The Belgian national gold had been sent to France for safekeeping, then shipped to West Africa, and was handed over to Germany by the Vichy regime. In Berlin, the Reichsbank melted much of it down and recast it into bars stamped with pre-war dates, to make it look like old German gold."
  },
@@ -887,7 +923,7 @@
  },
  {
   "id": 105,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "DID THEY KNOW?"
   },
@@ -895,7 +931,7 @@
  },
  {
   "id": 106,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE BANK IN BASEL"
   },
@@ -903,15 +939,18 @@
  },
  {
   "id": 107,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "BUSINESS AS USUAL"
+   "t": "BUSINESS AS USUAL",
+   "cap": "Emil Puhl",
+   "orig": "Emil Puhl",
+   "sub": "Vice-President of the Reichsbank"
   },
   "text": "Through the bank in Basel, the Reichsbank continued to do business with other central banks throughout the war, including transactions in looted gold. The Reichsbank's vice president, Emil Puhl, was a frequent visitor to Switzerland. In 1944, at the Bretton Woods conference, the Allies voted to dissolve the bank. It survived, and is still in Basel today."
  },
  {
   "id": 108,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "HARD BARGAINING"
   },
@@ -919,7 +958,7 @@
  },
  {
   "id": 109,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "WORTH MORE ALIVE"
   },
@@ -948,13 +987,13 @@
    "q": "Eduard von Steiger",
    "cap": "Eduard von Steiger",
    "orig": "Eduard von Steiger",
-   "sub": "Federal Councillor, head of the Department of Justice and Police"
+   "sub": "Swiss Minister of Justice and Police, 1941–1951"
   },
   "text": "The order caused protests across the country, from churches, newspapers and ordinary citizens. The justice minister, Eduard von Steiger, defended it in a speech. He compared Switzerland to a small, overcrowded lifeboat with limited room and limited supplies. The phrase that came out of it, the boat is full, became the most bitter shorthand for Swiss refugee policy."
  },
  {
   "id": 113,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "TURNED BACK"
   },
@@ -978,7 +1017,7 @@
  },
  {
   "id": 116,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE INTERNEES"
   },
@@ -986,9 +1025,12 @@
  },
  {
   "id": 117,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "TICINO · SEPTEMBER 1943"
+   "t": "TICINO · SEPTEMBER 1943",
+   "cap": "Ticino",
+   "orig": "Lugano",
+   "sub": "Italian-speaking Switzerland"
   },
   "text": "When Italy changed sides in September 1943 and German troops occupied the north of the country, tens of thousands of Italians fled north across the mountains into Ticino: soldiers, escaped prisoners, anti-fascists, Jews. This time, the Swiss let most of them in. The Italian-speaking canton that Mussolini had once dreamed of annexing became a refuge from his own collapsing regime."
  },
@@ -999,21 +1041,24 @@
    "q": "Carl Lutz",
    "cap": "Carl Lutz",
    "orig": "Carl Lutz",
-   "sub": "Swiss vice-consul in Budapest, 1942–1945"
+   "sub": "Swiss vice-consul in Budapest"
   },
   "text": "And there were Swiss who saved lives on a very large scale. In Budapest in 1944, as Adolf Eichmann organised the deportation of Hungary's Jews to Auschwitz, the Swiss vice-consul Carl Lutz issued tens of thousands of protective letters and set up dozens of safe houses under Swiss protection. He is credited with saving tens of thousands of people. Like Grüninger, he was criticised at home for exceeding his authority."
  },
  {
   "id": 119,
-  "type": "say",
+  "type": "photo",
   "params": {
-   "t": "THE RED CROSS"
+   "t": "THE RED CROSS",
+   "cap": "Geneva",
+   "orig": "International Committee of the Red Cross",
+   "sub": "headquarters"
   },
   "text": "Geneva was also home to the International Committee of the Red Cross, which was run almost entirely by Swiss citizens. By the autumn of 1942, its leaders had received reliable reports that the Nazis were systematically murdering the Jews of Europe. In October 1942, they met and discussed issuing a public appeal. They decided against it. The Swiss government, wary of angering Berlin, had made its views known."
  },
  {
   "id": 120,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE PROTECTING POWER"
   },
@@ -1035,7 +1080,7 @@
    "q": "Allen Dulles OSS",
    "cap": "Allen Dulles",
    "orig": "Allen Welsh Dulles",
-   "sub": "Head of the OSS mission in Bern, 1942–1945"
+   "sub": "OSS station chief in Bern, 1942–1945"
   },
   "text": "Dulles became the most important Allied spymaster in Europe. His best source was a German Foreign Ministry official named Fritz Kolbe, who travelled to Bern as a diplomatic courier and smuggled out thousands of secret documents. Through Switzerland, Dulles also stayed in touch with Germans who were plotting against Hitler."
  },
@@ -1049,7 +1094,7 @@
  },
  {
   "id": 124,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE SWISS SPYMASTER"
   },
@@ -1060,15 +1105,15 @@
   "type": "photo",
   "params": {
    "q": "Walter Schellenberg",
-   "cap": "Walter Schellenberg",
-   "orig": "Walter Schellenberg",
-   "sub": "Head of SS foreign intelligence"
+   "cap": "Bern",
+   "orig": "Bern",
+   "sub": "Masson and Schellenberg met in and around Bern, 1942–1943"
   },
   "text": "That man was Walter Schellenberg, head of the SS foreign intelligence service. Masson met him several times from 1942 onwards. In March 1943, Schellenberg even met General Guisan himself, at an inn in the village of Biglen near Bern. Guisan gave him a signed statement: Switzerland would defend its neutrality against anyone, in any direction."
  },
  {
   "id": 126,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE MARCH ALARM"
   },
@@ -1093,7 +1138,7 @@
  },
  {
   "id": 129,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "SCHAFFHAUSEN · 1 APRIL 1944"
   },
@@ -1105,14 +1150,14 @@
   "params": {
    "q": "Schaffhausen bombing 1944",
    "cap": "Schaffhausen",
-   "orig": "Bombardierung von Schaffhausen",
-   "sub": "After the American bombing, 1 April 1944"
+   "orig": "Schaffhausen mit dem Munot",
+   "sub": "bombed in error by US aircraft, 1 April 1944"
   },
   "text": "Washington apologised and paid compensation. But it happened again. In March 1945, American bombs fell on Basel and Zurich. Swiss anti-aircraft guns and fighters now fired on Allied planes violating their airspace. The Swiss were defending their neutrality against everyone, exactly as Guisan had promised Schellenberg."
  },
  {
   "id": 131,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "GISEVIUS"
   },
@@ -1136,7 +1181,7 @@
  },
  {
   "id": 134,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE ALLIES PUSH"
   },
@@ -1152,7 +1197,7 @@
  },
  {
   "id": 136,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE ANSWER"
   },
@@ -1176,7 +1221,7 @@
  },
  {
   "id": 139,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THREE · THE VALUE"
   },
@@ -1200,7 +1245,7 @@
  },
  {
   "id": 142,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "STAND DOWN"
   },
@@ -1208,7 +1253,7 @@
  },
  {
   "id": 143,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE GENERAL'S FUNERAL"
   },
@@ -1216,7 +1261,7 @@
  },
  {
   "id": 144,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE RECKONING"
   },
@@ -1224,7 +1269,7 @@
  },
  {
   "id": 145,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE MYTH CRACKS"
   },
@@ -1232,7 +1277,7 @@
  },
  {
   "id": 146,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "THE BERGIER REPORT"
   },
@@ -1240,7 +1285,7 @@
  },
  {
   "id": 147,
-  "type": "say",
+  "type": "photo",
   "params": {
    "t": "BOTH STORIES"
   },

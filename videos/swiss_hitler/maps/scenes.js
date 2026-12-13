@@ -52,7 +52,7 @@ window.buildScenes = ({ C }) => {
         co('COAL · GRAIN · IRON · OIL', 'coal', 'end+0.5', { bg: GOLD }),
       ] },
     // m2 — Operation Tannenbaum: attacks from north, west and south; division along the Alps
-    { seg: 'm2', cam: [['start', 8.1, 46.9, 4200], ['divide', 8.2, 46.7, 4600, 2.4]],
+    { seg: 'm2', cam: [['start', 8.2, 47.0, 13000], ['divide', 8.3, 46.8, 14000, 2.4]],
       items: [
         yr('OPERATION TANNENBAUM · 1940'),
         fill(['756'], GOLD, 'start', 'end+0.5', { alpha: 0.55 }),
@@ -71,11 +71,11 @@ window.buildScenes = ({ C }) => {
         mapt('GERMANY', [7.9, 47.25], 'germany#2', 'end+0.5', 34), mapt('ITALY', [8.8, 46.2], 'italy', 'end+0.5', 34),
       ] },
     // m3 — the Réduit: Alpine fortress anchored by Saint-Maurice, Gotthard, Sargans; the plateau outside
-    { seg: 'm3', cam: [['start', 8.1, 46.75, 4300], ['outside', 8.0, 46.95, 4000, 2.2]],
+    { seg: 'm3', cam: [['start', 8.2, 46.75, 15000], ['outside', 8.0, 46.95, 13500, 2.2]],
       items: [
         yr('THE RÉDUIT · 1940–1944'),
         fill(['756'], GOLD, 'start', 'end+0.5', { alpha: 0.35 }),
-        reg(['756'], REDUIT, '#3d5a3a', 'block', 'end+0.5', 0.75),
+        reg(['756'], REDUIT, '#8fd16a', 'block', 'end+0.5', 0.55),
         ic('swe_fortress', [7.0, 46.2], 'saint', 'end+0.5', { size: 72 }), lab('SAINT-MAURICE', [7.0, 46.05], 'saint', 'end+0.5'),
         ic('swe_fortress', [9.44, 47.05], 'sargans', 'end+0.5', { size: 72 }), lab('SARGANS', [9.44, 47.2], 'sargans', 'end+0.5'),
         ic('swe_fortress', [8.57, 46.56], 'gotthard', 'end+0.5', { size: 72 }), lab('GOTTHARD', [8.57, 46.42], 'gotthard', 'end+0.5'),
@@ -94,9 +94,9 @@ window.buildScenes = ({ C }) => {
         fill(['276', '040'], RED, 'start', 'end+0.5', { alpha: 0.45 }),
         fill(['380'], RED, 'start', 'end+0.5', { alpha: 0.35 }),
         lab('RUHR', [7.1, 51.75], 'start', 'end+0.5'), lab('MILAN', [9.19, 45.3], 'italy', 'end+0.5'),
-        ln([[7.0, 51.45], [7.4, 49.5], L.BAS, L.LUC, [8.6, 46.65], [8.95, 46.0], L.MIL], 'coal', 'end+0.5', { color: '#222', width: 10, dur: 3 }),
-        ln([L.BAS, L.BERN, [7.99, 46.32], [8.29, 46.12], L.MIL], 'coal', 'end+0.5', { color: '#444', width: 7, dur: 3 }),
-        ic('train', [8.6, 46.65], 'coal', 'end+0.5', { size: 80 }),
+        ln([[7.0, 51.45], [7.4, 49.5], L.BAS, L.LUC, [8.6, 46.65], [8.95, 46.0], L.MIL], 'coal', 'end+0.5', { color: '#f0a030', width: 10, dur: 3 }),
+        ln([L.BAS, L.BERN, [7.99, 46.32], [8.29, 46.12], L.MIL], 'coal', 'end+0.5', { color: '#e8c547', width: 7, dur: 3 }),
+        ic('train', [8.6, 46.65], 'coal', 'end+0.5', { size: 110 }),
         lab('GOTTHARD', [8.95, 46.75], 'coal', 'end+0.5', { color: GOLD }), lab('SIMPLON', [7.55, 46.2], 'coal', 'end+0.5', { color: GOLD }),
         co('GERMAN COAL FOR ITALY', 'coal', 'law'),
         co('NO TROOPS, NO WEAPONS — ON PAPER', 'law', 'end+0.5', { bg: GREY }),
