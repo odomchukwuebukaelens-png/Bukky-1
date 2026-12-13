@@ -192,7 +192,7 @@
  {
   "clip": "009f",
   "footage": "kye45.mp4",
-  "at": 3053.5
+  "at": 3039.5
  },
  {
   "beat": "010",
@@ -469,7 +469,7 @@
  {
   "clip": "024d",
   "footage": "prelude42.mp4",
-  "at": 1420
+  "at": 1408.5
  },
  {
   "clip": "024e",
@@ -493,8 +493,8 @@
  },
  {
   "clip": "025d",
-  "footage": "ourenemy43.mp4",
-  "at": 337
+  "footage": "versailles19.mp4",
+  "at": 330
  },
  {
   "clip": "025e",
@@ -733,7 +733,7 @@
  {
   "clip": "036b",
   "footage": "kye45.mp4",
-  "at": 1796
+  "at": 1806
  },
  {
   "clip": "036c",
@@ -784,8 +784,8 @@
  },
  {
   "clip": "038c",
-  "footage": "china44.mp4",
-  "at": 1000
+  "footage": "chinawar.mp4",
+  "at": 105
  },
  {
   "clip": "038d",
@@ -888,8 +888,8 @@
  },
  {
   "clip": "042d",
-  "footage": "wcta45.mp4",
-  "at": 1185
+  "footage": "panay37.mp4",
+  "at": 810
  },
  {
   "clip": "042e",
@@ -1291,7 +1291,7 @@
  {
   "clip": "063c",
   "footage": "jpnnews42.mp4",
-  "at": 255
+  "at": 245
  },
  {
   "clip": "063d",
@@ -1299,9 +1299,11 @@
   "at": 290
  },
  {
-  "clip": "064",
-  "footage": "kye45.mp4",
-  "at": 3045
+  "beat": "064",
+  "title": "File:His Excellency Admiral Yamamoto Isoroku.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:His_Excellency_Admiral_Yamamoto_Isoroku.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "beat": "064b",
@@ -1408,19 +1410,21 @@
   "at": 3486
  },
  {
-  "clip": "069",
-  "footage": "barbarossa41.mp4",
-  "at": 93
+  "beat": "069",
+  "title": "File:Matsuoka besøger Hitler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matsuoka_bes%C3%B8ger_Hitler.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  {
   "clip": "069b",
   "footage": "barbarossa41.mp4",
-  "at": 105
+  "at": 99
  },
  {
   "clip": "069c",
   "footage": "barbarossa41.mp4",
-  "at": 118
+  "at": 105
  },
  {
   "clip": "069d",
@@ -1449,8 +1453,8 @@
  },
  {
   "clip": "070e",
-  "footage": "barbarossa41.mp4",
-  "at": 140
+  "footage": "manchu_sold.mp4",
+  "at": 316.8
  },
  {
   "clip": "071",
@@ -1545,8 +1549,8 @@
  },
  {
   "clip": "076b",
-  "footage": "kye45.mp4",
-  "at": 436
+  "footage": "wcta45.mp4",
+  "at": 3902
  },
  {
   "clip": "076c",
@@ -1614,8 +1618,8 @@
  },
  {
   "clip": "080",
-  "footage": "wcta45.mp4",
-  "at": 1754
+  "footage": "ourenemy43.mp4",
+  "at": 105
  },
  {
   "clip": "080b",
@@ -1722,19 +1726,12 @@
  {
   "clip": "084b",
   "footage": "kye45.mp4",
-  "at": 3476
+  "at": 3470
  },
  {
-  "beat": "084c",
-  "title": "The three horsemen",
-  "page": "http://www.loc.gov/item/97513117/",
-  "license": "Public domain (no known restrictions)",
-  "artist": "Library of Congress"
- },
- {
-  "clip": "084d",
+  "clip": "084c",
   "footage": "kye45.mp4",
-  "at": 3484
+  "at": 3479.5
  },
  {
   "clip": "085",
@@ -1770,8 +1767,8 @@
  },
  {
   "clip": "086c",
-  "footage": "prelude42.mp4",
-  "at": 2288
+  "footage": "jpnph42.mp4",
+  "at": 390
  },
  {
   "clip": "086d",
@@ -1888,10 +1885,10 @@
  },
  {
   "beat": "093",
-  "title": "The second anniversary of the Axis!... (so what?...)",
-  "page": "http://www.loc.gov/item/2003689132/",
-  "license": "Public domain (no known restrictions)",
-  "artist": "Library of Congress"
+  "title": "File:Hideki Tōjō Cabinet 19411018 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hideki_T%C5%8Dj%C5%8D_Cabinet_19411018_3.jpg",
+  "license": "Public domain",
+  "artist": "Asahi Shimbun"
  },
  {
   "clip": "093b",
@@ -1899,7 +1896,14 @@
   "at": 452
  },
  {
-  "clip": "093c",
+  "beat": "093c",
+  "title": "File:Isoroku Yamamoto with his family, 1938-09-02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Isoroku_Yamamoto_with_his_family,_1938-09-02.jpg",
+  "license": "Public domain",
+  "artist": "Unknown photographer"
+ },
+ {
+  "clip": "093d",
   "footage": "jpnph42.mp4",
   "at": 310
  },
@@ -2028,8 +2032,8 @@
  },
  {
   "clip": "100",
-  "footage": "wcta45.mp4",
-  "at": 2836
+  "footage": "midway42.mp4",
+  "at": 572
  },
  {
   "clip": "100b",
@@ -2453,12 +2457,12 @@
  {
   "clip": "122",
   "footage": "wcta45.mp4",
-  "at": 2700
+  "at": 2696
  },
  {
   "clip": "122b",
   "footage": "wcta45.mp4",
-  "at": 2720
+  "at": 2702.5
  },
  {
   "clip": "122c",
@@ -2501,14 +2505,18 @@
   "at": 402
  },
  {
-  "clip": "124c",
-  "footage": "bignews41.mp4",
-  "at": 423
+  "beat": "124c",
+  "title": "File:Sir Winston Churchill - 19086236948.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948.jpg",
+  "license": "Public domain",
+  "artist": "?"
  },
  {
-  "clip": "124d",
-  "footage": "bignews41.mp4",
-  "at": 444
+  "beat": "124d",
+  "title": "File:Winston Churchill LCCN2006687122.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_LCCN2006687122.jpg",
+  "license": "Public domain",
+  "artist": "J. Russell and Sons"
  },
  {
   "clip": "125",
@@ -2623,6 +2631,13 @@
   "clip": "129c",
   "footage": "kye45.mp4",
   "at": 1080
+ },
+ {
+  "beat": "129d",
+  "title": "File:Hideki Tojo bows in front of a portrait of late Admiral Isoroku Yamamoto.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hideki_Tojo_bows_in_front_of_a_portrait_of_late_Admiral_Isoroku_Yamamoto.jpg",
+  "license": "Public domain",
+  "artist": "Unknown Japanese Press Photographer"
  },
  {
   "clip": "130",

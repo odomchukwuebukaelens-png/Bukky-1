@@ -108,7 +108,7 @@ plan = {
  73: [F('W', 3070, 'WASHINGTON · 26 JULY 1941'), F('O', 239), F('O', 250), F('O', 285)],
  74: [P(*WK('Dean Acheson'), 'loc_acheson_0', cap=('Dean Acheson', 'Dean Gooderham Acheson', 'Assistant Secretary of State, 1941')), F('W', 3105), P('loc_acheson_1', *WK('Dean Acheson', 1, 2)), P('loc_tanker_0', 'loc_tanker_1')],
  75: [F('O', 705), F('K', 2056), F('O', 291), F('K', 2811)],
- 76: [P(*WK('Osami Nagano', 1, 2)), F('W', 3902), F('O', 146), F('PR', 2604)],
+ 76: [P(*WK('Osami Nagano', 1, 2)), F('O', 152.8), F('O', 146), F('PR', 2604)],
  77: [F('K', 280), P('r_art_COLLECTIE_TROPENMUSEUM_Japanse_invasie_op_Java_TMnr_10001990'), F('K', 3060)],
  78: [P('loc_konoye_2', *WK('Fumimaro Konoe', 2), cap=('Prince Fumimaro Konoe', '近衛文麿', 'Prime Minister, 1937–39 and 1940–41')), F('K', 990), F('W', 2610)],
  79: [F('F39', 100), F('HU', 36), F('K', 515), F('K', 522)],
