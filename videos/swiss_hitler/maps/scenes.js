@@ -76,6 +76,7 @@ window.buildScenes = ({ C }) => {
         yr('THE RÉDUIT · 1940–1944'),
         fill(['756'], GOLD, 'start', 'end+0.5', { alpha: 0.35 }),
         reg(['756'], REDUIT, '#8fd16a', 'block', 'end+0.5', 0.55),
+        ln([...REDUIT, REDUIT[0]], 'block', 'end+0.5', { color: '#8fd16a', width: 8, dur: 2.5 }),
         ic('swe_fortress', [7.0, 46.2], 'saint', 'end+0.5', { size: 72 }), lab('SAINT-MAURICE', [7.0, 46.05], 'saint', 'end+0.5'),
         ic('swe_fortress', [9.44, 47.05], 'sargans', 'end+0.5', { size: 72 }), lab('SARGANS', [9.44, 47.2], 'sargans', 'end+0.5'),
         ic('swe_fortress', [8.57, 46.56], 'gotthard', 'end+0.5', { size: 72 }), lab('GOTTHARD', [8.57, 46.42], 'gotthard', 'end+0.5'),
@@ -87,7 +88,7 @@ window.buildScenes = ({ C }) => {
         co('THE ARMY FIGHTS ON FROM THE MOUNTAINS', 'army', 'end+0.5', { bg: '#3d5a3a' }),
       ] },
     // m4 — coal from the Ruhr to Italy through the Gotthard and Simplon; the Brenner as the only alternative
-    { seg: 'm4', cam: [['start', 9.0, 48.3, 1700], ['brenner', 9.8, 47.3, 2100, 2.2]],
+    { seg: 'm4', cam: [['start', 8.6, 48.5, 5200], ['brenner', 9.6, 47.4, 5000, 2.2]],
       items: [
         yr('1940–1944'),
         fill(['756'], GOLD, 'start', 'end+0.5', { alpha: 0.6 }),
