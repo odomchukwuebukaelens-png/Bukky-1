@@ -120,3 +120,12 @@ Winton, Anne Frank, Ford, Rothschild, Eichmann/Mengele — and big numbers). Eac
 13. The $135 Million Painting the Nazis Stole: The True Story of the Woman in Gold
 14. The Companies That Profited From Auschwitz — And Why America Set Their Owners Free
 15. Who Paid for the Nazis' Escape? The Ratlines, Eichmann and the Hunt in Argentina
+
+## Retention lessons (from the first video's audience-retention chart, Dec 2026)
+Apply to every script from Pearl Harbor onward:
+- Open cold on the story's sharpest moment. No channel pitch or "subscribe" talk in the opening.
+- Say the title question clearly within the first 30–45 s, so viewers know they clicked the right video.
+- No "Act I / Act II" cards or other static full-screen text cards. Every second shows moving footage, photos or a map.
+- Tell the story through people (names, faces, choices), not through decrees and lists of laws.
+- Don't give away "the answer" early. Hold the payoff and open a new question at each chapter end.
+- Keep shots changing about every 5–6 s, with no long stretches on a single still.
