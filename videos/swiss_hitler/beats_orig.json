@@ -1,0 +1,1258 @@
+[
+ {
+  "id": 0,
+  "type": "foot",
+  "params": {
+   "q": "German troops enter Paris June 1940",
+   "tag": "PARIS · 14 JUNE 1940"
+  },
+  "text": "June 1940. In six weeks, the German army has done what it could not do in four years of the First World War. Holland, Belgium and France have fallen. German soldiers are marching past the Arc de Triomphe. And in the headquarters of the German army, a staff officer named Otto-Wilhelm von Menges is given a new job. Work out how to conquer Switzerland."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "A FEW DAYS"
+  },
+  "text": "Menges was a captain, and he did his homework well. His study was passed up to the chief of the general staff, revised, expanded and given a code name: Tannenbaum. Christmas tree. The planners argued about how many divisions it would take, and how many days. Nobody seriously argued about the outcome. On paper, the Swiss army would lose."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "AND THEN NOTHING"
+  },
+  "text": "And then nothing happened. Switzerland, a country of barely four million people, with a German-speaking majority that Hitler regarded as part of his own nation, completely surrounded by the Axis, came through the entire Second World War without a single German soldier crossing its border in anger. Why?"
+ },
+ {
+  "id": 3,
+  "type": "title",
+  "params": {
+   "a": "WHY HITLER NEVER INVADED SWITZERLAND",
+   "b": "THE BLUFF, THE GOLD AND THE TUNNELS"
+  },
+  "text": "Why Hitler never invaded Switzerland. The bluff, the gold and the tunnels."
+ },
+ {
+  "id": 4,
+  "type": "say",
+  "params": {
+   "t": "TWO ANSWERS"
+  },
+  "text": "You have probably heard one of two answers. The first is the mountains and the rifles: a nation in arms that would have turned any invasion into a bloodbath. The second is the money: Swiss banks were simply too useful to the Nazis to destroy. Both answers are partly true. Neither of them is the whole story."
+ },
+ {
+  "id": 5,
+  "type": "say",
+  "params": {
+   "t": "THE REAL STORY"
+  },
+  "text": "The real story involves a general who gathered his officers on a meadow and told them to abandon their own cities. Swiss fighter pilots flying German planes, shooting down German bombers. A railway tunnel under the Alps that was worth more to Hitler than any victory. A police chief who opened the border, and another who closed it. And a vault in Bern full of gold that Germany had no right to sell."
+ },
+ {
+  "id": 6,
+  "type": "say",
+  "params": {
+   "t": "WHAT HITLER WANTED"
+  },
+  "text": "To understand why Switzerland survived, we have to understand what Hitler wanted from it, what he thought of the Swiss, how close he came to giving the order, and what the Swiss did, good and bad, to make sure he never did."
+ },
+ {
+  "id": 7,
+  "type": "foot",
+  "params": {
+   "q": "Swiss Alps landscape",
+   "tag": "THE SWISS ALPS"
+  },
+  "text": "Start with the country itself. On a map, Switzerland looks like it should not exist. It has no single language, no single religion and no sea. Its people speak German, French, Italian and Romansh. More than half of its land is mountains. It sits at the crossroads of Europe, between the great powers that fought over that crossroads for centuries."
+ },
+ {
+  "id": 8,
+  "type": "say",
+  "params": {
+   "t": "1291"
+  },
+  "text": "The Swiss tell their origin story from a meadow above Lake Lucerne called the Rütli. According to tradition, in 1291 men from three mountain valleys met there and swore an oath to defend each other against outside rulers. Over the following centuries, other cantons joined. Swiss foot soldiers became so feared that kings across Europe hired them as mercenaries."
+ },
+ {
+  "id": 9,
+  "type": "say",
+  "params": {
+   "t": "NEUTRALITY"
+  },
+  "text": "After a crushing defeat by France at Marignano in 1515, the Swiss largely stopped fighting other people's wars. Neutrality became a habit, then a policy. In 1815, at the end of the Napoleonic Wars, the great powers formally recognised Swiss neutrality at the Congress of Vienna. They did it partly for their own benefit: a neutral Switzerland was a buffer that none of them controlled."
+ },
+ {
+  "id": 10,
+  "type": "say",
+  "params": {
+   "t": "A COUNTRY OF VOTERS"
+  },
+  "text": "Switzerland was also unusual in another way. It was one of the oldest democracies in Europe, and one of the most direct. Power was spread between the cantons and a federal government run by a council of seven ministers, with a president who changed every year. Citizens voted several times a year on laws themselves. In a continent turning to dictators, the Swiss system looked to Hitler like an absurd relic."
+ },
+ {
+  "id": 11,
+  "type": "say",
+  "params": {
+   "t": "THE FIRST WORLD WAR"
+  },
+  "text": "Swiss neutrality survived the First World War. The French-speaking Swiss sympathised with France, the German-speaking Swiss with Germany, and for a few dangerous years the country was split almost down the middle. But neither side invaded. Switzerland became a haven for refugees, spies and revolutionaries. Lenin lived in Zurich until 1917, when the Germans sent him home to Russia in a sealed train."
+ },
+ {
+  "id": 12,
+  "type": "say",
+  "params": {
+   "t": "THE HOFFMANN AFFAIR"
+  },
+  "text": "The war also showed how fragile neutrality could be. In 1917, the Swiss foreign minister, Arthur Hoffmann, secretly tried to help arrange a separate peace between Germany and revolutionary Russia. His telegram was intercepted and published. The Allies were outraged, and Hoffmann had to resign within days. The lesson for the Swiss was simple: neutrality had to be seen to be real, by both sides."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "A NATION OF SOLDIERS"
+  },
+  "text": "The Swiss did not have a professional army in the usual sense. They had a militia. Almost every man was trained as a soldier, did refresher courses every year, and kept his rifle and uniform at home. In a crisis, the whole country could be mobilised in a couple of days. Shooting was a national sport, with rifle festivals in every town."
+ },
+ {
+  "id": 14,
+  "type": "say",
+  "params": {
+   "t": "THE KAISER'S QUESTION"
+  },
+  "text": "There is a famous story about this. In 1912, Kaiser Wilhelm the Second came to watch Swiss army manoeuvres. He supposedly asked a Swiss soldier what his country's quarter of a million men would do if half a million Germans invaded. The soldier replied: we would each shoot twice and go home. The story is almost certainly a legend. But the Swiss loved it, and they wanted the Germans to believe it."
+ },
+ {
+  "id": 15,
+  "type": "say",
+  "params": {
+   "t": "THE NEIGHBOUR CHANGES"
+  },
+  "text": "When Hitler came to power in January 1933, the Swiss had a new kind of neighbour. Nazi Germany was not just a large country next door. It was a state built on the idea that all Germans belonged in one Reich. And roughly two out of three Swiss spoke a dialect of German."
+ },
+ {
+  "id": 16,
+  "type": "say",
+  "params": {
+   "t": "ONE PEOPLE, ONE REICH"
+  },
+  "text": "In Nazi thinking, the German-speaking Swiss were simply Germans who had wandered off. Maps printed in Germany showed a Greater German area that included much of Switzerland. Nazi writers called the Swiss Confederation an accident of history. Hitler himself, according to the notes taken of his private conversations during the war, called the Swiss a misbegotten branch of the German people, and spoke of them with open contempt."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "THE FRONTS"
+  },
+  "text": "Nazism had admirers inside Switzerland too. In 1933, a wave of new right-wing movements, known as the Fronts, sprang up, especially among students and young professionals in the German-speaking cities. They marched in uniforms, held torchlight rallies and attacked Jews and socialists. For a few months it looked as if they might become a real political force. People called it the Frontist spring."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "SWISS JEWS"
+  },
+  "text": "Switzerland's own Jewish community was small, fewer than twenty thousand people. And Swiss tolerance had its limits. Jews had won the right to settle anywhere in the country only in 1866, under pressure from France. And the very first popular initiative in Swiss history, in 1893, was a vote to ban kosher slaughter. It passed, and the ban is still in force today."
+ },
+ {
+  "id": 19,
+  "type": "say",
+  "params": {
+   "t": "THE SPRING FADES"
+  },
+  "text": "It did not last. In elections, the Fronts mostly won a few seats here and there. Most Swiss, including most German-speaking Swiss, wanted nothing to do with a movement that took its orders from Berlin. But the Nazi Party had another network in the country: the tens of thousands of German citizens who lived and worked in Switzerland."
+ },
+ {
+  "id": 20,
+  "type": "photo",
+  "params": {
+   "q": "Wilhelm Gustloff",
+   "cap": "Wilhelm Gustloff",
+   "orig": "Wilhelm Gustloff",
+   "sub": "Head of the Nazi Party's organisation in Switzerland, Davos"
+  },
+  "text": "Their leader was a man named Wilhelm Gustloff. He lived in the mountain resort of Davos, where he had first gone to cure his tuberculosis. From there he built up the Nazi Party's organisation in Switzerland, with local groups in dozens of towns. The Swiss authorities watched him closely, but he was a foreign citizen, and they let him work."
+ },
+ {
+  "id": 21,
+  "type": "say",
+  "params": {
+   "t": "DAVOS · 4 FEBRUARY 1936"
+  },
+  "text": "On the fourth of February 1936, a young Jewish medical student named David Frankfurter rang the bell at Gustloff's house in Davos. He was shown into the study. When Gustloff came in, Frankfurter shot him several times, then gave himself up to the police. He said he had acted to strike a blow against Nazism."
+ },
+ {
+  "id": 22,
+  "type": "say",
+  "params": {
+   "t": "A MARTYR FOR BERLIN"
+  },
+  "text": "In Germany, Gustloff became a martyr. Hitler spoke at his funeral in Schwerin. A new cruise ship of the Nazi leisure organisation was named after him: the Wilhelm Gustloff. Nine years later, packed with refugees fleeing the Red Army, it would be sunk in the Baltic, with the greatest loss of life of any single ship in history."
+ },
+ {
+  "id": 23,
+  "type": "say",
+  "params": {
+   "t": "THE SWISS RESPONSE"
+  },
+  "text": "The Swiss court sentenced Frankfurter to eighteen years in prison. He was released at the end of the war. But the Swiss government took a second step, which tells you how nervous it was. It banned the Nazi Party's national leadership in Switzerland, so that no successor to Gustloff could be appointed. The local groups continued, but under closer watch."
+ },
+ {
+  "id": 24,
+  "type": "say",
+  "params": {
+   "t": "SPIRITUAL DEFENCE"
+  },
+  "text": "At the same time, the Swiss began what they called spiritual national defence. The idea was that a small country could not match Germany in tanks, so it had to be strong in its own identity. Swiss history, Swiss dialects, Swiss democracy and Swiss mountain life were celebrated in schools, newspapers and films, as a deliberate answer to the propaganda coming over the border."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "THE KIDNAPPING IN BASEL"
+  },
+  "text": "The Nazis had already shown how little they respected the Swiss border. In March 1935, a German journalist in exile named Berthold Jacob, who had exposed Germany's secret rearmament, was lured to a meeting in Basel by a Gestapo informer. After lunch, he was pushed into a car and driven straight across the frontier into Germany, where the Gestapo was waiting."
+ },
+ {
+  "id": 26,
+  "type": "say",
+  "params": {
+   "t": "BERLIN BACKS DOWN"
+  },
+  "text": "The Swiss government reacted with unusual anger. It accused Germany of violating Swiss sovereignty and demanded international arbitration. The case made headlines across Europe. Six months later, in September 1935, Germany quietly handed Jacob back to Switzerland. It was one of the very few times the Nazi regime backed down in a dispute with a small neighbour."
+ },
+ {
+  "id": 27,
+  "type": "say",
+  "params": {
+   "t": "THE EXILES"
+  },
+  "text": "Switzerland also became a refuge for some of the Germans Hitler hated most. The novelist Thomas Mann lived near Zurich for five years after leaving Germany. The Zurich Schauspielhaus, the city's theatre, filled with actors and writers who had fled the Reich, and staged plays that could never have been performed in Berlin. Nazi newspapers attacked Switzerland as a nest of emigrants and Jews."
+ },
+ {
+  "id": 28,
+  "type": "foot",
+  "params": {
+   "q": "Vienna March 1938 German troops Anschluss",
+   "tag": "VIENNA · MARCH 1938"
+  },
+  "text": "Then, in March 1938, German troops marched into Austria. Overnight, Switzerland's eastern border was no longer shared with a small, friendly republic. It was now the border of the Third Reich. Hitler had shown he was willing to absorb a German-speaking country simply because it was German-speaking."
+ },
+ {
+  "id": 29,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "Look at the map in the spring of 1938. Germany now wraps around Switzerland from Basel in the north to the Austrian Alps in the east. To the south lies Mussolini's fascist Italy. Only the long western border with France still faces a democracy."
+ },
+ {
+  "id": 30,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "Within weeks, the Swiss government asked the League of Nations to release it from taking part in sanctions against aggressor states. Switzerland returned to what it called full neutrality. It would not even join economic punishments. The message to Berlin and Rome was clear: we will not take sides."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "THE FLOOD AT THE BORDER"
+  },
+  "text": "The Anschluss also started a flood of refugees. In Vienna, Jews were beaten in the streets, robbed and forced to scrub pavements while crowds jeered. Thousands tried to get out, and one of the closest borders was the Swiss one, across the Rhine valley into the canton of Saint Gallen."
+ },
+ {
+  "id": 32,
+  "type": "photo",
+  "params": {
+   "q": "Heinrich Rothmund",
+   "cap": "Heinrich Rothmund",
+   "orig": "Heinrich Rothmund",
+   "sub": "Head of the Federal Police for Foreigners, 1919–1954"
+  },
+  "text": "In Bern, the man responsible for foreigners was Heinrich Rothmund, head of the federal police for foreigners. Rothmund had spent twenty years warning about what he called the over-foreignisation of Switzerland, and in his internal notes he worried openly about too many Jews. In August 1938, the Swiss closed the border to refugees without visas."
+ },
+ {
+  "id": 33,
+  "type": "say",
+  "params": {
+   "t": "THE J STAMP"
+  },
+  "text": "There was a problem. Austrian and German Jews travelled on ordinary German passports, and Swiss border guards could not tell who was Jewish. Swiss officials pressed Berlin for a solution. In October 1938, Germany began stamping the passports of Jews with a large red letter J. The Swiss had not invented the stamp, but they had pushed for it, and they used it to turn people away."
+ },
+ {
+  "id": 34,
+  "type": "photo",
+  "params": {
+   "q": "Paul Grüninger",
+   "cap": "Paul Grüninger",
+   "orig": "Paul Grüninger",
+   "sub": "Police commander of the canton of Saint Gallen"
+  },
+  "text": "Not every Swiss official obeyed. Paul Grüninger was the police commander of the canton of Saint Gallen, on the border with Austria. When the order came to send refugees back, he did the opposite. He falsified their papers, backdating their entry to before the ban, so that they could stay legally. Historians estimate that he saved a few thousand people."
+ },
+ {
+  "id": 35,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE"
+  },
+  "text": "Grüninger was found out in 1939. He was dismissed, lost his pension and was convicted and fined. He spent the rest of his life in poverty, doing odd jobs. Only in 1995, more than twenty years after his death, did a Swiss court overturn his conviction. Israel had already honoured him as one of the Righteous Among the Nations."
+ },
+ {
+  "id": 36,
+  "type": "foot",
+  "params": {
+   "q": "Swiss National Exhibition 1939 Zurich Landi",
+   "tag": "ZURICH · LANDI 1939"
+  },
+  "text": "In the summer of 1939, Switzerland threw a party. The national exhibition in Zurich, known to every Swiss as the Landi, drew around ten million visits, more than twice the country's population. There were model farms, a cable car across the lake, and a long avenue hung with the flags of every Swiss town and village. It was spiritual national defence turned into a fairground."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "30 AUGUST 1939"
+  },
+  "text": "On the thirtieth of August 1939, with German troops massing on the Polish border, the Swiss parliament met in Bern to do something it did only in emergencies. In peacetime, Switzerland had no general. The rank existed only in war. Parliament now elected one."
+ },
+ {
+  "id": 38,
+  "type": "photo",
+  "params": {
+   "q": "Henri Guisan General",
+   "cap": "Henri Guisan",
+   "orig": "Henri Guisan",
+   "sub": "General, commander-in-chief of the Swiss Army, 1939–1945"
+  },
+  "text": "Its choice was Henri Guisan, a sixty-five-year-old officer from the French-speaking canton of Vaud. He had trained as a farmer before making a career in the militia army. He was not a brilliant strategist on paper. But he was charming, approachable and deeply Swiss, and he understood that in a citizen army, morale was a weapon."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "MOBILISATION"
+  },
+  "text": "Two days later, Germany invaded Poland. On the second of September, Switzerland mobilised. Around four hundred and thirty thousand soldiers reported for duty, roughly one in ten of the entire population, with many more in auxiliary services. Farmers left their fields, workers their factories. Women took over farms, offices and post offices."
+ },
+ {
+  "id": 40,
+  "type": "say",
+  "params": {
+   "t": "SOLDIERS' PAY"
+  },
+  "text": "Mobilisation created a problem that the Swiss had learned about the hard way in the First World War, when soldiers' families fell into poverty. This time, the government introduced a scheme to replace the wages of men on active service, paid for by contributions from workers and employers. After the war, it became the model for the Swiss national pension system."
+ },
+ {
+  "id": 41,
+  "type": "say",
+  "params": {
+   "t": "A WEAK ARMY"
+  },
+  "text": "But behind the numbers, the Swiss army was weak. It had almost no tanks and very little modern anti-tank artillery. Its air force had a few dozen modern fighters. And many of those fighters had been bought from the country they would most likely have to fight: Germany."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "THE LIMMAT LINE"
+  },
+  "text": "Guisan's first plan was conventional. Most of the army would dig in along a line running across the north of the country, from the fortress of Sargans in the east, along the Lake of Zurich and the river Limmat, to the Jura hills near Basel. The idea was to stop a German attack from the north in the open country of the plateau, ideally with French help."
+ },
+ {
+  "id": 43,
+  "type": "photo",
+  "params": {
+   "q": "Swiss Air Force Messerschmitt Bf 109",
+   "cap": "Messerschmitt Bf 109 E",
+   "orig": "Messerschmitt Bf 109 E",
+   "sub": "Swiss Air Force fighter, bought from Germany in 1939"
+  },
+  "text": "In 1938 and 1939, Switzerland had bought around ninety Messerschmitt Bf 109 fighters from Germany, the same type that flew with the Luftwaffe. Germany delivered them because it wanted Swiss francs. It was the first sign of a pattern that would run through the whole war. Germany needed Swiss money, and the Swiss needed German goods."
+ },
+ {
+  "id": 44,
+  "type": "say",
+  "params": {
+   "t": "A SECRET WITH FRANCE"
+  },
+  "text": "During the quiet winter of 1939 and 1940, Guisan did something that his government did not fully know about. He allowed his staff officers to hold secret talks with the French army. If Germany attacked Switzerland, French troops would come to help, and the two armies agreed on where they would meet. It was a sensible precaution. It was also a breach of strict neutrality."
+ },
+ {
+  "id": 45,
+  "type": "foot",
+  "params": {
+   "q": "German Blitzkrieg May 1940 tanks",
+   "tag": "WESTERN FRONT · 10 MAY 1940"
+  },
+  "text": "On the tenth of May 1940, Germany attacked in the west. The Swiss had information suggesting that German divisions might also come through Switzerland, to outflank the French defences in the south. Guisan ordered a second general mobilisation. For a few days, many Swiss believed the invasion had begun."
+ },
+ {
+  "id": 46,
+  "type": "say",
+  "params": {
+   "t": "PANIC IN BASEL"
+  },
+  "text": "In Basel and Zurich, close to the German border, there was panic. Wealthy families loaded their cars and drove west and south, towards the mountains and Lake Geneva. Roads were jammed. The Swiss later called it the great May alarm. The attack never came. It had partly been a German deception, meant to keep French troops tied down in the south."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "THE AIR WAR"
+  },
+  "text": "But in the air, Switzerland did fight. As the battle of France raged, German bombers repeatedly crossed Swiss airspace, often to save time on their way to targets in France. Swiss Messerschmitts went up to intercept them. In the first days of June 1940, Swiss pilots in German-built planes shot down German aircraft."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "SHOT DOWN"
+  },
+  "text": "Between May and the middle of June, the Swiss shot down around eleven German aircraft, for the loss of a few of their own. On the eighth of June, the Luftwaffe sent a large formation of twin-engine Messerschmitt 110 fighters along the border, apparently to lure the Swiss into a fight and teach them a lesson. Swiss pilots took off, and both sides lost planes."
+ },
+ {
+  "id": 49,
+  "type": "photo",
+  "params": {
+   "q": "Hermann Göring 1940",
+   "cap": "Hermann Göring",
+   "orig": "Hermann Göring",
+   "sub": "Commander-in-chief of the Luftwaffe"
+  },
+  "text": "Hermann Göring, commander of the Luftwaffe, was furious. His planes were being shot down by aircraft he had sold to a country of cheesemakers. He sent a team of saboteurs into Switzerland with explosives, to blow up Swiss airfields and destroy the fighters on the ground. Swiss police arrested them before they could act."
+ },
+ {
+  "id": 50,
+  "type": "say",
+  "params": {
+   "t": "THE NOTE"
+  },
+  "text": "Then Berlin sent a protest note. Its tone was unmistakably threatening. Germany would answer any further incidents in another way. The Swiss government gave in. Guisan's air force was ordered to stop attacking foreign aircraft over Swiss territory. For the rest of the war, Swiss fighters avoided picking fights with the Luftwaffe."
+ },
+ {
+  "id": 51,
+  "type": "foot",
+  "params": {
+   "q": "France surrender 1940 Compiègne armistice",
+   "tag": "COMPIÈGNE · 22 JUNE 1940"
+  },
+  "text": "On the twenty-second of June 1940, France signed an armistice in the same railway carriage where Germany had surrendered in 1918. German troops now held northern and western France, and soon reached the Swiss border near Geneva and the Jura. A French army corps, trapped against the frontier, crossed into Switzerland with around forty thousand men, including a whole division of Polish soldiers. They were disarmed and interned."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "THE POLISH ROADS"
+  },
+  "text": "The Polish soldiers interned in 1940 stayed for the rest of the war. Many of them were put to work building roads, bridges and paths in the Swiss countryside and the mountains. Some of those roads are still known today as Polish roads. A number of the Poles married Swiss women and never went home."
+ },
+ {
+  "id": 53,
+  "type": "say",
+  "params": {
+   "t": "LA CHARITÉ"
+  },
+  "text": "There was worse news, though the Swiss did not yet know it. In a railway wagon abandoned at the town of La Charité-sur-Loire, German soldiers found the secret files of the French general staff. Among them were the papers recording Guisan's talks with the French. Germany now had proof that the Swiss commander had planned with its enemy. Berlin kept the documents quiet, and kept them as leverage."
+ },
+ {
+  "id": 54,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "Now look at the map again. Germany to the north and east. Occupied France to the west. Italy, which had joined the war on Germany's side, to the south. The only gap was a stretch of unoccupied southern France, run by the Vichy regime. Switzerland was almost completely encircled by the Axis."
+ },
+ {
+  "id": 55,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "And it depended on that ring for almost everything. Switzerland had no coal of its own, and produced only about half the food it ate. Coal, grain, iron, oil and fertiliser all had to come in through territory controlled by Germany or its allies."
+ },
+ {
+  "id": 56,
+  "type": "photo",
+  "params": {
+   "q": "Marcel Pilet-Golaz",
+   "cap": "Marcel Pilet-Golaz",
+   "orig": "Marcel Pilet-Golaz",
+   "sub": "President of the Swiss Confederation in 1940 and foreign minister"
+  },
+  "text": "On the twenty-fifth of June 1940, the President of the Confederation, Marcel Pilet-Golaz, spoke to the nation on the radio. He talked of a new Europe, of the need to adapt, of decisions that would have to be taken from on high, without long debates. He never mentioned democracy or resistance. Many listeners heard it as preparation for surrender."
+ },
+ {
+  "id": 57,
+  "type": "say",
+  "params": {
+   "t": "THE DEFEATISTS"
+  },
+  "text": "Pilet-Golaz was not a Nazi. He was a cautious, clever, arrogant man who believed Germany had won the war and that Switzerland had to come to terms with that fact. Inside the army and the press, there were others who agreed. Some officers privately thought that resistance would be suicide. The country was frightened, and divided."
+ },
+ {
+  "id": 58,
+  "type": "say",
+  "params": {
+   "t": "THE OFFICERS' CONSPIRACY"
+  },
+  "text": "Others did not. That summer, a group of younger officers, among them intelligence officers named Hans Hausamann, Max Waibel and Alfred Ernst, swore to each other that they would keep fighting even if the government decided to give in to Germany. They began preparing to resist without orders, and even discussed removing defeatist leaders. In effect, they were planning a revolt in defence of the country."
+ },
+ {
+  "id": 59,
+  "type": "say",
+  "params": {
+   "t": "ARRESTED"
+  },
+  "text": "The plot was discovered in early August 1940. The conspirators were arrested and put before a military court. But their punishments were remarkably mild: a few days of arrest. Guisan, who knew several of them well, clearly sympathised. Some of them went on to play important roles in Swiss intelligence for the rest of the war."
+ },
+ {
+  "id": 60,
+  "type": "say",
+  "params": {
+   "t": "THE GOTTHARD LEAGUE"
+  },
+  "text": "Among civilians, too, people organised against surrender. In June 1940, a movement called the Gotthard League was founded, uniting people from left and right who wanted Switzerland to resist both Nazi pressure and the defeatism of its own leaders. Its name came from the mountain at the centre of the country, and of the coming strategy."
+ },
+ {
+  "id": 61,
+  "type": "say",
+  "params": {
+   "t": "TANNENBAUM"
+  },
+  "text": "Meanwhile in Germany, the planners were at work. Captain von Menges finished his first study in the last days of June 1940. Switzerland, he wrote, could be overrun quickly by a surprise attack from several directions at once. His study went to the staff of Army Group C, under General Wilhelm Ritter von Leeb, and then to the Twelfth Army of General Wilhelm List."
+ },
+ {
+  "id": 62,
+  "type": "mapanim",
+  "params": {
+   "m": "m2"
+  },
+  "text": "The plan was straightforward. German armoured and mountain divisions would cross from Germany in the north and from occupied France in the west. Their targets were the cities of the Swiss plateau: Basel, Zurich, Bern, Lucerne, Geneva. Italian troops would attack at the same time from the south, through the Alpine passes."
+ },
+ {
+  "id": 63,
+  "type": "mapanim",
+  "params": {
+   "m": "m2"
+  },
+  "text": "The goal was to cut the Swiss army into pieces before it could withdraw into the mountains, and to capture its weapons stores and the government. The first estimates called for around twenty divisions. Later versions concluded that about a dozen German divisions, together with the Italians, would be enough."
+ },
+ {
+  "id": 64,
+  "type": "mapanim",
+  "params": {
+   "m": "m2"
+  },
+  "text": "The planners even discussed how to divide the country. Germany would take the north and the plateau with its cities and industry. Italy would get the Italian-speaking south and parts of the Alps. The line would run roughly along the main chain of the mountains."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "ITALY'S SHARE"
+  },
+  "text": "Mussolini had his own ambitions. Italian nationalists had long claimed the Italian-speaking canton of Ticino, south of the Gotthard, as rightfully Italian. Fascist maps sometimes showed it inside Italy. In Rome, the idea of dividing Switzerland with Germany was attractive, as long as Italy got its share and Germany did not take everything."
+ },
+ {
+  "id": 66,
+  "type": "say",
+  "params": {
+   "t": "THE ORDER NEVER CAME"
+  },
+  "text": "The Tannenbaum plan went through several drafts between July and October 1940. And then it went into a drawer. Hitler never gave the order. There is no evidence that he ever came close to approving it. By the autumn of 1940, his attention was elsewhere."
+ },
+ {
+  "id": 67,
+  "type": "foot",
+  "params": {
+   "q": "Battle of Britain 1940 Luftwaffe bombers",
+   "tag": "BATTLE OF BRITAIN · 1940"
+  },
+  "text": "First on Britain, which refused to make peace and was holding out in the air. Then, from the end of 1940, on the Soviet Union. Hitler's real war, the war for living space in the east, was being prepared. Every division that might have gone to Switzerland was needed for something bigger."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "THE RÜTLI · 25 JULY 1940"
+  },
+  "text": "But the Swiss did not know that. And in the summer of 1940, General Guisan decided that he had to do something dramatic, both to reorganise his army and to restore its spirit. He chose a symbol that every Swiss would understand: the meadow of the Rütli, where the Confederation had supposedly been born six and a half centuries earlier."
+ },
+ {
+  "id": 69,
+  "type": "photo",
+  "params": {
+   "q": "Rütli report 1940 Guisan officers",
+   "cap": "The Rütli report",
+   "orig": "Rütlirapport",
+   "sub": "General Guisan addresses his senior officers, 25 July 1940"
+  },
+  "text": "On the twenty-fifth of July 1940, a lake steamer carried several hundred senior officers across Lake Lucerne to the Rütli. They stood in a semicircle on the grass. Guisan stood in front of them and spoke. No recording exists, but his notes and the memories of the officers tell us what he said."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "WE WILL FIGHT"
+  },
+  "text": "Switzerland, he told them, would defend itself. Whatever happened, whatever the politicians said on the radio, the army would resist any attack, from any direction. The officers were to pass this on to every soldier. And he explained a new strategy. A strategy so radical that it shocked some of the men listening."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "THE RÉDUIT"
+  },
+  "text": "The army would no longer try to defend the whole country. It would give up the border and most of the plateau, the flat land between the Jura and the Alps where most Swiss lived and worked, where Zurich, Bern, Basel and Geneva stood. The bulk of the army would withdraw into the Alps, into a fortress the Swiss called the Réduit, the national redoubt."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "BERLIN PROTESTS"
+  },
+  "text": "The Rütli speech did not stay secret. Within days, newspapers reported it, and Germany protested angrily that the Swiss general was stirring up hostility against the Reich. Some members of the Swiss government were annoyed that Guisan had not consulted them. But among ordinary Swiss, the news that the army would fight spread fast, and morale rose."
+ },
+ {
+  "id": 73,
+  "type": "mapanim",
+  "params": {
+   "m": "m3"
+  },
+  "text": "Here is what the Réduit meant on the map. A great block of mountains in the centre of the country, anchored by three fortress zones. Saint-Maurice in the west, guarding the Rhône valley and the road to the Simplon. Sargans in the east, guarding the approaches from Austria. And in the middle, the Gotthard massif."
+ },
+ {
+  "id": 74,
+  "type": "mapanim",
+  "params": {
+   "m": "m3"
+  },
+  "text": "Outside that block lay the plateau. Most of the population, almost all the industry, the capital and the biggest cities. In an invasion, they would be defended only by delaying forces at the border. The army would fight on from the mountains, for months if necessary, with food and ammunition stored in caverns blasted into the rock."
+ },
+ {
+  "id": 75,
+  "type": "foot",
+  "params": {
+   "q": "Swiss soldiers mountain fortress 1940",
+   "tag": "THE RÉDUIT · ALPINE FORTRESS"
+  },
+  "text": "For a citizen army, this was a terrible thing to ask. A soldier from Zurich was being told that if the Germans came, he would be up in a mountain fort while his wife and children were left behind in an occupied city. Many officers hated the plan. But Guisan argued that it was the only way a small army could make an invasion truly costly."
+ },
+ {
+  "id": 76,
+  "type": "say",
+  "params": {
+   "t": "CHALETS WITH GUNS"
+  },
+  "text": "Over the following years, the Swiss built hundreds of bunkers, artillery positions and cavern forts in the mountains. Many were disguised. Gun emplacements were hidden inside what looked like wooden barns, alpine chalets or rocks made of painted concrete. Some of these fake chalets still stand in the Swiss Alps today, their windows painted on and their doors made of steel."
+ },
+ {
+  "id": 77,
+  "type": "say",
+  "params": {
+   "t": "THE TUNNELS"
+  },
+  "text": "And the Réduit had one more element, the most important of all. Running through the heart of the mountain fortress were the two railway lines that connected Germany with Italy through the Alps: the Gotthard line, with its fifteen-kilometre tunnel opened in 1882, and the Simplon line, with a tunnel almost twenty kilometres long."
+ },
+ {
+  "id": 78,
+  "type": "photo",
+  "params": {
+   "q": "Gotthard railway tunnel portal Göschenen",
+   "cap": "Gotthard tunnel",
+   "orig": "Gotthardtunnel",
+   "sub": "Northern portal at Göschenen, opened 1882"
+  },
+  "text": "For the Axis, these tunnels were a lifeline. Italy had very little coal. Germany sent it south by the millions of tonnes, and a large share went by rail through Switzerland. The Brenner Pass through Austria was the other route, but it could not carry everything on its own."
+ },
+ {
+  "id": 79,
+  "type": "say",
+  "params": {
+   "t": "MINED"
+  },
+  "text": "The Swiss made sure the Germans knew one thing. The tunnels, bridges and viaducts on these lines had been prepared for demolition. In the event of an attack, they would be blown up. Whoever conquered Switzerland would not get a working railway through the Alps. They would get rubble, and years of repair work."
+ },
+ {
+  "id": 80,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE OF ATTACK"
+  },
+  "text": "This was the real logic of the Réduit. It did not promise to defeat Germany. It promised to make conquest expensive and pointless. Germany could take Zurich and Bern in days. But to get the thing it most needed from Switzerland, the transit route to Italy, it would have to fight its way into the Alps against an army dug into the mountains, and even then it would find the tunnels destroyed."
+ },
+ {
+  "id": 81,
+  "type": "say",
+  "params": {
+   "t": "THE LIE OF PROPAGANDA"
+  },
+  "text": "There was one more instruction, already issued in the spring of 1940, that every Swiss soldier carried with him. If news spread by radio, by leaflets or by any other means suggested that the Swiss had given up the will to resist, it was to be treated as a lie of enemy propaganda. Soldiers were to fight on, whatever they heard. No one, not even their own government, could order them to surrender."
+ },
+ {
+  "id": 82,
+  "type": "foot",
+  "params": {
+   "q": "Swiss farmers potato fields Wahlen plan",
+   "tag": "THE WAHLEN PLAN · BATTLE FOR CULTIVATION"
+  },
+  "text": "At home, the country prepared for a long siege. An agronomist named Friedrich Traugott Wahlen launched a plan to make Switzerland feed itself. Meadows were ploughed, forests cleared and city parks turned into potato fields. In Zurich, the square in front of the opera house was planted with crops. The area under cultivation almost doubled."
+ },
+ {
+  "id": 83,
+  "type": "say",
+  "params": {
+   "t": "RATIONING"
+  },
+  "text": "Food was rationed, and so was fuel. Private cars almost disappeared from the roads. And from November 1940, the Swiss blacked out their towns every night. They did it at Germany's request. Berlin complained that the lights of Swiss cities were helping British bombers find their way to targets in southern Germany and Italy."
+ },
+ {
+  "id": 84,
+  "type": "say",
+  "params": {
+   "t": "ACCOMMODATION"
+  },
+  "text": "That blackout was a small example of something much bigger. While the army prepared to fight, the Swiss government was also busy trying to keep Germany happy. In September 1940, Pilet-Golaz received leaders of a Swiss pro-Nazi movement in his office. When the meeting became public, there was a storm of outrage."
+ },
+ {
+  "id": 85,
+  "type": "say",
+  "params": {
+   "t": "THE PETITION OF THE 200"
+  },
+  "text": "In November 1940, a group of influential Swiss, businessmen, officers, professors, signed a petition to the government. It became known as the Petition of the Two Hundred. They asked for newspapers critical of Germany to be silenced, for their editors to be removed, and for Switzerland to adapt to the new order in Europe."
+ },
+ {
+  "id": 86,
+  "type": "say",
+  "params": {
+   "t": "CENSORSHIP"
+  },
+  "text": "The government did not grant all of it. But Swiss newspapers were placed under military censorship, and editors were warned again and again not to provoke Berlin. Germany kept lists of Swiss journalists it disliked, and complained about every critical cartoon. Some newspapers were temporarily suspended."
+ },
+ {
+  "id": 87,
+  "type": "say",
+  "params": {
+   "t": "THE LIMIT"
+  },
+  "text": "And yet there was a limit. In November 1940, the government banned the main Swiss pro-Nazi party, and the Swiss communists as well. Swiss Nazis who plotted with Germany were tried for treason. During the war, Swiss courts sentenced dozens of people to death for espionage and treason, and seventeen of them were executed, most for spying for Germany."
+ },
+ {
+  "id": 88,
+  "type": "photo",
+  "params": {
+   "q": "Franz Riedweg SS",
+   "cap": "Franz Riedweg",
+   "orig": "Franz Riedweg",
+   "sub": "Swiss doctor and SS officer in Berlin"
+  },
+  "text": "Some Swiss went the other way. Around two thousand Swiss citizens served in the German armed forces, several hundred of them in the Waffen-SS. One of them, a doctor from Lucerne named Franz Riedweg, rose to become a senior SS officer in Berlin, responsible for recruiting volunteers from the so-called Germanic countries. In Himmler's offices, there were already plans for how Switzerland would be run after an annexation."
+ },
+ {
+  "id": 89,
+  "type": "say",
+  "params": {
+   "t": "COAL FOR SWITZERLAND"
+  },
+  "text": "But the strongest bond between Switzerland and Germany was not ideology. It was trade. And it began with coal. In the summer of 1940, Germany was the only country that could deliver coal to Switzerland. Without it, Swiss trains, factories and homes would stop. Berlin knew exactly how much leverage that gave it."
+ },
+ {
+  "id": 90,
+  "type": "say",
+  "params": {
+   "t": "9 AUGUST 1940"
+  },
+  "text": "On the ninth of August 1940, the two countries signed a new trade agreement. Germany promised coal and iron. In return, Switzerland agreed to something unusual. It would give Germany credit. Swiss exporters could sell to Germany and be paid by the Swiss state, which would wait for Germany to settle the bill later."
+ },
+ {
+  "id": 91,
+  "type": "say",
+  "params": {
+   "t": "THE CREDIT"
+  },
+  "text": "This clearing credit grew year after year. By 1944, it had passed one billion Swiss francs. In effect, the Swiss taxpayer was financing German purchases of Swiss goods. And what Germany bought with that money was not chocolate. It was machine tools, precision instruments, watch parts for time fuses, and weapons."
+ },
+ {
+  "id": 92,
+  "type": "photo",
+  "params": {
+   "q": "Emil Georg Bührle",
+   "cap": "Emil Georg Bührle",
+   "orig": "Emil Georg Bührle",
+   "sub": "Owner of the Oerlikon-Bührle arms factory, Zurich"
+  },
+  "text": "The most famous Swiss arms maker was Emil Georg Bührle, a German-born industrialist who owned the Oerlikon factory near Zurich. Before the fall of France, he had sold anti-aircraft cannon to France and Britain. After it, he sold them to Germany and Italy. Bührle became one of the richest men in Switzerland, and used much of his fortune to build a famous art collection."
+ },
+ {
+  "id": 93,
+  "type": "say",
+  "params": {
+   "t": "HUNDREDS OF MILLIONS"
+  },
+  "text": "Swiss exports of weapons, ammunition and fuses to the Axis between 1940 and 1944 came to hundreds of millions of francs, many times what went to the Allies. In absolute terms, it was a small fraction of Germany's war production. But it came from a country that was supposed to be neutral, and it included precision parts that Germany found hard to make itself."
+ },
+ {
+  "id": 94,
+  "type": "say",
+  "params": {
+   "t": "THE WATCHMAKERS"
+  },
+  "text": "Much of this came from the watchmaking towns of the Jura, where generations of craftsmen had learned to make tiny, precise moving parts. The same skills that made pocket watches made the clockwork time fuses that told an artillery shell when to explode. Small workshops that had supplied jewellers before the war now worked for the armaments industry."
+ },
+ {
+  "id": 95,
+  "type": "say",
+  "params": {
+   "t": "THE OTHER CUSTOMERS"
+  },
+  "text": "The Swiss also sold to the Allies, when they could. But with every border controlled by the Axis, it was hard to get goods out. Watch jewels, precision instruments and machine parts were smuggled across occupied France to Spain and Portugal, or flown out in small packages. The Allies bought what they could, and kept a growing blacklist of Swiss firms that worked for Germany."
+ },
+ {
+  "id": 96,
+  "type": "mapanim",
+  "params": {
+   "m": "m4"
+  },
+  "text": "Then there was the railway. Every month, long trains of German coal rolled south through Switzerland to Italy. Under international law, a neutral country could allow the transit of ordinary goods, but not of troops or weapons. The Swiss checked some wagons. Most of the time, they took the paperwork on trust."
+ },
+ {
+  "id": 97,
+  "type": "mapanim",
+  "params": {
+   "m": "m4"
+  },
+  "text": "For Mussolini's Italy, which depended on German coal for its war industry, this route mattered enormously. And for Germany, keeping Italy in the war mattered too. If Germany invaded Switzerland and the Swiss blew the tunnels, the coal would have to squeeze through the Brenner alone."
+ },
+ {
+  "id": 98,
+  "type": "say",
+  "params": {
+   "t": "THE GOLD"
+  },
+  "text": "And then there was gold. To fight a world war, Germany needed to buy things abroad that it could not make: tungsten from Portugal and Spain, chrome from Turkey, oil from Romania. These countries did not want Reichsmarks, which were useless outside Germany. They wanted gold, or a currency they could freely use."
+ },
+ {
+  "id": 99,
+  "type": "say",
+  "params": {
+   "t": "THE SWISS FRANC"
+  },
+  "text": "By 1941, the Swiss franc was almost the only freely convertible currency left in continental Europe. So the German central bank, the Reichsbank, sold its gold in Switzerland, mostly to the Swiss National Bank, for francs. Then it used those francs to buy raw materials across Europe."
+ },
+ {
+  "id": 100,
+  "type": "mapanim",
+  "params": {
+   "m": "m5"
+  },
+  "text": "Follow the money on the map. Gold travels from the Reichsbank in Berlin to the Swiss National Bank in Bern. Swiss francs travel from Bern to Lisbon, Madrid, Ankara and Bucharest. And tungsten, chrome and oil travel back to German factories. Switzerland sat in the middle of the circle."
+ },
+ {
+  "id": 101,
+  "type": "mapanim",
+  "params": {
+   "m": "m5"
+  },
+  "text": "According to the later Swiss inquiry, the Swiss National Bank bought gold worth around one point two billion francs from the Reichsbank during the war. Around four fifths of all the gold that the Reichsbank sent abroad went through Switzerland."
+ },
+ {
+  "id": 102,
+  "type": "say",
+  "params": {
+   "t": "WHOSE GOLD?"
+  },
+  "text": "The problem was where that gold came from. Germany had started the war with relatively small reserves. Much of the gold it sold in Switzerland had been seized from the central banks of the countries it conquered: Austria, Czechoslovakia, the Netherlands, and, above all, Belgium."
+ },
+ {
+  "id": 103,
+  "type": "photo",
+  "params": {
+   "q": "Reichsbank Berlin building",
+   "cap": "Reichsbank",
+   "orig": "Deutsche Reichsbank",
+   "sub": "Berlin, headquarters of the German central bank"
+  },
+  "text": "The Belgian national gold had been sent to France for safekeeping, then shipped to West Africa, and was handed over to Germany by the Vichy regime. In Berlin, the Reichsbank melted much of it down and recast it into bars stamped with pre-war dates, to make it look like old German gold."
+ },
+ {
+  "id": 104,
+  "type": "say",
+  "params": {
+   "t": "THE MELMER ACCOUNT"
+  },
+  "text": "And some of it was worse. In the vaults of the Reichsbank was an account in the name of an SS officer, Bruno Melmer. Into it went gold taken from the victims of the death camps: wedding rings, watches, coins, even dental gold. Part of that gold was melted into bars and sold, and some of those bars ended up in Switzerland."
+ },
+ {
+  "id": 105,
+  "type": "say",
+  "params": {
+   "t": "DID THEY KNOW?"
+  },
+  "text": "Did the Swiss know? The directors of the Swiss National Bank knew from early in the war that Germany was selling looted gold, and the Allies warned them publicly in 1943. They kept buying. They told themselves that they could not check the origin of every bar, and that refusing would provoke Germany. They did not know about the death camp gold specifically. But they did not want to know where the gold came from."
+ },
+ {
+  "id": 106,
+  "type": "say",
+  "params": {
+   "t": "THE BANK IN BASEL"
+  },
+  "text": "There was another strange institution in the middle of all this. In Basel stood the Bank for International Settlements, created in 1930 to handle German reparations after the First World War. During the Second World War it kept operating, with an American president, Thomas McKittrick, and German, Italian, French and British officials all sitting on its board."
+ },
+ {
+  "id": 107,
+  "type": "say",
+  "params": {
+   "t": "BUSINESS AS USUAL"
+  },
+  "text": "Through the bank in Basel, the Reichsbank continued to do business with other central banks throughout the war, including transactions in looted gold. The Reichsbank's vice president, Emil Puhl, was a frequent visitor to Switzerland. In 1944, at the Bretton Woods conference, the Allies voted to dissolve the bank. It survived, and is still in Basel today."
+ },
+ {
+  "id": 108,
+  "type": "say",
+  "params": {
+   "t": "HARD BARGAINING"
+  },
+  "text": "From 1943, as the war turned against Germany, the Swiss slowly began to push back. In each new round of trade talks, they reduced the credit and limited the exports of weapons. German negotiators threatened to cut off coal. The Swiss threatened to cut off credit. Both sides knew the other needed the deal, and both sides kept bargaining right up to the last months of the war."
+ },
+ {
+  "id": 109,
+  "type": "say",
+  "params": {
+   "t": "WORTH MORE ALIVE"
+  },
+  "text": "Put all this together and you begin to see the real equation. Switzerland, independent, was a bank, a currency exchange, a factory and a railway for Germany. Conquered, it would be a ruined country with blown tunnels, a worthless currency and an army fighting on from the mountains. For Hitler, an independent Switzerland was worth more than an occupied one."
+ },
+ {
+  "id": 110,
+  "type": "mapanim",
+  "params": {
+   "m": "m6"
+  },
+  "text": "In November 1942, after the Allied landings in North Africa, German troops occupied the rest of France. The last gap in the ring closed. From now on, every border Switzerland had was a border with the Axis. The country was a small island in Hitler's Europe."
+ },
+ {
+  "id": 111,
+  "type": "say",
+  "params": {
+   "t": "THE BORDER CLOSES"
+  },
+  "text": "That same year, the deportations of Jews from France, Belgium and the Netherlands to the death camps had begun. Thousands of people tried to escape into Switzerland, crossing the Jura forests and the mountains around Geneva at night. In August 1942, Heinrich Rothmund ordered that refugees who had fled only because of their race were not to be treated as political refugees. They were to be sent back."
+ },
+ {
+  "id": 112,
+  "type": "photo",
+  "params": {
+   "q": "Eduard von Steiger",
+   "cap": "Eduard von Steiger",
+   "orig": "Eduard von Steiger",
+   "sub": "Federal Councillor, head of the Department of Justice and Police"
+  },
+  "text": "The order caused protests across the country, from churches, newspapers and ordinary citizens. The justice minister, Eduard von Steiger, defended it in a speech. He compared Switzerland to a small, overcrowded lifeboat with limited room and limited supplies. The phrase that came out of it, the boat is full, became the most bitter shorthand for Swiss refugee policy."
+ },
+ {
+  "id": 113,
+  "type": "say",
+  "params": {
+   "t": "TURNED BACK"
+  },
+  "text": "The rules were later softened for children, the elderly and families, and changed several times. But the border remained largely closed until 1944. The Swiss inquiry of the late 1990s concluded that Switzerland took in around fifty-one thousand civilian refugees during the war, about twenty thousand of them Jews, and turned back more than twenty thousand people at the border. For many of those turned back, it was a death sentence."
+ },
+ {
+  "id": 114,
+  "type": "say",
+  "params": {
+   "t": "JOSEPH SPRING"
+  },
+  "text": "One of them was a sixteen-year-old boy named Joseph Spring. In November 1943, he and two cousins, Jewish refugees from Belgium, crossed into Switzerland near Geneva. Swiss border guards sent them back. Worse, the guards handed them directly to German soldiers, together with their real identity papers, which showed they were Jews."
+ },
+ {
+  "id": 115,
+  "type": "say",
+  "params": {
+   "t": "AUSCHWITZ"
+  },
+  "text": "All three were deported to Auschwitz. Spring's two cousins were murdered. He survived. More than half a century later, he sued the Swiss state. The court rejected his claim for damages, but awarded him a hundred thousand francs to cover his costs. Spring said he had not wanted money. He had wanted Switzerland to admit what it had done."
+ },
+ {
+  "id": 116,
+  "type": "say",
+  "params": {
+   "t": "THE INTERNEES"
+  },
+  "text": "Switzerland also took in more than a hundred thousand foreign soldiers over the course of the war: French and Polish troops in 1940, escaped Allied prisoners of war, Italian soldiers after Italy changed sides in 1943, and, increasingly, American airmen whose damaged bombers could not make it home."
+ },
+ {
+  "id": 117,
+  "type": "say",
+  "params": {
+   "t": "TICINO · SEPTEMBER 1943"
+  },
+  "text": "When Italy changed sides in September 1943 and German troops occupied the north of the country, tens of thousands of Italians fled north across the mountains into Ticino: soldiers, escaped prisoners, anti-fascists, Jews. This time, the Swiss let most of them in. The Italian-speaking canton that Mussolini had once dreamed of annexing became a refuge from his own collapsing regime."
+ },
+ {
+  "id": 118,
+  "type": "photo",
+  "params": {
+   "q": "Carl Lutz",
+   "cap": "Carl Lutz",
+   "orig": "Carl Lutz",
+   "sub": "Swiss vice-consul in Budapest, 1942–1945"
+  },
+  "text": "And there were Swiss who saved lives on a very large scale. In Budapest in 1944, as Adolf Eichmann organised the deportation of Hungary's Jews to Auschwitz, the Swiss vice-consul Carl Lutz issued tens of thousands of protective letters and set up dozens of safe houses under Swiss protection. He is credited with saving tens of thousands of people. Like Grüninger, he was criticised at home for exceeding his authority."
+ },
+ {
+  "id": 119,
+  "type": "say",
+  "params": {
+   "t": "THE RED CROSS"
+  },
+  "text": "Geneva was also home to the International Committee of the Red Cross, which was run almost entirely by Swiss citizens. By the autumn of 1942, its leaders had received reliable reports that the Nazis were systematically murdering the Jews of Europe. In October 1942, they met and discussed issuing a public appeal. They decided against it. The Swiss government, wary of angering Berlin, had made its views known."
+ },
+ {
+  "id": 120,
+  "type": "say",
+  "params": {
+   "t": "THE PROTECTING POWER"
+  },
+  "text": "But neutral Switzerland was also useful to everyone in a more humane way. It acted as the protecting power for dozens of countries at war with each other, including the United States and Britain in Germany. Swiss diplomats visited prisoner of war camps, passed on letters and arranged the exchange of wounded prisoners and diplomats across the front lines."
+ },
+ {
+  "id": 121,
+  "type": "foot",
+  "params": {
+   "q": "Bern 1940s city old town",
+   "tag": "BERN · HERRENGASSE 23"
+  },
+  "text": "Because it was neutral and surrounded, Switzerland also became the spy capital of Europe. In November 1942, an American lawyer named Allen Dulles slipped across Vichy France into Switzerland just as the Germans closed the border behind him. He set up the office of the Office of Strategic Services, the American intelligence agency, in a house on the Herrengasse in Bern."
+ },
+ {
+  "id": 122,
+  "type": "photo",
+  "params": {
+   "q": "Allen Dulles OSS",
+   "cap": "Allen Dulles",
+   "orig": "Allen Welsh Dulles",
+   "sub": "Head of the OSS mission in Bern, 1942–1945"
+  },
+  "text": "Dulles became the most important Allied spymaster in Europe. His best source was a German Foreign Ministry official named Fritz Kolbe, who travelled to Bern as a diplomatic courier and smuggled out thousands of secret documents. Through Switzerland, Dulles also stayed in touch with Germans who were plotting against Hitler."
+ },
+ {
+  "id": 123,
+  "type": "say",
+  "params": {
+   "t": "LUCY"
+  },
+  "text": "The Soviets had their own network in Switzerland, known as the Red Three. One of its sources, a German emigrant publisher in Lucerne named Rudolf Roessler, codenamed Lucy, passed on remarkably accurate information about German military plans. Where Roessler got it from is still debated. Some historians believe Swiss intelligence used him as a channel to pass on what it learned."
+ },
+ {
+  "id": 124,
+  "type": "say",
+  "params": {
+   "t": "THE SWISS SPYMASTER"
+  },
+  "text": "Swiss military intelligence was run by Colonel Roger Masson, and it had a remarkable source of its own inside Germany, known as the Viking line, which reported on troop movements near the Swiss border. Masson also took a much riskier step. He opened a personal channel to one of the most powerful men in the SS."
+ },
+ {
+  "id": 125,
+  "type": "photo",
+  "params": {
+   "q": "Walter Schellenberg",
+   "cap": "Walter Schellenberg",
+   "orig": "Walter Schellenberg",
+   "sub": "Head of SS foreign intelligence"
+  },
+  "text": "That man was Walter Schellenberg, head of the SS foreign intelligence service. Masson met him several times from 1942 onwards. In March 1943, Schellenberg even met General Guisan himself, at an inn in the village of Biglen near Bern. Guisan gave him a signed statement: Switzerland would defend its neutrality against anyone, in any direction."
+ },
+ {
+  "id": 126,
+  "type": "say",
+  "params": {
+   "t": "THE MARCH ALARM"
+  },
+  "text": "That same month, the Viking line sent a terrifying warning: Germany was preparing to attack Switzerland. Swiss troops were put on alert. Masson asked Schellenberg, who assured him there was no plan. Whether the threat was ever real, whether Schellenberg defused it, or whether he invented it to gain influence, is still argued about. The attack never came."
+ },
+ {
+  "id": 127,
+  "type": "say",
+  "params": {
+   "t": "SCHELLENBERG'S GAME"
+  },
+  "text": "What did Schellenberg get out of it? Probably a channel to the Western Allies through Switzerland, which he hoped to use for a separate peace as Germany began to lose the war. Here again is the logic of the whole story. Even for the SS, an independent Switzerland was more useful than a conquered one. It was a window to the outside world."
+ },
+ {
+  "id": 128,
+  "type": "foot",
+  "params": {
+   "q": "B-17 Flying Fortress bombers formation 1944",
+   "tag": "AMERICAN BOMBERS OVER EUROPE · 1944"
+  },
+  "text": "By 1944, the danger for the Swiss came more often from the other side. American bombers flew over or near Switzerland on their way to targets in southern Germany. Damaged aircraft landed at Swiss airfields, and more than a thousand American airmen were interned. Some who tried to escape were held in a harsh punishment camp at Wauwilermoos, whose commandant was later convicted."
+ },
+ {
+  "id": 129,
+  "type": "say",
+  "params": {
+   "t": "SCHAFFHAUSEN · 1 APRIL 1944"
+  },
+  "text": "On the first of April 1944, a formation of American bombers, lost in bad weather and believing they were over Germany, dropped their bombs on the Swiss town of Schaffhausen, on the north bank of the Rhine. Forty people were killed. The railway station, the town's museum and dozens of houses were destroyed."
+ },
+ {
+  "id": 130,
+  "type": "photo",
+  "params": {
+   "q": "Schaffhausen bombing 1944",
+   "cap": "Schaffhausen",
+   "orig": "Bombardierung von Schaffhausen",
+   "sub": "After the American bombing, 1 April 1944"
+  },
+  "text": "Washington apologised and paid compensation. But it happened again. In March 1945, American bombs fell on Basel and Zurich. Swiss anti-aircraft guns and fighters now fired on Allied planes violating their airspace. The Swiss were defending their neutrality against everyone, exactly as Guisan had promised Schellenberg."
+ },
+ {
+  "id": 131,
+  "type": "say",
+  "params": {
+   "t": "GISEVIUS"
+  },
+  "text": "One of Dulles's closest contacts was Hans Bernd Gisevius, a German intelligence officer posted to the consulate in Zurich, who was part of the conspiracy against Hitler. Through Gisevius, Dulles knew in advance that German officers were planning to kill the dictator. After the bomb plot of July 1944 failed, Gisevius hid in Berlin for months before escaping to Switzerland with forged papers."
+ },
+ {
+  "id": 132,
+  "type": "say",
+  "params": {
+   "t": "GENEVA · AUGUST 1944"
+  },
+  "text": "In the late summer of 1944, Allied armies swept through France. By the end of August, French and Allied forces had reached the Swiss border around Geneva. For the first time in four years, Switzerland once again had a frontier with the free world. Swiss trains could once more reach the ports of France, and the Axis ring was broken."
+ },
+ {
+  "id": 133,
+  "type": "say",
+  "params": {
+   "t": "CHURCHILL AND STALIN"
+  },
+  "text": "Not every Allied leader saw the Swiss the same way. Stalin despised Swiss neutrality and had no interest in protecting it. Churchill disagreed. In December 1944, he wrote to his foreign secretary: of all the neutrals, Switzerland has the greatest right to distinction. It had stood for freedom, he wrote, in self-defence among her mountains, and in thought, largely on our side."
+ },
+ {
+  "id": 134,
+  "type": "say",
+  "params": {
+   "t": "THE ALLIES PUSH"
+  },
+  "text": "As Germany lost the war, the pressure on Switzerland changed direction. The Allies demanded that the Swiss stop buying German gold, stop the transit trade and freeze German assets. In March 1945, an American mission led by Lauchlin Currie came to Bern. The Swiss finally agreed. Germany's last window to the world's money was closed."
+ },
+ {
+  "id": 135,
+  "type": "say",
+  "params": {
+   "t": "OPERATION SUNRISE"
+  },
+  "text": "In the last weeks of the war, Allen Dulles used his Swiss base for one final operation. Codenamed Sunrise, it was a secret negotiation with SS General Karl Wolff for the surrender of all German forces in Italy. The secret meetings were arranged by a Swiss intelligence officer, Max Waibel, one of the young conspirators of 1940. The surrender was signed at the end of April 1945 and took effect on the second of May, days before the war in Europe ended."
+ },
+ {
+  "id": 136,
+  "type": "say",
+  "params": {
+   "t": "THE ANSWER"
+  },
+  "text": "So why did Hitler never invade Switzerland? Now we can put the pieces together. There is no single reason. There are four, and they worked together."
+ },
+ {
+  "id": 137,
+  "type": "say",
+  "params": {
+   "t": "ONE · TIMING"
+  },
+  "text": "The first is timing and priorities. The only moment when Germany had both the forces and the freedom to invade was the summer and autumn of 1940. And at that moment, Hitler's eyes were on Britain, and then on the Soviet Union. By 1943, when he might have wanted Switzerland, he no longer had divisions to spare."
+ },
+ {
+  "id": 138,
+  "type": "say",
+  "params": {
+   "t": "TWO · THE COST"
+  },
+  "text": "The second is the cost. The Réduit and the citizen army did not make Switzerland unconquerable. But they made it expensive. Germany could have taken the cities quickly. To finish the job, it would have needed a long mountain campaign, and it would have found the tunnels it wanted destroyed. Guisan's bluff, if it was a bluff, was a credible one."
+ },
+ {
+  "id": 139,
+  "type": "say",
+  "params": {
+   "t": "THREE · THE VALUE"
+  },
+  "text": "The third is value. Independent Switzerland gave Germany almost everything it could have taken by force, and more. Gold laundered into francs, francs turned into tungsten and oil, precision weapons on credit, coal trains to Italy through the Alps. A conquered Switzerland would have given Germany none of these."
+ },
+ {
+  "id": 140,
+  "type": "say",
+  "params": {
+   "t": "FOUR · ACCOMMODATION"
+  },
+  "text": "The fourth is accommodation. The Swiss government bent constantly to avoid provoking Berlin. It censored newspapers, blacked out its cities, stopped its fighters attacking the Luftwaffe, gave Germany credit, and closed its border to refugees. It also gave the Nazi regime, and even the SS, a useful window to the outside world."
+ },
+ {
+  "id": 141,
+  "type": "say",
+  "params": {
+   "t": "THE EQUATION"
+  },
+  "text": "Put simply, at every moment when Hitler might have attacked, invading Switzerland would have cost more than leaving it alone. The Swiss worked very hard to keep that equation true. They did it with rifles and mountain fortresses, and they did it with gold, trade and compromises that they would later have to answer for."
+ },
+ {
+  "id": 142,
+  "type": "say",
+  "params": {
+   "t": "STAND DOWN"
+  },
+  "text": "On the twentieth of August 1945, the Swiss army's active service officially ended. Guisan handed back his command and became a private citizen again. Over nearly six years, hundreds of thousands of Swiss men had spent hundreds of days each in uniform, guarding borders that no army ever crossed."
+ },
+ {
+  "id": 143,
+  "type": "say",
+  "params": {
+   "t": "THE GENERAL'S FUNERAL"
+  },
+  "text": "Guisan himself became a national hero. When he died in 1960, around three hundred thousand people lined the streets of Lausanne for his funeral, in a country of five million. To most Swiss, the meaning of the war seemed obvious. Their general and their army had kept Hitler out."
+ },
+ {
+  "id": 144,
+  "type": "say",
+  "params": {
+   "t": "THE RECKONING"
+  },
+  "text": "In 1946, in the Washington Agreement, Switzerland paid the Allies two hundred and fifty million francs to settle claims over looted gold, without admitting any wrongdoing. For the next half century, the army and the general remained the official Swiss memory of the war."
+ },
+ {
+  "id": 145,
+  "type": "say",
+  "params": {
+   "t": "THE MYTH CRACKS"
+  },
+  "text": "That memory began to crack in the 1990s. Jewish organisations and American politicians accused Swiss banks of keeping the money of Holocaust victims in dormant accounts. In 1998, the big Swiss banks agreed to pay one point two five billion dollars in a settlement. And the government appointed an independent commission of historians, led by Jean-François Bergier, to examine everything."
+ },
+ {
+  "id": 146,
+  "type": "say",
+  "params": {
+   "t": "THE BERGIER REPORT"
+  },
+  "text": "Its final report, published in 2002, was blunt. Switzerland had been right to defend itself, and its army had played a part. But its gold purchases, its trade, its credit and its refugee policy had gone much further than neutrality required. The commission concluded that Swiss refugee policy had contributed to the Nazis achieving their goals."
+ },
+ {
+  "id": 147,
+  "type": "say",
+  "params": {
+   "t": "BOTH STORIES"
+  },
+  "text": "So which story is true? The brave little country that stood up to Hitler, or the neutral banker that did business with him? The honest answer is both. Switzerland survived because it made itself hard to swallow and useful to keep. Whether that was wisdom, cowardice or simply the price of survival is a question the Swiss are still arguing about today."
+ },
+ {
+  "id": 148,
+  "type": "foot",
+  "params": {
+   "q": "Lake Lucerne Rütli meadow",
+   "tag": "THE RÜTLI · LAKE LUCERNE"
+  },
+  "text": "On the Rütli meadow, above Lake Lucerne, visitors still stand where Guisan's officers stood on that day in July 1940, when he told them that Switzerland would fight. It never had to. And that, in the end, may have been exactly the point."
+ }
+]
