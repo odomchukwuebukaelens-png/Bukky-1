@@ -84,7 +84,7 @@ This documentary follows the chain of choices that led there, across ninety year
 🎬 Archive film (public domain; Internet Archive / NARA): December 7th (US Navy, 1943); Know Your Enemy: Japan (1945); Our Enemy – the Japanese (1943); Prelude to War (1942); The Battle of China (1944); Divide and Conquer (1943); War Comes to America (1945); The Battle of Midway (1942); Bombing of the USS Panay (Universal, 1937); captured Japanese newsreels and films (1938–42); Universal Newsreel (1938–46); Castle News Parade (1942); United News (1945); Japanese Relocation (1943); Doolittle raid film (1942); Paris peace conference film (1919)
 🖼 Photos: Library of Congress Prints & Photographs, U.S. Navy / NHHC, National Archives, Wikimedia Commons. Public domain except (author, licence): Leon Perskie (CC BY 2.0); Diego Delso, TJR, unknown author (CC BY-SA 3.0); ArnoldReinhold, Christelle Molinié, Martin Falbisoner (CC BY-SA 4.0)
 🗺 Maps: Natural Earth; NASA Blue Marble; Sentinel-2 cloudless by EOX (CC BY 4.0)
-🎵 Music: Kevin MacLeod (incompetech.com), CC BY 4.0
+🎵 Music: "Lightless Dawn", "Long Note Two", "Long Note Three" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #WW2 #PearlHarbor #Japan #TheDebtOfWar
 ```
