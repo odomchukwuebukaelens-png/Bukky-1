@@ -188,7 +188,7 @@ for b, s, d in zip(beats, starts, durs):
         ok = False
         if sc["params"].get("full"): sub["params"]["full"] = "1"
         br = broll.get(str(b["id"]))
-        if sc["type"] == "foot":
+        if sc["type"] == "foot" and not (br and ("foot" in br or "file" in br)):
             fp = fplan[str(b["id"])]
             sub["type"] = "foot"
             sub["media"], sub["aspect"] = make_clip(f"{b['id']:03d}b", fp["src"], fp.get("t2", fp["t"] + first + 3), sub["dur"], fp.get("cropb", 0))
