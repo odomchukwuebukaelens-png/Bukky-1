@@ -1,0 +1,672 @@
+[
+ {
+  "id": 0,
+  "type": "foot",
+  "params": {
+   "q": "German invasion of Norway Denmark 9 April 1940",
+   "tag": "9 APRIL 1940 · 04:15"
+  },
+  "text": "Before dawn on the ninth of April 1940, German warships slipped into the fjords of Norway. At the same hour, German soldiers crossed the border into Denmark. By breakfast, Copenhagen had surrendered. By nightfall, German troops held Oslo, Bergen, Trondheim and Narvik. In a single day, Hitler had taken two neutral countries that had done nothing to him."
+ },
+ {
+  "id": 1,
+  "type": "say",
+  "params": {
+   "t": "STOCKHOLM · THE SAME MORNING"
+  },
+  "text": "In Stockholm, the Swedish government met in emergency session. Sweden now had German soldiers to the west, German soldiers to the south, and a German navy controlling the sea in between. That same morning, the German minister delivered Berlin's demands. Sweden must stay strictly neutral. It must not mobilise its army. And it must keep its trade with Germany running as before."
+ },
+ {
+  "id": 2,
+  "type": "say",
+  "params": {
+   "t": "THE THIRD COUNTRY"
+  },
+  "text": "Everyone expected Sweden to be next. It had what Germany wanted most: the richest iron ore in Europe, the raw material of tanks, guns and U-boats. It had a small army, an old king and a long, empty coastline. Hitler went on to conquer France, the Balkans and half of the Soviet Union. But he never invaded Sweden."
+ },
+ {
+  "id": 3,
+  "type": "title",
+  "params": {
+   "a": "WHY HITLER NEVER INVADED SWEDEN",
+   "b": "THE ORE, THE TRAINS AND THE PRICE OF NEUTRALITY"
+  },
+  "text": "Why did Hitler never invade Sweden? The ore, the trains, and the price of staying out of the war."
+ },
+ {
+  "id": 4,
+  "type": "say",
+  "params": {
+   "t": "A DIFFERENT KIND OF SURVIVAL"
+  },
+  "text": "The usual answer is that Sweden was simply lucky, or that its army frightened him off. The truth is more uncomfortable. Sweden was not left alone because it resisted Hitler. For three years, it was left alone because it gave him almost everything he would have invaded to take. And then, when the war turned, it slowly took those things back."
+ },
+ {
+  "id": 5,
+  "type": "foot",
+  "params": {
+   "q": "Kiruna iron ore mine Lapland",
+   "tag": "KIRUNA · SWEDISH LAPLAND"
+  },
+  "text": "To understand why, we have to go about a hundred and fifty kilometres north of the Arctic Circle, to a mountain called Kiirunavaara. Inside it lies one of the largest bodies of iron ore on earth. The ore from Kiruna and nearby Gällivare is unusually rich, more than sixty per cent iron, while much of Germany's own ore held barely thirty."
+ },
+ {
+  "id": 6,
+  "type": "foot",
+  "params": {
+   "q": "Kiruna mining town Lapland early 1900s",
+   "tag": "THE COMPANY TOWN"
+  },
+  "text": "A mining company, LKAB, built a whole town at the foot of the mountain, with houses, schools and a church, for thousands of miners who worked through months of polar night. In 1907 the Swedish state took half of the company. From then on, the ore of Lapland was not just a business. It was a matter of national policy."
+ },
+ {
+  "id": 7,
+  "type": "foot",
+  "params": {
+   "q": "ore railway Narvik Riksgransen train",
+   "tag": "THE ORE RAILWAY"
+  },
+  "text": "There was only one problem. Lapland was a wilderness of forest, bog and snow. So at the start of the century, Sweden and Norway built a railway through it. The ore line ran east to the Swedish port of Luleå on the Baltic, and west, over the mountains, to the Norwegian port of Narvik on the Atlantic coast."
+ },
+ {
+  "id": 8,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "Those two ports decided the fate of the north. Luleå was close to Germany, but for about half the year the Gulf of Bothnia froze solid and no ship could move. Narvik, warmed by the Gulf Stream, stayed open all winter. From there, ore ships could sail south inside Norway's chain of coastal islands, hidden from the British navy, all the way to Germany."
+ },
+ {
+  "id": 9,
+  "type": "say",
+  "params": {
+   "t": "GERMANY'S HUNGER"
+  },
+  "text": "In the year before the war, Germany used about twenty-two million tonnes of iron ore. Around nine million came from Sweden. Over the decade from 1933, Sweden supplied about forty-three per cent of all the ore German industry consumed. Hitler's grand admiral, Erich Raeder, put it bluntly. Without Swedish ore, he warned, it would be utterly impossible for Germany to make war."
+ },
+ {
+  "id": 10,
+  "type": "photo",
+  "params": {
+   "q": "Erich Raeder grand admiral",
+   "cap": "Erich Raeder",
+   "orig": "Erich Raeder",
+   "sub": "Commander-in-chief of the German Navy, 1928–1943"
+  },
+  "text": "Raeder's navy knew the lesson of the last war. Between 1914 and 1918 the British blockade had slowly strangled Germany. Now it was happening again. From September 1939, British warships closed the North Sea, and ore from Spain and North Africa stopped coming. Scandinavia became Germany's lifeline. And in London, one man had worked out exactly where to cut it."
+ },
+ {
+  "id": 11,
+  "type": "photo",
+  "params": {
+   "q": "Winston Churchill First Lord of the Admiralty 1939",
+   "cap": "Winston Churchill",
+   "orig": "Winston Churchill",
+   "sub": "First Lord of the Admiralty, 1939–1940"
+  },
+  "text": "Winston Churchill was then First Lord of the Admiralty. On the sixteenth of December 1939 he sent the cabinet a memo. Stopping the Norwegian ore supplies to Germany, he wrote, ranked as a major offensive operation of the war. No other measure gave so good a chance of shortening the conflict, and of preventing the vast slaughters to come."
+ },
+ {
+  "id": 12,
+  "type": "foot",
+  "params": {
+   "q": "Swedish army 1930s defence parade",
+   "tag": "A NEUTRAL WITH FEW GUNS"
+  },
+  "text": "Sweden was poorly prepared for any of it. After the First World War, it had cut its armed forces sharply. Only in 1936 did parliament vote for a stronger defence. Military spending rose from about thirty-seven million dollars in 1936 to more than three hundred million in 1939. But tanks, planes and trained men cannot be bought in a single year."
+ },
+ {
+  "id": 13,
+  "type": "say",
+  "params": {
+   "t": "THE BILL ARRIVES"
+  },
+  "text": "So from the very first months of the war, both sides were looking at the same map. Germany needed the ore to keep fighting. Britain wanted to take it away. And Sweden, which had not fought a war since 1814, was sitting on top of it. Then, at the end of November 1939, the Soviet Union gave both sides an excuse."
+ },
+ {
+  "id": 14,
+  "type": "foot",
+  "params": {
+   "q": "Winter War Finland 1939 Soviet invasion",
+   "tag": "FINLAND · 30 NOVEMBER 1939"
+  },
+  "text": "On the thirtieth of November 1939, the Red Army invaded Finland. For many Swedes, this was not a foreign war. Finland had been part of the Swedish kingdom for six hundred years, until 1809, and hundreds of thousands of Finns spoke Swedish. Stockholm did not declare itself neutral. It declared itself non-belligerent, a careful word that left room to help."
+ },
+ {
+  "id": 15,
+  "type": "foot",
+  "params": {
+   "q": "Finnish ski troops Winter War snow",
+   "tag": "THE WINTER WAR"
+  },
+  "text": "And Sweden helped. About eight thousand Swedish volunteers went to fight in Finland. Swedish pilots flew Swedish fighters under Finnish markings. Weapons, food and medicine crossed the border, and tens of thousands of Finnish children would later be sent to safety in Swedish homes. But the Swedish army itself stayed at home. Prime Minister Per Albin Hansson refused to go any further."
+ },
+ {
+  "id": 16,
+  "type": "photo",
+  "params": {
+   "q": "Per Albin Hansson prime minister Sweden",
+   "cap": "Per Albin Hansson",
+   "orig": "Per Albin Hansson",
+   "sub": "Prime Minister of Sweden, 1932–1946"
+  },
+  "text": "Hansson was a former errand boy from a working-class family in Malmö who had become the father figure of Swedish politics. In December 1939, he formed a national unity government of all the major parties. His goal never changed through six years of war. Keep Sweden out of it. Whatever that took, and whatever it cost."
+ },
+ {
+  "id": 17,
+  "type": "say",
+  "params": {
+   "t": "BOMBS ON SWEDEN"
+  },
+  "text": "The war even reached Swedish soil. In February 1940, Soviet bombers dropped more than a hundred and thirty bombs on the border village of Pajala. A few days later, a Soviet bomb fell on Stockholm itself and wrecked a newly built theatre. Moscow denied everything. Nobody was killed, but Swedes understood how thin the line around them had become."
+ },
+ {
+  "id": 18,
+  "type": "say",
+  "params": {
+   "t": "A PLAN IN PARIS AND LONDON"
+  },
+  "text": "In Paris and London, the Finnish war looked like an opportunity. The Allies drew up a plan to send an expeditionary force to help Finland. The troops would land at Narvik and travel by the ore railway, through Kiruna and Gällivare, to the Finnish front. On the way, quite a few of them would stay behind, and take control of the mines."
+ },
+ {
+  "id": 19,
+  "type": "mapanim",
+  "params": {
+   "m": "m2"
+  },
+  "text": "The plan needed one thing: permission from Norway and Sweden to cross their territory. Both refused. They understood perfectly well what an Allied army at Kiruna would mean. Germany would come to take the mines back, and Scandinavia would become a battlefield. On the twelfth of March 1940, the Allies decided to try anyway, with what they called a semi-peaceful landing."
+ },
+ {
+  "id": 20,
+  "type": "say",
+  "params": {
+   "t": "13 MARCH 1940"
+  },
+  "text": "They were too late. The next day, the thirteenth of March, Finland signed a peace treaty with Moscow and gave up about a tenth of its territory. The Allied excuse disappeared overnight. But in Berlin, German code breakers had been listening to Allied radio traffic. Hitler now knew that Britain and France had been preparing to land in Scandinavia."
+ },
+ {
+  "id": 21,
+  "type": "foot",
+  "params": {
+   "q": "Altmark incident Jossingfjord 1940",
+   "tag": "JØSSINGFJORD · 16 FEBRUARY 1940"
+  },
+  "text": "He had already been given a warning. In February, a German supply ship, the Altmark, carrying almost three hundred British prisoners, had sheltered in Norwegian waters. On Churchill's personal orders, a British destroyer followed it into a fjord, and sailors boarded it shouting, the navy is here. Norway's neutrality had not protected anything. Hitler ordered his generals to prepare the invasion of Norway."
+ },
+ {
+  "id": 22,
+  "type": "foot",
+  "params": {
+   "q": "German troops land Norway April 1940 ships",
+   "tag": "OPERATION WESERÜBUNG"
+  },
+  "text": "The British moved first, but only by hours. Early on the eighth of April, Royal Navy ships began laying mines in Norwegian waters to force the ore ships into the open sea. Behind them, troopships stood ready to land at Narvik. But German warships were already at sea. The next morning, Operation Weserübung struck Norway and Denmark at the same moment."
+ },
+ {
+  "id": 23,
+  "type": "mapanim",
+  "params": {
+   "m": "m3"
+  },
+  "text": "Look at what that did to Sweden. Overnight, it was surrounded. Germany held the coasts of Denmark and Norway, the entrances to the Baltic, and the railway terminus at Narvik. Sweden's trade with Britain and America was cut almost completely. From now on, most of the coal, oil and chemicals that Swedish industry needed could reach it only with German permission."
+ },
+ {
+  "id": 24,
+  "type": "foot",
+  "params": {
+   "q": "Narvik battle 1940 German mountain troops",
+   "tag": "NARVIK · APRIL 1940"
+  },
+  "text": "At Narvik, the fight was for the ore itself. German mountain troops had seized the town. In two battles in the fjord, the Royal Navy destroyed all ten German destroyers that had brought them. British, French, Polish and Norwegian troops counter-attacked, and on the twenty-eighth of May they took Narvik back. For a few weeks, the ore line had become the front line of the war."
+ },
+ {
+  "id": 25,
+  "type": "say",
+  "params": {
+   "t": "THE SEALED TRAINS"
+  },
+  "text": "The cut-off Germans at Narvik begged for help, and Sweden let three trains through. Berlin said they carried doctors, nurses and food for the wounded. A Swedish diplomat in Berlin later reported watching them being loaded. According to a later Norwegian study, there were about seventeen soldiers on board for every medic. It was a small lie. It would not be the last one Sweden accepted."
+ },
+ {
+  "id": 26,
+  "type": "foot",
+  "params": {
+   "q": "railway bridge mountains Norway ore line",
+   "tag": "THE ORE LINE · APRIL 1940"
+  },
+  "text": "The ore railway itself became a target. Its line ran over high bridges and through tunnels in the mountains above Narvik. On the fourteenth of April, Norwegian soldiers tried to blow up the great Norddal bridge, but they had too little explosive and too little experience. The damage was repaired quickly. The ore line would carry ore for Germany for the rest of the war."
+ },
+ {
+  "id": 27,
+  "type": "foot",
+  "params": {
+   "q": "German troops Norway campaign June 1940",
+   "tag": "JUNE 1940"
+  },
+  "text": "Then France collapsed, and the Allies needed every man at home. On the eighth of June, they evacuated Narvik. Two days later, Norway's army surrendered, and King Haakon went into exile in London. The Germans repaired the bridges on the ore railway, and the ore began to flow again. The question in Stockholm was no longer whether Germany would win. It was how much it would ask for."
+ },
+ {
+  "id": 28,
+  "type": "say",
+  "params": {
+   "t": "AN OPEN BORDER"
+  },
+  "text": "Sweden's western border was a particular weakness. When Norway and Sweden peacefully separated in 1905, they had agreed that no fortifications would be built along the frontier between them. For thirty-five years, that had been a symbol of Nordic friendship. Now there was a German army on the other side of it, and nothing in between but forest."
+ },
+ {
+  "id": 29,
+  "type": "foot",
+  "params": {
+   "q": "Swedish army mobilisation 1940 soldiers",
+   "tag": "SWEDEN · SPRING 1940"
+  },
+  "text": "Sweden did quietly prepare to fight. Germany had demanded that it should not mobilise, so the army called men up by private letter instead of public decree. Within weeks, more than three hundred thousand were under arms. Now, for the first time, fortifications went up along the Norwegian border. Military spending, already up fivefold, would keep rising. Swedes called it the beredskap, the readiness."
+ },
+ {
+  "id": 30,
+  "type": "say",
+  "params": {
+   "t": "THE TELEPHONE LINES"
+  },
+  "text": "Berlin's demands kept coming. During the fighting in Norway, Germany asked to use the Swedish telephone and telegraph lines between Germany and Oslo. Stockholm agreed. It did not tell the Germans that Swedish engineers would be listening to every signal that passed down those wires. That quiet decision would turn out to be one of the smartest Sweden made in the whole war."
+ },
+ {
+  "id": 31,
+  "type": "say",
+  "params": {
+   "t": "THE DEMAND"
+  },
+  "text": "But readiness was not the same as strength. Sweden's army had few tanks and an air force that had just given a third of its fighters to Finland. Its orders for American fighter planes had been stopped in Washington. So when Germany came with its next demand in the summer of 1940, the government did not feel able to say no. Germany wanted to use Sweden's railways."
+ },
+ {
+  "id": 32,
+  "type": "foot",
+  "params": {
+   "q": "Swedish merchant ship sailors 1940",
+   "tag": "THE OTHER SIDE OF THE LEDGER"
+  },
+  "text": "Sweden tried to keep a foot in the other camp too. When Norway fell, a large part of the Swedish merchant fleet was outside the Baltic, with about eight thousand seamen on board. From May 1940, those ships were leased to Britain and sailed in Allied convoys. Many Swedish sailors would die on them. But that was far away. The Germans were next door."
+ },
+ {
+  "id": 33,
+  "type": "foot",
+  "params": {
+   "q": "German soldiers train railway 1940",
+   "tag": "THE PERMITTENT TRAFFIC"
+  },
+  "text": "On the eighth of July 1940, the two countries signed an agreement. German soldiers in Norway would be allowed to travel home on leave across Sweden by train, and back again. They were supposed to travel unarmed. Officially, the same number had to travel in each direction, so Sweden could claim it was not reinforcing the occupation."
+ },
+ {
+  "id": 34,
+  "type": "say",
+  "params": {
+   "t": "TWO MILLION JOURNEYS"
+  },
+  "text": "In practice, the trains never stopped. By the time the agreement ended in 1943, German soldiers had made more than two million journeys across Swedish territory, in close to a hundred thousand railway wagons. On some days, about seven hundred passed through. Swedes nicknamed the trains the leave trains. In occupied Norway, people had a less polite name for Sweden."
+ },
+ {
+  "id": 35,
+  "type": "photo",
+  "params": {
+   "q": "Christian Günther foreign minister Sweden",
+   "cap": "Christian Günther",
+   "orig": "Christian Günther",
+   "sub": "Swedish Foreign Minister, 1939–1945"
+  },
+  "text": "The man who negotiated most of these concessions was the foreign minister, Christian Günther, a career diplomat with no party. His view was simple. Every concession was a payment that kept the German army out. What mattered was not whether a deal looked good in London. What mattered was whether Swedish towns were still standing at the end of the war."
+ },
+ {
+  "id": 36,
+  "type": "foot",
+  "params": {
+   "q": "Operation Barbarossa June 1941 German invasion Soviet Union",
+   "tag": "22 JUNE 1941"
+  },
+  "text": "The biggest payment came a year later. On the twenty-second of June 1941, Germany invaded the Soviet Union. Within days, Finland was at war again. And Berlin now asked Sweden for something far bigger than leave trains. It wanted to send a complete combat division, armed and ready, from Norway across Sweden to the Finnish front."
+ },
+ {
+  "id": 37,
+  "type": "say",
+  "params": {
+   "t": "THE MIDSUMMER CRISIS"
+  },
+  "text": "It was the 163rd Infantry Division, about fifteen thousand men under General Erwin Engelbrecht, with their artillery and ammunition. Letting a fighting army cross neutral territory to attack a third country was a plain breach of neutrality. The Social Democrats were split. The debate raged through the Swedish midsummer holiday. It became known as the midsummer crisis."
+ },
+ {
+  "id": 38,
+  "type": "photo",
+  "params": {
+   "q": "King Gustaf V of Sweden",
+   "cap": "King Gustaf V",
+   "orig": "Gustaf V",
+   "sub": "King of Sweden, 1907–1950"
+  },
+  "text": "Then the king intervened. Gustaf the Fifth was eighty-three years old. He had not openly meddled in politics for decades. Hansson let it be understood that the king might abdicate if the German request was refused. Faced with a constitutional crisis on top of a war, the government gave way. The division was allowed through."
+ },
+ {
+  "id": 39,
+  "type": "say",
+  "params": {
+   "t": "A JOYFUL EMOTION"
+  },
+  "text": "Captured German documents later showed what the king had told Berlin's envoy in Stockholm on the twenty-fifth of June. The envoy cabled home that the king's words conveyed the joyful emotion he felt, and that he had gone so far as to mention his abdication. Swedish historians still argue about how far the king really went. But the trains rolled."
+ },
+ {
+  "id": 40,
+  "type": "mapanim",
+  "params": {
+   "m": "m4"
+  },
+  "text": "The Engelbrecht division crossed Sweden from the Norwegian border to Haparanda on the Finnish frontier, while Swedish soldiers guarded the line. The Swedish government insisted it was a single exception. It was never repeated. But by midsummer 1941, Sweden had given Germany its ore, its railways and, for a few days, its territory. There was very little left that an invasion could have won."
+ },
+ {
+  "id": 41,
+  "type": "foot",
+  "params": {
+   "q": "iron ore ship loading harbour 1940s",
+   "tag": "LULEÅ · THE ORE SHIPS"
+  },
+  "text": "Meanwhile, the ore kept moving. Every summer, when the ice melted, ore ships queued at Luleå and steamed south across the Baltic to Lübeck and Stettin. In some years, Swedish exports to Germany reached about ten million tonnes. Many of the ships were Swedish, and later in the war Swedish warships escorted them against Soviet submarines."
+ },
+ {
+  "id": 42,
+  "type": "say",
+  "params": {
+   "t": "THE PRICE AT SEA"
+  },
+  "text": "The ore route was not safe either. British aircraft and submarines hunted the ships on the Atlantic side, Soviet submarines in the Baltic. About seventy Swedish vessels were sunk during the war, and around two hundred sailors killed. In November 1944, a Soviet submarine torpedoed the Swedish passenger ship Hansa off Gotland. Eighty-four people died, among them children."
+ },
+ {
+  "id": 43,
+  "type": "say",
+  "params": {
+   "t": "WHAT SWEDEN GOT BACK"
+  },
+  "text": "Germany paid in what Sweden could no longer get anywhere else. Coal and coke to heat Swedish homes and fire Swedish furnaces. Chemicals, steel products, machinery. And gold. During the war, the Swedish central bank, the Riksbank, bought tens of tonnes of gold from Germany's Reichsbank. Some of it, it later turned out, had been looted from the central banks of occupied countries."
+ },
+ {
+  "id": 44,
+  "type": "foot",
+  "params": {
+   "q": "Reichsbank gold bars Nazi gold",
+   "tag": "THE REICHSBANK GOLD"
+  },
+  "text": "After the war, Sweden handed back gold that could be traced to the central banks of Belgium and the Netherlands, in 1949 and 1955, worth about fifteen million dollars at the time. Half a century later, a Swedish government commission went through the records. It concluded that, for most of the war, moral issues had been excessively disregarded."
+ },
+ {
+  "id": 45,
+  "type": "foot",
+  "params": {
+   "q": "Swedish factory industry ball bearings 1940s",
+   "tag": "GOTHENBURG · SKF"
+  },
+  "text": "There was a second Swedish product Germany could not easily do without. In Gothenburg stood the factories of SKF, the Swedish ball bearing company, whose engineer Sven Wingquist had invented the self-aligning ball bearing in 1907. Every aircraft engine, every tank, every U-boat needed thousands of precision bearings. SKF sold them to both sides."
+ },
+ {
+  "id": 46,
+  "type": "foot",
+  "params": {
+   "q": "Schweinfurt raid B-17 bombers 1943 ball bearing",
+   "tag": "SCHWEINFURT · 17 AUGUST 1943"
+  },
+  "text": "How much they mattered became clear in August 1943. American bombers attacked the ball bearing factories at Schweinfurt in Germany. Sixty B-17s were shot down, and more than five hundred airmen were killed or captured. In October they went back, and lost sixty bombers again. Every bearing the Germans could not make at Schweinfurt, they tried to buy from Sweden instead."
+ },
+ {
+  "id": 47,
+  "type": "say",
+  "params": {
+   "t": "SWEDES IN GERMAN UNIFORM"
+  },
+  "text": "Not every Swede kept a neutral distance. Around two hundred and seventy Swedish men volunteered for the Waffen-SS and fought on the Eastern Front, against the policy of their own government. Roughly fifty of them were killed or went missing. Swedish intelligence watched the survivors for the rest of their lives. None was ever put on trial for serving."
+ },
+ {
+  "id": 48,
+  "type": "say",
+  "params": {
+   "t": "WHY NOT JUST TAKE IT?"
+  },
+  "text": "And this brings us back to the question. If Sweden mattered so much, why did Hitler not simply take it, as he took Norway? The answer starts with a calculation that any German planner could make. An invasion was a way to get Swedish ore and Swedish bearings. But Germany was already getting them, in quantity, delivered to its own ports, and paid for in coal."
+ },
+ {
+  "id": 49,
+  "type": "foot",
+  "params": {
+   "q": "Narvik destroyed harbour 1940 ore",
+   "tag": "THE LESSON OF NARVIK"
+  },
+  "text": "And war in the north had a price that Germany had already paid once. The fighting at Narvik wrecked the port and sank the ore ships in its harbour. Output at the Kiruna mine fell from about seven million tonnes in 1937 to around three million in 1940. A real war in Lapland would have meant blown bridges, flooded mines and burning harbours."
+ },
+ {
+  "id": 50,
+  "type": "foot",
+  "params": {
+   "q": "Swedish arms factory Bofors guns production",
+   "tag": "BOFORS · THE ARMS BOOM"
+  },
+  "text": "Swedish industry was also arming the country at a furious pace. Before the war, Sweden produced weapons worth a few tens of millions of kronor a year. During the war, output passed a billion kronor. The Bofors works turned out anti-aircraft guns. New aircraft factories were set up. Every month that Hitler waited, an invasion became more expensive."
+ },
+ {
+  "id": 51,
+  "type": "foot",
+  "params": {
+   "q": "Swedish soldiers skis winter exercise",
+   "tag": "THE COST OF A CAMPAIGN"
+  },
+  "text": "Then there was the Swedish army. By 1942 it had been reorganised, rearmed and spread across a huge country of forests, lakes and mountains. Taking it would not have been a one-day operation like Denmark. It would have tied down divisions Germany needed in Russia and Africa, in a country it would then have had to occupy and feed."
+ },
+ {
+  "id": 52,
+  "type": "say",
+  "params": {
+   "t": "THE CODE BREAKER"
+  },
+  "text": "Sweden also had an advantage that Germany did not know about. German messages between Berlin and Norway ran through cables on Swedish soil. In the early summer of 1940, a Swedish mathematician, Arne Beurling, broke the German teleprinter code in about two weeks, with pencil and paper. For much of the war, Stockholm could read what the Germans were planning."
+ },
+ {
+  "id": 53,
+  "type": "photo",
+  "params": {
+   "q": "Arne Beurling mathematician",
+   "cap": "Arne Beurling",
+   "orig": "Arne Beurling",
+   "sub": "Swedish mathematician who broke the German teleprinter cipher in 1940"
+  },
+  "text": "That mattered in moments of crisis, like February 1942, when German reinforcements poured into Norway and Stockholm feared it was the target. In fact, Hitler was worried about something else: an Allied landing in Norway. As long as Sweden stayed obliging and neutral, it was a barrier that protected Germany's northern flank for free."
+ },
+ {
+  "id": 54,
+  "type": "foot",
+  "params": {
+   "q": "Stalingrad 1943 German defeat surrender",
+   "tag": "STALINGRAD · FEBRUARY 1943"
+  },
+  "text": "Then the war turned. In February 1943, the German Sixth Army surrendered at Stalingrad. In North Africa, Rommel was retreating. For the first time, Sweden's leaders could imagine a world in which Germany lost. And for the first time, the German generals in Norway began to worry that Sweden might not stay obliging much longer."
+ },
+ {
+  "id": 55,
+  "type": "say",
+  "params": {
+   "t": "THE 1943 PLAN"
+  },
+  "text": "In 1943, German staff officers drew up plans for an attack on Sweden. The plans only became public in 1946, when the Soviet army newspaper revealed them. Historians still disagree about how serious they were. Some see a staff exercise. Others believe Hitler would have used them, if Sweden had joined the Allies."
+ },
+ {
+  "id": 56,
+  "type": "mapanim",
+  "params": {
+   "m": "m5"
+  },
+  "text": "Sweden did not join the Allies. But it began, carefully, to take its payments back. In the summer of 1943, Stockholm told Berlin that the transit traffic would have to end. On the fifth of August, it announced the decision publicly. From the twentieth of August 1943, the leave trains stopped. More than two million journeys had come to an end."
+ },
+ {
+  "id": 57,
+  "type": "foot",
+  "params": {
+   "q": "German occupation Denmark 1943",
+   "tag": "COPENHAGEN · AUTUMN 1943"
+  },
+  "text": "Weeks later came a test of a different kind. In Denmark, the Germans had taken direct control in August 1943. At the end of September, word leaked out that the country's Jews were about to be rounded up and deported. One of the people who heard the warning in time was Denmark's most famous scientist."
+ },
+ {
+  "id": 58,
+  "type": "photo",
+  "params": {
+   "q": "Niels Bohr physicist",
+   "cap": "Niels Bohr",
+   "orig": "Niels Bohr",
+   "sub": "Danish physicist, Nobel Prize 1922"
+  },
+  "text": "Niels Bohr, whose mother was Jewish, escaped across the Øresund to Sweden by boat. The British wanted to fly him straight to England and on to America, to work on the atomic bomb. Bohr refused to go. First, he demanded to see the king and the government. Sweden, he told them, must say publicly that it would take in Denmark's Jews."
+ },
+ {
+  "id": 59,
+  "type": "say",
+  "params": {
+   "t": "2 OCTOBER 1943"
+  },
+  "text": "On the second of October 1943, Swedish radio broadcast the government's answer. Sweden was ready to receive all of Denmark's Jews. Before the war, Sweden had turned many Jewish refugees away. Now the message was heard on the other side of the water, and it told Danes that if they could get people across, they would be safe."
+ },
+ {
+  "id": 60,
+  "type": "foot",
+  "params": {
+   "q": "Danish Jews fishing boats Sweden escape 1943",
+   "tag": "THE ØRESUND · OCTOBER 1943"
+  },
+  "text": "What followed was one of the great rescues of the war. Danish fishermen, students, doctors and policemen hid their neighbours and carried them across the strait at night, in fishing boats, rowing boats, even kayaks. In about three weeks, around seven thousand five hundred Jews and almost seven hundred of their non-Jewish relatives reached Sweden. Fewer than five hundred were caught."
+ },
+ {
+  "id": 61,
+  "type": "foot",
+  "params": {
+   "q": "Danish refugees arrive Sweden 1943",
+   "tag": "SWEDEN · REFUGEES"
+  },
+  "text": "Sweden had already taken in about half of Norway's Jews the year before, and tens of thousands of Norwegians who fled the occupation. Now its policy was changing in public. From 1943, Norwegian and Danish refugees were even trained in Swedish camps as so-called police troops, a cover for the soldiers who would one day go home to liberate their countries."
+ },
+ {
+  "id": 62,
+  "type": "say",
+  "params": {
+   "t": "THE BEARINGS DEAL"
+  },
+  "text": "The Allies pushed harder. In 1944, the American envoy Stanton Griffis arrived in Stockholm with an unusual offer: Washington would buy up the ball bearings SKF was selling to Germany. In June, the company agreed to cut its German shipments. In October 1944, SKF stopped all exports to Germany. Iron ore shipments through Luleå ended the same year."
+ },
+ {
+  "id": 63,
+  "type": "foot",
+  "params": {
+   "q": "V-2 rocket test launch 1944",
+   "tag": "BÄCKEBO · 13 JUNE 1944"
+  },
+  "text": "Sweden was now quietly helping the side that was winning. In June 1944, a German test rocket from Peenemünde went off course and exploded over a farm in southern Sweden. It was an early version of the V-2. The Swedes gathered up the wreckage and sent it to Britain for examination. In return, they received Spitfire aircraft."
+ },
+ {
+  "id": 64,
+  "type": "photo",
+  "params": {
+   "q": "Raoul Wallenberg",
+   "cap": "Raoul Wallenberg",
+   "orig": "Raoul Wallenberg",
+   "sub": "Swedish diplomat in Budapest, 1944"
+  },
+  "text": "In July 1944, a thirty-one-year-old Swedish businessman named Raoul Wallenberg arrived in Budapest as a diplomat. Hungary's Jews were being deported to Auschwitz. Wallenberg issued Swedish protective passports, rented buildings and declared them Swedish territory, and argued, bribed and bluffed with German and Hungarian officials. Thousands of people survived because of the papers he and other neutral diplomats handed out."
+ },
+ {
+  "id": 65,
+  "type": "say",
+  "params": {
+   "t": "17 JANUARY 1945"
+  },
+  "text": "On the seventeenth of January 1945, as the Red Army fought its way into Budapest, Soviet agents detained Wallenberg. He was never seen in freedom again. Moscow later claimed he had died of a heart attack in a Soviet prison in 1947. Many historians believe he was executed. For decades, critics argued that Sweden did not push the Soviet Union hard enough for its own diplomat."
+ },
+ {
+  "id": 66,
+  "type": "photo",
+  "params": {
+   "q": "Folke Bernadotte",
+   "cap": "Folke Bernadotte",
+   "orig": "Folke Bernadotte",
+   "sub": "Vice-president of the Swedish Red Cross"
+  },
+  "text": "In the last months of the war, another Swede went to Germany. Count Folke Bernadotte, the king's nephew and vice-president of the Swedish Red Cross, negotiated directly with Heinrich Himmler. He asked for the release of Scandinavian prisoners from the concentration camps. Himmler, already looking for a way to save himself, gradually agreed."
+ },
+ {
+  "id": 67,
+  "type": "foot",
+  "params": {
+   "q": "White Buses Swedish Red Cross 1945 prisoners",
+   "tag": "THE WHITE BUSES · SPRING 1945"
+  },
+  "text": "In March and April 1945, a convoy of buses painted white, with red crosses on the roofs, drove into collapsing Germany. About three hundred Swedish volunteers brought out more than fifteen thousand prisoners. Roughly half were Norwegians and Danes. The other half were of other nationalities, including many women from Ravensbrück. After the surrender, thousands more were carried to Sweden by ship."
+ },
+ {
+  "id": 68,
+  "type": "say",
+  "params": {
+   "t": "OPERATION SAVE DENMARK"
+  },
+  "text": "By the spring of 1945, the neutral country was even planning an invasion of its own. The Swedish army prepared an operation called Rädda Danmark, Save Denmark, to cross the Øresund and help liberate Danish territory if the Germans there refused to surrender. American aircraft were already using Swedish airfields. In the end, the German forces in Denmark surrendered, and the plan was never needed."
+ },
+ {
+  "id": 69,
+  "type": "foot",
+  "params": {
+   "q": "liberation Norway May 1945 crowds",
+   "tag": "MAY 1945"
+  },
+  "text": "On the eighth of May 1945, the war in Europe ended. Norwegian troops trained in Sweden crossed the border into a free Norway. King Haakon came home to Oslo in June. Sweden had come through six years of world war without a single battle on its soil. Its cities stood. Its factories were intact, and ready to sell to a Europe that had to rebuild everything."
+ },
+ {
+  "id": 70,
+  "type": "say",
+  "params": {
+   "t": "THE LAST CONCESSION"
+  },
+  "text": "There was one last payment, made after the war was over. In January 1946, under Soviet pressure, Sweden handed over to the Soviet Union more than two thousand three hundred German soldiers and about a hundred and forty-six soldiers from the Baltic states who had served in German uniform and fled to Sweden. Several of them killed themselves rather than go. Even peace had a price."
+ },
+ {
+  "id": 71,
+  "type": "say",
+  "params": {
+   "t": "JERUSALEM · 1948"
+  },
+  "text": "Bernadotte's story did not end well either. In 1948, the United Nations sent him to mediate between the new state of Israel and its Arab neighbours. On the seventeenth of September 1948, he was shot dead in Jerusalem by members of the Jewish underground group Lehi, who opposed his peace plan."
+ },
+ {
+  "id": 72,
+  "type": "say",
+  "params": {
+   "t": "THE VERDICT"
+  },
+  "text": "So why did Hitler never invade Sweden? Not because Sweden was too strong for him. In 1940 and 1941, it was not. He never invaded because, for the years when he could have done it, Sweden gave him the ore, the railways, the bearings and even the passage of an armed division, without a single German soldier having to die for any of it."
+ },
+ {
+  "id": 73,
+  "type": "say",
+  "params": {
+   "t": "WHAT IT COST"
+  },
+  "text": "Sweden paid for its survival in compromises. Two million German soldiers' journeys across its land. Ore that went into the steel of German tanks and U-boats. Gold it should have asked more questions about. And when Germany was losing, it paid back part of that debt in another currency: the Danish Jews, the Norwegian soldiers, Wallenberg's passports and the white buses."
+ },
+ {
+  "id": 74,
+  "type": "photo",
+  "params": {
+   "q": "Winston Churchill 1944 portrait",
+   "cap": "Winston Churchill",
+   "orig": "Winston Churchill",
+   "sub": "Prime Minister of the United Kingdom, 1940–1945"
+  },
+  "text": "Winston Churchill, who had wanted to seize the ore in 1940, never forgave Sweden. He wrote that it had ignored the greater moral issues of the war and played both sides for profit. Swedes answered that Britain, from behind its sea, had never had to choose between compromise and occupation. Both things can be true at the same time."
+ },
+ {
+  "id": 75,
+  "type": "foot",
+  "params": {
+   "q": "Kiruna iron ore train Lapland",
+   "tag": "KIRUNA · TODAY"
+  },
+  "text": "The ore trains still run from Kiruna to Narvik, past the same mountains and the same frozen lakes. The mine has grown so deep that the town itself is being moved, house by house, to stop it from falling into the earth. Sweden stayed out of the war. But the bill for staying out was paid, all the same, in ore, in trains, and in conscience."
+ }
+]
