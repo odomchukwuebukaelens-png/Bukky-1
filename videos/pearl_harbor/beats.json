@@ -498,7 +498,7 @@
  },
  {
   "id": 64,
-  "type": "photo",
+  "type": "foot",
   "params": {
    "t": "THE THREAT"
   },
@@ -522,9 +522,12 @@
  },
  {
   "id": 67,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "t": "A SECRET"
+   "t": "A SECRET",
+   "cap": "William F. Friedman",
+   "orig": "William Frederick Friedman",
+   "sub": "U.S. Army cryptanalyst"
   },
   "text": "Hull had an advantage Nomura did not know about. In 1940, a team of American army cryptanalysts led by William Friedman had broken Japan's top diplomatic cipher, which the Americans called Purple. They even built copies of the Japanese cipher machine. The decoded messages were given the code name MAGIC. Hull often read Tokyo's instructions to Nomura before Nomura had delivered them."
  },
@@ -590,7 +593,7 @@
  },
  {
   "id": 76,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "t": "THE OPERATION"
   },
@@ -708,8 +711,12 @@
  },
  {
   "id": 91,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Hitokappu Bay, November 1941",
+   "orig": "単冠湾",
+   "sub": "the strike force at anchor in the Kuril Islands"
+  },
   "text": "But the decision did not wait for the Hull Note. On the morning of the twenty-sixth of November, Japan time, before Hull had even handed over his document, a fleet of six aircraft carriers, two battleships, cruisers, destroyers and tankers left a remote, frozen anchorage called Hitokappu Bay, in the Kuril Islands north of Japan. It was commanded by Admiral Chuichi Nagumo."
  },
  {
@@ -890,7 +897,7 @@
  },
  {
   "id": 116,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "t": "WHAT THEY MISSED"
   },
@@ -976,7 +983,7 @@
  },
  {
   "id": 129,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "t": "OPERATION VENGEANCE"
   },
@@ -1040,14 +1047,22 @@
  },
  {
   "id": 138,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Mitsuo Fuchida",
+   "orig": "淵田美津雄",
+   "sub": "leader of the air attack on Pearl Harbor"
+  },
   "text": "And Mitsuo Fuchida, the man who sent the signal tora, tora, tora? He survived the war, partly because an attack of appendicitis kept him out of the air at Midway. After the war, he converted to Christianity, became an evangelist and travelled across the United States, preaching forgiveness to the people whose fleet he had attacked. He died in 1976."
  },
  {
   "id": 139,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Pearl Harbor today",
+   "orig": "USS Arizona Memorial",
+   "sub": "built over the wreck of the Arizona"
+  },
   "text": "Today, the Missouri is moored at Pearl Harbor, a few hundred metres from the white memorial built over the wreck of the Arizona. The beginning and the end of America's war with Japan lie almost side by side. And from the hull of the Arizona, more than eighty years later, small drops of oil still rise to the surface, one by one, and spread across the water."
  }
 ]
