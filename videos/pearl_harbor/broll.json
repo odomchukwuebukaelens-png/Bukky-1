@@ -209,9 +209,15 @@
  "10": {
   "foot": [
    "kye45.mp4",
-   2372
+   883
   ],
   "more": [
+   {
+    "foot": [
+     "kye45.mp4",
+     2372
+    ]
+   },
    {
     "foot": [
      "kye45.mp4",
@@ -249,11 +255,20 @@
   ]
  },
  "15": {
-  "file": "r_art_Portrait_of_Yamamoto_Isoroku_cropped_jpg.jpg",
-  "title": "File:Portrait of Yamamoto Isoroku (cropped).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku_(cropped).jpg",
+  "file": "a_Isoroku_Yamamoto_1.jpg",
+  "title": "File:Isoroku Yamamoto visiting the Tajima House.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Isoroku_Yamamoto_visiting_the_Tajima_House.jpg",
   "license": "Public domain",
-  "artist": "Unknown authorUnknown author"
+  "artist": "Unknown photographer",
+  "more": [
+   {
+    "file": "r_art_Portrait_of_Yamamoto_Isoroku_cropped_jpg.jpg",
+    "title": "File:Portrait of Yamamoto Isoroku (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku_(cropped).jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author"
+   }
+  ]
  },
  "16": {
   "file": "r_art_Theodore_Roosevelt_by_the_Pach_Bros_4x5_cropped_3_jpg.jpg",
@@ -395,9 +410,15 @@
  "24": {
   "foot": [
    "prelude42.mp4",
-   1414
+   1403
   ],
   "more": [
+   {
+    "foot": [
+     "prelude42.mp4",
+     1414
+    ]
+   },
    {
     "foot": [
      "prelude42.mp4",
@@ -538,6 +559,13 @@
   ],
   "more": [
    {
+    "file": "loc_lytton_0.jpg",
+    "title": "Lord Lytton",
+    "page": "http://www.loc.gov/item/92512484/",
+    "license": "Public domain (no known restrictions)",
+    "artist": "Library of Congress"
+   },
+   {
     "foot": [
      "china44.mp4",
      893
@@ -548,7 +576,7 @@
  "32": {
   "foot": [
    "prelude42.mp4",
-   2502.34
+   2500
   ],
   "more": [
    {
@@ -567,11 +595,18 @@
   ]
  },
  "33": {
-  "foot": [
-   "kye45.mp4",
-   1041
-  ],
+  "file": "loc_inukai_0.jpg",
+  "title": "Inukai, Togo or Goto, Shidehara, and Slevack",
+  "page": "http://www.loc.gov/item/2014718254/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Bain News Service / Library of Congress",
   "more": [
+   {
+    "foot": [
+     "kye45.mp4",
+     1041
+    ]
+   },
    {
     "foot": [
      "kye45.mp4",
@@ -811,11 +846,18 @@
   ]
  },
  "44": {
-  "foot": [
-   "prelude42.mp4",
-   1475
-  ],
+  "file": "loc_fdr37_0.jpg",
+  "title": "[President Franklin Delano Roosevelt delivering his inaugural address on the east portico of the U.S. Capitol, January 20, 1937]",
+  "page": "http://www.loc.gov/item/00650974/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Library of Congress",
   "more": [
+   {
+    "foot": [
+     "prelude42.mp4",
+     1475
+    ]
+   },
    {
     "foot": [
      "prelude42.mp4",
@@ -845,12 +887,18 @@
   ]
  },
  "47": {
-  "file": "r_art_Greater_East_Asia_Conference_JPG.jpg",
-  "title": "File:Greater East Asia Conference.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Greater_East_Asia_Conference.JPG",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
+  "foot": [
+   "prelude42.mp4",
+   2729
+  ],
   "more": [
+   {
+    "file": "r_art_Greater_East_Asia_Conference_JPG.jpg",
+    "title": "File:Greater East Asia Conference.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Greater_East_Asia_Conference.JPG",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author"
+   },
    {
     "foot": [
      "jpnsing42.mp4",
@@ -973,11 +1021,18 @@
   ]
  },
  "56": {
-  "foot": [
-   "kye45.mp4",
-   3030
-  ],
+  "file": "a_Fumimaro_Konoe_1.jpg",
+  "title": "File:Fumimaro Konoe suit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_suit.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
   "more": [
+   {
+    "foot": [
+     "kye45.mp4",
+     3030
+    ]
+   },
    {
     "foot": [
      "jpnnews42.mp4",
@@ -997,6 +1052,13 @@
      "dec7_43.mp4",
      128
     ]
+   },
+   {
+    "file": "loc_richardson_0.jpg",
+    "title": "New Navy Navigation Chief takes oath. Washington, D.C., June 11. Rear Admiral J.O. Richardson, recently named Chief of the Navy Bureau of Navigation,",
+    "page": "http://www.loc.gov/item/2016873684/",
+    "license": "Public domain (no known restrictions)",
+    "artist": "Harris & Ewing / Library of Congress"
    },
    {
     "foot": [
@@ -1028,14 +1090,30 @@
  },
  "60": {
   "foot": [
-   "jpnph42.mp4",
-   10
+   "wcta45.mp4",
+   3585
+  ],
+  "more": [
+   {
+    "foot": [
+     "jpnph42.mp4",
+     10
+    ]
+   }
   ]
  },
  "61": {
   "foot": [
-   "china44.mp4",
-   2365
+   "chinawar.mp4",
+   30
+  ],
+  "more": [
+   {
+    "foot": [
+     "china44.mp4",
+     2365
+    ]
+   }
   ]
  },
  "62": {
@@ -1080,8 +1158,16 @@
  },
  "64": {
   "foot": [
-   "prelude42.mp4",
-   2091
+   "kye45.mp4",
+   3045
+  ],
+  "more": [
+   {
+    "foot": [
+     "prelude42.mp4",
+     2091
+    ]
+   }
   ]
  },
  "65": {
@@ -1298,8 +1384,16 @@
  },
  "78": {
   "foot": [
-   "wcta45.mp4",
-   2610
+   "kye45.mp4",
+   990
+  ],
+  "more": [
+   {
+    "foot": [
+     "wcta45.mp4",
+     2610
+    ]
+   }
   ]
  },
  "79": {
@@ -1363,11 +1457,18 @@
   ]
  },
  "82": {
-  "foot": [
-   "kye45.mp4",
-   505
-  ],
+  "file": "a_Emperor_Meiji_1.jpg",
+  "title": "File:Black and white portrait of emperor Meiji of Japan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_and_white_portrait_of_emperor_Meiji_of_Japan.jpg",
+  "license": "Public domain",
+  "artist": "Takagi Haisui",
   "more": [
+   {
+    "foot": [
+     "kye45.mp4",
+     505
+    ]
+   },
    {
     "foot": [
      "ourenemy43.mp4",
@@ -1388,6 +1489,13 @@
    3476
   ],
   "more": [
+   {
+    "file": "loc_tojo_0.jpg",
+    "title": "The three horsemen",
+    "page": "http://www.loc.gov/item/97513117/",
+    "license": "Public domain (no known restrictions)",
+    "artist": "Library of Congress"
+   },
    {
     "foot": [
      "kye45.mp4",
@@ -1507,8 +1615,16 @@
  },
  "93": {
   "foot": [
-   "chinawar.mp4",
-   16
+   "kye45.mp4",
+   452
+  ],
+  "more": [
+   {
+    "foot": [
+     "chinawar.mp4",
+     16
+    ]
+   }
   ]
  },
  "94": {
@@ -1800,9 +1916,18 @@
   ]
  },
  "111": {
-  "foot": [
-   "dec7_43.mp4",
-   863
+  "file": "a_Husband_E_Kimmel_2.jpg",
+  "title": "File:Lt. General Walter Short with Lord Louis Mountbatten, Admiral Husband Kimmel, Major General Frederick Martin and Rear Admiral (408eb16c-ce63-87f8-673b-6dbf87ab7c5f).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lt._General_Walter_Short_with_Lord_Louis_Mountbatten,_Admiral_Husband_Kimmel,_Major_General_Frederick_Martin_and_Rear_Admiral_(408eb16c-ce63-87f8-673b-6dbf87ab7c5f).jpg",
+  "license": "Public domain",
+  "artist": "NPS Photo",
+  "more": [
+   {
+    "foot": [
+     "dec7_43.mp4",
+     863
+    ]
+   }
   ]
  },
  "112": {
@@ -1940,6 +2065,13 @@
      "bignews41.mp4",
      386.5
     ]
+   },
+   {
+    "file": "loc_rankin_0.jpg",
+    "title": "Jeannette Rankin",
+    "page": "http://www.loc.gov/item/2014704009/",
+    "license": "Public domain (no known restrictions)",
+    "artist": "Bain News Service / Library of Congress"
    }
   ]
  },
@@ -2135,11 +2267,11 @@
   ]
  },
  "131": {
-  "file": "loc_short_1.jpg",
-  "title": "Birthday of confederate hero observed. Washington, D.C., June 4. The 130th anniversary of the birth of Jefferson Davis, president of the short lived w",
-  "page": "http://www.loc.gov/item/2016873668/",
-  "license": "Public domain (no known restrictions)",
-  "artist": "Harris & Ewing / Library of Congress",
+  "file": "a_Walter_Short_1.jpg",
+  "title": "File:Commission - From Foreign Nations - Belgium - Soldiers - Belgian soldiers parade in New York - NARA - 26431766.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Commission_-_From_Foreign_Nations_-_Belgium_-_Soldiers_-_Belgian_soldiers_parade_in_New_York_-_NARA_-_26431766.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author or not provided",
   "more": [
    {
     "foot": [

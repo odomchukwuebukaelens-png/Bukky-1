@@ -620,7 +620,9 @@ async function render(t) {
   const gg = BG.getContext('2d'); gg.fillStyle = '#777'; gg.fillRect(0, 0, W, H);
   if (sat < 1) await drawTiles(proj, cam.s, cam, gg, 'g', true);
   const bg = BASE.getContext('2d');
-  if (sat > 0) { bg.fillStyle = '#0d1626'; bg.fillRect(0, 0, W, H); await drawTiles(proj, cam.s, cam, bg, 's'); }
+  if (sat > 0) { bg.fillStyle = '#0d1626'; bg.fillRect(0, 0, W, H); await drawTiles(proj, cam.s, cam, bg, 's');
+    // island close-ups: the satellite mosaic has flat grey no-data ocean around remote islands; keep only land plus a reef margin
+    if (cam.s > 20000) { const bp = d3.geoPath(proj, bg); bg.save(); bg.globalCompositeOperation = 'destination-in'; bg.beginPath(); bp(window.LAND); bg.fill(); bg.lineWidth = 26 * UI; bg.lineJoin = 'round'; bg.stroke(); bg.restore(); } }
   ctx.fillStyle = '#0b1322'; ctx.fillRect(0, 0, W, H);
   ctx.save(); ctx.beginPath(); path(window.LAND); ctx.clip(); ctx.drawImage(BG, 0, 0); ctx.restore();
   if (sat > 0) { ctx.save(); ctx.globalAlpha = sat; ctx.drawImage(BASE, 0, 0); ctx.fillStyle = 'rgba(0,0,0,0.08)'; ctx.fillRect(0, 0, W, H); ctx.restore(); }

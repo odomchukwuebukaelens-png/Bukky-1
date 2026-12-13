@@ -155,7 +155,7 @@ window.buildScenes = ({ C }) => {
     { seg: 'm6', cam: [['start', -157.98, 21.5, 52000], ['echo', -158.0, 21.62, 60000, 2.4], ['tyler', -157.95, 21.48, 52000, 2.2]],
       items: [
         yr('7 DECEMBER 1941 · 7:02 AM'),
-        lab('PEARL HARBOR', [-157.97, 21.33], 'start', 'end+0.5', { color: '#fff' }),
+        lab('PEARL HARBOR', [-157.97, 21.33], 'start', 'end+0.5'),
         ic('battleship', [-157.955, 21.37], 'start', 'end+0.5', { size: 64 }),
         ic('radar_dome', [-157.95, 21.68], 'radar', 'end+0.5', { size: 72 }), lab('OPANA POINT', [-157.95, 21.74], 'opana', 'end+0.5', { color: '#e8c547' }),
         arr([-158.1, 22.25], [-158.0, 21.8], 'echo', 'end+0.5', { width: 12 }),
@@ -167,7 +167,7 @@ window.buildScenes = ({ C }) => {
         co('"DON\'T WORRY ABOUT IT"', 'worry', 'end+0.5'),
       ] },
     // m7 — 7–8 December 1941: Malaya, Pearl Harbor, the Philippines, Hong Kong, Guam, Wake, Thailand
-    { seg: 'm7', cam: [['start', 150, 18, 650], ['philippines', 135, 15, 800, 2.6]],
+    { seg: 'm7', cam: [['start', 150, 18, 650], ['philippines', 140, 16, 760, 2.6]],
       items: [
         yr('7–8 DECEMBER 1941'),
         fill(['392', '158', '408', '410'], RED, 'start', 'end+0.5', { alpha: 0.6 }),

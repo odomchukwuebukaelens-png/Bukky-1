@@ -76,8 +76,12 @@
  },
  {
   "id": 10,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Emperor Meiji",
+   "orig": "明治天皇",
+   "sub": "reigned 1867–1912"
+  },
   "text": "The emperor became the sacred centre of the new state. Children bowed to his portrait at school. Soldiers were taught that their lives belonged to him, and that dying for him was the highest honour. Crucially, the new constitution of 1889 made the army and navy answer to the emperor directly, not to the elected government. That one detail would matter enormously fifty years later."
  },
  {
@@ -186,9 +190,12 @@
  },
  {
   "id": 24,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "t": "5 5 3"
+   "t": "5 5 3",
+   "cap": "Washington, 1922",
+   "orig": "Washington Naval Conference",
+   "sub": "Britain, the United States, Japan, France and Italy"
   },
   "text": "Meanwhile, the world's navies had agreed to stop an arms race. At a conference in Washington in 1922, Britain, the United States and Japan accepted limits on their battleships in the ratio five, five, three. Japan would have three ships for every five British and five American. Many Japanese officers saw it as yet another insult, a permanent second place written into international law."
  },
@@ -360,9 +367,12 @@
  },
  {
   "id": 47,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "t": "A NEW ORDER"
+   "t": "A NEW ORDER",
+   "cap": "Fumimaro Konoe",
+   "orig": "近衛文麿",
+   "sub": "Prime Minister of Japan"
   },
   "text": "Japan's leaders began to dress up the war in grand language. In 1938, Prime Minister Konoe announced a New Order in East Asia. Two years later, it became the Greater East Asia Co-Prosperity Sphere: Asia for the Asians, freed from Western empires, under Japanese leadership. In practice, it meant Japanese control of Asia's raw materials, and Japanese rule over its peoples."
  },
@@ -454,7 +464,7 @@
  },
  {
   "id": 60,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "t": "THE IDEA"
   },
@@ -462,8 +472,12 @@
  },
  {
   "id": 61,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Minoru Genda",
+   "orig": "源田実",
+   "sub": "air staff officer, Imperial Japanese Navy"
+  },
   "text": "To work out the details, Yamamoto turned to a young aviator called Minoru Genda, one of the navy's most brilliant air tacticians. Genda's draft was bold. Use all six of Japan's large fleet carriers together, as one striking force, something no navy had ever done. Attack at dawn, with torpedo bombers, dive bombers and high-level bombers in waves. Go after the carriers and battleships first."
  },
  {
@@ -484,7 +498,7 @@
  },
  {
   "id": 64,
-  "type": "foot",
+  "type": "photo",
   "params": {
    "t": "THE THREAT"
   },
@@ -592,8 +606,12 @@
  },
  {
   "id": 78,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Prince Fumimaro Konoe",
+   "orig": "近衛文麿",
+   "sub": "Prime Minister, 1937–39 and 1940–41"
+  },
   "text": "The prime minister, Prince Fumimaro Konoe, was an aristocrat, tall, elegant, intelligent and weak. He had presided over the start of the China war and the alliance with Hitler. Now, frightened by where things were heading, he made a dramatic offer. He proposed to meet Roosevelt personally, face to face, perhaps in Alaska or Hawaii, to settle everything at a summit."
  },
  {
@@ -704,7 +722,7 @@
  },
  {
   "id": 93,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "The talks did not succeed. On the first of December 1941, at a final imperial conference, Tojo told the emperor that Japan had no choice but to go to war, to defend its existence. Hirohito said nothing. The decision was approved. The next day, Yamamoto sent a short coded signal to Nagumo's fleet: Climb Mount Niitaka, one two zero eight. The attack would go ahead on the eighth of December, Japan time."
  },

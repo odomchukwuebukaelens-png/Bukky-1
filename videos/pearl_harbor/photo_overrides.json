@@ -1,4 +1,11 @@
 {
+ "10": {
+  "file": "a_Emperor_Meiji_0.jpg",
+  "title": "File:Emperor-Meiji-British-Museum2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Emperor-Meiji-British-Museum2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Christelle Molinié"
+ },
  "16": {
   "file": "loc_portsmouth_0.jpg",
   "title": "Japanese Envoys, staff and correspondents, Peace Conference, Portsmouth, 1905",
@@ -20,6 +27,13 @@
   "license": "Public domain (no known restrictions)",
   "artist": "Bain News Service / Library of Congress"
  },
+ "24": {
+  "file": "loc_navalconf_0.jpg",
+  "title": "[The Conference on Limitation of Armaments, Washington, D.C.]",
+  "page": "http://www.loc.gov/item/2016886511/",
+  "license": "Public domain (no known restrictions)",
+  "artist": "Harris & Ewing / Library of Congress"
+ },
  "32": {
   "file": "r_art_Plenipotentiary_Matsuoka_Yosuke_circa_1933_cropped_b_2_jpg.jpg",
   "title": "File:Plenipotentiary Matsuoka Yosuke circa 1933 (cropped)(b)(2)).jpg",
@@ -28,11 +42,18 @@
   "artist": "Unknown authorUnknown author"
  },
  "37": {
-  "file": "loc_hirohito_0.jpg",
-  "title": "Hirohito",
-  "page": "http://www.loc.gov/item/2016680302/",
-  "license": "Public domain (no known restrictions)",
-  "artist": "Library of Congress"
+  "file": "a_Hirohito_0.jpg",
+  "title": "File:Hirohito in dress uniform (cropped 2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform_(cropped_2).jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "47": {
+  "file": "a_Fumimaro_Konoe_0.jpg",
+  "title": "File:Fumimaro Konoe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe.jpg",
+  "license": "Public domain",
+  "artist": "内閣情報部"
  },
  "58": {
   "file": "a_Husband_E_Kimmel_0.jpg",
@@ -40,6 +61,27 @@
   "page": "https://commons.wikimedia.org/wiki/File:NH_50266_Rear_Admiral_Husband_E._Kimmel,_USN,_Commander,_Cruiser_Division_Seven_(COMCRUDIV_7).jpg",
   "license": "Public domain",
   "artist": "US, Naval History and Heritage Command"
+ },
+ "60": {
+  "file": "a_Isoroku_Yamamoto_0.jpg",
+  "title": "File:Yamamoto-Isoroku.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yamamoto-Isoroku.jpg",
+  "license": "Public domain",
+  "artist": "The Advance in Nippon 画報 躍進之日本 (Gaho Yakushin no Nihon)"
+ },
+ "61": {
+  "file": "a_Minoru_Genda_0.jpg",
+  "title": "File:Minoru Genda.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Minoru_Genda.jpg",
+  "license": "Public domain",
+  "artist": "Imperial Japanese Navy"
+ },
+ "64": {
+  "file": "a_Isoroku_Yamamoto_2.jpg",
+  "title": "File:Portrait of Yamamoto Isoroku.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
  },
  "65": {
   "file": "loc_nomura_0.jpg",
@@ -55,6 +97,13 @@
   "license": "Public domain (no known restrictions)",
   "artist": "Harris & Ewing / Library of Congress"
  },
+ "78": {
+  "file": "a_Fumimaro_Konoe_2.jpg",
+  "title": "File:Fumimaro Konoe Cabinet 19370604.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_Cabinet_19370604.jpg",
+  "license": "Public domain",
+  "artist": "不明。"
+ },
  "84": {
   "file": "r_art_Hideki_Tojo_Portrait_1941_3x4_cropped_2_jpg.jpg",
   "title": "File:Hideki Tojo Portrait 1941 (3x4 cropped)(2).jpg",
@@ -62,12 +111,19 @@
   "license": "Public domain",
   "artist": "Unknown authorUnknown author"
  },
- "99": {
-  "file": "loc_short_0.jpg",
-  "title": "Foreign attaches observe New England war games Redford, N.Y. - Left to right during the U.S. Army war maneuvers and sham-battle invasion of New Englan",
-  "page": "http://www.loc.gov/item/2012647132/",
+ "93": {
+  "file": "loc_tojo_1.jpg",
+  "title": "The second anniversary of the Axis!... (so what?...)",
+  "page": "http://www.loc.gov/item/2003689132/",
   "license": "Public domain (no known restrictions)",
   "artist": "Library of Congress"
+ },
+ "99": {
+  "file": "a_Walter_Short_0.jpg",
+  "title": "File:Walter-short l.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walter-short_l.jpg",
+  "license": "Public domain",
+  "artist": "?"
  },
  "110": {
   "file": "loc_miller_0.jpg",
