@@ -6,7 +6,7 @@ os.chdir('/home/user/Bukky-1/videos/sweden')
 GAP = float(os.environ.get('GAP', '1.3'))
 beats = json.load(open('beats_orig.json'))
 META = {}
-for f in ('media/photos/loc.json', 'media/photos/art.json', 'media/photos/reuse.json'):
+for f in ('media/photos/loc.json', 'media/photos/art.json', 'media/photos/reuse.json', 'media/photos/euro.json'):
     if not os.path.exists(f): continue
     J = json.load(open(f))
     for k, v in J.items():
@@ -48,7 +48,7 @@ plan = {
  7: [F('OR', 10, 'THE ORE RAILWAY · NARVIK–KIRUNA–LULEÅ'), F('OR', 148), F('SE', 107), F('LA', 309)],
  9: [F('NS', 632), F('NS', 661), F('LA', 318), P('loc_raeder_0', cap=('Erich Raeder', 'Grand Admiral', 'commander of the German navy'))],
  10: [F('WW', 1136, 'THE BLOCKADE · SEPTEMBER 1939'), F('DV', 690), F('SE', 113.5), F('W39', 133)],
- 11: [P('w_Winston_Churchill', cap=('Winston Churchill', 'First Lord of the Admiralty', 'from September 1939')), F('DV', 700), F('LA', 330), P('loc_churchill2_0')],
+ 11: [P('w_Winston_Churchill', 'loc_churchill2_0', cap=('Winston Churchill', 'First Lord of the Admiralty', 'from September 1939')), F('DV', 700), F('LA', 330), F('W39', 150)],
  12: [F('FO', 705, 'SWEDEN · 1936'), F('FO', 488), F('FO', 169), F('FV', 1060)],
  13: [F('DV', 286), F('FO', 186), F('FI', 64)],
  # --- Winter War
@@ -73,7 +73,7 @@ plan = {
  # --- the leave trains
  33: [F('U2', 870, 'THE TRANSIT AGREEMENT · 8 JULY 1940'), F('U2', 856), F('U2', 1004.5)],
  34: [F('OR', 188), F('LA', 400), F('DV', 470), F('DV', 455)],
- 35: [P('w_Christian_G_nther', cap=('Christian Günther', 'Foreign Minister of Sweden', '1939–1945')), F('S41', 131), F('S41', 145), F('SE', 470)],
+ 35: [P('w_Christian_G_nther', 'e_Christian_G_nther_1', cap=('Christian Günther', 'Foreign Minister of Sweden', '1939–1945')), F('S41', 131), F('S41', 145), P('e_Christian_G_nther_2')],
  36: [F('BA', 8, 'OPERATION BARBAROSSA · 22 JUNE 1941'), F('BA', 16), F('BA', 22), F('U2', 895)],
  37: [F('NS', 720), F('WW', 768), F('FO', 728), F('FO', 711)],
  38: [P('w_Gustaf_V', cap=('Gustaf V', 'King of Sweden', 'reigned 1907–1950')), F('SE', 476), P('loc_gustaf_2')],
@@ -99,14 +99,14 @@ plan = {
  57: [F('DK', 95), F('DK', 139, 'DENMARK · AUGUST 1943'), F('DK', 155), F('DK', 500)],
  58: [P('loc_bohr_0', cap=('Niels Bohr', 'Danish physicist', 'escaped to Sweden, 29 September 1943')), F('DK', 485), P('loc_bohr_2')],
  59: [F('DK', 470), F('DK', 566), F('DK', 235), F('DK', 545)],
- 60: [P('w_Rescue_of_the_Danish_Jews', cap=('October 1943', 'Danish Jews crossing to Sweden', 'a fishing boat on the Øresund')), F('SE', 357), F('DK', 477), F('DK', 590)],
- 61: [F('NT', 55), F('NT', 72), F('SE', 755), F('FI', 721)],
+ 60: [P('e_danska_judar_1943_0', cap=('October 1943', 'the crossing to Sweden', 'Danish refugees on the Øresund')), F('SE', 357), F('DK', 590), P('e_danska_judar_1943_2', cap=('Helsingborg, October 1943', 'Danish refugees', 'arriving in Sweden'))],
+ 61: [P('e_danska_judar_1943_1'), F('NT', 55), F('NT', 72), F('SE', 755), F('FI', 721)],
  62: [F('WW', 241), F('TR', 179), F('SE', 626), F('LA', 343)],
  63: [F('V2', 2, 'BÄCKEBO · 13 JUNE 1944'), F('V2', 10.5), F('V2', 22), F('V2', 45)],
- 64: [P('w_Raoul_Wallenberg', cap=('Raoul Wallenberg', 'Swedish diplomat', 'Budapest, 1944')), F('BU', 80), F('AU', 80), F('BU', 176)],
+ 64: [(P('w_Raoul_Wallenberg', cap=('Raoul Wallenberg', 'Swedish diplomat', 'Budapest, 1944')) if os.path.exists('media/photos/w_Raoul_Wallenberg.jpg') else P('e_Raoul_Wallenberg_0', cap=('Raoul Wallenberg', 'Swedish diplomat in Budapest, 1944', 'his memorial in London'))), F('BU', 80), F('AU', 80), F('BU', 176)],
  65: [F('BR2', 2000, 'BUDAPEST · JANUARY 1945'), F('BR2', 2150), F('QU', 60), F('QU', 100)],
  66: [P('w_Folke_Bernadotte', cap=('Folke Bernadotte', 'vice-president of the Swedish Red Cross', 'Germany, 1945')), F('AU', 52), F('AU', 120)],
- 67: [P('w_White_Buses', cap=('The White Buses', 'Swedish Red Cross', 'spring 1945')), F('QU', 396), F('QU', 410), F('SE', 636)],
+ 67: [P('w_White_Buses', 'e_Bernadotte_1945_0', cap=('Folke Bernadotte', 'Swedish Red Cross', 'Helsingborg, 1945')), F('QU', 396), F('QU', 410), F('SE', 636)],
  68: [F('DK', 512), F('SE', 826), F('QU', 265), F('DK', 572)],
  # --- the end
  69: [F('NF', 40, 'OSLO · MAY 1945'), F('HK', 160), F('HK', 362, 'KING HAAKON VII · OSLO, 7 JUNE 1945'), F('HK', 436), F('GB', 232)],

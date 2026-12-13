@@ -80,8 +80,12 @@
  },
  {
   "id": 11,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Winston Churchill",
+   "orig": "First Lord of the Admiralty",
+   "sub": "from September 1939"
+  },
   "text": "Winston Churchill was then First Lord of the Admiralty. On the sixteenth of December 1939 he sent the cabinet a memo. Stopping the Norwegian ore supplies to Germany, he wrote, ranked as a major offensive operation of the war. No other measure gave so good a chance of shortening the conflict, and of preventing the vast slaughters to come."
  },
  {
@@ -246,8 +250,12 @@
  },
  {
   "id": 35,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Christian Günther",
+   "orig": "Foreign Minister of Sweden",
+   "sub": "1939–1945"
+  },
   "text": "The man who negotiated most of these concessions was the foreign minister, Christian Günther, a career diplomat with no party. His view was simple. Every concession was a payment that kept the German army out. What mattered was not whether a deal looked good in London. What mattered was whether Swedish towns were still standing at the end of the war."
  },
  {
@@ -433,13 +441,17 @@
  },
  {
   "id": 60,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "October 1943",
+   "orig": "the crossing to Sweden",
+   "sub": "Danish refugees on the Øresund"
+  },
   "text": "What followed was one of the great rescues of the war. Danish fishermen, students, doctors and policemen hid their neighbours and carried them across the strait at night, in fishing boats, rowing boats, even kayaks. In about three weeks, around seven thousand five hundred Jews and almost seven hundred of their non-Jewish relatives reached Sweden. Fewer than five hundred were caught."
  },
  {
   "id": 61,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "Sweden had already taken in about half of Norway's Jews the year before, and tens of thousands of Norwegians who fled the occupation. Now its policy was changing in public. From 1943, Norwegian and Danish refugees were even trained in Swedish camps as so-called police troops, a cover for the soldiers who would one day go home to liberate their countries."
  },
@@ -459,8 +471,12 @@
  },
  {
   "id": 64,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Raoul Wallenberg",
+   "orig": "Swedish diplomat",
+   "sub": "Budapest, 1944"
+  },
   "text": "In July 1944, a thirty-one-year-old Swedish businessman named Raoul Wallenberg arrived in Budapest as a diplomat. Hungary's Jews were being deported to Auschwitz. Wallenberg issued Swedish protective passports, rented buildings and declared them Swedish territory, and argued, bribed and bluffed with German and Hungarian officials. Thousands of people survived because of the papers he and other neutral diplomats handed out."
  },
  {
@@ -473,14 +489,22 @@
  },
  {
   "id": 66,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Folke Bernadotte",
+   "orig": "vice-president of the Swedish Red Cross",
+   "sub": "Germany, 1945"
+  },
   "text": "In the last months of the war, another Swede went to Germany. Count Folke Bernadotte, the king's nephew and vice-president of the Swedish Red Cross, negotiated directly with Heinrich Himmler. He asked for the release of Scandinavian prisoners from the concentration camps. Himmler, already looking for a way to save himself, gradually agreed."
  },
  {
   "id": 67,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Folke Bernadotte",
+   "orig": "Swedish Red Cross",
+   "sub": "Helsingborg, 1945"
+  },
   "text": "In March and April 1945, a convoy of buses painted white, with red crosses on the roofs, drove into collapsing Germany. About three hundred Swedish volunteers brought out more than fifteen thousand prisoners. Roughly half were Norwegians and Danes. The other half were of other nationalities, including many women from Ravensbrück. After the surrender, thousands more were carried to Sweden by ship."
  },
  {

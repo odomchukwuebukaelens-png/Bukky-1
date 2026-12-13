@@ -40,9 +40,10 @@
    },
    {
     "foot": [
-     "ufa502.mp4",
-     135.8
-    ]
+     "sweden_eastman.mp4",
+     454
+    ],
+    "cropb": 0.15
    },
    {
     "foot": [
@@ -199,16 +200,21 @@
  },
  "11": {
   "foot": [
-   "lappland1922.mp4",
-   330
+   "divide43.mp4",
+   700
   ],
   "more": [
    {
-    "file": "loc_churchill2_0.jpg",
-    "title": "Prime Minister Winston Churchill and Vice Admiral Lord Louis Mountbatten, Chief of Combined Operations, take a stroll between conferences with Preside",
-    "page": "http://www.loc.gov/item/2009632314/",
-    "license": "Public domain (no known restrictions)",
-    "artist": "Library of Congress"
+    "foot": [
+     "lappland1922.mp4",
+     330
+    ]
+   },
+   {
+    "foot": [
+     "war39.mp4",
+     150
+    ]
    }
   ]
  },
@@ -650,15 +656,21 @@
  "35": {
   "foot": [
    "sweden41.mp4",
-   145
+   131
   ],
   "more": [
    {
     "foot": [
-     "sweden_eastman.mp4",
-     470
-    ],
-    "cropb": 0.15
+     "sweden41.mp4",
+     145
+    ]
+   },
+   {
+    "file": "e_Christian_G_nther_2.jpg",
+    "title": "Utrikesminister (åren 1939-1945) Christian Günther porträtterad i ett arbetsrum.",
+    "page": "https://www.europeana.eu/item/91625/nomu_photo_NMAx0092774?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "license": "CC BY-SA 4.0",
+    "artist": "Gullers, K W"
    }
   ]
  },
@@ -696,8 +708,8 @@
    },
    {
     "foot": [
-     "folketsvarn40.mp4",
-     200
+     "forsvar36.mp4",
+     711
     ]
    }
   ]
@@ -705,7 +717,7 @@
  "38": {
   "foot": [
    "sweden_eastman.mp4",
-   477.04
+   476
   ],
   "cropb": 0.15,
   "more": [
@@ -976,7 +988,7 @@
    {
     "foot": [
      "sweden_eastman.mp4",
-     483.64
+     467.96
     ],
     "cropb": 0.15
    },
@@ -1106,25 +1118,40 @@
  },
  "60": {
   "foot": [
-   "denmark44.mp4",
-   477
+   "sweden_eastman.mp4",
+   357
   ],
+  "cropb": 0.15,
   "more": [
    {
     "foot": [
      "denmark44.mp4",
      590
     ]
+   },
+   {
+    "file": "e_danska_judar_1943_2.jpg",
+    "title": "scener, historiska",
+    "page": "https://www.europeana.eu/item/916116/HeM_delfotografi_417214?utm_source=api&utm_medium=api&utm_campaign=api2demo",
+    "license": "Public domain",
+    "artist": "Lindberg Foto"
    }
   ]
  },
  "61": {
   "foot": [
    "newsthrills40.mp4",
-   72
+   55
   ],
   "cropb": 0.15,
   "more": [
+   {
+    "foot": [
+     "newsthrills40.mp4",
+     72
+    ],
+    "cropb": 0.15
+   },
    {
     "foot": [
      "sweden_eastman.mp4",
@@ -1185,10 +1212,17 @@
  },
  "64": {
   "foot": [
-   "ausch8556.mp4",
+   "budapest30.mp4",
    80
   ],
+  "cropb": 0.12,
   "more": [
+   {
+    "foot": [
+     "ausch8556.mp4",
+     80
+    ]
+   },
    {
     "foot": [
      "budapest30.mp4",
@@ -1221,15 +1255,29 @@
  "66": {
   "foot": [
    "ausch8556.mp4",
-   120
+   52
+  ],
+  "more": [
+   {
+    "foot": [
+     "ausch8556.mp4",
+     120
+    ]
+   }
   ]
  },
  "67": {
   "foot": [
    "quisling45.mp4",
-   410
+   396
   ],
   "more": [
+   {
+    "foot": [
+     "quisling45.mp4",
+     410
+    ]
+   },
    {
     "foot": [
      "sweden_eastman.mp4",
@@ -1371,7 +1419,7 @@
    {
     "foot": [
      "sweden_eastman.mp4",
-     489.77
+     482.6
     ],
     "cropb": 0.15
    },
