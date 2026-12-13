@@ -108,6 +108,7 @@ Sources for the safe-zone figures:
   - Hitler (EN, special 50–55 min): 52:10
   - Switzerland (EN, special 50–55 min): 51:14
   - Pearl Harbor (EN, special 50–55 min): 54:02 (81% archive film)
+  - Sweden (EN, 25–30 min): 27:35 (93% archive film)
 
 ## Jewish series #6–#15 (EN, from 12 Dec 2026)
 Chosen after a YouTube view-count scan (most-viewed formats: "Why did X hate the Jews", famous names — Schindler,
