@@ -71,7 +71,7 @@ This documentary follows the ore from the mountain at Kiruna to the ports of Lul
 🎬 Archive film (public domain or archive release; Internet Archive, Filmarkivet.se / Swedish Film Institute, U.S. National Archives): UFA-Tonwoche 502 and Die Deutsche Wochenschau 508 (1940); Kampf um Norwegen – Feldzug 1940; Folkets värn och välfärd (1940); Över partierna – ett starkt försvar (1936); Ofotbanen ore railway film (1911); Lappland (1922); Kiruna (LKAB, 1913); Per Albins maning (1944); Din stad – en film om Göteborg (1942); Schweden (UFA, 1941); Schwedens Sündenfall (1945); Eastman Classroom Films: Sweden; Finland Fights (1940); News Thrills of 1940: Lightning War; The Case of the Tremendous Trifle (1943); Divide and Conquer, The Nazis Strike, The Battle of Russia (Why We Fight, 1943); The World at War (1942); Universal Newsreel and United News (1939–48); Denmark (1944), Norway liberated, the Quisling trial and King Haakon's return (NARA, 1945); Merkers gold (US Army, 1945); V-2 test film (1946); Budapest (1930); Auschwitz liberation film (1945)
 🖼 Photos: Library of Congress Prints & Photographs; Wikimedia Commons (public domain); Helsingborg Museum, Lindberg Foto (public domain, via Europeana); Nordiska museet, K W Gullers (CC BY-SA 4.0, via Europeana)
 🗺 Maps: Natural Earth; NASA Blue Marble; Sentinel-2 cloudless by EOX (CC BY 4.0)
-🎵 Music: MUSIC_CREDIT
+🎵 Music: "Dark Times", "Despair and Triumph", "Echoes of Time v2" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #WW2 #Sweden #Hitler #TheDebtOfWar
 ```
