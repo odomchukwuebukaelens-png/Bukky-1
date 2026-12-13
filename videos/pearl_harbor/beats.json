@@ -505,9 +505,12 @@
  },
  {
   "id": 64,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "t": "THE THREAT"
+   "t": "THE THREAT",
+   "cap": "Isoroku Yamamoto",
+   "orig": "山本五十六",
+   "sub": "Commander-in-Chief, Combined Fleet"
   },
   "text": "In October 1941, Yamamoto settled it. He let it be known that if the Pearl Harbor attack was not approved, he and his entire staff would resign. The navy could not afford to lose its most famous admiral on the eve of war. The chief of the Naval General Staff, Admiral Nagano Osami, gave way. The man who believed Japan could not win a long war had won the argument to start one."
  },
@@ -548,8 +551,12 @@
  },
  {
   "id": 69,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Yosuke Matsuoka",
+   "orig": "松岡洋右",
+   "sub": "with Hitler in Berlin, March 1941"
+  },
   "text": "In April 1941, Foreign Minister Matsuoka travelled to Europe. He met Hitler in Berlin, and on the way home he stopped in Moscow and signed a neutrality pact with Joseph Stalin. Japan's northern border with the Soviet Union was now secure. Stalin was so pleased that he came to the railway station in person to see Matsuoka off. Japan seemed free to turn south."
  },
  {
@@ -737,7 +744,11 @@
  {
   "id": 93,
   "type": "photo",
-  "params": {},
+  "params": {
+   "cap": "Hideki Tojo",
+   "orig": "東條英機",
+   "sub": "Prime Minister, with his cabinet"
+  },
   "text": "The talks did not succeed. On the first of December 1941, at a final imperial conference, Tojo told the emperor that Japan had no choice but to go to war, to defend its existence. Hirohito said nothing. The decision was approved. The next day, Yamamoto sent a short coded signal to Nagumo's fleet: Climb Mount Niitaka, one two zero eight. The attack would go ahead on the eighth of December, Japan time."
  },
  {
