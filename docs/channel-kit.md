@@ -106,6 +106,7 @@ Sources for the safe-zone figures:
   - Jewish #7 Inflation (EN): 31:11 (next must not be 31 min)
   - Jewish #10 Ford (EN): 30:10 (next must not be 30 min)
   - Hitler (EN, special 50–55 min): 52:10
+  - Switzerland (EN, special 50–55 min): 51:14
 
 ## Jewish series #6–#15 (EN, from 12 Dec 2026)
 Chosen after a YouTube view-count scan (most-viewed formats: "Why did X hate the Jews", famous names — Schindler,
