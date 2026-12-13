@@ -114,51 +114,42 @@
  "6": {
   "foot": [
    "kye45.mp4",
-   1632
+   1632.5
   ],
   "more": [
    {
     "foot": [
      "kye45.mp4",
-     1649
+     1648.2
     ]
-   },
-   {
-    "file": "loc_blackships_0.jpg",
-    "title": "The American expedition, under Commodore Perry, landing in Japan, July 14, 1853",
-    "page": "http://www.loc.gov/item/2014647410/",
-    "license": "Public domain (no known restrictions)",
-    "artist": "Library of Congress"
    }
   ]
  },
  "7": {
-  "file": "loc_perry_0.jpg",
-  "title": "The American expedition, under Commodore Perry, landing in Japan, July 14, 1853",
-  "page": "http://www.loc.gov/item/2014647410/",
-  "license": "Public domain (no known restrictions)",
-  "artist": "Library of Congress",
+  "foot": [
+   "kye45.mp4",
+   1574.2
+  ],
   "more": [
    {
     "foot": [
      "kye45.mp4",
-     1640
+     1641
     ]
    },
    {
     "foot": [
      "kye45.mp4",
-     1656
+     1656.4
     ]
    }
   ]
  },
  "8": {
-  "file": "loc_blackships_1.jpg",
-  "title": "Commo. Perry meeting the imperial Commissioners at Yokuhama",
-  "page": "http://www.loc.gov/item/95507967/",
-  "license": "Public domain (no known restrictions)",
-  "artist": "Library of Congress",
+  "foot": [
+   "china44.mp4",
+   1110
+  ],
   "more": [
    {
     "foot": [
@@ -215,13 +206,13 @@
    {
     "foot": [
      "kye45.mp4",
-     2372
+     2373.6
     ]
    },
    {
     "foot": [
      "kye45.mp4",
-     2385.56
+     2385.6
     ]
    }
   ]
@@ -304,7 +295,15 @@
  "17": {
   "foot": [
    "kye45.mp4",
-   693
+   1850
+  ],
+  "more": [
+   {
+    "foot": [
+     "kye45.mp4",
+     693
+    ]
+   }
   ]
  },
  "18": {
@@ -437,7 +436,7 @@
    {
     "foot": [
      "kye45.mp4",
-     2361.33
+     2368.1
     ]
    }
   ]
@@ -1131,6 +1130,26 @@
    }
   ]
  },
+ "59": {
+  "foot": [
+   "midway42.mp4",
+   566
+  ],
+  "more": [
+   {
+    "foot": [
+     "midway42.mp4",
+     612
+    ]
+   },
+   {
+    "foot": [
+     "jpnph42.mp4",
+     380
+    ]
+   }
+  ]
+ },
  "60": {
   "foot": [
    "wcta45.mp4",
@@ -1569,6 +1588,29 @@
    }
   ]
  },
+ "83": {
+  "file": "a_Konoe_cabinet_0.jpg",
+  "title": "File:Fumimaro Konoe and Hideki Tōjō 1941-10-20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_and_Hideki_T%C5%8Dj%C5%8D_1941-10-20.jpg",
+  "license": "Public domain",
+  "artist": "Unknown photographer",
+  "more": [
+   {
+    "file": "a_Kiyomizu_stage_0.jpg",
+    "title": "File:Kiyomizu-dera, Kyoto, November 2016 -01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Martin Falbisoner"
+   },
+   {
+    "file": "a_Kiyomizu_stage_1.jpg",
+    "title": "File:Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Martin Falbisoner"
+   }
+  ]
+ },
  "84": {
   "foot": [
    "kye45.mp4",
@@ -1932,9 +1974,15 @@
  "104": {
   "foot": [
    "jpnph42.mp4",
-   282
+   42
   ],
   "more": [
+   {
+    "foot": [
+     "jpnph42.mp4",
+     282
+    ]
+   },
    {
     "foot": [
      "arizona42.mp4",
@@ -2116,12 +2164,35 @@
   "foot": [
    "dec7_43.mp4",
    803.5
+  ],
+  "more": [
+   {
+    "foot": [
+     "wcta45.mp4",
+     3890
+    ]
+   }
   ]
  },
  "115": {
   "foot": [
    "dec7_43.mp4",
-   1052
+   1040
+  ],
+  "more": [
+   {
+    "foot": [
+     "dec7_43.mp4",
+     1052
+    ]
+   },
+   {
+    "file": "a_Sakamaki_HA19_1.jpg",
+    "title": "File:Attack on Pearl Harbor Japanese minisub.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Attack_on_Pearl_Harbor_Japanese_minisub.jpg",
+    "license": "Public domain",
+    "artist": "U.S. Naval History and Heritage Command Photograph NH 91333.[dead link]"
+   }
   ]
  },
  "116": {

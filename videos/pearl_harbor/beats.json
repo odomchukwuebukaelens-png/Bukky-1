@@ -132,9 +132,12 @@
  },
  {
   "id": 17,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "t": "HIBIYA"
+   "t": "HIBIYA",
+   "cap": "Tokyo, September 1905",
+   "orig": "日比谷焼打事件",
+   "sub": "the Hibiya riots"
   },
   "text": "When the terms were announced, crowds rioted in Tokyo's Hibiya Park. Police stations were burned and churches attacked. Many Japanese blamed the Americans for robbing them of their victory. It was a small thing at the time. But it planted an idea that grew for decades: that Japan won its wars on the battlefield and lost them at the conference table, to Western powers who did not want it to rise."
  },
@@ -458,8 +461,12 @@
  },
  {
   "id": 59,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Taranto, 11 November 1940",
+   "orig": "Battle of Taranto",
+   "sub": "the first all-aircraft attack on a fleet in harbour"
+  },
   "text": "On the night of the eleventh of November 1940, twenty-one slow, old-fashioned British biplanes took off from the aircraft carrier HMS Illustrious in the Mediterranean. They flew to the Italian naval base at Taranto and dropped torpedoes into the harbour. In a single night, they put three Italian battleships out of action, for the loss of two aircraft. Navies around the world studied the result. Japan's studied it most closely of all."
  },
  {
@@ -813,9 +820,12 @@
  },
  {
   "id": 104,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "t": "THE MIDGET SUBMARINE"
+   "t": "THE MIDGET SUBMARINE",
+   "cap": "USS Ward",
+   "orig": "USS Ward (DD-139)",
+   "sub": "fired the first American shots, 6:45 a.m."
   },
   "text": "At 6:45 that morning, an American destroyer, the USS Ward, fired on a small submarine trying to follow a ship into the entrance of Pearl Harbor. It was one of five Japanese midget submarines sent to join the attack. The Ward sank it and reported the action. The report crawled slowly up the chain of command. There had been false submarine alarms before."
  },
@@ -891,8 +901,12 @@
  },
  {
   "id": 115,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Kazuo Sakamaki",
+   "orig": "酒巻和男",
+   "sub": "the first Japanese prisoner of the war"
+  },
   "text": "One of the midget submarine officers, Ensign Kazuo Sakamaki, ran aground off the eastern side of Oahu. He swam ashore and collapsed on the beach, where he was found by an American soldier. Sakamaki became the first Japanese prisoner of the war. Ashamed that he had survived, he asked to be allowed to kill himself. Instead he spent the rest of the war in prison camps in America."
  },
  {
