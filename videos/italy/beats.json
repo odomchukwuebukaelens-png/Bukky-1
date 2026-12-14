@@ -2,15 +2,12 @@
  {
   "id": 0,
   "type": "foot",
-  "params": {
-   "q": "Rome Palazzo Venezia 1943 night",
-   "tag": "ROME · 24 JULY 1943 · 5:15 P.M."
-  },
+  "params": {},
   "text": "On a hot Saturday afternoon in July 1943, almost thirty men in black uniforms walked into the Palazzo Venezia in Rome. They were the Grand Council of Fascism, the highest body of Mussolini's regime. It had not met once since the war began. One of them carried hand grenades in his pockets. Several were not sure they would leave the building as free men."
  },
  {
   "id": 1,
-  "type": "say",
+  "type": "foot",
   "params": {
    "t": "2:30 A.M. · THE VOTE"
   },
@@ -18,7 +15,7 @@
  },
  {
   "id": 2,
-  "type": "say",
+  "type": "foot",
   "params": {
    "t": "VILLA SAVOIA · 25 JULY 1943"
   },
@@ -26,7 +23,7 @@
  },
  {
   "id": 3,
-  "type": "say",
+  "type": "foot",
   "params": {
    "t": "THE FIRST ALLY"
   },
@@ -43,7 +40,7 @@
  },
  {
   "id": 5,
-  "type": "say",
+  "type": "foot",
   "params": {
    "t": "THE USUAL ANSWER"
   },
@@ -52,75 +49,49 @@
  {
   "id": 6,
   "type": "foot",
-  "params": {
-   "q": "Mussolini crowd balcony 1930s",
-   "tag": "ROME · THE 1930s"
-  },
+  "params": {},
   "text": "In 1922, Benito Mussolini's Blackshirts marched on Rome. The army could have stopped them in a day. But King Victor Emmanuel refused to sign the order, and asked Mussolini to form a government instead. For the next twenty years, the King and the dictator ruled side by side: the crown gave Fascism its legitimacy, and Fascism left the crown in place."
  },
  {
   "id": 7,
   "type": "foot",
-  "params": {
-   "q": "Italian invasion of Ethiopia 1935",
-   "tag": "ETHIOPIA · 1935–1936"
-  },
+  "params": {},
   "text": "Mussolini wanted an empire. In October 1935, Italy invaded Ethiopia. The campaign was commanded in its decisive months by Marshal Pietro Badoglio, who used mustard gas against Ethiopian soldiers and villages. In May 1936, Italian troops entered Addis Ababa, and Mussolini proclaimed from his balcony that Italy had an empire again. The King took the title of Emperor of Ethiopia."
  },
  {
   "id": 8,
   "type": "foot",
-  "params": {
-   "q": "Hitler visit Italy 1938",
-   "tag": "ROME · MAY 1938"
-  },
+  "params": {},
   "text": "The League of Nations punished Italy with sanctions. Hitler did not. The two dictators drew closer: an axis in 1936, Mussolini's state visit to Germany in 1937, and Hitler's tour of Rome, Naples and Florence in May 1938, where Italy put on its greatest military parades to impress him. Mussolini told his people that the two regimes would march together."
  },
  {
   "id": 9,
-  "type": "photo",
-  "params": {
-   "q": "Galeazzo Ciano foreign minister",
-   "cap": "Galeazzo Ciano",
-   "orig": "Galeazzo Ciano",
-   "sub": "Foreign Minister of Italy, 1936–1943"
-  },
+  "type": "foot",
+  "params": {},
   "text": "On the twenty-second of May 1939, Mussolini's son-in-law and foreign minister, Galeazzo Ciano, signed the Pact of Steel in Berlin. It bound Italy to join any German war. Ciano signed it believing a promise he had been given: that Germany would not start a major war for at least three years. Italy's army, still worn out by Ethiopia and Spain, needed every one of them."
  },
  {
   "id": 10,
   "type": "foot",
-  "params": {
-   "q": "German invasion of Poland September 1939",
-   "tag": "1 SEPTEMBER 1939"
-  },
+  "params": {},
   "text": "Hitler invaded Poland three months later. Ciano was furious. In his diary, he wrote that the Germans had betrayed and lied to them. Mussolini could not go to war, and he could not admit it. So Rome sent Berlin a list of what Italy would need first: millions of tonnes of coal, steel, oil and rare metals. Ciano wrote that the list was enough to kill a bull, if a bull could read it."
  },
  {
   "id": 11,
   "type": "foot",
-  "params": {
-   "q": "Mussolini speech 1940",
-   "tag": "NON-BELLIGERENCE · 1939–1940"
-  },
+  "params": {},
   "text": "Germany could not supply it, and Italy declared itself a non-belligerent. For nine months, Mussolini watched from the side, humiliated. Then, in May 1940, Germany smashed through France in a few weeks. By June, it looked as if the war was almost over, and the spoils would be shared only by those who had fought."
  },
  {
   "id": 12,
   "type": "foot",
-  "params": {
-   "q": "Mussolini declares war 10 June 1940 balcony",
-   "tag": "ROME · 10 JUNE 1940"
-  },
+  "params": {},
   "text": "On the tenth of June 1940, Mussolini stepped onto his balcony and declared war on Britain and France. In private, he told Marshal Badoglio what he wanted from it. He only needed a few thousand dead, he said, so that he could sit at the peace conference as a man who had fought. He was planning for a war of weeks."
  },
  {
   "id": 13,
   "type": "foot",
-  "params": {
-   "q": "Italian troops Alps France June 1940",
-   "tag": "THE ALPS · JUNE 1940"
-  },
+  "params": {},
   "text": "The first battle set the pattern. Italy's attack on France through the Alps began only on the twenty-first of June, four days before the armistice. It stalled in the snow against French forts. Italy suffered more than six thousand casualties, a third of them from frostbite. The French lost fewer than five hundred men."
  },
  {
@@ -134,109 +105,77 @@
  {
   "id": 15,
   "type": "foot",
-  "params": {
-   "q": "Greek army 1940 mountains Albania",
-   "tag": "EPIRUS · OCTOBER 1940"
-  },
+  "params": {},
   "text": "Mussolini expected Greece to collapse in two weeks. Only days before the invasion, he had sent three hundred thousand soldiers home to bring in the harvest. The Greek dictator, Ioannis Metaxas, rejected the Italian ultimatum with three words: then it is war. Within weeks, the Greek army had thrown the Italians back into Albania, and held them there through a winter in the mountains."
  },
  {
   "id": 16,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Taranto attack 1940 Swordfish Italian fleet",
-   "tag": "TARANTO · 11 NOVEMBER 1940"
+   "cap": "Taranto",
+   "orig": "11–12 November 1940",
+   "sub": "the Italian fleet at anchor"
   },
   "text": "In November, twenty-one old British biplanes, Swordfish torpedo bombers, flew off an aircraft carrier at night and attacked the Italian fleet at anchor in Taranto. In one night, half of Italy's battleships were put out of action. The navy that Mussolini called the master of the Mediterranean would spend most of the war avoiding battle."
  },
  {
   "id": 17,
   "type": "foot",
-  "params": {
-   "q": "Italian prisoners Libya 1941 desert",
-   "tag": "LIBYA · DECEMBER 1940"
-  },
+  "params": {},
   "text": "Then came the desert. In December 1940, a British force of about thirty-six thousand men attacked an Italian army of a hundred and fifty thousand in Egypt and Libya. In two months, the British advanced eight hundred kilometres and took around a hundred and thirty thousand prisoners, including twenty-two generals. Columns of Italian prisoners stretched to the horizon."
  },
  {
   "id": 18,
   "type": "foot",
-  "params": {
-   "q": "German Afrika Korps arrives Tripoli 1941",
-   "tag": "TRIPOLI · FEBRUARY 1941"
-  },
+  "params": {},
   "text": "Hitler had to rescue his ally. German troops under Erwin Rommel landed in Libya. In the spring of 1941, German divisions conquered Greece in three weeks, and the Italian army in Albania was saved. From that moment, Italy fought as Germany's junior partner. In East Africa, there was no rescue. In May 1941, Emperor Haile Selassie returned to Addis Ababa, five years to the day after Badoglio's troops had marched in."
  },
  {
   "id": 19,
   "type": "foot",
-  "params": {
-   "q": "Italian soldiers Russian front 1942",
-   "tag": "THE EASTERN FRONT · 1941–1942"
-  },
+  "params": {},
   "text": "When Germany invaded the Soviet Union in June 1941, Mussolini insisted on sending an army of his own. Hitler had not asked for it. By the autumn of 1942, the Italian Eighth Army held a long stretch of the river Don, about two hundred and thirty-five thousand men, many of them mountain troops, with summer uniforms, mules and too few anti-tank guns."
  },
  {
   "id": 20,
   "type": "foot",
-  "params": {
-   "q": "Soviet winter offensive December 1942 Don retreat snow",
-   "tag": "THE DON · DECEMBER 1942"
-  },
+  "params": {},
   "text": "In December 1942, the Red Army attacked. The Italian line broke, and the retreat became a march through the snow at thirty degrees below zero. That winter, the Eighth Army lost almost eighty-eight thousand men, killed or missing. Many survivors came home with bitter stories of German units that had kept the trucks for themselves and left the Italians to walk."
  },
  {
   "id": 21,
   "type": "foot",
-  "params": {
-   "q": "El Alamein 1942 British desert offensive",
-   "tag": "EL ALAMEIN · NOVEMBER 1942"
-  },
+  "params": {},
   "text": "In the same weeks, the war in Africa was lost. In November 1942, the British broke through at El Alamein, and American and British armies landed in Morocco and Algeria. The Axis armies were squeezed into Tunisia. In May 1943, they surrendered there, about a quarter of a million German and Italian soldiers. Italy's empire in Africa was gone."
  },
  {
   "id": 22,
   "type": "foot",
-  "params": {
-   "q": "bomb damage Italian city 1943 Milan Turin",
-   "tag": "TURIN · MILAN · GENOA"
-  },
+  "params": {},
   "text": "The war also came home. From the autumn of 1942, British bombers hit Turin, Milan and Genoa. Hundreds of thousands of people left the cities each night to sleep in the countryside. Food was rationed so tightly that much of it was bought on the black market, at prices workers could not pay. Italians began to say openly what the radio would not."
  },
  {
   "id": 23,
   "type": "foot",
-  "params": {
-   "q": "Fiat factory workers Turin 1943",
-   "tag": "FIAT MIRAFIORI · MARCH 1943"
-  },
+  "params": {},
   "text": "In March 1943, workers at the Fiat Mirafiori plant in Turin went on strike. It was the first mass strike in Italy since the dictatorship took hold, and it spread to factories across the north. They were demanding bread and their bonus pay, but everyone understood what the strike meant. The regime no longer frightened its own workers."
  },
  {
   "id": 24,
   "type": "foot",
-  "params": {
-   "q": "Mussolini 1943 newsreel tired",
-   "tag": "ROME · FEBRUARY 1943"
-  },
+  "params": {},
   "text": "Mussolini was ill, with a stomach ulcer, and seemed exhausted. In February 1943, he dismissed almost his entire cabinet, including Ciano and the former ambassador to London, Dino Grandi. Ciano became ambassador to the Vatican, a perfect listening post. In April, Mussolini begged Hitler to make peace with Stalin and defend the Mediterranean instead. Hitler refused."
  },
  {
   "id": 25,
   "type": "foot",
-  "params": {
-   "q": "Casablanca conference Roosevelt Churchill January 1943",
-   "tag": "CASABLANCA · JANUARY 1943"
-  },
+  "params": {},
   "text": "And the Allies had closed the easy exit. At Casablanca in January 1943, Roosevelt and Churchill announced that they would accept nothing but unconditional surrender from Germany, Italy and Japan. For the men around the King, the question was no longer whether Italy should leave the war. It was how to leave it without being destroyed by the Germans."
  },
  {
   "id": 26,
   "type": "foot",
-  "params": {
-   "q": "Allied landing Sicily July 1943",
-   "tag": "SICILY · 10 JULY 1943"
-  },
+  "params": {},
   "text": "On the tenth of July 1943, American and British armies landed in Sicily. It was the largest seaborne invasion the world had yet seen. Many Italian coastal units melted away, and in some towns people greeted the invaders with fruit and wine. Within days, it was clear that Sicily would fall, and that the mainland would be next."
  },
  {
@@ -250,29 +189,22 @@
  {
   "id": 28,
   "type": "foot",
-  "params": {
-   "q": "Hitler Mussolini meeting 1943",
-   "tag": "FELTRE · 19 JULY 1943"
-  },
+  "params": {},
   "text": "On the nineteenth of July, Mussolini met Hitler at a villa near Feltre, in northern Italy. His generals had begged him to tell the Führer that Italy could not go on. Instead, Hitler talked for most of the morning, about willpower, about new weapons, about fighting to the end. Mussolini barely spoke. Then an aide brought him a message. Rome was being bombed."
  },
  {
   "id": 29,
   "type": "foot",
-  "params": {
-   "q": "Rome bombing San Lorenzo July 1943 Pope",
-   "tag": "ROME · SAN LORENZO · 19 JULY 1943"
-  },
+  "params": {},
   "text": "That morning, hundreds of American bombers had attacked the railway yards of Rome. Bombs fell on the working-class district of San Lorenzo, and more than a thousand people were killed. Pope Pius the Twelfth went to the ruins and stood among the crowd with his white cassock stained with blood. Mussolini flew back to Rome having asked for nothing."
  },
  {
   "id": 30,
   "type": "photo",
   "params": {
-   "q": "Dino Grandi",
    "cap": "Dino Grandi",
-   "orig": "Dino Grandi",
-   "sub": "President of the Fascist Chamber, former ambassador in London"
+   "orig": "president of the Chamber",
+   "sub": "former ambassador in London"
   },
   "text": "Two conspiracies were now moving at the same time. One was among the Fascist leaders themselves. Dino Grandi, a founder of the movement and a former ambassador in London, wrote a motion for the Grand Council. It asked the King to take back the supreme command of the army, which Mussolini had held since 1940. Grandi showed it to Mussolini beforehand. The Duce did not stop him."
  },
@@ -280,96 +212,72 @@
   "id": 31,
   "type": "photo",
   "params": {
-   "q": "King Victor Emmanuel III of Italy",
-   "cap": "King Victor Emmanuel III",
-   "orig": "Vittorio Emanuele III",
-   "sub": "King of Italy, 1900–1946"
+   "cap": "Victor Emmanuel III",
+   "orig": "King of Italy",
+   "sub": "aged 73 in 1943"
   },
   "text": "The other conspiracy was at court. Around the King, the minister of the royal household and the new army chief, General Vittorio Ambrosio, had already planned the arrest. Victor Emmanuel was seventy-three, small, cautious and silent. He had kept Mussolini in power for twenty years. Now he wanted a legal pretext to remove him, and the vote of the Fascists' own council would give him one."
  },
  {
   "id": 32,
   "type": "foot",
-  "params": {
-   "q": "Palazzo Venezia Rome meeting fascist hierarchy",
-   "tag": "THE GRAND COUNCIL · 24–25 JULY 1943"
-  },
+  "params": {},
   "text": "So the meeting of the twenty-fourth of July was the trap closing. Mussolini spoke for almost two hours, blaming the generals. Grandi answered that the dictatorship had lost the war, not the army. Ciano described how Germany had betrayed every promise of the alliance. When the vote came, nineteen members voted with Grandi. Mussolini believed it did not matter. The Grand Council could only advise."
  },
  {
   "id": 33,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Mussolini 1943 car Rome villa",
-   "tag": "VILLA SAVOIA · 25 JULY 1943 · 5:00 P.M."
+   "cap": "Benito Mussolini",
+   "orig": "arrested 25 July 1943",
+   "sub": "Villa Savoia, Rome"
   },
   "text": "On Sunday afternoon, Mussolini came to the King with a report about the military situation. Victor Emmanuel interrupted him. The soldiers did not want to fight any more, he said, and Mussolini was the most hated man in Italy. Marshal Badoglio would take his place. Mussolini was taken away in the ambulance, and then sent to an island prison. Not one Fascist rose to defend him."
  },
  {
   "id": 34,
   "type": "foot",
-  "params": {
-   "q": "Italians celebrate fall of Mussolini July 1943 crowds",
-   "tag": "26 JULY 1943"
-  },
+  "params": {},
   "text": "When the news broke that night, people poured into the streets of every Italian city. They tore Fascist emblems off public buildings, smashed busts of the Duce and threw them into rivers. The party that had claimed millions of members vanished in a single night. Most Italians believed the war was over. They were wrong, and Badoglio's three words should have warned them."
  },
  {
   "id": 35,
   "type": "photo",
   "params": {
-   "q": "Pietro Badoglio marshal",
-   "cap": "Marshal Pietro Badoglio",
-   "orig": "Pietro Badoglio",
-   "sub": "Head of the Italian government, July 1943 – June 1944"
+   "cap": "Pietro Badoglio",
+   "orig": "Marshal of Italy",
+   "sub": "head of government from 25 July 1943"
   },
   "text": "Pietro Badoglio was seventy-one, a marshal of Italy and the conqueror of Ethiopia. He had served Mussolini for twenty years and fallen out with him over Greece. His plan was simple to say and almost impossible to do. Keep the Germans calm by promising loyalty, while secretly arranging a surrender to the Allies that would bring Allied armies to protect Rome."
  },
  {
   "id": 36,
   "type": "foot",
-  "params": {
-   "q": "German troops enter Italy August 1943 Brenner",
-   "tag": "THE BRENNER PASS · AUGUST 1943"
-  },
+  "params": {},
   "text": "The Germans did not believe a word of it. Within days of Mussolini's fall, German divisions began pouring through the Alpine passes into Italy, without asking permission. From the end of July to early August, eight divisions arrived. These were the reinforcements Hitler had refused to send Mussolini at Feltre. Now they were coming to take over the country."
  },
  {
   "id": 37,
-  "type": "photo",
-  "params": {
-   "q": "Giuseppe Castellano general",
-   "cap": "General Giuseppe Castellano",
-   "orig": "Giuseppe Castellano",
-   "sub": "Badoglio's envoy to the Allies, August–September 1943"
-  },
+  "type": "foot",
+  "params": {},
   "text": "In August, Badoglio sent a brigadier general, Giuseppe Castellano, to neutral Lisbon, travelling under a false name with a group of diplomats. At the British embassy, he met Eisenhower's chief of staff, Walter Bedell Smith. Castellano had come to discuss how Italy could join the Allies. The Allies had come to dictate the terms of a surrender. Neither side really understood the other."
  },
  {
   "id": 38,
   "type": "foot",
-  "params": {
-   "q": "Allied generals Sicily 1943 armistice tent",
-   "tag": "CASSIBILE, SICILY · 3 SEPTEMBER 1943"
-  },
+  "params": {},
   "text": "The Allies gave Italy no choice. On the third of September 1943, in an army camp at Cassibile in Sicily, Castellano and Bedell Smith signed the armistice. That same morning, British troops crossed the Strait of Messina onto the mainland. The surrender was to be kept secret until the Allies landed in force. Badoglio believed he still had days, perhaps weeks, to prepare."
  },
  {
   "id": 39,
   "type": "foot",
-  "params": {
-   "q": "Eisenhower radio broadcast 1943",
-   "tag": "ALGIERS · 8 SEPTEMBER 1943 · 6:30 P.M."
-  },
+  "params": {},
   "text": "He had hours. On the evening of the eighth of September, with an Allied fleet already approaching Salerno, General Eisenhower announced the Italian armistice on Radio Algiers. In Rome, the King and Badoglio had tried until the last minute to delay it. At a quarter to eight, Badoglio read his own short statement on Italian radio."
  },
  {
   "id": 40,
   "type": "foot",
-  "params": {
-   "q": "Italian radio 1943 crowd listening",
-   "tag": "ROME · 8 SEPTEMBER 1943 · 7:42 P.M."
-  },
+  "params": {},
   "text": "He told the nation that the war against the Allies was over, and that Italian forces would react to attacks from any other quarter. He did not name the Germans. He gave no plan. Across Italy, the Balkans and France, nearly two million Italian soldiers heard it and did not know whether they were now supposed to fight the Germans, surrender to them, or simply go home."
  },
  {
@@ -383,91 +291,65 @@
  {
   "id": 42,
   "type": "foot",
-  "params": {
-   "q": "fighting in Rome September 1943 Porta San Paolo German paratroopers",
-   "tag": "ROME · PORTA SAN PAOLO · 10 SEPTEMBER 1943"
-  },
+  "params": {},
   "text": "Some of them fought. At the Porta San Paolo, the old Roman gate near the Pyramid of Cestius, soldiers, carabinieri and civilians with old rifles fought German paratroopers through the morning of the tenth of September. By the evening, the city had surrendered. Rome, which the King had wanted to save by changing sides, was in German hands within forty-eight hours."
  },
  {
   "id": 43,
   "type": "foot",
-  "params": {
-   "q": "German troops disarm Italian soldiers September 1943",
-   "tag": "OPERATION ACHSE · SEPTEMBER 1943"
-  },
+  "params": {},
   "text": "The Germans had prepared for this day for weeks. Their plan was called Operation Achse, Axis. Across Italy, southern France, Yugoslavia, Albania and Greece, German units surrounded Italian garrisons and gave them a choice: fight on for Germany, or hand over their weapons. In less than two weeks, the Germans disarmed and captured about a million Italian soldiers."
  },
  {
   "id": 44,
   "type": "foot",
-  "params": {
-   "q": "Italian soldiers 1943 disbanded civilians walking home",
-   "tag": "TUTTI A CASA · SEPTEMBER 1943"
-  },
+  "params": {},
   "text": "Hundreds of thousands of others simply took off their uniforms and tried to walk home. Peasant women handed them old trousers and jackets, so that they could pass as civilians. Italians called it tutti a casa, everyone home. In a few days, the army of a country of forty-five million people had dissolved, because no one had told it what to do."
  },
  {
   "id": 45,
   "type": "foot",
-  "params": {
-   "q": "Italian prisoners deported train Germany 1943",
-   "tag": "ITALIAN MILITARY INTERNEES"
-  },
+  "params": {},
   "text": "Most of them were loaded onto trains to Germany. Hitler refused to call them prisoners of war, which would have protected them under the Geneva Convention. They were Italian military internees, and they were put to forced labour in German mines and factories. Again and again they were offered freedom if they would fight for Germany. Between six hundred thousand and six hundred and fifty thousand refused."
  },
  {
   "id": 46,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Greek island Cephalonia 1943 German troops",
-   "tag": "CEPHALONIA · SEPTEMBER 1943"
+   "cap": "Cephalonia",
+   "orig": "the Acqui Division",
+   "sub": "September 1943"
   },
   "text": "On the Greek island of Cephalonia, the Italian Acqui Division voted, almost to a man, not to hand over their weapons. They fought the Germans for a week, until their ammunition ran out. Around thirteen hundred were killed in the fighting. After they surrendered, more than five thousand were shot by German troops, almost all of their officers among them. Hitler had ordered that no Italian prisoners be taken."
  },
  {
   "id": 47,
   "type": "foot",
-  "params": {
-   "q": "Italian fleet battleship 1943 at sea",
-   "tag": "THE ITALIAN FLEET · 9 SEPTEMBER 1943"
-  },
+  "params": {},
   "text": "The armistice ordered the Italian fleet to sail to Allied ports. On the ninth of September, the battleships left La Spezia. In the strait between Corsica and Sardinia, German bombers attacked them with a new weapon, the Fritz X, a radio-guided bomb. The battleship Roma, the pride of the navy, blew up and sank. More than twelve hundred of her crew died."
  },
  {
   "id": 48,
   "type": "foot",
-  "params": {
-   "q": "Gran Sasso raid 1943 glider Mussolini freed",
-   "tag": "GRAN SASSO · 12 SEPTEMBER 1943"
-  },
+  "params": {},
   "text": "Mussolini was being held in a hotel on the Gran Sasso, the highest mountain in the Apennines. On the twelfth of September, German gliders landed on the slope beside it. The guards did not fire a shot. The SS officer Otto Skorzeny climbed into a tiny Storch plane with Mussolini, and they took off from the mountainside. Two days later, Mussolini was with Hitler in East Prussia."
  },
  {
   "id": 49,
   "type": "foot",
-  "params": {
-   "q": "Mussolini Hitler 1943 Rastenburg after rescue",
-   "tag": "THE ITALIAN SOCIAL REPUBLIC · SEPTEMBER 1943"
-  },
+  "params": {},
   "text": "Hitler put him back in charge, of a new state in the occupied north, the Italian Social Republic. Its government sat in small towns on Lake Garda and it was usually known by one of them, Salò. Mussolini was now a dictator under German guard. Italy had two governments, one in Brindisi under the Allies, one on Lake Garda under the Germans."
  },
  {
   "id": 50,
   "type": "foot",
-  "params": {
-   "q": "Italian co-belligerent army 1943 soldiers Allies",
-   "tag": "13 OCTOBER 1943"
-  },
+  "params": {},
   "text": "On the thirteenth of October 1943, the King's government declared war on Germany. Italy had changed sides. But the Allies did not accept it as an ally, only as a co-belligerent, a country allowed to fight beside them while it remained under armistice terms and Allied control. The switch that was meant to save the country had divided it in two."
  },
  {
   "id": 51,
   "type": "foot",
-  "params": {
-   "q": "Verona trial 1944 Ciano execution",
-   "tag": "VERONA · 11 JANUARY 1944"
-  },
+  "params": {},
   "text": "Mussolini's new republic began with revenge. Six of the men who had voted against him in the Grand Council and were caught in the north were put on trial in Verona. Among them was Galeazzo Ciano, his daughter's husband. Edda Mussolini begged her father to spare him. On the eleventh of January 1944, Ciano and four others were tied to chairs and shot in the back, as traitors."
  },
  {
@@ -481,105 +363,72 @@
  {
   "id": 53,
   "type": "foot",
-  "params": {
-   "q": "Naples 1943 damage hungry civilians bread",
-   "tag": "NAPLES · OCTOBER 1943"
-  },
+  "params": {},
   "text": "In Naples, the people rose against the Germans in four days of street fighting before the Allies arrived. What the Allies found was a city without water, without food and without work. Its harbour had been wrecked by the retreating Germans. Hungry crowds queued for bread from army trucks. In the south, the King's Italy survived on Allied rations and Allied money."
  },
  {
   "id": 54,
   "type": "foot",
-  "params": {
-   "q": "Battle of San Pietro 1943 American infantry Italy mountains",
-   "tag": "SAN PIETRO · DECEMBER 1943"
-  },
+  "params": {},
   "text": "The fighting in the mountains was among the hardest of the war. At San Pietro, a village on the road to Cassino, American infantry attacked for ten days in December 1943 through olive groves and minefields. When it was over, the villagers came out of the caves where they had sheltered, to find that their village no longer existed."
  },
  {
   "id": 55,
   "type": "foot",
-  "params": {
-   "q": "Anzio beachhead 1944 Cassino ruins",
-   "tag": "ANZIO · CASSINO · 1944"
-  },
+  "params": {},
   "text": "In January 1944, the Allies landed at Anzio, behind the German line, and were pinned on the beaches for four months. At Cassino, the ancient Benedictine monastery was bombed to rubble in February. Italian soldiers of the King's new army fought alongside the Allies, at first in small numbers. Other Italians, in the north, fought for Mussolini's republic. Italians were now killing Italians."
  },
  {
   "id": 56,
   "type": "foot",
-  "params": {
-   "q": "Rome occupation 1944 German troops Rome",
-   "tag": "OCCUPIED ROME · 1943–1944"
-  },
+  "params": {},
   "text": "Rome spent nine months under German occupation. On the sixteenth of October 1943, German police rounded up more than a thousand of the city's Jews in a single morning. They were sent to Auschwitz. Only sixteen came back. In March 1944, after a partisan bomb killed thirty-three German policemen, the Germans shot three hundred and thirty-five Italian men in the caves of the Ardeatine."
  },
  {
   "id": 57,
   "type": "foot",
-  "params": {
-   "q": "Italian partisans 1944 mountains resistance",
-   "tag": "THE RESISTANCE · 1943–1945"
-  },
+  "params": {},
   "text": "In the mountains of the north, the men who refused to serve Mussolini's republic, escaped prisoners and young men avoiding the draft formed partisan bands. Communists, Catholics, liberals and monarchists fought in the same resistance, often against each other's plans for the future. The Germans and the Fascist militias answered with reprisals against whole villages."
  },
  {
   "id": 58,
   "type": "foot",
-  "params": {
-   "q": "Liberation of Rome June 1944 American troops crowds",
-   "tag": "ROME · 4 JUNE 1944"
-  },
+  "params": {},
   "text": "On the fourth of June 1944, American troops entered Rome. Crowds filled the streets, and the next day the Pope spoke to them from St Peter's. That week, Victor Emmanuel kept a promise he had been forced to make. He handed his powers to his son Umberto, and stepped aside. Badoglio was replaced a few days later by a government of the anti-Fascist parties."
  },
  {
   "id": 59,
   "type": "foot",
-  "params": {
-   "q": "Italian partisans liberation Milan April 1945",
-   "tag": "MILAN · 25 APRIL 1945"
-  },
+  "params": {},
   "text": "In April 1945, the Allies finally broke through into the plain of the Po. On the twenty-fifth of April, the resistance called a general uprising. Partisans and workers took over Milan, Turin and Genoa, in some places before the Allies arrived. In Genoa, the German garrison surrendered to the partisans. Italy still marks the twenty-fifth of April as its Liberation Day."
  },
  {
   "id": 60,
   "type": "foot",
-  "params": {
-   "q": "Mussolini executed 1945 Milan Piazzale Loreto",
-   "tag": "LAKE COMO · 27–28 APRIL 1945"
-  },
+  "params": {},
   "text": "As the German front collapsed, Mussolini tried to escape towards Switzerland, hidden in a German army convoy and wearing a German greatcoat. Partisans stopped the convoy near the village of Dongo on Lake Como and recognised him. The next day, he and his companion Clara Petacci were shot. Their bodies were taken to Milan and hung by their feet in a public square."
  },
  {
   "id": 61,
   "type": "foot",
-  "params": {
-   "q": "Italian referendum 1946 voting republic",
-   "tag": "2 JUNE 1946"
-  },
+  "params": {},
   "text": "A month before Italians voted on their future, Victor Emmanuel abdicated, hoping his son could save the monarchy. It was too late. On the second of June 1946, Italians voted in a referendum, women nationally for the first time, and chose a republic. Umberto the Second left for exile after thirty-four days as king. His father died in Egypt the following year."
  },
  {
   "id": 62,
   "type": "foot",
-  "params": {
-   "q": "Paris peace conference 1946 1947 treaty signing",
-   "tag": "PARIS · 10 FEBRUARY 1947"
-  },
+  "params": {},
   "text": "In February 1947, Italy signed its peace treaty. It was not treated as an ally that had changed sides, but as a defeated enemy. It lost all its colonies, gave the Dodecanese islands to Greece, and most of Istria to Yugoslavia. It had to pay three hundred and sixty million dollars in reparations, to Yugoslavia, Greece, the Soviet Union, Ethiopia and Albania."
  },
  {
   "id": 63,
   "type": "foot",
-  "params": {
-   "q": "Italian ruins 1945 Italy destroyed bridges",
-   "tag": "THE BILL"
-  },
+  "params": {},
   "text": "The war cost Italy around four hundred and fifty thousand dead, soldiers and civilians. Hundreds of thousands of its soldiers spent the last two years of the war as slave labourers in Germany. Its towns, bridges, ports and railways were wrecked from Sicily to the Alps. A large share of that damage came after the switch, not before it."
  },
  {
   "id": 64,
-  "type": "say",
+  "type": "foot",
   "params": {
    "t": "WHY ITALY SWITCHED SIDES"
   },
@@ -587,7 +436,7 @@
  },
  {
   "id": 65,
-  "type": "say",
+  "type": "foot",
   "params": {
    "t": "THE BILL FOR THE SWITCH"
   },
@@ -596,19 +445,13 @@
  {
   "id": 66,
   "type": "foot",
-  "params": {
-   "q": "Italy 1946 crowds Rome republic celebrating",
-   "tag": "THE REPUBLIC"
-  },
+  "params": {},
   "text": "The crown did not survive it. Badoglio never stood trial for the gas in Ethiopia, and died at home in 1956. Dino Grandi escaped to Portugal and South America, and lived until 1988. But the monarchy that had let Mussolini into power in 1922 and pushed him out in 1943 was voted out by its own people within three years."
  },
  {
   "id": 67,
   "type": "foot",
-  "params": {
-   "q": "Italian soldiers return home 1945 prisoners train",
-   "tag": "1945"
-  },
+  "params": {},
   "text": "Italy changed sides once in the Second World War. It paid for the war it started, and then it paid again for the way it tried to leave it. The armistice of September 1943 was meant to end Italy's war. For most Italians, it was the day the worst part of their war began."
  }
 ]
