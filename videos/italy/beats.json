@@ -264,8 +264,12 @@
  },
  {
   "id": 38,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Castellano signs",
+   "orig": "Cassibile, Sicily",
+   "sub": "3 September 1943"
+  },
   "text": "The Allies gave Italy no choice. On the third of September 1943, in an army camp at Cassibile in Sicily, Castellano and Bedell Smith signed the armistice. That same morning, British troops crossed the Strait of Messina onto the mainland. The surrender was to be kept secret until the Allies landed in force. Badoglio believed he still had days, perhaps weeks, to prepare."
  },
  {
@@ -308,8 +312,12 @@
  },
  {
   "id": 45,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Italian military internees",
+   "orig": "Germany",
+   "sub": "1943–1945"
+  },
   "text": "Most of them were loaded onto trains to Germany. Hitler refused to call them prisoners of war, which would have protected them under the Geneva Convention. They were Italian military internees, and they were put to forced labour in German mines and factories. Again and again they were offered freedom if they would fight for Germany. Between six hundred thousand and six hundred and fifty thousand refused."
  },
  {
@@ -317,8 +325,8 @@
   "type": "photo",
   "params": {
    "cap": "Cephalonia",
-   "orig": "the Acqui Division",
-   "sub": "September 1943"
+   "orig": "Greek island in the Ionian Sea",
+   "sub": "held by the Acqui Division in 1943"
   },
   "text": "On the Greek island of Cephalonia, the Italian Acqui Division voted, almost to a man, not to hand over their weapons. They fought the Germans for a week, until their ammunition ran out. Around thirteen hundred were killed in the fighting. After they surrendered, more than five thousand were shot by German troops, almost all of their officers among them. Hitler had ordered that no Italian prisoners be taken."
  },
@@ -348,8 +356,12 @@
  },
  {
   "id": 51,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "The Grand Council",
+   "orig": "the men who voted",
+   "sub": "against Mussolini"
+  },
   "text": "Mussolini's new republic began with revenge. Six of the men who had voted against him in the Grand Council and were caught in the north were put on trial in Verona. Among them was Galeazzo Ciano, his daughter's husband. Edda Mussolini begged her father to spare him. On the eleventh of January 1944, Ciano and four others were tied to chairs and shot in the back, as traitors."
  },
  {

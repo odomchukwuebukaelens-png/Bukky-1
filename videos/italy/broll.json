@@ -438,8 +438,22 @@
  },
  "23": {
   "foot": [
-   "luce366.mp4",
-   67
+   "italyfascism.mp4",
+   319
+  ],
+  "more": [
+   {
+    "foot": [
+     "italyfascism.mp4",
+     486.5
+    ]
+   },
+   {
+    "foot": [
+     "italyfascism.mp4",
+     494
+    ]
+   }
   ]
  },
  "24": {
@@ -534,6 +548,13 @@
      "news43jul.mp4",
      489
     ]
+   },
+   {
+    "file": "w_Bombing_of_Rome_in_World_War_II.jpg",
+    "title": "File:Bundesarchiv_Bild_101I-476-2094-17A,_Italien,_Rom,_zerstörtes_Gebäude.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-476-2094-17A,_Italien,_Rom,_zerst%C3%B6rtes_Geb%C3%A4ude.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "artist": "Rauchwetter"
    }
   ]
  },
@@ -561,12 +582,19 @@
   ]
  },
  "31": {
-  "foot": [
-   "rome_castle.mp4",
-   36
-  ],
-  "cropb": 0.12,
+  "file": "w_Vittorio_Ambrosio.jpg",
+  "title": "File:VittorioAmbrosio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:VittorioAmbrosio.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
   "more": [
+   {
+    "foot": [
+     "rome_castle.mp4",
+     36
+    ],
+    "cropb": 0.12
+   },
    {
     "foot": [
      "rome_castle.mp4",
@@ -608,14 +636,14 @@
  "34": {
   "foot": [
    "excel43.mp4",
-   50.5
+   52.5
   ],
   "cropb": 0.12,
   "more": [
    {
     "foot": [
      "excel43.mp4",
-     59.3
+     60.8
     ],
     "cropb": 0.12
    }
@@ -663,17 +691,38 @@
  },
  "37": {
   "foot": [
-   "sicily43.mp4",
-   47
+   "librome44.mp4",
+   114
+  ],
+  "more": [
+   {
+    "file": "w_Walter_Bedell_Smith.jpg",
+    "title": "File:Lieutenant_General_Walter_Bedell_Smith,_three-quarter_length_portrait,_seated,_facing_front,_in_uniform.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lieutenant_General_Walter_Bedell_Smith,_three-quarter_length_portrait,_seated,_facing_front,_in_uniform.jpg",
+    "license": "Public domain",
+    "artist": "?"
+   },
+   {
+    "foot": [
+     "sicily43.mp4",
+     47
+    ]
+   }
   ]
  },
  "38": {
   "foot": [
-   "excel43.mp4",
-   83
+   "librome44.mp4",
+   106
   ],
-  "cropb": 0.12,
   "more": [
+   {
+    "foot": [
+     "excel43.mp4",
+     83
+    ],
+    "cropb": 0.12
+   },
    {
     "foot": [
      "dw679.mp4",
@@ -781,10 +830,17 @@
  },
  "45": {
   "foot": [
-   "italyfascism.mp4",
-   467
+   "greek41.mp4",
+   267
   ],
+  "cropb": 0.12,
   "more": [
+   {
+    "foot": [
+     "italyfascism.mp4",
+     467
+    ]
+   },
    {
     "foot": [
      "greek41.mp4",
@@ -902,7 +958,22 @@
  "51": {
   "foot": [
    "executed45.mp4",
-   45.5
+   39.5
+  ],
+  "more": [
+   {
+    "file": "w_Edda_Mussolini.jpg",
+    "title": "File:Edda_Mussolini_Ciano.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edda_Mussolini_Ciano.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author"
+   },
+   {
+    "foot": [
+     "executed45.mp4",
+     46.5
+    ]
+   }
   ]
  },
  "53": {
@@ -977,6 +1048,13 @@
   ],
   "more": [
    {
+    "file": "w_Ardeatine_massacre.jpg",
+    "title": "File:Roma-fosseardeatine6_b.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma-fosseardeatine6_b.jpg",
+    "license": "CC BY 2.0",
+    "artist": "File:Roma-fosseardeatine6.jpg: antmoose"
+   },
+   {
     "foot": [
      "rome_castle.mp4",
      154
@@ -1017,6 +1095,13 @@
      212
     ],
     "cropb": 0.15
+   },
+   {
+    "file": "w_Umberto_II_of_Italy.jpg",
+    "title": "File:Umberto_II,_1944.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Umberto_II,_1944.jpg",
+    "license": "Public domain",
+    "artist": "Tanner (Capt), War Office official photographer"
    }
   ]
  },

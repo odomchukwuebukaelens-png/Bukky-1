@@ -61,7 +61,7 @@ plan = {
  21: [F('L36', 128), F('L36', 386), F('TU', 4256, 'TUNISIA · MAY 1943'), F('TU', 4276), F('TU', 4357)],
  # --- the home front
  22: [F('NJ', 443.3), F('NB', 150), F('NB', 175), F('L66', 74)],
- 23: [P('w_Fiat_Mirafiori', cap=('Fiat Mirafiori', 'Turin', 'strike of March 1943')), F('IF', 486.5), F('L66', 67)],
+ 23: [F('IF', 307, 'TURIN · MARCH 1943'), F('IF', 319), F('IF', 486.5), F('IF', 494)],
  24: [F('ET2', 16), F('RC', 301), F('L40', 42, 'KLESSHEIM · APRIL 1943'), F('L40', 92)],
  25: [F('AD', 449.5), F('NJ', 515), F('AD', 500.3), F('NJ', 530)],
  26: [F('SI', 62, 'SICILY · 10 JULY 1943'), F('SI', 159), F('SI', 343), F('SI', 355)],
@@ -75,8 +75,8 @@ plan = {
  34: [F('EX', 44, 'ITALY · 25–26 JULY 1943'), F('EX', 52.5), F('EX', 60.8)],
  35: [P('w_Pietro_Badoglio', cap=('Pietro Badoglio', 'Marshal of Italy', 'head of government from 25 July 1943')), F('ET2', 118), F('D80', 843), F('D80', 855)],
  36: [F('D80', 909, 'BRENNER PASS · AUGUST 1943'), F('D80', 924), F('D80', 935.3), F('D80', 1020)],
- 37: [P('w_Giuseppe_Castellano', cap=('Giuseppe Castellano', 'brigadier general', 'sent to Lisbon, August 1943')), F('LR', 114), P('w_Walter_Bedell_Smith', cap=('Walter Bedell Smith', "Eisenhower's chief of staff", '1943')), F('SI', 47)],
- 38: [P('w_Armistice_of_Cassibile', cap=('Cassibile', 'Sicily', '3 September 1943')), F('LR', 106), F('EX', 83, 'STRAIT OF MESSINA · 3 SEPTEMBER 1943'), F('D79', 762), F('EX', 106)],
+ 37: [F('D75', 445), F('LR', 114), P('w_Walter_Bedell_Smith', cap=('Walter Bedell Smith', "Eisenhower's chief of staff", '1943')), F('SI', 47)],
+ 38: [P('w_Armistice_of_Cassibile', cap=('Castellano signs', 'Cassibile, Sicily', '3 September 1943')), F('LR', 106), F('EX', 83, 'STRAIT OF MESSINA · 3 SEPTEMBER 1943'), F('D79', 762), F('EX', 106)],
  39: [F('EX', 175, '8 SEPTEMBER 1943'), F('LR', 213), F('EX', 190), F('LR', 220.2)],
  40: [F('ET2', 40), F('L36', 469), F('GR', 694.3), F('ET2', 60)],
  # --- the collapse
@@ -89,7 +89,7 @@ plan = {
  48: [F('D81', 1236, 'GRAN SASSO · 12 SEPTEMBER 1943'), F('D81', 1252), P('w_Otto_Skorzeny', cap=('Otto Skorzeny', 'SS officer', 'Gran Sasso raid')), F('D81', 1284), F('D81', 1316)],
  49: [F('D81', 1364), F('D81', 1372), F('D81', 1404), F('D81', 1464)],
  50: [F('LR', 128), F('EX', 366), F('D80', 836.5), F('EX', 377)],
- 51: [F('EXE', 39.5, 'VERONA · JANUARY 1944'), P('w_Edda_Mussolini', cap=('Edda Ciano', "Mussolini's daughter", "Ciano's wife")), F('EXE', 45.5)],
+ 51: [P('w_Grand_Council_of_Fascism', cap=('The Grand Council', 'the men who voted', 'against Mussolini')), F('EXE', 39.5, 'VERONA · JANUARY 1944'), P('w_Edda_Mussolini', cap=('Edda Ciano', "Mussolini's daughter", "Ciano's wife")), F('EXE', 46.5)],
  # --- twenty months
  53: [F('NB', 146, 'NAPLES · OCTOBER 1943'), F('LR', 351), F('NB', 219), F('NB', 236)],
  54: [F('SP', 928, 'SAN PIETRO · DECEMBER 1943'), F('SP', 1606), F('SP', 1617)],
