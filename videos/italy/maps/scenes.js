@@ -20,7 +20,7 @@ window.buildScenes = ({ C }) => {
   const GUSTAV = [L.GAR, [13.85, 41.35], L.CAS, [13.95, 41.7], [14.1, 41.95], [14.25, 42.15], L.ORT];
   return [
     // m1 — Mussolini's own war, 1940
-    { seg: 'm1', cam: [['start', 22, 28, 3600], ['october', 19, 38, 1500, 2.2]],
+    { seg: 'm1', cam: [['start', 23, 27.5, 980], ['october', 19, 38, 1500, 2.2]],
       items: [
         yr('1940'),
         fill(ITALY, GREEN, 'start', 'end+0.5', { alpha: 0.5 }), fill(['434'], GREEN, 'start', 'end+0.5', { alpha: 0.35 }),
@@ -49,7 +49,7 @@ window.buildScenes = ({ C }) => {
         co('A BATTLEFIELD EITHER WAY', 'battlefield', 'end+0.5', { bg: RED }),
       ] },
     // m3 — the flight, 9 September 1943
-    { seg: 'm3', cam: [['start', 14.6, 41.6, 700], ['brindisi', 15.6, 41.3, 820, 2.0]],
+    { seg: 'm3', cam: [['start', 14.6, 41.8, 4200], ['brindisi', 15.8, 41.3, 4000, 2.0]],
       items: [
         yr('9 SEPTEMBER 1943'),
         fill(ITALY, GREEN, 'start', 'end+0.5', { alpha: 0.35 }),
@@ -63,7 +63,7 @@ window.buildScenes = ({ C }) => {
         ic('ger_ww2', [12.0, 41.75], 'troops', 'end+0.5', { size: 54 }),
       ] },
     // m4 — Italy split in two
-    { seg: 'm4', cam: [['start', 13, 42, 1300]],
+    { seg: 'm4', cam: [['start', 12.8, 42.2, 3000]],
       items: [
         yr('1943–1945'),
         fill(ITALY, GREY, 'start', 'end+0.5', { alpha: 0.35 }),
