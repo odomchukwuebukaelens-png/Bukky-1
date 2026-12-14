@@ -89,7 +89,7 @@ This documentary follows the men who made the switch: King Victor Emmanuel III, 
 🎬 Archive film (public domain or archive release; Internet Archive, U.S. National Archives, Istituto Luce archive releases): Giornale Luce newsreels (1940–43); Die Deutsche Wochenschau 511, 547, 675, 679, 680, 681 (1940–43); Universal Newsreel and United News (1935–45); Castle Films: Rome and British and Greek Victories (1941); News of the World: Battle of Italy (1943); Fight for Rome (1944); Mussolini Speaks (1933); Hitler's visit to Italy, colour amateur film (1938); Mussolini in Germany (1937); The War in Ethiopia (1935–36); Prelude to War, The Nazis Strike, Divide and Conquer, The Battle of Russia (Why We Fight, 1942–43); Tunisian Victory (1944); The Liberation of Rome (1944); The Battle of San Pietro (1945); Milan, April–May 1945 (NARA)
 🖼 Photos: Wikimedia Commons (public domain); Bundesarchiv, Bild 183-J30385 / Schwahn and Bild 101I-476-2094-17A / Rauchwetter (CC BY-SA 3.0 DE); Fosse Ardeatine by antmoose (CC BY 2.0); Cephalonia, NASA
 🗺 Maps: Natural Earth; NASA Blue Marble; Sentinel-2 cloudless by EOX (CC BY 4.0)
-🎵 Music: MUSIC_LINE
+🎵 Music: "Long Note Four", "Ossuary 5 - Rest", "Ossuary 6 - Air" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #WW2 #Italy #Mussolini #TheDebtOfWar
 ```
