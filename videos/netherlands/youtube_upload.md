@@ -82,7 +82,7 @@ The answer is not luck or treaties. The German war plan once ran straight throug
 🎬 Archive film: Open Images / Netherlands Institute for Sound and Vision (openbeelden.nl, CC BY-SA or public domain): Dutch army and fleet films (1914–18), Belgian refugees and the Kaiser at the border (1918), Amerongen (1919, 1923), the Kaiser's wedding at Doorn (1922), PCIJ opening (1922), Doorn (1934, 1941), Nederland waakt (1939), Polygoon: Amsterdam, May 1940, plus 1913–1932 newsreels. U.S. National Archives and Internet Archive (public domain): German War Film 1914–18, The Great War (1956), Battles of a Nation, U-boat and newsreel films, The Ramparts We Watch, The Fighting Dutch (1944), Sieg im Westen (1941, archive copy).
 🖼 Photos: Wikimedia Commons (public domain)
 🗺 Maps: Natural Earth; NASA Blue Marble; Sentinel-2 cloudless by EOX (CC BY 4.0)
-🎵 Music: MUSIC_CREDIT by Kevin MacLeod (incompetech.com), CC BY 4.0
+🎵 Music: "Lightless Dawn", "Long Note Three", "Long Note Two" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #WW1 #Netherlands #Kaiser #TheDebtOfWar
 ```
