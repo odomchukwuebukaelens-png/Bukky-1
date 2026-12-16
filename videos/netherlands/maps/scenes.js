@@ -16,7 +16,7 @@ window.buildScenes = ({ C }) => {
   const NL = ['528'], BE = ['056'], DE = ['276'], LU = ['442'], FR = ['250'];
   return [
     // m1 — the Schlieffen plan of 1905 and the Dutch strip
-    { seg: 'm1', cam: [['start', 5.8, 51.4, 2300], ['limburg', 5.9, 51.0, 4200, 2.0], ['successor', 5.6, 51.1, 2600, 2.0]],
+    { seg: 'm1', cam: [['start', 5.8, 51.3, 9000], ['limburg', 5.9, 51.0, 15000, 2.0], ['successor', 5.6, 51.2, 9500, 2.0]],
       items: [
         yr('1905'),
         fill(DE, RED, 'germany', 'end+0.5', { alpha: 0.35 }), mapt('GERMANY', [8.3, 51.4], 'germany', 'end+0.5', 40),
@@ -31,7 +31,7 @@ window.buildScenes = ({ C }) => {
         co('1911: THE NETHERLANDS TAKEN OUT', 'changed', 'end+0.5', { bg: BLUE, size: 44 }),
       ] },
     // m2 — October 1914, Antwerp
-    { seg: 'm2', cam: [['start', 4.8, 50.9, 2500], ['antwerp', 4.6, 51.35, 4800, 2.0]],
+    { seg: 'm2', cam: [['start', 4.8, 51.1, 9000], ['antwerp', 4.5, 51.35, 16000, 2.0]],
       items: [
         yr('OCTOBER 1914'),
         fill(NL, ORANGE, 'start', 'end+0.5', { alpha: 0.45 }), mapt('NETHERLANDS · NEUTRAL', [5.6, 52.2], 'start', 'end+0.5', 32),
@@ -45,7 +45,7 @@ window.buildScenes = ({ C }) => {
         co('10 OCTOBER 1914: ANTWERP FALLS', 'fell', 'end+0.5', { bg: RED, size: 44 }),
       ] },
     // m3 — May 1940
-    { seg: 'm3', cam: [['start', 5.5, 51.9, 2500], ['paratroopers', 4.7, 52.0, 4300, 2.0], ['east', 5.6, 52.0, 2600, 2.0]],
+    { seg: 'm3', cam: [['start', 5.5, 51.9, 8500], ['paratroopers', 4.6, 52.0, 15000, 2.0], ['east', 5.6, 52.0, 9000, 2.0]],
       items: [
         yr('MAY 1940'),
         fill(DE, RED, 'start', 'end+0.5', { alpha: 0.35 }), mapt('GERMANY', [8.3, 51.6], 'start', 'end+0.5', 38),
