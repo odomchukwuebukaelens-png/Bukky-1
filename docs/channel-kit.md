@@ -132,6 +132,8 @@ Apply to every script from Pearl Harbor onward:
 - Say the title question clearly within the first 30–45 s, so viewers know they clicked the right video.
 - No "Act I / Act II" cards or other static full-screen text cards. Every second shows moving footage, photos or a map.
 - Tell the story through people (names, faces, choices), not through decrees and lists of laws.
+- Keep technical detail light. Explain each big idea through a real person's story and a simple, everyday metaphor
+  that any viewer can relate to (owner's reminder, 16 Dec 2026). Few numbers; no weapon specs or doctrine jargon.
 - Don't give away "the answer" early. Hold the payoff and open a new question at each chapter end.
 - Keep shots changing about every 5–6 s, with no long stretches on a single still.
 
