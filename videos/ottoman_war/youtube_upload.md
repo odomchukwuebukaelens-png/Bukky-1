@@ -41,12 +41,10 @@ The answer runs through the people who lived it: Cyrus Hamlin, the Maine farm bo
 12:55 Dodge and his son in Beirut
 13:11 The doctor in the house
 13:41 War on Austria-Hungary only
-13:54 Bulgaria's ambassador
 14:12 The second reason
 14:44 Ambassador Morgenthau's Story
 15:03 Jerusalem
 15:17 Point Twelve
-15:34 Mudros
 16:03 Allied ships at Constantinople
 16:36 Near East Relief
 17:06 Alexandropol
@@ -98,7 +96,7 @@ The answer runs through the people who lived it: Cyrus Hamlin, the Maine farm bo
 🎬 Archive film: U.S. National Archives ("American Military Mission to Turkey and Armenia, 1919", 111-H-1226; U.S. Army Signal Corps historical films of Wilson, Harding, Coolidge and Washington; WWI films), FedFlix stock newsreel excerpts, Library of Congress, all public domain. "Ravished Armenia" (1919), surviving fragment: a dramatised re-enactment, labelled on screen.
 🖼 Photos: Library of Congress (Bain News Service, American Red Cross Collection, Harris & Ewing, Carol M. Highsmith; no known restrictions); Wikimedia Commons, public domain: Cleveland H. Dodge (NARA), Leslie Davis, Clarence Ussher, Robert Lansing, James Harbord, Jackie Coogan, Asa Jennings, the Ghazir rug, Joe Biden (official portrait), NER posters, 2013 Armenian Aurora Mardiganian stamp
 🗺 Maps: Natural Earth; NASA Blue Marble
-🎵 Music: Kevin MacLeod (incompetech.com), CC BY 4.0
+🎵 Music: "Lightless Dawn", "Long Note Two", "Long Note Three" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #WW1 #ArmenianGenocide #OttomanEmpire #TheDebtOfWar
 ```
