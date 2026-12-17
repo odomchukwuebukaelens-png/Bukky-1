@@ -14,7 +14,7 @@ for f in ('media/photos/art.json',):
 
 SRC = {c: c for c in '''xi_biden xi_trump25 tsai16v km_soldier parade_cna ma_crowd sun4 sun5 cks_band wu_film armytaiwan assigntaiwan chiang60 chiang_km chiang_nike cq_drill dday dday_x dulles58 dv_chancel dv_finn21a dv_finn21b dv_finn24 dv_j16 dv_lcac1 dv_lcac2 dv_nimitz dv_pla1 dv_pla2 dv_pla3 dv_pla4 dv_pla5 dv_pla6 dv_pla7 dv_pla8 dv_unsafe dv_xian formosa61 fpatrol freechina59 gnt49 kinmen_def korea50 landing52 lkinmen58 mao natman52 newyear68 occ45 q7f1 q7f2 quemoy55 quemoy_alert quemoy_coast quemoy_drill reclaim redchina59 review49 spot60 taiwan_usia un50
  ckg_jfk tsai22 pelosi_land pelosi_tsai dpp24 moto1 t101 cks_guard cna_cmdo cna_resp cna_p3c cna_cm32 cna_km cna_ma tw2021 sun1 sun2 sun3 hk1 hk2 hk3 hk4 ua1 ua2 ua3 ua4 plan_col plan_col2 plan_fin plan_fin3 trump_bj1 trump_bj2 trump_bj3 xi_putin obama_xi takaichi'''.split()}
-CROP = {'trump_bj1': 0.2}
+CROP = {'trump_bj1': 0.2, 'cna_cmdo': 0.14, 'plan_fin': 0.16, 'plan_fin3': 0.1, 'pelosi_land': 0.2, 'pelosi_tsai': 0.17, 'un50': 0.3}
 
 def F(code, t, tag=None):
     return {'foot': [SRC[code] + '.mp4', t], 'code': code, **({'cropb': CROP[code]} if code in CROP else {}), **({'tag': tag} if tag else {})}
@@ -96,15 +96,15 @@ plan = {
  56: [P('tsai16', cap=('Tsai Ing-wen', 'President of Taiwan', '2016–2024')), P('tsai_inaug'), F('tsai16v', 8)],
  57: [F('t101', 19, 'THE SILICON SHIELD'), P('mchang_medal')],
  58: [P('mchang', cap=('Morris Chang', 'Founder of TSMC', '')), P('mchang51', cap=('Morris Chang', 'Texas Instruments', ''))],
- 59: [P('tsmc_rd', cap=('TSMC', 'Hsinchu, Taiwan', '')), F('tw2021', 8)],
+ 59: [P('tsmc_rd', cap=('TSMC', 'Hsinchu, Taiwan', '')), F('tw2021', 72)],
  60: [F('tw2021', 48, "THE WORLD'S CHIPS"), P('tsmc_jasm', cap=('TSMC Kumamoto', 'Japan', ''))],
  61: [F('dpp24', 0, 'A SHIELD OF SILICON'), F('moto1', 5.6)],
  62: [P('tsmc_az', cap=('TSMC Arizona', 'Phoenix, Arizona', '')), P('kuma')],
- 63: [F('ua1', 0, '24 FEBRUARY 2022'), P('putin', cap=('Vladimir Putin', 'President of Russia', ''))],
+ 63: [F('ua1', 8, '24 FEBRUARY 2022'), P('putin', cap=('Vladimir Putin', 'President of Russia', ''))],
  64: [F('ua2', 0, 'UKRAINE'), F('ua3', 56), F('ua4', 4)],
  65: [F('ua1', 30, 'THE LESSON FROM UKRAINE'), F('dv_lcac2', 75), F('dv_lcac1', 229)],
  66: [F('pelosi_land', 215, 'AUGUST 2022'), F('pelosi_tsai', 182), F('pelosi_tsai', 240)],
- 67: [F('dv_pla4', 18, 'THE DRILLS'), F('tsai22', 30), F('dv_pla7', 0)],
+ 67: [F('dv_pla4', 18, 'THE DRILLS'), F('dv_pla7', 0)],
  68: [P('pine1', cap=('Taiwanese pineapples', '', 'February 2021')), P('pine3', cap=('Tsai Ing-wen with pineapple farmers', 'Kaohsiung', '28 February 2021')), P('pine2')],
  69: [P('matsu', cap=('Matsu Islands', 'Taiwan', '')), P('matsu_tunnel'), F('cna_km', 5)],
  70: [F('cna_km', 30, 'KINMEN · FEBRUARY 2024'), F('cna_p3c', 44), F('dv_unsafe', 8)],
@@ -143,7 +143,7 @@ plan = {
  103: [F('quemoy55', 450, 'REASON ONE: THE SEA'), F('fpatrol', 300), F('dday', 486)],
  104: [F('fpatrol', 200, 'REASON TWO: THE NEIGHBOUR'), F('dv_nimitz', 580), F('dv_chancel', 16)],
  105: [F('trump_bj1', 264, 'REASON THREE: THE PRICE'), F('xi_biden', 256), F('tw2021', 16)],
- 106: [F('tsai16v', 48, 'REASON FOUR: THE PEOPLE'), F('tw2021', 103)],
+ 106: [F('tsai16v', 48, 'REASON FOUR: THE PEOPLE'), F('t101', 0)],
  107: [F('xi_biden', 209, 'REASON FIVE: FEAR'), F('trump_bj3', 62), F('dv_j16', 6)],
  108: [P('km_juguang', cap=('Kinmen', 'Taiwan', 'today')), P('wu2'), F('cna_km', 40)],
  109: [P('km_tunnel', cap=('Kinmen', 'Taiwan', '')), P('museum823', cap=('August 23 Artillery Battle Museum', 'Kinmen', '')), F('quemoy_coast', 150)],

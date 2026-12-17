@@ -127,7 +127,8 @@
  "29": {
   "src": "un50.mp4",
   "t": 50,
-  "tag": "THE UNITED NATIONS · 1971"
+  "tag": "THE UNITED NATIONS · 1971",
+  "cropb": 0.3
  },
  "32": {
   "src": "armytaiwan.mp4",
@@ -182,7 +183,8 @@
  "49": {
   "src": "plan_fin3.mp4",
   "t": 36,
-  "tag": "THE ANTI-SECESSION LAW · 2005"
+  "tag": "THE ANTI-SECESSION LAW · 2005",
+  "cropb": 0.1
  },
  "51": {
   "src": "dv_lcac1.mp4",
@@ -216,7 +218,7 @@
  },
  "63": {
   "src": "ua1.mp4",
-  "t": 0,
+  "t": 8,
   "tag": "24 FEBRUARY 2022"
  },
  "64": {
@@ -232,7 +234,8 @@
  "66": {
   "src": "pelosi_land.mp4",
   "t": 215,
-  "tag": "AUGUST 2022"
+  "tag": "AUGUST 2022",
+  "cropb": 0.2
  },
  "67": {
   "src": "dv_pla4.mp4",
@@ -257,7 +260,8 @@
  "74": {
   "src": "cna_cmdo.mp4",
   "t": 0,
-  "tag": "ONE YEAR"
+  "tag": "ONE YEAR",
+  "cropb": 0.14
  },
  "76": {
   "src": "cna_resp.mp4",
@@ -302,7 +306,8 @@
  "88": {
   "src": "plan_fin.mp4",
   "t": 196,
-  "tag": "ONLY CHILDREN"
+  "tag": "ONLY CHILDREN",
+  "cropb": 0.16
  },
  "89": {
   "src": "trump_bj1.mp4",
@@ -344,12 +349,14 @@
  "98": {
   "src": "plan_fin3.mp4",
   "t": 72,
-  "tag": "A SIEGE, NOT A LANDING"
+  "tag": "A SIEGE, NOT A LANDING",
+  "cropb": 0.1
  },
  "99": {
   "src": "plan_fin3.mp4",
   "t": 215,
-  "tag": "THE SQUEEZE"
+  "tag": "THE SQUEEZE",
+  "cropb": 0.1
  },
  "100": {
   "src": "dv_nimitz.mp4",
@@ -359,7 +366,8 @@
  "101": {
   "src": "plan_fin3.mp4",
   "t": 144,
-  "tag": "CHINA'S OWN WEAKNESS"
+  "tag": "CHINA'S OWN WEAKNESS",
+  "cropb": 0.1
  },
  "102": {
   "src": "cq_drill.mp4",
