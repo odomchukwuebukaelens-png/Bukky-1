@@ -27,8 +27,8 @@ CHAPTERS
 [12] Korea Economic Institute of America and 38 North analysis of the Ninth Party Congress (February 2026)
 [13] South Korean Joint Chiefs of Staff statements on the DMZ mine explosion (September–October 2026); contemporary reporting
 
-🎬 Archive film: U.S. National Archives (Korean War combat film, Inchon, Hungnam and Chosin footage, captured North Korean film, Panmunjom 1968); DVIDS (U.S. Forces Korea, UN Command, U.S. Army and Air Force video). All U.S. Government works, public domain. Appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement. The White House (public domain); Kremlin.ru (CC BY 4.0); Wikimedia Commons contributors under CC BY and CC BY-SA licences.
-🖼 Photos: U.S. National Archives; U.S. Navy; U.S. Army; Library of Congress; Kremlin.ru (CC BY 4.0); Korea.net / Republic of Korea government (KOGL); and Wikimedia Commons contributors under CC BY and CC BY-SA licences.
+🎬 Archive film: U.S. National Archives (Korean War combat film, Inchon, Hungnam and Chosin footage, captured North Korean film, Panmunjom 1968); DVIDS (U.S. Forces Korea, UN Command, U.S. Army and Air Force video). All U.S. Government works, public domain. Appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement. Yalta Conference film (1945, U.S. National Archives); Voice of America (public domain); the White House (public domain); U.S. Army film "Korea Revisited" (1969); Kremlin.ru (CC BY 4.0); Donny Ferguson (North Korea travel film, CC BY 3.0); Wikimedia Commons contributors under CC BY and CC BY-SA licences.
+🖼 Photos: U.S. National Archives; U.S. Navy; U.S. Army; Library of Congress; Kremlin.ru (CC BY 4.0); Korea.net / Cheong Wa Dae / Republic of Korea government (KOGL); NASA; Office of the President of Ukraine; the White House; and Wikimedia Commons contributors under CC BY and CC BY-SA licences.
 🗺 Maps: Natural Earth; NASA Blue Marble
 🎵 Music: Kevin MacLeod (incompetech.com), CC BY 4.0
 
