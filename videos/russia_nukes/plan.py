@@ -110,7 +110,7 @@ plan = {
  65: [P('perv_6'), P('perv_2'), P('perv_10'), P('perv_12')],
  66: [P('witkoff_13'), P('witkoff_3'), P('witkoff_4'), P('witkoff_2')],
  67: [F('P23', 2686.8), F('MB', 750), F('P22', 3337), F('MB', 845)],
- 68: [F('H75', 727), F('H80', 795), F('KV', 141.5), F('IZ', 133)],
+ 68: [F('H75', 727), F('H80', 806), F('KV', 141.5), F('IZ', 133)],
 }
 def adur(i):
     return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/beats/beat_{i:03d}.mp3'])) + GAP

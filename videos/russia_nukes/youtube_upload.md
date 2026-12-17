@@ -93,7 +93,7 @@ The answer is not courage or fear. It is something every gambler understands: a 
 🎬 Archive film: President of Russia (kremlin.ru), CC BY 4.0. DVIDS/DoD, U.S. National Archives, Clinton Presidential Library, U.S. State Department/White House and Voice of America (crew footage only): public domain.
 🖼 Photos: kremlin.ru (CC BY 4.0); IAEA Imagebank (CC BY 2.0); Clay Gilliland, Flickr (CC BY-SA 2.0); President of Ukraine (CC0); Wikimedia Commons: Setsuko Thurlow by TimMilesWright (CC0), Vasili Arkhipov courtesy Olga Arkhipova (CC BY-SA 4.0), Stanislav Petrov by Queery-54 (CC BY-SA 4.0); CIA, U.S. Army, U.S. Navy, DoD and DTRA (public domain)
 🗺 Maps: Natural Earth; NASA Blue Marble; Sentinel-2 cloudless by EOX (CC BY 4.0)
-🎵 Music: MUSIC_CREDIT
+🎵 Music: "Dark Times", "Despair and Triumph", "Echoes of Time v2" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #Russia #Ukraine #nuclear #TheDebtOfWar
 ```

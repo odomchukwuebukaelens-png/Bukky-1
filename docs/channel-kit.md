@@ -111,6 +111,7 @@ Sources for the safe-zone figures:
   - Sweden (EN, 25–30 min): 27:35 (93% archive film)
   - Italy (EN, 25–30 min): 25:02 (91% archive film)
   - Netherlands (EN, 25–30 min): 27:28 (97% archive film)
+  - Russia nukes (EN, 25–30 min): 25:14 (87% archive film)
 
 ## Jewish series #6–#15 (EN, from 12 Dec 2026)
 Chosen after a YouTube view-count scan (most-viewed formats: "Why did X hate the Jews", famous names — Schindler,
