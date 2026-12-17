@@ -34,7 +34,7 @@ window.buildScenes = ({ C }) => {
         co('THE LAUNCH CODES STAYED IN MOSCOW', 'moscow', 'end+0.5', { bg: RED, size: 40 }),
       ] },
     // m2 — Kherson, autumn 2022
-    { seg: 'm2', cam: [['start', 33.2, 47.0, 5200], ['bank', 32.75, 46.8, 15000, 2.4], ['bridges', 32.95, 46.72, 19000, 2.2], ['collapsed', 32.8, 46.8, 11000, 2.4]],
+    { seg: 'm2', cam: [['start', 33.2, 47.0, 5200], ['bank', 32.75, 46.8, 15000, 2.4], ['bridges', 32.95, 46.72, 19000, 2.2], ['collapsed', 32.85, 46.72, 16000, 2.4]],
       items: [
         yr('AUTUMN 2022'),
         lab('KHERSON', [32.45, 46.66], 'kherson', 'end+0.5', { color: RED }),
