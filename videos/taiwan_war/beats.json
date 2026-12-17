@@ -152,8 +152,12 @@
  },
  {
   "id": 24,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Maestro Wu",
+   "orig": "Kinmen",
+   "sub": "shell-steel knives"
+  },
   "text": "On Kinmen, a family of blacksmiths found another use for the shells. They forged the steel into kitchen knives. Today Wu Tseng-dong, the family's master smith, still makes them from shell casings dug out of the island's soil. The war became a tool for cutting vegetables."
  },
  {
@@ -368,8 +372,12 @@
  },
  {
   "id": 53,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "The Sunflower Movement",
+   "orig": "Taipei",
+   "sub": "March 2014"
+  },
   "text": "For a while, Beijing hoped trade would do what guns could not. But in 2014, when Taiwan's government tried to rush through a new trade pact with China, hundreds of students occupied the island's parliament for more than three weeks. They called it the Sunflower Movement."
  },
  {
@@ -432,12 +440,8 @@
  },
  {
   "id": 61,
-  "type": "photo",
-  "params": {
-   "cap": "TSMC Fab 15",
-   "orig": "Taichung, Taiwan",
-   "sub": ""
-  },
+  "type": "foot",
+  "params": {},
   "text": "Taiwanese call this the silicon shield. A war in the strait would stop those factories, and with them a large part of the world economy, China's included. China spends more each year buying computer chips than it spends buying oil."
  },
  {

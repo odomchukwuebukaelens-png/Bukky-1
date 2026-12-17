@@ -12,7 +12,7 @@ for f in ('media/photos/art.json',):
         for c in (v if isinstance(v, list) else [v]):
             if isinstance(c, dict) and c.get('file'): META[c['file']] = c
 
-SRC = {c: c for c in '''armytaiwan assigntaiwan chiang60 chiang_km chiang_nike cq_drill dday dday_x dulles58 dv_chancel dv_finn21a dv_finn21b dv_finn24 dv_j16 dv_lcac1 dv_lcac2 dv_nimitz dv_pla1 dv_pla2 dv_pla3 dv_pla4 dv_pla5 dv_pla6 dv_pla7 dv_pla8 dv_unsafe dv_xian formosa61 fpatrol freechina59 gnt49 kinmen_def korea50 landing52 lkinmen58 mao natman52 newyear68 occ45 q7f1 q7f2 quemoy55 quemoy_alert quemoy_coast quemoy_drill reclaim redchina59 review49 spot60 taiwan_usia un50
+SRC = {c: c for c in '''xi_biden xi_trump25 tsai16v km_soldier parade_cna ma_crowd sun4 sun5 cks_band wu_film armytaiwan assigntaiwan chiang60 chiang_km chiang_nike cq_drill dday dday_x dulles58 dv_chancel dv_finn21a dv_finn21b dv_finn24 dv_j16 dv_lcac1 dv_lcac2 dv_nimitz dv_pla1 dv_pla2 dv_pla3 dv_pla4 dv_pla5 dv_pla6 dv_pla7 dv_pla8 dv_unsafe dv_xian formosa61 fpatrol freechina59 gnt49 kinmen_def korea50 landing52 lkinmen58 mao natman52 newyear68 occ45 q7f1 q7f2 quemoy55 quemoy_alert quemoy_coast quemoy_drill reclaim redchina59 review49 spot60 taiwan_usia un50
  ckg_jfk tsai22 pelosi_land pelosi_tsai dpp24 moto1 t101 cks_guard cna_cmdo cna_resp cna_p3c cna_cm32 cna_km cna_ma tw2021 sun1 sun2 sun3 hk1 hk2 hk3 hk4 ua1 ua2 ua3 ua4 plan_col plan_col2 plan_fin plan_fin3 trump_bj1 trump_bj2 trump_bj3 xi_putin obama_xi takaichi'''.split()}
 CROP = {}
 

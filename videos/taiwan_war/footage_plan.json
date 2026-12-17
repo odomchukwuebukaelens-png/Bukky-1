@@ -109,11 +109,6 @@
   "t": 350,
   "tag": "PAPER SHELLS"
  },
- "24": {
-  "src": "q7f2.mp4",
-  "t": 450,
-  "tag": "MAESTRO WU"
- },
  "26": {
   "src": "taiwan_usia.mp4",
   "t": 150,
@@ -165,8 +160,8 @@
   "tag": "1995–96"
  },
  "43": {
-  "src": "dpp24.mp4",
-  "t": 0,
+  "src": "ma_crowd.mp4",
+  "t": 6,
   "tag": "23 MARCH 1996"
  },
  "45": {
@@ -186,7 +181,7 @@
  },
  "49": {
   "src": "plan_fin3.mp4",
-  "t": 10,
+  "t": 36,
   "tag": "THE ANTI-SECESSION LAW · 2005"
  },
  "51": {
@@ -195,29 +190,29 @@
   "tag": "FERRIES"
  },
  "52": {
-  "src": "xi_putin.mp4",
-  "t": 20,
+  "src": "xi_trump25.mp4",
+  "t": 29,
   "tag": "XI JINPING"
  },
- "53": {
-  "src": "sun1.mp4",
-  "t": 0,
-  "tag": "MARCH 2014"
- },
  "55": {
-  "src": "hk1.mp4",
+  "src": "hk4.mp4",
   "t": 0,
   "tag": "HONG KONG · 2019"
  },
  "57": {
   "src": "t101.mp4",
-  "t": 0,
+  "t": 19,
   "tag": "THE SILICON SHIELD"
  },
  "60": {
   "src": "tw2021.mp4",
-  "t": 10,
+  "t": 48,
   "tag": "THE WORLD'S CHIPS"
+ },
+ "61": {
+  "src": "dpp24.mp4",
+  "t": 0,
+  "tag": "A SHIELD OF SILICON"
  },
  "63": {
   "src": "ua1.mp4",
@@ -246,7 +241,7 @@
  },
  "70": {
   "src": "cna_km.mp4",
-  "t": 0,
+  "t": 30,
   "tag": "KINMEN · FEBRUARY 2024"
  },
  "72": {
@@ -265,33 +260,33 @@
   "tag": "ONE YEAR"
  },
  "76": {
-  "src": "moto1.mp4",
-  "t": 60,
+  "src": "cna_resp.mp4",
+  "t": 106,
   "tag": "CIVIL DEFENCE"
  },
  "77": {
   "src": "cna_resp.mp4",
-  "t": 20,
+  "t": 25,
   "tag": "THE PORCUPINE"
  },
  "78": {
-  "src": "ua2.mp4",
-  "t": 30,
+  "src": "ua3.mp4",
+  "t": 88,
   "tag": "LEARNING FROM UKRAINE"
  },
  "80": {
-  "src": "dpp24.mp4",
-  "t": 30,
+  "src": "ma_crowd.mp4",
+  "t": 20.3,
   "tag": "A NEW GENERATION"
  },
  "81": {
-  "src": "xi_putin.mp4",
-  "t": 60,
+  "src": "xi_biden.mp4",
+  "t": 47,
   "tag": "XI'S ARMY"
  },
  "85": {
-  "src": "xi_putin.mp4",
-  "t": 120,
+  "src": "xi_biden.mp4",
+  "t": 140,
   "tag": "TWO MEN LEFT"
  },
  "86": {
@@ -306,12 +301,12 @@
  },
  "88": {
   "src": "plan_fin.mp4",
-  "t": 40,
+  "t": 196,
   "tag": "ONLY CHILDREN"
  },
  "89": {
-  "src": "obama_xi.mp4",
-  "t": 500,
+  "src": "trump_bj1.mp4",
+  "t": 66,
   "tag": "THE GAMBLE"
  },
  "92": {
@@ -321,12 +316,12 @@
  },
  "93": {
   "src": "trump_bj1.mp4",
-  "t": 50,
+  "t": 198,
   "tag": "A BARGAINING CHIP"
  },
  "94": {
   "src": "trump_bj3.mp4",
-  "t": 30,
+  "t": 8,
   "tag": "\"AS LONG AS YOU'RE PRESIDENT\""
  },
  "95": {
@@ -340,18 +335,18 @@
   "tag": "NOVEMBER 2026"
  },
  "97": {
-  "src": "dpp24.mp4",
-  "t": 50,
+  "src": "ma_crowd.mp4",
+  "t": 33,
   "tag": "28 NOVEMBER 2026"
  },
  "98": {
   "src": "plan_fin3.mp4",
-  "t": 80,
+  "t": 72,
   "tag": "A SIEGE, NOT A LANDING"
  },
  "99": {
-  "src": "moto1.mp4",
-  "t": 75,
+  "src": "plan_fin3.mp4",
+  "t": 215,
   "tag": "THE SQUEEZE"
  },
  "100": {
@@ -361,7 +356,7 @@
  },
  "101": {
   "src": "plan_fin3.mp4",
-  "t": 120,
+  "t": 144,
   "tag": "CHINA'S OWN WEAKNESS"
  },
  "102": {
@@ -380,23 +375,23 @@
   "tag": "REASON TWO: THE NEIGHBOUR"
  },
  "105": {
-  "src": "t101.mp4",
-  "t": 110,
+  "src": "trump_bj1.mp4",
+  "t": 264,
   "tag": "REASON THREE: THE PRICE"
  },
  "106": {
-  "src": "sun2.mp4",
-  "t": 30,
+  "src": "tsai16v.mp4",
+  "t": 48,
   "tag": "REASON FOUR: THE PEOPLE"
  },
  "107": {
-  "src": "xi_putin.mp4",
-  "t": 250,
+  "src": "xi_biden.mp4",
+  "t": 209,
   "tag": "REASON FIVE: FEAR"
  },
  "110": {
-  "src": "cks_guard.mp4",
-  "t": 0,
+  "src": "xi_trump25.mp4",
+  "t": 57,
   "tag": "WAITING"
  },
  "111": {
