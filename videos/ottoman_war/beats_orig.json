@@ -1,0 +1,956 @@
+[
+ {
+  "id": 0,
+  "type": "foot",
+  "params": {
+   "q": "Wilson 1917 war message Congress",
+   "tag": "WASHINGTON · 2 APRIL 1917"
+  },
+  "text": "In April 1917, President Woodrow Wilson asked Congress for war. Within days, America was fighting the German Empire. By December, it was at war with Austria-Hungary too."
+ },
+ {
+  "id": 1,
+  "type": "foot",
+  "params": {
+   "q": "American troops embark France 1917",
+   "tag": "THE UNITED STATES GOES TO WAR"
+  },
+  "text": "Soon more than a million young Americans were crossing the Atlantic to fight Germany and its allies."
+ },
+ {
+  "id": 2,
+  "type": "foot",
+  "params": {
+   "q": "Constantinople harbor 1917",
+   "tag": "CONSTANTINOPLE · 1917"
+  },
+  "text": "But Germany's biggest ally was the Ottoman Empire. And Americans already knew what was happening inside it: whole Armenian communities marched into the desert, the men shot, the women and children left to starve."
+ },
+ {
+  "id": 3,
+  "type": "title",
+  "params": {
+   "a": "WHY AMERICA NEVER DECLARED WAR ON THE OTTOMANS",
+   "b": "THE SCHOOLS, THE HOSTAGES AND THE BILL THAT CAME LATER"
+  },
+  "text": "So why did the United States never declare war on the Ottoman Empire?"
+ },
+ {
+  "id": 4,
+  "type": "foot",
+  "params": {
+   "q": "Turkish troops marching 1917",
+   "tag": "THE OTTOMAN ARMY"
+  },
+  "text": "The Ottoman army was armed by Germany and partly led by German officers. It was fighting the British, the French and the Russians on three fronts. In April 1917, its government broke off relations with Washington. Yet there was no declaration of war, from either side."
+ },
+ {
+  "id": 5,
+  "type": "foot",
+  "params": {
+   "q": "Congress Capitol 1917",
+   "tag": "THE QUESTION IN CONGRESS"
+  },
+  "text": "It was not because nobody asked. In December 1917, senators stood up and demanded it. A former president called the silence a disgrace. And yet the answer from the White House was no, and it stayed no until the guns fell silent."
+ },
+ {
+  "id": 6,
+  "type": "foot",
+  "params": {
+   "q": "American soldiers France 1918 trenches",
+   "tag": "THE USUAL ANSWER"
+  },
+  "text": "The usual explanation is simple. America had no army anywhere near Turkey, so why bother? But that is not what the men around Wilson said in private. Their reason was stranger, and much more human. To find it, we have to go back almost a hundred years, to two young men on a sailing ship."
+ },
+ {
+  "id": 7,
+  "type": "foot",
+  "params": {
+   "q": "Constantinople street scenes 1910s",
+   "tag": "THE OTTOMAN EMPIRE · 1820"
+  },
+  "text": "In 1820, two young preachers from New England, Pliny Fisk and Levi Parsons, landed at Smyrna on the Aegean coast. They had come to convert the Muslims of the Ottoman Empire. That turned out to be almost impossible. But they did not go home."
+ },
+ {
+  "id": 8,
+  "type": "foot",
+  "params": {
+   "q": "Anatolia village 1919",
+   "tag": "ANATOLIA"
+  },
+  "text": "Over the following decades, hundreds of Americans followed them. They found that the empire's Christian minorities, above all the Armenians, wanted something the missionaries could give: schools. So the Americans became teachers, doctors and printers instead of preachers."
+ },
+ {
+  "id": 9,
+  "type": "foot",
+  "params": {
+   "q": "Constantinople Bosporus 1910s ships",
+   "tag": "CYRUS HAMLIN · CONSTANTINOPLE"
+  },
+  "text": "One of them was Cyrus Hamlin, a farm boy from Maine who could fix anything. When British soldiers were dying in the military hospitals across the water from Constantinople during the Crimean War, Hamlin built a bakery and sold them good bread by the thousands of loaves."
+ },
+ {
+  "id": 10,
+  "type": "foot",
+  "params": {
+   "q": "Bosporus shore hills 1910s",
+   "tag": "ROBERT COLLEGE · BOSPORUS"
+  },
+  "text": "A New York merchant named Christopher Robert heard about the bread, and about the man who baked it. Together they founded a college on a hill above the Bosporus. Robert College opened in 1863. Today it is the oldest American school still standing anywhere outside the United States."
+ },
+ {
+  "id": 11,
+  "type": "photo",
+  "params": {
+   "q": "Syrian Protestant College Beirut",
+   "tag": "BEIRUT · 1866"
+  },
+  "text": "Three years later another American, Daniel Bliss, opened the Syrian Protestant College in Beirut. Today it is called the American University of Beirut. By the eve of the First World War, Americans ran hundreds of schools across the empire, with tens of thousands of pupils, and hospitals, orphanages and printing presses besides."
+ },
+ {
+  "id": 12,
+  "type": "photo",
+  "params": {
+   "q": "American College for Girls Constantinople",
+   "tag": "AMERICAN COLLEGE FOR GIRLS · CONSTANTINOPLE"
+  },
+  "text": "Not only Christians came. In 1901, a young Turkish woman named Halide Edib graduated from the American College for Girls in Constantinople, the first Muslim woman to do so. She became a novelist, and later a fiery voice of Turkish nationalism. The Americans were teaching both sides of a future war, without knowing it."
+ },
+ {
+  "id": 13,
+  "type": "mapanim",
+  "params": {
+   "m": "m1"
+  },
+  "text": "Look at the map in 1914. In Constantinople, Robert College and a college for girls. In Smyrna, schools and a hospital. Far to the east, in Sivas, Harput and Van, American mission compounds with schools, clinics and orphanages. In Aleppo and Beirut, more. Right across the empire, Americans were living among the very communities that were about to be destroyed."
+ },
+ {
+  "id": 14,
+  "type": "foot",
+  "params": {
+   "q": "American missionaries schools Turkey 1919",
+   "tag": "THE AMERICAN NETWORK"
+  },
+  "text": "Think of it like a family that has spent a lifetime building a house on someone else's land. The landlord is difficult, sometimes dangerous. But the house is full of people who depend on you. And the moment you start a fight with the landlord, you lose the keys."
+ },
+ {
+  "id": 15,
+  "type": "photo",
+  "params": {
+   "q": "Cleveland H. Dodge",
+   "cap": "Cleveland H. Dodge",
+   "orig": "Cleveland Hoadley Dodge",
+   "sub": "New York businessman, chairman of Robert College trustees"
+  },
+  "text": "One man in New York cared about that house more than anyone. Cleveland Dodge was a copper and railway millionaire, the head of the board of Robert College. And he had a very old friend. At Princeton, in the class of 1879, he had studied alongside a serious young man named Woodrow Wilson."
+ },
+ {
+  "id": 16,
+  "type": "photo",
+  "params": {
+   "q": "Woodrow Wilson 1912",
+   "cap": "Woodrow Wilson",
+   "orig": "Woodrow Wilson",
+   "sub": "President of the United States, 1913–1921"
+  },
+  "text": "When Wilson ran for president, Dodge became one of his biggest donors. The two men wrote to each other for decades. Dodge never held public office. He did not need to. He could reach the President with a letter."
+ },
+ {
+  "id": 17,
+  "type": "foot",
+  "params": {
+   "q": "New York 1910s Wall Street",
+   "tag": "NEW YORK · 1910s"
+  },
+  "text": "Dodge was not unusual. Across America, in small towns in Massachusetts, Ohio and Maine, families had a son or daughter, an uncle or a cousin teaching in Turkey. Sunday schools collected pennies for the missions. For millions of churchgoing Americans, the Ottoman Empire was not a far-off empire. It was where their people worked."
+ },
+ {
+  "id": 18,
+  "type": "foot",
+  "params": {
+   "q": "Wilson inauguration 1913",
+   "tag": "WASHINGTON · 1913"
+  },
+  "text": "In 1913, Wilson chose a new ambassador to Constantinople: Henry Morgenthau, a lawyer and property developer from New York who had helped pay for his campaign. Morgenthau had never been a diplomat, and he expected a quiet posting."
+ },
+ {
+  "id": 19,
+  "type": "photo",
+  "params": {
+   "q": "Henry Morgenthau Sr.",
+   "cap": "Henry Morgenthau",
+   "orig": "Henry Morgenthau Sr.",
+   "sub": "US Ambassador to the Ottoman Empire, 1913–1916"
+  },
+  "text": "He arrived in a city of palaces and ferries, at the court of a weak sultan. Real power was held by three men of the ruling Committee of Union and Progress. The most important was the Interior Minister, Talaat Pasha, a former telegraph clerk with a big laugh and a cold eye."
+ },
+ {
+  "id": 20,
+  "type": "photo",
+  "params": {
+   "q": "Talaat Pasha",
+   "cap": "Talaat Pasha",
+   "orig": "Mehmed Talaat",
+   "sub": "Ottoman Minister of the Interior"
+  },
+  "text": "In the autumn of 1914, the Ottoman Empire entered the war on Germany's side. America stayed neutral. For Morgenthau, that neutrality was a kind of shield. As the representative of a friendly power, he could walk into Talaat's office and ask questions. In 1915, the questions became terrible."
+ },
+ {
+  "id": 21,
+  "type": "foot",
+  "params": {
+   "q": "Gallipoli Dardanelles 1915 naval bombardment",
+   "tag": "THE DARDANELLES · 1915"
+  },
+  "text": "In the spring of 1915, British and French warships tried to force their way through the Dardanelles towards Constantinople. On the eastern border, Russian armies were advancing. The leaders in the capital felt the walls closing in, and they decided that the empire's Armenians were the enemy within."
+ },
+ {
+  "id": 22,
+  "type": "foot",
+  "params": {
+   "q": "Ravished Armenia 1919 deportation",
+   "tag": "RE-ENACTMENT · \"RAVISHED ARMENIA\" (1919)"
+  },
+  "text": "In April 1915, Armenian community leaders in Constantinople were arrested and sent away. Over the following months, across the eastern provinces, Armenian men were separated from their families and killed. The women, children and old people were marched south towards the Syrian desert."
+ },
+ {
+  "id": 23,
+  "type": "photo",
+  "params": {
+   "q": "Mary Louise Graffam",
+   "cap": "Mary Louise Graffam",
+   "orig": "Mary Louise Graffam",
+   "sub": "American teacher at the mission school in Sivas"
+  },
+  "text": "In the town of Sivas, an American teacher from Maine named Mary Louise Graffam watched the order arrive. When her Armenian students were sent away, she refused to stay behind. In July 1915 she walked out of the town with them, inside the column, carrying what she could."
+ },
+ {
+  "id": 24,
+  "type": "foot",
+  "params": {
+   "q": "Ravished Armenia 1919 march desert",
+   "tag": "RE-ENACTMENT · \"RAVISHED ARMENIA\" (1919)"
+  },
+  "text": "She walked for days. She saw the men pulled out of the column and led away, and they did not come back. At the town of Malatya the local governor stopped her and would let her go no further. Her students went on without her. She was sent back to Sivas, where almost no Armenians were left."
+ },
+ {
+  "id": 25,
+  "type": "photo",
+  "params": {
+   "q": "Leslie A. Davis consul Harput",
+   "cap": "Leslie A. Davis",
+   "orig": "Leslie A. Davis",
+   "sub": "US Consul at Harput, 1914–1917"
+  },
+  "text": "Further east, in the town of Harput, the American consul Leslie Davis rode out to a mountain lake that summer. Along its shores and in its valleys he found the bodies of thousands of people. In his reports, he gave the province a name that stuck: the slaughterhouse province."
+ },
+ {
+  "id": 26,
+  "type": "photo",
+  "params": {
+   "q": "Clarence Ussher Van",
+   "cap": "Clarence D. Ussher",
+   "orig": "Clarence Ussher",
+   "sub": "American missionary doctor in Van"
+  },
+  "text": "In the city of Van, an American doctor named Clarence Ussher kept his mission hospital open through a month-long siege, treating wounded and sick until typhus swept the compound. His wife Elizabeth nursed the sick, caught the fever herself, and died."
+ },
+ {
+  "id": 27,
+  "type": "foot",
+  "params": {
+   "q": "American consulate Turkey telegraph 1915",
+   "tag": "THE REPORTS"
+  },
+  "text": "Report after report reached the embassy in Constantinople, from consuls, teachers and doctors scattered across the empire. They all told the same story. And Henry Morgenthau, the property lawyer who had expected a quiet job, began to understand what he was reading."
+ },
+ {
+  "id": 28,
+  "type": "photo",
+  "params": {
+   "q": "Henry Morgenthau Sr. 1915",
+   "cap": "Henry Morgenthau",
+   "orig": "Henry Morgenthau Sr.",
+   "sub": "cabled Washington, 16 July 1915"
+  },
+  "text": "On 16 July 1915, he cabled Washington that a campaign of race extermination was under way. He went to see Talaat again and again. Talaat told him plainly that the Armenians were none of America's business, and that he could not be stopped."
+ },
+ {
+  "id": 29,
+  "type": "photo",
+  "params": {
+   "q": "Talaat Pasha 1915",
+   "cap": "Talaat Pasha",
+   "orig": "Mehmed Talaat",
+   "sub": "Ottoman Minister of the Interior"
+  },
+  "text": "Then Talaat made a request that Morgenthau never forgot. Many Armenians had bought life insurance from American companies. Could the ambassador get him a list of the policyholders? They were practically all dead now, he said, and had left no heirs. So the money should go to the Ottoman state."
+ },
+ {
+  "id": 30,
+  "type": "foot",
+  "params": {
+   "q": "New York 1915 street newspapers",
+   "tag": "NEW YORK · 1915"
+  },
+  "text": "Morgenthau refused, and he walked out. But he did something else that mattered more. He sent the reports home, and asked his friends to make them public. In New York, Cleveland Dodge and a group of missionaries and businessmen gathered in an office and formed a committee for Armenian relief."
+ },
+ {
+  "id": 31,
+  "type": "foot",
+  "params": {
+   "q": "church congregation 1915 America",
+   "tag": "THE COMMITTEE · SEPTEMBER 1915"
+  },
+  "text": "Around the table sat the head of the missionary board, James Barton, a man who had once taught in Harput himself, and bankers, publishers and rabbis. Dodge wrote the first big cheque. None of them could stop the killing. But they could make sure that Americans knew about it, and that the survivors were fed."
+ },
+ {
+  "id": 32,
+  "type": "foot",
+  "params": {
+   "q": "New York Times 1915 printing press newspapers",
+   "tag": "THE NEW YORK TIMES · 1915"
+  },
+  "text": "That year, the New York Times printed well over a hundred articles about the massacres. Churches took up collections. Schoolchildren were told to finish their dinner, because children in Armenia were starving. For a whole generation of Americans, the phrase meant one thing."
+ },
+ {
+  "id": 33,
+  "type": "foot",
+  "params": {
+   "q": "American Red Cross 1917 parade",
+   "tag": "SUNDAY COLLECTIONS"
+  },
+  "text": "Within months the committee had raised enough money to send relief through the American consuls and missionaries still inside the empire. Because America was neutral, its people could still travel. Its consuls could still hand out money. Its doctors could still open their clinics."
+ },
+ {
+  "id": 34,
+  "type": "foot",
+  "params": {
+   "q": "Aleppo 1915 desert refugees",
+   "tag": "ALEPPO · 1915–1916"
+  },
+  "text": "In Aleppo, in Syria, the American consul Jesse Jackson watched the columns arrive from the north, the few who had survived the march, barefoot and starving. Quietly, with relief money from New York, he paid for bread and secretly passed funds to survivors further out in the desert camps."
+ },
+ {
+  "id": 35,
+  "type": "photo",
+  "params": {
+   "q": "Henry Morgenthau Sr.",
+   "cap": "Henry Morgenthau",
+   "orig": "Henry Morgenthau Sr.",
+   "sub": "resigned and left Constantinople, early 1916"
+  },
+  "text": "Early in 1916, worn out, Morgenthau resigned and sailed home. His successor kept up the protests, but the deportations had done their work. By the time America went to war with Germany in April 1917, the Armenian communities of Anatolia had largely been destroyed."
+ },
+ {
+  "id": 36,
+  "type": "foot",
+  "params": {
+   "q": "Wilson 1917 address",
+   "tag": "APRIL 1917"
+  },
+  "text": "And that is where the puzzle begins. When America declared war on Germany, the Ottoman government simply cut its ties with Washington. It did not declare war. And Washington did not declare war either. The two sides just stopped talking, and waited."
+ },
+ {
+  "id": 37,
+  "type": "foot",
+  "params": {
+   "q": "Liberty Loan parade 1918 New York",
+   "tag": "THE HOME FRONT · 1917"
+  },
+  "text": "Through the summer and autumn of 1917, the American war machine grew. Liberty Loan parades marched down Fifth Avenue. Young men lined up at recruiting stations. And in the Ottoman Empire, the American schools and hospitals were still open, under the protection of a neutral flag."
+ },
+ {
+  "id": 38,
+  "type": "foot",
+  "params": {
+   "q": "Turkish Red Cross 1917 Constantinople",
+   "tag": "CONSTANTINOPLE · 1917"
+  },
+  "text": "The Ottoman leaders were happy to keep it that way. They had cut ties with America, but they had no wish to fight it. American relief was feeding their own starving subjects too, Muslims as well as Christians, in a country ruined by war, famine and disease. Both governments were holding their breath."
+ },
+ {
+  "id": 39,
+  "type": "foot",
+  "params": {
+   "q": "Constantinople Bosporus 1918",
+   "tag": "ROBERT COLLEGE · 1917"
+  },
+  "text": "On the hill above the Bosporus, the students of Robert College kept going to class. In Beirut, the Syrian Protestant College kept teaching medicine. Across the empire, American relief workers fed starving refugees with money from American churches. Nobody had told them to leave."
+ },
+ {
+  "id": 40,
+  "type": "foot",
+  "params": {
+   "q": "US Capitol Washington 1917",
+   "tag": "WASHINGTON · 4 DECEMBER 1917"
+  },
+  "text": "On 4 December 1917, Wilson went back to Congress. He asked for a declaration of war against Austria-Hungary. Then he went further than expected. He explained why he was not asking for war against Turkey and Bulgaria. They were, he said, mere tools of Germany, and they did not yet stand in the direct path of America's war."
+ },
+ {
+  "id": 41,
+  "type": "photo",
+  "params": {
+   "q": "Henry Cabot Lodge",
+   "cap": "Henry Cabot Lodge",
+   "orig": "Henry Cabot Lodge",
+   "sub": "Republican senator from Massachusetts"
+  },
+  "text": "Some senators were furious. Henry Cabot Lodge of Massachusetts, Wilson's bitter rival, argued that the declaration should include all of Germany's allies. How could America fight the Germans, and stay polite to the government that had just murdered the Armenians?"
+ },
+ {
+  "id": 42,
+  "type": "photo",
+  "params": {
+   "q": "Theodore Roosevelt 1917",
+   "cap": "Theodore Roosevelt",
+   "orig": "Theodore Roosevelt",
+   "sub": "former President of the United States"
+  },
+  "text": "Theodore Roosevelt agreed loudly. Sympathy for the Armenians without action, he wrote, was worthless. If America really meant what it said, it should declare war on Turkey. A resolution was put forward in the Senate to do exactly that."
+ },
+ {
+  "id": 43,
+  "type": "photo",
+  "params": {
+   "q": "Robert Lansing",
+   "cap": "Robert Lansing",
+   "orig": "Robert Lansing",
+   "sub": "US Secretary of State, 1915–1920"
+  },
+  "text": "Then, quietly, the Secretary of State stepped in. On 6 December 1917, Robert Lansing sent a confidential letter to the chairman of the Senate Foreign Relations Committee. Please, it said in effect, do not do this."
+ },
+ {
+  "id": 44,
+  "type": "foot",
+  "params": {
+   "q": "State Department Washington 1917",
+   "tag": "THE CONFIDENTIAL LETTER"
+  },
+  "text": "Lansing's reasons had nothing to do with armies. If America declared war, the Ottoman government would seize every American school, hospital and mission. The teachers and doctors would be expelled or interned. And the relief work keeping hundreds of thousands of refugees alive would stop overnight."
+ },
+ {
+  "id": 45,
+  "type": "foot",
+  "params": {
+   "q": "refugees Near East 1918 children",
+   "tag": "THE HOSTAGES"
+  },
+  "text": "There was a darker fear too. If the Turks were pushed into a corner, Lansing's officials warned, they might take revenge on the Christians and Jews who were still alive inside their empire. War would not save the Armenians. It might finish them."
+ },
+ {
+  "id": 46,
+  "type": "photo",
+  "params": {
+   "q": "Josephus Daniels",
+   "cap": "Josephus Daniels",
+   "orig": "Josephus Daniels",
+   "sub": "Secretary of the Navy, diary entry 4 December 1917"
+  },
+  "text": "And the President agreed. On the day of his speech, the Navy Secretary, Josephus Daniels, wrote down in his diary what Wilson had said. Because of Robert College and institutions like it, he hoped America would not have to declare war on Turkey."
+ },
+ {
+  "id": 47,
+  "type": "photo",
+  "params": {
+   "q": "Cleveland H. Dodge",
+   "cap": "Cleveland H. Dodge",
+   "orig": "Cleveland Hoadley Dodge",
+   "sub": "friend and donor of President Wilson"
+  },
+  "text": "Behind Wilson stood his old friend Cleveland Dodge. A declaration of war would have shut the college he chaired and ended the relief he was paying for. Dodge's own son was teaching in Beirut. Dodge did not have to lobby in public. His view was known."
+ },
+ {
+  "id": 48,
+  "type": "foot",
+  "params": {
+   "q": "Wilson 1918 portrait",
+   "tag": "THE PRESIDENT'S CHOICE"
+  },
+  "text": "So this is the first part of the answer. America did not declare war on the Ottoman Empire because Americans were already inside it, like a doctor in a house where a crime is being committed. If the doctor starts a fistfight with the owner, he is thrown out, and the patients lose their only medicine."
+ },
+ {
+  "id": 49,
+  "type": "foot",
+  "params": {
+   "q": "American hospital Turkey 1918 nurses",
+   "tag": "THE DOCTOR STAYS"
+  },
+  "text": "So the doctor stays. He keeps his head down, he says nothing in public, and he keeps on treating whoever he can. It is not heroic. It is not cowardly either. It is the kind of choice that only looks simple from far away."
+ },
+ {
+  "id": 50,
+  "type": "foot",
+  "params": {
+   "q": "Senate Capitol 1917",
+   "tag": "7 DECEMBER 1917"
+  },
+  "text": "The Senate dropped the idea. On 7 December 1917, Congress declared war on Austria-Hungary, and on nobody else. Lodge grumbled. Roosevelt raged. But the schools stayed open, and so did the soup kitchens."
+ },
+ {
+  "id": 51,
+  "type": "photo",
+  "params": {
+   "q": "Stefan Panaretov",
+   "cap": "Stefan Panaretov",
+   "orig": "Stefan Panaretov",
+   "sub": "Bulgarian Minister in Washington, 1914–1925"
+  },
+  "text": "Bulgaria got the same treatment, and there was a very human reason for that too. Bulgaria's ambassador in Washington, Stefan Panaretov, had spent more than forty years as a professor at Robert College. Many of Bulgaria's leaders had been his students there. He stayed in Washington through the whole war, and nobody asked him to leave."
+ },
+ {
+  "id": 52,
+  "type": "foot",
+  "params": {
+   "q": "Wilson 1917 White House",
+   "tag": "THE SECOND REASON"
+  },
+  "text": "And there was a second, colder reason. Wilson believed the war would be won or lost in France. Every soldier, ship and dollar sent to the Middle East was one less for the Western Front. Britain was already fighting the Ottomans. Why open a new front, when the only people who would pay for it were the Americans already inside?"
+ },
+ {
+  "id": 53,
+  "type": "foot",
+  "params": {
+   "q": "American soldiers France 1918",
+   "tag": "THE WESTERN FRONT · 1918"
+  },
+  "text": "Through 1918, American soldiers fought and died in France. In the Middle East, the British pushed north through Palestine and Mesopotamia, and Arab rebels rose against Ottoman rule. America watched from a distance. Officially, it was not part of that war at all."
+ },
+ {
+  "id": 54,
+  "type": "photo",
+  "params": {
+   "q": "Ambassador Morgenthau's Story 1918 book",
+   "tag": "\"AMBASSADOR MORGENTHAU'S STORY\" · 1918"
+  },
+  "text": "Back home, Henry Morgenthau wrote down what he had seen. His book, Ambassador Morgenthau's Story, came out in 1918 and became a bestseller. It told Americans about Talaat, the deportations and the insurance policies. Many readers finished it asking the same question as Roosevelt: why are we not at war with these men?"
+ },
+ {
+  "id": 55,
+  "type": "foot",
+  "params": {
+   "q": "Allenby Jerusalem 1917",
+   "tag": "JERUSALEM · DECEMBER 1917"
+  },
+  "text": "When British troops marched into Jerusalem, no American flag flew beside theirs. And yet, by the end of the war, the United States would end up deeper in the affairs of the Ottoman lands than many of the countries that had fought there."
+ },
+ {
+  "id": 56,
+  "type": "foot",
+  "params": {
+   "q": "Wilson Congress Fourteen Points 1918",
+   "tag": "THE FOURTEEN POINTS · JANUARY 1918"
+  },
+  "text": "In January 1918, Wilson set out his peace plan, the Fourteen Points. Point twelve promised the Turkish heartland its own sovereignty. And it promised the other peoples of the empire, the Armenians among them, a secure life and an unmolested chance to govern themselves."
+ },
+ {
+  "id": 57,
+  "type": "foot",
+  "params": {
+   "q": "Turkish troops retreat 1918",
+   "tag": "THE OTTOMAN COLLAPSE · 1918"
+  },
+  "text": "In the autumn of 1918, the Ottoman armies collapsed. On 30 October, the empire signed an armistice with Britain on a warship off the Greek island of Lemnos. The three men who had run the empire fled abroad on a German boat in the night."
+ },
+ {
+  "id": 58,
+  "type": "foot",
+  "params": {
+   "q": "Armistice celebration New York 1918",
+   "tag": "NEW YORK · 11 NOVEMBER 1918"
+  },
+  "text": "Less than two weeks later, Germany surrendered. In New York, crowds poured into the streets. America had won its war. It had never fired a shot at the Ottomans. And now the question was what to do with what was left of them."
+ },
+ {
+  "id": 59,
+  "type": "foot",
+  "params": {
+   "q": "Constantinople Allied fleet occupation 1918",
+   "tag": "CONSTANTINOPLE · NOVEMBER 1918"
+  },
+  "text": "Allied warships steamed up the Bosporus and anchored off the Sultan's palace. British, French and Italian troops came ashore. And the Americans who had stayed through the war came out of their schools and hospitals to see what was left of the country around them."
+ },
+ {
+  "id": 60,
+  "type": "foot",
+  "params": {
+   "q": "Armenian refugees orphans 1919",
+   "tag": "THE SURVIVORS · 1919"
+  },
+  "text": "What they found shocked even those who had seen 1915. In the Caucasus, in Syria, in the cities of Anatolia, there were hundreds of thousands of refugees, and huge numbers of orphans. Children with no parents, no names on any list, living in ruins and eating grass."
+ },
+ {
+  "id": 61,
+  "type": "foot",
+  "params": {
+   "q": "Near East Relief 1919 poster campaign",
+   "tag": "NEAR EAST RELIEF"
+  },
+  "text": "Back home, Dodge's committee grew into something enormous. In 1919, Congress gave it a national charter under a new name: Near East Relief. Its posters were everywhere. A sad child's face, and two words: Lest we perish."
+ },
+ {
+  "id": 62,
+  "type": "foot",
+  "params": {
+   "q": "American relief workers Near East 1919",
+   "tag": "THE VOLUNTEERS"
+  },
+  "text": "Hundreds of young Americans signed up to go out, nurses and teachers, engineers and college boys who had just come back from France. They ran orphanages in old army barracks, opened workshops, hospitals and schools."
+ },
+ {
+  "id": 63,
+  "type": "foot",
+  "params": {
+   "q": "Alexandropol orphanage 1920 Near East Relief",
+   "tag": "ALEXANDROPOL · ARMENIA"
+  },
+  "text": "In the town of Alexandropol, in what was left of Armenia, Near East Relief took over three old Russian army bases and turned them into a city of orphans. At its height, it held tens of thousands of children. They slept in barracks, learned trades, and lined up every morning for bread made from American flour."
+ },
+ {
+  "id": 64,
+  "type": "photo",
+  "params": {
+   "q": "Stanley Kerr Near East Relief Marash",
+   "cap": "Stanley E. Kerr",
+   "orig": "Stanley Kerr",
+   "sub": "Near East Relief worker in Marash, 1919–1922"
+  },
+  "text": "In the town of Marash, a twenty-five-year-old relief worker from Philadelphia named Stanley Kerr found himself in the middle of a new war in 1920, when Turkish nationalists rose against the French troops occupying the town. For three weeks, the town burned. Kerr and his colleagues sheltered thousands of Armenians in the mission buildings."
+ },
+ {
+  "id": 65,
+  "type": "foot",
+  "params": {
+   "q": "refugees column winter 1920",
+   "tag": "MARASH · FEBRUARY 1920"
+  },
+  "text": "When the French suddenly withdrew one night, thousands of Armenians tried to follow them through the snow. Many froze to death on the road. Kerr stayed behind, kept the orphanage running, and wrote down everything he saw. The war that America had refused to declare had not ended at all for the people it had been helping."
+ },
+ {
+  "id": 66,
+  "type": "photo",
+  "params": {
+   "q": "Aurora Mardiganian",
+   "cap": "Aurora Mardiganian",
+   "orig": "Aurora Mardiganian",
+   "sub": "survivor who played herself in \"Ravished Armenia\""
+  },
+  "text": "And one survivor told her story to the whole country. Aurora Mardiganian was a teenage girl from a town near Harput. Her family had been killed in front of her, and she had been sold, escaped, and reached New York. In 1919 a Hollywood studio filmed her story, with Aurora playing herself."
+ },
+ {
+  "id": 67,
+  "type": "foot",
+  "params": {
+   "q": "Ravished Armenia 1919 film",
+   "tag": "RE-ENACTMENT · \"RAVISHED ARMENIA\" (1919)"
+  },
+  "text": "The film was called Ravished Armenia. It premiered at a fundraising gala in New York, with tickets at ten dollars a seat, and toured the country to raise money for relief. Most of it has been lost. Less than half an hour survives, and those are the scenes you are watching now."
+ },
+ {
+  "id": 68,
+  "type": "foot",
+  "params": {
+   "q": "Paris Peace Conference 1919 Wilson",
+   "tag": "PARIS · 1919"
+  },
+  "text": "In Paris, in 1919, the winners sat down to divide the Ottoman lands. Britain and France already had secret plans for Syria, Iraq and Palestine. But many people turned to Wilson with a different idea. Why should America not take charge of Armenia itself?"
+ },
+ {
+  "id": 69,
+  "type": "foot",
+  "params": {
+   "q": "Wilson Paris Peace Conference Big Four",
+   "tag": "THE ARMENIAN MANDATE"
+  },
+  "text": "The plan was called a mandate. America would govern a new Armenian homeland in the east of Anatolia, protect it, and help it stand on its own feet. Wilson liked the idea. But he wanted to know what it would cost. So in the summer of 1919 he sent an army general to find out."
+ },
+ {
+  "id": 70,
+  "type": "foot",
+  "params": {
+   "q": "American Military Mission Turkey Armenia 1919 Harbord",
+   "tag": "THE HARBORD MISSION · 1919"
+  },
+  "text": "His name was James Harbord, Pershing's former chief of staff. With a team of officers, he crossed Anatolia and the Caucasus by train, car and on horseback. Army cameramen filmed the journey. This is their film."
+ },
+ {
+  "id": 71,
+  "type": "foot",
+  "params": {
+   "q": "Harbord mission 1919 Armenia orphans villages",
+   "tag": "EASTERN ANATOLIA · 1919"
+  },
+  "text": "They drove through empty Armenian villages and ruined towns. They saw orphanages crammed with children. They met Turkish officials who were polite, and Armenian survivors who begged them to stay."
+ },
+ {
+  "id": 72,
+  "type": "photo",
+  "params": {
+   "q": "James Harbord",
+   "cap": "James G. Harbord",
+   "orig": "James Harbord",
+   "sub": "Major General, led the American Military Mission to Armenia"
+  },
+  "text": "Harbord's report was honest. America could do it, he wrote, but it would need tens of thousands of soldiers, for many years, and an enormous amount of money. He listed the reasons for and against, and left the choice to Washington."
+ },
+ {
+  "id": 73,
+  "type": "foot",
+  "params": {
+   "q": "Syria Damascus 1919",
+   "tag": "DAMASCUS · 1919"
+  },
+  "text": "At the same time, two other Americans, a college president named Henry King and a businessman named Charles Crane, were touring Syria and Palestine, asking ordinary people what kind of future they wanted. Again and again, they heard the same answer: not the British, not the French. If anyone had to help them, let it be the Americans."
+ },
+ {
+  "id": 74,
+  "type": "foot",
+  "params": {
+   "q": "Paris 1919 delegates conference room",
+   "tag": "THE REPORT NOBODY READ"
+  },
+  "text": "Their report came back to Paris in August 1919. By then, Britain and France had already made their deals, and Wilson had gone home. The report was filed away, and it was not published for another three years. America was asked to stay, and it was already leaving."
+ },
+ {
+  "id": 75,
+  "type": "foot",
+  "params": {
+   "q": "Wilson 1919 tour train speech",
+   "tag": "THE LEAGUE FIGHT · 1919"
+  },
+  "text": "By then Wilson was in a desperate fight at home over the League of Nations. In September 1919 he toured the country by train to win over the public. In Colorado he collapsed. A few days later, back in Washington, a stroke left him half paralysed."
+ },
+ {
+  "id": 76,
+  "type": "foot",
+  "params": {
+   "q": "Capitol Washington Senate 1920",
+   "tag": "THE SENATE · 1 JUNE 1920"
+  },
+  "text": "In May 1920, the sick President asked Congress for the Armenian mandate anyway. On 1 June, the Senate said no, by more than two to one. Americans had wept for the Armenians and sent them money. They would not send their sons to guard them."
+ },
+ {
+  "id": 77,
+  "type": "foot",
+  "params": {
+   "q": "Harding 1920 campaign front porch",
+   "tag": "THE 1920 ELECTION"
+  },
+  "text": "That autumn, Americans elected Warren Harding, who promised a return to normalcy. The country was tired of crusades, tired of Europe, tired of other people's wars. The idea of American soldiers guarding mountain passes in eastern Anatolia now seemed like a dream from another age."
+ },
+ {
+  "id": 78,
+  "type": "foot",
+  "params": {
+   "q": "Armenian soldiers Kars 1919",
+   "tag": "THE REPUBLIC OF ARMENIA"
+  },
+  "text": "That autumn, Wilson drew the borders of a future Armenia on a map for the Allies, as they had asked. But by the time his map was delivered, in November 1920, Turkish nationalist armies had overrun much of the young Armenian republic. Days later, what was left fell to the Red Army. Wilson's borders existed only on paper."
+ },
+ {
+  "id": 79,
+  "type": "foot",
+  "params": {
+   "q": "Mustafa Kemal Turkish army 1922",
+   "tag": "THE TURKISH NATIONALISTS"
+  },
+  "text": "The man leading those Turkish armies was Mustafa Kemal, the hero of Gallipoli. He rejected the peace treaty that the Sultan had signed, and fought the Greeks, the Armenians and the French until the Allies' plans for Anatolia fell apart."
+ },
+ {
+  "id": 80,
+  "type": "foot",
+  "params": {
+   "q": "Smyrna 1922 fire refugees",
+   "tag": "SMYRNA · SEPTEMBER 1922"
+  },
+  "text": "In September 1922, his army entered Smyrna, the port where the first American missionaries had landed a century before. Within days, the Armenian and Greek quarters were on fire. Hundreds of thousands of terrified people were trapped on the waterfront, between the flames and the sea."
+ },
+ {
+  "id": 81,
+  "type": "foot",
+  "params": {
+   "q": "US Navy destroyer 1922",
+   "tag": "US DESTROYERS · SMYRNA HARBOUR"
+  },
+  "text": "American destroyers lay in the harbour. Their orders, from the US High Commissioner in Constantinople, Admiral Mark Bristol, were to protect American lives and property, and to stay neutral. Bristol believed America's future lay with the new Turkey, and he did not want to spoil it."
+ },
+ {
+  "id": 82,
+  "type": "photo",
+  "params": {
+   "q": "George Horton consul Smyrna",
+   "cap": "George Horton",
+   "orig": "George Horton (diplomat)",
+   "sub": "US Consul General at Smyrna"
+  },
+  "text": "The American consul in Smyrna, George Horton, saw it differently. He had lived among the city's Greeks and Armenians for years. As the fire spread, he helped Americans and anyone he could reach down to the waterfront, until he was ordered aboard a destroyer. Later he wrote a furious book about what he had watched from its deck."
+ },
+ {
+  "id": 83,
+  "type": "photo",
+  "params": {
+   "q": "Asa Jennings",
+   "cap": "Asa K. Jennings",
+   "orig": "Asa Jennings",
+   "sub": "YMCA worker at Smyrna, September 1922"
+  },
+  "text": "But one small American refused to stay neutral. Asa Jennings was a YMCA worker from upstate New York, a small, stooped man in poor health, who had arrived in Smyrna a few weeks earlier. He found Greek ships lying idle nearby and talked his way into the Greek government by telegraph, threatening to tell the world if they did nothing."
+ },
+ {
+  "id": 84,
+  "type": "foot",
+  "params": {
+   "q": "Greek refugees ships 1922 evacuation",
+   "tag": "THE EVACUATION"
+  },
+  "text": "The Greek government gave in, and put Jennings in charge of a fleet. Over the following days, ships ferried a quarter of a million people or more out of Smyrna to safety. A man with no rank and no navy had done what governments would not."
+ },
+ {
+  "id": 85,
+  "type": "foot",
+  "params": {
+   "q": "Greek refugees 1922 camps Athens",
+   "tag": "GREECE · 1922–1923"
+  },
+  "text": "Jennings did not stop there. In the months that followed he helped organise the evacuation of hundreds of thousands more refugees from other Turkish ports. Greece gave him its highest honours. Back home, almost nobody had heard of him."
+ },
+ {
+  "id": 86,
+  "type": "foot",
+  "params": {
+   "q": "Lausanne conference 1923",
+   "tag": "LAUSANNE · 1923"
+  },
+  "text": "In 1923, the Allies sat down with Kemal's government in Lausanne, in Switzerland, and signed a new peace. Turkey kept all of Anatolia. Armenia was not even mentioned. America attended only as an observer, because it had never been at war with Turkey in the first place."
+ },
+ {
+  "id": 87,
+  "type": "foot",
+  "params": {
+   "q": "oil Turkey 1920s American business",
+   "tag": "THE NEW FRIENDSHIP"
+  },
+  "text": "Then American diplomats signed their own treaty with Turkey. Oil companies and businessmen wanted the doors opened. But at home, Armenian-Americans, churches and Wilson's old allies fought it. In January 1927, the Senate rejected it. America would only restore full relations with Turkey later that year, by a simple exchange of notes."
+ },
+ {
+  "id": 88,
+  "type": "photo",
+  "params": {
+   "q": "Jackie Coogan 1924 Near East Relief",
+   "cap": "Jackie Coogan",
+   "orig": "Jackie Coogan",
+   "sub": "child film star, Near East Relief campaign, 1924"
+  },
+  "text": "Meanwhile, ordinary Americans kept giving. In 1924, the child film star Jackie Coogan toured the country collecting milk and food from American children, and sailed with a relief ship to Greece. Near East Relief raised more than a hundred million dollars, and cared for well over a hundred thousand orphans."
+ },
+ {
+  "id": 89,
+  "type": "foot",
+  "params": {
+   "q": "American family dinner 1920s",
+   "tag": "GOLDEN RULE SUNDAY"
+  },
+  "text": "Near East Relief invented a new holiday, Golden Rule Sunday. Once a year, in early December, American families were asked to sit down to the same plain meal the orphans ate, a bowl of stew or rice and a piece of bread, and to give the money they had saved on dinner. Presidents, film stars and small-town churches joined in."
+ },
+ {
+  "id": 90,
+  "type": "foot",
+  "params": {
+   "q": "White House Coolidge 1925",
+   "tag": "THE WHITE HOUSE · 1925"
+  },
+  "text": "In 1925, a group of orphan girls in an American-run orphanage in Ghazir, in Lebanon, sent a gift to President Calvin Coolidge: a carpet they had woven by hand, with millions of tiny knots, as a thank-you to America. Coolidge put it in the White House."
+ },
+ {
+  "id": 91,
+  "type": "photo",
+  "params": {
+   "q": "Armenian Orphan Rug White House",
+   "tag": "THE ARMENIAN ORPHAN RUG"
+  },
+  "text": "For most of the next century, the carpet stayed out of sight in storage. Only in 2014, after years of requests, was it shown to the public for a few weeks in Washington. It was a thank-you note from the children America had saved, folded away and almost forgotten."
+ },
+ {
+  "id": 92,
+  "type": "foot",
+  "params": {
+   "q": "orphanage Near East 1920s children",
+   "tag": "THE ORPHANS"
+  },
+  "text": "Many of the children it saved grew up to have families of their own, in Beirut, in Soviet Armenia, in Greece, in Fresno and in Boston. Some of their grandchildren are watching this now."
+ },
+ {
+  "id": 93,
+  "type": "foot",
+  "params": {
+   "q": "Fresno California 1920s Armenian",
+   "tag": "FRESNO · CALIFORNIA"
+  },
+  "text": "In Fresno, in California, survivors planted vineyards and orchards. In Watertown, near Boston, they opened bakeries and churches. Many of them never talked about what happened to them. Their children often learned the story only from the books and the films, or from relief workers like Stanley Kerr, who decades later wrote down the story of Marash."
+ },
+ {
+  "id": 94,
+  "type": "foot",
+  "params": {
+   "q": "Wilson 1920 portrait",
+   "tag": "THE ANSWER"
+  },
+  "text": "So why did America never declare war on the Ottoman Empire? Because it had something inside that empire that war would have destroyed: its schools, its doctors, its relief workers, and the people they were keeping alive. Neutrality was the key to the door. Wilson and his friends decided to keep the key."
+ },
+ {
+  "id": 95,
+  "type": "foot",
+  "params": {
+   "q": "Constantinople 1919 American flag",
+   "tag": "THE PRICE OF THE KEY"
+  },
+  "text": "But a key only opens a door. It cannot stop what happens behind it. America could feed the survivors, teach their children and count the dead. It could not punish the killers, guard the borders or decide the peace, because it had never claimed the right to do any of those things."
+ },
+ {
+  "id": 96,
+  "type": "foot",
+  "params": {
+   "q": "refugees relief 1919 bread line",
+   "tag": "THE CHOICE"
+  },
+  "text": "It was a choice made for decent reasons by decent men. And it saved lives. But it also meant that America never sat at the table where the Ottoman lands were divided as a nation that had fought for them. When the time came to protect the survivors, it had no army there, and no will to send one."
+ },
+ {
+  "id": 97,
+  "type": "foot",
+  "params": {
+   "q": "Armenian memorial Washington Capitol modern",
+   "tag": "WASHINGTON · 2019–2021"
+  },
+  "text": "For decades afterwards, American governments avoided the word genocide, careful not to offend a NATO ally. Only in 2019 did both houses of Congress vote to recognise it. On 24 April 2021, President Biden became the first president to formally recognise the killings as genocide."
+ },
+ {
+  "id": 98,
+  "type": "foot",
+  "params": {
+   "q": "Bosporus Robert College hill",
+   "tag": "ROBERT COLLEGE · TODAY"
+  },
+  "text": "Robert College is still there, on its hill above the Bosporus. The American University of Beirut is still teaching doctors. The house that the missionaries built on someone else's land survived. America kept the keys."
+ },
+ {
+  "id": 99,
+  "type": "photo",
+  "params": {
+   "q": "Mary Louise Graffam",
+   "cap": "Mary Louise Graffam",
+   "orig": "Mary Louise Graffam",
+   "sub": "died in Sivas, 1921"
+  },
+  "text": "And Mary Louise Graffam, the teacher who had walked out of Sivas with her students in 1915, never went home. She went back to Sivas, ran an orphanage and relief work, and fed whoever came to her door, Armenian or Turk. She died there in 1921, and was buried in the town."
+ },
+ {
+  "id": 100,
+  "type": "foot",
+  "params": {
+   "q": "Ravished Armenia 1919 final",
+   "tag": "RE-ENACTMENT · \"RAVISHED ARMENIA\" (1919)"
+  },
+  "text": "But every war sends a bill, even a war you choose not to declare. America paid for its neutrality with sympathy instead of soldiers, and the Armenians paid the rest. More than a century later, the debt is still being argued over."
+ }
+]
