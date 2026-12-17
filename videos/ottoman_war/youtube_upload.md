@@ -16,64 +16,64 @@ The answer runs through the people who lived it: Cyrus Hamlin, the Maine farm bo
 2:01 Cyrus Hamlin's bread
 2:18 Robert College
 2:35 Beirut and the schools
-2:56 Halide Edib
+2:55 Halide Edib
 3:16 The map: Americans across the empire
 3:40 A house on someone else's land
 3:55 Cleveland Dodge
-4:48 Ambassador Morgenthau
-5:03 Talaat Pasha
-5:39 1915: the Dardanelles
-5:56 The deportations
-6:12 Mary Louise Graffam
-6:45 Leslie Davis: "the slaughterhouse province"
-7:01 Dr Ussher at Van
-7:33 Morgenthau's cable
-7:49 Talaat's insurance request
-8:06 The relief committee
-8:41 "Starving Armenians"
-9:11 Jesse Jackson in Aleppo
-9:30 Morgenthau goes home
-9:47 April 1917: the break
-10:59 4 December 1917: Wilson's speech
-11:21 Lodge and Roosevelt
-11:52 Lansing's confidential letter
-12:40 Josephus Daniels' diary
-12:55 Dodge and his son in Beirut
-13:11 The doctor in the house
-13:41 War on Austria-Hungary only
-14:12 The second reason
-14:44 Ambassador Morgenthau's Story
-15:03 Jerusalem
-15:17 Point Twelve
-16:03 Allied ships at Constantinople
-16:36 Near East Relief
-17:06 Alexandropol
-17:24 Stanley Kerr at Marash
-18:02 Aurora Mardiganian
-18:21 "Ravished Armenia"
-18:37 Paris 1919 and the mandate
-19:10 The Harbord mission
-19:50 King and Crane
-20:25 Wilson collapses
-20:43 The Senate says no
-21:00 Harding
-21:19 Wilson's map and the end of Armenia
-21:39 Mustafa Kemal
-21:54 Smyrna, 1922
-22:30 Consul Horton
-22:49 Asa Jennings
-23:40 Lausanne
-23:57 The rejected treaty
-24:19 Jackie Coogan
-24:38 Golden Rule Sunday
-24:58 The orphans' rug
+4:47 Ambassador Morgenthau
+5:02 Talaat Pasha
+5:38 1915: the Dardanelles
+5:55 The deportations
+6:11 Mary Louise Graffam
+6:44 Leslie Davis: "the slaughterhouse province"
+7:00 Dr Ussher at Van
+7:32 Morgenthau's cable
+7:48 Talaat's insurance request
+8:04 The relief committee
+8:39 "Starving Armenians"
+9:10 Jesse Jackson in Aleppo
+9:29 Morgenthau goes home
+9:45 April 1917: the break
+10:57 4 December 1917: Wilson's speech
+11:19 Lodge and Roosevelt
+11:50 Lansing's confidential letter
+12:38 Josephus Daniels' diary
+12:53 Dodge and his son in Beirut
+13:09 The doctor in the house
+13:39 War on Austria-Hungary only
+14:10 The second reason
+14:42 Ambassador Morgenthau's Story
+15:01 Jerusalem
+15:14 Point Twelve
+16:01 Allied ships at Constantinople
+16:34 Near East Relief
+17:03 Alexandropol
+17:22 Stanley Kerr at Marash
+18:00 Aurora Mardiganian
+18:18 "Ravished Armenia"
+18:34 Paris 1919 and the mandate
+19:07 The Harbord mission
+19:47 King and Crane
+20:22 Wilson collapses
+20:45 The Senate says no
+20:57 Harding
+21:16 Wilson's map and the end of Armenia
+21:36 Mustafa Kemal
+21:51 Smyrna, 1922
+22:27 Consul Horton
+22:46 Asa Jennings
+23:42 Lausanne
+23:59 The rejected treaty
+24:16 Jackie Coogan
+24:35 Golden Rule Sunday
+25:00 The orphans' rug
 25:31 The orphans grow up
-26:04 The answer
-26:23 The price of the key
-26:57 2019 and 2021
-27:16 Robert College today
-27:28 Graffam's last years
-27:46 Every war sends a bill
+26:06 The answer
+26:25 The price of the key
+27:00 2019 and 2021
+27:18 Robert College today
+27:30 Graffam's last years
+27:48 Every war sends a bill
 
 📚 Sources
 [1] Henry Morgenthau, Ambassador Morgenthau's Story (1918)
