@@ -1,0 +1,110 @@
+# YouTube upload: Why America Never Declared War on the Ottomans (English, The Debt of War)
+
+## Title
+Why America Never Declared War on the Ottoman Empire (Full Documentary)
+
+## Description
+```
+In April 1917 America went to war with Germany. By December it was at war with Austria-Hungary too. But it never declared war on Germany's biggest ally, the Ottoman Empire, even while that empire was destroying its Armenian people. Why not?
+
+The answer runs through the people who lived it: Cyrus Hamlin, the Maine farm boy whose bread built Robert College; Cleveland Dodge, the New York millionaire who quietly kept Wilson's ear; Ambassador Henry Morgenthau, face to face with Talaat Pasha; Mary Louise Graffam, who walked out of Sivas with her students; consul Leslie Davis at Harput; Dr Clarence Ussher at Van; Jesse Jackson in Aleppo; Stanley Kerr at Marash; Aurora Mardiganian, who survived and then had to play herself on screen; George Horton and Asa Jennings at Smyrna; and the orphan girls of Ghazir who wove a rug for the White House.
+
+⏱ Chapters
+0:00 April 1917: war with Germany, but not Turkey
+0:34 Why America never declared war on the Ottomans
+1:29 1820: two young preachers
+2:01 Cyrus Hamlin's bread
+2:18 Robert College
+2:35 Beirut and the schools
+2:56 Halide Edib
+3:16 The map: Americans across the empire
+3:40 A house on someone else's land
+3:55 Cleveland Dodge
+4:48 Ambassador Morgenthau
+5:03 Talaat Pasha
+5:39 1915: the Dardanelles
+5:56 The deportations
+6:12 Mary Louise Graffam
+6:45 Leslie Davis: "the slaughterhouse province"
+7:01 Dr Ussher at Van
+7:33 Morgenthau's cable
+7:49 Talaat's insurance request
+8:06 The relief committee
+8:41 "Starving Armenians"
+9:11 Jesse Jackson in Aleppo
+9:30 Morgenthau goes home
+9:47 April 1917: the break
+10:59 4 December 1917: Wilson's speech
+11:21 Lodge and Roosevelt
+11:52 Lansing's confidential letter
+12:40 Josephus Daniels' diary
+12:55 Dodge and his son in Beirut
+13:11 The doctor in the house
+13:41 War on Austria-Hungary only
+13:54 Bulgaria's ambassador
+14:12 The second reason
+14:44 Ambassador Morgenthau's Story
+15:03 Jerusalem
+15:17 Point Twelve
+15:34 Mudros
+16:03 Allied ships at Constantinople
+16:36 Near East Relief
+17:06 Alexandropol
+17:24 Stanley Kerr at Marash
+18:02 Aurora Mardiganian
+18:21 "Ravished Armenia"
+18:37 Paris 1919 and the mandate
+19:10 The Harbord mission
+19:50 King and Crane
+20:25 Wilson collapses
+20:43 The Senate says no
+21:00 Harding
+21:19 Wilson's map and the end of Armenia
+21:39 Mustafa Kemal
+21:54 Smyrna, 1922
+22:30 Consul Horton
+22:49 Asa Jennings
+23:40 Lausanne
+23:57 The rejected treaty
+24:19 Jackie Coogan
+24:38 Golden Rule Sunday
+24:58 The orphans' rug
+25:31 The orphans grow up
+26:04 The answer
+26:23 The price of the key
+26:57 2019 and 2021
+27:16 Robert College today
+27:28 Graffam's last years
+27:46 Every war sends a bill
+
+📚 Sources
+[1] Henry Morgenthau, Ambassador Morgenthau's Story (1918)
+[2] Peter Balakian, The Burning Tigris: The Armenian Genocide and America's Response (2003)
+[3] Merrill D. Peterson, "Starving Armenians": America and the Armenian Genocide, 1915–1930 and After (2004)
+[4] Joseph L. Grabill, Protestant Diplomacy and the Near East (1971)
+[5] Robert L. Daniel, American Philanthropy in the Near East, 1820–1960 (1970)
+[6] James L. Barton, Story of Near East Relief (1930)
+[7] Woodrow Wilson, Address to Congress, 4 December 1917; Papers Relating to the Foreign Relations of the United States: The Lansing Papers, vol. 1 (Lansing to Senator Stone, 6 December 1917)
+[8] E. David Cronon (ed.), The Cabinet Diaries of Josephus Daniels, 1913–1921 (1963)
+[9] Leslie A. Davis, The Slaughterhouse Province (ed. Susan K. Blair, 1989)
+[10] Clarence D. Ussher, An American Physician in Turkey (1917)
+[11] James G. Harbord, Conditions in the Near East: Report of the American Military Mission to Armenia (1920); King–Crane Commission Report (1919)
+[12] Stanley E. Kerr, The Lions of Marash (1973)
+[13] George Horton, The Blight of Asia (1926); Marjorie Housepian Dobkin, Smyrna 1922 (1971)
+[14] Halide Edib, Memoirs (1926)
+[15] White House Historical Association, the Armenian Orphan Rug (2014)
+[16] H.Res.296 and S.Res.150 (116th Congress, 2019); Statement by President Biden on Armenian Remembrance Day, 24 April 2021
+
+🎬 Archive film: U.S. National Archives ("American Military Mission to Turkey and Armenia, 1919", 111-H-1226; U.S. Army Signal Corps historical films of Wilson, Harding, Coolidge and Washington; WWI films), FedFlix stock newsreel excerpts, Library of Congress, all public domain. "Ravished Armenia" (1919), surviving fragment: a dramatised re-enactment, labelled on screen.
+🖼 Photos: Library of Congress (Bain News Service, American Red Cross Collection, Harris & Ewing, Carol M. Highsmith; no known restrictions); Wikimedia Commons, public domain: Cleveland H. Dodge (NARA), Leslie Davis, Clarence Ussher, Robert Lansing, James Harbord, Jackie Coogan, Asa Jennings, the Ghazir rug, Joe Biden (official portrait), NER posters, 2013 Armenian Aurora Mardiganian stamp
+🗺 Maps: Natural Earth; NASA Blue Marble
+🎵 Music: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+#history #WW1 #ArmenianGenocide #OttomanEmpire #TheDebtOfWar
+```
+
+## Tags
+why America never declared war on the Ottoman Empire, America Ottoman Empire WW1, Armenian genocide, America and the Armenian genocide, Woodrow Wilson, Henry Morgenthau, Talaat Pasha, Cleveland Dodge, Robert College, Near East Relief, Starving Armenians, Mary Louise Graffam, Leslie Davis, Clarence Ussher, Aurora Mardiganian, Ravished Armenia, Harbord mission, King-Crane Commission, Armenian mandate, Smyrna 1922, Asa Jennings, George Horton, Treaty of Lausanne, Golden Rule Sunday, Armenian Orphan Rug, WW1 documentary, history documentary, The Debt of War
+
+## Pinned comment
+America never fired a shot at the Ottoman Empire, and that neutrality kept American schools open and fed hundreds of thousands of people. But it also meant America had no seat at the table when the survivors needed protection. Did Wilson make the right choice by keeping the door open, or should America have declared war in December 1917? 👇
