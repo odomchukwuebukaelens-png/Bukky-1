@@ -112,6 +112,17 @@ Sources for the safe-zone figures:
   - Italy (EN, 25–30 min): 25:02 (91% archive film)
   - Netherlands (EN, 25–30 min): 27:28 (97% archive film)
   - Russia nukes (EN, 25–30 min): 25:14 (87% archive film)
+  - Italy occupation (EN, 25–30 min): 27:09 (94% archive film)
+  - America–Ottoman (EN, 25–30 min): 28:01 (81% archive film)
+
+## Next titles, in this order (owner, 17 Dec 2026)
+Each 26–32 min; successive lengths must differ by at least 1.5 min. Start each one as soon as the previous video's render has started.
+1. Real Reason the United States Hasn't Invaded Iran
+2. Real Reason China Hasn't Invaded Taiwan
+3. Real Reason North Korea Hasn't Invaded South Korea
+4. Why No World Power Can Ever Use Their Nuclear Weapons Again
+5. Why Canada Never Became Part Of the United States
+6. The Real Reason NATO Rejected Russia's Membership
 
 ## Jewish series #6–#15 (EN, from 12 Dec 2026)
 Chosen after a YouTube view-count scan (most-viewed formats: "Why did X hate the Jews", famous names — Schindler,
