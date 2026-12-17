@@ -68,7 +68,7 @@ plan = {
  61: [F('dpp24', 0, 'A SHIELD OF SILICON'), F('moto1', 5.6)],
  62: [P('tsmc_az', cap=('TSMC Arizona', 'Phoenix, Arizona', '')), P('kuma')],
  63: [F('ua1', 8, '24 FEBRUARY 2022'), P('putin', cap=('Vladimir Putin', 'President of Russia', ''))],
- 64: [F('ua2', 0, 'UKRAINE'), F('ua3', 56), F('ua4', 4)],
+ 64: [F('ua3', 24, 'UKRAINE'), F('ua3', 56), F('ua4', 4)],
  65: [F('ua1', 30, 'THE LESSON FROM UKRAINE'), F('dv_lcac2', 75), F('dv_lcac1', 229)],
  66: [F('pelosi_land', 215, 'AUGUST 2022'), F('pelosi_tsai', 182), F('pelosi_tsai', 240)],
  67: [F('dv_pla4', 18, 'THE DRILLS'), F('dv_pla7', 0)],
