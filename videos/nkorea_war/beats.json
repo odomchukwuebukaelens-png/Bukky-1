@@ -514,8 +514,12 @@
  },
  {
   "id": 70,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Kim Jong Un",
+   "orig": "Leader of North Korea",
+   "sub": "since 2011"
+  },
   "text": "After that, Kim Jong Un turned in a new direction. At the end of 2023, he declared that the North and South were no longer one people waiting to be united. They were two separate states, and hostile ones."
  },
  {
@@ -644,7 +648,7 @@
  },
  {
   "id": 89,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "The fourth is the most important. The Kim family's first goal has never been unification. It has been survival. Kim Jong Un watched what happened to Saddam Hussein and Muammar Gaddafi, leaders who lost their wars or gave up their weapons programmes. Both were killed."
  },

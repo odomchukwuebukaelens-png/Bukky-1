@@ -10,8 +10,8 @@
   "tag": "THE MINES"
  },
  "2": {
-  "src": "kim_luka.mp4",
-  "t": 36,
+  "src": "kisquare.mp4",
+  "t": 0,
   "tag": "PYONGYANG · FEBRUARY 2026"
  },
  "4": {
@@ -147,9 +147,9 @@
   "tag": "1991"
  },
  "48": {
-  "src": "pymetro.mp4",
-  "t": 120,
-  "tag": ""
+  "src": "df_pyst.mp4",
+  "t": 1,
+  "tag": "THE MARKETS"
  },
  "50": {
   "src": "pmj68.mp4",
@@ -177,9 +177,10 @@
   "tag": "16 JUNE 2020"
  },
  "58": {
-  "src": "df_kids.mp4",
-  "t": 3,
-  "tag": ""
+  "src": "unha3.mp4",
+  "t": 168,
+  "tag": "9 OCTOBER 2006",
+  "cropb": 0.13
  },
  "61": {
   "src": "kim_luka.mp4",
@@ -187,8 +188,8 @@
   "tag": "THE YOUNG LEADER"
  },
  "62": {
-  "src": "harris_dmz.mp4",
-  "t": 30,
+  "src": "cjfe.mp4",
+  "t": 22,
   "tag": "AUGUST 2015"
  },
  "63": {
@@ -221,24 +222,19 @@
   "t": 30,
   "tag": "SINGAPORE · JUNE 2018"
  },
- "70": {
-  "src": "kim_luka.mp4",
-  "t": 250,
-  "tag": "TWO HOSTILE STATES"
- },
  "71": {
   "src": "seoul_broll.mp4",
   "t": 255,
   "tag": "THE SHELTERS"
  },
  "73": {
-  "src": "harris_dmz.mp4",
-  "t": 160,
+  "src": "dmz_mission.mp4",
+  "t": 51,
   "tag": "15 OCTOBER 2024"
  },
  "74": {
-  "src": "harris_dmz.mp4",
-  "t": 280,
+  "src": "seoul63.mp4",
+  "t": 0,
   "tag": "THE BALLOONS"
  },
  "76": {
@@ -247,8 +243,8 @@
   "tag": "A NEW FRIEND"
  },
  "79": {
-  "src": "kim_luka.mp4",
-  "t": 300,
+  "src": "parade_nk.mp4",
+  "t": 6,
   "tag": "THE HEIR"
  },
  "81": {
@@ -257,8 +253,8 @@
   "tag": "THE NINTH CONGRESS"
  },
  "82": {
-  "src": "dmz_mission.mp4",
-  "t": 3,
+  "src": "jsa2000.mp4",
+  "t": 40,
   "tag": "OCTOBER 2026"
  },
  "83": {
@@ -267,8 +263,8 @@
   "tag": "WAITING FOR A CALL"
  },
  "84": {
-  "src": "harris_dmz.mp4",
-  "t": 200,
+  "src": "armistice64.mp4",
+  "t": 30,
   "tag": "WHY NOT?"
  },
  "85": {
@@ -291,15 +287,11 @@
   "t": 15,
   "tag": "THE ODDS"
  },
- "89": {
-  "src": "kim_luka.mp4",
-  "t": 520,
-  "tag": "REASON FOUR: SURVIVAL"
- },
  "90": {
-  "src": "kim_luka.mp4",
-  "t": 560,
-  "tag": ""
+  "src": "unha3.mp4",
+  "t": 44,
+  "tag": "A SHIELD, NOT A SWORD",
+  "cropb": 0.13
  },
  "91": {
   "src": "df_school.mp4",
