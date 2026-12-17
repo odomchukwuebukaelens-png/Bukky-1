@@ -10,7 +10,39 @@ On 28 February 2026, American and Israeli bombs killed Iran's Supreme Leader on 
 The answer runs through the people who lived it: the GIs who drove Lend-Lease trucks through the Persian Corridor in 1942; Kermit Roosevelt, who toppled Mosaddegh without an army; hostage Barry Rosen, who loved Iran; Colonel Charlie Beckwith at Desert One; the crew of the Samuel B. Roberts; General Paul Van Riper, who "sank" the fleet in a war game; General Eric Shinseki, who warned about Iraq and was proved right; and Private Isabella Gonzales, 19, killed guarding a base in Jordan in July 2026.
 
 ⏱ Chapters
-CHAPTERS
+0:00 28 February 2026: the strikes begin
+0:34 Why has America never invaded Iran?
+1:07 1942: American soldiers in Iran
+2:40 Tehran, 1943
+3:36 The map: a fortress
+4:31 Mosaddegh takes the oil
+5:01 1953: a coup without an army
+6:27 Carter and the Shah
+7:21 The embassy hostages
+8:29 Colonel Beckwith's plan
+8:46 Desert One
+10:18 Saddam invades Iran
+11:20 War at sea
+11:59 Iran Air Flight 655
+12:49 1991: Bush stops short of Baghdad
+13:36 Millennium Challenge
+14:18 Iraq, 2003
+14:43 General Shinseki's warning
+15:39 "You break it, you own it"
+16:18 Sanctions and the nuclear deal
+18:17 Qasem Soleimani
+19:15 June 2025: the twelve-day war
+20:07 2026: the build-up
+20:38 Khamenei killed
+21:35 The strait closes
+22:34 The Marines and Kharg Island
+23:28 The F-15E rescue
+24:45 Islamabad talks and the blockade
+26:06 Private Isabella Gonzales
+27:39 Reason one: the fortress
+28:51 Reason four: memory
+29:56 The only army that did well in Iran
+30:33 Barry Rosen's bill
 
 📚 Sources
 [1] T. H. Vail Motter, The Persian Corridor and Aid to Russia (U.S. Army in World War II, 1952)
