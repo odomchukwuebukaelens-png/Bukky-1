@@ -307,7 +307,8 @@
  "89": {
   "src": "trump_bj1.mp4",
   "t": 66,
-  "tag": "THE GAMBLE"
+  "tag": "THE GAMBLE",
+  "cropb": 0.2
  },
  "92": {
   "src": "trump_bj2.mp4",
@@ -317,7 +318,8 @@
  "93": {
   "src": "trump_bj1.mp4",
   "t": 198,
-  "tag": "A BARGAINING CHIP"
+  "tag": "A BARGAINING CHIP",
+  "cropb": 0.2
  },
  "94": {
   "src": "trump_bj3.mp4",
@@ -377,7 +379,8 @@
  "105": {
   "src": "trump_bj1.mp4",
   "t": 264,
-  "tag": "REASON THREE: THE PRICE"
+  "tag": "REASON THREE: THE PRICE",
+  "cropb": 0.2
  },
  "106": {
   "src": "tsai16v.mp4",
