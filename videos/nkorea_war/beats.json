@@ -273,7 +273,11 @@
  {
   "id": 39,
   "type": "photo",
-  "params": {},
+  "params": {
+   "cap": "Mao Zedong",
+   "orig": "Beijing",
+   "sub": "1970s"
+  },
   "text": "Mao was old and sick, but his answer was clear. China would not help start another war. Without China behind him, Kim did not dare move. It was the same lesson as 1950: North Korea could not fight a big war on its own."
  },
  {
@@ -341,7 +345,11 @@
  {
   "id": 47,
   "type": "photo",
-  "params": {},
+  "params": {
+   "cap": "Food aid for North Korea",
+   "orig": "",
+   "sub": "1990s"
+  },
   "text": "The government called it the Arduous March. No one knows how many people died. Estimates run from hundreds of thousands to more than two million. Soldiers stole food from farmers. Children searched the markets for grains of rice in the dirt."
  },
  {
@@ -416,7 +424,7 @@
  },
  {
   "id": 57,
-  "type": "photo",
+  "type": "foot",
   "params": {},
   "text": "It did not last. Kaesong was shut down in 2016, after another nuclear test. In June 2020, the North blew up the building where officials from both sides had worked together, on live television. The sunshine had gone."
  },
@@ -429,7 +437,11 @@
  {
   "id": 59,
   "type": "photo",
-  "params": {},
+  "params": {
+   "cap": "ROKS Cheonan",
+   "orig": "raised from the sea",
+   "sub": "April 2010"
+  },
   "text": "In March 2010, a South Korean warship, the Cheonan, broke in half and sank near the sea border. Forty-six sailors died. Investigators found it had been hit by a North Korean torpedo. The North denied it."
  },
  {

@@ -63,8 +63,16 @@
  },
  "5": {
   "foot": [
-   "seoul45.mp4",
-   60
+   "sn48.mp4",
+   580
+  ],
+  "more": [
+   {
+    "foot": [
+     "seoul45.mp4",
+     60
+    ]
+   }
   ]
  },
  "6": {
@@ -303,10 +311,16 @@
  },
  "22": {
   "foot": [
-   "kisquare.mp4",
-   30
+   "df_school.mp4",
+   1
   ],
   "more": [
+   {
+    "foot": [
+     "kisquare.mp4",
+     30
+    ]
+   },
    {
     "file": "statues.jpg",
     "title": "The statues of Kim Il Sung (1912-1994), on the left, and Kim Jong-il (1941/42-2011) on Mansu Hill in Pyongyang (April 2012)}}",
@@ -369,8 +383,17 @@
  },
  "27": {
   "foot": [
-   "pmj68.mp4",
-   262
+   "korea69.mp4",
+   40
+  ],
+  "cropb": 0.2,
+  "more": [
+   {
+    "foot": [
+     "pmj68.mp4",
+     262
+    ]
+   }
   ]
  },
  "28": {
@@ -388,11 +411,19 @@
    }
   ]
  },
+ "29": {
+  "foot": [
+   "korea69.mp4",
+   96
+  ],
+  "cropb": 0.2
+ },
  "30": {
   "foot": [
    "korea69.mp4",
    180
-  ]
+  ],
+  "cropb": 0.2
  },
  "31": {
   "file": "ksj_arms.jpg",
@@ -449,8 +480,16 @@
  },
  "35": {
   "foot": [
-   "nk_soldier.mp4",
-   85
+   "reagan_dmz.mp4",
+   1071
+  ],
+  "more": [
+   {
+    "foot": [
+     "nk_soldier.mp4",
+     85
+    ]
+   }
   ]
  },
  "36": {
@@ -464,7 +503,8 @@
     "foot": [
      "korea69.mp4",
      134
-    ]
+    ],
+    "cropb": 0.2
    }
   ]
  },
@@ -490,10 +530,27 @@
   "artist": "|Permission=Information presented on the C4I websites are considered public information and may be distributed or copied. Use of appropriate byline/photo/image credits is requested."
  },
  "39": {
-  "foot": [
-   "korea69.mp4",
-   145
+  "file": "kis_port.jpg",
+  "title": "Former North Korean leader Kim Il Sung}}",
+  "page": "https://commons.wikimedia.org/wiki/File:Kim_Il_Sung_Portrait-4.jpg",
+  "license": "self",
+  "artist": "",
+  "more": [
+   {
+    "foot": [
+     "korea69.mp4",
+     145
+    ],
+    "cropb": 0.2
+   }
   ]
+ },
+ "40": {
+  "file": "dmz_sentry.jpg",
+  "title": "A South Korean sentry near the demilitarized zone (Imjingang).}}",
+  "page": "https://commons.wikimedia.org/wiki/File:Korea_DMZ_sentry.jpg",
+  "license": "self",
+  "artist": "Johannes Barre, iGEL (talk)"
  },
  "41": {
   "file": "kal707.jpg",
@@ -520,8 +577,16 @@
  },
  "43": {
   "foot": [
-   "maersk.mp4",
-   80
+   "seoul_broll.mp4",
+   230
+  ],
+  "more": [
+   {
+    "foot": [
+     "maersk.mp4",
+     80
+    ]
+   }
   ]
  },
  "44": {
@@ -553,8 +618,22 @@
  },
  "47": {
   "foot": [
-   "pystreet2.mp4",
-   0
+   "pydrive.mp4",
+   15
+  ],
+  "more": [
+   {
+    "foot": [
+     "pystreet2.mp4",
+     0
+    ]
+   }
+  ]
+ },
+ "48": {
+  "foot": [
+   "pyheli1.mp4",
+   8
   ]
  },
  "49": {
@@ -566,8 +645,16 @@
  },
  "50": {
   "foot": [
-   "ktrans18.mp4",
-   405
+   "seoul63.mp4",
+   10
+  ],
+  "more": [
+   {
+    "foot": [
+     "ktrans18.mp4",
+     405
+    ]
+   }
   ]
  },
  "51": {
@@ -607,7 +694,15 @@
  "53": {
   "foot": [
    "ktrans18.mp4",
-   285
+   250
+  ],
+  "more": [
+   {
+    "foot": [
+     "ktrans18.mp4",
+     285
+    ]
+   }
   ]
  },
  "54": {
@@ -632,16 +727,39 @@
   ]
  },
  "56": {
-  "file": "summit_sq.jpg",
+  "file": "kaesong_c.jpg",
   "title": "",
-  "page": "https://commons.wikimedia.org/wiki/File:2018_inter-Korean_summit_square.jpg",
-  "license": "see file page",
-  "artist": "Cheongwadae / Blue House"
+  "page": "https://commons.wikimedia.org/wiki/File:Kaesong_model_complex.jpg",
+  "license": "self",
+  "artist": "*Kaesong_model_complex1.jpg: User:Mimura",
+  "more": [
+   {
+    "file": "summit_sq.jpg",
+    "title": "",
+    "page": "https://commons.wikimedia.org/wiki/File:2018_inter-Korean_summit_square.jpg",
+    "license": "see file page",
+    "artist": "Cheongwadae / Blue House"
+   }
+  ]
  },
  "57": {
   "foot": [
    "kim_luka.mp4",
    0
+  ],
+  "more": [
+   {
+    "foot": [
+     "pyheli5.mp4",
+     22
+    ]
+   }
+  ]
+ },
+ "58": {
+  "foot": [
+   "kim_luka.mp4",
+   140
   ]
  },
  "59": {
@@ -649,7 +767,15 @@
   "title": "CHT-02D torpedo wreckage on display at the War Memorial of Korea, 23 March 2011, displayed as part of the 1 year anniversary of the sinking of the ROKS Cheonan}}",
   "page": "https://commons.wikimedia.org/wiki/File:CHT-02D_torpedo_wreckage_on_display_at_the_War_Memorial_of_Korea%2C_23_March_2011.jpg",
   "license": "self",
-  "artist": "Mztourist"
+  "artist": "Mztourist",
+  "more": [
+   {
+    "foot": [
+     "rokaf_show.mp4",
+     300
+    ]
+   }
+  ]
  },
  "60": {
   "file": "yp_dmg.jpg",
@@ -683,14 +809,30 @@
  },
  "62": {
   "foot": [
-   "korea69.mp4",
-   88
+   "jsa2000.mp4",
+   20
+  ],
+  "more": [
+   {
+    "foot": [
+     "barrett25.mp4",
+     14
+    ]
+   }
   ]
  },
  "63": {
   "foot": [
-   "nk_soldier.mp4",
-   40
+   "df_dmz.mp4",
+   2
+  ],
+  "more": [
+   {
+    "foot": [
+     "nk_soldier.mp4",
+     40
+    ]
+   }
   ]
  },
  "64": {
@@ -708,11 +850,19 @@
   ]
  },
  "65": {
-  "file": "parade25.jpg",
-  "title": "General Secretary Xi Jinping of the Chinese Communist Party and world leaders attending the 2025 China Victory Day Parade in Beijing.}}",
-  "page": "https://commons.wikimedia.org/wiki/File:World_leaders_attending_the_2025_China_Victory_Day_Parade_%282%29.jpg",
-  "license": "cc-by-4.0",
-  "artist": "President of Russia"
+  "foot": [
+   "df_dmz.mp4",
+   12
+  ],
+  "more": [
+   {
+    "file": "parade25.jpg",
+    "title": "General Secretary Xi Jinping of the Chinese Communist Party and world leaders attending the 2025 China Victory Day Parade in Beijing.}}",
+    "page": "https://commons.wikimedia.org/wiki/File:World_leaders_attending_the_2025_China_Victory_Day_Parade_%282%29.jpg",
+    "license": "cc-by-4.0",
+    "artist": "President of Russia"
+   }
+  ]
  },
  "66": {
   "foot": [
@@ -791,6 +941,20 @@
    }
   ]
  },
+ "71": {
+  "foot": [
+   "ktrans18.mp4",
+   300
+  ],
+  "more": [
+   {
+    "foot": [
+     "seoul63.mp4",
+     30
+    ]
+   }
+  ]
+ },
  "72": {
   "file": "arch09.jpg",
   "title": "",
@@ -848,6 +1012,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:South_Korean_soldiers_waiting_to_leave_the_National_Assembly.png",
     "license": "PD-author",
     "artist": "mujjingun at reddit"
+   },
+   {
+    "foot": [
+     "yoon_voa.mp4",
+     14
+    ]
    }
   ]
  },
@@ -923,7 +1093,15 @@
   "title": "The Inauguration Ceremony of the 21th President of Republic of Korea",
   "page": "https://commons.wikimedia.org/wiki/File:The_Inauguration_Ceremony_of_the_21st_President_of_Republic_of_Korea_%2854566787254%29.jpg",
   "license": "cc-by-sa-2.0",
-  "artist": "Republic of Korea from Seoul, Republic of Korea"
+  "artist": "Republic of Korea from Seoul, Republic of Korea",
+  "more": [
+   {
+    "foot": [
+     "seoul_broll.mp4",
+     51
+    ]
+   }
+  ]
  },
  "81": {
   "foot": [
@@ -965,7 +1143,8 @@
   "foot": [
    "korea69.mp4",
    170
-  ]
+  ],
+  "cropb": 0.2
  },
  "85": {
   "foot": [
@@ -1001,6 +1180,12 @@
    22
   ],
   "more": [
+   {
+    "foot": [
+     "adex.mp4",
+     110
+    ]
+   },
    {
     "foot": [
      "maersk.mp4",
@@ -1045,8 +1230,28 @@
  },
  "91": {
   "foot": [
-   "pymetro.mp4",
-   100
+   "df_kids.mp4",
+   20
+  ],
+  "more": [
+   {
+    "foot": [
+     "pymetro.mp4",
+     60
+    ]
+   },
+   {
+    "foot": [
+     "pymetro.mp4",
+     100
+    ]
+   }
+  ]
+ },
+ "92": {
+  "foot": [
+   "seoul_broll.mp4",
+   330
   ]
  },
  "93": {
@@ -1079,10 +1284,16 @@
  },
  "95": {
   "foot": [
-   "jsa_media.mp4",
-   40
+   "seoul_broll.mp4",
+   360
   ],
   "more": [
+   {
+    "foot": [
+     "jsa_media.mp4",
+     40
+    ]
+   },
    {
     "foot": [
      "cjfe.mp4",

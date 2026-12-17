@@ -13,7 +13,7 @@ for f in ('media/photos/art.json',):
             if isinstance(c, dict) and c.get('file'): META[c['file']] = c
 
 SRC = {f[:-4]: f[:-4] for f in os.listdir('media/footage_src') if f.endswith('.mp4')}
-CROP = {}
+CROP = {'korea69': 0.2}
 
 def F(code, t, tag=None):
     if code not in SRC: return {'missing': 'FILM ' + code}
