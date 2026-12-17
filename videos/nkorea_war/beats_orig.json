@@ -533,28 +533,10 @@
    "q": "North Korea nuclear test 2006",
    "tag": "9 OCTOBER 2006"
   },
-  "text": "But in October 2006, North Korea tested its first nuclear bomb. Five more tests followed. By 2017, it had a missile that could reach America. Kim Jong Il's son, Kim Jong Un, now the leader, called the bomb his treasured sword."
+  "text": "But in October 2006, North Korea tested its first nuclear bomb. Five more tests followed. By 2017, it had a missile that could reach America."
  },
  {
   "id": 59,
-  "type": "foot",
-  "params": {
-   "q": "Kim Jong Un 2013",
-   "tag": "THE YOUNG LEADER"
-  },
-  "text": "Kim Jong Un had taken over at the end of 2011, when he was still in his late twenties. He moved fast to remove anyone who might threaten him. In 2013, he had his own uncle, Jang Song-thaek, arrested at a meeting and executed. In 2017, his half-brother was murdered with nerve agent at an airport in Malaysia."
- },
- {
-  "id": 60,
-  "type": "foot",
-  "params": {
-   "q": "Trump fire and fury 2017",
-   "tag": "FIRE AND FURY · 2017"
-  },
-  "text": "In 2017, Donald Trump threatened North Korea with fire and fury like the world has never seen. Kim called him a mentally deranged dotard. For a few months, many people in Seoul and Tokyo believed a second Korean war was about to begin."
- },
- {
-  "id": 61,
   "type": "foot",
   "params": {
    "q": "ROKS Cheonan 2010",
@@ -563,7 +545,7 @@
   "text": "In March 2010, a South Korean warship, the Cheonan, broke in half and sank near the sea border. Forty-six sailors died. Investigators found it had been hit by a North Korean torpedo. The North denied it."
  },
  {
-  "id": 62,
+  "id": 60,
   "type": "foot",
   "params": {
    "q": "Yeonpyeong island shelling 2010",
@@ -572,7 +554,16 @@
   "text": "Eight months later, North Korean artillery shelled the South Korean island of Yeonpyeong. Two marines and two civilians were killed. The South fired back, but it did not go further. Both sides stopped at the edge."
  },
  {
-  "id": 63,
+  "id": 61,
+  "type": "foot",
+  "params": {
+   "q": "Kim Jong Un 2013",
+   "tag": "THE YOUNG LEADER"
+  },
+  "text": "Kim Jong Un had taken over at the end of 2011, when he was still in his late twenties. He moved fast to remove anyone who might threaten him. In 2013, he had his own uncle, Jang Song-thaek, arrested at a meeting and executed. In 2017, his half-brother was murdered with nerve agent at an airport in Malaysia. He called his nuclear weapons the nation's treasured sword."
+ },
+ {
+  "id": 62,
   "type": "foot",
   "params": {
    "q": "DMZ soldiers patrol 2015",
@@ -581,7 +572,7 @@
   "text": "In August 2015, two South Korean soldiers stepped on mines planted near their guard post. Both were badly maimed. The South switched on giant loudspeakers that blasted pop music and news across the border. The North threatened war. Then it sat down to talk, and said it regretted the injuries."
  },
  {
-  "id": 64,
+  "id": 63,
   "type": "foot",
   "params": {
    "q": "Joint Security Area defector 2017",
@@ -590,7 +581,7 @@
   "text": "In November 2017, a young North Korean soldier named Oh Chong-song drove a jeep towards the border at Panmunjom, jumped out and ran. His own comrades fired at him. He was hit at least five times, and collapsed just on the Southern side."
  },
  {
-  "id": 65,
+  "id": 64,
   "type": "photo",
   "params": {
    "q": "Lee Cook-jong surgeon",
@@ -601,7 +592,7 @@
   "text": "The surgeon who saved his life, Lee Cook-jong, found something else inside him: dozens of parasitic worms, some longer than twenty centimetres, and almost nothing in his stomach but corn. This was a soldier from one of the army's best units."
  },
  {
-  "id": 66,
+  "id": 65,
   "type": "foot",
   "params": {
    "q": "North Korean soldiers marching parade",
@@ -610,13 +601,22 @@
   "text": "On paper, North Korea has one of the largest armies in the world. But many of its soldiers are hungry. Its tanks and planes are old, and its pilots fly only a few hours a year, because there is not enough fuel."
  },
  {
-  "id": 67,
+  "id": 66,
   "type": "foot",
   "params": {
    "q": "North Korean defectors South Korea",
    "tag": "THE DEFECTORS"
   },
   "text": "Oh Chong-song was not alone. More than thirty thousand North Koreans have escaped to the South since the war, most of them through China. Many of them say the same thing: they had been told the South was poor and starving, and they found the opposite."
+ },
+ {
+  "id": 67,
+  "type": "foot",
+  "params": {
+   "q": "Trump fire and fury 2017",
+   "tag": "FIRE AND FURY · 2017"
+  },
+  "text": "In 2017, Donald Trump threatened North Korea with fire and fury like the world has never seen. Kim called him a mentally deranged dotard. For a few months, many people in Seoul and Tokyo believed a second Korean war was about to begin."
  },
  {
   "id": 68,
