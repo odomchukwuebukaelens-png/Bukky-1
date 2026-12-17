@@ -10,7 +10,43 @@ In November 2026, more than a hundred Chinese warships surrounded Taiwan without
 The answer runs through the people who lived it: the soldiers stranded by the tide at Guningtou in 1949; the Chinese prisoners of war who chose Taiwan in 1954; the Kinmen blacksmith who turns Chinese shells into kitchen knives; Lin Yi-fu, the army captain who swam to China in 1979; Lee Teng-hui and the missiles of 1996; Morris Chang and the chip factories of the silicon shield; Robert Tsao and Taiwan's civil defence; and the generals Xi Jinping purged before they could ever lead a crossing.
 
 ⏱ Chapters
-CHAPTERS
+0:00 November 2026: a hundred ships
+0:45 Why has China never invaded Taiwan?
+1:03 1949: Chiang retreats to Taiwan
+2:12 Kinmen: the night at Guningtou
+3:18 1950: Korea saves Taiwan
+3:59 The prisoners who chose Taiwan
+4:46 1958: the shelling of Kinmen
+5:58 Maestro Wu's knives
+6:14 The map: a castle and its moat
+6:50 Normandy, 1944
+7:13 Nixon goes to China
+8:03 Carter and the Taiwan Relations Act
+8:37 The captain who swam to China
+9:08 Strategic ambiguity
+9:43 Martial law ends
+10:28 1996: the missile crisis
+11:15 Factories across the strait
+11:40 China builds a navy
+12:29 The missing link: landing ships
+13:04 Xi Jinping
+13:26 Sunflowers and Hong Kong
+14:39 Morris Chang and the silicon shield
+16:07 The lesson from Ukraine
+16:51 Pelosi and the drills
+17:19 The pineapple war
+17:35 Cut cables and a capsized speedboat
+18:30 The war game
+19:01 The porcupine
+20:10 Who are the Taiwanese?
+20:44 Xi's purged army
+22:00 No one has fought
+22:45 2026: the opposition goes to Beijing
+23:15 Trump in Beijing
+23:52 Japan speaks up
+24:38 A siege, not a landing
+25:35 The five reasons
+26:57 Kinmen today
 
 📚 Sources
 [1] Jonathan Fenby, Generalissimo: Chiang Kai-shek and the China He Lost (2003); Jay Taylor, The Generalissimo (2009)
