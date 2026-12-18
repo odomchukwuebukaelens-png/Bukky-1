@@ -29,7 +29,8 @@ CHAPTERS
 [14] Pierre Elliott Trudeau, National Press Club, Washington (25 March 1969); Richard Nixon, address to the Parliament of Canada (14 April 1972)
 [15] Reporting on the Mar-a-Lago dinner (29 November 2024), U.S. tariffs on Canada (March 2025) and the Canadian federal election (28 April 2025)
 
-FILMCREDITS
+🎬 Archive film: Library of Congress, Edison and AM&B films 1897–1901 (Lord Minto at Quebec, Duke of York at Montreal and Quebec, Montreal Fire Department, Klondike and White Pass films, Seattle, Canadian Infantry parade); U.S. National Archives: Ford Motor Company films (Niagara, Thousand Islands, Detroit, Great Lakes, wheat, lumbering, Canadian Rockies, Philadelphia, 1918 Windsor welcome), U.S. Army Signal Corps films (Quebec Conferences 1943 and 1944, Alaska Highway, Army camp in Canada), U.S. Navy films (British carrier 1945, St. Lawrence Seaway opening 1959), Reagan Library/WHCA video (1983, 1985, 1988); Universal Newsreels via Internet Archive (Royal Tour 1939, Arctic 1956, Alaska 1959, Expo 67); Prelinger Archives (Trans-Canada train ride; Canada reels 12–22); DVIDS "Battleground: The Battle of Khe Sanh"; The White House (Oval Office, 6 May 2025).
+🖼 Photos: Library of Congress; Library and Archives Canada; National Archives; Wikimedia Commons public-domain works, and: Antony-22 (CC BY-SA 4.0); Dietmar Rabich (CC BY-SA 4.0); Quintin Soloviev (CC BY 4.0); Mathieu Gauthier-Pilote (CC BY-SA 3.0); The Battle of Ridgeway, Sage, Sons & Co. (CC BY-SA 4.0); FDR Presidential Library & Museum and Leon Perskie (CC BY 2.0); Paul Horsdal (CC BY 2.0); Prime Minister of Canada (CC BY 3.0); Simon Dawson/10 Downing Street (OGL 3).
 🎵 Music: Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #Canada #UnitedStates #WarOf1812 #TheDebtOfWar
