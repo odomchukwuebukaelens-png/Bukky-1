@@ -10,7 +10,48 @@ On 6 May 2025, Canada's new prime minister, Mark Carney, sat beside Donald Trump
 The answer runs through the people who lived it: Richard Montgomery, killed in a blizzard at Quebec on the last night of 1775; Benjamin Franklin, sent to Montreal and sent home; Isaac Brock, Tecumseh and Laura Secord in the War of 1812; the Loyalist refugees who built English Canada; John A. Macdonald and his railway from sea to sea; Champ Clark's careless sentence of 1911; the secret war plans of the 1920s and 1930s; Roosevelt and Mackenzie King; Pearson and Johnson; Pierre Trudeau's elephant; and the Canadians of 2025 who answered "elbows up".
 
 ⏱ Chapters
-CHAPTERS
+0:00 "Canada is not for sale": the Oval Office, May 2025
+0:27 The empty seat of 1777
+0:39 Why did America never take Canada?
+0:50 Two countries grown together
+1:17 The easy answer: Britain
+1:48 1775: the attack on Quebec
+2:54 Montgomery dies in the snow
+3:10 The farmers who stayed home
+4:00 1812: "a mere matter of marching"
+4:33 Brock and Tecumseh take Detroit
+5:02 Queenston Heights
+5:22 Laura Secord's walk
+5:40 York and Washington burn
+6:06 The Treaty of Ghent
+6:24 The refugees who built Canada
+7:04 Quebec's reasons
+7:41 1849: Montreal burns
+8:13 The Annexation Manifesto
+8:29 The treaty that floated on champagne
+9:05 The Alabama and the $2 billion bill
+10:12 The Fenian raids
+10:46 Confederation, 1867
+11:22 Alaska and British Columbia
+11:55 A railway from sea to sea
+13:08 The Klondike
+13:49 The Alaska boundary betrayal
+14:30 1911: free trade and Champ Clark
+15:19 The election of 1911
+15:41 War Plan Red
+16:17 Defence Scheme No. 1
+17:09 The king, the president and Mackenzie King
+18:01 Ogdensburg and Quebec
+18:34 The Alaska Highway
+19:12 NORAD and the Seaway
+19:49 Pearson and Johnson
+20:41 Expo 67 and the elephant
+21:35 The Shamrock Summit and free trade
+22:30 2024: the fifty-first state
+23:06 Elbows up
+23:38 The answer: a chain of choices
+24:58 Why Washington never pushed
+25:42 The empty seat today
 
 📚 Sources
 [1] The White House and the Prime Minister's Office of Canada: remarks in the Oval Office (6 May 2025)
@@ -29,8 +70,8 @@ CHAPTERS
 [14] Pierre Elliott Trudeau, National Press Club, Washington (25 March 1969); Richard Nixon, address to the Parliament of Canada (14 April 1972)
 [15] Reporting on the Mar-a-Lago dinner (29 November 2024), U.S. tariffs on Canada (March 2025) and the Canadian federal election (28 April 2025)
 
-🎬 Archive film: Library of Congress, Edison and AM&B films 1897–1901 (Lord Minto at Quebec, Duke of York at Montreal and Quebec, Montreal Fire Department, Klondike and White Pass films, Seattle, Canadian Infantry parade); U.S. National Archives: Ford Motor Company films (Niagara, Thousand Islands, Detroit, Great Lakes, wheat, lumbering, Canadian Rockies, Philadelphia, 1918 Windsor welcome), U.S. Army Signal Corps films (Quebec Conferences 1943 and 1944, Alaska Highway, Army camp in Canada), U.S. Navy films (British carrier 1945, St. Lawrence Seaway opening 1959), Reagan Library/WHCA video (1983, 1985, 1988); Universal Newsreels via Internet Archive (Royal Tour 1939, Arctic 1956, Alaska 1959, Expo 67); Prelinger Archives (Trans-Canada train ride; Canada reels 12–22); DVIDS "Battleground: The Battle of Khe Sanh"; The White House (Oval Office, 6 May 2025).
-🖼 Photos: Library of Congress; Library and Archives Canada; National Archives; Wikimedia Commons public-domain works, and: Antony-22 (CC BY-SA 4.0); Dietmar Rabich (CC BY-SA 4.0); Quintin Soloviev (CC BY 4.0); Mathieu Gauthier-Pilote (CC BY-SA 3.0); The Battle of Ridgeway, Sage, Sons & Co. (CC BY-SA 4.0); FDR Presidential Library & Museum and Leon Perskie (CC BY 2.0); Paul Horsdal (CC BY 2.0); Prime Minister of Canada (CC BY 3.0); Simon Dawson/10 Downing Street (OGL 3).
+🎬 Archive film: Library of Congress (Edison and AM&B films, 1897–1901); U.S. National Archives (Ford Motor Company films; U.S. Army Signal Corps films of the Quebec Conferences and the Alaska Highway; U.S. Navy films; Reagan Library/WHCA video); Universal Newsreels via Internet Archive; Prelinger Archives; DVIDS; The White House (6 May 2025).
+🖼 Photos: Library of Congress; Library and Archives Canada; National Archives; Wikimedia Commons public-domain works, and Antony-22, Dietmar Rabich, Mathieu Gauthier-Pilote, Sage, Sons & Co. (CC BY-SA); Quintin Soloviev, FDR Library, Leon Perskie, Paul Horsdal, Prime Minister of Canada (CC BY); Simon Dawson/10 Downing Street (OGL 3).
 🎵 Music: Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #Canada #UnitedStates #WarOf1812 #TheDebtOfWar
