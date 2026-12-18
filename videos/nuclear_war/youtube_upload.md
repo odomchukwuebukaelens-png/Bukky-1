@@ -10,7 +10,46 @@ In December 2026, Bloomberg reported that Russia's state pollsters had started a
 The answer runs through the people who lived it: Setsuko Thurlow, the 13-year-old who crawled out of the rubble in Hiroshima; Tsutomu Yamaguchi, who survived both bombs; the fishermen of the Lucky Dragon; Vasily Arkhipov, the Soviet officer who refused to fire a nuclear torpedo in 1962; Stanislav Petrov, who decided a missile alarm was false in 1983; and the survivors who won the Nobel Peace Prize in 2024.
 
 ⏱ Chapters
-CHAPTERS
+0:00 December 2026: a strange question in Moscow
+0:49 Why has no one used the bomb since 1945?
+0:56 Trinity
+1:26 Hiroshima: the girl in the rubble
+3:07 Truman's announcement
+3:38 Nagasaki
+4:24 What the camera showed
+5:55 The arms race begins
+6:24 Korea: the first temptation
+7:44 The superbomb and the Lucky Dragon
+9:09 Duck and cover
+9:42 Eisenhower pulls back
+10:18 The Tsar Bomba and the rockets
+11:10 October 1962
+11:56 Vasily Arkhipov says no
+12:30 Black Saturday
+12:56 The secret deal
+13:28 The hotline
+13:42 Vietnam and Khe Sanh
+14:16 China and the Soviet Union
+14:49 The peak: 70,000 warheads
+15:05 Stanislav Petrov
+16:32 Able Archer and The Day After
+17:16 Reagan and Gorbachev
+18:07 The treaty
+18:37 Ukraine gives up its bombs
+19:06 India, Pakistan and Kargil
+19:59 May 2025
+20:30 Ukraine 2022
+21:04 Autumn 2022: the nuclear scare
+22:01 Kherson
+22:19 Why not? Five reasons
+22:36 Reason 1: nothing to win
+23:09 Reason 2: the reply
+24:20 Reason 3: the smoke
+25:10 Reason 4: alone
+25:46 Reason 5: the memory
+26:48 Obama in Hiroshima
+27:43 Is the danger over?
+28:48 The light
 
 📚 Sources
 [1] Bloomberg, reporting on Kremlin private polling about nuclear use (December 2026)
