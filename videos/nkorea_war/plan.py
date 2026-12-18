@@ -13,7 +13,7 @@ for f in ('media/photos/art.json',):
             if isinstance(c, dict) and c.get('file'): META[c['file']] = c
 
 SRC = {f[:-4]: f[:-4] for f in os.listdir('media/footage_src') if f.endswith('.mp4')}
-CROP = {'korea69': 0.2, 'unha3': 0.13, 'yoon_voa': 0.13}
+CROP = {'barrett25': 0.25, 'dmz_mission': 0.15, 'korea69': 0.2, 'unha3': 0.13, 'yoon_voa': 0.13}
 
 def F(code, t, tag=None):
     if code not in SRC: return {'missing': 'FILM ' + code}
@@ -35,7 +35,7 @@ plan = {
  # --- cold open: the DMZ mines, September 2026 (100% film)
  0: [F('dmz_mission', 17, '21 SEPTEMBER 2026'), F('cjfe', 5), F('nightmare', 6)],
  1: [F('cjfe', 14, 'THE MINES'), F('cjfe', 55), F('dmz_mission', 40)],
- 2: [F('kisquare', 0, 'PYONGYANG · FEBRUARY 2026'), F('dprk_veh', 2), F('kim_luka', 470), F('parade_nk', 12)],
+ 2: [F('kisquare', 0, 'PYONGYANG · FEBRUARY 2026'), F('dprk_veh', 2), F('kisquare', 10), F('parade_nk', 12)],
  4: [F('korea_war2', 25, 'THE FIRST TIME'), F('seoul_ret', 29), F('nkcombat', 52)],
  # --- 1945–1950: the division and the invasion
  5: [F('nkcombat', 104, 'KIM IL SUNG'), F('sn48', 580), F('seoul45', 60)],
@@ -52,7 +52,7 @@ plan = {
  16: [F('chosin2', 175, 'THE CHOSIN RESERVOIR'), F('hungstory', 100), F('chosin', 200)],
  17: [F('hungnam1', 272, 'HUNGNAM · DECEMBER 1950'), F('chosin2', 405), P('meredith', cap=('SS Meredith Victory', 'Hungnam', 'December 1950'))],
  18: [P('meredith_ref'), F('hungnam1', 490), P('hungnam_ref'), P('moon', cap=('Moon Jae-in', 'President of South Korea', '2017–2022'))],
- 19: [F('rok51', 27, 'THE STALEMATE'), F('macarthur', 480), F('korea_war2', 270)],
+ 19: [F('rok51', 27, 'THE STALEMATE'), F('macarthur', 480), F('korea_war2', 289)],
  20: [F('armistice64', 6, '27 JULY 1953'), P('kis_sign', cap=('Kim Il Sung', 'signs the armistice', '1953')), F('mac_pmj', 20)],
  21: [P('kis50', cap=('Kim Il Sung', 'Leader of North Korea', '1948–1994')), F('nkcombat', 494), F('chosin2', 320)],
  # --- the fortress and the DMZ
@@ -62,7 +62,7 @@ plan = {
  25: [F('jsa_media', 12, 'PANMUNJOM'), F('nk_soldier', 25), F('nk_soldier', 10)],
  # 26: map m1
  # --- the second try: 1968–1978
- 27: [F('pmj68', 65, 'THE SECOND TRY'), F('korea69', 40), F('pmj68', 262)],
+ 27: [F('pmj68', 65, 'THE SECOND TRY'), F('korea69', 38), F('pmj68', 262)],
  28: [P('park', cap=('Park Chung-hee', 'President of South Korea', '1963–1979')), F('pmj68', 165, '21 JANUARY 1968'), P('bhr')],
  29: [F('korea69', 156, 'THE WOODCUTTERS'), F('korea69', 96)],
  30: [P('jahamun', cap=('Jahamun checkpoint', 'Seoul', '800 metres from the Blue House')), F('korea69', 180)],
@@ -95,15 +95,15 @@ plan = {
  54: [P('kdj', cap=('Kim Dae-jung', 'President of South Korea', '1998–2003')), P('june15'), F('df_pyst', 8)],
  55: [F('chosin2', 450, 'THE FAMILIES'), F('warmuseum', 52), F('chosin2', 530)],
  56: [P('kaesong_fm', cap=('Kaesong Industrial Region', 'North Korea', '2004–2016')), P('kaesong_c'), P('summit_sq')],
- 57: [F('df_kaesong', 0, '16 JUNE 2020'), F('kim_luka', 0), F('pyheli5', 22)],
+ 57: [F('df_kaesong', 0, '16 JUNE 2020'), F('pystreet1', 8), F('pyheli5', 22)],
  58: [F('unha3', 168, '9 OCTOBER 2006'), F('df_kids', 3), F('pyheli5', 8)],
  59: [P('cheonan_ship', cap=('ROKS Cheonan', 'raised from the sea', 'April 2010')), P('cheonan_torp'), F('rokaf_show', 300)],
  60: [P('yp_fire', cap=('Yeonpyeong Island', 'under North Korean fire', '23 November 2010')), P('yp_dmg'), P('yp_k9')],
- 61: [F('kim_luka', 180, 'THE YOUNG LEADER'), P('tk19b'), F('kim_luka', 400)],
+ 61: [F('vostochny', 14, 'THE YOUNG LEADER'), P('tk19b'), F('vostochny', 42)],
  62: [F('cjfe', 22, 'AUGUST 2015'), F('jsa2000', 20), F('barrett25', 14)],
  63: [F('jsa_media', 30, '13 NOVEMBER 2017'), F('df_dmz', 2), F('nk_soldier', 40)],
  64: [F('e3b', 10, 'THE SURGEON'), F('e3b', 30), F('e3b', 48)],
- 65: [F('kim_luka', 430, 'A HUNGRY ARMY'), F('df_dmz', 12), P('parade25')],
+ 65: [F('nk_soldier', 77, 'A HUNGRY ARMY'), F('df_dmz', 12), P('parade25')],
  66: [P('defect_map', cap=('North Korean defectors', 'the routes out', '')), F('dandong', 230), F('ktrans18', 330)],
  67: [F('show17', 2, 'FIRE AND FURY · 2017'), F('rokaf_show', 120), F('mlrs', 13)],
  # --- 2018–2019: hope
@@ -121,7 +121,7 @@ plan = {
  78: [P('pow1', cap=('North Korean prisoner', 'captured in Kursk', 'January 2025')), F('vostochny', 140), P('pow2')],
  79: [F('parade_nk', 6, 'THE HEIR'), P('kju_china25'), F('par13c', 6)],
  80: [P('lee', cap=('Lee Jae-myung', 'President of South Korea', 'since June 2025')), P('lee_inaug'), F('seoul_broll', 51)],
- 81: [F('kim_luka', 450, 'THE NINTH CONGRESS'), F('kisquare', 20)],
+ 81: [F('vostochny', 83, 'THE NINTH CONGRESS'), F('kisquare', 20)],
  82: [F('jsa2000', 40, 'OCTOBER 2026'), P('kyj', cap=('Kim Yo Jong', "Kim Jong Un's sister", '')), F('jsa_media', 52)],
  83: [F('tk_dmz', 16, 'WAITING FOR A CALL'), P('lee_trump'), F('tk_hanoi', 40)],
  # --- the five reasons
@@ -131,7 +131,7 @@ plan = {
  87: [F('rok_armor', 10, 'REASON THREE: THE SOUTH'), F('k9', 22), F('adex', 110), F('maersk', 115), F('rok_armor', 27, 'MADE IN KOREA'), F('k9', 32), F('k9', 43)],
  88: [F('rok_live', 15, 'THE ODDS'), F('ktrans18', 495), F('rok_armor', 60)],
  89: [P('kju_putin19'), F('vostochny', 180, 'REASON FOUR: SURVIVAL')],
- 90: [F('unha3', 44, 'A SHIELD, NOT A SWORD'), F('kim_luka', 560), F('pyheli5', 15), F('pyheli1', 24)],
+ 90: [F('unha3', 44, 'A SHIELD, NOT A SWORD'), F('vostochny', 165), F('pyheli5', 15), F('pyheli1', 24)],
  91: [F('df_school', 6, 'REASON FIVE: THE PEOPLE'), F('df_kids', 20), F('pymetro', 60), F('pymetro', 100)],
  92: [F('korea69', 108, 'WHAT THEY WOULD SEE'), F('seoul_broll', 330), P('coex')],
  # --- ending
