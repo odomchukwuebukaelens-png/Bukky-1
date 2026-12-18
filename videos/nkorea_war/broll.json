@@ -23,7 +23,8 @@
     "foot": [
      "dmz_mission.mp4",
      40
-    ]
+    ],
+    "cropb": 0.15
    }
   ]
  },
@@ -35,8 +36,8 @@
   "more": [
    {
     "foot": [
-     "kim_luka.mp4",
-     470
+     "kisquare.mp4",
+     10
     ]
    },
    {
@@ -275,7 +276,7 @@
    {
     "foot": [
      "korea_war2.mp4",
-     270
+     289
     ]
    }
   ]
@@ -384,7 +385,7 @@
  "27": {
   "foot": [
    "korea69.mp4",
-   40
+   38
   ],
   "cropb": 0.2,
   "more": [
@@ -769,8 +770,8 @@
  },
  "57": {
   "foot": [
-   "kim_luka.mp4",
-   0
+   "pystreet1.mp4",
+   8
   ],
   "more": [
    {
@@ -835,8 +836,8 @@
   "more": [
    {
     "foot": [
-     "kim_luka.mp4",
-     400
+     "vostochny.mp4",
+     42
     ]
    }
   ]
@@ -851,7 +852,8 @@
     "foot": [
      "barrett25.mp4",
      14
-    ]
+    ],
+    "cropb": 0.25
    }
   ]
  },
@@ -1280,8 +1282,8 @@
  },
  "90": {
   "foot": [
-   "kim_luka.mp4",
-   560
+   "vostochny.mp4",
+   165
   ],
   "more": [
    {
@@ -1338,6 +1340,7 @@
    "barrett25.mp4",
    21
   ],
+  "cropb": 0.25,
   "more": [
    {
     "foot": [
