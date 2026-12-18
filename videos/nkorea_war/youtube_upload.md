@@ -10,7 +10,39 @@ In September 2026, North Korean mines wounded three South Korean officers inside
 The answer runs through the people who lived it: the refugees packed onto the Meredith Victory at Hungnam, among them the parents of a future South Korean president; Kim Shin-jo, the commando who came to kill Park Chung-hee and died a pastor in Seoul; the soldiers at Panmunjom in 1976; Oh Chong-song, the young soldier who ran across the border under fire; and the North Korean conscripts sent to fight in Russia's Kursk region.
 
 ⏱ Chapters
-CHAPTERS
+0:00 September 2026: mines in the DMZ
+0:59 Why hasn't North Korea invaded again?
+1:18 Kim Il Sung and a line drawn in 30 minutes
+2:12 25 June 1950: the invasion
+2:43 The world arrives
+3:28 Inchon
+3:55 China enters the war
+4:26 Hungnam and the ship of miracles
+5:03 Armistice, not peace
+6:08 The DMZ
+7:00 The map: Seoul, 50 km from the line
+7:28 1968: the raid on the Blue House
+8:37 The USS Pueblo
+8:52 The axe murders at Panmunjom
+9:34 The tunnels
+10:07 1975: Mao says no
+10:38 Rangoon and Flight 858
+11:10 Seoul 1988 and the miracle
+11:45 Collapse and famine
+12:43 1994: a sea of fire
+13:55 Sunshine
+14:53 The bomb
+15:04 Cheonan and Yeonpyeong
+15:33 Kim Jong Un
+16:20 The soldier who ran
+17:23 Fire and fury
+17:40 Summits
+18:15 Two hostile states
+19:48 Russia and Kursk
+20:36 The heir
+21:06 2026
+21:58 The five reasons
+25:11 Panmunjom today
 
 📚 Sources
 [1] Bruce Cumings, The Korean War: A History (2010); Max Hastings, The Korean War (1987)
