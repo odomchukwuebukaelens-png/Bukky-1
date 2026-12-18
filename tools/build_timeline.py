@@ -97,7 +97,7 @@ SPLIT = float(os.environ.get("SPLIT", "7.0"))
 
 def cropdetect(src, t):
     out = subprocess.run(["ffmpeg", "-ss", str(t), "-i", src, "-t", "4", "-vf", "cropdetect=24:2:0", "-f", "null", "-"],
-                         capture_output=True, text=True).stderr
+                         capture_output=True, text=True, errors="replace").stderr
     m = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", out)
     return m[-1] if m else None
 

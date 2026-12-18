@@ -88,7 +88,7 @@ plan = {
  48: [F('df_pyst', 1, 'THE MARKETS'), F('pymetro', 120), F('pyheli1', 8)],
  49: [P('yongbyon', cap=('Yongbyon nuclear reactor', 'North Korea', '')), P('yongbyon2'), F('unha3', 0)],
  50: [F('pmj68', 400, 'A SEA OF FIRE'), F('seoul63', 10), F('ktrans18', 405)],
- 51: [F('parade_nk', 0, 'THE GUNS'), F('par13c', 0), F('cjfe', 28), F('dprk_veh', 25)],
+ 51: [F('parade_nk', 0, 'THE GUNS'), F('par13c', 0), F('cjfe', 33), F('dprk_veh', 25)],
  52: [P('carter', cap=('Jimmy Carter', 'flew to Pyongyang', 'June 1994')), F('usfk_sim', 25), F('humph_aerial', 2)],
  53: [F('seoul_broll', 150, 'HOSTAGES'), F('ktrans18', 250), F('ktrans18', 285)],
  # --- 2000–2017: sunshine and storms
@@ -126,9 +126,9 @@ plan = {
  83: [F('tk_dmz', 16, 'WAITING FOR A CALL'), P('lee_trump'), F('tk_hanoi', 40)],
  # --- the five reasons
  84: [F('armistice64', 30, 'WHY NOT?'), F('korea69', 170)],
- 85: [F('humph_aerial', 20, 'REASON ONE: THE TRIPWIRE'), F('airassault', 150), F('apache', 20)],
+ 85: [F('humph_aerial', 20, 'REASON ONE: THE TRIPWIRE'), F('airassault', 150), F('apache', 20), F('humph_aerial', 30, 'CAMP HUMPHREYS'), F('humph_gate', 2), F('humph_aerial', 37)],
  86: [F('dandong', 96, 'REASON TWO: CHINA'), F('dandong', 200), F('dandong', 280)],
- 87: [F('rok_armor', 10, 'REASON THREE: THE SOUTH'), F('k9', 22), F('adex', 110), F('maersk', 115)],
+ 87: [F('rok_armor', 10, 'REASON THREE: THE SOUTH'), F('k9', 22), F('adex', 110), F('maersk', 115), F('rok_armor', 27, 'MADE IN KOREA'), F('k9', 32), F('k9', 43)],
  88: [F('rok_live', 15, 'THE ODDS'), F('ktrans18', 495), F('rok_armor', 60)],
  89: [P('kju_putin19'), F('vostochny', 180, 'REASON FOUR: SURVIVAL')],
  90: [F('unha3', 44, 'A SHIELD, NOT A SWORD'), F('kim_luka', 560), F('pyheli5', 15), F('pyheli1', 24)],
