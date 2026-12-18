@@ -1,0 +1,32 @@
+# Added on top of the official gitroomhq/postiz-docker-compose file.
+# Values come from the .env file that setup.sh writes next to it.
+services:
+  postiz:
+    environment:
+      MAIN_URL: "https://${DOMAIN}"
+      FRONTEND_URL: "https://${DOMAIN}"
+      NEXT_PUBLIC_BACKEND_URL: "https://${DOMAIN}/api"
+      JWT_SECRET: "${JWT_SECRET}"
+      YOUTUBE_CLIENT_ID: "${YOUTUBE_CLIENT_ID}"
+      YOUTUBE_CLIENT_SECRET: "${YOUTUBE_CLIENT_SECRET}"
+      DISABLE_REGISTRATION: "${DISABLE_REGISTRATION:-false}"
+  caddy:
+    image: caddy:2.8.4
+    container_name: postiz-caddy
+    restart: always
+    environment:
+      DOMAIN: "${DOMAIN}"
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    networks:
+      - postiz-network
+    depends_on:
+      - postiz
+volumes:
+  caddy-data: {}
+  caddy-config: {}
