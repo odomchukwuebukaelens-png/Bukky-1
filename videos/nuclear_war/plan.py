@@ -33,7 +33,7 @@ def P(*names, cap=None):
 
 plan = {
  # --- cold open: Moscow, December 2026 (100% film for the first 3 minutes)
- 0: [F('putin22', 60, 'DECEMBER 2026'), F('mayday58', 400), F('putin22', 500)],
+ 0: [F('putin22', 60, 'DECEMBER 2026'), F('mayday58', 413.3), F('putin22', 500)],
  1: [F('mm3', 34, 'THE ARSENAL'), F('mm3b', 45)],
  2: [F('ssbn_pa', 36), F('korea50', 300), F('khesanh', 576)],
  # 3: title
@@ -91,7 +91,7 @@ plan = {
  # --- the temptation that never went away
  52: [F('khesanh', 288, 'VIETNAM · 1968'), F('khesanh', 216), F('khesanh', 648)],
  53: [F('khesanh', 1514), F('khesanh', 1080)],
- 54: [P('ussuri', cap=('Damansky Island', 'Soviet–Chinese border', 'March 1969')), F('mayday58', 560), F('mayday58', 250)],
+ 54: [P('ussuri', cap=('Damansky Island', 'Soviet–Chinese border', 'March 1969')), F('mayday58', 560), F('mayday58', 278.8)],
  55: [F('khr60', 100), P('nixon_mao', cap=('Richard Nixon and Mao Zedong', 'Beijing', 'February 1972'))],
  56: [F('mayday58', 925, 'THE PEAK'), F('trident', 125), F('mayday58', 1000)],
  # --- 1983: Petrov, Able Archer, The Day After
