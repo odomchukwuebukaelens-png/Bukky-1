@@ -469,6 +469,12 @@
    }
   ]
  },
+ "38": {
+  "foot": [
+   "reagan87.mp4",
+   340
+  ]
+ },
  "39": {
   "foot": [
    "moscow88.mp4",
@@ -864,9 +870,9 @@
   "artist": "Kremlin.ru",
   "more": [
    {
-    "file": "kr_rome02pc_0.jpg",
-    "title": "news/43122",
-    "page": "http://en.kremlin.ru/events/president/news/43122",
+    "file": "kr_rome02_6.jpg",
+    "title": "news/43121",
+    "page": "http://en.kremlin.ru/events/president/news/43121",
     "license": "CC BY 4.0",
     "artist": "Kremlin.ru"
    }
@@ -1056,6 +1062,13 @@
    }
   ]
  },
+ "88": {
+  "file": "kr_lisbon10b_6.jpg",
+  "title": "news/9568",
+  "page": "http://en.kremlin.ru/events/president/news/9568",
+  "license": "CC BY 4.0",
+  "artist": "Kremlin.ru"
+ },
  "89": {
   "file": "kr_lisbon10b_1.jpg",
   "title": "news/9568",
@@ -1148,7 +1161,7 @@
  "95": {
   "foot": [
    "kr_dec21.mp4",
-   250
+   90
   ],
   "more": [
    {
@@ -1173,6 +1186,12 @@
    }
   ]
  },
+ "97": {
+  "foot": [
+   "arrow23.mp4",
+   26
+  ]
+ },
  "98": {
   "foot": [
    "arrow23.mp4",
@@ -1183,6 +1202,14 @@
   "foot": [
    "arrow23.mp4",
    100
+  ],
+  "more": [
+   {
+    "foot": [
+     "arrow22.mp4",
+     57
+    ]
+   }
   ]
  },
  "100": {
