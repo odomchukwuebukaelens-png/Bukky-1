@@ -4,7 +4,7 @@ plan = {
  1: [F('kr_munich07', 150), F('kr_munich07', 690)],
  2: [F('kr_munich07', 220), F('kr_munich07', 330)],
  # 3: title
- 4: [F('ua3', 54), F('aliwal23', 36), F('arrow22', 30)],
+ 4: [F('ua3', 95.0), F('aliwal23', 36), F('arrow22', 30)],
  5: [F('molotov45', 117), F('gorb90arr', 880), F('clyel94', 297)],
  6: [F('koniev45', 175, 'GERMANY · 1945'), F('koniev45', 205), F('koniev45', 235)],
  7: [F('yalta', 567), F('yalta', 595)],

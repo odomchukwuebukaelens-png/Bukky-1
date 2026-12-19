@@ -10,7 +10,46 @@ In 2000, a new Russian president asked NATO's secretary general a simple questio
 The answer runs through the people who lived it: Molotov's surprise offer of 1954; James Baker's "not one inch" and Gorbachev's joke about joining; Yeltsin on the tank and his letter to NATO in 1991; Lech Walesa's fight to get Poland in; George Kennan's warning; General Mike Jackson at Pristina airport; Putin's "why not?", the ranch in Texas, Munich 2007 and Bucharest 2008; and Finland and Sweden walking through the door Russia never could.
 
 ⏱ Chapters
-CHAPTERS
+0:00 Moscow, 2000: "When will you invite us?"
+0:43 Why did NATO never let Russia in?
+0:55 Three knocks on the door
+1:25 The Elbe, 1945, and the Berlin airlift
+2:28 Washington, 1949: Article Five
+3:31 Stalin dies, Molotov knocks
+4:28 "Unreal": the West's answer
+5:03 Two clubs: NATO and the Warsaw Pact
+5:44 The Wall and Able Archer
+6:48 Gorbachev and Reagan
+7:21 The Wall falls
+7:52 Baker and "not one inch"
+8:40 Gorbachev: "we will apply to join NATO"
+9:27 The Caucasus deal and German unity
+10:02 Yeltsin on the tank
+10:44 Yeltsin's letter to NATO
+11:27 Poland's choice
+12:48 Partnership for Peace
+13:19 The last Russian soldiers leave Germany
+14:08 "A cold peace"
+14:41 Kennan's warning
+15:10 The Founding Act and the first expansion
+15:51 Kosovo, 1999
+16:34 Pristina airport
+17:05 Putin: "Why not?"
+18:08 September 11 and the ranch in Texas
+18:36 The council of twenty
+19:09 The Baltics join
+20:12 Why a Russian veto was impossible
+20:30 Munich, 2007
+21:34 Bucharest and the Georgian war
+22:44 The reset
+23:20 Libya and Crimea
+24:11 Soldiers on both sides of the line
+24:43 December 2021: the draft treaties
+25:00 Ukraine, 2022
+25:16 Finland and Sweden
+26:05 The answer: five reasons
+27:43 Was the door ever really open?
+28:36 The price of a closed door
 
 📚 Sources
 [1] Lord Robertson, interviews on his meetings with Vladimir Putin (2000)
