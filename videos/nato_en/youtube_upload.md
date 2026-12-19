@@ -32,8 +32,8 @@ CHAPTERS
 [17] NATO: accession of Finland (4 April 2023) and Sweden (7 March 2024)
 
 🎬 Archive film: U.S. National Archives (U.S. Army Signal Corps films; the 1948 Berlin airlift; Reagan, Bush and Clinton Library video); Universal Newsreels via Internet Archive; DVIDS (U.S. military); Kremlin.ru (CC BY 4.0).
-🖼 Photos: Kremlin.ru (CC BY 4.0); U.S. National Archives; DVIDS; U.S. Department of Defense; Library of Congress; PHOTOCREDITS
-🎵 Music: MUSICCREDIT
+🖼 Photos: Kremlin.ru (CC BY 4.0); U.S. National Archives; DVIDS; U.S. Department of Defense; Library of Congress (Warren K. Leffler); Bundesarchiv: Rainer Mittelstädt, Ralph Hirschberger (CC BY-SA 3.0 DE); Wikimedia Commons: Leena Hietanen, Gutsul, Amakuha (CC BY-SA 3.0), Toronto_guy (CC BY 3.0), Sasha Maksymenko (CC BY 2.0).
+🎵 Music: "Lightless Dawn", "Long Note Three" and "Long Note Two" by Kevin MacLeod (incompetech.com), CC BY 4.0
 
 #history #NATO #Russia #ColdWar #TheDebtOfWar
 ```
