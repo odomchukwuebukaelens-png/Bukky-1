@@ -50,7 +50,7 @@ plan = {
  8: [F('cr12635', 0.1), F('minto01', 15.0, 'QUEBEC · 31 DECEMBER 1775'), F('cr18707', 0.1)],
  # --- 1775: Quebec
  9: [F('mtlfire01', 16, 'MONTREAL · 1775'), F('cr3730', 0.1), F('york01', 122.0)],
- 10: [F('rockies', 84), F('rockies', 144), F('gorge00', 14)],
+ 10: [F('rockies', 90.0), F('rockies', 144), F('gorge00', 14)],
  11: [F('minto01', 30), F('minto01', 48), F('minto01', 40)],
  12: [F('cr16352', 0.1), F('minto01', 70),
       Q('The_Death_of_General_Montgomery', cap=('Richard Montgomery', 'killed at Quebec', '31 December 1775')),
@@ -79,7 +79,7 @@ plan = {
  31: [Q('1846_Anti_Corn_Law_League_Meeting'), F('wheat', 268.5), F('lumber', 298.9)],
  32: [P('abbott', cap=('John Abbott', 'signed the Annexation Manifesto, 1849', 'later prime minister of Canada')), F('mtlfire01', 60), F('york01', 20)],
  33: [Q('Felice_Beato', cap=('Lord Elgin', 'governor general of Canada', '1811–1863')), Q('87_William_England')],
- 34: [F('lumber', 350), F('greatlakes', 208.5), F('greatlakes', 192.6), F('wheat', 294)],
+ 34: [F('lumber', 350), F('greatlakes', 208.5), F('greatlakes', 192.6), F('wheat', 89.0)],
  # --- Civil War, Alabama claims, Fenians
  35: [Q('CSSAlabama'), Q('_douard_Manet_French'), Q('Durand_Brager')],
  36: [Q('Charles_Sumner_Brady', cap=('Charles Sumner', 'chairman, Senate Foreign Relations Committee', '1811–1874')), Q('1LT_John_McIntosh_Kell')],
