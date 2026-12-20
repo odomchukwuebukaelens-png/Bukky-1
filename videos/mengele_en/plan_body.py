@@ -101,7 +101,7 @@ plan = {
  95: [F('enns45', 640), F(A36, 552), F(A36, 600), F('bonn59', 24)],
  96: [F('crim45', 48), F('pohltrial47', 450)],
  97: [F('pohltrial47', 10), F('guilty46', 159), F('guilty46', 201)],
- 98: [F('ausch_ex8556', 552), F('ausch_ex8557', 42)],
+ 98: [F('ausch_ex8556', 552), F('ausch_ex8557', 37.4)],
  99: [F('westerbork44', 540, 'AUSCHWITZ · 1995'), F('ausch_ex8556', 400)],
  100: [F('westerbork44', 520), F(A36, 1020), F('ausch_ex8557', 182)],
  101: [F('westerbork44', 480), F('westerbork44', 500)],
