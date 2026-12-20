@@ -1,19 +1,25 @@
-# /preupload: "The Real Reason Mengele Was Never Caught" (script stage, 20 Dec 2026)
+# /preupload: "The Real Reason Mengele Was Never Caught" (final video, 20 Dec 2026)
+
+Final file: output/The_Real_Reason_Mengele_Was_Never_Caught.mp4: 26:57, 1920x1080 HEVC, 142 MB, -16.1 LUFS.
 
 ## FAIL / UNKNOWN first
-- 3. AI disclosure: UNKNOWN. The narration is a synthetic voice; it doesn't imitate a real person and no real person is made to say anything. Creator to decide on the "Altered or synthetic content" toggle at upload (turning it on is the cautious choice).
-- 4. Audio: UNKNOWN until the voice-over exists. Automated word-match check will run; creator should spot-listen to names (Mengele, Günzburg, Bertioga, Aharoni, Sedlmeier).
-- 2. On-screen sources for key claims: will add source tags on key claims (Argentine files, DNA 1992, Mossad files).
-- 5. Graphic content: avoid casualty/corpse imagery so the video isn't age-restricted. The script describes experiments without gore.
+- 3. AI disclosure: CREATOR'S CALL. The narration is a synthetic voice (it imitates no real person). The description says so openly. Turn ON "Altered or synthetic content" in YouTube Studio if you want the cautious option.
+- 4. Listen-through: UNKNOWN. Nobody has listened to the full narration yet. Spot-listen to the names: Mengele, Günzburg, Bertioga, Aharoni, Sedlmeier, Embu.
+- 2. On-screen sources: PARTIAL. On-screen tags give places and dates only. Sources are in the description, not on screen.
+- 5. Date tags: FLAG. Some tags mark when the story is happening rather than when the film was shot. Examples: "AUSCHWITZ · JANUARY 1985" over 1945 Soviet film, and "AUSCHWITZ · 1995" over 1944 Westerbork train film. This matches the style of earlier videos, but a viewer could read the tag as a caption for the footage.
+- 6. Thumbnail: FLAG. The SS collar insignia is visible on the Mengele portrait. It is historical and not glorifying, but crop it if you want a lower risk of limited ads.
 
 ## PASS
-- 1. Originality: new English script, own research and wording. Structure is "five near misses" (not the series' usual "question, then five reasons at the end").
-- 1. Differs from the last 3 uploads (Hitler/Jews origins, Mussolini, Russia nukes) in topic and structure.
-- 1. Visuals: PD/licensed archive only (NARA, US Gov, Commons free licences), no long loops (shot every 5-6 s).
-- 2. Facts checked against sources (Wikipedia/USHMM/JTA/UPI/Time, Israel Hayom & JNS on the 2025 Argentine files). Uncertain claims softened (e.g. 2025 files wording).
-- 2. No invented quotes. Paraphrases are attributed (Eva Kor, Rolf Mengele, Gitta Stammer).
-- 3. One consistent narrator voice (Orus) on the channel.
-- 5. Title/thumbnail will match the content (manhunt + why he escaped).
-- 6. Description written for this video, with sources; audience = not made for kids.
+- 1. Originality: own script and research. "Five near misses" structure, different from the last 3 uploads.
+- 1. Visuals: public-domain or freely licensed archive film and photos, all credited. The video is 93% film, with a shot change about every 6 s.
+- 1. No loops or repeated film ranges (the planner check passed).
+- 2. Facts traced to sources [1]–[11] in the description. Uncertain points are softened. No invented quotes.
+- 3. Not hiding AI use. One consistent narrator voice on the channel.
+- 4. Loudness: -16.1 LUFS integrated. Music: Kevin MacLeod, CC BY 4.0, credited.
+- 5. Graphic content: one shot of human remains (26:03) was found in QA and replaced with survivors at liberation. No corpse imagery remains in the 5-second frame scan.
+- 5. Technical scans: frames every 5 s are clear of logos, watermarks, subtitles and slates. 36 white flashes and one 0.4 s black were fixed by holding the previous frame. The strobe scan found only false positives. The fixed spots were re-checked in the final file.
+- 6. Title and thumbnail match the content. The description is written for this video (4,270 chars, 32 chapters). Audience: not made for kids.
 
-Verdict: Needs the creator's input (disclosure toggle), otherwise on track.
+Note: after the patch encode, the whole final file was not re-scanned end to end. Only the patched spots were re-checked. Every other frame comes from the same render that passed the full scans.
+
+Verdict: ready to upload once you decide on the disclosure toggle and do a quick listen to the names.
