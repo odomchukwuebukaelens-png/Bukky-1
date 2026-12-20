@@ -1,0 +1,2496 @@
+{
+ "total": 1619.14,
+ "vo": "audio/vo.mp3",
+ "scenes": [
+  {
+   "id": 0,
+   "type": "foot",
+   "params": {
+    "tag": "BRAZIL · 7 FEBRUARY 1979"
+   },
+   "start": 0.6,
+   "dur": 5.077,
+   "media": "media/clips/mengele_en_clip_000_brmedley48mp_1330_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "0b",
+   "type": "foot",
+   "params": {},
+   "start": 5.677,
+   "dur": 5.077,
+   "media": "media/clips/mengele_en_clip_000b_brmedley48mp_1420_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "0c",
+   "type": "foot",
+   "params": {},
+   "start": 10.754,
+   "dur": 5.076,
+   "media": "media/clips/mengele_en_clip_000c_brmedley48mp_400_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 1,
+   "type": "foot",
+   "params": {},
+   "start": 15.83,
+   "dur": 6.6,
+   "media": "media/clips/mengele_en_clip_001_goodneig43mp_6600_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "1b",
+   "type": "foot",
+   "params": {},
+   "start": 22.43,
+   "dur": 6.6,
+   "media": "media/clips/mengele_en_clip_001b_fordsp48mp4_300_0_82725.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": 2,
+   "type": "photo",
+   "params": {
+    "cap": "Josef Mengele",
+    "orig": "the \"Angel of Death\" of Auschwitz",
+    "sub": "1911–1979"
+   },
+   "start": 29.03,
+   "dur": 4.77,
+   "media": "media/photos/002_art_Josef_Mengele_Auschwitz_Album_H_cker_cropped_jpg.jpg",
+   "aspect": 0.722
+  },
+  {
+   "id": "2b",
+   "type": "foot",
+   "params": {},
+   "start": 33.8,
+   "dur": 4.77,
+   "media": "media/clips/mengele_en_clip_002b_auschex8556m_1560_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 3,
+   "type": "title",
+   "params": {
+    "a": "THE REAL REASON",
+    "b": "MENGELE WAS NEVER CAUGHT"
+   },
+   "start": 38.57,
+   "dur": 12.24
+  },
+  {
+   "id": 4,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ"
+   },
+   "start": 50.81,
+   "dur": 5.373,
+   "media": "media/clips/mengele_en_clip_004_auschex8556m_420_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "4b",
+   "type": "foot",
+   "params": {},
+   "start": 56.183,
+   "dur": 5.373,
+   "media": "media/clips/mengele_en_clip_004b_auschex8556m_1140_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "4c",
+   "type": "foot",
+   "params": {},
+   "start": 61.556,
+   "dur": 5.374,
+   "media": "media/clips/mengele_en_clip_004c_auschex8556m_2040_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 5,
+   "type": "foot",
+   "params": {
+    "tag": "MAY 1944"
+   },
+   "start": 66.93,
+   "dur": 6.407,
+   "media": "media/clips/mengele_en_clip_005_westerbork44_2720_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "5b",
+   "type": "foot",
+   "params": {},
+   "start": 73.337,
+   "dur": 6.407,
+   "media": "media/clips/mengele_en_clip_005b_westerbork44_2900_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "5c",
+   "type": "foot",
+   "params": {},
+   "start": 79.744,
+   "dur": 6.406,
+   "media": "media/clips/mengele_en_clip_005c_westerbork44_4160_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 6,
+   "type": "foot",
+   "params": {},
+   "start": 86.15,
+   "dur": 4.927,
+   "media": "media/clips/mengele_en_clip_006_westerbork44_3100_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "6b",
+   "type": "foot",
+   "params": {},
+   "start": 91.077,
+   "dur": 4.927,
+   "media": "media/clips/mengele_en_clip_006b_westerbork44_3300_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "6c",
+   "type": "foot",
+   "params": {},
+   "start": 96.004,
+   "dur": 4.926,
+   "media": "media/clips/mengele_en_clip_006c_auschex8556m_3840_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 7,
+   "type": "foot",
+   "params": {},
+   "start": 100.93,
+   "dur": 5.82,
+   "media": "media/clips/mengele_en_clip_007_westerbork44_3500_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "7b",
+   "type": "foot",
+   "params": {},
+   "start": 106.75,
+   "dur": 5.82,
+   "media": "media/clips/mengele_en_clip_007b_westerbork44_3720_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 8,
+   "type": "foot",
+   "params": {},
+   "start": 112.57,
+   "dur": 5.32,
+   "media": "media/clips/mengele_en_clip_008_auschex8556m_780_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "8b",
+   "type": "foot",
+   "params": {},
+   "start": 117.89,
+   "dur": 5.32,
+   "media": "media/clips/mengele_en_clip_008b_auschex8556m_840_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "8c",
+   "type": "foot",
+   "params": {},
+   "start": 123.21,
+   "dur": 5.32,
+   "media": "media/clips/mengele_en_clip_008c_auschex8556m_5100_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 9,
+   "type": "foot",
+   "params": {},
+   "start": 128.53,
+   "dur": 6.34,
+   "media": "media/clips/mengele_en_clip_009_auschex8556m_5220_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "9b",
+   "type": "foot",
+   "params": {},
+   "start": 134.87,
+   "dur": 6.34,
+   "media": "media/clips/mengele_en_clip_009b_auschex8556m_5340_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "9c",
+   "type": "foot",
+   "params": {},
+   "start": 141.21,
+   "dur": 6.34,
+   "media": "media/clips/mengele_en_clip_009c_auschex8556m_600_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 10,
+   "type": "foot",
+   "params": {},
+   "start": 147.55,
+   "dur": 6.087,
+   "media": "media/clips/mengele_en_clip_010_auschex8556m_5460_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "10b",
+   "type": "foot",
+   "params": {},
+   "start": 153.637,
+   "dur": 6.087,
+   "media": "media/clips/mengele_en_clip_010b_auschex8556m_2880_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "10c",
+   "type": "foot",
+   "params": {},
+   "start": 159.724,
+   "dur": 6.086,
+   "media": "media/clips/mengele_en_clip_010c_auschex8556m_2960_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 11,
+   "type": "foot",
+   "params": {},
+   "start": 165.81,
+   "dur": 5.167,
+   "media": "media/clips/mengele_en_clip_011_auschex8556m_2380_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "11b",
+   "type": "foot",
+   "params": {},
+   "start": 170.977,
+   "dur": 5.167,
+   "media": "media/clips/mengele_en_clip_011b_auschex8556m_2440_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "11c",
+   "type": "foot",
+   "params": {},
+   "start": 176.144,
+   "dur": 5.166,
+   "media": "media/clips/mengele_en_clip_011c_auschex8556m_2500_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 12,
+   "type": "photo",
+   "params": {
+    "cap": "Josef Mengele",
+    "orig": "centre, with Auschwitz SS officers",
+    "sub": "1944"
+   },
+   "start": 181.31,
+   "dur": 7.51,
+   "media": "media/photos/012_art_Richard_Baer_Josef_Mengele_Rudolf_Hoess_Auschwitz_Album_H_ck.jpg",
+   "aspect": 1.473
+  },
+  {
+   "id": "12b",
+   "type": "photo",
+   "params": {},
+   "start": 188.82,
+   "dur": 7.51,
+   "media": "media/photos/012b_art_GER_G_nzburg_Marktplatz_005_jpg.jpg",
+   "aspect": 1.333
+  },
+  {
+   "id": 13,
+   "type": "foot",
+   "params": {},
+   "start": 196.33,
+   "dur": 7.02,
+   "media": "media/clips/mengele_en_clip_013_BattleOfRuss_11960_0_61202.mp4",
+   "aspect": 1.293
+  },
+  {
+   "id": "13b",
+   "type": "foot",
+   "params": {},
+   "start": 203.35,
+   "dur": 7.02,
+   "media": "media/clips/mengele_en_clip_013b_BattleOfRuss_13800_0_61202.mp4",
+   "aspect": 1.293
+  },
+  {
+   "id": 14,
+   "type": "foot",
+   "params": {
+    "tag": "EASTERN FRONT · 1942"
+   },
+   "start": 210.37,
+   "dur": 5.685,
+   "media": "media/clips/mengele_en_clip_014_BattleOfRuss_12860_0_61202.mp4",
+   "aspect": 1.293
+  },
+  {
+   "id": "14b",
+   "type": "foot",
+   "params": {},
+   "start": 216.055,
+   "dur": 5.685,
+   "media": "media/clips/mengele_en_clip_014b_BattleOfRuss_16500_0_61202.mp4",
+   "aspect": 1.293
+  },
+  {
+   "id": "14c",
+   "type": "foot",
+   "params": {},
+   "start": 221.74,
+   "dur": 5.685,
+   "media": "media/clips/mengele_en_clip_014c_BattleOfRuss_16650_0_61202.mp4",
+   "aspect": 1.293
+  },
+  {
+   "id": "14d",
+   "type": "foot",
+   "params": {},
+   "start": 227.425,
+   "dur": 5.685,
+   "media": "media/clips/mengele_en_clip_014d_BattleOfRuss_19600_0_61202.mp4",
+   "aspect": 1.293
+  },
+  {
+   "id": 15,
+   "type": "photo",
+   "params": {
+    "cap": "The ramp at Birkenau",
+    "orig": "selection of Hungarian Jews",
+    "sub": "May 1944"
+   },
+   "start": 233.11,
+   "dur": 6.427,
+   "media": "media/photos/015_art_Selection_on_the_ramp_at_Auschwitz_Birkenau_1944_Auschwitz_A.jpg",
+   "aspect": 1.494
+  },
+  {
+   "id": "15b",
+   "type": "foot",
+   "params": {},
+   "start": 239.537,
+   "dur": 6.427,
+   "media": "media/clips/mengele_en_clip_015b_auschex8556m_1920_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "15c",
+   "type": "foot",
+   "params": {},
+   "start": 245.964,
+   "dur": 6.426,
+   "media": "media/clips/mengele_en_clip_015c_westerbork44_3900_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 16,
+   "type": "foot",
+   "params": {},
+   "start": 252.39,
+   "dur": 7.89,
+   "media": "media/clips/mengele_en_clip_016_auschex8556m_1200_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "16b",
+   "type": "foot",
+   "params": {},
+   "start": 260.28,
+   "dur": 7.89,
+   "media": "media/clips/mengele_en_clip_016b_auschex8556m_1620_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 17,
+   "type": "foot",
+   "params": {},
+   "start": 268.17,
+   "dur": 6.65,
+   "media": "media/clips/mengele_en_clip_017_auschex8557m_1890_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": "17b",
+   "type": "foot",
+   "params": {},
+   "start": 274.82,
+   "dur": 6.65,
+   "media": "media/clips/mengele_en_clip_017b_auschex8557m_2600_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": 18,
+   "type": "foot",
+   "params": {},
+   "start": 281.47,
+   "dur": 5.96,
+   "media": "media/clips/mengele_en_clip_018_auschex8556m_2640_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "18b",
+   "type": "foot",
+   "params": {},
+   "start": 287.43,
+   "dur": 5.96,
+   "media": "media/clips/mengele_en_clip_018b_auschex8556m_2720_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "18c",
+   "type": "foot",
+   "params": {},
+   "start": 293.39,
+   "dur": 5.96,
+   "media": "media/clips/mengele_en_clip_018c_auschex8556m_3180_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 19,
+   "type": "foot",
+   "params": {},
+   "start": 299.35,
+   "dur": 5.38,
+   "media": "media/clips/mengele_en_clip_019_auschex8556m_960_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "19b",
+   "type": "foot",
+   "params": {},
+   "start": 304.73,
+   "dur": 5.38,
+   "media": "media/clips/mengele_en_clip_019b_auschex8556m_1020_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "19c",
+   "type": "foot",
+   "params": {},
+   "start": 310.11,
+   "dur": 5.38,
+   "media": "media/clips/mengele_en_clip_019c_auschex8556m_2220_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 20,
+   "type": "foot",
+   "params": {
+    "tag": "JANUARY 1945"
+   },
+   "start": 315.49,
+   "dur": 6.207,
+   "media": "media/clips/mengele_en_clip_020_auschex8556m_480_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "20b",
+   "type": "foot",
+   "params": {},
+   "start": 321.697,
+   "dur": 6.207,
+   "media": "media/clips/mengele_en_clip_020b_auschex8557m_1470_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": "20c",
+   "type": "foot",
+   "params": {},
+   "start": 327.904,
+   "dur": 6.206,
+   "media": "media/clips/mengele_en_clip_020c_auschex8557m_1540_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": 21,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ · 27 JANUARY 1945"
+   },
+   "start": 334.11,
+   "dur": 6.213,
+   "media": "media/clips/mengele_en_clip_021_auschex8557m_70_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": "21b",
+   "type": "foot",
+   "params": {},
+   "start": 340.323,
+   "dur": 6.213,
+   "media": "media/clips/mengele_en_clip_021b_auschex8557m_140_0_92832.mp4",
+   "aspect": 1.353
+  },
+  {
+   "id": "21c",
+   "type": "photo",
+   "params": {},
+   "start": 346.536,
+   "dur": 6.214,
+   "media": "media/photos/021c_art_Child_survivors_of_Auschwitz_jpeg.jpg",
+   "aspect": 1.393
+  },
+  {
+   "id": 22,
+   "type": "foot",
+   "params": {},
+   "start": 352.75,
+   "dur": 8.41,
+   "media": "media/clips/mengele_en_clip_022_auschex8557m_280_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": "22b",
+   "type": "foot",
+   "params": {},
+   "start": 361.16,
+   "dur": 8.41,
+   "media": "media/clips/mengele_en_clip_022b_dp45mp4_760_0_52255.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": 23,
+   "type": "foot",
+   "params": {
+    "tag": "MAY 1945"
+   },
+   "start": 369.57,
+   "dur": 5.673,
+   "media": "media/clips/mengele_en_clip_023_enns45mp4_480_0_44990.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": "23b",
+   "type": "foot",
+   "params": {},
+   "start": 375.243,
+   "dur": 5.673,
+   "media": "media/clips/mengele_en_clip_023b_enns45mp4_560_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "23c",
+   "type": "foot",
+   "params": {},
+   "start": 380.916,
+   "dur": 5.674,
+   "media": "media/clips/mengele_en_clip_023c_salzburg45mp_2450_0_44923.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": 24,
+   "type": "foot",
+   "params": {
+    "tag": "NEAR MISS ONE · SUMMER 1945"
+   },
+   "start": 386.59,
+   "dur": 6.96,
+   "media": "media/clips/mengele_en_clip_024_enns45mp4_6720_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "24b",
+   "type": "foot",
+   "params": {},
+   "start": 393.55,
+   "dur": 6.96,
+   "media": "media/clips/mengele_en_clip_024b_enns45mp4_6880_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": 25,
+   "type": "foot",
+   "params": {},
+   "start": 400.51,
+   "dur": 5.68,
+   "media": "media/clips/mengele_en_clip_025_enns45mp4_7040_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "25b",
+   "type": "foot",
+   "params": {},
+   "start": 406.19,
+   "dur": 5.68,
+   "media": "media/clips/mengele_en_clip_025b_govarchivesa_8400_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "25c",
+   "type": "foot",
+   "params": {},
+   "start": 411.87,
+   "dur": 5.68,
+   "media": "media/clips/mengele_en_clip_025c_govarchivesa_8520_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 26,
+   "type": "foot",
+   "params": {},
+   "start": 417.55,
+   "dur": 6.625,
+   "media": "media/clips/mengele_en_clip_026_enns45mp4_6160_0_44990.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": "26b",
+   "type": "foot",
+   "params": {},
+   "start": 424.175,
+   "dur": 6.625,
+   "media": "media/clips/mengele_en_clip_026b_enns45mp4_6240_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": 27,
+   "type": "foot",
+   "params": {},
+   "start": 430.8,
+   "dur": 5.967,
+   "media": "media/clips/mengele_en_clip_027_govarchivesa_1320_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "27b",
+   "type": "foot",
+   "params": {},
+   "start": 436.767,
+   "dur": 5.967,
+   "media": "media/clips/mengele_en_clip_027b_govarchivesa_2160_0_12756.mp4",
+   "aspect": 1.391
+  },
+  {
+   "id": "27c",
+   "type": "foot",
+   "params": {},
+   "start": 442.734,
+   "dur": 5.966,
+   "media": "media/clips/mengele_en_clip_027c_govarchivesa_5160_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 28,
+   "type": "foot",
+   "params": {},
+   "start": 448.7,
+   "dur": 5.793,
+   "media": "media/clips/mengele_en_clip_028_govarchivesa_8640_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "28b",
+   "type": "foot",
+   "params": {},
+   "start": 454.493,
+   "dur": 5.793,
+   "media": "media/clips/mengele_en_clip_028b_govarchivesa_8760_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "28c",
+   "type": "foot",
+   "params": {},
+   "start": 460.286,
+   "dur": 5.794,
+   "media": "media/clips/mengele_en_clip_028c_enns45mp4_4320_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": 29,
+   "type": "foot",
+   "params": {
+    "tag": "ROSENHEIM, BAVARIA · 1945–1949"
+   },
+   "start": 466.08,
+   "dur": 7.32,
+   "media": "media/clips/mengele_en_clip_029_govarchivesa_7080_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "29b",
+   "type": "photo",
+   "params": {},
+   "start": 473.4,
+   "dur": 7.32,
+   "media": "media/photos/029b_art_Rosenheim_X_aufgehellt_jpeg.jpg",
+   "aspect": 1.501
+  },
+  {
+   "id": 30,
+   "type": "foot",
+   "params": {},
+   "start": 480.72,
+   "dur": 4.653,
+   "media": "media/clips/mengele_en_clip_030_govarchivesa_7800_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "30b",
+   "type": "foot",
+   "params": {},
+   "start": 485.373,
+   "dur": 4.653,
+   "media": "media/clips/mengele_en_clip_030b_govarchivesa_7920_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "30c",
+   "type": "foot",
+   "params": {},
+   "start": 490.026,
+   "dur": 4.654,
+   "media": "media/clips/mengele_en_clip_030c_govarchivesa_4320_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 31,
+   "type": "foot",
+   "params": {},
+   "start": 494.68,
+   "dur": 6.107,
+   "media": "media/clips/mengele_en_clip_031_govarchivesa_6600_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "31b",
+   "type": "foot",
+   "params": {},
+   "start": 500.787,
+   "dur": 6.107,
+   "media": "media/clips/mengele_en_clip_031b_govarchivesa_10320_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "31c",
+   "type": "foot",
+   "params": {},
+   "start": 506.894,
+   "dur": 6.106,
+   "media": "media/clips/mengele_en_clip_031c_salzburg45mp_3950_0_44923.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": 32,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · 1946"
+   },
+   "start": 513.0,
+   "dur": 4.327,
+   "media": "media/clips/mengele_en_clip_032_nuremb45mp4_60_0_5689.mp4",
+   "aspect": 1.275
+  },
+  {
+   "id": "32b",
+   "type": "foot",
+   "params": {},
+   "start": 517.327,
+   "dur": 4.327,
+   "media": "media/clips/mengele_en_clip_032b_govarchivesa_80_0_40475.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": "32c",
+   "type": "foot",
+   "params": {},
+   "start": 521.654,
+   "dur": 4.326,
+   "media": "media/clips/mengele_en_clip_032c_govarchivesa_560_0_40475.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": 33,
+   "type": "foot",
+   "params": {
+    "tag": "NEAR MISS TWO · 1949"
+   },
+   "start": 525.98,
+   "dur": 4.783,
+   "media": "media/clips/mengele_en_clip_033_austria50mp4_4100_0_45046.mp4",
+   "aspect": 1.492
+  },
+  {
+   "id": "33b",
+   "type": "foot",
+   "params": {},
+   "start": 530.763,
+   "dur": 4.783,
+   "media": "media/clips/mengele_en_clip_033b_austria50mp4_2050_0_45046.mp4",
+   "aspect": 1.174
+  },
+  {
+   "id": "33c",
+   "type": "foot",
+   "params": {},
+   "start": 535.546,
+   "dur": 4.784,
+   "media": "media/clips/mengele_en_clip_033c_austria50mp4_3350_0_45046.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": 34,
+   "type": "photo",
+   "params": {
+    "cap": "Genoa",
+    "orig": "where Mengele got his Red Cross passport",
+    "sub": "today"
+   },
+   "start": 540.33,
+   "dur": 5.963,
+   "media": "media/photos/034_art_Aerial_view_Harbour_of_Genoa_Italy_DSC01156_JPG.jpg",
+   "aspect": 1.506
+  },
+  {
+   "id": "34b",
+   "type": "foot",
+   "params": {},
+   "start": 546.293,
+   "dur": 5.963,
+   "media": "media/clips/mengele_en_clip_034b_govarchivesa_5760_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "34c",
+   "type": "foot",
+   "params": {},
+   "start": 552.256,
+   "dur": 5.964,
+   "media": "media/clips/mengele_en_clip_034c_govarchivesa_3960_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 35,
+   "type": "foot",
+   "params": {},
+   "start": 558.22,
+   "dur": 5.113,
+   "media": "media/clips/mengele_en_clip_035_brmedley48mp_210_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "35b",
+   "type": "foot",
+   "params": {},
+   "start": 563.333,
+   "dur": 5.113,
+   "media": "media/clips/mengele_en_clip_035b_brmedley48mp_300_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "35c",
+   "type": "foot",
+   "params": {},
+   "start": 568.446,
+   "dur": 5.114,
+   "media": "media/clips/mengele_en_clip_035c_brmedley48mp_500_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 36,
+   "type": "foot",
+   "params": {},
+   "start": 573.56,
+   "dur": 7.47,
+   "media": "media/clips/mengele_en_clip_036_govarchivesa_6840_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "36b",
+   "type": "foot",
+   "params": {},
+   "start": 581.03,
+   "dur": 7.47,
+   "media": "media/clips/mengele_en_clip_036b_govarchivesa_6960_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 37,
+   "type": "foot",
+   "params": {
+    "tag": "BUENOS AIRES · 1949"
+   },
+   "start": 588.5,
+   "dur": 6.82,
+   "media": "media/clips/mengele_en_clip_037_argentinapeo_7000_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "37b",
+   "type": "foot",
+   "params": {},
+   "start": 595.32,
+   "dur": 6.82,
+   "media": "media/clips/mengele_en_clip_037b_argentinapeo_7300_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 38,
+   "type": "foot",
+   "params": {},
+   "start": 602.14,
+   "dur": 5.097,
+   "media": "media/clips/mengele_en_clip_038_ARC31482mp4_1400_0_12625.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "38b",
+   "type": "foot",
+   "params": {},
+   "start": 607.237,
+   "dur": 5.097,
+   "media": "media/clips/mengele_en_clip_038b_ARC31482mp4_1700_0_12625.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "38c",
+   "type": "foot",
+   "params": {},
+   "start": 612.334,
+   "dur": 5.096,
+   "media": "media/clips/mengele_en_clip_038c_ARC31482mp4_1150_0_12625.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": 39,
+   "type": "foot",
+   "params": {},
+   "start": 617.43,
+   "dur": 5.487,
+   "media": "media/clips/mengele_en_clip_039_argentinapeo_7800_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "39b",
+   "type": "foot",
+   "params": {},
+   "start": 622.917,
+   "dur": 5.487,
+   "media": "media/clips/mengele_en_clip_039b_argentinapeo_3400_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "39c",
+   "type": "foot",
+   "params": {},
+   "start": 628.404,
+   "dur": 5.486,
+   "media": "media/clips/mengele_en_clip_039c_argentinapeo_3300_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 40,
+   "type": "foot",
+   "params": {},
+   "start": 633.89,
+   "dur": 6.69,
+   "media": "media/clips/mengele_en_clip_040_argentinapeo_7400_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "40b",
+   "type": "foot",
+   "params": {},
+   "start": 640.58,
+   "dur": 6.69,
+   "media": "media/clips/mengele_en_clip_040b_argentinapeo_7600_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 41,
+   "type": "foot",
+   "params": {},
+   "start": 647.27,
+   "dur": 5.46,
+   "media": "media/clips/mengele_en_clip_041_argentinapeo_7500_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "41b",
+   "type": "foot",
+   "params": {},
+   "start": 652.73,
+   "dur": 5.46,
+   "media": "media/clips/mengele_en_clip_041b_argentinapeo_7700_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "41c",
+   "type": "foot",
+   "params": {},
+   "start": 658.19,
+   "dur": 5.46,
+   "media": "media/clips/mengele_en_clip_041c_argentinapeo_8400_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 42,
+   "type": "foot",
+   "params": {},
+   "start": 663.65,
+   "dur": 8.265,
+   "media": "media/clips/mengele_en_clip_042_govarchivesa_3840_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "42b",
+   "type": "foot",
+   "params": {},
+   "start": 671.915,
+   "dur": 8.265,
+   "media": "media/clips/mengele_en_clip_042b_govarchivesa_4920_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 43,
+   "type": "photo",
+   "params": {
+    "cap": "Engelberg",
+    "orig": "Swiss Alps, where Mengele met his son",
+    "sub": "today"
+   },
+   "start": 680.18,
+   "dur": 4.827,
+   "media": "media/photos/043_art_Engelberg_jpg.jpg",
+   "aspect": 1.047
+  },
+  {
+   "id": "43b",
+   "type": "foot",
+   "params": {},
+   "start": 685.007,
+   "dur": 4.827,
+   "media": "media/clips/mengele_en_clip_043b_austria50mp4_4180_0_45046.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": "43c",
+   "type": "foot",
+   "params": {},
+   "start": 689.834,
+   "dur": 4.826,
+   "media": "media/clips/mengele_en_clip_043c_austria50mp4_3500_0_45046.mp4",
+   "aspect": 1.492
+  },
+  {
+   "id": 44,
+   "type": "foot",
+   "params": {},
+   "start": 694.66,
+   "dur": 5.067,
+   "media": "media/clips/mengele_en_clip_044_argentinapeo_2100_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "44b",
+   "type": "foot",
+   "params": {},
+   "start": 699.727,
+   "dur": 5.067,
+   "media": "media/clips/mengele_en_clip_044b_argentinapeo_5900_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "44c",
+   "type": "foot",
+   "params": {},
+   "start": 704.794,
+   "dur": 5.066,
+   "media": "media/clips/mengele_en_clip_044c_argentinapeo_6400_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 45,
+   "type": "foot",
+   "params": {},
+   "start": 709.86,
+   "dur": 6.1,
+   "media": "media/clips/mengele_en_clip_045_argentinapeo_8200_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "45b",
+   "type": "foot",
+   "params": {},
+   "start": 715.96,
+   "dur": 6.1,
+   "media": "media/clips/mengele_en_clip_045b_argentinapeo_7900_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "45c",
+   "type": "foot",
+   "params": {},
+   "start": 722.06,
+   "dur": 6.1,
+   "media": "media/clips/mengele_en_clip_045c_argentinapeo_7200_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 46,
+   "type": "foot",
+   "params": {},
+   "start": 728.16,
+   "dur": 5.853,
+   "media": "media/clips/mengele_en_clip_046_bonn59mp4_420_0_82702.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "46b",
+   "type": "foot",
+   "params": {},
+   "start": 734.013,
+   "dur": 5.853,
+   "media": "media/clips/mengele_en_clip_046b_bonn59mp4_1050_0_82702.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "46c",
+   "type": "foot",
+   "params": {},
+   "start": 739.866,
+   "dur": 5.854,
+   "media": "media/clips/mengele_en_clip_046c_govarchivesa_2280_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 47,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1959"
+   },
+   "start": 745.72,
+   "dur": 5.72,
+   "media": "media/clips/mengele_en_clip_047_govarchivesa_7440_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "47b",
+   "type": "foot",
+   "params": {},
+   "start": 751.44,
+   "dur": 5.72,
+   "media": "media/clips/mengele_en_clip_047b_crim45mp4_80_0_82711.mp4",
+   "aspect": 1.303
+  },
+  {
+   "id": "47c",
+   "type": "foot",
+   "params": {},
+   "start": 757.16,
+   "dur": 5.72,
+   "media": "media/clips/mengele_en_clip_047c_crim45mp4_200_0_82711.mp4",
+   "aspect": 1.303
+  },
+  {
+   "id": 48,
+   "type": "foot",
+   "params": {},
+   "start": 762.88,
+   "dur": 4.673,
+   "media": "media/clips/mengele_en_clip_048_argentinapeo_8600_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "48b",
+   "type": "foot",
+   "params": {},
+   "start": 767.553,
+   "dur": 4.673,
+   "media": "media/clips/mengele_en_clip_048b_fordsp48mp4_480_0_82725.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "48c",
+   "type": "foot",
+   "params": {},
+   "start": 772.226,
+   "dur": 4.674,
+   "media": "media/clips/mengele_en_clip_048c_brmedley48mp_980_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 49,
+   "type": "photo",
+   "params": {
+    "cap": "Alfredo Stroessner",
+    "orig": "dictator of Paraguay",
+    "sub": "1912–2006"
+   },
+   "start": 776.9,
+   "dur": 5.06,
+   "media": "media/photos/049_art_Alfredo_Stroessner_at_desk_1cropped_jpg.jpg",
+   "aspect": 0.786
+  },
+  {
+   "id": "49b",
+   "type": "foot",
+   "params": {},
+   "start": 781.96,
+   "dur": 5.06,
+   "media": "media/clips/mengele_en_clip_049b_goodneig43mp_5720_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "49c",
+   "type": "foot",
+   "params": {},
+   "start": 787.02,
+   "dur": 5.06,
+   "media": "media/clips/mengele_en_clip_049c_goodneig43mp_5850_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": 50,
+   "type": "foot",
+   "params": {},
+   "start": 792.08,
+   "dur": 8.78,
+   "media": "media/clips/mengele_en_clip_050_goodneig43mp_3410_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "50b",
+   "type": "foot",
+   "params": {},
+   "start": 800.86,
+   "dur": 8.78,
+   "media": "media/clips/mengele_en_clip_050b_goodneig43mp_3700_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": 51,
+   "type": "foot",
+   "params": {
+    "tag": "NEAR MISS THREE · MAY 1960"
+   },
+   "start": 809.64,
+   "dur": 8.235,
+   "media": "media/clips/mengele_en_clip_051_argentinapeo_8700_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "51b",
+   "type": "foot",
+   "params": {},
+   "start": 817.875,
+   "dur": 8.235,
+   "media": "media/clips/mengele_en_clip_051b_argentinapeo_8900_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 52,
+   "type": "photo",
+   "params": {
+    "cap": "Adolf Eichmann",
+    "orig": "seized in Buenos Aires",
+    "sub": "in Israeli custody, 1961"
+   },
+   "start": 826.11,
+   "dur": 5.017,
+   "media": "media/photos/052_art_Adolf_Eichman_in_Ramle_Prison1961_jpg.jpg",
+   "aspect": 0.659
+  },
+  {
+   "id": "52b",
+   "type": "foot",
+   "params": {},
+   "start": 831.127,
+   "dur": 5.017,
+   "media": "media/clips/mengele_en_clip_052b_eich61mp4_480_0_12677.mp4",
+   "aspect": 1.275
+  },
+  {
+   "id": "52c",
+   "type": "foot",
+   "params": {},
+   "start": 836.144,
+   "dur": 5.016,
+   "media": "media/clips/mengele_en_clip_052c_eich61mp4_560_0_12677.mp4",
+   "aspect": 1.27
+  },
+  {
+   "id": 53,
+   "type": "foot",
+   "params": {
+    "tag": "JERUSALEM · 1961"
+   },
+   "start": 841.16,
+   "dur": 5.093,
+   "media": "media/clips/mengele_en_clip_053_eich61mp4_60_0_12677.mp4",
+   "aspect": 1.293
+  },
+  {
+   "id": "53b",
+   "type": "foot",
+   "params": {},
+   "start": 846.253,
+   "dur": 5.093,
+   "media": "media/clips/mengele_en_clip_053b_eich61mp4_140_0_12677.mp4",
+   "aspect": 1.27
+  },
+  {
+   "id": "53c",
+   "type": "foot",
+   "params": {},
+   "start": 851.346,
+   "dur": 5.094,
+   "media": "media/clips/mengele_en_clip_053c_eich61mp4_260_0_12677.mp4",
+   "aspect": 1.28
+  },
+  {
+   "id": 54,
+   "type": "foot",
+   "params": {},
+   "start": 856.44,
+   "dur": 5.027,
+   "media": "media/clips/mengele_en_clip_054_eich61mp4_620_0_12677.mp4",
+   "aspect": 1.275
+  },
+  {
+   "id": "54b",
+   "type": "foot",
+   "params": {},
+   "start": 861.467,
+   "dur": 5.027,
+   "media": "media/clips/mengele_en_clip_054b_eich61mp4_820_0_12677.mp4",
+   "aspect": 1.262
+  },
+  {
+   "id": "54c",
+   "type": "foot",
+   "params": {},
+   "start": 866.494,
+   "dur": 5.026,
+   "media": "media/clips/mengele_en_clip_054c_eich61mp4_880_0_12677.mp4",
+   "aspect": 1.267
+  },
+  {
+   "id": 55,
+   "type": "foot",
+   "params": {},
+   "start": 871.52,
+   "dur": 6.043,
+   "media": "media/clips/mengele_en_clip_055_eich61mp4_360_0_12677.mp4",
+   "aspect": 1.267
+  },
+  {
+   "id": "55b",
+   "type": "foot",
+   "params": {},
+   "start": 877.563,
+   "dur": 6.043,
+   "media": "media/clips/mengele_en_clip_055b_eich61mp4_700_0_12677.mp4",
+   "aspect": 1.28
+  },
+  {
+   "id": "55c",
+   "type": "foot",
+   "params": {},
+   "start": 883.606,
+   "dur": 6.044,
+   "media": "media/clips/mengele_en_clip_055c_eich61mp4_940_0_12677.mp4",
+   "aspect": 1.27
+  },
+  {
+   "id": 56,
+   "type": "foot",
+   "params": {
+    "tag": "SÃO PAULO, BRAZIL · 1960"
+   },
+   "start": 889.65,
+   "dur": 4.837,
+   "media": "media/clips/mengele_en_clip_056_fordsp48mp4_420_0_82725.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "56b",
+   "type": "foot",
+   "params": {},
+   "start": 894.487,
+   "dur": 4.837,
+   "media": "media/clips/mengele_en_clip_056b_fordsp48mp4_540_0_82725.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "56c",
+   "type": "foot",
+   "params": {},
+   "start": 899.324,
+   "dur": 4.836,
+   "media": "media/clips/mengele_en_clip_056c_fordsp48mp4_600_0_82725.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": 57,
+   "type": "foot",
+   "params": {},
+   "start": 904.16,
+   "dur": 4.93,
+   "media": "media/clips/mengele_en_clip_057_brmedley48mp_5390_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "57b",
+   "type": "foot",
+   "params": {},
+   "start": 909.09,
+   "dur": 4.93,
+   "media": "media/clips/mengele_en_clip_057b_goodneig43mp_2860_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "57c",
+   "type": "foot",
+   "params": {},
+   "start": 914.02,
+   "dur": 4.93,
+   "media": "media/clips/mengele_en_clip_057c_goodneig43mp_3550_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": 58,
+   "type": "foot",
+   "params": {},
+   "start": 918.95,
+   "dur": 5.75,
+   "media": "media/clips/mengele_en_clip_058_goodneig43mp_550_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "58b",
+   "type": "foot",
+   "params": {},
+   "start": 924.7,
+   "dur": 5.75,
+   "media": "media/clips/mengele_en_clip_058b_goodneig43mp_700_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "58c",
+   "type": "foot",
+   "params": {},
+   "start": 930.45,
+   "dur": 5.75,
+   "media": "media/clips/mengele_en_clip_058c_brmedley48mp_5460_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 59,
+   "type": "foot",
+   "params": {},
+   "start": 936.2,
+   "dur": 8.83,
+   "media": "media/clips/mengele_en_clip_059_goodneig43mp_1000_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "59b",
+   "type": "foot",
+   "params": {},
+   "start": 945.03,
+   "dur": 8.83,
+   "media": "media/clips/mengele_en_clip_059b_goodneig43mp_1150_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": 60,
+   "type": "foot",
+   "params": {
+    "tag": "NEAR MISS FOUR · 1962"
+   },
+   "start": 953.86,
+   "dur": 6.453,
+   "media": "media/clips/mengele_en_clip_060_goodneig43mp_5950_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "60b",
+   "type": "foot",
+   "params": {},
+   "start": 960.313,
+   "dur": 6.453,
+   "media": "media/clips/mengele_en_clip_060b_goodneig43mp_3000_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "60c",
+   "type": "foot",
+   "params": {},
+   "start": 966.766,
+   "dur": 6.454,
+   "media": "media/clips/mengele_en_clip_060c_brmedley48mp_5530_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 61,
+   "type": "foot",
+   "params": {},
+   "start": 973.22,
+   "dur": 4.52,
+   "media": "media/clips/mengele_en_clip_061_telaviv57mp4_140_0_82700.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": "61b",
+   "type": "foot",
+   "params": {},
+   "start": 977.74,
+   "dur": 4.52,
+   "media": "media/clips/mengele_en_clip_061b_telaviv57mp4_220_0_82700.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": 62,
+   "type": "foot",
+   "params": {},
+   "start": 982.26,
+   "dur": 5.24,
+   "media": "media/clips/mengele_en_clip_062_egypt56mp4_300_0_82707.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": "62b",
+   "type": "foot",
+   "params": {},
+   "start": 987.5,
+   "dur": 5.24,
+   "media": "media/clips/mengele_en_clip_062b_egypt56mp4_200_0_82707.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": "62c",
+   "type": "foot",
+   "params": {},
+   "start": 992.74,
+   "dur": 5.24,
+   "media": "media/clips/mengele_en_clip_062c_egypt56mp4_450_0_82707.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": 63,
+   "type": "foot",
+   "params": {},
+   "start": 997.98,
+   "dur": 7.535,
+   "media": "media/clips/mengele_en_clip_063_telaviv57mp4_40_0_82700.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": "63b",
+   "type": "foot",
+   "params": {},
+   "start": 1005.515,
+   "dur": 7.535,
+   "media": "media/clips/mengele_en_clip_063b_ARC31482mp4_3500_0_12625.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": 64,
+   "type": "photo",
+   "params": {
+    "cap": "Simon Wiesenthal",
+    "orig": "Nazi hunter",
+    "sub": "1908–2005"
+   },
+   "start": 1013.05,
+   "dur": 5.967,
+   "media": "media/photos/064_art_Dr_Simon_Wiesenthal_Bestanddeelnr_932_3671_jpg.jpg",
+   "aspect": 0.668
+  },
+  {
+   "id": "64b",
+   "type": "foot",
+   "params": {},
+   "start": 1019.017,
+   "dur": 5.967,
+   "media": "media/clips/mengele_en_clip_064b_govarchivesa_9240_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "64c",
+   "type": "foot",
+   "params": {},
+   "start": 1024.984,
+   "dur": 5.966,
+   "media": "media/clips/mengele_en_clip_064c_govarchivesa_9600_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 65,
+   "type": "photo",
+   "params": {
+    "cap": "Beate Klarsfeld",
+    "orig": "with her husband Serge, hunted Nazi criminals",
+    "sub": "1970"
+   },
+   "start": 1030.95,
+   "dur": 8.485,
+   "media": "media/photos/065_art_Beate_Klarsfeld_1970_jpg.jpg",
+   "aspect": 0.75
+  },
+  {
+   "id": "65b",
+   "type": "foot",
+   "params": {},
+   "start": 1039.435,
+   "dur": 8.485,
+   "media": "media/clips/mengele_en_clip_065b_bonn59mp4_1140_0_82702.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": 66,
+   "type": "foot",
+   "params": {},
+   "start": 1047.92,
+   "dur": 9.415,
+   "media": "media/clips/mengele_en_clip_066_goodneig43mp_1600_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "66b",
+   "type": "foot",
+   "params": {},
+   "start": 1057.335,
+   "dur": 9.415,
+   "media": "media/clips/mengele_en_clip_066b_brmedley48mp_4000_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 67,
+   "type": "foot",
+   "params": {},
+   "start": 1066.75,
+   "dur": 5.58,
+   "media": "media/clips/mengele_en_clip_067_enns45mp4_6560_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "67b",
+   "type": "foot",
+   "params": {},
+   "start": 1072.33,
+   "dur": 5.58,
+   "media": "media/clips/mengele_en_clip_067b_eich61mp4_1020_0_12677.mp4",
+   "aspect": 1.283
+  },
+  {
+   "id": 68,
+   "type": "foot",
+   "params": {},
+   "start": 1077.91,
+   "dur": 9.03,
+   "media": "media/clips/mengele_en_clip_068_goodneig43mp_1700_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "68b",
+   "type": "foot",
+   "params": {},
+   "start": 1086.94,
+   "dur": 9.03,
+   "media": "media/clips/mengele_en_clip_068b_brmedley48mp_3850_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 69,
+   "type": "foot",
+   "params": {},
+   "start": 1095.97,
+   "dur": 5.3,
+   "media": "media/clips/mengele_en_clip_069_argentinapeo_6000_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "69b",
+   "type": "foot",
+   "params": {},
+   "start": 1101.27,
+   "dur": 5.3,
+   "media": "media/clips/mengele_en_clip_069b_argentinapeo_6600_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "69c",
+   "type": "foot",
+   "params": {},
+   "start": 1106.57,
+   "dur": 5.3,
+   "media": "media/clips/mengele_en_clip_069c_argentinapeo_6100_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 70,
+   "type": "foot",
+   "params": {},
+   "start": 1111.87,
+   "dur": 8.99,
+   "media": "media/clips/mengele_en_clip_070_PostwarGmp4_4860_0_12995.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "70b",
+   "type": "foot",
+   "params": {},
+   "start": 1120.86,
+   "dur": 8.99,
+   "media": "media/clips/mengele_en_clip_070b_PostwarGmp4_4950_0_12995.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 71,
+   "type": "foot",
+   "params": {
+    "tag": "NEAR MISS FIVE · 1977"
+   },
+   "start": 1129.85,
+   "dur": 7.34,
+   "media": "media/clips/mengele_en_clip_071_PostwarGmp4_1510_0_12995.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "71b",
+   "type": "foot",
+   "params": {},
+   "start": 1137.19,
+   "dur": 7.34,
+   "media": "media/clips/mengele_en_clip_071b_PostwarGmp4_1260_0_12995.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 72,
+   "type": "foot",
+   "params": {},
+   "start": 1144.53,
+   "dur": 7.85,
+   "media": "media/clips/mengele_en_clip_072_argentinapeo_5800_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "72b",
+   "type": "foot",
+   "params": {},
+   "start": 1152.38,
+   "dur": 7.85,
+   "media": "media/clips/mengele_en_clip_072b_argentinapeo_6500_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 73,
+   "type": "foot",
+   "params": {},
+   "start": 1160.23,
+   "dur": 4.88,
+   "media": "media/clips/mengele_en_clip_073_brmedley48mp_2520_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "73b",
+   "type": "foot",
+   "params": {},
+   "start": 1165.11,
+   "dur": 4.88,
+   "media": "media/clips/mengele_en_clip_073b_brmedley48mp_2800_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 74,
+   "type": "foot",
+   "params": {},
+   "start": 1169.99,
+   "dur": 5.36,
+   "media": "media/clips/mengele_en_clip_074_argentinapeo_5700_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "74b",
+   "type": "foot",
+   "params": {},
+   "start": 1175.35,
+   "dur": 5.36,
+   "media": "media/clips/mengele_en_clip_074b_brmedley48mp_2100_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "74c",
+   "type": "foot",
+   "params": {},
+   "start": 1180.71,
+   "dur": 5.36,
+   "media": "media/clips/mengele_en_clip_074c_brmedley48mp_2200_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 75,
+   "type": "photo",
+   "params": {
+    "cap": "Bertioga",
+    "orig": "the beach where Mengele drowned",
+    "sub": "today"
+   },
+   "start": 1186.07,
+   "dur": 6.64,
+   "media": "media/photos/075_art_Vista_da_Riviera_jpg.jpg",
+   "aspect": 1.352
+  },
+  {
+   "id": "75b",
+   "type": "foot",
+   "params": {},
+   "start": 1192.71,
+   "dur": 6.64,
+   "media": "media/clips/mengele_en_clip_075b_brmedley48mp_3430_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "75c",
+   "type": "foot",
+   "params": {},
+   "start": 1199.35,
+   "dur": 6.64,
+   "media": "media/clips/mengele_en_clip_075c_brmedley48mp_3570_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "75d",
+   "type": "foot",
+   "params": {},
+   "start": 1205.99,
+   "dur": 6.64,
+   "media": "media/clips/mengele_en_clip_075d_brmedley48mp_2870_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 76,
+   "type": "photo",
+   "params": {
+    "cap": "Eva Mozes Kor",
+    "orig": "one of Mengele's twins",
+    "sub": "1934–2019"
+   },
+   "start": 1212.63,
+   "dur": 8.57,
+   "media": "media/photos/076_art_Eva_Mozes_Kor_jpg.jpg",
+   "aspect": 0.824
+  },
+  {
+   "id": "76b",
+   "type": "foot",
+   "params": {},
+   "start": 1221.2,
+   "dur": 8.57,
+   "media": "media/clips/mengele_en_clip_076b_auschex8556m_2280_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 77,
+   "type": "foot",
+   "params": {},
+   "start": 1229.77,
+   "dur": 6.22,
+   "media": "media/clips/mengele_en_clip_077_govarchivesa_1440_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "77b",
+   "type": "foot",
+   "params": {},
+   "start": 1235.99,
+   "dur": 6.22,
+   "media": "media/clips/mengele_en_clip_077b_govarchivesa_1560_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "77c",
+   "type": "foot",
+   "params": {},
+   "start": 1242.21,
+   "dur": 6.22,
+   "media": "media/clips/mengele_en_clip_077c_auschex8557m_1610_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": 78,
+   "type": "photo",
+   "params": {
+    "cap": "Yad Vashem",
+    "orig": "Jerusalem",
+    "sub": "today"
+   },
+   "start": 1248.43,
+   "dur": 5.657,
+   "media": "media/photos/078_art_ExteriorHolocaustHistoryMuseumYadVashemMar112023_08_jpg.jpg",
+   "aspect": 1.499
+  },
+  {
+   "id": "78b",
+   "type": "foot",
+   "params": {},
+   "start": 1254.087,
+   "dur": 5.657,
+   "media": "media/clips/mengele_en_clip_078b_govarchivesa_8880_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "78c",
+   "type": "foot",
+   "params": {},
+   "start": 1259.744,
+   "dur": 5.656,
+   "media": "media/clips/mengele_en_clip_078c_govarchivesa_9480_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 79,
+   "type": "foot",
+   "params": {},
+   "start": 1265.4,
+   "dur": 6.467,
+   "media": "media/clips/mengele_en_clip_079_egypt56mp4_850_0_82707.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": "79b",
+   "type": "foot",
+   "params": {},
+   "start": 1271.867,
+   "dur": 6.467,
+   "media": "media/clips/mengele_en_clip_079b_bonn59mp4_1300_0_82702.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": "79c",
+   "type": "foot",
+   "params": {},
+   "start": 1278.334,
+   "dur": 6.466,
+   "media": "media/clips/mengele_en_clip_079c_bonn59mp4_1380_0_82702.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 80,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · MAY 1985"
+   },
+   "start": 1284.8,
+   "dur": 4.983,
+   "media": "media/clips/mengele_en_clip_080_wurzburg46mp_2950_0_62786.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "80b",
+   "type": "foot",
+   "params": {},
+   "start": 1289.783,
+   "dur": 4.983,
+   "media": "media/clips/mengele_en_clip_080b_wurzburg46mp_3100_0_62786.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "80c",
+   "type": "foot",
+   "params": {},
+   "start": 1294.766,
+   "dur": 4.984,
+   "media": "media/clips/mengele_en_clip_080c_wurzburg46mp_1500_0_62786.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": 81,
+   "type": "foot",
+   "params": {},
+   "start": 1299.75,
+   "dur": 7.275,
+   "media": "media/clips/mengele_en_clip_081_crim45mp4_400_0_82711.mp4",
+   "aspect": 1.303
+  },
+  {
+   "id": "81b",
+   "type": "foot",
+   "params": {},
+   "start": 1307.025,
+   "dur": 7.275,
+   "media": "media/clips/mengele_en_clip_081b_PostwarGmp4_5040_0_12995.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 82,
+   "type": "foot",
+   "params": {
+    "tag": "SÃO PAULO · JUNE 1985"
+   },
+   "start": 1314.3,
+   "dur": 7.325,
+   "media": "media/clips/mengele_en_clip_082_brmedley48mp_1100_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "82b",
+   "type": "foot",
+   "params": {},
+   "start": 1321.625,
+   "dur": 7.325,
+   "media": "media/clips/mengele_en_clip_082b_brmedley48mp_1180_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 83,
+   "type": "foot",
+   "params": {},
+   "start": 1328.95,
+   "dur": 6.765,
+   "media": "media/clips/mengele_en_clip_083_argentinapeo_6200_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "83b",
+   "type": "foot",
+   "params": {},
+   "start": 1335.715,
+   "dur": 6.765,
+   "media": "media/clips/mengele_en_clip_083b_argentinapeo_6300_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": 84,
+   "type": "photo",
+   "params": {
+    "cap": "Embu das Artes",
+    "orig": "where Mengele lay buried as \"Wolfgang Gerhard\"",
+    "sub": "near São Paulo"
+   },
+   "start": 1342.48,
+   "dur": 7.36,
+   "media": "media/photos/084_art_Embu_das_Artes_7964499224_jpg.jpg",
+   "aspect": 1.448
+  },
+  {
+   "id": "84b",
+   "type": "foot",
+   "params": {},
+   "start": 1349.84,
+   "dur": 7.36,
+   "media": "media/clips/mengele_en_clip_084b_goodneig43mp_8910_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": 85,
+   "type": "photo",
+   "params": {
+    "cap": "Forensic examination",
+    "orig": "of the skeleton from Embu",
+    "sub": "1985"
+   },
+   "start": 1357.2,
+   "dur": 5.505,
+   "media": "media/photos/085_art_Mengele_US_Navy_Medicine_page_10_crop_jpg.jpg",
+   "aspect": 0.719
+  },
+  {
+   "id": "85b",
+   "type": "foot",
+   "params": {},
+   "start": 1362.705,
+   "dur": 5.505,
+   "media": "media/clips/mengele_en_clip_085b_pohltrial47m_2500_0_78139.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": 86,
+   "type": "foot",
+   "params": {},
+   "start": 1368.21,
+   "dur": 7.683,
+   "media": "media/clips/mengele_en_clip_086_pohltrial47m_3950_0_78139.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": "86b",
+   "type": "foot",
+   "params": {},
+   "start": 1375.893,
+   "dur": 7.683,
+   "media": "media/clips/mengele_en_clip_086b_pohltrial47m_4100_0_78139.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": "86c",
+   "type": "foot",
+   "params": {},
+   "start": 1383.576,
+   "dur": 7.684,
+   "media": "media/clips/mengele_en_clip_086c_bonn59mp4_600_0_82702.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 87,
+   "type": "foot",
+   "params": {},
+   "start": 1391.26,
+   "dur": 6.353,
+   "media": "media/clips/mengele_en_clip_087_auschex8557m_1680_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": "87b",
+   "type": "foot",
+   "params": {},
+   "start": 1397.613,
+   "dur": 6.353,
+   "media": "media/clips/mengele_en_clip_087b_auschex8556m_3120_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "87c",
+   "type": "foot",
+   "params": {},
+   "start": 1403.966,
+   "dur": 6.354,
+   "media": "media/clips/mengele_en_clip_087c_dp45mp4_1260_0_52255.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": 88,
+   "type": "foot",
+   "params": {},
+   "start": 1410.32,
+   "dur": 5.667,
+   "media": "media/clips/mengele_en_clip_088_bonn59mp4_720_0_82702.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "88b",
+   "type": "foot",
+   "params": {},
+   "start": 1415.987,
+   "dur": 5.667,
+   "media": "media/clips/mengele_en_clip_088b_bonn59mp4_840_0_82702.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "88c",
+   "type": "foot",
+   "params": {},
+   "start": 1421.654,
+   "dur": 5.666,
+   "media": "media/clips/mengele_en_clip_088c_bonn59mp4_960_0_82702.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 89,
+   "type": "foot",
+   "params": {
+    "tag": "THE ANSWER"
+   },
+   "start": 1427.32,
+   "dur": 4.14,
+   "media": "media/clips/mengele_en_clip_089_auschex8556m_3900_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "89b",
+   "type": "foot",
+   "params": {},
+   "start": 1431.46,
+   "dur": 4.14,
+   "media": "media/clips/mengele_en_clip_089b_auschex8556m_3971_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 90,
+   "type": "foot",
+   "params": {},
+   "start": 1435.6,
+   "dur": 6.5,
+   "media": "media/clips/mengele_en_clip_090_enns45mp4_4400_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "90b",
+   "type": "foot",
+   "params": {},
+   "start": 1442.1,
+   "dur": 6.5,
+   "media": "media/clips/mengele_en_clip_090b_enns45mp4_4480_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": 91,
+   "type": "foot",
+   "params": {},
+   "start": 1448.6,
+   "dur": 5.98,
+   "media": "media/clips/mengele_en_clip_091_brmedley48mp_5600_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "91b",
+   "type": "foot",
+   "params": {},
+   "start": 1454.58,
+   "dur": 5.98,
+   "media": "media/clips/mengele_en_clip_091b_brmedley48mp_5950_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 92,
+   "type": "foot",
+   "params": {},
+   "start": 1460.56,
+   "dur": 4.993,
+   "media": "media/clips/mengele_en_clip_092_argentinapeo_6800_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "92b",
+   "type": "foot",
+   "params": {},
+   "start": 1465.553,
+   "dur": 4.993,
+   "media": "media/clips/mengele_en_clip_092b_argentinapeo_6900_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "92c",
+   "type": "foot",
+   "params": {},
+   "start": 1470.546,
+   "dur": 4.994,
+   "media": "media/clips/mengele_en_clip_092c_ARC31482mp4_1550_0_12625.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": 93,
+   "type": "foot",
+   "params": {},
+   "start": 1475.54,
+   "dur": 6.39,
+   "media": "media/clips/mengele_en_clip_093_argentinapeo_9300_0_12632.mp4",
+   "aspect": 1.301
+  },
+  {
+   "id": "93b",
+   "type": "foot",
+   "params": {},
+   "start": 1481.93,
+   "dur": 6.39,
+   "media": "media/clips/mengele_en_clip_093b_brmedley48mp_2660_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 94,
+   "type": "foot",
+   "params": {},
+   "start": 1488.32,
+   "dur": 5.133,
+   "media": "media/clips/mengele_en_clip_094_goodneig43mp_3800_0_83126.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "94b",
+   "type": "foot",
+   "params": {},
+   "start": 1493.453,
+   "dur": 5.133,
+   "media": "media/clips/mengele_en_clip_094b_brmedley48mp_6100_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": "94c",
+   "type": "foot",
+   "params": {},
+   "start": 1498.586,
+   "dur": 5.134,
+   "media": "media/clips/mengele_en_clip_094c_brmedley48mp_6200_0_83113.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 95,
+   "type": "foot",
+   "params": {},
+   "start": 1503.72,
+   "dur": 5.835,
+   "media": "media/clips/mengele_en_clip_095_enns45mp4_6400_0_44990.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "95b",
+   "type": "foot",
+   "params": {},
+   "start": 1509.555,
+   "dur": 5.835,
+   "media": "media/clips/mengele_en_clip_095b_govarchivesa_5520_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "95c",
+   "type": "foot",
+   "params": {},
+   "start": 1515.39,
+   "dur": 5.835,
+   "media": "media/clips/mengele_en_clip_095c_govarchivesa_6000_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "95d",
+   "type": "foot",
+   "params": {},
+   "start": 1521.225,
+   "dur": 5.835,
+   "media": "media/clips/mengele_en_clip_095d_bonn59mp4_240_0_82702.mp4",
+   "aspect": 1.317
+  },
+  {
+   "id": 96,
+   "type": "foot",
+   "params": {},
+   "start": 1527.06,
+   "dur": 5.12,
+   "media": "media/clips/mengele_en_clip_096_crim45mp4_480_0_82711.mp4",
+   "aspect": 1.303
+  },
+  {
+   "id": "96b",
+   "type": "foot",
+   "params": {},
+   "start": 1532.18,
+   "dur": 5.12,
+   "media": "media/clips/mengele_en_clip_096b_pohltrial47m_4500_0_78139.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": 97,
+   "type": "foot",
+   "params": {},
+   "start": 1537.3,
+   "dur": 6.053,
+   "media": "media/clips/mengele_en_clip_097_pohltrial47m_100_0_78139.mp4",
+   "aspect": 1.495
+  },
+  {
+   "id": "97b",
+   "type": "foot",
+   "params": {},
+   "start": 1543.353,
+   "dur": 6.053,
+   "media": "media/clips/mengele_en_clip_097b_guilty46mp4_1590_0_82714.mp4",
+   "aspect": 1.37
+  },
+  {
+   "id": "97c",
+   "type": "foot",
+   "params": {},
+   "start": 1549.406,
+   "dur": 6.054,
+   "media": "media/clips/mengele_en_clip_097c_guilty46mp4_2010_0_82714.mp4",
+   "aspect": 1.37
+  },
+  {
+   "id": 98,
+   "type": "foot",
+   "params": {},
+   "start": 1555.46,
+   "dur": 7.235,
+   "media": "media/clips/mengele_en_clip_098_auschex8556m_5520_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "98b",
+   "type": "foot",
+   "params": {},
+   "start": 1562.695,
+   "dur": 7.235,
+   "media": "media/clips/mengele_en_clip_098b_auschex8557m_420_0_92832.mp4",
+   "aspect": 1.353
+  },
+  {
+   "id": 99,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ · 1995"
+   },
+   "start": 1569.93,
+   "dur": 8.055,
+   "media": "media/clips/mengele_en_clip_099_westerbork44_5400_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "99b",
+   "type": "foot",
+   "params": {},
+   "start": 1577.985,
+   "dur": 8.055,
+   "media": "media/clips/mengele_en_clip_099b_auschex8556m_4000_0_92862.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": 100,
+   "type": "foot",
+   "params": {},
+   "start": 1586.04,
+   "dur": 6.293,
+   "media": "media/clips/mengele_en_clip_100_westerbork44_5200_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "100b",
+   "type": "foot",
+   "params": {},
+   "start": 1592.333,
+   "dur": 6.293,
+   "media": "media/clips/mengele_en_clip_100b_govarchivesa_10200_0_12756.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "100c",
+   "type": "foot",
+   "params": {},
+   "start": 1598.626,
+   "dur": 6.294,
+   "media": "media/clips/mengele_en_clip_100c_auschex8557m_1820_0_92832.mp4",
+   "aspect": 1.356
+  },
+  {
+   "id": 101,
+   "type": "foot",
+   "params": {},
+   "start": 1604.92,
+   "dur": 7.11,
+   "media": "media/clips/mengele_en_clip_101_westerbork44_4800_0_33909.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "101b",
+   "type": "foot",
+   "params": {},
+   "start": 1612.03,
+   "dur": 7.11,
+   "media": "media/clips/mengele_en_clip_101b_westerbork44_5000_0_33909.mp4",
+   "aspect": 1.333
+  }
+ ],
+ "fullscreen": true,
+ "lang": "en",
+ "music": "audio/music.mp3",
+ "musicVolume": 1.0
+}

@@ -14,7 +14,38 @@ In February 1979, an old man walked into the sea at Bertioga, Brazil, and never 
 The answer is not one lucky escape but five near misses: an American prisoner-of-war camp in 1945; a Red Cross passport in Genoa in 1949; the Mossad team in Buenos Aires that seized Eichmann in 1960; an Israeli agent on a Brazilian dirt road in 1962; and his own son's visit in 1977. Along the way: Eva and Miriam Mozes, the twins who survived him; the family money from Günzburg; Argentina, Paraguay and Brazil; the 1985 manhunt; the grave at Embu; and the scientists who proved the bones were his.
 
 ⏱ Chapters
-CHAPTERS
+0:00 Bertioga, 1979: an old man walks into the sea
+0:38 How did the most hunted man escape?
+1:06 The twins on the ramp
+3:01 Who was Josef Mengele?
+3:53 Auschwitz, 1943
+5:15 January 1945: he runs
+6:26 Near miss one: the missing tattoo
+7:46 Farmhand "Fritz Hollmann"
+8:45 Near miss two: a Red Cross passport
+9:48 The ratlines to Buenos Aires
+10:17 The family money
+10:47 Living under his own name
+11:49 Why nobody was looking
+12:25 Germany starts asking
+12:56 Paraguay
+13:29 Near miss three: the Eichmann operation
+14:49 Hiding on a Brazilian farm
+15:53 Near miss four: the agent told to stop
+16:53 The legend of the hunt
+17:46 The hardest truth
+17:57 Alone in São Paulo
+18:49 Near miss five: his son's visit
+19:29 The last protectors and the beach
+20:12 Eva Kor goes back to Auschwitz
+21:05 The great manhunt of 1985
+21:24 The trail leads back to Günzburg
+22:22 Opening the grave
+22:37 Proving it was him
+23:30 The family's silence
+23:47 The answer
+25:27 Justice that waits
+25:55 Eva's forgiveness
 
 📚 Sources
 [1] Gerald L. Posner & John Ware, Mengele: The Complete Story (1986)
