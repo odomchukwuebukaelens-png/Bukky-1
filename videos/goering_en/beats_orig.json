@@ -22,16 +22,15 @@
   "params": {
    "q": "Nuremberg palace of justice night 1946"
   },
-  "text": "A chaplain runs in, then a doctor. They are too late. Within minutes, the prisoner is dead. In a few hours he was due to walk to the gallows. Instead, he has swallowed a capsule of cyanide, and nobody knows how he got it."
+  "text": "A chaplain runs in, then a doctor. They are too late. Within minutes, the prisoner is dead. The dead man is Hermann Göring. So what did Göring really say about the Jews, when he thought it no longer mattered?"
  },
  {
   "id": 3,
-  "type": "photo",
+  "type": "foot",
   "params": {
-   "q": "Hermann Goering Nuremberg trial dock",
-   "cap": "HERMANN GÖRING,Hitler's chosen successor"
+   "q": "Hermann Goering"
   },
-  "text": "The dead man is Hermann Göring. Founder of the Gestapo. Commander of the Luftwaffe. For most of the war, the second most powerful man in Nazi Germany, and the man Hitler had named as his heir."
+  "text": "In a few hours he was due to walk to the gallows. Instead, he has swallowed a capsule of cyanide, and nobody knows how he got it. Founder of the Gestapo. Commander of the Luftwaffe. For most of the war, the second most powerful man in Nazi Germany, and the man Hitler had named as his heir."
  },
  {
   "id": 4,
@@ -51,12 +50,11 @@
  },
  {
   "id": 6,
-  "type": "title",
+  "type": "foot",
   "params": {
-   "a": "WHAT GÖRING TOLD",
-   "b": "THE NUREMBERG PSYCHOLOGIST ABOUT THE JEWS"
+   "q": "Goering Nuremberg cell"
   },
-  "text": "So what did Göring really say about the Jews, when he thought it no longer mattered? Not the speeches. Not the orders. What did he tell the two men who sat with him in that cell?"
+  "text": "Not the speeches. Not the orders. What did he tell the two men who sat with him in that cell?"
  },
  {
   "id": 7,
