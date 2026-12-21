@@ -2,51 +2,41 @@
  {
   "id": 0,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison corridor guards cells 1946",
-   "tag": "NUREMBERG · 15 OCTOBER 1946"
-  },
+  "params": {},
   "text": "Nuremberg, the night of the fifteenth of October, 1946. In a prison corridor, an American guard is watching a cell door through a small square window. It is his only job. Every prisoner on this block is watched, every minute, day and night."
  },
  {
   "id": 1,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison guard looking through cell door window"
-  },
+  "params": {},
   "text": "Inside, a heavy man is lying on his cot with his hands outside the blanket, as the rules require. Then the guard notices something wrong. The man's body is stiffening. His breathing has changed. The guard shouts for help."
  },
  {
   "id": 2,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg palace of justice night 1946"
-  },
+  "params": {},
   "text": "A chaplain runs in, then a doctor. They are too late. Within minutes, the prisoner is dead. In a few hours he was due to walk to the gallows. Instead, he has swallowed a capsule of cyanide, and nobody knows how he got it."
  },
  {
   "id": 3,
   "type": "photo",
   "params": {
-   "q": "Hermann Goering Nuremberg trial dock",
-   "cap": "HERMANN GÖRING,Hitler's chosen successor"
+   "cap": "Hermann Göring",
+   "orig": "Reichsmarschall, second man of the Nazi state",
+   "sub": "1893–1946"
   },
   "text": "The dead man is Hermann Göring. Founder of the Gestapo. Commander of the Luftwaffe. For most of the war, the second most powerful man in Nazi Germany, and the man Hitler had named as his heir."
  },
  {
   "id": 4,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial defendants dock 1946"
-  },
+  "params": {},
   "text": "For almost a year before that night, two Americans had been allowed into his cell. They were not lawyers and they were not judges. One was a psychiatrist. The other was a psychologist, the son of Jewish immigrants from Austria."
  },
  {
   "id": 5,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell interior cot table"
-  },
+  "params": {},
   "text": "They sat with him on his cot. They gave him tests. They listened to him joke, boast, complain and lie. And they kept notes, page after page, of everything he said when the courtroom was empty and the cameras were gone."
  },
  {
@@ -61,516 +51,406 @@
  {
   "id": 7,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial courtroom 1945 judges"
-  },
+  "params": {},
   "text": "The answer is in their notebooks. And it is stranger, and colder, than anything he said in court. To understand it, we have to go back to the day the most powerful prisoner of the war walked into American hands, and expected to be treated like a guest."
  },
  {
   "id": 8,
   "type": "foot",
-  "params": {
-   "q": "Austria Alps road May 1945 American soldiers",
-   "tag": "AUSTRIA · 9 MAY 1945"
-  },
+  "params": {},
   "text": "On the ninth of May 1945, one day after Germany surrendered, a convoy of cars came down a mountain road in Austria. In it were Göring, his wife Emmy, their small daughter Edda, servants, and a long line of luggage."
  },
  {
   "id": 9,
   "type": "foot",
-  "params": {
-   "q": "American soldiers 36th Infantry Division 1945 Austria"
-  },
+  "params": {},
   "text": "He drove towards the Americans on purpose. The Russians were coming from the other direction, and in Berlin, Hitler's secretary Martin Bormann had ordered him shot as a traitor. Göring had good reasons to choose who captured him."
  },
  {
   "id": 10,
   "type": "foot",
-  "params": {
-   "q": "German officers surrender to American officers 1945"
-  },
+  "params": {},
   "text": "The men of the American 36th Infantry Division found him near the town of Radstadt. He greeted them like a visiting statesman. He seemed to believe he would soon be talking with General Eisenhower, man to man, about the future of Europe."
  },
  {
   "id": 11,
   "type": "foot",
-  "params": {
-   "q": "American soldiers celebrating end of war Germany May 1945"
-  },
+  "params": {},
   "text": "For a day or two, it almost looked that way. He ate with American officers. He posed for photographs, smiling, in his pale grey uniform. Reporters back home were furious. This was the man whose bombers had burned Warsaw, Rotterdam and London."
  },
  {
   "id": 12,
   "type": "foot",
-  "params": {
-   "q": "small airplane Piper Cub 1945 airfield"
-  },
+  "params": {},
   "text": "The orders soon changed. Göring was to be flown to a secret prison. There was one problem. He weighed about two hundred and seventy pounds, and the first small plane they tried simply could not carry him. They had to find a bigger one."
  },
  {
   "id": 13,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Luxembourg spa town Mondorf 1945",
-   "tag": "MONDORF-LES-BAINS, LUXEMBOURG"
+   "cap": "Prisoners of \"Ashcan\"",
+   "orig": "Palace Hotel, Mondorf-les-Bains, Luxembourg",
+   "sub": "1945"
   },
   "text": "The prison was a hotel. In a quiet spa town in Luxembourg called Mondorf-les-Bains, the Americans had emptied the Palace Hotel, put up an electric fence, built watchtowers, and given it a code name: Ashcan."
  },
  {
   "id": 14,
   "type": "foot",
-  "params": {
-   "q": "barbed wire fence watchtower guard 1945"
-  },
+  "params": {},
   "text": "Inside the Ashcan, the most famous Nazis still alive waited to learn what would happen to them. Generals, ministers, party bosses. Their ties, belts and razor blades were taken away, so that none of them could kill himself before trial."
  },
  {
   "id": 15,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "press reporters photographers 1945 visit"
+   "cap": "Hermann Göring",
+   "orig": "after his surrender",
+   "sub": "May 1945"
   },
   "text": "By the summer, Radio Moscow was telling listeners that the Nazi leaders were living in luxury, eating fine food off silver plates. To prove otherwise, the Americans invited reporters inside. They found army cots, folding tables and very bored prisoners."
  },
  {
   "id": 16,
   "type": "foot",
-  "params": {
-   "q": "American army officer office desk 1945"
-  },
+  "params": {},
   "text": "The commander was an American colonel named Burton Andrus, a strict, polished man who treated the prisoners exactly the same. Göring had arrived with suitcases full of belongings. Among them, the guards found something strange: thousands of small white pills."
  },
  {
   "id": 17,
   "type": "foot",
-  "params": {
-   "q": "army medical doctor examining patient 1945"
-  },
+  "params": {},
   "text": "They were a mild form of morphine called paracodeine. Göring had been taking dozens of them every day for years. He had started on morphine after he was shot in the groin during Hitler's failed coup in Munich, back in 1923, and he had never really stopped."
  },
  {
   "id": 18,
   "type": "foot",
-  "params": {
-   "q": "army hospital medical orderly 1945"
-  },
+  "params": {},
   "text": "The American doctors decided to take the pills away, slowly, a few fewer each day. They also put him on a diet. Over the next months he lost about sixty pounds. His hands stopped shaking. His eyes became sharp again."
  },
  {
   "id": 19,
   "type": "foot",
-  "params": {
-   "q": "German prisoners of war walking exercise yard 1945"
-  },
+  "params": {},
   "text": "The man who walked out of that hotel was not the soft, drugged figure of the last years of the war. He was alert, quick, funny and dangerous. And he was about to meet the first of the two Americans who would spend the next year inside his head."
  },
  {
   "id": 20,
   "type": "foot",
-  "params": {
-   "q": "American army psychiatrist officer 1945",
-   "tag": "AUGUST 1945"
-  },
+  "params": {},
   "text": "His name was Douglas Kelley. He was thirty-three years old, a major in the United States Army, and one of the best young psychiatrists in America. Before the war he had run a psychiatric hospital in San Francisco."
  },
  {
   "id": 21,
   "type": "foot",
-  "params": {
-   "q": "magician performing card trick 1940s"
-  },
+  "params": {},
   "text": "He also had an odd hobby. Kelley was a skilled amateur magician. He had even written that teaching patients magic tricks helped them more than many normal treatments. He knew how a performer holds a room. That would matter, because Göring was the greatest performer in the building."
  },
  {
   "id": 22,
   "type": "foot",
-  "params": {
-   "q": "army officer interviewing prisoner table 1945"
-  },
+  "params": {},
   "text": "Kelley's job was simple to say and hard to do. He had to decide whether each prisoner was sane enough to stand trial, and whether anyone might break down in court. He was told to observe, not to treat."
  },
  {
   "id": 23,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg city ruins 1945 aerial"
-  },
+  "params": {},
   "text": "In August 1945, the prisoners were moved to Nuremberg. The city had been chosen on purpose. This was where Hitler had held his great rallies, where the laws against the Jews had been announced in 1935. Now its old Palace of Justice would be used to put his regime on trial."
  },
  {
   "id": 24,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg Palace of Justice exterior 1945"
-  },
+  "params": {},
   "text": "Behind the courthouse stood a prison, a long building with four levels of cells around an open centre. Each cell was about four metres long. A cot, a small table, a toilet in the corner, and that window in the door."
  },
  {
   "id": 25,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell door guard 1945"
-  },
+  "params": {},
   "text": "Here Kelley started his visits. He came back to Göring's cell again and again, and the two men talked for hours. Göring liked him. Kelley, for his part, found Göring witty and intelligent, a man who could charm almost anyone he chose."
  },
  {
   "id": 26,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial interpreter headphones 1945"
-  },
+  "params": {},
   "text": "In October, a second American arrived. His name was Gustave Gilbert. He was a psychologist from New York, and he had come to Nuremberg first as an interpreter, because he spoke fluent German. His parents were Jewish immigrants from Austria."
  },
  {
   "id": 27,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial American officers prison 1945"
-  },
+  "params": {},
   "text": "The army made him the prison psychologist. That gave him something no lawyer had: the right to walk into any cell at almost any time, sit down, and just talk. And Gilbert did something Kelley did not. Every night, he wrote down what he had heard."
  },
  {
   "id": 28,
   "type": "foot",
-  "params": {
-   "q": "man writing notes typewriter office 1940s"
-  },
+  "params": {},
   "text": "Those notes became a book, the Nuremberg Diary. It records hundreds of private conversations, in the cells, at lunch, in the corridors. It is one man's record, written from memory, so it cannot be checked word for word. But it is the closest we will ever get to Göring with the mask off."
  },
  {
   "id": 29,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell table books 1945",
-   "tag": "NUREMBERG · 15 NOVEMBER 1945"
-  },
+  "params": {},
   "text": "On the fifteenth of November 1945, Gilbert sat down in Göring's cell with an intelligence test. At first Göring was gloomy. Then he saw it was a challenge, and he came alive."
  },
  {
   "id": 30,
   "type": "foot",
-  "params": {
-   "q": "man laughing excited 1940s close up"
-  },
+  "params": {},
   "text": "Gilbert read out strings of numbers for him to repeat. Göring got them right and laughed with joy. When he failed a long string, he slapped his thighs and pounded the bed. \"Come on,\" he begged, \"give me another crack at it. I can do it!\""
  },
  {
   "id": 31,
   "type": "foot",
-  "params": {
-   "q": "schoolboys classroom 1930s Germany"
-  },
+  "params": {},
   "text": "Gilbert wrote that he behaved like a bright, show-off schoolboy trying to impress the teacher. When Göring was told he had the highest score so far, he swelled with pride, and decided the American method was much better than anything German psychologists had used."
  },
  {
   "id": 32,
   "type": "foot",
-  "params": {
-   "q": "documents papers desk office 1940s"
-  },
+  "params": {},
   "text": "His final score was one hundred and thirty-eight. Only two men in the dock scored higher. The man who had helped run the Nazi state was not stupid, or mad. He understood exactly what he had done. And that is what makes the next part of the story so important."
  },
  {
   "id": 33,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "German castle hill forest Bavaria",
-   "tag": "VELDENSTEIN CASTLE, BAVARIA"
+   "cap": "Hermann Göring",
+   "orig": "as a young cadet",
+   "sub": ""
   },
   "text": "Here is the first strange fact about Hermann Göring and the Jews. He grew up in a castle that belonged to one. Not far from Nuremberg, on a wooded hill, stands Burg Veldenstein. As a boy, Göring played at knights and sieges inside its walls."
  },
  {
   "id": 34,
-  "type": "foot",
-  "params": {
-   "q": "wealthy German family 1900s garden portrait"
-  },
+  "type": "photo",
+  "params": {},
   "text": "The castle belonged to his godfather, Hermann von Epenstein, a rich doctor of Jewish descent. Göring's father was old and often away. Epenstein paid for the family's home, filled the gaps, and became, in many ways, the father figure in the boy's life."
  },
  {
   "id": 35,
   "type": "foot",
-  "params": {
-   "q": "Austrian castle Mauterndorf mountains"
-  },
+  "params": {},
   "text": "He was also the lover of Göring's mother, for some fifteen years. Everyone in the household knew. Epenstein had a second castle in the Austrian Alps, at Mauterndorf, and the Göring children spent long summers there as if it were their own."
  },
  {
   "id": 36,
   "type": "foot",
-  "params": {
-   "q": "German boy playing toy soldiers 1900s"
-  },
+  "params": {},
   "text": "So the first adult who gave Hermann Göring a home, a castle and a sense of grandeur was a man who, under the laws Göring would later help enforce, would have been counted as a Jew. Göring never spoke about this in public. In his cell, it became part of his defence."
  },
  {
   "id": 37,
   "type": "foot",
-  "params": {
-   "q": "German family portrait brothers 1910s"
-  },
+  "params": {},
   "text": "And there is a second fact. Göring had a younger brother, Albert. They grew up in the same castles, under the same godfather. They looked nothing alike, and they would end up on opposite sides of the darkest question of the century."
  },
  {
   "id": 38,
   "type": "foot",
-  "params": {
-   "q": "Jewish women forced to scrub street 1938"
-  },
+  "params": {},
   "text": "Albert hated the Nazis. According to one story later told about him, he came across a group of Jewish women being forced to scrub the pavement while a crowd watched. He knelt down and joined them. The officer in charge checked his papers, saw the name Göring, and stopped it."
  },
  {
   "id": 39,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Skoda factory Czechoslovakia 1940s workers"
+   "cap": "Škoda Works, Pilsen",
+   "orig": "where Albert Göring later worked as a manager",
+   "sub": "photographed c. 1921"
   },
   "text": "During the war, Albert worked as a manager at the huge Škoda factories in occupied Czechoslovakia. He helped people escape. He is said to have forged his famous brother's signature on travel papers, and when he was caught, his brother's name got him out again."
  },
  {
   "id": 40,
   "type": "foot",
-  "params": {
-   "q": "freight trucks convoy 1940s road"
-  },
+  "params": {},
   "text": "One story says he sent trucks to concentration camps asking for workers, then let the prisoners go once the trucks were out of sight. Some of these stories were told decades later and are hard to prove. But after the war, many of the people he had saved came forward to speak for him."
  },
  {
   "id": 41,
   "type": "foot",
-  "params": {
-   "q": "Nazi rally Nuremberg 1930s crowds flags"
-  },
+  "params": {},
   "text": "So when Hermann Göring told the American psychologist that he had never hated the Jews, he had a story ready. A Jewish godfather. A brother who saved Jews. And Jews, he claimed, who would gladly come to court and speak for him. It sounded human. Now look at what he actually did."
  },
  {
   "id": 42,
   "type": "foot",
-  "params": {
-   "q": "Hermann Goering 1930s uniform speech",
-   "tag": "BERLIN · 1933"
-  },
+  "params": {},
   "text": "When Hitler took power in 1933, Göring became the most powerful man in Prussia, the largest German state. He took over its police and created a new political police force. It was called the Gestapo. He filled the first camps with Hitler's enemies."
  },
  {
   "id": 43,
   "type": "foot",
-  "params": {
-   "q": "German Reichstag 1935 session Nuremberg laws"
-  },
+  "params": {},
   "text": "In 1935, at the party rally here in Nuremberg, it was Göring, as president of the Reichstag, who announced the new race laws. Jews lost their citizenship. They could no longer marry other Germans. Overnight, half a million people became outsiders in their own country."
  },
  {
   "id": 44,
   "type": "foot",
-  "params": {
-   "q": "German factories industry 1936 production"
-  },
+  "params": {},
   "text": "Then in 1936, Hitler put him in charge of the Four Year Plan, the programme to get Germany's economy ready for war. It made Göring the boss of the German economy. And in his hands, the economy became the main weapon against the Jews."
  },
  {
   "id": 45,
   "type": "foot",
-  "params": {
-   "q": "Jewish shop Germany 1930s sign boycott"
-  },
+  "params": {},
   "text": "His officials forced Jews to register everything they owned. Houses, shops, shares, jewellery, bank accounts. Every family had to fill in the forms. Think of it like a burglar who first asks you, politely, to write a list of everything in your home. The list is the first step."
  },
  {
   "id": 46,
   "type": "foot",
-  "params": {
-   "q": "Kristallnacht broken shop windows 1938 street",
-   "tag": "GERMANY · 9–10 NOVEMBER 1938"
-  },
+  "params": {},
   "text": "Then came the night of the ninth of November 1938. Kristallnacht, the Night of Broken Glass. Across Germany and Austria, Nazi mobs smashed Jewish shop windows, burned synagogues, and dragged thousands of Jewish men off to concentration camps."
  },
  {
   "id": 47,
   "type": "foot",
-  "params": {
-   "q": "burned synagogue Germany 1938"
-  },
+  "params": {},
   "text": "The streets were covered in glass. Families woke up to find their businesses destroyed and their fathers gone. And three days later, on the twelfth of November, Göring called more than a hundred senior officials to a meeting at his Air Ministry in Berlin."
  },
  {
   "id": 48,
   "type": "foot",
-  "params": {
-   "q": "German officials meeting table 1938 Berlin",
-   "tag": "BERLIN · 12 NOVEMBER 1938"
-  },
+  "params": {},
   "text": "A stenographer took down every word. That transcript survived the war. It was later read out at Nuremberg, and we can still read it today. It is the most honest record we have of what Göring really thought, because he never expected anyone outside that room to see it."
  },
  {
   "id": 49,
   "type": "foot",
-  "params": {
-   "q": "Hermann Goering 1938 desk office"
-  },
+  "params": {},
   "text": "He opened by saying he was fed up with these riots. Not because people had been hurt. \"They don't harm the Jew,\" he said, \"but me.\" He was in charge of the economy, and the broken glass and burned goods were German property being wasted."
  },
  {
   "id": 50,
   "type": "foot",
-  "params": {
-   "q": "insurance office clerks 1930s Germany"
-  },
+  "params": {},
   "text": "Worse, he said, the insurance companies would have to pay for the damage. German companies, paying out money because of a riot against the Jews. To Göring, that was the real disaster of the night. The talk turned to who would pay for the windows."
  },
  {
   "id": 51,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "broken glass street cleaning 1938 Germany"
+   "cap": "Reinhard Heydrich",
+   "orig": "head of the Security Police and SD",
+   "sub": "1904–1942"
   },
   "text": "Then, in the middle of the discussion about insurance, Göring turned to Reinhard Heydrich, the head of the security police. According to the official transcript, he said: \"I wish you had killed two hundred Jews, and not destroyed such values.\""
  },
  {
   "id": 52,
   "type": "foot",
-  "params": {
-   "q": "Reinhard Heydrich 1938 SS officers"
-  },
+  "params": {},
   "text": "Heydrich answered with a number. \"There were thirty-five killed.\" And the meeting moved on. No one objected. The discussion went back to shop goods, contracts, and which companies would lose money."
  },
  {
   "id": 53,
   "type": "foot",
-  "params": {
-   "q": "German banknotes Reichsmark money counting 1938"
-  },
+  "params": {},
   "text": "Then Göring found his solution. The Jews of Germany would pay. He announced a fine of one billion Reichsmarks on the whole Jewish community, as \"punishment\" for the riot that had been carried out against them. The insurance money for their own broken windows would go to the state."
  },
  {
   "id": 54,
   "type": "foot",
-  "params": {
-   "q": "Jewish family Germany 1938 home"
-  },
+  "params": {},
   "text": "Think about what that means. It is as if a gang burns your house down, and then the town sends you a bill for the fire. \"The pigs won't commit another murder,\" Göring said, closing that part of the meeting. And then he added a sentence that was later read out in court."
  },
  {
   "id": 55,
   "type": "foot",
-  "params": {
-   "q": "Jewish refugees Germany 1938 train station"
-  },
+  "params": {},
   "text": "\"I would not like to be a Jew in Germany.\" In the transcript, there is no sign that anyone laughed or protested. It was simply recorded, and the meeting went on to discuss ghettos, travel bans and how to push the Jews out of German life completely."
  },
  {
   "id": 56,
   "type": "foot",
-  "params": {
-   "q": "German officials documents 1938 meeting"
-  },
+  "params": {},
   "text": "At the very start of that meeting, Göring had used a phrase that explains everything. The plan was to strip the Jews out of the German economy. \"To take the Jew out of it,\" he said, \"and put him into our debit ledger.\" Not a person. A line in an account book. Remember that phrase. It is the key to this whole story."
  },
  {
   "id": 57,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Paris 1940 German soldiers street",
-   "tag": "PARIS · 1940–1944"
+   "cap": "Jeu de Paume, Paris",
+   "orig": "where the Nazi task force stored seized art",
+   "sub": "1940–1944"
   },
   "text": "After Germany conquered France in 1940, Göring found a new way to profit. A Nazi task force began seizing art from Jewish families in Paris, the great collectors and dealers who had fled or been arrested. The loot was gathered in a small museum called the Jeu de Paume."
  },
  {
   "id": 58,
   "type": "foot",
-  "params": {
-   "q": "paintings art storage museum 1940s"
-  },
+  "params": {},
   "text": "Göring visited it again and again. He walked between the paintings and picked what he wanted. Old masters, tapestries, sculptures. They went by special train to Carinhall, his enormous hunting lodge north of Berlin. By the end of the war, he owned some fifteen hundred works."
  },
  {
   "id": 59,
   "type": "foot",
-  "params": {
-   "q": "hunting lodge Germany interior 1930s"
-  },
+  "params": {},
   "text": "Many of them had hung, only months earlier, on the walls of Jewish homes. The families who owned them were fleeing, hiding, or already being deported. Göring treated their walls as his shop window."
  },
  {
   "id": 60,
   "type": "foot",
-  "params": {
-   "q": "German army invasion Soviet Union 1941",
-   "tag": "31 JULY 1941"
-  },
+  "params": {},
   "text": "And then came the letter. On the thirty-first of July 1941, five weeks after Germany invaded the Soviet Union, Göring signed an order to Reinhard Heydrich. It told him to prepare a \"total solution\" of the Jewish question in all the territories under German control."
  },
  {
   "id": 61,
-  "type": "foot",
-  "params": {
-   "q": "German officials office typing documents 1941"
-  },
+  "type": "photo",
+  "params": {},
   "text": "It asked Heydrich to send him, soon, a full plan of the practical and financial steps needed for the \"final solution.\" Six months later, Heydrich called the officials of the Reich to a villa at Wannsee, near Berlin, to coordinate exactly that."
  },
  {
   "id": 62,
   "type": "foot",
-  "params": {
-   "q": "deportation train Jews 1942 station"
-  },
+  "params": {},
   "text": "Göring was not at Wannsee. He never ran a camp, and he never stood on a railway platform giving orders. But the paper that set the machine in motion carried his signature. And in the years that followed, around six million Jews were murdered."
  },
  {
   "id": 63,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell 1945 bars window"
-  },
+  "params": {},
   "text": "This was the man sitting on the cot in Nuremberg, chatting with a psychologist whose own parents were Jewish immigrants. The question was simple. When Gilbert asked him about the Jews, what would he say?"
  },
  {
   "id": 64,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial opening November 1945 courtroom",
-   "tag": "NUREMBERG · 20 NOVEMBER 1945"
-  },
+  "params": {},
   "text": "On the twentieth of November 1945, the trial began. Twenty-one men sat in two rows in the dock, under white-helmeted American guards. Göring sat in the front row, in the first seat, the place that told everyone who the leader still was."
  },
  {
   "id": 65,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial defendants headphones translation"
-  },
+  "params": {},
   "text": "He wore a faded grey uniform with the badges removed. He leaned on the rail, listened through his headphones, made notes, and laughed out loud when he thought the prosecution got something wrong. He was clearly enjoying the show."
  },
  {
   "id": 66,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial defendants lunch break"
-  },
+  "params": {},
   "text": "At lunch, he held court among the other defendants. He told them what to say and what not to say. He wanted them to stand together, loyal to Hitler to the end, and refuse to admit anything. Gilbert watched him do it, day after day."
  },
  {
   "id": 67,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg courtroom projector film screen 1945",
-   "tag": "29 NOVEMBER 1945"
-  },
+  "params": {},
   "text": "Then, on the twenty-ninth of November, the prosecution turned off the lights. On a screen in the courtroom, they showed a film made by Allied cameramen when the camps were liberated in the spring of 1945."
  },
  {
   "id": 68,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial defendants watching film courtroom"
-  },
+  "params": {},
   "text": "The defendants were lit from below by small lamps, so that the court could watch their faces while they watched the film. Some covered their eyes. Some wept. One turned away and refused to look at the screen at all."
  },
  {
   "id": 69,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Nuremberg prison corridor evening guards"
+   "cap": "Baldur von Schirach in his cell",
+   "orig": "Nuremberg prison",
+   "sub": "26 November 1945"
   },
   "text": "That evening, Gilbert and Kelley went from cell to cell to hear their reactions. One defendant cried with shame. Another said he would choke himself with his own hands if he had anything to do with those murders. Then Gilbert came to Göring."
  },
@@ -578,450 +458,346 @@
   "id": 70,
   "type": "photo",
   "params": {
-   "q": "Hermann Goering Nuremberg cell 1946",
-   "cap": "HERMANN GÖRING,in the dock at Nuremberg"
+   "cap": "Göring in the dock",
+   "orig": "Nuremberg",
+   "sub": "1945–1946"
   },
   "text": "Göring was not crying. He was annoyed. \"It was such a good afternoon, too,\" he told Gilbert, \"until they showed that film.\" The court had been reading his old telephone calls about Austria, and the whole room had been laughing with him."
  },
  {
   "id": 71,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg courtroom audience 1945 laughter"
-  },
+  "params": {},
   "text": "\"And then they showed that awful film,\" he complained, \"and it just spoiled everything.\" According to Gilbert's diary, that was his complaint about the day. The film had ruined his performance."
  },
  {
   "id": 72,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial witness stand 1946",
-   "tag": "MARCH 1946"
-  },
+  "params": {},
   "text": "In March 1946, it was Göring's turn to give evidence. For days, he spoke from the witness box with total confidence. He explained the history of the Nazi Party, the rebuilding of the Luftwaffe, the diplomacy before the war. He made himself sound like a statesman."
  },
  {
   "id": 73,
   "type": "foot",
-  "params": {
-   "q": "Robert Jackson prosecutor Nuremberg cross examination"
-  },
+  "params": {},
   "text": "Then the chief American prosecutor, Robert Jackson, a Supreme Court judge, stood up to cross-examine him. Many people expected Jackson to destroy him. Instead, Göring argued, interrupted and corrected him, and Jackson lost his temper more than once."
  },
  {
   "id": 74,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial documents prosecution 1946"
-  },
+  "params": {},
   "text": "But Jackson had the transcript of the November 1938 meeting. He read it out, line by line. The billion-mark fine. The insurance money. And the sentence about the two hundred Jews. Göring could not deny it. It was his own voice, on paper."
  },
  {
   "id": 75,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial Goering witness box speaking"
-  },
+  "params": {},
   "text": "So he brushed it aside. According to Gilbert, Göring called it a \"temperamental utterance.\" Something said in the heat of the moment. The kind of thing anyone might blurt out when they are angry. Then he moved on."
  },
  {
   "id": 76,
   "type": "foot",
-  "params": {
-   "q": "British prosecutor Maxwell Fyfe Nuremberg 1946"
-  },
+  "params": {},
   "text": "The British prosecutor, David Maxwell Fyfe, did far more damage. He was quieter, and he stuck to documents. He showed that fifty Allied airmen, recaptured after the Great Escape from Stalag Luft Three, had been shot, and that Göring's own air force had been responsible for the camp."
  },
  {
   "id": 77,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Hungarian Jews deportation 1944 train"
+   "cap": "Hungarian Jews arriving at Auschwitz-Birkenau",
+   "orig": "from the Auschwitz Album",
+   "sub": "May 1944"
   },
   "text": "Then he turned to the Jews of Hungary. In 1944, more than four hundred thousand of them were deported to Auschwitz in under two months. Maxwell Fyfe put documents in front of Göring suggesting he knew. Göring insisted he had known nothing. Few people in the room believed him."
  },
  {
   "id": 78,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison exercise yard prisoners walking"
-  },
+  "params": {},
   "text": "Back in the dock, he was pleased with himself. He coached the others on how to handle the prosecutors. \"You saw how I handled Jackson,\" he told them. If you get a hard question, he said, just complain about the translation, and wait."
  },
  {
   "id": 79,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Nuremberg trial witness Rudolf Hoess testimony",
-   "tag": "15 APRIL 1946"
+   "cap": "Rudolf Höss",
+   "orig": "commandant of Auschwitz",
+   "sub": "1944"
   },
   "text": "Then, in April 1946, a witness came who could not be laughed off. His name was Rudolf Höss. He had been the commandant of Auschwitz. He sat in the witness box and calmly described how the camp worked."
  },
  {
   "id": 80,
   "type": "foot",
-  "params": {
-   "q": "Auschwitz Birkenau aerial view 1945"
-  },
+  "params": {},
   "text": "He described how the trains arrived, how people were selected, how the gas chambers worked, and how many people had been killed. He did not shout. He did not cry. He spoke like a factory manager explaining his production figures."
  },
  {
   "id": 81,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg courtroom defendants listening 1946"
-  },
+  "params": {},
   "text": "In the dock, the defendants sat in silence. For months, many of them had said they knew nothing about the camps. Now a man who had run the largest one was telling them, in German, in plain words, exactly what had been done in their name."
  },
  {
   "id": 82,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial lunch room defendants 1946"
-  },
+  "params": {},
   "text": "At lunch, Göring wanted to know something. Not why. Not who was guilty. He asked Gilbert how it was technically possible to kill so many people. As if it were an engineering problem he had not been able to solve."
  },
  {
   "id": 83,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison psychologist interview prisoner"
-  },
+  "params": {},
   "text": "Gilbert told him what Höss had described to him that same morning. The killing, Höss had said, was easy. It was getting rid of the bodies that took the time and the manpower. Gilbert wrote that Göring felt extremely uncomfortable."
  },
  {
   "id": 84,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell door window night",
-   "tag": "18 APRIL 1946"
-  },
+  "params": {},
   "text": "On the eighteenth of April, during the Easter break in the trial, Gilbert visited Göring's cell in the evening. Göring was sweating and on the defensive. The trial was going badly. Some of the other defendants had started to turn against him."
  },
  {
   "id": 85,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell prisoner sitting cot"
-  },
+  "params": {},
   "text": "He told Gilbert that he had no control over what the others said. And then he said it. He had never been anti-Semitic himself, he claimed. He had not believed the atrocities. And several Jews, he said, had offered to testify on his behalf."
  },
  {
   "id": 86,
   "type": "foot",
-  "params": {
-   "q": "German Jewish family 1930s portrait"
-  },
+  "params": {},
   "text": "Never been anti-Semitic. The man who announced the race laws. The man who fined the Jews a billion marks for their own broken windows. The man who signed the order for a \"final solution.\" That was his story, and he told it to the son of Jewish immigrants."
  },
  {
   "id": 87,
   "type": "foot",
-  "params": {
-   "q": "farm field farmer plough 1940s Germany"
-  },
+  "params": {},
   "text": "That same evening, the talk turned to war, and Göring said the words that are now quoted all over the world. \"Why, of course, the people don't want war,\" he shrugged. \"Why would some poor slob on a farm want to risk his life in a war?\""
  },
  {
   "id": 88,
   "type": "foot",
-  "params": {
-   "q": "Nazi rally crowds cheering flags 1930s"
-  },
+  "params": {},
   "text": "\"But after all,\" he went on, \"it is the leaders of the country who determine the policy, and it is always a simple matter to drag the people along.\" Gilbert pointed out that in a democracy, the people have a say. Göring was not impressed."
  },
  {
   "id": 89,
   "type": "foot",
-  "params": {
-   "q": "propaganda posters Germany 1930s street"
-  },
+  "params": {},
   "text": "\"Voice or no voice,\" he said, \"the people can always be brought to the bidding of the leaders. That is easy. All you have to do is tell them they are being attacked, and denounce the pacifists for lack of patriotism. It works the same way in any country.\""
  },
  {
   "id": 90,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg courtroom 1946 wide shot"
-  },
+  "params": {},
   "text": "It is a chilling thing to read. Not because it is wrong, but because he knew exactly how it was done. He was not describing something he had seen from a distance. He was describing a technique he had used."
  },
  {
   "id": 91,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial dock defendants 1946 Sauckel"
-  },
+  "params": {},
   "text": "A few days later, in the dock, one of the other defendants, Fritz Sauckel, nervously asked Göring whether it was really true that millions of Jews had been killed at Auschwitz. Göring waved it away. \"No, no, of course not,\" he said. \"I've thought it over. It's technically impossible.\""
  },
  {
   "id": 92,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg courtroom Gilbert psychologist 1946"
-  },
+  "params": {},
   "text": "Gilbert was standing nearby, and he could not let it pass. \"You heard Höss's testimony,\" he reminded Göring. Höss had described it all to him in detail. \"It was a regular mass production system.\""
  },
  {
   "id": 93,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial defendants dock reaction"
-  },
+  "params": {},
   "text": "Göring turned on him. \"Were you there?\" he asked. And Gilbert, the son of Jewish immigrants, answered him with a question of his own. \"Where were you?\""
  },
  {
   "id": 94,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison corridor 1946"
-  },
+  "params": {},
   "text": "Gilbert wrote down what he said next: \"Now you claim that it isn't true, but it would have been better if you had prevented it from being true!\" Göring fidgeted, tried to change the subject, and slumped into the corner of the dock."
  },
  {
   "id": 95,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell evening light"
-  },
+  "params": {},
   "text": "There was one more conversation that Gilbert never forgot. They were talking, one evening, about Hitler's crimes. Göring said he could imagine the murder of Russian prisoners. He could imagine the murder of Jews, and of political enemies."
  },
  {
   "id": 96,
   "type": "foot",
-  "params": {
-   "q": "women children refugees 1945 Europe"
-  },
+  "params": {},
   "text": "What he could not get through his head, he said, was that Hitler had deliberately ordered the murder of women and children. That was the only thing, Gilbert wrote, about which his \"sense of chivalry\" gave him any real misgivings."
  },
  {
   "id": 97,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Jewish children Holocaust survivors 1945"
+   "cap": "Women and children on arrival",
+   "orig": "Auschwitz-Birkenau",
+   "sub": "May 1944"
   },
   "text": "Read that again. The murder of Jews in general, he could accept. It was only the women and children that bothered his sense of honour. As if the Jews killed in the camps had not been, overwhelmingly, someone's mother, someone's child."
  },
  {
   "id": 98,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg courtroom judgment 1946 judges",
-   "tag": "30 SEPTEMBER – 1 OCTOBER 1946"
-  },
+  "params": {},
   "text": "By the end of September 1946, the trial was over. The judges took two days to read the judgment aloud. When they came to Göring, there was no doubt about where they stood."
  },
  {
   "id": 99,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg tribunal judges bench 1946"
-  },
+  "params": {},
   "text": "His guilt, they said, was \"unique in its enormity.\" \"There is nothing to be said in mitigation.\" \"The record discloses no excuses for this man.\" He was found guilty on all four counts. War crimes, crimes against peace, crimes against humanity, and conspiracy."
  },
  {
   "id": 100,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg courtroom sentence defendant standing",
-   "tag": "1 OCTOBER 1946"
-  },
+  "params": {},
   "text": "On the first of October, the defendants were brought up one at a time to hear their sentences. Göring went first. Through his headphones, he heard the words: death by hanging. He took off the headphones and walked out."
  },
  {
   "id": 101,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison stairs guards 1946"
-  },
+  "params": {},
   "text": "Gilbert was waiting for him downstairs, as he waited for every one of them. Göring strode into his cell, pale, his face frozen. \"Death!\" he said, and dropped onto his cot. He reached for a book, as if nothing had happened."
  },
  {
   "id": 102,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell 1946 cot book"
-  },
+  "params": {},
   "text": "But his hands were shaking. His eyes were wet. He was breathing hard, fighting not to break down in front of the psychologist. In an unsteady voice, he asked Gilbert to leave him alone for a while. It was the first time the mask had slipped completely."
  },
  {
   "id": 103,
   "type": "foot",
-  "params": {
-   "q": "army firing squad soldiers rifles"
-  },
+  "params": {},
   "text": "He made one last request. He asked to be shot by a firing squad, like a soldier, instead of being hanged like a common criminal. To him, the rope was the final insult. The Allied Control Council said no."
  },
  {
   "id": 104,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg gymnasium prison 1946 night",
-   "tag": "15–16 OCTOBER 1946"
-  },
+  "params": {},
   "text": "The hangings were set for the night of the fifteenth to the sixteenth of October, in the prison gymnasium. Three gallows were built. Göring was to be the first man led in. And then, a few hours before, the guard at his door saw him convulse."
  },
  {
   "id": 105,
   "type": "foot",
-  "params": {
-   "q": "prison guard checking cell door night"
-  },
+  "params": {},
   "text": "By the time the doctor arrived, he was dead. In his cell they found letters. In one of them, he claimed he had kept the poison with him through his entire time in prison, hidden from every search. Many people did not believe him."
  },
  {
   "id": 106,
   "type": "foot",
-  "params": {
-   "q": "American soldiers guards Nuremberg 1946"
-  },
+  "params": {},
   "text": "Over the years, there have been several theories. One points to an American officer, Lieutenant Jack Wheelis, who had become friendly with Göring and received his gold watch and cigarette case as gifts. Perhaps he gave him access to the luggage where the capsule was stored."
  },
  {
   "id": 107,
   "type": "foot",
-  "params": {
-   "q": "fountain pen 1940s close up"
-  },
+  "params": {},
   "text": "In 2005, a former American guard named Herbert Lee Stivers said that he had passed Göring a fountain pen with \"medicine\" hidden inside, at the request of a young German woman. He said he never knew it was poison. None of these stories has ever been proven."
  },
  {
   "id": 108,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial guards after execution 1946"
-  },
+  "params": {},
   "text": "Göring's death was his last performance. He had cheated the hangman by a few hours, and left the world arguing about how. Douglas Kelley, the psychiatrist, later called it an admirably defiant act. That choice of words tells you how much Göring had got under his skin."
  },
  {
   "id": 109,
   "type": "foot",
-  "params": {
-   "q": "Berkeley California university 1950s",
-   "tag": "CALIFORNIA · 1950s"
-  },
+  "params": {},
   "text": "Kelley went home to California and became a professor of criminology at Berkeley. He wrote a book about the Nuremberg prisoners. His conclusion shocked many readers. He said the Nazi leaders were not monsters of a special kind."
  },
  {
   "id": 110,
   "type": "foot",
-  "params": {
-   "q": "American suburb 1950s street houses"
-  },
+  "params": {},
   "text": "They were, he wrote, \"simply creatures of their environment, as all humans are.\" Under the right conditions, he believed, men like them could appear in any country, including America. Nothing in his tests marked them out as a separate species."
  },
  {
   "id": 111,
   "type": "foot",
-  "params": {
-   "q": "psychologist inkblot test 1950s"
-  },
+  "params": {},
   "text": "Gilbert disagreed. In 1948 he published a study of Göring in a psychology journal. Its title was \"Hermann Göring: Amiable Psychopath.\" Charming, clever, warm when it suited him, and completely without real feeling for anyone outside his own circle."
  },
  {
   "id": 112,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg trial 1946 Goering laughing"
-  },
+  "params": {},
   "text": "The two men had sat in the same cell with the same prisoner, and came away with two different answers. Was Göring an ordinary man shaped by his times? Or a rare kind of person who could smile at you while signing your death warrant?"
  },
  {
   "id": 113,
   "type": "foot",
-  "params": {
-   "q": "family Christmas dinner 1950s America",
-   "tag": "1 JANUARY 1958"
-  },
+  "params": {},
   "text": "On New Year's Day 1958, at his home in California, Douglas Kelley had an argument with his family. In front of his wife, his father and his three children, he swallowed a capsule of potassium cyanide. He died within minutes."
  },
  {
   "id": 114,
   "type": "foot",
-  "params": {
-   "q": "California house 1950s exterior"
-  },
+  "params": {},
   "text": "It was the same poison Göring had used. Newspapers reported that it was one of the capsules he had brought home from Nuremberg. His family has always disputed that. But the coincidence has haunted his story ever since."
  },
  {
   "id": 115,
   "type": "foot",
-  "params": {
-   "q": "Jerusalem court Eichmann trial 1961",
-   "tag": "JERUSALEM · 1961"
-  },
+  "params": {},
   "text": "Gustave Gilbert lived until 1977. In 1961, he was called to Jerusalem as a witness at the trial of Adolf Eichmann, the man who had organised the deportations. The son of Jewish immigrants told an Israeli court what the Nazi leaders had said to him in their cells."
  },
  {
   "id": 116,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg prison cell empty 1946"
-  },
+  "params": {},
   "text": "So, what did Hermann Göring really tell the Nuremberg psychologist about the Jews? If you put all of Gilbert's notes together, Göring gave three different answers. And each one tells us something."
  },
  {
   "id": 117,
   "type": "foot",
-  "params": {
-   "q": "German castle Bavaria hill forest"
-  },
+  "params": {},
   "text": "The first answer was: I never hated them. He pointed to his Jewish godfather. To the castle he grew up in. To his brother who saved Jews. To the Jews he said would speak for him. It was a story about feelings, and it was meant to make him look human."
  },
  {
   "id": 118,
   "type": "foot",
-  "params": {
-   "q": "Auschwitz camp fence watchtower 1945"
-  },
+  "params": {},
   "text": "The second answer was: I didn't know, and it's impossible anyway. He said he had not believed the atrocities. He told the others in the dock that mass murder at Auschwitz was technically impossible, even after the commandant of Auschwitz had explained exactly how it was done."
  },
  {
   "id": 119,
   "type": "foot",
-  "params": {
-   "q": "German officials meeting documents 1938"
-  },
+  "params": {},
   "text": "But the third answer is the true one, and it comes from his own mouth in 1938, long before he needed a defence. \"I wish you had killed two hundred Jews, and not destroyed such values.\" \"The pigs won't commit another murder.\" \"Put him into our debit ledger.\""
  },
  {
   "id": 120,
   "type": "foot",
-  "params": {
-   "q": "account book ledger pages old"
-  },
+  "params": {},
   "text": "To Hermann Göring, the Jews were never really people he loved or hated. They were an entry in an account book. Property to be registered, fined, seized and sold. Their homes were assets. Their paintings were decorations for his walls. Their lives were a cost."
  },
  {
   "id": 121,
   "type": "foot",
-  "params": {
-   "q": "German Reichsmark coins money table"
-  },
+  "params": {},
   "text": "That is why he could say, and perhaps even believe, that he was not anti-Semitic. He did not need to hate the Jews to rob them, fine them and sign the order that sent them to their deaths. He only needed to see them as numbers in a ledger."
  },
  {
   "id": 122,
   "type": "foot",
-  "params": {
-   "q": "Jewish refugees families 1945 displaced persons"
-  },
+  "params": {},
   "text": "And that may be the most frightening thing Gilbert and Kelley found in that cell. Not a raging monster, but a clever, charming man with an IQ of one hundred and thirty-eight, who could talk about the murder of millions as an accounting problem."
  },
  {
   "id": 123,
   "type": "foot",
-  "params": {
-   "q": "Nuremberg Palace of Justice 1946 exterior"
-  },
+  "params": {},
   "text": "Every war sends a bill. Göring spent his life making sure someone else paid it. The broken windows, the confiscated homes, the stolen paintings, the lives. At Nuremberg, for the first time, the bill came back to him. And at the very last moment, he found a way not to pay."
  },
  {
   "id": 124,
   "type": "foot",
-  "params": {
-   "q": "Jewish children survivors 1945 smiling"
-  },
+  "params": {},
   "text": "But the people he had tried to erase from the ledger did not disappear. They testified. They remembered. Some of them came home. And the notes of one psychologist, the son of Jewish immigrants, made sure that Hermann Göring's own words would be read long after his excuses were forgotten."
  }
 ]
