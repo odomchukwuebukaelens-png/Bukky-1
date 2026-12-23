@@ -87,7 +87,7 @@ const VIEWS: Record<string, View> = {
   birobidzhan: { box: [[20, 72], [145, 35]], hi: paint(USSR, "#5a1a1c"), pins: ["MOSCOW", "CRIMEA", "BIROBIDZHAN"],
     routes: [["MOSCOW", "BIROBIDZHAN"]], title: "Birobidzhan and Crimea" },
   prague_moscow: { box: [[5, 60], [45, 44]], hi: { "203": "#a3141c", "643": "#5a1a1c" }, pins: ["PRAGUE", "MOSCOW"], routes: [["PRAGUE", "MOSCOW"]], title: "Prague · Moscow · 1952" },
-  moscow_birobidzhan: { box: [[25, 70], [145, 38]], hi: paint(USSR, "#5a1a1c"), pins: ["MOSCOW", "BIROBIDZHAN"], routes: [["MOSCOW", "BIROBIDZHAN"]], title: "The rumour · 1953" },
+  moscow_birobidzhan: { box: [[25, 70], [158, 38]], hi: paint(USSR, "#5a1a1c"), pins: ["MOSCOW", "BIROBIDZHAN"], routes: [["MOSCOW", "BIROBIDZHAN"]], title: "The rumour · 1953" },
   telaviv_1953: { box: [[10, 62], [55, 27]], hi: { ...paint(USSR, "#a3141c"), "376": "#c9a254" }, pins: ["MOSCOW", "TEL AVIV"], title: "February 1953" },
   valdai_1948: { box: [[24, 62], [44, 53]], hi: { "643": "#5a1a1c" }, pins: ["VALDAI", "MOSCOW"], title: "Valdai · August 1948" },
   minsk_moscow: { box: [[18, 60], [45, 48]], hi: { "112": "#a3141c", "643": "#5a1a1c" }, pins: ["MINSK", "MOSCOW"], title: "Minsk · January 1948" },

@@ -10,7 +10,7 @@ p = f"{ROOT}/engine/public/data/timeline.json"
 tl = json.load(open(p))
 use, left = {}, []
 for sc in tl["scenes"]:
-    if sc.get("media"):
+    if sc.get("media") or sc.get("type") == "map":
         continue
     m = re.match(r"^(\d+)", str(sc["id"]))
     b = int(m.group(1)) if m else None
