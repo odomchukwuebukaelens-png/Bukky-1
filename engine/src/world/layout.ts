@@ -33,8 +33,13 @@ const size = (s: Scene): Omit<WObj, "x" | "y" | "rot" | "scene"> => {
 
 export const layoutWorld = (scenes: Scene[]): WObj[] => {
   const out: WObj[] = [];
+  const seen = new Set<string>(); // a caption is shown only the first time
   let x = 0, y = 0, heading = 0;
-  scenes.forEach((s, i) => {
+  scenes.forEach((s0, i) => {
+    let s = s0;
+    const cap = String(s.type === "spot" ? (s.params.name || s.params.cap || "") : (s.params.cap || ""));
+    if (cap && seen.has(cap)) s = { ...s, params: { ...s.params, cap: "", name: "", sub: "", orig: "" } };
+    else if (cap) seen.add(cap);
     const d = size(s);
     const rotMax = d.kind === "print" ? 3.6 : d.kind === "film" ? 1.4 : 1.1;
     const rot = (random(`rot${i}`) - 0.5) * 2 * rotMax;
