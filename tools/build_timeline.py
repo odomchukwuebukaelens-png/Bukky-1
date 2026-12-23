@@ -302,7 +302,7 @@ for b, s, d in zip(beats, starts, durs):
         item["corner"] = c
         dates.append(item)
 
-tl = {"total": round(total, 3), "vo": "audio/vo.mp3", "scenes": scenes, "fullscreen": os.environ.get("FULLSCREEN", "1") == "1", "lang": os.environ.get("VLANG", "uk")}
+tl = {"total": round(total, 3), "vo": "audio/vo.mp3", "scenes": scenes, "fullscreen": os.environ.get("FULLSCREEN", "1") == "1", "lang": os.environ.get("VLANG", "uk"), "world": os.environ.get("WORLD", "0") == "1"}
 if dates:
     tl["dates"] = dates
     print("date overlays:", len(dates))

@@ -5,12 +5,13 @@ import {
 } from "remotion";
 import { SceneView } from "./scenes/SceneView";
 import { DateOverlay, DateItem } from "./DateOverlay";
+import { World } from "./world/World";
 
 export type Scene = {
   id: number; type: string; params: Record<string, string>;
   start: number; dur: number; media?: string; media2?: string; aspect?: number;
 };
-export type Timeline = { total: number; scenes: Scene[]; vo: string; music?: string; musicVolume?: number; dates?: DateItem[]; fullscreen?: boolean };
+export type Timeline = { total: number; scenes: Scene[]; vo: string; music?: string; musicVolume?: number; dates?: DateItem[]; fullscreen?: boolean; world?: boolean };
 
 export const FADE = 12; // crossfade frames
 
@@ -72,8 +73,8 @@ export const Main: React.FC<{ timeline: Timeline; from: number; to: number }> = 
     <AbsoluteFill style={{ backgroundColor: "#0b0b0b" }}>
       <style>{fontCss}</style>
       <Sequence from={-offset}>
-        <Background />
-        {timeline.scenes.map((s, i) => {
+        {timeline.world ? <World timeline={timeline} /> : <Background />}
+        {timeline.world ? null : timeline.scenes.map((s, i) => {
           const startF = Math.round(s.start * fps);
           const durF = Math.max(1, Math.round(s.dur * fps)) + FADE;
           return (

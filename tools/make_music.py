@@ -38,11 +38,13 @@ def recent_use():
         used.append(json.load(open(m))["tracks"])
     return used
 
+BANNED = {"Long_Note_Four"}  # user asked never to use this track again
+
 def main():
     ep, dur = sys.argv[1].rstrip("/"), float(sys.argv[2])
-    stems = sorted(os.path.splitext(os.path.basename(f))[0] for f in glob.glob(f"{LIB}/*.mp3"))
+    stems = sorted(s for s in (os.path.splitext(os.path.basename(f))[0] for f in glob.glob(f"{LIB}/*.mp3")) if s not in BANNED)
     if len(sys.argv) > 3:
-        pick = sys.argv[3:]
+        pick = [p for p in sys.argv[3:] if p not in BANNED]
     else:
         recent = recent_use()
         # least recently used first; a track never used counts as oldest
