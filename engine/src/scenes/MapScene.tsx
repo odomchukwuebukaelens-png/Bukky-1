@@ -30,7 +30,7 @@ const P: Record<string, [number, number]> = {
   "ПЕТСАМО": [31.18, 69.55], "ВИБОРГ": [28.75, 60.71], "РИГА": [24.1, 56.95], "НАРВІК": [17.43, 68.44],
   "КИЇВ": [30.52, 50.45], "БАКУ": [49.87, 40.41], "ТОКІО": [139.69, 35.69], "БАТАВІЯ": [106.85, -6.2], "ПЕРЛ-ГАРБОР": [-157.95, 21.36],
   "СЕУЛ": [126.98, 37.57], "БЕРЛІН": [13.4, 52.52], "ГАМБУРГ": [9.99, 53.55], "ГАННОВЕР": [9.73, 52.37], "ФРАНКФУРТ": [8.68, 50.11],
-  "MOSCOW": [37.6, 55.75], "MINSK": [27.56, 53.9], "TEL AVIV": [34.78, 32.08], "BIROBIDZHAN": [132.93, 48.79],
+  "MOSCOW": [37.6, 55.75], "MINSK": [27.56, 53.9], "TEL AVIV": [34.78, 32.08], "BIROBIDZHAN": [132.93, 48.79], "PRAGUE": [14.42, 50.09], "VALDAI": [33.24, 57.98],
   "CRIMEA": [34.1, 44.95], "KYIV": [30.52, 50.45], "LONDON": [-0.13, 51.5], "NEW YORK": [-74.0, 40.71],
   "ШТЕТТІН": [14.55, 53.43], "ТРІЄСТ": [13.77, 45.65], "ЛОНДОН ": [-0.13, 51.5],
 };
@@ -86,6 +86,10 @@ const VIEWS: Record<string, View> = {
     routes: [["TEL AVIV", "MOSCOW"]], title: "Moscow · Tel Aviv · 1948" },
   birobidzhan: { box: [[20, 72], [145, 35]], hi: paint(USSR, "#5a1a1c"), pins: ["MOSCOW", "CRIMEA", "BIROBIDZHAN"],
     routes: [["MOSCOW", "BIROBIDZHAN"]], title: "Birobidzhan and Crimea" },
+  prague_moscow: { box: [[5, 60], [45, 44]], hi: { "203": "#a3141c", "643": "#5a1a1c" }, pins: ["PRAGUE", "MOSCOW"], routes: [["PRAGUE", "MOSCOW"]], title: "Prague · Moscow · 1952" },
+  moscow_birobidzhan: { box: [[25, 70], [145, 38]], hi: paint(USSR, "#5a1a1c"), pins: ["MOSCOW", "BIROBIDZHAN"], routes: [["MOSCOW", "BIROBIDZHAN"]], title: "The rumour · 1953" },
+  telaviv_1953: { box: [[10, 62], [55, 27]], hi: { ...paint(USSR, "#a3141c"), "376": "#c9a254" }, pins: ["MOSCOW", "TEL AVIV"], title: "February 1953" },
+  valdai_1948: { box: [[24, 62], [44, 53]], hi: { "643": "#5a1a1c" }, pins: ["VALDAI", "MOSCOW"], title: "Valdai · August 1948" },
   minsk_moscow: { box: [[18, 60], [45, 48]], hi: { "112": "#a3141c", "643": "#5a1a1c" }, pins: ["MINSK", "MOSCOW"], title: "Minsk · January 1948" },
   patagonia: { box: [[-76, -36], [-62, -46]], hi: { "032": "#3a3a3a" }, pins: ["ОСТРІВ УЕМУЛЬ"], title: "Патагонія" },
 };
