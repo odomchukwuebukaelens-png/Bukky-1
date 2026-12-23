@@ -1,5 +1,5 @@
 {
- "total": 1878.537,
+ "total": 1764.19,
  "vo": "audio/vo.mp3",
  "scenes": [
   {
@@ -7,2463 +7,3377 @@
    "type": "foot",
    "params": {},
    "start": 0.6,
-   "dur": 5.695,
-   "media": "media/clips/golda_en_clip_000_mayday58mp4_4000_0_95187.mp4",
-   "aspect": 1.478
+   "dur": 4.903,
+   "media": "media/clips/doctors_en_clip_000_mayday58mp4_3240_0_95187.mp4",
+   "aspect": 1.485
   },
   {
    "id": "0b",
    "type": "foot",
    "params": {},
-   "start": 6.295,
-   "dur": 5.695,
-   "media": "media/clips/golda_en_clip_000b_mayday58mp4_4900_0_95187.mp4",
+   "start": 5.503,
+   "dur": 4.903,
+   "media": "media/clips/doctors_en_clip_000b_mayday58mp4_6460_0_95187.mp4",
    "aspect": 1.478
   },
   {
-   "id": 1,
+   "id": "0c",
    "type": "foot",
    "params": {},
-   "start": 11.99,
-   "dur": 6.3,
-   "media": "media/clips/golda_en_clip_001_mayday58mp4_7200_0_95187.mp4",
-   "aspect": 1.475
+   "start": 10.406,
+   "dur": 4.904,
+   "media": "media/clips/doctors_en_clip_000c_mayday58mp4_3480_0_95187.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": 1,
+   "type": "card",
+   "params": {
+    "title": "Pravda",
+    "sub": "13 January 1953, page one"
+   },
+   "start": 15.31,
+   "dur": 4.647,
+   "aspect": 1.5
   },
   {
    "id": "1b",
    "type": "foot",
    "params": {},
-   "start": 18.29,
-   "dur": 6.3,
-   "media": "media/clips/golda_en_clip_001b_mayday58mp4_5000_0_95187.mp4",
+   "start": 19.957,
+   "dur": 4.647,
+   "media": "media/clips/doctors_en_clip_001b_mayday58mp4_840_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "1c",
+   "type": "foot",
+   "params": {},
+   "start": 24.604,
+   "dur": 4.646,
+   "media": "media/clips/doctors_en_clip_001c_mayday58mp4_900_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 2,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Golda Meyerson",
-    "orig": "later Golda Meir",
-    "sub": "speaking in 1947"
+    "title": "Arrest of a group of saboteur doctors",
+    "sub": "Government announcement, 13 January 1953"
    },
-   "start": 24.59,
-   "dur": 6.97,
-   "media": "media/photos/002_cm_golda_haifa47.jpg",
+   "start": 29.25,
+   "dur": 5.54,
    "aspect": 1.5
   },
   {
    "id": "2b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 31.56,
-   "dur": 6.97,
-   "media": "media/photos/002b_loc_golda_un66.jpg",
-   "aspect": 1.465
+   "start": 34.79,
+   "dur": 5.54,
+   "media": "media/clips/doctors_en_clip_002b_pharm46mp4_4620_0_56669.mp4",
+   "aspect": 1.336
   },
   {
    "id": 3,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Outside the Choral Synagogue",
-    "orig": "Moscow",
-    "sub": "October 1948"
+    "title": "Nine doctors",
+    "sub": "Most of them Jewish"
    },
-   "start": 38.53,
-   "dur": 6.387,
-   "media": "media/photos/003_cm_golda_moscow48.jpg",
-   "aspect": 1.314
+   "start": 40.33,
+   "dur": 5.29,
+   "aspect": 1.5
   },
   {
    "id": "3b",
    "type": "foot",
    "params": {},
-   "start": 44.917,
-   "dur": 6.387,
-   "media": "media/clips/golda_en_clip_003b_mayday58mp4_5100_0_95187.mp4",
+   "start": 45.62,
+   "dur": 5.29,
+   "media": "media/clips/doctors_en_clip_003b_mayday58mp4_1280_0_95187.mp4",
    "aspect": 1.478
-  },
-  {
-   "id": "3c",
-   "type": "foot",
-   "params": {},
-   "start": 51.304,
-   "dur": 6.387,
-   "media": "media/clips/golda_en_clip_003c_bor43mp4_38300_0_26330.mp4",
-   "aspect": 1.499
   },
   {
    "id": 4,
-   "type": "foot",
-   "params": {},
-   "start": 57.691,
-   "dur": 5.14,
-   "media": "media/clips/golda_en_clip_004_mayday58mp4_4300_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "4b",
-   "type": "foot",
-   "params": {},
-   "start": 62.831,
-   "dur": 5.14,
-   "media": "media/clips/golda_en_clip_004b_mayday58mp4_5200_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "“Vicious spies and murderers",
+    "sub": "under the mask of academic physicians”"
+   },
+   "start": 50.91,
+   "dur": 5.38,
+   "aspect": 1.5
   },
   {
    "id": 5,
-   "type": "photo",
-   "params": {
-    "cap": "Joseph Stalin",
-    "orig": "Soviet leader",
-    "sub": "Potsdam, 1945"
-   },
-   "start": 67.971,
-   "dur": 5.081,
-   "media": "media/photos/005_cm_stalin_potsdam45.jpg",
-   "aspect": 1.282
+   "type": "foot",
+   "params": {},
+   "start": 56.29,
+   "dur": 3.63,
+   "media": "media/clips/doctors_en_clip_005_pharm46mp4_3870_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "5b",
+   "type": "foot",
+   "params": {},
+   "start": 59.92,
+   "dur": 3.63,
+   "media": "media/clips/doctors_en_clip_005b_pharm46mp4_3936_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 6,
-   "type": "foot",
-   "params": {},
-   "start": 73.051,
-   "dur": 5.587,
-   "media": "media/clips/golda_en_clip_006_mayday58mp4_6600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "6b",
-   "type": "foot",
-   "params": {},
-   "start": 78.638,
-   "dur": 5.587,
-   "media": "media/clips/golda_en_clip_006b_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "6c",
-   "type": "foot",
-   "params": {},
-   "start": 84.225,
-   "dur": 5.586,
-   "media": "media/clips/golda_en_clip_006c_mayday58mp4_7400_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "Miron Vovsi",
+    "sub": "chief therapist of the Red Army, 1941–45"
+   },
+   "start": 63.55,
+   "dur": 7.76,
+   "aspect": 1.5
   },
   {
    "id": 7,
-   "type": "photo",
-   "params": {},
-   "start": 89.811,
-   "dur": 4.68,
-   "media": "media/photos/007_cm_crowd_c2.jpg",
-   "aspect": 1.164
+   "type": "card",
+   "params": {
+    "title": "Vladimir Vinogradov",
+    "sub": "physician, Academy of Medical Sciences"
+   },
+   "start": 71.31,
+   "dur": 6.58,
+   "aspect": 1.5
   },
   {
    "id": 8,
-   "type": "map",
+   "type": "card",
    "params": {
-    "v": "world_moscow"
+    "title": "Boris Kogan · Mikhail Kogan",
+    "sub": "professors of medicine"
    },
-   "start": 94.491,
-   "dur": 17.4
+   "start": 77.89,
+   "dur": 5.78,
+   "aspect": 1.5
+  },
+  {
+   "id": "8b",
+   "type": "foot",
+   "params": {},
+   "start": 83.67,
+   "dur": 5.78,
+   "media": "media/clips/doctors_en_clip_008b_pharm46mp4_540_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 9,
-   "type": "map",
+   "type": "card",
    "params": {
-    "v": "minsk_moscow"
+    "title": "Pyotr Yegorov",
+    "sub": "head of the Kremlin medical service"
    },
-   "start": 111.891,
-   "dur": 11.3
+   "start": 89.45,
+   "dur": 5.65,
+   "aspect": 1.5
+  },
+  {
+   "id": "9b",
+   "type": "foot",
+   "params": {},
+   "start": 95.1,
+   "dur": 5.65,
+   "media": "media/clips/doctors_en_clip_009b_pharm46mp4_600_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 10,
-   "type": "spot",
+   "type": "card",
    "params": {
-    "name": "Solomon Mikhoels",
-    "sub": "Actor, director of the Moscow State Jewish Theatre"
+    "title": "Six of the nine",
+    "sub": "were Jewish"
    },
-   "start": 123.191,
-   "dur": 3.651,
-   "media": "media/photos/010_cm_mikhoels36.jpg",
-   "aspect": 0.787
+   "start": 100.75,
+   "dur": 5.857,
+   "aspect": 1.5
   },
   {
    "id": "10b",
+   "type": "foot",
+   "params": {},
+   "start": 106.607,
+   "dur": 5.857,
+   "media": "media/clips/doctors_en_clip_010b_pharm46mp4_1200_0_56669.mp4",
+   "aspect": 1.336
+  },
+  {
+   "id": "10c",
    "type": "photo",
    "params": {},
-   "start": 126.842,
-   "dur": 3.652,
-   "media": "media/photos/010b_cm_mikhoels43_c.jpg",
-   "aspect": 0.622
+   "start": 112.464,
+   "dur": 5.856,
+   "media": "media/photos/010c_cm_mikhoels38.jpg",
+   "aspect": 0.665
   },
   {
    "id": 11,
-   "type": "photo",
-   "params": {
-    "cap": "Solomon Mikhoels",
-    "orig": "People's Artist of the USSR",
-    "sub": "1938"
-   },
-   "start": 130.494,
-   "dur": 8.989,
-   "media": "media/photos/011_cm_mikhoels38.jpg",
-   "aspect": 0.665
+   "type": "foot",
+   "params": {},
+   "start": 118.32,
+   "dur": 7.065,
+   "media": "media/clips/doctors_en_clip_011_maymoscow45m_718_0_58412.mp4",
+   "aspect": 1.485
   },
   {
    "id": "11b",
    "type": "photo",
    "params": {},
-   "start": 139.483,
-   "dur": 8.988,
-   "media": "media/photos/011b_cm_mikhoels43_c.jpg",
-   "aspect": 0.622
+   "start": 125.385,
+   "dur": 7.065,
+   "media": "media/photos/011b_cm_stalin_potsdam45.jpg",
+   "aspect": 1.282
   },
   {
    "id": 12,
    "type": "foot",
    "params": {},
-   "start": 148.471,
-   "dur": 5.62,
-   "media": "media/clips/golda_en_clip_012_mayday58mp4_7120_0_95187.mp4",
+   "start": 132.45,
+   "dur": 5.067,
+   "media": "media/clips/doctors_en_clip_012_mayday58mp4_6520_0_95187.mp4",
    "aspect": 1.475
   },
   {
    "id": "12b",
    "type": "foot",
    "params": {},
-   "start": 154.091,
-   "dur": 5.62,
-   "media": "media/clips/golda_en_clip_012b_mayday58mp4_5600_0_95187.mp4",
+   "start": 137.517,
+   "dur": 5.067,
+   "media": "media/clips/doctors_en_clip_012b_mayday58mp4_1340_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "12c",
+   "type": "foot",
+   "params": {},
+   "start": 142.584,
+   "dur": 5.066,
+   "media": "media/clips/doctors_en_clip_012c_mayday58mp4_6580_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 13,
    "type": "foot",
    "params": {},
-   "start": 159.711,
-   "dur": 5.354,
-   "media": "media/clips/golda_en_clip_013_mayday58mp4_10400_0_95187.mp4",
+   "start": 147.65,
+   "dur": 4.61,
+   "media": "media/clips/doctors_en_clip_013_mayday58mp4_3540_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": "13b",
    "type": "foot",
    "params": {},
-   "start": 165.065,
-   "dur": 5.354,
-   "media": "media/clips/golda_en_clip_013b_teh330mp4_1680_0_24129.mp4",
-   "aspect": 1.468
+   "start": 152.26,
+   "dur": 4.61,
+   "media": "media/clips/doctors_en_clip_013b_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "13c",
    "type": "foot",
    "params": {},
-   "start": 170.419,
-   "dur": 5.354,
-   "media": "media/clips/golda_en_clip_013c_bor43mp4_7800_0_26330.mp4",
-   "aspect": 1.499
+   "start": 156.87,
+   "dur": 4.61,
+   "media": "media/clips/doctors_en_clip_013c_mayday58mp4_6640_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "13d",
    "type": "foot",
    "params": {},
-   "start": 175.773,
-   "dur": 5.354,
-   "media": "media/clips/golda_en_clip_013d_bor43mp4_7700_0_26330.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "13e",
-   "type": "foot",
-   "params": {},
-   "start": 181.127,
-   "dur": 5.354,
-   "media": "media/clips/golda_en_clip_013e_teh330mp4_1800_0_24129.mp4",
-   "aspect": 1.468
+   "start": 161.48,
+   "dur": 4.61,
+   "media": "media/clips/doctors_en_clip_013d_mayday58mp4_3600_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 14,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Svetlana Alliluyeva",
-    "orig": "Stalin's daughter",
-    "sub": "photographed in 1967"
+    "title": "51 days left",
+    "sub": "13 January 1953"
    },
-   "start": 186.481,
-   "dur": 5.95,
-   "media": "media/photos/014_cm_svetlana67.jpg",
-   "aspect": 1.498
-  },
-  {
-   "id": "14b",
-   "type": "photo",
-   "params": {},
-   "start": 192.431,
-   "dur": 5.95,
-   "media": "media/photos/014b_cm_stalin_svetlana35.jpg",
-   "aspect": 1.281
+   "start": 166.09,
+   "dur": 2.78,
+   "aspect": 1.5
   },
   {
    "id": 15,
-   "type": "foot",
-   "params": {},
-   "start": 198.381,
-   "dur": 6.3,
-   "media": "media/clips/golda_en_clip_015_bor43mp4_18300_0_26330.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "Names, titles, crimes",
+    "sub": ""
+   },
+   "start": 168.87,
+   "dur": 5.92,
+   "aspect": 1.5
   },
   {
    "id": "15b",
    "type": "foot",
    "params": {},
-   "start": 204.681,
-   "dur": 6.3,
-   "media": "media/clips/golda_en_clip_015b_bor43mp4_18393_0_26330.mp4",
-   "aspect": 1.499
+   "start": 174.79,
+   "dur": 5.92,
+   "media": "media/clips/doctors_en_clip_015b_mayday58mp4_3000_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 16,
-   "type": "foot",
-   "params": {},
-   "start": 210.981,
-   "dur": 3.707,
-   "media": "media/clips/golda_en_clip_016_bor43mp4_18500_0_26330.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "16b",
-   "type": "foot",
-   "params": {},
-   "start": 214.688,
-   "dur": 3.707,
-   "media": "media/clips/golda_en_clip_016b_bor43mp4_19600_0_26330.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "16c",
-   "type": "photo",
-   "params": {},
-   "start": 218.395,
-   "dur": 3.706,
-   "media": "media/photos/016c_cm_mikhoels43_c.jpg",
-   "aspect": 0.622
+   "type": "card",
+   "params": {
+    "title": "Andrei Zhdanov",
+    "sub": "died 31 August 1948"
+   },
+   "start": 180.71,
+   "dur": 7.38,
+   "aspect": 1.5
   },
   {
    "id": 17,
-   "type": "foot",
-   "params": {},
-   "start": 222.101,
-   "dur": 6.327,
-   "media": "media/clips/golda_en_clip_017_amday41mp4_240_0_26441.mp4",
-   "aspect": 1.468
+   "type": "card",
+   "params": {
+    "title": "Andrei Zhdanov",
+    "sub": "party boss of Leningrad during the siege"
+   },
+   "start": 188.09,
+   "dur": 5.013,
+   "aspect": 1.5
   },
   {
    "id": "17b",
    "type": "foot",
    "params": {},
-   "start": 228.428,
-   "dur": 6.327,
-   "media": "media/clips/golda_en_clip_017b_amday41mp4_306_0_26441.mp4",
-   "aspect": 1.468
+   "start": 193.103,
+   "dur": 5.013,
+   "media": "media/clips/doctors_en_clip_017b_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "17c",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 234.755,
-   "dur": 6.326,
-   "media": "media/photos/017c_cm_mikhoels43_c.jpg",
-   "aspect": 0.622
+   "start": 198.116,
+   "dur": 5.014,
+   "media": "media/clips/doctors_en_clip_017c_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 18,
-   "type": "foot",
-   "params": {},
-   "start": 241.081,
-   "dur": 4.52,
-   "media": "media/clips/golda_en_clip_018_amday41mp4_373_0_26441.mp4",
-   "aspect": 1.468
-  },
-  {
-   "id": "18b",
-   "type": "foot",
-   "params": {},
-   "start": 245.601,
-   "dur": 4.52,
-   "media": "media/clips/golda_en_clip_018b_unny46mp4_390_0_26445.mp4",
-   "aspect": 1.538
+   "type": "card",
+   "params": {
+    "title": "Alexander Shcherbakov",
+    "sub": "died 10 May 1945"
+   },
+   "start": 203.13,
+   "dur": 9.32,
+   "aspect": 1.5
   },
   {
    "id": 19,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Itzik Feffer, Albert Einstein, Solomon Mikhoels",
-    "orig": "",
-    "sub": "United States, 1943"
+    "title": "Alexander Shcherbakov",
+    "sub": "head of the army's political department"
    },
-   "start": 250.121,
-   "dur": 5.7,
-   "media": "media/photos/019_cm_einstein_feffer_mikhoels43.jpg",
-   "aspect": 1.633
+   "start": 212.45,
+   "dur": 5.633,
+   "aspect": 1.5
   },
   {
    "id": "19b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 255.821,
-   "dur": 5.7,
-   "media": "media/photos/019b_cm_feffer_c.jpg",
-   "aspect": 0.652
+   "start": 218.083,
+   "dur": 5.633,
+   "media": "media/clips/doctors_en_clip_019b_maymoscow45m_928_0_58412.mp4",
+   "aspect": 1.488
+  },
+  {
+   "id": "19c",
+   "type": "foot",
+   "params": {},
+   "start": 223.716,
+   "dur": 5.634,
+   "media": "media/clips/doctors_en_clip_019c_maymoscow45m_1085_0_58412.mp4",
+   "aspect": 1.485
   },
   {
    "id": 20,
    "type": "foot",
    "params": {},
-   "start": 261.521,
-   "dur": 9.24,
-   "media": "media/clips/golda_en_clip_020_maymoscow45m_928_0_24202.mp4",
-   "aspect": 1.488
+   "start": 229.35,
+   "dur": 3.07,
+   "media": "media/clips/doctors_en_clip_020_mayday58mp4_1880_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "20b",
    "type": "foot",
    "params": {},
-   "start": 270.761,
-   "dur": 9.24,
-   "media": "media/clips/golda_en_clip_020b_maymoscow45m_1085_0_24202.mp4",
-   "aspect": 1.485
+   "start": 232.42,
+   "dur": 3.07,
+   "media": "media/clips/doctors_en_clip_020b_mayday58mp4_3060_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 21,
-   "type": "foot",
-   "params": {},
-   "start": 280.001,
-   "dur": 9.581,
-   "media": "media/clips/golda_en_clip_021_mayday58mp4_5700_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "21b",
-   "type": "foot",
-   "params": {},
-   "start": 289.582,
-   "dur": 9.58,
-   "media": "media/clips/golda_en_clip_021b_mayday58mp4_5825_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "“Agents of British intelligence”",
+    "sub": "the accusation"
+   },
+   "start": 235.49,
+   "dur": 7.72,
+   "aspect": 1.5
   },
   {
    "id": 22,
-   "type": "foot",
-   "params": {},
-   "start": 299.162,
-   "dur": 8.03,
-   "media": "media/clips/golda_en_clip_022_bor43mp4_28100_0_26330.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "The Joint",
+    "sub": "American Jewish relief organisation"
+   },
+   "start": 243.21,
+   "dur": 4.707,
+   "aspect": 1.5
   },
   {
    "id": "22b",
    "type": "foot",
    "params": {},
-   "start": 307.192,
-   "dur": 8.03,
-   "media": "media/clips/golda_en_clip_022b_bor43mp4_28180_0_26330.mp4",
-   "aspect": 1.499
+   "start": 247.917,
+   "dur": 4.707,
+   "media": "media/clips/doctors_en_clip_022b_mayday58mp4_4655_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "22c",
+   "type": "foot",
+   "params": {},
+   "start": 252.624,
+   "dur": 4.706,
+   "media": "media/clips/doctors_en_clip_022c_mayday58mp4_10800_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 23,
-   "type": "photo",
+   "type": "spot",
    "params": {
-    "cap": "Ilya Ehrenburg",
-    "orig": "writer and war correspondent",
-    "sub": "1946"
+    "name": "Solomon Mikhoels"
    },
-   "start": 315.222,
-   "dur": 5.455,
-   "media": "media/photos/023_cm_ehrenburg46.jpg",
-   "aspect": 0.675
+   "start": 257.33,
+   "dur": 5.685,
+   "media": "media/photos/023_cm_mikhoels38.jpg",
+   "aspect": 0.665
   },
   {
    "id": "23b",
    "type": "photo",
-   "params": {},
-   "start": 320.677,
-   "dur": 5.455,
-   "media": "media/photos/023b_cm_grossman41.jpg",
-   "aspect": 0.726
+   "params": {
+    "closeup": "1"
+   },
+   "start": 263.015,
+   "dur": 5.685,
+   "media": "media/photos/023_cm_mikhoels38.jpg",
+   "aspect": 0.665
   },
   {
    "id": 24,
-   "type": "foot",
-   "params": {},
-   "start": 326.132,
-   "dur": 7.78,
-   "media": "media/clips/golda_en_clip_024_bor43mp4_6800_0_26330.mp4",
-   "aspect": 1.499
+   "type": "map",
+   "params": {
+    "v": "minsk_moscow"
+   },
+   "start": 268.7,
+   "dur": 9.816
   },
   {
    "id": "24b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 333.912,
-   "dur": 7.78,
-   "media": "media/clips/golda_en_clip_024b_mayday58mp4_4160_0_95187.mp4",
-   "aspect": 1.478
+   "start": 278.516,
+   "dur": 9.815,
+   "media": "media/photos/024b_cm_mikhoels43_c.jpg",
+   "aspect": 0.622
   },
   {
    "id": 25,
    "type": "foot",
    "params": {},
-   "start": 341.692,
-   "dur": 6.533,
-   "media": "media/clips/golda_en_clip_025_yalta45mp4_810_0_26846.mp4",
-   "aspect": 1.441
+   "start": 288.331,
+   "dur": 6.24,
+   "media": "media/clips/doctors_en_clip_025_mayday58mp4_3120_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "25b",
    "type": "foot",
    "params": {},
-   "start": 348.225,
-   "dur": 6.533,
-   "media": "media/clips/golda_en_clip_025b_mayday58mp4_4220_0_95187.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "25c",
-   "type": "foot",
-   "params": {},
-   "start": 354.758,
-   "dur": 6.534,
-   "media": "media/clips/golda_en_clip_025c_maymoscow45m_718_0_24202.mp4",
-   "aspect": 1.485
+   "start": 294.571,
+   "dur": 6.24,
+   "media": "media/clips/doctors_en_clip_025b_mayday58mp4_6700_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 26,
-   "type": "map",
+   "type": "card",
    "params": {
-    "v": "birobidzhan"
+    "title": "An old accusation",
+    "sub": "Jews as poisoners"
    },
-   "start": 361.292,
-   "dur": 17.05
+   "start": 300.811,
+   "dur": 4.625,
+   "aspect": 1.5
+  },
+  {
+   "id": "26b",
+   "type": "foot",
+   "params": {},
+   "start": 305.436,
+   "dur": 4.625,
+   "media": "media/clips/doctors_en_clip_026b_pharm46mp4_480_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "26c",
+   "type": "foot",
+   "params": {},
+   "start": 310.061,
+   "dur": 4.625,
+   "media": "media/clips/doctors_en_clip_026c_pharm46mp4_1980_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "26d",
+   "type": "foot",
+   "params": {},
+   "start": 314.686,
+   "dur": 4.625,
+   "media": "media/clips/doctors_en_clip_026d_pharm46mp4_480_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 27,
    "type": "card",
    "params": {
-    "title": "Birobidzhan",
-    "sub": "thousands of kilometres from Moscow"
+    "title": "50 days left",
+    "sub": "14 January 1953"
    },
-   "start": 378.342,
-   "dur": 20.08,
+   "start": 319.311,
+   "dur": 2.47,
    "aspect": 1.5
   },
   {
    "id": 28,
    "type": "foot",
    "params": {},
-   "start": 398.422,
-   "dur": 12.45,
-   "media": "media/clips/golda_en_clip_028_bor43mp4_36170_0_26330.mp4",
-   "aspect": 1.499
+   "start": 321.781,
+   "dur": 5.167,
+   "media": "media/clips/doctors_en_clip_028_pharm46mp4_5580_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": "28b",
    "type": "foot",
    "params": {},
-   "start": 410.872,
-   "dur": 12.45,
-   "media": "media/clips/golda_en_clip_028b_bor43mp4_36324_0_26330.mp4",
-   "aspect": 1.499
+   "start": 326.948,
+   "dur": 5.167,
+   "media": "media/clips/doctors_en_clip_028b_pharm46mp4_1260_0_56669.mp4",
+   "aspect": 1.331
+  },
+  {
+   "id": "28c",
+   "type": "foot",
+   "params": {},
+   "start": 332.115,
+   "dur": 5.166,
+   "media": "media/clips/doctors_en_clip_028c_pharm46mp4_660_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 29,
    "type": "foot",
    "params": {},
-   "start": 423.322,
-   "dur": 5.42,
-   "media": "media/clips/golda_en_clip_029_teh330mp4_4260_0_24129.mp4",
-   "aspect": 1.468
+   "start": 337.281,
+   "dur": 4.23,
+   "media": "media/clips/doctors_en_clip_029_mayday58mp4_6760_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "29b",
    "type": "foot",
    "params": {},
-   "start": 428.742,
-   "dur": 5.42,
-   "media": "media/clips/golda_en_clip_029b_teh330mp4_4560_0_24129.mp4",
-   "aspect": 1.468
+   "start": 341.511,
+   "dur": 4.23,
+   "media": "media/clips/doctors_en_clip_029b_mayday58mp4_6820_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 30,
-   "type": "photo",
-   "params": {},
-   "start": 434.162,
-   "dur": 5.015,
-   "media": "media/photos/030_cm_mikhoels36.jpg",
-   "aspect": 0.787
-  },
-  {
-   "id": "30b",
-   "type": "photo",
-   "params": {},
-   "start": 439.177,
-   "dur": 5.015,
-   "media": "media/photos/030b_cm_einstein_feffer_mikhoels43.jpg",
-   "aspect": 1.633
-  },
-  {
-   "id": "30c",
-   "type": "foot",
-   "params": {},
-   "start": 444.192,
-   "dur": 5.015,
-   "media": "media/clips/golda_en_clip_030c_maymoscow45m_845_0_24202.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "30d",
-   "type": "foot",
-   "params": {},
-   "start": 449.207,
-   "dur": 5.015,
-   "media": "media/clips/golda_en_clip_030d_maymoscow45m_1245_0_24202.mp4",
-   "aspect": 1.485
+   "type": "card",
+   "params": {
+    "title": "Quietly let go",
+    "sub": "no written order needed"
+   },
+   "start": 345.741,
+   "dur": 6.74,
+   "aspect": 1.5
   },
   {
    "id": 31,
    "type": "foot",
    "params": {},
-   "start": 454.222,
-   "dur": 5.64,
-   "media": "media/clips/golda_en_clip_031_unga46mp4_118_0_26466.mp4",
-   "aspect": 1.538
+   "start": 352.481,
+   "dur": 4.453,
+   "media": "media/clips/doctors_en_clip_031_pharm46mp4_1555_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": "31b",
    "type": "foot",
    "params": {},
-   "start": 459.862,
-   "dur": 5.64,
-   "media": "media/clips/golda_en_clip_031b_gromyko46mp4_148_0_26540.mp4",
-   "aspect": 1.471
+   "start": 356.934,
+   "dur": 4.453,
+   "media": "media/clips/doctors_en_clip_031b_pharm46mp4_3390_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "31c",
+   "type": "foot",
+   "params": {},
+   "start": 361.387,
+   "dur": 4.454,
+   "media": "media/clips/doctors_en_clip_031c_pharm46mp4_1555_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 32,
-   "type": "foot",
-   "params": {},
-   "start": 465.502,
-   "dur": 5.69,
-   "media": "media/clips/golda_en_clip_032_gromyko46mp4_28_0_26540.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "32b",
-   "type": "foot",
-   "params": {},
-   "start": 471.192,
-   "dur": 5.69,
-   "media": "media/clips/golda_en_clip_032b_gromyko46mp4_358_0_26540.mp4",
-   "aspect": 1.492
-  },
-  {
-   "id": "32c",
-   "type": "foot",
-   "params": {},
-   "start": 476.882,
-   "dur": 5.691,
-   "media": "media/clips/golda_en_clip_032c_gromyko46mp4_238_0_26540.mp4",
-   "aspect": 1.471
+   "type": "card",
+   "params": {
+    "title": "Lydia Timashuk",
+    "sub": "cardiologist, Kremlin hospital"
+   },
+   "start": 365.841,
+   "dur": 8.22,
+   "aspect": 1.5
   },
   {
    "id": 33,
-   "type": "foot",
-   "params": {},
-   "start": 482.573,
-   "dur": 5.105,
-   "media": "media/clips/golda_en_clip_033_unga46mp4_298_0_26466.mp4",
-   "aspect": 1.538
-  },
-  {
-   "id": "33b",
-   "type": "foot",
-   "params": {},
-   "start": 487.678,
-   "dur": 5.105,
-   "media": "media/clips/golda_en_clip_033b_gromyko46mp4_628_0_26540.mp4",
-   "aspect": 1.471
+   "type": "map",
+   "params": {
+    "v": "valdai_1948"
+   },
+   "start": 374.061,
+   "dur": 8.3
   },
   {
    "id": 34,
-   "type": "foot",
-   "params": {},
-   "start": 492.783,
-   "dur": 4.995,
-   "media": "media/clips/golda_en_clip_034_maymoscow45m_4740_0_24202.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "34b",
-   "type": "foot",
-   "params": {},
-   "start": 497.778,
-   "dur": 4.995,
-   "media": "media/clips/golda_en_clip_034b_maymoscow45m_1485_0_24202.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "34c",
-   "type": "foot",
-   "params": {},
-   "start": 502.773,
-   "dur": 4.995,
-   "media": "media/clips/golda_en_clip_034c_maymoscow45m_5060_0_24202.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "34d",
-   "type": "foot",
-   "params": {},
-   "start": 507.768,
-   "dur": 4.995,
-   "media": "media/clips/golda_en_clip_034d_maymoscow45m_1765_0_24202.mp4",
-   "aspect": 1.488
+   "type": "card",
+   "params": {
+    "title": "Andrei Zhdanov",
+    "sub": "52 years old"
+   },
+   "start": 382.361,
+   "dur": 10.3,
+   "aspect": 1.5
   },
   {
    "id": 35,
-   "type": "foot",
-   "params": {},
-   "start": 512.763,
-   "dur": 5.01,
-   "media": "media/clips/golda_en_clip_035_telaviv57mp4_120_0_82700.mp4",
-   "aspect": 1.325
+   "type": "card",
+   "params": {
+    "title": "The electrocardiogram",
+    "sub": "Timashuk's reading: a heart attack"
+   },
+   "start": 392.661,
+   "dur": 4.26,
+   "aspect": 1.5
   },
   {
    "id": "35b",
    "type": "foot",
    "params": {},
-   "start": 517.773,
-   "dur": 5.01,
-   "media": "media/clips/golda_en_clip_035b_palref46mp4_3120_0_26906.mp4",
-   "aspect": 1.488
+   "start": 396.921,
+   "dur": 4.26,
+   "media": "media/clips/doctors_en_clip_035b_pharm46mp4_720_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": "35c",
    "type": "foot",
    "params": {},
-   "start": 522.783,
-   "dur": 5.01,
-   "media": "media/clips/golda_en_clip_035c_telaviv57mp4_173_0_82700.mp4",
-   "aspect": 1.325
+   "start": 401.181,
+   "dur": 4.26,
+   "media": "media/clips/doctors_en_clip_035c_pharm46mp4_780_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 36,
    "type": "foot",
    "params": {},
-   "start": 527.793,
-   "dur": 5.195,
-   "media": "media/clips/golda_en_clip_036_teh330mp4_2160_0_24129.mp4",
-   "aspect": 1.468
+   "start": 405.441,
+   "dur": 4.61,
+   "media": "media/clips/doctors_en_clip_036_pharm46mp4_3870_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": "36b",
    "type": "foot",
    "params": {},
-   "start": 532.988,
-   "dur": 5.195,
-   "media": "media/clips/golda_en_clip_036b_yalta45mp4_1285_0_26846.mp4",
-   "aspect": 1.445
-  },
-  {
-   "id": "36c",
-   "type": "foot",
-   "params": {},
-   "start": 538.183,
-   "dur": 5.195,
-   "media": "media/clips/golda_en_clip_036c_teh330mp4_2640_0_24129.mp4",
-   "aspect": 1.468
-  },
-  {
-   "id": "36d",
-   "type": "foot",
-   "params": {},
-   "start": 543.378,
-   "dur": 5.195,
-   "media": "media/clips/golda_en_clip_036d_teh330mp4_1737_0_24129.mp4",
+   "start": 410.051,
+   "dur": 4.61,
+   "media": "media/clips/doctors_en_clip_036b_pharm46mp4_3946_0_56669.mp4",
    "aspect": 1.468
   },
   {
    "id": 37,
-   "type": "foot",
-   "params": {},
-   "start": 548.573,
-   "dur": 8.34,
-   "media": "media/clips/golda_en_clip_037_berlin48mp4_130_0_26736.mp4",
-   "aspect": 1.538
+   "type": "card",
+   "params": {
+    "title": "The letter",
+    "sub": "to General Nikolai Vlasik, head of Stalin's bodyguard"
+   },
+   "start": 414.661,
+   "dur": 4.867,
+   "aspect": 1.5
   },
   {
    "id": "37b",
    "type": "foot",
    "params": {},
-   "start": 556.913,
-   "dur": 8.34,
-   "media": "media/clips/golda_en_clip_037b_airliftmp4_105_0_58361.mp4",
-   "aspect": 1.499
+   "start": 419.528,
+   "dur": 4.867,
+   "media": "media/clips/doctors_en_clip_037b_pharm46mp4_3420_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": "37c",
    "type": "foot",
    "params": {},
-   "start": 565.253,
-   "dur": 8.34,
-   "media": "media/clips/golda_en_clip_037c_airliftmp4_360_0_58361.mp4",
-   "aspect": 1.499
+   "start": 424.395,
+   "dur": 4.866,
+   "media": "media/clips/doctors_en_clip_037c_pharm46mp4_3390_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 38,
-   "type": "foot",
-   "params": {},
-   "start": 573.593,
-   "dur": 5.01,
-   "media": "media/clips/golda_en_clip_038_telaviv57mp4_227_0_82700.mp4",
-   "aspect": 1.325
-  },
-  {
-   "id": "38b",
-   "type": "foot",
-   "params": {},
-   "start": 578.603,
-   "dur": 5.01,
-   "media": "media/clips/golda_en_clip_038b_maymoscow45m_4793_0_24202.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "38c",
-   "type": "foot",
-   "params": {},
-   "start": 583.613,
-   "dur": 5.01,
-   "media": "media/clips/golda_en_clip_038c_unny46mp4_180_0_26445.mp4",
-   "aspect": 1.538
-  },
-  {
-   "id": "38d",
-   "type": "foot",
-   "params": {},
-   "start": 588.623,
-   "dur": 5.01,
-   "media": "media/clips/golda_en_clip_038d_gromyko46mp4_418_0_26540.mp4",
-   "aspect": 1.492
-  },
-  {
-   "id": 39,
-   "type": "map",
+   "type": "card",
    "params": {
-    "v": "moscow_telaviv"
+    "title": "31 August 1948",
+    "sub": "Zhdanov dies"
    },
-   "start": 593.633,
-   "dur": 13.66
-  },
-  {
-   "id": 40,
-   "type": "foot",
-   "params": {},
-   "start": 607.293,
-   "dur": 9.69,
-   "media": "media/clips/golda_en_clip_040_palref46mp4_3240_0_26906.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "40b",
-   "type": "foot",
-   "params": {},
-   "start": 616.983,
-   "dur": 9.69,
-   "media": "media/clips/golda_en_clip_040b_palref46mp4_3366_0_26906.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": 41,
-   "type": "foot",
-   "params": {},
-   "start": 626.673,
-   "dur": 4.28,
-   "media": "media/clips/golda_en_clip_041_mayday58mp4_965_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "41b",
-   "type": "foot",
-   "params": {},
-   "start": 630.953,
-   "dur": 4.28,
-   "media": "media/clips/golda_en_clip_041b_bor43mp4_30600_0_26330.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": 42,
-   "type": "photo",
-   "params": {
-    "cap": "Golda Mabovitch",
-    "orig": "as a child",
-    "sub": ""
-   },
-   "start": 635.233,
-   "dur": 16.13,
-   "media": "media/photos/042_cm_golda_child.jpg",
-   "aspect": 1.359
-  },
-  {
-   "id": 43,
-   "type": "photo",
-   "params": {
-    "cap": "Golda Mabovitch",
-    "orig": "Milwaukee",
-    "sub": "c. 1914"
-   },
-   "start": 651.364,
-   "dur": 4.877,
-   "media": "media/photos/043_cm_golda_milwaukee14.jpg",
-   "aspect": 0.737
-  },
-  {
-   "id": "43b",
-   "type": "photo",
-   "params": {},
-   "start": 656.241,
-   "dur": 4.877,
-   "media": "media/photos/043b_cm_golda_merhavia.jpg",
-   "aspect": 0.748
-  },
-  {
-   "id": "43c",
-   "type": "foot",
-   "params": {},
-   "start": 661.118,
-   "dur": 4.876,
-   "media": "media/clips/golda_en_clip_043c_palref46mp4_3173_0_26906.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": 44,
-   "type": "photo",
-   "params": {
-    "cap": "Golda Meir",
-    "orig": "speaking for the United Jewish Appeal",
-    "sub": "photographed in 1973"
-   },
-   "start": 665.994,
-   "dur": 13.86,
-   "media": "media/photos/044_loc_golda_uja73.jpg",
-   "aspect": 0.681
-  },
-  {
-   "id": 45,
-   "type": "photo",
-   "params": {},
-   "start": 679.854,
-   "dur": 21.14,
-   "media": "media/photos/045_cm_golda_haifa47.jpg",
+   "start": 429.261,
+   "dur": 5.57,
    "aspect": 1.5
   },
   {
-   "id": 46,
+   "id": 39,
+   "type": "card",
+   "params": {
+    "title": "Forwarded",
+    "sub": "to Pyotr Yegorov"
+   },
+   "start": 434.831,
+   "dur": 4.477,
+   "aspect": 1.5
+  },
+  {
+   "id": "39b",
    "type": "foot",
    "params": {},
-   "start": 700.994,
-   "dur": 4.707,
-   "media": "media/clips/golda_en_clip_046_bor43mp4_37500_0_26330.mp4",
-   "aspect": 1.499
+   "start": 439.308,
+   "dur": 4.477,
+   "media": "media/clips/doctors_en_clip_039b_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "39c",
+   "type": "foot",
+   "params": {},
+   "start": 443.785,
+   "dur": 4.476,
+   "media": "media/clips/doctors_en_clip_039c_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 40,
+   "type": "card",
+   "params": {
+    "title": "Remember that letter",
+    "sub": ""
+   },
+   "start": 448.261,
+   "dur": 8.66,
+   "aspect": 1.5
+  },
+  {
+   "id": 41,
+   "type": "card",
+   "params": {
+    "title": "49 days left",
+    "sub": "15 January 1953"
+   },
+   "start": 456.921,
+   "dur": 2.75,
+   "aspect": 1.5
+  },
+  {
+   "id": 42,
+   "type": "foot",
+   "params": {},
+   "start": 459.671,
+   "dur": 4.78,
+   "media": "media/clips/doctors_en_clip_042_mayday58mp4_6880_0_95187.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "42b",
+   "type": "foot",
+   "params": {},
+   "start": 464.451,
+   "dur": 4.78,
+   "media": "media/clips/doctors_en_clip_042b_mayday58mp4_3180_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "42c",
+   "type": "foot",
+   "params": {},
+   "start": 469.231,
+   "dur": 4.78,
+   "media": "media/clips/doctors_en_clip_042c_mayday58mp4_6940_0_95187.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": 43,
+   "type": "card",
+   "params": {
+    "title": "Built by interrogators",
+    "sub": "over more than two years"
+   },
+   "start": 474.011,
+   "dur": 5.34,
+   "aspect": 1.5
+  },
+  {
+   "id": "43b",
+   "type": "foot",
+   "params": {},
+   "start": 479.351,
+   "dur": 5.34,
+   "media": "media/clips/doctors_en_clip_043b_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 44,
+   "type": "card",
+   "params": {
+    "title": "November 1950",
+    "sub": "Yakov Etinger arrested"
+   },
+   "start": 484.691,
+   "dur": 8.695,
+   "aspect": 1.5
+  },
+  {
+   "id": 45,
+   "type": "card",
+   "params": {
+    "title": "Yakov Etinger",
+    "sub": "heart specialist, Moscow"
+   },
+   "start": 493.386,
+   "dur": 5.182,
+   "aspect": 1.5
+  },
+  {
+   "id": "45b",
+   "type": "foot",
+   "params": {},
+   "start": 498.568,
+   "dur": 5.182,
+   "media": "media/clips/doctors_en_clip_045b_pharm46mp4_840_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "45c",
+   "type": "foot",
+   "params": {},
+   "start": 503.75,
+   "dur": 5.181,
+   "media": "media/clips/doctors_en_clip_045c_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 46,
+   "type": "card",
+   "params": {
+    "title": "Mikhail Ryumin",
+    "sub": "MGB interrogator"
+   },
+   "start": 508.931,
+   "dur": 4.566,
+   "aspect": 1.5
   },
   {
    "id": "46b",
    "type": "foot",
    "params": {},
-   "start": 705.701,
-   "dur": 4.707,
-   "media": "media/clips/golda_en_clip_046b_mayday58mp4_6400_0_95187.mp4",
-   "aspect": 1.478
+   "start": 513.497,
+   "dur": 4.566,
+   "media": "media/clips/doctors_en_clip_046b_mayday58mp4_3660_0_95187.mp4",
+   "aspect": 1.485
   },
   {
    "id": "46c",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 710.408,
-   "dur": 4.706,
-   "media": "media/photos/046c_cm_crowd_c1.jpg",
-   "aspect": 1.085
+   "start": 518.063,
+   "dur": 4.566,
+   "media": "media/clips/doctors_en_clip_046c_mayday58mp4_4655_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "46d",
+   "type": "foot",
+   "params": {},
+   "start": 522.629,
+   "dur": 4.565,
+   "media": "media/clips/doctors_en_clip_046d_mayday58mp4_10800_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 47,
-   "type": "foot",
-   "params": {},
-   "start": 715.114,
-   "dur": 5.8,
-   "media": "media/clips/golda_en_clip_047_mayday58mp4_6500_0_95187.mp4",
-   "aspect": 1.475
+   "type": "card",
+   "params": {
+    "title": "Dozens of interrogations",
+    "sub": "many of them at night"
+   },
+   "start": 527.194,
+   "dur": 4.357,
+   "aspect": 1.5
   },
   {
    "id": "47b",
    "type": "foot",
    "params": {},
-   "start": 720.914,
-   "dur": 5.8,
-   "media": "media/clips/golda_en_clip_047b_mayday58mp4_6588_0_95187.mp4",
+   "start": 531.551,
+   "dur": 4.357,
+   "media": "media/clips/doctors_en_clip_047b_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "47c",
+   "type": "foot",
+   "params": {},
+   "start": 535.908,
+   "dur": 4.356,
+   "media": "media/clips/doctors_en_clip_047c_mayday58mp4_960_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 48,
-   "type": "spot",
+   "type": "card",
    "params": {
-    "name": "Ilya Ehrenburg",
-    "sub": "His article appeared in Pravda, 21 September 1948"
+    "title": "2 March 1951",
+    "sub": "Etinger dies in his cell"
    },
-   "start": 726.714,
-   "dur": 6.21,
-   "media": "media/photos/048_cm_ehrenburg46.jpg",
-   "aspect": 0.675
-  },
-  {
-   "id": "48b",
-   "type": "foot",
-   "params": {},
-   "start": 732.924,
-   "dur": 6.21,
-   "media": "media/clips/golda_en_clip_048b_teh330mp4_2820_0_24129.mp4",
-   "aspect": 1.468
+   "start": 540.264,
+   "dur": 6.92,
+   "aspect": 1.5
   },
   {
    "id": 49,
-   "type": "foot",
-   "params": {},
-   "start": 739.134,
-   "dur": 9.645,
-   "media": "media/clips/golda_en_clip_049_mayday58mp4_6900_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "A dead man",
+    "sub": "cannot sign anything"
+   },
+   "start": 547.184,
+   "dur": 6.26,
+   "aspect": 1.5
   },
   {
    "id": "49b",
    "type": "foot",
    "params": {},
-   "start": 748.779,
-   "dur": 9.645,
-   "media": "media/clips/golda_en_clip_049b_mayday58mp4_7000_0_95187.mp4",
+   "start": 553.444,
+   "dur": 6.26,
+   "media": "media/clips/doctors_en_clip_049b_mayday58mp4_9560_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 50,
-   "type": "foot",
-   "params": {},
-   "start": 758.424,
-   "dur": 4.89,
-   "media": "media/clips/golda_en_clip_050_mayday58mp4_3420_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "50b",
-   "type": "foot",
-   "params": {},
-   "start": 763.314,
-   "dur": 4.89,
-   "media": "media/clips/golda_en_clip_050b_mayday58mp4_7300_0_95187.mp4",
-   "aspect": 1.475
+   "type": "card",
+   "params": {
+    "title": "48 days left",
+    "sub": "16 January 1953"
+   },
+   "start": 559.704,
+   "dur": 2.73,
+   "aspect": 1.5
   },
   {
    "id": 51,
-   "type": "foot",
-   "params": {},
-   "start": 768.204,
-   "dur": 5.275,
-   "media": "media/clips/golda_en_clip_051_mayday58mp4_5300_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "2 July 1951",
+    "sub": "Ryumin writes to Stalin"
+   },
+   "start": 562.434,
+   "dur": 5.41,
+   "aspect": 1.5
   },
   {
    "id": "51b",
    "type": "foot",
    "params": {},
-   "start": 773.479,
-   "dur": 5.275,
-   "media": "media/clips/golda_en_clip_051b_unny46mp4_690_0_26445.mp4",
-   "aspect": 1.538
-  },
-  {
-   "id": "51c",
-   "type": "foot",
-   "params": {},
-   "start": 778.754,
-   "dur": 5.275,
-   "media": "media/clips/golda_en_clip_051c_mayday58mp4_4520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "51d",
-   "type": "foot",
-   "params": {},
-   "start": 784.029,
-   "dur": 5.275,
-   "media": "media/clips/golda_en_clip_051d_mayday58mp4_5800_0_95187.mp4",
-   "aspect": 1.478
+   "start": 567.844,
+   "dur": 5.41,
+   "media": "media/clips/doctors_en_clip_051b_pharm46mp4_1555_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 52,
+   "type": "card",
+   "params": {
+    "title": "Viktor Abakumov",
+    "sub": "Minister of State Security"
+   },
+   "start": 573.254,
+   "dur": 5.247,
+   "aspect": 1.5
+  },
+  {
+   "id": "52b",
    "type": "foot",
    "params": {},
-   "start": 789.304,
-   "dur": 3.54,
-   "media": "media/clips/golda_en_clip_052_mayday58mp4_6700_0_95187.mp4",
+   "start": 578.501,
+   "dur": 5.247,
+   "media": "media/clips/doctors_en_clip_052b_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "52c",
+   "type": "foot",
+   "params": {},
+   "start": 583.748,
+   "dur": 5.246,
+   "media": "media/clips/doctors_en_clip_052c_mayday58mp4_4600_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 53,
-   "type": "foot",
-   "params": {},
-   "start": 792.844,
-   "dur": 5.518,
-   "media": "media/clips/golda_en_clip_053_mayday58mp4_180_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "A junior officer",
+    "sub": "against the head of the secret police"
+   },
+   "start": 588.994,
+   "dur": 4.767,
+   "aspect": 1.5
   },
   {
    "id": "53b",
    "type": "foot",
    "params": {},
-   "start": 798.362,
-   "dur": 5.518,
-   "media": "media/clips/golda_en_clip_053b_mayday58mp4_900_0_95187.mp4",
+   "start": 593.761,
+   "dur": 4.767,
+   "media": "media/clips/doctors_en_clip_053b_mayday58mp4_4655_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": "53c",
    "type": "foot",
    "params": {},
-   "start": 803.88,
-   "dur": 5.518,
-   "media": "media/clips/golda_en_clip_053c_mayday58mp4_1260_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "53d",
-   "type": "foot",
-   "params": {},
-   "start": 809.398,
-   "dur": 5.516,
-   "media": "media/clips/golda_en_clip_053d_mayday58mp4_3020_0_95187.mp4",
+   "start": 598.528,
+   "dur": 4.766,
+   "media": "media/clips/doctors_en_clip_053c_mayday58mp4_10800_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 54,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Outside the Choral Synagogue",
-    "orig": "Moscow",
-    "sub": "October 1948"
+    "title": "Abakumov arrested",
+    "sub": "July 1951"
    },
-   "start": 814.914,
-   "dur": 6.44,
-   "media": "media/photos/054_cm_golda_moscow48.jpg",
-   "aspect": 1.314
+   "start": 603.294,
+   "dur": 4.02,
+   "aspect": 1.5
   },
   {
    "id": "54b",
    "type": "foot",
    "params": {},
-   "start": 821.354,
-   "dur": 6.44,
-   "media": "media/clips/golda_en_clip_054b_mayday58mp4_4090_0_95187.mp4",
+   "start": 607.314,
+   "dur": 4.02,
+   "media": "media/clips/doctors_en_clip_054b_mayday58mp4_10520_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": "54c",
    "type": "foot",
    "params": {},
-   "start": 827.794,
-   "dur": 6.44,
-   "media": "media/clips/golda_en_clip_054c_mayday58mp4_5356_0_95187.mp4",
-   "aspect": 1.478
+   "start": 611.334,
+   "dur": 4.02,
+   "media": "media/clips/doctors_en_clip_054c_mayday58mp4_9620_0_95187.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "54d",
+   "type": "foot",
+   "params": {},
+   "start": 615.354,
+   "dur": 4.02,
+   "media": "media/clips/doctors_en_clip_054d_mayday58mp4_3240_0_95187.mp4",
+   "aspect": 1.485
   },
   {
    "id": 55,
-   "type": "foot",
-   "params": {},
-   "start": 834.234,
-   "dur": 5.753,
-   "media": "media/clips/golda_en_clip_055_bor43mp4_7400_0_26330.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "Semyon Ignatiev",
+    "sub": "new Minister of State Security, August 1951"
+   },
+   "start": 619.374,
+   "dur": 4.205,
+   "aspect": 1.5
   },
   {
    "id": "55b",
    "type": "foot",
    "params": {},
-   "start": 839.987,
-   "dur": 5.753,
-   "media": "media/clips/golda_en_clip_055b_bor43mp4_26100_0_26330.mp4",
-   "aspect": 1.499
+   "start": 623.579,
+   "dur": 4.205,
+   "media": "media/clips/doctors_en_clip_055b_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "55c",
    "type": "foot",
    "params": {},
-   "start": 845.74,
-   "dur": 5.754,
-   "media": "media/clips/golda_en_clip_055c_bor43mp4_18600_0_26330.mp4",
-   "aspect": 1.499
+   "start": 627.784,
+   "dur": 4.205,
+   "media": "media/clips/doctors_en_clip_055c_mayday58mp4_6300_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "55d",
+   "type": "foot",
+   "params": {},
+   "start": 631.989,
+   "dur": 4.205,
+   "media": "media/clips/doctors_en_clip_055d_mayday58mp4_6350_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 56,
+   "type": "card",
+   "params": {
+    "title": "The protectors",
+    "sub": "could not be trusted"
+   },
+   "start": 636.194,
+   "dur": 5.08,
+   "aspect": 1.5
+  },
+  {
+   "id": "56b",
    "type": "photo",
    "params": {},
-   "start": 851.494,
-   "dur": 11.26,
-   "media": "media/photos/056_cm_crowd_c1.jpg",
-   "aspect": 1.085
+   "start": 641.274,
+   "dur": 5.08,
+   "media": "media/photos/056b_cm_stalin_potsdam45.jpg",
+   "aspect": 1.282
+  },
+  {
+   "id": "56c",
+   "type": "foot",
+   "params": {},
+   "start": 646.354,
+   "dur": 5.08,
+   "media": "media/clips/doctors_en_clip_056c_maymoscow45m_642_0_58412.mp4",
+   "aspect": 1.485
   },
   {
    "id": 57,
-   "type": "foot",
-   "params": {},
-   "start": 862.754,
-   "dur": 4.955,
-   "media": "media/clips/golda_en_clip_057_mayday58mp4_3080_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "Stalin, 1952",
+    "sub": "high blood pressure, signs of small strokes"
+   },
+   "start": 651.434,
+   "dur": 4.613,
+   "aspect": 1.5
   },
   {
    "id": "57b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 867.709,
-   "dur": 4.955,
-   "media": "media/photos/057b_cm_crowd_c2.jpg",
-   "aspect": 1.164
+   "start": 656.047,
+   "dur": 4.613,
+   "media": "media/clips/doctors_en_clip_057b_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "57c",
+   "type": "foot",
+   "params": {},
+   "start": 660.66,
+   "dur": 4.614,
+   "media": "media/clips/doctors_en_clip_057c_maymoscow45m_642_0_58412.mp4",
+   "aspect": 1.485
   },
   {
    "id": 58,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Golda Meir",
-    "orig": "",
-    "sub": "1973"
+    "title": "General Nikolai Vlasik",
+    "sub": "dismissed spring 1952, arrested December 1952"
    },
-   "start": 872.664,
-   "dur": 8.85,
-   "media": "media/photos/058_loc_golda1973.jpg",
-   "aspect": 0.696
+   "start": 665.274,
+   "dur": 6.83,
+   "aspect": 1.5
+  },
+  {
+   "id": "58b",
+   "type": "foot",
+   "params": {},
+   "start": 672.104,
+   "dur": 6.83,
+   "media": "media/clips/doctors_en_clip_058b_mayday58mp4_1880_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 59,
-   "type": "foot",
-   "params": {},
-   "start": 881.514,
-   "dur": 4.907,
-   "media": "media/clips/golda_en_clip_059_mayday58mp4_4400_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "October 1952",
+    "sub": "the 19th Party Congress"
+   },
+   "start": 678.934,
+   "dur": 5.325,
+   "aspect": 1.5
   },
   {
    "id": "59b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 886.421,
-   "dur": 4.907,
-   "media": "media/clips/golda_en_clip_059b_mayday58mp4_3140_0_95187.mp4",
-   "aspect": 1.478
+   "start": 684.259,
+   "dur": 5.325,
+   "media": "media/photos/059b_cm_polina36.jpg",
+   "aspect": 0.705
   },
   {
    "id": "59c",
    "type": "foot",
    "params": {},
-   "start": 891.328,
-   "dur": 4.906,
-   "media": "media/clips/golda_en_clip_059c_mayday58mp4_8020_0_95187.mp4",
+   "start": 689.584,
+   "dur": 5.325,
+   "media": "media/clips/doctors_en_clip_059c_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "59d",
+   "type": "foot",
+   "params": {},
+   "start": 694.909,
+   "dur": 5.325,
+   "media": "media/clips/doctors_en_clip_059d_mayday58mp4_4655_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 60,
-   "type": "foot",
-   "params": {},
-   "start": 896.234,
-   "dur": 5.36,
-   "media": "media/clips/golda_en_clip_060_mayday58mp4_4460_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "60b",
-   "type": "foot",
-   "params": {},
-   "start": 901.594,
-   "dur": 5.36,
-   "media": "media/clips/golda_en_clip_060b_mayday58mp4_4543_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "46 days left",
+    "sub": "18 January 1953"
+   },
+   "start": 700.234,
+   "dur": 2.74,
+   "aspect": 1.5
   },
   {
    "id": 61,
-   "type": "foot",
-   "params": {},
-   "start": 906.954,
-   "dur": 4.9,
-   "media": "media/clips/golda_en_clip_061_mayday58mp4_8320_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "1952",
+    "sub": "Timashuk's letter comes back out of the files"
+   },
+   "start": 702.974,
+   "dur": 5.86,
+   "aspect": 1.5
   },
   {
    "id": "61b",
    "type": "foot",
    "params": {},
-   "start": 911.854,
-   "dur": 4.9,
-   "media": "media/clips/golda_en_clip_061b_teh330mp4_1857_0_24129.mp4",
-   "aspect": 1.468
-  },
-  {
-   "id": "61c",
-   "type": "foot",
-   "params": {},
-   "start": 916.754,
-   "dur": 4.9,
-   "media": "media/clips/golda_en_clip_061c_mayday58mp4_5424_0_95187.mp4",
-   "aspect": 1.478
+   "start": 708.834,
+   "dur": 5.86,
+   "media": "media/clips/doctors_en_clip_061b_pharm46mp4_3420_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 62,
+   "type": "card",
+   "params": {
+    "title": "“Proof”",
+    "sub": "a missed heart attack"
+   },
+   "start": 714.694,
+   "dur": 5.185,
+   "aspect": 1.5
+  },
+  {
+   "id": "62b",
    "type": "foot",
    "params": {},
-   "start": 921.654,
-   "dur": 4.5,
-   "media": "media/clips/golda_en_clip_062_mayday58mp4_305_0_95187.mp4",
-   "aspect": 1.478
+   "start": 719.879,
+   "dur": 5.185,
+   "media": "media/clips/doctors_en_clip_062b_pharm46mp4_2970_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "62c",
+   "type": "foot",
+   "params": {},
+   "start": 725.064,
+   "dur": 5.186,
+   "media": "media/clips/doctors_en_clip_062c_pharm46mp4_2890_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 63,
-   "type": "foot",
-   "params": {},
-   "start": 926.154,
-   "dur": 4.295,
-   "media": "media/clips/golda_en_clip_063_maymoscow45m_838_0_24202.mp4",
-   "aspect": 1.485
+   "type": "card",
+   "params": {
+    "title": "1952",
+    "sub": "Zhdanov's doctors arrested"
+   },
+   "start": 730.25,
+   "dur": 6.075,
+   "aspect": 1.5
   },
   {
    "id": "63b",
    "type": "foot",
    "params": {},
-   "start": 930.449,
-   "dur": 4.295,
-   "media": "media/clips/golda_en_clip_063b_molotov45mp4_80_0_58412.mp4",
-   "aspect": 1.495
+   "start": 736.325,
+   "dur": 6.075,
+   "media": "media/clips/doctors_en_clip_063b_pharm46mp4_3030_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 64,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Polina Zhemchuzhina",
-    "orig": "wife of Vyacheslav Molotov",
-    "sub": "1936"
+    "title": "Autumn 1952",
+    "sub": "Professor Vladimir Vinogradov arrested"
    },
-   "start": 934.744,
-   "dur": 10.89,
-   "media": "media/photos/064_cm_polina36.jpg",
-   "aspect": 0.705
+   "start": 742.4,
+   "dur": 9.16,
+   "aspect": 1.5
   },
   {
    "id": 65,
-   "type": "foot",
-   "params": {},
-   "start": 945.634,
-   "dur": 6.72,
-   "media": "media/clips/golda_en_clip_065_molotov45mp4_1920_0_58412.mp4",
-   "aspect": 1.495
-  },
-  {
-   "id": "65b",
-   "type": "photo",
-   "params": {},
-   "start": 952.354,
-   "dur": 6.72,
-   "media": "media/photos/065b_cm_golda_merhavia.jpg",
-   "aspect": 0.748
+   "type": "card",
+   "params": {
+    "title": "Vladimir Vinogradov",
+    "sub": "one of Stalin's own doctors"
+   },
+   "start": 751.56,
+   "dur": 6.18,
+   "aspect": 1.5
   },
   {
    "id": 66,
-   "type": "foot",
-   "params": {},
-   "start": 959.074,
-   "dur": 5.69,
-   "media": "media/clips/golda_en_clip_066_unga46mp4_208_0_26466.mp4",
-   "aspect": 1.542
+   "type": "card",
+   "params": {
+    "title": "Work less?",
+    "sub": "a story we cannot confirm"
+   },
+   "start": 757.74,
+   "dur": 5.65,
+   "aspect": 1.5
   },
   {
    "id": "66b",
    "type": "foot",
    "params": {},
-   "start": 964.764,
-   "dur": 5.69,
-   "media": "media/clips/golda_en_clip_066b_unga46mp4_294_0_26466.mp4",
-   "aspect": 1.538
+   "start": 763.39,
+   "dur": 5.65,
+   "media": "media/clips/doctors_en_clip_066b_maymoscow45m_718_0_58412.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "66c",
+   "type": "foot",
+   "params": {},
+   "start": 769.04,
+   "dur": 5.65,
+   "media": "media/clips/doctors_en_clip_066c_mayday58mp4_10800_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "66d",
+   "type": "foot",
+   "params": {},
+   "start": 774.69,
+   "dur": 5.65,
+   "media": "media/clips/doctors_en_clip_066d_mayday58mp4_3480_0_95187.mp4",
+   "aspect": 1.499
   },
   {
    "id": 67,
-   "type": "photo",
+   "type": "card",
+   "params": {
+    "title": "“Beat, beat, and beat again”",
+    "sub": "Khrushchev, secret speech, 1956"
+   },
+   "start": 780.34,
+   "dur": 5.092,
+   "aspect": 1.5
+  },
+  {
+   "id": "67b",
+   "type": "foot",
    "params": {},
-   "start": 970.454,
-   "dur": 5.36,
-   "media": "media/photos/067_cm_einstein_feffer_mikhoels43.jpg",
-   "aspect": 1.633
+   "start": 785.432,
+   "dur": 5.092,
+   "media": "media/clips/doctors_en_clip_067b_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "67c",
+   "type": "foot",
+   "params": {},
+   "start": 790.524,
+   "dur": 5.092,
+   "media": "media/clips/doctors_en_clip_067c_mayday58mp4_7200_0_95187.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "67d",
+   "type": "foot",
+   "params": {},
+   "start": 795.616,
+   "dur": 5.092,
+   "media": "media/clips/doctors_en_clip_067d_mayday58mp4_3540_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "67e",
+   "type": "foot",
+   "params": {},
+   "start": 800.708,
+   "dur": 5.092,
+   "media": "media/clips/doctors_en_clip_067e_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 68,
-   "type": "foot",
-   "params": {},
-   "start": 975.814,
-   "dur": 5.13,
-   "media": "media/clips/golda_en_clip_068_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "Confessions",
+    "sub": "by the end of 1952"
+   },
+   "start": 805.8,
+   "dur": 5.22,
+   "aspect": 1.5
   },
   {
    "id": "68b",
    "type": "foot",
    "params": {},
-   "start": 980.944,
-   "dur": 5.13,
-   "media": "media/clips/golda_en_clip_068b_mayday58mp4_10720_0_95187.mp4",
+   "start": 811.02,
+   "dur": 5.22,
+   "media": "media/clips/doctors_en_clip_068b_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "68c",
+   "type": "foot",
+   "params": {},
+   "start": 816.24,
+   "dur": 5.22,
+   "media": "media/clips/doctors_en_clip_068c_mayday58mp4_3600_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 69,
    "type": "card",
    "params": {
-    "title": "Eynikayt",
-    "sub": "the Yiddish newspaper, closed"
+    "title": "12 August 1952",
+    "sub": "13 members of the Jewish Anti-Fascist Committee shot"
    },
-   "start": 986.074,
-   "dur": 11.92,
+   "start": 821.46,
+   "dur": 6.52,
    "aspect": 1.5
+  },
+  {
+   "id": "69b",
+   "type": "photo",
+   "params": {},
+   "start": 827.98,
+   "dur": 6.52,
+   "media": "media/photos/069b_cm_einstein_feffer_mikhoels43.jpg",
+   "aspect": 1.633
+  },
+  {
+   "id": "69c",
+   "type": "photo",
+   "params": {},
+   "start": 834.5,
+   "dur": 6.52,
+   "media": "media/photos/069c_cm_markish49.jpg",
+   "aspect": 1.449
+  },
+  {
+   "id": "69d",
+   "type": "photo",
+   "params": {},
+   "start": 841.02,
+   "dur": 6.52,
+   "media": "media/photos/069d_cm_feffer_c.jpg",
+   "aspect": 0.652
   },
   {
    "id": 70,
-   "type": "foot",
-   "params": {},
-   "start": 997.994,
-   "dur": 6.835,
-   "media": "media/clips/golda_en_clip_070_mayday58mp4_10860_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "70b",
-   "type": "foot",
-   "params": {},
-   "start": 1004.829,
-   "dur": 6.835,
-   "media": "media/clips/golda_en_clip_070b_mayday58mp4_10958_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 71,
-   "type": "spot",
-   "params": {
-    "name": "Itzik Feffer",
-    "sub": "Poet, secretary of the Jewish Anti-Fascist Committee"
-   },
-   "start": 1011.664,
-   "dur": 7.67,
-   "media": "media/photos/071_cm_feffer_c.jpg",
-   "aspect": 0.652
-  },
-  {
-   "id": "71b",
-   "type": "photo",
-   "params": {
-    "closeup": "1"
-   },
-   "start": 1019.334,
-   "dur": 7.67,
-   "media": "media/photos/071_cm_feffer_c.jpg",
-   "aspect": 0.652
-  },
-  {
-   "id": 72,
-   "type": "photo",
-   "params": {
-    "cap": "Peretz Markish",
-    "orig": "with Alter Kacyzne and Moyshe Broderzon",
-    "sub": "1920s"
-   },
-   "start": 1027.004,
-   "dur": 4.86,
-   "media": "media/photos/072_cm_markish_group.jpg",
-   "aspect": 1.599
-  },
-  {
-   "id": 73,
-   "type": "photo",
-   "params": {},
-   "start": 1031.864,
-   "dur": 3.1,
-   "media": "media/photos/073_cm_bergelson_son.jpg",
-   "aspect": 0.709
-  },
-  {
-   "id": 74,
    "type": "card",
    "params": {
-    "title": "Leib Kvitko",
-    "sub": "poet for children"
+    "title": "44 days left",
+    "sub": "20 January 1953"
    },
-   "start": 1034.964,
-   "dur": 6.5,
+   "start": 847.54,
+   "dur": 2.77,
    "aspect": 1.5
   },
   {
-   "id": 75,
-   "type": "photo",
+   "id": 71,
+   "type": "foot",
+   "params": {},
+   "start": 850.31,
+   "dur": 4.455,
+   "media": "media/clips/doctors_en_clip_071_mayday58mp4_7000_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "71b",
+   "type": "foot",
+   "params": {},
+   "start": 854.765,
+   "dur": 4.455,
+   "media": "media/clips/doctors_en_clip_071b_mayday58mp4_7060_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 72,
+   "type": "card",
    "params": {
-    "cap": "Benjamin Zuskin",
-    "orig": "drawn by Arno Nadel",
-    "sub": ""
+    "title": "The Order of Lenin",
+    "sub": "for Lydia Timashuk, 20 January 1953"
    },
-   "start": 1041.464,
-   "dur": 7.9,
-   "media": "media/photos/075_cm_zuskin_dybbuk.jpg",
-   "aspect": 0.839
+   "start": 859.22,
+   "dur": 5.225,
+   "aspect": 1.5
+  },
+  {
+   "id": "72b",
+   "type": "foot",
+   "params": {},
+   "start": 864.445,
+   "dur": 5.225,
+   "media": "media/clips/doctors_en_clip_072b_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 73,
+   "type": "card",
+   "params": {
+    "title": "A national heroine",
+    "sub": "her name in every newspaper"
+   },
+   "start": 869.67,
+   "dur": 4.537,
+   "aspect": 1.5
+  },
+  {
+   "id": "73b",
+   "type": "foot",
+   "params": {},
+   "start": 874.207,
+   "dur": 4.537,
+   "media": "media/clips/doctors_en_clip_073b_pharm46mp4_4620_0_56669.mp4",
+   "aspect": 1.336
+  },
+  {
+   "id": "73c",
+   "type": "foot",
+   "params": {},
+   "start": 878.744,
+   "dur": 4.536,
+   "media": "media/clips/doctors_en_clip_073c_pharm46mp4_5580_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 74,
+   "type": "foot",
+   "params": {},
+   "start": 883.28,
+   "dur": 4.247,
+   "media": "media/clips/doctors_en_clip_074_pharm46mp4_1200_0_56669.mp4",
+   "aspect": 1.336
+  },
+  {
+   "id": "74b",
+   "type": "foot",
+   "params": {},
+   "start": 887.527,
+   "dur": 4.247,
+   "media": "media/clips/doctors_en_clip_074b_pharm46mp4_3090_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "74c",
+   "type": "foot",
+   "params": {},
+   "start": 891.774,
+   "dur": 4.246,
+   "media": "media/clips/doctors_en_clip_074c_pharm46mp4_1260_0_56669.mp4",
+   "aspect": 1.331
+  },
+  {
+   "id": 75,
+   "type": "foot",
+   "params": {},
+   "start": 896.02,
+   "dur": 4.637,
+   "media": "media/clips/doctors_en_clip_075_mayday58mp4_4800_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "75b",
+   "type": "foot",
+   "params": {},
+   "start": 900.657,
+   "dur": 4.637,
+   "media": "media/clips/doctors_en_clip_075b_mayday58mp4_3660_0_95187.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "75c",
+   "type": "foot",
+   "params": {},
+   "start": 905.294,
+   "dur": 4.636,
+   "media": "media/clips/doctors_en_clip_075c_mayday58mp4_4860_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 76,
-   "type": "photo",
+   "type": "map",
+   "params": {
+    "v": "prague_moscow"
+   },
+   "start": 909.93,
+   "dur": 5.8
+  },
+  {
+   "id": "76b",
+   "type": "foot",
    "params": {},
-   "start": 1049.364,
-   "dur": 7.943,
-   "media": "media/photos/076_cm_lozovsky26.jpg",
-   "aspect": 0.7
+   "start": 915.73,
+   "dur": 5.8,
+   "media": "media/clips/doctors_en_clip_076b_prague45mp4_330_0_58636.mp4",
+   "aspect": 1.475
   },
   {
    "id": 77,
    "type": "card",
    "params": {
-    "title": "Lina Stern",
-    "sub": "biochemist"
+    "title": "Rudolf Slánský",
+    "sub": "former general secretary, Czechoslovak Communist Party"
    },
-   "start": 1057.307,
-   "dur": 21.493,
+   "start": 921.53,
+   "dur": 4.22,
    "aspect": 1.5
   },
   {
+   "id": "77b",
+   "type": "foot",
+   "params": {},
+   "start": 925.75,
+   "dur": 4.22,
+   "media": "media/clips/doctors_en_clip_077b_mayday58mp4_4920_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "77c",
+   "type": "foot",
+   "params": {},
+   "start": 929.97,
+   "dur": 4.22,
+   "media": "media/clips/doctors_en_clip_077c_mayday58mp4_4980_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
    "id": 78,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Detention order",
-    "orig": "for Solomon Lozovsky",
-    "sub": "26 January 1949"
+    "title": "14 defendants",
+    "sub": "11 of them Jewish"
    },
-   "start": 1078.8,
-   "dur": 14.37,
-   "media": "media/photos/078_cm_lozovsky_order49.jpg",
-   "aspect": 0.8
+   "start": 934.19,
+   "dur": 11.22,
+   "aspect": 1.5
   },
   {
    "id": 79,
    "type": "card",
    "params": {
-    "title": "January 1949",
-    "sub": "the campaign against “rootless cosmopolitans”"
+    "title": "“Zionists and Western intelligence”",
+    "sub": "the charge"
    },
-   "start": 1093.17,
-   "dur": 9.97,
+   "start": 945.41,
+   "dur": 5.42,
    "aspect": 1.5
+  },
+  {
+   "id": "79b",
+   "type": "foot",
+   "params": {},
+   "start": 950.83,
+   "dur": 5.42,
+   "media": "media/clips/doctors_en_clip_079b_mayday58mp4_4655_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 80,
    "type": "card",
    "params": {
-    "title": "Writers. Doctors. Scientists.",
-    "sub": "attacked in the papers by name"
+    "title": "3 December 1952",
+    "sub": "eleven men hanged in Prague"
    },
-   "start": 1103.14,
-   "dur": 16.85,
+   "start": 956.25,
+   "dur": 5.18,
    "aspect": 1.5
   },
   {
    "id": 81,
-   "type": "photo",
+   "type": "card",
+   "params": {
+    "title": "Soviet advisers",
+    "sub": "helped prepare the trial"
+   },
+   "start": 961.43,
+   "dur": 5.427,
+   "aspect": 1.5
+  },
+  {
+   "id": "81b",
+   "type": "foot",
    "params": {},
-   "start": 1119.99,
-   "dur": 13.8,
-   "media": "media/photos/081_cm_grossman41.jpg",
-   "aspect": 0.726
+   "start": 966.857,
+   "dur": 5.427,
+   "media": "media/clips/doctors_en_clip_081b_prague45mp4_330_0_58636.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "81c",
+   "type": "foot",
+   "params": {},
+   "start": 972.284,
+   "dur": 5.426,
+   "media": "media/clips/doctors_en_clip_081c_mayday58mp4_10800_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 82,
-   "type": "photo",
-   "params": {
-    "cap": "Peretz Markish",
-    "orig": "with Alter Kacyzne and Moyshe Broderzon",
-    "sub": "1920s"
-   },
-   "start": 1133.79,
-   "dur": 10.35,
-   "media": "media/photos/082_cm_markish_group.jpg",
-   "aspect": 1.599
+   "type": "foot",
+   "params": {},
+   "start": 977.71,
+   "dur": 5.24,
+   "media": "media/clips/doctors_en_clip_082_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "82b",
+   "type": "foot",
+   "params": {},
+   "start": 982.95,
+   "dur": 5.24,
+   "media": "media/clips/doctors_en_clip_082b_maymoscow45m_718_0_58412.mp4",
+   "aspect": 1.485
   },
   {
    "id": 83,
-   "type": "foot",
-   "params": {},
-   "start": 1144.14,
-   "dur": 4.945,
-   "media": "media/clips/golda_en_clip_083_molotov45mp4_126_0_58412.mp4",
-   "aspect": 1.495
+   "type": "card",
+   "params": {
+    "title": "1 December 1952",
+    "sub": "Presidium meeting, Moscow"
+   },
+   "start": 988.19,
+   "dur": 5.01,
+   "aspect": 1.5
   },
   {
    "id": "83b",
    "type": "foot",
    "params": {},
-   "start": 1149.085,
-   "dur": 4.945,
-   "media": "media/clips/golda_en_clip_083b_molotov45mp4_1991_0_58412.mp4",
-   "aspect": 1.495
+   "start": 993.2,
+   "dur": 5.01,
+   "media": "media/clips/doctors_en_clip_083b_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 84,
+   "type": "card",
+   "params": {
+    "title": "“Every Jewish nationalist is an agent",
+    "sub": "of American intelligence”"
+   },
+   "start": 998.21,
+   "dur": 5.76,
+   "aspect": 1.5
+  },
+  {
+   "id": "84b",
    "type": "photo",
    "params": {},
-   "start": 1154.03,
-   "dur": 17.87,
-   "media": "media/photos/084_cm_polina36.jpg",
-   "aspect": 0.705
+   "start": 1003.97,
+   "dur": 5.76,
+   "media": "media/photos/084b_cm_stalin_potsdam45.jpg",
+   "aspect": 1.282
   },
   {
    "id": 85,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Polina Zhemchuzhina",
-    "orig": "arrested",
-    "sub": "1949"
+    "title": "40 days left",
+    "sub": "24 January 1953"
    },
-   "start": 1171.9,
-   "dur": 9.36,
-   "media": "media/photos/085_cm_polina36.jpg",
-   "aspect": 0.705
-  },
-  {
-   "id": "85b",
-   "type": "foot",
-   "params": {},
-   "start": 1181.26,
-   "dur": 9.36,
-   "media": "media/clips/golda_en_clip_085b_yalta45mp4_540_0_26846.mp4",
-   "aspect": 1.441
+   "start": 1009.73,
+   "dur": 2.81,
+   "aspect": 1.5
   },
   {
    "id": 86,
-   "type": "foot",
-   "params": {},
-   "start": 1190.62,
-   "dur": 4.65,
-   "media": "media/clips/golda_en_clip_086_mayday58mp4_125_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "Afraid",
+    "sub": "to go to the doctor"
+   },
+   "start": 1012.54,
+   "dur": 4.367,
+   "aspect": 1.5
   },
   {
    "id": "86b",
    "type": "foot",
    "params": {},
-   "start": 1195.27,
-   "dur": 4.65,
-   "media": "media/clips/golda_en_clip_086b_yalta45mp4_606_0_26846.mp4",
-   "aspect": 1.441
-  },
-  {
-   "id": 87,
-   "type": "photo",
-   "params": {
-    "cap": "Golda Meyerson",
-    "orig": "back in Israel",
-    "sub": "c. 1950"
-   },
-   "start": 1199.92,
-   "dur": 5.73,
-   "media": "media/photos/087_cm_golda_kids50.jpg",
-   "aspect": 1.0
-  },
-  {
-   "id": "87b",
-   "type": "photo",
-   "params": {},
-   "start": 1205.65,
-   "dur": 5.73,
-   "media": "media/photos/087b_cm_cabinet51.jpg",
-   "aspect": 1.266
-  },
-  {
-   "id": 88,
-   "type": "foot",
-   "params": {},
-   "start": 1211.38,
-   "dur": 2.367,
-   "media": "media/clips/golda_en_clip_088_bor43mp4_45008_0_26330.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "88b",
-   "type": "foot",
-   "params": {},
-   "start": 1213.747,
-   "dur": 2.367,
-   "media": "media/clips/golda_en_clip_088b_bor43mp4_30646_0_26330.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "88c",
-   "type": "foot",
-   "params": {},
-   "start": 1216.114,
-   "dur": 2.366,
-   "media": "media/clips/golda_en_clip_088c_mayday58mp4_1265_0_95187.mp4",
+   "start": 1016.907,
+   "dur": 4.367,
+   "media": "media/clips/doctors_en_clip_086b_mayday58mp4_5040_0_95187.mp4",
    "aspect": 1.478
   },
   {
-   "id": 89,
-   "type": "photo",
+   "id": "86c",
+   "type": "foot",
    "params": {},
-   "start": 1218.48,
-   "dur": 11.955,
-   "media": "media/photos/089_cm_polina36.jpg",
-   "aspect": 0.705
+   "start": 1021.274,
+   "dur": 4.366,
+   "media": "media/clips/doctors_en_clip_086c_pharm46mp4_4620_0_56669.mp4",
+   "aspect": 1.336
+  },
+  {
+   "id": 87,
+   "type": "card",
+   "params": {
+    "title": "A rumour",
+    "sub": "trains for the Jews"
+   },
+   "start": 1025.64,
+   "dur": 3.885,
+   "aspect": 1.5
+  },
+  {
+   "id": "87b",
+   "type": "foot",
+   "params": {},
+   "start": 1029.525,
+   "dur": 3.885,
+   "media": "media/clips/doctors_en_clip_087b_tito56mp4_30_0_56407.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "87c",
+   "type": "foot",
+   "params": {},
+   "start": 1033.41,
+   "dur": 3.885,
+   "media": "media/clips/doctors_en_clip_087c_mayday58mp4_7120_0_95187.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "87d",
+   "type": "foot",
+   "params": {},
+   "start": 1037.295,
+   "dur": 3.885,
+   "media": "media/clips/doctors_en_clip_087d_mayday58mp4_5100_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 88,
+   "type": "map",
+   "params": {
+    "v": "moscow_birobidzhan"
+   },
+   "start": 1041.18,
+   "dur": 15.8
+  },
+  {
+   "id": 89,
+   "type": "card",
+   "params": {
+    "title": "Deportation?",
+    "sub": "the biggest question"
+   },
+   "start": 1056.98,
+   "dur": 4.587,
+   "aspect": 1.5
   },
   {
    "id": "89b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 1230.435,
-   "dur": 11.955,
-   "media": "media/photos/089b_cm_golda_kids50.jpg",
-   "aspect": 1.0
+   "start": 1061.567,
+   "dur": 4.587,
+   "media": "media/clips/doctors_en_clip_089b_tito56mp4_450_0_56407.mp4",
+   "aspect": 1.492
+  },
+  {
+   "id": "89c",
+   "type": "foot",
+   "params": {},
+   "start": 1066.154,
+   "dur": 4.586,
+   "media": "media/clips/doctors_en_clip_089c_mayday58mp4_5160_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 90,
    "type": "card",
    "params": {
-    "title": "The Lubyanka",
-    "sub": "headquarters of the secret police"
+    "title": "31 days left",
+    "sub": "2 February 1953"
    },
-   "start": 1242.39,
-   "dur": 11.82,
+   "start": 1070.74,
+   "dur": 2.64,
    "aspect": 1.5
   },
   {
    "id": 91,
-   "type": "photo",
-   "params": {},
-   "start": 1254.21,
-   "dur": 11.38,
-   "media": "media/photos/091_cm_lozovsky_order49.jpg",
-   "aspect": 0.8
-  },
-  {
-   "id": 92,
-   "type": "photo",
-   "params": {},
-   "start": 1265.59,
-   "dur": 9.19,
-   "media": "media/photos/092_cm_einstein_feffer_mikhoels43.jpg",
-   "aspect": 1.633
-  },
-  {
-   "id": "92b",
-   "type": "photo",
-   "params": {},
-   "start": 1274.78,
-   "dur": 9.19,
-   "media": "media/photos/092b_cm_ehrenburg46.jpg",
-   "aspect": 0.675
-  },
-  {
-   "id": 93,
    "type": "card",
    "params": {
-    "title": "Boris Shimeliovich",
-    "sub": "chief physician, Botkin Hospital"
+    "title": "37 arrested",
+    "sub": "17 of them Jewish (first wave)"
    },
-   "start": 1283.97,
-   "dur": 15.5,
+   "start": 1073.38,
+   "dur": 4.515,
    "aspect": 1.5
   },
   {
-   "id": 94,
+   "id": "91b",
    "type": "foot",
    "params": {},
-   "start": 1299.47,
-   "dur": 10.06,
-   "media": "media/clips/golda_en_clip_094_unny46mp4_300_0_26445.mp4",
-   "aspect": 1.538
+   "start": 1077.895,
+   "dur": 4.515,
+   "media": "media/clips/doctors_en_clip_091b_mayday58mp4_9560_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "91c",
+   "type": "foot",
+   "params": {},
+   "start": 1082.41,
+   "dur": 4.515,
+   "media": "media/clips/doctors_en_clip_091c_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "91d",
+   "type": "foot",
+   "params": {},
+   "start": 1086.925,
+   "dur": 4.515,
+   "media": "media/clips/doctors_en_clip_091d_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 92,
+   "type": "card",
+   "params": {
+    "title": "Yakov Rapoport",
+    "sub": "pathologist, arrested February 1953"
+   },
+   "start": 1091.44,
+   "dur": 5.78,
+   "aspect": 1.5
+  },
+  {
+   "id": "92b",
+   "type": "foot",
+   "params": {},
+   "start": 1097.22,
+   "dur": 5.78,
+   "media": "media/clips/doctors_en_clip_092b_pharm46mp4_3150_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "92c",
+   "type": "foot",
+   "params": {},
+   "start": 1103.0,
+   "dur": 5.78,
+   "media": "media/clips/doctors_en_clip_092c_pharm46mp4_1980_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 93,
+   "type": "foot",
+   "params": {},
+   "start": 1108.78,
+   "dur": 3.02,
+   "media": "media/clips/doctors_en_clip_093_pharm46mp4_1555_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "93b",
+   "type": "foot",
+   "params": {},
+   "start": 1111.8,
+   "dur": 3.02,
+   "media": "media/clips/doctors_en_clip_093b_pharm46mp4_1615_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 94,
+   "type": "card",
+   "params": {
+    "title": "To be signed",
+    "sub": "by the most famous Soviet Jews"
+   },
+   "start": 1114.82,
+   "dur": 5.053,
+   "aspect": 1.5
   },
   {
    "id": "94b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 1309.53,
-   "dur": 10.06,
-   "media": "media/photos/094b_cm_grossman41.jpg",
-   "aspect": 0.726
+   "start": 1119.873,
+   "dur": 5.053,
+   "media": "media/clips/doctors_en_clip_094b_pharm46mp4_3390_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "94c",
+   "type": "foot",
+   "params": {},
+   "start": 1124.926,
+   "dur": 5.054,
+   "media": "media/clips/doctors_en_clip_094c_pharm46mp4_3420_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 95,
-   "type": "spot",
+   "type": "card",
    "params": {
-    "name": "Itzik Feffer"
+    "title": "Several drafts",
+    "sub": "found in the archives"
    },
-   "start": 1319.59,
-   "dur": 7.95,
-   "media": "media/photos/095_cm_feffer_c.jpg",
-   "aspect": 0.652
+   "start": 1129.98,
+   "dur": 5.28,
+   "aspect": 1.5
   },
   {
    "id": "95b",
+   "type": "foot",
+   "params": {},
+   "start": 1135.26,
+   "dur": 5.28,
+   "media": "media/clips/doctors_en_clip_095b_mayday58mp4_4655_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "95c",
+   "type": "foot",
+   "params": {},
+   "start": 1140.54,
+   "dur": 5.28,
+   "media": "media/clips/doctors_en_clip_095c_mayday58mp4_10800_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 96,
+   "type": "spot",
+   "params": {
+    "name": "Ilya Ehrenburg"
+   },
+   "start": 1145.82,
+   "dur": 7.23,
+   "media": "media/photos/096_cm_ehrenburg46.jpg",
+   "aspect": 0.675
+  },
+  {
+   "id": "96b",
    "type": "photo",
    "params": {
     "closeup": "1"
    },
-   "start": 1327.54,
-   "dur": 7.95,
-   "media": "media/photos/095_cm_feffer_c.jpg",
-   "aspect": 0.652
-  },
-  {
-   "id": 96,
-   "type": "foot",
-   "params": {},
-   "start": 1335.49,
-   "dur": 4.46,
-   "media": "media/clips/golda_en_clip_096_teh330mp4_4317_0_24129.mp4",
-   "aspect": 1.468
-  },
-  {
-   "id": "96b",
-   "type": "foot",
-   "params": {},
-   "start": 1339.95,
-   "dur": 4.46,
-   "media": "media/clips/golda_en_clip_096b_korea50mp4_800_0_95736.mp4",
-   "aspect": 1.328
-  },
-  {
-   "id": "96c",
-   "type": "foot",
-   "params": {},
-   "start": 1344.41,
-   "dur": 4.46,
-   "media": "media/clips/golda_en_clip_096c_mayday58mp4_1085_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1153.05,
+   "dur": 7.23,
+   "media": "media/photos/096_cm_ehrenburg46.jpg",
+   "aspect": 0.675
   },
   {
    "id": 97,
-   "type": "foot",
-   "params": {},
-   "start": 1348.87,
-   "dur": 6.28,
-   "media": "media/clips/golda_en_clip_097_teh330mp4_3180_0_24129.mp4",
-   "aspect": 1.468
+   "type": "card",
+   "params": {
+    "title": "Never published",
+    "sub": ""
+   },
+   "start": 1160.28,
+   "dur": 4.4,
+   "aspect": 1.5
   },
   {
    "id": "97b",
    "type": "foot",
    "params": {},
-   "start": 1355.15,
-   "dur": 6.28,
-   "media": "media/clips/golda_en_clip_097b_teh330mp4_3360_0_24129.mp4",
-   "aspect": 1.468
-  },
-  {
-   "id": "97c",
-   "type": "photo",
-   "params": {},
-   "start": 1361.43,
-   "dur": 6.28,
-   "media": "media/photos/097c_cm_stalin_potsdam45.jpg",
-   "aspect": 1.282
+   "start": 1164.68,
+   "dur": 4.4,
+   "media": "media/clips/doctors_en_clip_097b_mayday58mp4_9620_0_95187.mp4",
+   "aspect": 1.475
   },
   {
    "id": 98,
-   "type": "foot",
-   "params": {},
-   "start": 1367.71,
-   "dur": 5.94,
-   "media": "media/clips/golda_en_clip_098_mayday58mp4_3472_0_95187.mp4",
-   "aspect": 1.478
+   "type": "card",
+   "params": {
+    "title": "24 days left",
+    "sub": "9 February 1953"
+   },
+   "start": 1169.08,
+   "dur": 2.76,
+   "aspect": 1.5
   },
   {
    "id": 99,
-   "type": "photo",
-   "params": {},
-   "start": 1373.65,
-   "dur": 5.2,
-   "media": "media/photos/099_cm_lozovsky_order49.jpg",
-   "aspect": 0.8
+   "type": "card",
+   "params": {
+    "title": "9 February 1953",
+    "sub": "bomb at the Soviet legation, Tel Aviv"
+   },
+   "start": 1171.84,
+   "dur": 5.75,
+   "aspect": 1.5
   },
   {
    "id": "99b",
    "type": "foot",
    "params": {},
-   "start": 1378.85,
-   "dur": 5.2,
-   "media": "media/clips/golda_en_clip_099b_teh330mp4_3780_0_24129.mp4",
-   "aspect": 1.468
-  },
-  {
-   "id": "99c",
-   "type": "foot",
-   "params": {},
-   "start": 1384.05,
-   "dur": 5.2,
-   "media": "media/clips/golda_en_clip_099c_teh330mp4_4080_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1177.59,
+   "dur": 5.75,
+   "media": "media/clips/doctors_en_clip_099b_telaviv57mp4_120_0_82700.mp4",
+   "aspect": 1.325
   },
   {
    "id": 100,
-   "type": "foot",
-   "params": {},
-   "start": 1389.25,
-   "dur": 7.5,
-   "media": "media/clips/golda_en_clip_100_mayday58mp4_8372_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "100b",
-   "type": "foot",
-   "params": {},
-   "start": 1396.75,
-   "dur": 7.5,
-   "media": "media/clips/golda_en_clip_100b_maymoscow45m_475_0_24202.mp4",
-   "aspect": 1.488
+   "type": "map",
+   "params": {
+    "v": "telaviv_1953"
+   },
+   "start": 1183.34,
+   "dur": 11.36
   },
   {
    "id": 101,
-   "type": "photo",
-   "params": {},
-   "start": 1404.25,
-   "dur": 8.41,
-   "media": "media/photos/101_cm_bergelson_son.jpg",
-   "aspect": 0.709
+   "type": "card",
+   "params": {
+    "title": "20 days left",
+    "sub": "13 February 1953"
+   },
+   "start": 1194.7,
+   "dur": 2.49,
+   "aspect": 1.5
   },
   {
    "id": 102,
    "type": "card",
    "params": {
-    "title": "Joseph Yuzefovich",
-    "sub": "historian"
+    "title": "Was Stalin about to deport the Jews?",
+    "sub": ""
    },
-   "start": 1412.66,
-   "dur": 8.0,
+   "start": 1197.19,
+   "dur": 8.26,
    "aspect": 1.5
   },
   {
    "id": 103,
    "type": "card",
    "params": {
-    "title": "More than 2,000 blows",
-    "sub": "He never confessed"
+    "title": "What the memoirs claim",
+    "sub": "lists, barracks, railway carriages"
    },
-   "start": 1420.66,
-   "dur": 8.921,
+   "start": 1205.45,
+   "dur": 3.177,
    "aspect": 1.5
   },
   {
+   "id": "103b",
+   "type": "foot",
+   "params": {},
+   "start": 1208.627,
+   "dur": 3.177,
+   "media": "media/clips/doctors_en_clip_103b_tito56mp4_270_0_56407.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "103c",
+   "type": "foot",
+   "params": {},
+   "start": 1211.804,
+   "dur": 3.177,
+   "media": "media/clips/doctors_en_clip_103c_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "103d",
+   "type": "foot",
+   "params": {},
+   "start": 1214.981,
+   "dur": 3.177,
+   "media": "media/clips/doctors_en_clip_103d_mayday58mp4_5220_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "103e",
+   "type": "foot",
+   "params": {},
+   "start": 1218.158,
+   "dur": 3.177,
+   "media": "media/clips/doctors_en_clip_103e_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "103f",
+   "type": "foot",
+   "params": {},
+   "start": 1221.335,
+   "dur": 3.175,
+   "media": "media/clips/doctors_en_clip_103f_mayday58mp4_5280_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
    "id": 104,
-   "type": "spot",
+   "type": "card",
    "params": {
-    "name": "Solomon Lozovsky"
+    "title": "No written order found",
+    "sub": "since the archives opened"
    },
-   "start": 1429.581,
-   "dur": 8.685,
-   "media": "media/photos/104_cm_lozovsky26.jpg",
-   "aspect": 0.7
+   "start": 1224.51,
+   "dur": 4.313,
+   "aspect": 1.5
   },
   {
    "id": "104b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 1438.266,
-   "dur": 8.685,
-   "media": "media/photos/104b_cm_lozovsky_order49.jpg",
-   "aspect": 0.8
+   "start": 1228.823,
+   "dur": 4.313,
+   "media": "media/clips/doctors_en_clip_104b_pharm46mp4_3390_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "104c",
+   "type": "foot",
+   "params": {},
+   "start": 1233.136,
+   "dur": 4.314,
+   "media": "media/clips/doctors_en_clip_104c_pharm46mp4_3420_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 105,
    "type": "card",
    "params": {
-    "title": "26 June 1952",
-    "sub": "The experts: incomplete and insufficient"
+    "title": "Gennady Kostyrchenko · Zhores Medvedev",
+    "sub": "no plan"
    },
-   "start": 1446.951,
-   "dur": 10.32,
+   "start": 1237.45,
+   "dur": 5.36,
    "aspect": 1.5
   },
   {
-   "id": 106,
+   "id": "105b",
    "type": "foot",
    "params": {},
-   "start": 1457.271,
-   "dur": 6.41,
-   "media": "media/clips/golda_en_clip_106_teh330mp4_4380_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1242.81,
+   "dur": 5.36,
+   "media": "media/clips/doctors_en_clip_105b_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "105c",
+   "type": "foot",
+   "params": {},
+   "start": 1248.17,
+   "dur": 5.36,
+   "media": "media/clips/doctors_en_clip_105c_mayday58mp4_3240_0_95187.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "105d",
+   "type": "foot",
+   "params": {},
+   "start": 1253.53,
+   "dur": 5.36,
+   "media": "media/clips/doctors_en_clip_105d_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 106,
+   "type": "card",
+   "params": {
+    "title": "Certain",
+    "sub": "the campaign, the arrests, the letter, the fear"
+   },
+   "start": 1258.89,
+   "dur": 6.153,
+   "aspect": 1.5
   },
   {
    "id": "106b",
    "type": "foot",
    "params": {},
-   "start": 1463.681,
-   "dur": 6.41,
-   "media": "media/clips/golda_en_clip_106b_teh330mp4_4474_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1265.043,
+   "dur": 6.153,
+   "media": "media/clips/doctors_en_clip_106b_mayday58mp4_5340_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "106c",
+   "type": "foot",
+   "params": {},
+   "start": 1271.196,
+   "dur": 6.154,
+   "media": "media/clips/doctors_en_clip_106c_nixussr59mp4_210_0_56849.mp4",
+   "aspect": 1.499
   },
   {
    "id": 107,
-   "type": "photo",
-   "params": {},
-   "start": 1470.091,
-   "dur": 8.41,
-   "media": "media/photos/107_cm_lozovsky_order49.jpg",
-   "aspect": 0.8
-  },
-  {
-   "id": "107b",
-   "type": "foot",
-   "params": {},
-   "start": 1478.501,
-   "dur": 8.41,
-   "media": "media/clips/golda_en_clip_107b_teh330mp4_4680_0_24129.mp4",
-   "aspect": 1.468
+   "type": "card",
+   "params": {
+    "title": "The clock ran out",
+    "sub": ""
+   },
+   "start": 1277.35,
+   "dur": 8.36,
+   "aspect": 1.5
   },
   {
    "id": 108,
    "type": "card",
    "params": {
-    "title": "Decided in advance",
-    "sub": ""
+    "title": "5 days left",
+    "sub": "28 February 1953"
    },
-   "start": 1486.911,
-   "dur": 4.98,
+   "start": 1285.71,
+   "dur": 2.08,
    "aspect": 1.5
   },
   {
    "id": 109,
-   "type": "foot",
-   "params": {},
-   "start": 1491.891,
-   "dur": 5.59,
-   "media": "media/clips/golda_en_clip_109_teh330mp4_2695_0_24129.mp4",
-   "aspect": 1.468
+   "type": "card",
+   "params": {
+    "title": "Everything in place",
+    "sub": "end of February 1953"
+   },
+   "start": 1287.79,
+   "dur": 5.42,
+   "aspect": 1.5
   },
   {
    "id": "109b",
    "type": "foot",
    "params": {},
-   "start": 1497.481,
-   "dur": 5.59,
-   "media": "media/clips/golda_en_clip_109b_teh330mp4_3246_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1293.21,
+   "dur": 5.42,
+   "media": "media/clips/doctors_en_clip_109b_mayday58mp4_4655_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "109c",
+   "type": "foot",
+   "params": {},
+   "start": 1298.63,
+   "dur": 5.42,
+   "media": "media/clips/doctors_en_clip_109c_mayday58mp4_3480_0_95187.mp4",
+   "aspect": 1.499
   },
   {
    "id": 110,
    "type": "card",
    "params": {
-    "title": "18 July 1952",
-    "sub": "Thirteen sentenced to death"
+    "title": "28 February 1953",
+    "sub": "a film in the Kremlin"
    },
-   "start": 1503.071,
-   "dur": 7.52,
+   "start": 1304.05,
+   "dur": 4.397,
    "aspect": 1.5
+  },
+  {
+   "id": "110b",
+   "type": "photo",
+   "params": {},
+   "start": 1308.447,
+   "dur": 4.397,
+   "media": "media/photos/110b_cm_beria.jpg",
+   "aspect": 0.781
+  },
+  {
+   "id": "110c",
+   "type": "foot",
+   "params": {},
+   "start": 1312.844,
+   "dur": 4.396,
+   "media": "media/clips/doctors_en_clip_110c_mayday58mp4_10800_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 111,
    "type": "card",
    "params": {
-    "title": "Exile",
-    "sub": "Lina Stern was spared"
+    "title": "Kuntsevo",
+    "sub": "Stalin's dacha outside Moscow"
    },
-   "start": 1510.591,
-   "dur": 10.76,
+   "start": 1317.24,
+   "dur": 4.55,
    "aspect": 1.5
+  },
+  {
+   "id": "111b",
+   "type": "foot",
+   "params": {},
+   "start": 1321.79,
+   "dur": 4.55,
+   "media": "media/clips/doctors_en_clip_111b_mayday58mp4_7250_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "111c",
+   "type": "foot",
+   "params": {},
+   "start": 1326.34,
+   "dur": 4.55,
+   "media": "media/clips/doctors_en_clip_111c_mayday58mp4_7300_0_95187.mp4",
+   "aspect": 1.475
   },
   {
    "id": 112,
    "type": "card",
    "params": {
-    "title": "12 August 1952",
-    "sub": "The Lubyanka, Moscow"
+    "title": "1 March 1953",
+    "sub": "early morning"
    },
-   "start": 1521.351,
-   "dur": 6.84,
+   "start": 1330.89,
+   "dur": 7.96,
    "aspect": 1.5
   },
   {
    "id": 113,
    "type": "card",
    "params": {
-    "title": "Peretz Markish",
-    "sub": "poet"
+    "title": "4 days left",
+    "sub": "1 March 1953"
    },
-   "start": 1528.191,
-   "dur": 2.39,
+   "start": 1338.85,
+   "dur": 2.34,
    "aspect": 1.5
   },
   {
    "id": 114,
-   "type": "photo",
+   "type": "card",
+   "params": {
+    "title": "Nobody goes in",
+    "sub": "unless he calls"
+   },
+   "start": 1341.19,
+   "dur": 3.673,
+   "aspect": 1.5
+  },
+  {
+   "id": "114b",
+   "type": "foot",
    "params": {},
-   "start": 1530.581,
-   "dur": 2.29,
-   "media": "media/photos/114_cm_bergelson_son.jpg",
-   "aspect": 0.709
+   "start": 1344.863,
+   "dur": 3.673,
+   "media": "media/clips/doctors_en_clip_114b_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "114c",
+   "type": "foot",
+   "params": {},
+   "start": 1348.536,
+   "dur": 3.674,
+   "media": "media/clips/doctors_en_clip_114c_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 115,
    "type": "card",
    "params": {
-    "title": "Leib Kvitko",
-    "sub": "poet"
+    "title": "Late evening",
+    "sub": "someone finally goes in"
    },
-   "start": 1532.871,
-   "dur": 3.78,
+   "start": 1352.21,
+   "dur": 3.967,
    "aspect": 1.5
   },
   {
-   "id": 116,
-   "type": "photo",
+   "id": "115b",
+   "type": "foot",
    "params": {},
-   "start": 1536.651,
-   "dur": 1.89,
-   "media": "media/photos/116_cm_zuskin_dybbuk.jpg",
-   "aspect": 0.839
+   "start": 1356.177,
+   "dur": 3.967,
+   "media": "media/clips/doctors_en_clip_115b_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "115c",
+   "type": "foot",
+   "params": {},
+   "start": 1360.144,
+   "dur": 3.966,
+   "media": "media/clips/doctors_en_clip_115c_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 116,
+   "type": "card",
+   "params": {
+    "title": "A massive stroke",
+    "sub": ""
+   },
+   "start": 1364.11,
+   "dur": 6.94,
+   "aspect": 1.5
   },
   {
    "id": 117,
+   "type": "card",
+   "params": {
+    "title": "The doctors",
+    "sub": "were not called straight away"
+   },
+   "start": 1371.05,
+   "dur": 5.127,
+   "aspect": 1.5
+  },
+  {
+   "id": "117b",
    "type": "photo",
    "params": {},
-   "start": 1538.541,
-   "dur": 5.63,
-   "media": "media/photos/117_cm_lozovsky26.jpg",
-   "aspect": 0.7
+   "start": 1376.177,
+   "dur": 5.127,
+   "media": "media/photos/117b_cm_beria.jpg",
+   "aspect": 0.781
+  },
+  {
+   "id": "117c",
+   "type": "foot",
+   "params": {},
+   "start": 1381.304,
+   "dur": 5.126,
+   "media": "media/clips/doctors_en_clip_117c_mayday58mp4_7350_0_95187.mp4",
+   "aspect": 1.475
   },
   {
    "id": 118,
+   "type": "card",
+   "params": {
+    "title": "2 March 1953",
+    "sub": "the doctors arrive"
+   },
+   "start": 1386.43,
+   "dur": 6.22,
+   "aspect": 1.5
+  },
+  {
+   "id": "118b",
    "type": "photo",
    "params": {},
-   "start": 1544.171,
-   "dur": 6.91,
-   "media": "media/photos/118_cm_feffer_c.jpg",
-   "aspect": 0.652
+   "start": 1392.65,
+   "dur": 6.22,
+   "media": "media/photos/118b_cm_beria.jpg",
+   "aspect": 0.781
   },
   {
    "id": 119,
-   "type": "photo",
+   "type": "card",
+   "params": {
+    "title": "Vladimir Vinogradov",
+    "sub": "Stalin's doctor, in a prison cell"
+   },
+   "start": 1398.87,
+   "dur": 4.56,
+   "aspect": 1.5
+  },
+  {
+   "id": "119b",
+   "type": "foot",
    "params": {},
-   "start": 1551.081,
-   "dur": 14.48,
-   "media": "media/photos/119_cm_einstein_feffer_mikhoels43.jpg",
-   "aspect": 1.633
+   "start": 1403.43,
+   "dur": 4.56,
+   "media": "media/clips/doctors_en_clip_119b_pharm46mp4_5580_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "119c",
+   "type": "foot",
+   "params": {},
+   "start": 1407.99,
+   "dur": 4.56,
+   "media": "media/clips/doctors_en_clip_119c_pharm46mp4_3510_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "119d",
+   "type": "foot",
+   "params": {},
+   "start": 1412.55,
+   "dur": 4.56,
+   "media": "media/clips/doctors_en_clip_119d_pharm46mp4_3570_0_56669.mp4",
+   "aspect": 1.336
   },
   {
    "id": 120,
    "type": "card",
    "params": {
-    "title": "The Night of the Murdered Poets",
-    "sub": ""
+    "title": "Yakov Rapoport",
+    "sub": "questioned about a dying man's breathing"
    },
-   "start": 1565.561,
-   "dur": 11.52,
+   "start": 1417.11,
+   "dur": 5.04,
    "aspect": 1.5
   },
   {
-   "id": 121,
-   "type": "photo",
-   "params": {},
-   "start": 1577.081,
-   "dur": 5.425,
-   "media": "media/photos/121_cm_ehrenburg46.jpg",
-   "aspect": 0.675
-  },
-  {
-   "id": "121b",
-   "type": "photo",
-   "params": {},
-   "start": 1582.506,
-   "dur": 5.425,
-   "media": "media/photos/121b_cm_bergelson_son.jpg",
-   "aspect": 0.709
-  },
-  {
-   "id": "121c",
-   "type": "photo",
-   "params": {},
-   "start": 1587.931,
-   "dur": 5.425,
-   "media": "media/photos/121c_cm_feffer_c.jpg",
-   "aspect": 0.652
-  },
-  {
-   "id": "121d",
+   "id": "120b",
    "type": "foot",
    "params": {},
-   "start": 1593.356,
-   "dur": 5.425,
-   "media": "media/clips/golda_en_clip_121d_teh330mp4_3426_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1422.15,
+   "dur": 5.04,
+   "media": "media/clips/doctors_en_clip_120b_pharm46mp4_3630_0_56669.mp4",
+   "aspect": 1.336
+  },
+  {
+   "id": "120c",
+   "type": "foot",
+   "params": {},
+   "start": 1427.19,
+   "dur": 5.04,
+   "media": "media/clips/doctors_en_clip_120c_mayday58mp4_4655_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "120d",
+   "type": "foot",
+   "params": {},
+   "start": 1432.23,
+   "dur": 5.04,
+   "media": "media/clips/doctors_en_clip_120d_mayday58mp4_3540_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "120e",
+   "type": "foot",
+   "params": {},
+   "start": 1437.27,
+   "dur": 5.04,
+   "media": "media/clips/doctors_en_clip_120e_pharm46mp4_4680_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 121,
+   "type": "card",
+   "params": {
+    "title": "3 days left",
+    "sub": "2 March 1953"
+   },
+   "start": 1442.31,
+   "dur": 5.32,
+   "aspect": 1.5
   },
   {
    "id": 122,
-   "type": "photo",
-   "params": {},
-   "start": 1598.781,
-   "dur": 6.397,
-   "media": "media/photos/122_cm_ehrenburg46.jpg",
-   "aspect": 0.675
+   "type": "card",
+   "params": {
+    "title": "Leeches, injections, oxygen",
+    "sub": ""
+   },
+   "start": 1447.63,
+   "dur": 4.467,
+   "aspect": 1.5
   },
   {
    "id": "122b",
    "type": "foot",
    "params": {},
-   "start": 1605.178,
-   "dur": 6.397,
-   "media": "media/clips/golda_en_clip_122b_teh330mp4_3835_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1452.097,
+   "dur": 4.467,
+   "media": "media/clips/doctors_en_clip_122b_pharm46mp4_4620_0_56669.mp4",
+   "aspect": 1.336
   },
   {
    "id": "122c",
    "type": "foot",
    "params": {},
-   "start": 1611.575,
-   "dur": 6.396,
-   "media": "media/clips/golda_en_clip_122c_teh330mp4_4135_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1456.564,
+   "dur": 4.466,
+   "media": "media/clips/doctors_en_clip_122c_pharm46mp4_480_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 123,
-   "type": "foot",
-   "params": {},
-   "start": 1617.971,
-   "dur": 7.97,
-   "media": "media/clips/golda_en_clip_123_teh330mp4_4617_0_24129.mp4",
-   "aspect": 1.468
+   "type": "card",
+   "params": {
+    "title": "Svetlana Alliluyeva",
+    "sub": "Stalin's daughter, at his bedside"
+   },
+   "start": 1461.03,
+   "dur": 6.17,
+   "aspect": 1.5
   },
   {
    "id": "123b",
    "type": "photo",
    "params": {},
-   "start": 1625.941,
-   "dur": 7.97,
-   "media": "media/photos/123b_cm_golda_moscow48.jpg",
-   "aspect": 1.314
+   "start": 1467.2,
+   "dur": 6.17,
+   "media": "media/photos/123b_cm_stalin_svetlana35.jpg",
+   "aspect": 1.281
   },
   {
    "id": 124,
+   "type": "spot",
+   "params": {
+    "name": "Lavrentiy Beria"
+   },
+   "start": 1473.37,
+   "dur": 5.6,
+   "media": "media/photos/124_cm_beria.jpg",
+   "aspect": 0.781
+  },
+  {
+   "id": "124b",
    "type": "photo",
-   "params": {},
-   "start": 1633.911,
-   "dur": 16.02,
-   "media": "media/photos/124_cm_mikhoels38.jpg",
-   "aspect": 0.665
+   "params": {
+    "closeup": "1"
+   },
+   "start": 1478.97,
+   "dur": 5.6,
+   "media": "media/photos/124_cm_beria.jpg",
+   "aspect": 0.781
   },
   {
    "id": 125,
-   "type": "photo",
-   "params": {},
-   "start": 1649.931,
-   "dur": 7.087,
-   "media": "media/photos/125_cm_mikhoels36.jpg",
-   "aspect": 0.787
+   "type": "card",
+   "params": {
+    "title": "5 March 1953, 21:50",
+    "sub": "Joseph Stalin dies"
+   },
+   "start": 1484.57,
+   "dur": 2.66,
+   "aspect": 1.5
   },
   {
    "id": "125b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 1657.018,
-   "dur": 7.087,
-   "media": "media/photos/125b_cm_crowd_c2.jpg",
-   "aspect": 1.164
+   "start": 1487.23,
+   "dur": 2.66,
+   "media": "media/clips/doctors_en_clip_125b_maymoscow45m_802_0_58412.mp4",
+   "aspect": 1.488
   },
   {
    "id": "125c",
    "type": "foot",
    "params": {},
-   "start": 1664.105,
-   "dur": 7.086,
-   "media": "media/clips/golda_en_clip_125c_teh330mp4_4447_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1489.89,
+   "dur": 2.66,
+   "media": "media/clips/doctors_en_clip_125c_mayday58mp4_3600_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "125d",
+   "type": "foot",
+   "params": {},
+   "start": 1492.55,
+   "dur": 2.66,
+   "media": "media/clips/doctors_en_clip_125d_mayday58mp4_3660_0_95187.mp4",
+   "aspect": 1.485
   },
   {
    "id": 126,
    "type": "card",
    "params": {
-    "title": "13 January 1953",
-    "sub": "The Doctors' Plot"
+    "title": "6 March 1953",
+    "sub": "the country is told"
    },
-   "start": 1671.191,
-   "dur": 17.4,
+   "start": 1495.21,
+   "dur": 4.467,
    "aspect": 1.5
   },
   {
-   "id": 127,
-   "type": "photo",
+   "id": "126b",
+   "type": "foot",
    "params": {},
-   "start": 1688.591,
-   "dur": 21.2,
-   "media": "media/photos/127_cm_ehrenburg46.jpg",
-   "aspect": 0.675
+   "start": 1499.677,
+   "dur": 4.467,
+   "media": "media/clips/doctors_en_clip_126b_mayday58mp4_9560_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "126c",
+   "type": "foot",
+   "params": {},
+   "start": 1504.144,
+   "dur": 4.466,
+   "media": "media/clips/doctors_en_clip_126c_mayday58mp4_5400_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 127,
+   "type": "card",
+   "params": {
+    "title": "9 March 1953",
+    "sub": "the funeral on Red Square"
+   },
+   "start": 1508.61,
+   "dur": 2.543,
+   "aspect": 1.5
+  },
+  {
+   "id": "127b",
+   "type": "foot",
+   "params": {},
+   "start": 1511.153,
+   "dur": 2.543,
+   "media": "media/clips/doctors_en_clip_127b_maymoscow45m_802_0_58412.mp4",
+   "aspect": 1.488
+  },
+  {
+   "id": "127c",
+   "type": "foot",
+   "params": {},
+   "start": 1513.696,
+   "dur": 2.543,
+   "media": "media/clips/doctors_en_clip_127c_mayday58mp4_9620_0_95187.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "127d",
+   "type": "foot",
+   "params": {},
+   "start": 1516.239,
+   "dur": 2.543,
+   "media": "media/clips/doctors_en_clip_127d_mayday58mp4_10800_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "127e",
+   "type": "foot",
+   "params": {},
+   "start": 1518.782,
+   "dur": 2.543,
+   "media": "media/clips/doctors_en_clip_127e_mayday58mp4_3240_0_95187.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "127f",
+   "type": "foot",
+   "params": {},
+   "start": 1521.325,
+   "dur": 2.545,
+   "media": "media/clips/doctors_en_clip_127f_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 128,
    "type": "card",
    "params": {
-    "title": "February 1953",
-    "sub": "Moscow breaks off relations with Israel"
+    "title": "To weep",
+    "sub": "or to breathe again"
    },
-   "start": 1709.791,
-   "dur": 15.04,
+   "start": 1523.87,
+   "dur": 5.95,
    "aspect": 1.5
   },
   {
-   "id": 129,
+   "id": "128b",
    "type": "foot",
    "params": {},
-   "start": 1724.831,
-   "dur": 6.97,
-   "media": "media/clips/golda_en_clip_129_teh330mp4_3484_0_24129.mp4",
-   "aspect": 1.468
+   "start": 1529.82,
+   "dur": 5.95,
+   "media": "media/clips/doctors_en_clip_128b_mayday58mp4_5460_0_95187.mp4",
+   "aspect": 1.478
   },
   {
-   "id": "129b",
-   "type": "foot",
-   "params": {},
-   "start": 1731.801,
-   "dur": 6.97,
-   "media": "media/clips/golda_en_clip_129b_teh330mp4_3584_0_24129.mp4",
-   "aspect": 1.468
+   "id": 129,
+   "type": "card",
+   "params": {
+    "title": "The clock had stopped",
+    "sub": ""
+   },
+   "start": 1535.77,
+   "dur": 6.72,
+   "aspect": 1.5
   },
   {
    "id": 130,
+   "type": "card",
+   "params": {
+    "title": "No plot",
+    "sub": "the review's finding"
+   },
+   "start": 1542.49,
+   "dur": 4.72,
+   "aspect": 1.5
+  },
+  {
+   "id": "130b",
    "type": "photo",
    "params": {},
-   "start": 1738.771,
-   "dur": 20.0,
-   "media": "media/photos/130_cm_mikhoels43_c.jpg",
-   "aspect": 0.622
+   "start": 1547.21,
+   "dur": 4.72,
+   "media": "media/photos/130b_cm_beria.jpg",
+   "aspect": 0.781
+  },
+  {
+   "id": "130c",
+   "type": "foot",
+   "params": {},
+   "start": 1551.93,
+   "dur": 4.72,
+   "media": "media/clips/doctors_en_clip_130c_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 131,
-   "type": "photo",
-   "params": {},
-   "start": 1758.771,
-   "dur": 10.01,
-   "media": "media/photos/131_cm_polina36.jpg",
-   "aspect": 0.705
+   "type": "card",
+   "params": {
+    "title": "3 April 1953",
+    "sub": "the doctors released"
+   },
+   "start": 1556.65,
+   "dur": 5.61,
+   "aspect": 1.5
   },
   {
    "id": "131b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 1768.781,
-   "dur": 10.01,
-   "media": "media/photos/131b_cm_lozovsky26.jpg",
-   "aspect": 0.7
+   "start": 1562.26,
+   "dur": 5.61,
+   "media": "media/clips/doctors_en_clip_131b_mayday58mp4_6460_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 132,
-   "type": "photo",
-   "params": {},
-   "start": 1778.791,
-   "dur": 9.357,
-   "media": "media/photos/132_cm_grossman41.jpg",
-   "aspect": 0.726
+   "type": "card",
+   "params": {
+    "title": "“Without any lawful basis”",
+    "sub": ""
+   },
+   "start": 1567.87,
+   "dur": 5.54,
+   "aspect": 1.5
   },
   {
    "id": "132b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 1788.148,
-   "dur": 9.356,
-   "media": "media/photos/132b_cm_ehrenburg46.jpg",
-   "aspect": 0.675
+   "start": 1573.41,
+   "dur": 5.54,
+   "media": "media/clips/doctors_en_clip_132b_pharm46mp4_1555_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 133,
-   "type": "photo",
+   "type": "card",
+   "params": {
+    "title": "Murderers in January",
+    "sub": "innocent in April"
+   },
+   "start": 1578.95,
+   "dur": 4.86,
+   "aspect": 1.5
+  },
+  {
+   "id": "133b",
+   "type": "foot",
    "params": {},
-   "start": 1797.504,
-   "dur": 10.393,
-   "media": "media/photos/133_loc_golda_uja73.jpg",
-   "aspect": 0.681
+   "start": 1583.81,
+   "dur": 4.86,
+   "media": "media/clips/doctors_en_clip_133b_mayday58mp4_5520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "133c",
+   "type": "foot",
+   "params": {},
+   "start": 1588.67,
+   "dur": 4.86,
+   "media": "media/clips/doctors_en_clip_133c_mayday58mp4_6520_0_95187.mp4",
+   "aspect": 1.475
   },
   {
    "id": 134,
-   "type": "foot",
-   "params": {},
-   "start": 1807.897,
-   "dur": 10.22,
-   "media": "media/clips/golda_en_clip_134_egypt56mp4_280_0_82707.mp4",
-   "aspect": 1.325
+   "type": "card",
+   "params": {
+    "title": "6 April 1953",
+    "sub": "Pravda names Ryumin"
+   },
+   "start": 1593.53,
+   "dur": 4.985,
+   "aspect": 1.5
   },
   {
    "id": "134b",
    "type": "foot",
    "params": {},
-   "start": 1818.117,
-   "dur": 10.221,
-   "media": "media/clips/golda_en_clip_134b_egypt56mp4_560_0_82707.mp4",
-   "aspect": 1.325
+   "start": 1598.515,
+   "dur": 4.985,
+   "media": "media/clips/doctors_en_clip_134b_pharm46mp4_1555_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "134c",
+   "type": "foot",
+   "params": {},
+   "start": 1603.5,
+   "dur": 4.985,
+   "media": "media/clips/doctors_en_clip_134c_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "134d",
+   "type": "foot",
+   "params": {},
+   "start": 1608.485,
+   "dur": 4.985,
+   "media": "media/clips/doctors_en_clip_134d_pharm46mp4_1555_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 135,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Rally for Soviet Jews",
-    "orig": "New York",
-    "sub": "1980"
+    "title": "Order of Lenin",
+    "sub": "cancelled"
    },
-   "start": 1828.337,
-   "dur": 6.38,
-   "media": "media/photos/135_loc_freesovjews80a.jpg",
-   "aspect": 1.471
-  },
-  {
-   "id": "135b",
-   "type": "photo",
-   "params": {},
-   "start": 1834.717,
-   "dur": 6.38,
-   "media": "media/photos/135b_loc_freesovjews80c.jpg",
-   "aspect": 0.679
-  },
-  {
-   "id": "135c",
-   "type": "photo",
-   "params": {},
-   "start": 1841.097,
-   "dur": 6.38,
-   "media": "media/photos/135c_loc_freesovjews80b.jpg",
-   "aspect": 1.473
+   "start": 1613.47,
+   "dur": 8.36,
+   "aspect": 1.5
   },
   {
    "id": 136,
-   "type": "photo",
+   "type": "card",
    "params": {
-    "cap": "Outside the Choral Synagogue",
-    "orig": "Moscow",
-    "sub": "October 1948"
+    "title": "Lydia Timashuk",
+    "sub": "said she had only reported the heart test"
    },
-   "start": 1847.477,
-   "dur": 8.36,
-   "media": "media/photos/136_cm_golda_moscow48.jpg",
-   "aspect": 1.314
+   "start": 1621.83,
+   "dur": 4.147,
+   "aspect": 1.5
   },
   {
    "id": "136b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 1855.837,
-   "dur": 8.36,
-   "media": "media/photos/136b_cm_crowd_c1.jpg",
-   "aspect": 1.085
+   "start": 1625.977,
+   "dur": 4.147,
+   "media": "media/clips/doctors_en_clip_136b_pharm46mp4_5580_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "136c",
+   "type": "foot",
+   "params": {},
+   "start": 1630.124,
+   "dur": 4.147,
+   "media": "media/clips/doctors_en_clip_136c_pharm46mp4_5110_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "136d",
+   "type": "foot",
+   "params": {},
+   "start": 1634.271,
+   "dur": 4.149,
+   "media": "media/clips/doctors_en_clip_136d_pharm46mp4_5360_0_56669.mp4",
+   "aspect": 1.333
   },
   {
    "id": 137,
+   "type": "card",
+   "params": {
+    "title": "Mikhail Ryumin",
+    "sub": "shot, July 1954"
+   },
+   "start": 1638.42,
+   "dur": 4.927,
+   "aspect": 1.5
+  },
+  {
+   "id": "137b",
+   "type": "foot",
+   "params": {},
+   "start": 1643.347,
+   "dur": 4.927,
+   "media": "media/clips/doctors_en_clip_137b_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "137c",
+   "type": "foot",
+   "params": {},
+   "start": 1648.274,
+   "dur": 4.926,
+   "media": "media/clips/doctors_en_clip_137c_mayday58mp4_4655_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 138,
+   "type": "card",
+   "params": {
+    "title": "Viktor Abakumov",
+    "sub": "shot, December 1954"
+   },
+   "start": 1653.2,
+   "dur": 5.537,
+   "aspect": 1.5
+  },
+  {
+   "id": "138b",
    "type": "photo",
    "params": {},
-   "start": 1864.197,
-   "dur": 14.34,
-   "media": "media/photos/137_cm_crowd_c2.jpg",
-   "aspect": 1.164
+   "start": 1658.737,
+   "dur": 5.537,
+   "media": "media/photos/138b_cm_beria.jpg",
+   "aspect": 0.781
+  },
+  {
+   "id": "138c",
+   "type": "foot",
+   "params": {},
+   "start": 1664.274,
+   "dur": 5.536,
+   "media": "media/clips/doctors_en_clip_138c_mayday58mp4_10800_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 139,
+   "type": "card",
+   "params": {
+    "title": "Vinogradov · Vovsi",
+    "sub": "back at work"
+   },
+   "start": 1669.81,
+   "dur": 4.34,
+   "aspect": 1.5
+  },
+  {
+   "id": "139b",
+   "type": "foot",
+   "params": {},
+   "start": 1674.15,
+   "dur": 4.34,
+   "media": "media/clips/doctors_en_clip_139b_pharm46mp4_540_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "139c",
+   "type": "foot",
+   "params": {},
+   "start": 1678.49,
+   "dur": 4.34,
+   "media": "media/clips/doctors_en_clip_139c_pharm46mp4_600_0_56669.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": 140,
+   "type": "card",
+   "params": {
+    "title": "Yakov Etinger",
+    "sub": "died in his cell, 2 March 1951"
+   },
+   "start": 1682.83,
+   "dur": 7.34,
+   "aspect": 1.5
+  },
+  {
+   "id": 141,
+   "type": "card",
+   "params": {
+    "title": "February 1956",
+    "sub": "Khrushchev's secret speech"
+   },
+   "start": 1690.17,
+   "dur": 5.307,
+   "aspect": 1.5
+  },
+  {
+   "id": "141b",
+   "type": "foot",
+   "params": {},
+   "start": 1695.477,
+   "dur": 5.307,
+   "media": "media/clips/doctors_en_clip_141b_nixussr59mp4_420_0_56849.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "141c",
+   "type": "foot",
+   "params": {},
+   "start": 1700.784,
+   "dur": 5.306,
+   "media": "media/clips/doctors_en_clip_141c_nixussr59mp4_480_0_56849.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": 142,
+   "type": "card",
+   "params": {
+    "title": "What was Stalin doing",
+    "sub": "in those 51 days?"
+   },
+   "start": 1706.09,
+   "dur": 6.38,
+   "aspect": 1.5
+  },
+  {
+   "id": 143,
+   "type": "card",
+   "params": {
+    "title": "“Every Jewish nationalist",
+    "sub": "is an American agent”"
+   },
+   "start": 1712.47,
+   "dur": 4.772,
+   "aspect": 1.5
+  },
+  {
+   "id": "143b",
+   "type": "photo",
+   "params": {},
+   "start": 1717.242,
+   "dur": 4.772,
+   "media": "media/photos/143b_cm_stalin_potsdam45.jpg",
+   "aspect": 1.282
+  },
+  {
+   "id": "143c",
+   "type": "foot",
+   "params": {},
+   "start": 1722.014,
+   "dur": 4.772,
+   "media": "media/clips/doctors_en_clip_143c_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "143d",
+   "type": "foot",
+   "params": {},
+   "start": 1726.786,
+   "dur": 4.774,
+   "media": "media/clips/doctors_en_clip_143d_mayday58mp4_960_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 144,
+   "type": "card",
+   "params": {
+    "title": "Two million people",
+    "sub": "understood where it led"
+   },
+   "start": 1731.56,
+   "dur": 4.183,
+   "aspect": 1.5
+  },
+  {
+   "id": "144b",
+   "type": "foot",
+   "params": {},
+   "start": 1735.743,
+   "dur": 4.183,
+   "media": "media/clips/doctors_en_clip_144b_mayday58mp4_5580_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "144c",
+   "type": "foot",
+   "params": {},
+   "start": 1739.926,
+   "dur": 4.184,
+   "media": "media/clips/doctors_en_clip_144c_mayday58mp4_6580_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": 145,
+   "type": "card",
+   "params": {
+    "title": "51 days",
+    "sub": ""
+   },
+   "start": 1744.11,
+   "dur": 5.02,
+   "aspect": 1.5
+  },
+  {
+   "id": "145b",
+   "type": "foot",
+   "params": {},
+   "start": 1749.13,
+   "dur": 5.02,
+   "media": "media/clips/doctors_en_clip_145b_mayday58mp4_4120_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "145c",
+   "type": "foot",
+   "params": {},
+   "start": 1754.15,
+   "dur": 5.02,
+   "media": "media/clips/doctors_en_clip_145c_mayday58mp4_3480_0_95187.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "145d",
+   "type": "foot",
+   "params": {},
+   "start": 1759.17,
+   "dur": 5.02,
+   "media": "media/clips/doctors_en_clip_145d_mayday58mp4_3540_0_95187.mp4",
+   "aspect": 1.478
   }
  ],
  "fullscreen": true,
