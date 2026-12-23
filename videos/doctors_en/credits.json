@@ -2,7 +2,7 @@
  {
   "clip": "000",
   "footage": "mayday58.mp4",
-  "at": 324
+  "at": 354
  },
  {
   "clip": "000b",
@@ -12,17 +12,17 @@
  {
   "clip": "000c",
   "footage": "mayday58.mp4",
-  "at": 348
+  "at": 360.0
  },
  {
   "clip": "001b",
   "footage": "mayday58.mp4",
-  "at": 84
+  "at": 86
  },
  {
   "clip": "001c",
   "footage": "mayday58.mp4",
-  "at": 90.0
+  "at": 300
  },
  {
   "clip": "002b",
@@ -32,27 +32,27 @@
  {
   "clip": "003b",
   "footage": "mayday58.mp4",
-  "at": 128
+  "at": 306.0
  },
  {
   "clip": "005",
   "footage": "pharm46.mp4",
-  "at": 387
+  "at": 389.5
  },
  {
   "clip": "005b",
   "footage": "pharm46.mp4",
-  "at": 393.63
+  "at": 54
  },
  {
   "clip": "008b",
   "footage": "pharm46.mp4",
-  "at": 54
+  "at": 60.0
  },
  {
   "clip": "009b",
   "footage": "pharm46.mp4",
-  "at": 60.0
+  "at": 66.0
  },
  {
   "clip": "010b",
@@ -86,7 +86,7 @@
  {
   "clip": "012b",
   "footage": "mayday58.mp4",
-  "at": 134.0
+  "at": 312.0
  },
  {
   "clip": "012c",
@@ -96,7 +96,7 @@
  {
   "clip": "013",
   "footage": "mayday58.mp4",
-  "at": 354.0
+  "at": 956
  },
  {
   "clip": "013b",
@@ -111,22 +111,22 @@
  {
   "clip": "013d",
   "footage": "mayday58.mp4",
-  "at": 360.0
+  "at": 354
  },
  {
   "clip": "015b",
   "footage": "mayday58.mp4",
-  "at": 300
+  "at": 318.0
  },
  {
   "clip": "017b",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 460
  },
  {
   "clip": "017c",
   "footage": "mayday58.mp4",
-  "at": 460
+  "at": 1080
  },
  {
   "clip": "019b",
@@ -141,22 +141,22 @@
  {
   "clip": "020",
   "footage": "mayday58.mp4",
-  "at": 188
+  "at": 480
  },
  {
   "clip": "020b",
   "footage": "mayday58.mp4",
-  "at": 306.0
+  "at": 670.0
  },
  {
   "clip": "022b",
   "footage": "mayday58.mp4",
-  "at": 465.5
+  "at": 1052
  },
  {
   "clip": "022c",
-  "footage": "mayday58.mp4",
-  "at": 1080
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "beat": "023",
@@ -175,12 +175,12 @@
  {
   "clip": "025",
   "footage": "mayday58.mp4",
-  "at": 312.0
+  "at": 486.0
  },
  {
   "clip": "025b",
   "footage": "mayday58.mp4",
-  "at": 670.0
+  "at": 676.0
  },
  {
   "clip": "026b",
@@ -210,17 +210,17 @@
  {
   "clip": "028c",
   "footage": "pharm46.mp4",
-  "at": 66.0
+  "at": 72.0
  },
  {
   "clip": "029",
   "footage": "mayday58.mp4",
-  "at": 676.0
+  "at": 682.0
  },
  {
   "clip": "029b",
   "footage": "mayday58.mp4",
-  "at": 682.0
+  "at": 688.0
  },
  {
   "clip": "031",
@@ -240,22 +240,27 @@
  {
   "clip": "035b",
   "footage": "pharm46.mp4",
-  "at": 72.0
+  "at": 78.0
  },
  {
   "clip": "035c",
   "footage": "pharm46.mp4",
-  "at": 78.0
+  "at": 297
  },
  {
   "clip": "036",
   "footage": "pharm46.mp4",
-  "at": 387
+  "at": 389.5
  },
  {
   "clip": "036b",
   "footage": "pharm46.mp4",
-  "at": 394.61
+  "at": 303.0
+ },
+ {
+  "clip": "036c",
+  "footage": "pharm46.mp4",
+  "at": 389.5
  },
  {
   "clip": "037b",
@@ -270,67 +275,62 @@
  {
   "clip": "039b",
   "footage": "mayday58.mp4",
-  "at": 1052
+  "at": 96
  },
  {
   "clip": "039c",
   "footage": "mayday58.mp4",
-  "at": 96
+  "at": 460
  },
  {
   "clip": "042",
   "footage": "mayday58.mp4",
-  "at": 688.0
+  "at": 694.0
  },
  {
   "clip": "042b",
   "footage": "mayday58.mp4",
-  "at": 318.0
+  "at": 492.0
  },
  {
   "clip": "042c",
   "footage": "mayday58.mp4",
-  "at": 694.0
+  "at": 700.0
  },
  {
   "clip": "043b",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 1080
  },
  {
   "clip": "045b",
   "footage": "pharm46.mp4",
-  "at": 84.0
+  "at": 309.0
  },
  {
   "clip": "045c",
   "footage": "mayday58.mp4",
-  "at": 460
+  "at": 1052
  },
  {
   "clip": "046b",
   "footage": "mayday58.mp4",
-  "at": 366.0
+  "at": 360.0
  },
  {
   "clip": "046c",
-  "footage": "mayday58.mp4",
-  "at": 465.5
- },
- {
-  "clip": "046d",
-  "footage": "mayday58.mp4",
-  "at": 1080
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "clip": "047b",
   "footage": "mayday58.mp4",
-  "at": 1052
+  "at": 96
  },
  {
   "clip": "047c",
   "footage": "mayday58.mp4",
-  "at": 96
+  "at": 460
  },
  {
   "clip": "049b",
@@ -345,52 +345,47 @@
  {
   "clip": "052b",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 1080
  },
  {
   "clip": "052c",
   "footage": "mayday58.mp4",
-  "at": 460
+  "at": 1052
  },
  {
   "clip": "053b",
-  "footage": "mayday58.mp4",
-  "at": 465.5
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "clip": "053c",
   "footage": "mayday58.mp4",
-  "at": 1080
+  "at": 96
  },
  {
   "clip": "054b",
   "footage": "mayday58.mp4",
-  "at": 1052
+  "at": 460
  },
  {
   "clip": "054c",
   "footage": "mayday58.mp4",
-  "at": 962.0
- },
- {
-  "clip": "054d",
-  "footage": "mayday58.mp4",
-  "at": 324
+  "at": 354
  },
  {
   "clip": "055b",
   "footage": "mayday58.mp4",
-  "at": 96
+  "at": 1080
  },
  {
   "clip": "055c",
   "footage": "mayday58.mp4",
-  "at": 630
+  "at": 720
  },
  {
   "clip": "055d",
   "footage": "mayday58.mp4",
-  "at": 635.0
+  "at": 725.0
  },
  {
   "beat": "056b",
@@ -407,7 +402,7 @@
  {
   "clip": "057b",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 1052
  },
  {
   "clip": "057c",
@@ -417,7 +412,12 @@
  {
   "clip": "058b",
   "footage": "mayday58.mp4",
-  "at": 188
+  "at": 498.0
+ },
+ {
+  "clip": "058c",
+  "footage": "mayday58.mp4",
+  "at": 504.0
  },
  {
   "beat": "059b",
@@ -428,13 +428,13 @@
  },
  {
   "clip": "059c",
-  "footage": "mayday58.mp4",
-  "at": 460
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "clip": "059d",
   "footage": "mayday58.mp4",
-  "at": 465.5
+  "at": 96
  },
  {
   "clip": "061b",
@@ -444,7 +444,7 @@
  {
   "clip": "062b",
   "footage": "pharm46.mp4",
-  "at": 297
+  "at": 315.0
  },
  {
   "clip": "062c",
@@ -454,7 +454,7 @@
  {
   "clip": "063b",
   "footage": "pharm46.mp4",
-  "at": 303.0
+  "at": 351
  },
  {
   "clip": "066b",
@@ -464,42 +464,42 @@
  {
   "clip": "066c",
   "footage": "mayday58.mp4",
-  "at": 1080
+  "at": 460
  },
  {
   "clip": "066d",
   "footage": "mayday58.mp4",
-  "at": 348
+  "at": 360.0
  },
  {
   "clip": "067b",
   "footage": "mayday58.mp4",
-  "at": 1052
+  "at": 1080
  },
  {
   "clip": "067c",
   "footage": "mayday58.mp4",
-  "at": 720
+  "at": 730.0
  },
  {
   "clip": "067d",
   "footage": "mayday58.mp4",
-  "at": 354.0
+  "at": 956
  },
  {
   "clip": "067e",
   "footage": "mayday58.mp4",
-  "at": 96
+  "at": 1052
  },
  {
   "clip": "068b",
-  "footage": "mayday58.mp4",
-  "at": 412
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "clip": "068c",
   "footage": "mayday58.mp4",
-  "at": 360.0
+  "at": 354
  },
  {
   "beat": "069b",
@@ -518,17 +518,17 @@
  {
   "clip": "071",
   "footage": "mayday58.mp4",
-  "at": 700.0
+  "at": 706.0
  },
  {
   "clip": "071b",
   "footage": "mayday58.mp4",
-  "at": 706.0
+  "at": 712.0
  },
  {
   "clip": "072b",
   "footage": "mayday58.mp4",
-  "at": 460
+  "at": 96
  },
  {
   "clip": "073b",
@@ -548,7 +548,7 @@
  {
   "clip": "074b",
   "footage": "pharm46.mp4",
-  "at": 309.0
+  "at": 357.0
  },
  {
   "clip": "074c",
@@ -558,17 +558,17 @@
  {
   "clip": "075",
   "footage": "mayday58.mp4",
-  "at": 480
+  "at": 510.0
  },
  {
   "clip": "075b",
   "footage": "mayday58.mp4",
-  "at": 366.0
+  "at": 360.0
  },
  {
   "clip": "075c",
   "footage": "mayday58.mp4",
-  "at": 486.0
+  "at": 516.0
  },
  {
   "clip": "076b",
@@ -578,17 +578,17 @@
  {
   "clip": "077b",
   "footage": "mayday58.mp4",
-  "at": 492.0
+  "at": 522.0
  },
  {
   "clip": "077c",
   "footage": "mayday58.mp4",
-  "at": 498.0
+  "at": 528.0
  },
  {
   "clip": "079b",
   "footage": "mayday58.mp4",
-  "at": 465.5
+  "at": 460
  },
  {
   "clip": "081b",
@@ -612,8 +612,8 @@
  },
  {
   "clip": "083b",
-  "footage": "mayday58.mp4",
-  "at": 96
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "beat": "084b",
@@ -625,7 +625,7 @@
  {
   "clip": "086b",
   "footage": "mayday58.mp4",
-  "at": 504.0
+  "at": 534.0
  },
  {
   "clip": "086c",
@@ -635,27 +635,32 @@
  {
   "clip": "087b",
   "footage": "tito56.mp4",
-  "at": 3
+  "at": 27
  },
  {
   "clip": "087c",
-  "footage": "mayday58.mp4",
-  "at": 712.0
- },
- {
-  "clip": "087d",
-  "footage": "mayday58.mp4",
-  "at": 510.0
- },
- {
-  "clip": "089b",
   "footage": "tito56.mp4",
   "at": 45
  },
  {
+  "clip": "087d",
+  "footage": "mayday58.mp4",
+  "at": 540.0
+ },
+ {
+  "clip": "087e",
+  "footage": "nixussr59.mp4",
+  "at": 21
+ },
+ {
+  "clip": "089b",
+  "footage": "mayday58.mp4",
+  "at": 646
+ },
+ {
   "clip": "089c",
   "footage": "mayday58.mp4",
-  "at": 516.0
+  "at": 546.0
  },
  {
   "clip": "091b",
@@ -665,7 +670,7 @@
  {
   "clip": "091c",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 96
  },
  {
   "clip": "091d",
@@ -675,7 +680,7 @@
  {
   "clip": "092b",
   "footage": "pharm46.mp4",
-  "at": 315.0
+  "at": 363.0
  },
  {
   "clip": "092c",
@@ -690,27 +695,27 @@
  {
   "clip": "093b",
   "footage": "pharm46.mp4",
-  "at": 161.52
+  "at": 339
  },
  {
   "clip": "094b",
   "footage": "pharm46.mp4",
-  "at": 339
+  "at": 342
  },
  {
   "clip": "094c",
   "footage": "pharm46.mp4",
-  "at": 342
+  "at": 339
  },
  {
   "clip": "095b",
   "footage": "mayday58.mp4",
-  "at": 465.5
+  "at": 1080
  },
  {
   "clip": "095c",
   "footage": "mayday58.mp4",
-  "at": 1080
+  "at": 1052
  },
  {
   "beat": "096",
@@ -722,12 +727,7 @@
  {
   "clip": "097b",
   "footage": "mayday58.mp4",
-  "at": 962.0
- },
- {
-  "clip": "099b",
-  "footage": "telaviv57.mp4",
-  "at": 12
+  "at": 354
  },
  {
   "clip": "103b",
@@ -736,13 +736,13 @@
  },
  {
   "clip": "103c",
-  "footage": "mayday58.mp4",
-  "at": 1052
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "clip": "103d",
   "footage": "mayday58.mp4",
-  "at": 522.0
+  "at": 552.0
  },
  {
   "clip": "103e",
@@ -752,52 +752,57 @@
  {
   "clip": "103f",
   "footage": "mayday58.mp4",
-  "at": 528.0
+  "at": 558.0
  },
  {
   "clip": "104b",
   "footage": "pharm46.mp4",
-  "at": 339
+  "at": 342
  },
  {
   "clip": "104c",
   "footage": "pharm46.mp4",
-  "at": 342
+  "at": 339
  },
  {
   "clip": "105b",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 460
  },
  {
   "clip": "105c",
   "footage": "mayday58.mp4",
-  "at": 324
+  "at": 360.0
  },
  {
   "clip": "105d",
   "footage": "mayday58.mp4",
-  "at": 460
+  "at": 1080
  },
  {
   "clip": "106b",
   "footage": "mayday58.mp4",
-  "at": 534.0
+  "at": 564.0
  },
  {
   "clip": "106c",
-  "footage": "nixussr59.mp4",
-  "at": 21
+  "footage": "mayday58.mp4",
+  "at": 652.0
  },
  {
   "clip": "109b",
   "footage": "mayday58.mp4",
-  "at": 465.5
+  "at": 1052
  },
  {
   "clip": "109c",
   "footage": "mayday58.mp4",
-  "at": 348
+  "at": 956
+ },
+ {
+  "clip": "109d",
+  "footage": "mayday58.mp4",
+  "at": 354
  },
  {
   "beat": "110b",
@@ -808,38 +813,33 @@
  },
  {
   "clip": "110c",
-  "footage": "mayday58.mp4",
-  "at": 1080
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "clip": "111b",
   "footage": "mayday58.mp4",
-  "at": 725.0
+  "at": 735.0
  },
  {
   "clip": "111c",
   "footage": "mayday58.mp4",
-  "at": 730.0
+  "at": 740.0
  },
  {
   "clip": "114b",
-  "footage": "mayday58.mp4",
-  "at": 1052
- },
- {
-  "clip": "114c",
   "footage": "mayday58.mp4",
   "at": 96
  },
  {
   "clip": "115b",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 460
  },
  {
   "clip": "115c",
   "footage": "mayday58.mp4",
-  "at": 460
+  "at": 1080
  },
  {
   "beat": "117b",
@@ -851,7 +851,7 @@
  {
   "clip": "117c",
   "footage": "mayday58.mp4",
-  "at": 735.0
+  "at": 745.0
  },
  {
   "beat": "118b",
@@ -868,32 +868,32 @@
  {
   "clip": "119c",
   "footage": "pharm46.mp4",
-  "at": 351
+  "at": 468
  },
  {
   "clip": "119d",
   "footage": "pharm46.mp4",
-  "at": 357.0
+  "at": 511
  },
  {
   "clip": "120b",
   "footage": "pharm46.mp4",
-  "at": 363.0
+  "at": 536
  },
  {
   "clip": "120c",
   "footage": "mayday58.mp4",
-  "at": 465.5
+  "at": 1052
  },
  {
   "clip": "120d",
   "footage": "mayday58.mp4",
-  "at": 354.0
+  "at": 360.0
  },
  {
   "clip": "120e",
   "footage": "pharm46.mp4",
-  "at": 468
+  "at": 54
  },
  {
   "clip": "122b",
@@ -927,22 +927,22 @@
  {
   "clip": "125c",
   "footage": "mayday58.mp4",
-  "at": 360.0
+  "at": 956
  },
  {
   "clip": "125d",
   "footage": "mayday58.mp4",
-  "at": 366.0
+  "at": 354
  },
  {
   "clip": "126b",
   "footage": "mayday58.mp4",
-  "at": 956
+  "at": 360.0
  },
  {
   "clip": "126c",
   "footage": "mayday58.mp4",
-  "at": 540.0
+  "at": 570.0
  },
  {
   "clip": "127b",
@@ -952,27 +952,27 @@
  {
   "clip": "127c",
   "footage": "mayday58.mp4",
-  "at": 962.0
+  "at": 956
  },
  {
   "clip": "127d",
-  "footage": "mayday58.mp4",
-  "at": 1080
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "clip": "127e",
   "footage": "mayday58.mp4",
-  "at": 324
+  "at": 354
  },
  {
   "clip": "127f",
   "footage": "mayday58.mp4",
-  "at": 1052
+  "at": 96
  },
  {
   "clip": "128b",
   "footage": "mayday58.mp4",
-  "at": 546.0
+  "at": 576.0
  },
  {
   "beat": "130b",
@@ -984,12 +984,12 @@
  {
   "clip": "130c",
   "footage": "mayday58.mp4",
-  "at": 96
+  "at": 460
  },
  {
   "clip": "131b",
   "footage": "mayday58.mp4",
-  "at": 646
+  "at": 658.0
  },
  {
   "clip": "132b",
@@ -999,12 +999,12 @@
  {
   "clip": "133b",
   "footage": "mayday58.mp4",
-  "at": 552.0
+  "at": 582.0
  },
  {
   "clip": "133c",
   "footage": "mayday58.mp4",
-  "at": 652.0
+  "at": 664.0
  },
  {
   "clip": "134b",
@@ -1014,7 +1014,7 @@
  {
   "clip": "134c",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 1080
  },
  {
   "clip": "134d",
@@ -1029,22 +1029,22 @@
  {
   "clip": "136c",
   "footage": "pharm46.mp4",
-  "at": 511
+  "at": 60.0
  },
  {
   "clip": "136d",
   "footage": "pharm46.mp4",
-  "at": 536
+  "at": 66.0
  },
  {
   "clip": "137b",
   "footage": "mayday58.mp4",
-  "at": 460
+  "at": 1052
  },
  {
   "clip": "137c",
-  "footage": "mayday58.mp4",
-  "at": 465.5
+  "footage": "maymoscow45.mp4",
+  "at": 83.2
  },
  {
   "beat": "138b",
@@ -1056,17 +1056,17 @@
  {
   "clip": "138c",
   "footage": "mayday58.mp4",
-  "at": 1080
+  "at": 96
  },
  {
   "clip": "139b",
   "footage": "pharm46.mp4",
-  "at": 54
+  "at": 72.0
  },
  {
   "clip": "139c",
   "footage": "pharm46.mp4",
-  "at": 60.0
+  "at": 78.0
  },
  {
   "clip": "141b",
@@ -1088,36 +1088,36 @@
  {
   "clip": "143c",
   "footage": "mayday58.mp4",
-  "at": 1052
+  "at": 460
  },
  {
   "clip": "143d",
   "footage": "mayday58.mp4",
-  "at": 96
+  "at": 1080
  },
  {
   "clip": "144b",
   "footage": "mayday58.mp4",
-  "at": 558.0
+  "at": 588.0
  },
  {
   "clip": "144c",
   "footage": "mayday58.mp4",
-  "at": 658.0
+  "at": 670.0
  },
  {
   "clip": "145b",
   "footage": "mayday58.mp4",
-  "at": 412
+  "at": 1052
  },
  {
   "clip": "145c",
   "footage": "mayday58.mp4",
-  "at": 348
+  "at": 360.0
  },
  {
   "clip": "145d",
   "footage": "mayday58.mp4",
-  "at": 354.0
+  "at": 956
  }
 ]
