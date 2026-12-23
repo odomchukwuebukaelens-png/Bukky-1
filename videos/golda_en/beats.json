@@ -2,44 +2,39 @@
  {
   "id": 0,
   "type": "foot",
-  "params": {
-   "q": "Moscow street crowd 1940s",
-   "tag": "MOSCOW · 4 OCTOBER 1948"
-  },
+  "params": {},
   "text": "Moscow, the fourth of October 1948. It is the Jewish New Year, Rosh Hashanah. On a narrow street in the centre of the city, people have been gathering since early morning."
  },
  {
   "id": 1,
   "type": "foot",
-  "params": {
-   "q": "dense crowd street people waiting 1940s"
-  },
+  "params": {},
   "text": "By the time a black car pulls up outside the old Choral Synagogue, the street is full from one end to the other. Old men, young women, soldiers in uniform, children on their parents' shoulders."
  },
  {
   "id": 2,
   "type": "photo",
   "params": {
-   "q": "Golda Meir portrait 1940s",
-   "cap": "Golda Meyerson (later Meir)",
-   "sub": "Israel's first envoy to Moscow"
+   "cap": "Golda Meyerson",
+   "orig": "later Golda Meir",
+   "sub": "speaking in 1947"
   },
   "text": "The woman who steps out of the car is fifty years old. Her name, at the time, is Golda Meyerson. The world will later know her as Golda Meir. She is the first ambassador of the new State of Israel to the Soviet Union."
  },
  {
   "id": 3,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "crowd surging forward people waving 1940s"
+   "cap": "Outside the Choral Synagogue",
+   "orig": "Moscow",
+   "sub": "October 1948"
   },
   "text": "On a normal high holiday, a couple of thousand people come to this synagogue. That morning, by her own count, the crowd was close to fifty thousand. They pushed towards her. Some touched her coat. Some wept. And some called out in Russian: Nasha Golda. Our Golda."
  },
  {
   "id": 4,
   "type": "foot",
-  "params": {
-   "q": "Kremlin towers Moscow 1940s"
-  },
+  "params": {},
   "text": "In a country where every gathering was watched, fifty thousand people had come out onto the street, without permission, to cheer the representative of a foreign state."
  },
  {
@@ -54,36 +49,28 @@
  {
   "id": 6,
   "type": "foot",
-  "params": {
-   "q": "Moscow street winter 1940s people walking"
-  },
+  "params": {},
   "text": "Seven weeks later, the organisation that spoke for Soviet Jews was shut down. Its newspaper was closed. Its printing house went silent. Within four years, thirteen of its leaders had been shot, on a single night, in the cellar of the most feared building in Moscow."
  },
  {
   "id": 7,
   "type": "photo",
-  "params": {
-   "q": "Lubyanka building Moscow",
-   "cap": "The Lubyanka, Moscow",
-   "sub": "Headquarters of the Soviet secret police"
-  },
+  "params": {},
   "text": "So what did Stalin see in that crowd? And what did he do about it?"
  },
  {
   "id": 8,
-  "type": "gmap",
+  "type": "map",
   "params": {
-   "view": "world_moscow",
-   "title": "MOSCOW"
+   "v": "world_moscow"
   },
   "text": "To understand why one morning outside a synagogue could set off everything that followed, we have to go back a little. Because the story of that crowd does not begin in 1948. It begins with a murder, a strange alliance, and a newspaper article that almost nobody understood at the time."
  },
  {
   "id": 9,
-  "type": "foot",
+  "type": "map",
   "params": {
-   "q": "Minsk winter snow street 1940s",
-   "tag": "MINSK · 13 JANUARY 1948"
+   "v": "minsk_moscow"
   },
   "text": "The murder came first. Minsk, January 1948. Early in the morning of the thirteenth, workmen found two bodies lying in the snow on a quiet street."
  },
@@ -91,7 +78,6 @@
   "id": 10,
   "type": "spot",
   "params": {
-   "q": "Solomon Mikhoels portrait",
    "name": "Solomon Mikhoels",
    "sub": "Actor, director of the Moscow State Jewish Theatre"
   },
@@ -101,27 +87,23 @@
   "id": 11,
   "type": "photo",
   "params": {
-   "q": "Solomon Mikhoels King Lear theatre",
-   "cap": "Mikhoels as King Lear",
-   "sub": "Moscow State Jewish Theatre, 1935"
+   "cap": "Solomon Mikhoels",
+   "orig": "on tour in America",
+   "sub": "1943"
   },
   "text": "Mikhoels was an actor, and a great one. He ran the Moscow State Jewish Theatre, which performed in Yiddish. His King Lear, staged in 1935, was spoken of as one of the great performances of its time. He had won the Stalin Prize. He was a People's Artist of the USSR."
  },
  {
   "id": 12,
   "type": "foot",
-  "params": {
-   "q": "Soviet funeral procession crowd Moscow 1940s"
-  },
+  "params": {},
   "text": "The official story was a traffic accident. Mikhoels was given a state funeral. His body lay in state at his theatre, and the newspaper Pravda printed an obituary."
  },
  {
   "id": 13,
   "type": "foot",
-  "params": {
-   "q": "secret police officers NKVD 1940s men in coats"
-  },
-  "text": "But it was not an accident. Mikhoels had been killed by officers of the Soviet state security service, the MGB, who then staged the scene to look like a car crash. Historians have argued about whether the order came from Stalin himself or from his security chiefs. Two weeks later, Lavrentiy Tsanava, the security chief of Soviet Belarus, who had overseen the operation, was secretly given the Order of Lenin."
+  "params": {},
+  "text": "But it was not an accident. Mikhoels had been killed by officers of the Soviet state security service, the MGB, who then staged the scene to look like a car crash. Historians have argued about whether the order came from Stalin himself or from his security chiefs. That October, Lavrentiy Tsanava, the security chief of Soviet Belarus, who had overseen the operation, was quietly given the Order of Lenin, by a decree that was never published."
  },
  {
   "id": 14,
@@ -136,42 +118,33 @@
  {
   "id": 15,
   "type": "foot",
-  "params": {
-   "q": "Soviet Jews 1940s people street portrait"
-  },
+  "params": {},
   "text": "Why would the Soviet state murder its most celebrated Jewish artist? To answer that, you need to know what Mikhoels had been doing for the past six years. And it starts in the darkest months of the Second World War."
  },
  {
   "id": 16,
   "type": "foot",
-  "params": {
-   "q": "Soviet soldiers war 1942 front"
-  },
+  "params": {},
   "text": "In 1942, with German armies deep inside the Soviet Union, Stalin's government set up a body called the Jewish Anti-Fascist Committee. Mikhoels was its chairman."
  },
  {
   "id": 17,
   "type": "foot",
-  "params": {
-   "q": "New York rally crowd 1943"
-  },
+  "params": {},
   "text": "Its job was propaganda, and money. The Soviet Union needed the support of the West, and especially of Jews in America and Britain. So in 1943, Mikhoels and the poet Itzik Feffer were sent on a tour that lasted seven months, through the United States, Mexico, Canada and Britain."
  },
  {
   "id": 18,
   "type": "foot",
-  "params": {
-   "q": "stadium crowd rally New York 1943",
-   "tag": "NEW YORK · 8 JULY 1943"
-  },
+  "params": {},
   "text": "On the eighth of July 1943, they spoke at the Polo Grounds stadium in New York. Some fifty thousand people came to hear them."
  },
  {
   "id": 19,
   "type": "photo",
   "params": {
-   "q": "Einstein Mikhoels Feffer 1943",
-   "cap": "Albert Einstein with Itzik Feffer and Solomon Mikhoels",
+   "cap": "Itzik Feffer, Albert Einstein, Solomon Mikhoels",
+   "orig": "",
    "sub": "United States, 1943"
   },
   "text": "Albert Einstein chaired the committee that welcomed them to America. They met Charlie Chaplin, Chaim Weizmann and Marc Chagall. They raised millions of dollars for the Soviet war effort."
@@ -179,130 +152,97 @@
  {
   "id": 20,
   "type": "foot",
-  "params": {
-   "q": "Soviet tanks 1943 war production"
-  },
+  "params": {},
   "text": "According to some accounts, the tour brought in around sixteen million dollars in the United States, and millions more in Britain, Mexico and Palestine. For Stalin, it was a success. Jewish sympathy abroad was turning into money and political support for the Red Army."
  },
  {
   "id": 21,
   "type": "foot",
-  "params": {
-   "q": "crowd applauding 1940s"
-  },
+  "params": {},
   "text": "Remember that number: fifty thousand. Five years before the crowd in Moscow, fifty thousand Jews in New York had cheered two Soviet Jews. At the time, that was exactly what Stalin wanted. The question was what would happen when that kind of feeling turned up at home."
  },
  {
   "id": 22,
   "type": "foot",
-  "params": {
-   "q": "German occupation Soviet Union 1941 villages burning"
-  },
+  "params": {},
   "text": "Because during the war, something else had happened to the committee. It had become a place where Soviet Jews brought their grief. The Nazis had murdered well over a million Jews on Soviet territory. Letters, testimonies and photographs poured into the committee's office."
  },
  {
   "id": 23,
   "type": "photo",
   "params": {
-   "q": "Ilya Ehrenburg portrait",
    "cap": "Ilya Ehrenburg",
-   "sub": "Writer and war correspondent"
+   "orig": "writer and war correspondent",
+   "sub": "1946"
   },
   "text": "Two writers, Ilya Ehrenburg and Vasily Grossman, gathered these accounts into a book. It was called the Black Book. It documented the murder of the Jews, town by town."
  },
  {
   "id": 24,
-  "type": "photo",
-  "params": {
-   "q": "Vasily Grossman portrait",
-   "cap": "Vasily Grossman",
-   "sub": "Writer and war correspondent"
-  },
+  "type": "foot",
+  "params": {},
   "text": "But the Soviet authorities did not want a book about Jewish suffering. The official line was that all Soviet peoples had suffered together. The censors demanded cuts. In 1948, the Soviet edition was cancelled, and the type was broken up."
  },
  {
   "id": 25,
   "type": "foot",
-  "params": {
-   "q": "Crimea coast 1940s landscape"
-  },
+  "params": {},
   "text": "And there was one more document in the committee's files. In February 1944, Mikhoels, Feffer and the committee's secretary signed a letter proposing a Jewish homeland inside the Soviet Union, in Crimea. Nothing came of it. But nobody threw that letter away. Years later, it would come back as evidence."
  },
  {
   "id": 26,
-  "type": "gmap",
+  "type": "map",
   "params": {
-   "view": "birobidzhan",
-   "title": "BIROBIDZHAN"
+   "v": "birobidzhan"
   },
   "text": "To see why that letter was so dangerous, you need to know that the Soviet Union already had an official answer to the question of a Jewish homeland. In 1934, Stalin's government had created a Jewish Autonomous Region called Birobidzhan, in the far east of Siberia, on the border with China."
  },
  {
   "id": 27,
   "type": "foot",
-  "params": {
-   "q": "Siberia Far East landscape taiga 1930s"
-  },
+  "params": {},
   "text": "It was thousands of kilometres from where most Soviet Jews lived. Few of them ever moved there. But it was the Soviet answer. If Jews wanted a homeland, the state had already provided one. A proposal to put a Jewish republic in Crimea, in the heart of the country, on the Black Sea, was a different thing altogether."
  },
  {
   "id": 28,
   "type": "foot",
-  "params": {
-   "q": "deportation train Soviet 1944 people"
-  },
+  "params": {},
   "text": "And 1944 was a dangerous year to talk about any people's loyalty. That same year, Stalin deported entire nations he accused of disloyalty. The Chechens and the Ingush. And the Crimean Tatars, who were taken from Crimea itself, the very land the Jewish letter had mentioned. Hundreds of thousands of people were loaded into cattle wagons and shipped east."
  },
  {
   "id": 29,
   "type": "foot",
-  "params": {
-   "q": "Soviet officials 1940s portrait meeting"
-  },
+  "params": {},
   "text": "In Stalin's mind, a people was either loyal or it was a threat. There was nothing in between. Keep that in mind, because it explains almost everything that happened next."
  },
  {
   "id": 30,
-  "type": "foot",
-  "params": {
-   "q": "Moscow 1948 street people walking"
-  },
+  "type": "photo",
+  "params": {},
   "text": "So, by the beginning of 1948, three things were already in place. A murdered actor. A committee that knew too much about Jewish suffering and had too many friends abroad. And a file full of documents that could be read as disloyalty. All it would take was a spark. And that spark was about to arrive from the Middle East."
  },
  {
   "id": 31,
   "type": "foot",
-  "params": {
-   "q": "United Nations General Assembly 1947 delegates"
-  },
+  "params": {},
   "text": "Now the strange alliance. In the spring of 1947, the future of Palestine was put before the new United Nations. Britain, which ruled Palestine, wanted out."
  },
  {
   "id": 32,
-  "type": "photo",
-  "params": {
-   "q": "Andrei Gromyko United Nations 1947",
-   "cap": "Andrei Gromyko",
-   "sub": "Soviet representative at the United Nations"
-  },
+  "type": "foot",
+  "params": {},
   "text": "On the fourteenth of May 1947, the Soviet representative, Andrei Gromyko, stood up in the General Assembly and said something nobody expected from Moscow. If Jews and Arabs could not live together in one state, he said, then Palestine should be divided into two."
  },
  {
   "id": 33,
   "type": "foot",
-  "params": {
-   "q": "UN vote partition Palestine November 1947",
-   "tag": "NEW YORK · 29 NOVEMBER 1947"
-  },
+  "params": {},
   "text": "On the twenty-ninth of November 1947, the General Assembly voted to partition Palestine. The Soviet Union and its allies voted yes."
  },
  {
   "id": 34,
   "type": "foot",
-  "params": {
-   "q": "Tel Aviv crowd celebrating 1948 Israel independence",
-   "tag": "TEL AVIV · 14 MAY 1948"
-  },
+  "params": {},
   "text": "On the fourteenth of May 1948, David Ben-Gurion declared the independence of the State of Israel. The United States recognised it within minutes, but only as the government in practice. Three days later, the Soviet Union went further. It became the first country in the world to recognise Israel in full, under international law."
  },
  {
@@ -316,110 +256,93 @@
  {
   "id": 36,
   "type": "foot",
-  "params": {
-   "q": "Stalin Kremlin meeting 1940s"
-  },
+  "params": {},
   "text": "Why would Stalin, of all people, help to create a Jewish state? Historians still argue about it. The most common answer is simple. He wanted the British out of the Middle East, and in 1948, a Jewish state looked like the fastest way to push them out. It was not about the Jews. It was about Britain."
  },
  {
   "id": 37,
   "type": "foot",
-  "params": {
-   "q": "Berlin airlift 1948 planes"
-  },
+  "params": {},
   "text": "And 1948 was the year the Cold War turned cold for real. In June, Stalin cut off West Berlin, and the Americans and British began flying in food by air. That same month, he expelled Yugoslavia's leader, Tito, from the communist family, for the crime of being too independent. Stalin was watching everyone, friend and enemy alike, for any sign of divided loyalty."
  },
  {
   "id": 38,
   "type": "foot",
-  "params": {
-   "q": "American city 1948 street crowd"
-  },
+  "params": {},
   "text": "And Israel, it soon became clear, was not going to be a Soviet satellite. It needed American money, American Jews and American votes. Its leaders took weapons from the East, but they looked to the West. The longer 1948 went on, the less useful the new state looked to Moscow."
  },
  {
   "id": 39,
-  "type": "gmap",
+  "type": "map",
   "params": {
-   "view": "moscow_telaviv",
-   "title": "MOSCOW · TEL AVIV"
+   "v": "moscow_telaviv"
   },
   "text": "But it created a problem that Stalin may not have seen coming. Because for the first time in two thousand years, there was a Jewish state. And inside the Soviet Union, there were around two million Jews."
  },
  {
   "id": 40,
   "type": "foot",
-  "params": {
-   "q": "Soviet Jewish family 1940s"
-  },
+  "params": {},
   "text": "Many of them had lost almost everything in the war. Parents, children, entire towns. And many of them, quietly, began to feel something for the new country in the Middle East. Pride. Hope. Maybe even a sense that, somewhere, there was a place that was theirs."
  },
  {
   "id": 41,
   "type": "foot",
-  "params": {
-   "q": "airplane landing 1948 airport",
-   "tag": "MOSCOW · SEPTEMBER 1948"
-  },
+  "params": {},
   "text": "In September 1948, Israel's first diplomatic mission arrived in Moscow. At its head was Golda Meyerson."
  },
  {
   "id": 42,
   "type": "photo",
   "params": {
-   "q": "Golda Meir 1940s Israel portrait",
-   "cap": "Golda Meyerson",
-   "sub": "Born in Kyiv, 1898"
+   "cap": "Golda Mabovitch",
+   "orig": "as a child",
+   "sub": ""
   },
   "text": "For her, it was a strange kind of homecoming. She had been born in Kyiv, in the Russian Empire, in 1898. As a little girl, she had watched her father board up the door of their home, afraid of a pogrom. Her family had left for America when she was eight."
  },
  {
   "id": 43,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Milwaukee 1910s street city"
+   "cap": "Golda Mabovitch",
+   "orig": "Milwaukee",
+   "sub": "c. 1914"
   },
   "text": "She grew up in Milwaukee, in the American Midwest, and trained as a teacher. In 1921, she and her husband moved to Palestine and joined a kibbutz. Over the next twenty-five years, she rose to the top of the Zionist labour movement."
  },
  {
   "id": 44,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "fundraising dinner America 1948 crowd"
+   "cap": "Golda Meir",
+   "orig": "speaking for the United Jewish Appeal",
+   "sub": "photographed in 1973"
   },
   "text": "In January 1948, with war coming, she flew to the United States to raise money for weapons. The leaders in Palestine hoped for perhaps a few million dollars. She came back with around fifty million."
  },
  {
   "id": 45,
-  "type": "photo",
-  "params": {
-   "q": "Israel Declaration of Independence signing 1948",
-   "cap": "Declaration of Independence",
-   "sub": "Tel Aviv, 14 May 1948"
-  },
+  "type": "foot",
+  "params": {},
   "text": "In May, she was one of only two women among the thirty-seven people who signed Israel's Declaration of Independence. Four months later, Ben-Gurion sent her to Moscow. It was, in many ways, the most important posting the new state had. The Soviet bloc was supplying its weapons. And the Soviet Union held the largest Jewish community in Europe."
  },
  {
   "id": 46,
   "type": "foot",
-  "params": {
-   "q": "Moscow street 1948 cars buildings"
-  },
+  "params": {},
   "text": "Now she was back, as the envoy of a Jewish state. And on her first visits to the synagogue, a few Moscow Jews came up to her, carefully, to shake her hand. They whispered. They did not want to be seen."
  },
  {
   "id": 47,
   "type": "foot",
-  "params": {
-   "q": "newspaper printing press 1940s"
-  },
+  "params": {},
   "text": "Then, on the twenty-first of September 1948, the newspaper Pravda published a long article. It was signed by Ilya Ehrenburg, the same writer who had compiled the Black Book."
  },
  {
   "id": 48,
   "type": "spot",
   "params": {
-   "q": "Ilya Ehrenburg portrait",
    "name": "Ilya Ehrenburg",
    "sub": "His article appeared in Pravda, 21 September 1948"
   },
@@ -428,128 +351,99 @@
  {
   "id": 49,
   "type": "foot",
-  "params": {
-   "q": "Soviet newspaper reader 1940s"
-  },
+  "params": {},
   "text": "On the surface, it was friendly to Israel. Underneath, its message to Soviet Jews was clear. Israel was a fine thing for Jews in capitalist countries. But Soviet Jews already had a homeland. It was the Soviet Union. They should not look anywhere else."
  },
  {
   "id": 50,
   "type": "foot",
-  "params": {
-   "q": "people reading newspapers street Moscow"
-  },
+  "params": {},
   "text": "Read today, it is a warning. It was a message from the very top, delivered through the most famous Jewish voice in the country. Do not get carried away."
  },
  {
   "id": 51,
   "type": "foot",
-  "params": {
-   "q": "Moscow apartment window 1940s"
-  },
+  "params": {},
   "text": "Some Soviet Jews understood the warning immediately. Many did not, or chose not to. After all, the Soviet Union had voted for Israel. It had recognised Israel. Surely it was safe to be glad about Israel. And for a few weeks in the autumn of 1948, a great many people decided that it was."
  },
  {
   "id": 52,
   "type": "foot",
-  "params": {
-   "q": "crowd street Moscow 1940s people"
-  },
+  "params": {},
   "text": "Two weeks later came Rosh Hashanah."
  },
  {
   "id": 53,
-  "type": "photo",
-  "params": {
-   "q": "Moscow Choral Synagogue building",
-   "cap": "Moscow Choral Synagogue",
-   "sub": "Moscow"
-  },
+  "type": "foot",
+  "params": {},
   "text": "The Moscow Choral Synagogue had been built before the revolution, when Jews were still barely tolerated in the city. Under Soviet rule, with religion discouraged and most synagogues closed, it was one of the very few still open in the capital. Most of the people who prayed there were old. Young Soviet Jews had grown up as atheists, many of them without ever setting foot inside."
  },
  {
   "id": 54,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "synagogue interior prayer 1940s men tallit",
-   "tag": "MOSCOW CHORAL SYNAGOGUE · 4 OCTOBER 1948"
+   "cap": "Outside the Choral Synagogue",
+   "orig": "Moscow",
+   "sub": "October 1948"
   },
   "text": "The Israeli diplomats walked to the synagogue together. And this time, the crowd was not a few people whispering. Golda Meir later wrote that it was close to fifty thousand. Another account puts it at around forty thousand. Either way, it was the largest Jewish gathering the Soviet capital had ever seen."
  },
  {
   "id": 55,
   "type": "foot",
-  "params": {
-   "q": "young people crowd street 1940s"
-  },
+  "params": {},
   "text": "And this time, by many accounts, the young came too. Students, officers, factory workers. People who did not know the prayers and had never been to a service. They had not come for God. They had come for her, and for what she represented."
  },
  {
   "id": 56,
-  "type": "foot",
-  "params": {
-   "q": "crowd surrounding person street 1940s"
-  },
+  "type": "photo",
+  "params": {},
   "text": "They surrounded her. They held out their hands. People who had never met her called her by her first name, as if she were family. Nasha Golda. Our Golda."
  },
  {
   "id": 57,
   "type": "foot",
-  "params": {
-   "q": "woman crowd emotional 1940s"
-  },
-  "text": "She later wrote that she could barely speak. When she finally found words, they came out in Yiddish, the language of the grandmothers in that crowd. Thank you, she said, for having remained Jews."
+  "params": {},
+  "text": "She later wrote that she could barely speak. When she finally found a few words of thanks, they came out in Yiddish, the language of the grandmothers in that crowd."
  },
  {
   "id": 58,
-  "type": "quote",
+  "type": "photo",
   "params": {
-   "q": "Golda Meir portrait",
-   "who": "Golda Meir, My Life (1975)",
-   "text": "A torrent of love so strong that it had literally taken my breath away."
+   "cap": "Golda Meir",
+   "orig": "",
+   "sub": "1973"
   },
-  "text": "Years later, she tried to describe it in her memoirs. She wrote of a torrent of love so strong that it had literally taken her breath away."
+  "text": "Years later, she tried to describe that morning in her memoirs. She wrote that the love of that crowd had overwhelmed her, and that she never forgot it."
  },
  {
   "id": 59,
   "type": "foot",
-  "params": {
-   "q": "synagogue service Yom Kippur 1940s",
-   "tag": "MOSCOW · 13 OCTOBER 1948"
-  },
+  "params": {},
   "text": "Nine days later came Yom Kippur, the holiest day of the Jewish year. Again the crowds came. And at the end of the Yom Kippur service, the congregation says, as it has for centuries, the words: Next year in Jerusalem."
  },
  {
   "id": 60,
   "type": "foot",
-  "params": {
-   "q": "crowd faces close up 1940s"
-  },
+  "params": {},
   "text": "In most of the world, those words are a prayer. In Moscow, in October 1948, five months after a Jewish state had been born, they sounded like something else."
  },
  {
   "id": 61,
   "type": "foot",
-  "params": {
-   "q": "Kremlin night Moscow 1940s"
-  },
+  "params": {},
   "text": "In Stalin's Moscow, nothing like that went unnoticed. Historians who have studied the period believe the crowds alarmed the leadership. To men who saw plots everywhere, fifty thousand people cheering a foreign envoy looked like a second loyalty."
  },
  {
   "id": 62,
   "type": "foot",
-  "params": {
-   "q": "Kremlin reception 1940s diplomats"
-  },
+  "params": {},
   "text": "And there was one more meeting that autumn, which may have mattered most of all."
  },
  {
   "id": 63,
   "type": "foot",
-  "params": {
-   "q": "Red Square parade 7 November 1940s",
-   "tag": "MOSCOW · 7 NOVEMBER 1948"
-  },
+  "params": {},
   "text": "On the seventh of November, the anniversary of the revolution, the Soviet Foreign Minister, Vyacheslav Molotov, held a reception for the diplomatic corps."
  },
  {
@@ -565,57 +459,43 @@
  {
   "id": 65,
   "type": "foot",
-  "params": {
-   "q": "women talking reception 1940s"
-  },
+  "params": {},
   "text": "According to Golda Meir's account, they talked about Israel, and about life on a kibbutz. And when they parted, Polina said to Golda's daughter, Sarah: Be well. If everything goes well with you, it will go well for all Jews everywhere."
  },
  {
   "id": 66,
   "type": "foot",
-  "params": {
-   "q": "Moscow evening street lights 1940s"
-  },
+  "params": {},
   "text": "It was a warm thing to say. In Stalin's Moscow, it was also a dangerous one. The Foreign Minister's wife had just told a foreign diplomat that the fate of Jews everywhere was tied to Israel."
  },
  {
   "id": 67,
   "type": "foot",
-  "params": {
-   "q": "Kremlin wall towers winter"
-  },
+  "params": {},
   "text": "Within weeks, the dominoes began to fall. And the first one was the committee."
  },
  {
   "id": 68,
   "type": "foot",
-  "params": {
-   "q": "Soviet government building Moscow 1940s",
-   "tag": "MOSCOW · NOVEMBER 1948"
-  },
+  "params": {},
   "text": "Domino number one. In November 1948, the Soviet government ordered the Jewish Anti-Fascist Committee dissolved. The order described it as a centre of anti-Soviet propaganda."
  },
  {
   "id": 69,
   "type": "foot",
-  "params": {
-   "q": "printing press stopped newspaper 1940s"
-  },
+  "params": {},
   "text": "Its Yiddish newspaper, Eynikayt, which means Unity, was closed. So was Der Emes, the publishing house that printed books in Yiddish. Almost overnight, the public voice of Soviet Jews went quiet."
  },
  {
   "id": 70,
   "type": "foot",
-  "params": {
-   "q": "Moscow street night 1940s car"
-  },
+  "params": {},
   "text": "There was no announcement in the papers. Abroad, the news only trickled out weeks later. And the committee's members understood what usually came next in Stalin's Soviet Union, after an organisation was closed. The arrests."
  },
  {
   "id": 71,
   "type": "spot",
   "params": {
-   "q": "Itzik Feffer portrait",
    "name": "Itzik Feffer",
    "sub": "Poet, secretary of the Jewish Anti-Fascist Committee"
   },
@@ -634,11 +514,7 @@
  {
   "id": 73,
   "type": "photo",
-  "params": {
-   "q": "David Bergelson portrait",
-   "cap": "David Bergelson",
-   "sub": "Novelist"
-  },
+  "params": {},
   "text": "David Bergelson, the novelist."
  },
  {
@@ -655,9 +531,9 @@
   "id": 75,
   "type": "photo",
   "params": {
-   "q": "Benjamin Zuskin actor",
    "cap": "Benjamin Zuskin",
-   "sub": "Actor, Mikhoels's successor at the Jewish Theatre"
+   "orig": "drawn by Arno Nadel",
+   "sub": ""
   },
   "text": "Benjamin Zuskin, the actor who had played the Fool to Mikhoels's King Lear, and who had taken over the Jewish Theatre after Mikhoels was killed."
  },
@@ -673,12 +549,8 @@
  },
  {
   "id": 77,
-  "type": "photo",
-  "params": {
-   "q": "Lina Stern scientist",
-   "cap": "Lina Stern",
-   "sub": "Biochemist, member of the Academy of Sciences"
-  },
+  "type": "foot",
+  "params": {},
   "text": "And Lina Stern, a biochemist. She had made her name in Switzerland, at the University of Geneva, studying how the brain protects itself from substances in the blood. In 1925 she gave up her career in the West and moved to Moscow, out of conviction. In 1939 she became the first woman ever elected to the Soviet Academy of Sciences."
  },
  {
@@ -692,26 +564,19 @@
  {
   "id": 79,
   "type": "foot",
-  "params": {
-   "q": "Moscow 1949 winter crowd street",
-   "tag": "MOSCOW · JANUARY 1949"
-  },
+  "params": {},
   "text": "Domino number three came out into the open. In January 1949, the Soviet press launched a campaign against what it called rootless cosmopolitans."
  },
  {
   "id": 80,
   "type": "foot",
-  "params": {
-   "q": "Soviet newspaper Pravda 1949 people reading"
-  },
+  "params": {},
   "text": "The phrase sounded abstract. It meant people without roots in the Soviet motherland, who bowed down before the West. But everyone understood who the target was. Theatre critics, writers, scientists and doctors were attacked in the papers by name, and most of the names were Jewish."
  },
  {
   "id": 81,
   "type": "foot",
-  "params": {
-   "q": "office workers 1940s Soviet"
-  },
+  "params": {},
   "text": "People lost their jobs. Students were quietly turned away. And Jewish writers who had used Russian pen names sometimes saw their original Jewish names printed beside them, in brackets, so that nobody could miss the point."
  },
  {
@@ -725,47 +590,35 @@
  },
  {
   "id": 83,
-  "type": "photo",
-  "params": {
-   "q": "Vyacheslav Molotov 1940s",
-   "cap": "Vyacheslav Molotov",
-   "sub": "Soviet Foreign Minister"
-  },
+  "type": "foot",
+  "params": {},
   "text": "Domino number four reached right into the Kremlin. Remember Polina Zhemchuzhina, the Foreign Minister's wife, and her warm words to Golda Meir?"
  },
  {
   "id": 84,
   "type": "foot",
-  "params": {
-   "q": "perfume factory Soviet women workers 1930s"
-  },
+  "params": {},
   "text": "Polina had built a career of her own. In the 1930s she had run the Soviet perfume and cosmetics trust, and in 1939 she became People's Commissar for the Fishing Industry, a government minister. She had been a candidate member of the Party's Central Committee. And she spoke Yiddish."
  },
  {
   "id": 85,
-  "type": "photo",
-  "params": {
-   "q": "Polina Zhemchuzhina",
-   "cap": "Polina Zhemchuzhina",
-   "sub": "Arrested for treason, 1949"
-  },
+  "type": "foot",
+  "params": {},
   "text": "That winter, she was arrested for treason. Molotov, the second most powerful man in the Soviet Union, did not or could not protect her. He was pushed into a divorce. One historian writes that it was Stalin himself who recommended it. Polina was sentenced and sent into exile, far from Moscow."
  },
  {
   "id": 86,
   "type": "foot",
-  "params": {
-   "q": "Kremlin interior meeting 1940s"
-  },
+  "params": {},
   "text": "Think about what that told everyone else. If the wife of the Foreign Minister could disappear for being too close to the Israelis, then nobody was safe."
  },
  {
   "id": 87,
   "type": "photo",
   "params": {
-   "q": "Golda Meir 1949",
    "cap": "Golda Meyerson",
-   "sub": "Left Moscow in 1949"
+   "orig": "back in Israel",
+   "sub": "c. 1950"
   },
   "text": "Domino number five was Golda Meir herself. In 1949, she was called home to Israel to become minister of labour. She left behind a Moscow that had gone cold and silent."
  },
@@ -779,18 +632,17 @@
  },
  {
   "id": 89,
-  "type": "foot",
-  "params": {
-   "q": "Moscow winter 1949 empty street"
-  },
+  "type": "photo",
+  "params": {},
   "text": "Count them. In the space of about six months, the committee had been closed, its newspaper shut, its leaders arrested, a campaign launched in the press against Jewish intellectuals, the Foreign Minister's wife arrested, and Israel's envoy had gone home. All of it, after one autumn. But the worst part of the story had not happened yet. Because the people who had been arrested still had to be dealt with."
  },
  {
   "id": 90,
-  "type": "gmap",
+  "type": "photo",
   "params": {
-   "view": "moscow_lubyanka",
-   "title": "LUBYANKA · MOSCOW"
+   "q": "Lubyanka building",
+   "cap": "The Lubyanka",
+   "sub": "Headquarters of the Soviet secret police"
   },
   "text": "And the people who had been arrested were now inside the Lubyanka, the headquarters of the secret police. They would spend more than three years there before anyone decided what to do with them."
  },
@@ -804,10 +656,8 @@
  },
  {
   "id": 92,
-  "type": "foot",
-  "params": {
-   "q": "documents files archive 1940s"
-  },
+  "type": "photo",
+  "params": {},
   "text": "And here is where the old documents came back. The 1943 tour, when Mikhoels and Feffer had shaken hands with Americans. The Black Book, about Jewish suffering. And the Crimea letter of 1944. Every one of them was now turned into evidence of treason."
  },
  {
@@ -821,16 +671,13 @@
  {
   "id": 94,
   "type": "foot",
-  "params": {
-   "q": "interrogation lamp desk 1940s"
-  },
+  "params": {},
   "text": "The questions went round and round. Who did you meet in America? What did you tell them? Why did you write about Jewish victims, instead of Soviet victims? Why did you want Crimea? To the interrogators, the answers did not matter. The plot already existed, on paper. They only needed the prisoners to sign."
  },
  {
   "id": 95,
   "type": "spot",
   "params": {
-   "q": "Itzik Feffer portrait",
    "name": "Itzik Feffer"
   },
   "text": "And there was a darker secret inside the case. Itzik Feffer, the poet who had toured America with Mikhoels, had for years been an informer for the secret police. Historians who studied the case files found that he was the only defendant who was not beaten."
@@ -838,50 +685,37 @@
  {
   "id": 96,
   "type": "foot",
-  "params": {
-   "q": "Stalin 1950 portrait film"
-  },
+  "params": {},
   "text": "For three years, the case sat. Stalin had other things on his mind. A war in Korea. A new purge in Leningrad. And a growing obsession with enemies everywhere, real and imagined."
  },
  {
   "id": 97,
   "type": "foot",
-  "params": {
-   "q": "Stalin old age 1950s portrait"
-  },
+  "params": {},
   "text": "He was now in his seventies. Those who saw him in his last years described a man who trusted nobody, not his doctors, not his oldest comrades, not even his own security chiefs. And in that mood, a file about a Jewish conspiracy with American friends was exactly the kind of story he was ready to believe."
  },
  {
   "id": 98,
   "type": "foot",
-  "params": {
-   "q": "Moscow 1952 street spring",
-   "tag": "MOSCOW · 8 MAY 1952"
-  },
+  "params": {},
   "text": "Then, on the eighth of May 1952, the trial finally began."
  },
  {
   "id": 99,
   "type": "foot",
-  "params": {
-   "q": "archive boxes documents Soviet files"
-  },
+  "params": {},
   "text": "What happened in that courtroom over the next ten weeks stayed locked in the Soviet archives for forty years. Only after the Soviet Union collapsed did historians get to read the transcripts. And what they found was not what anyone expected from a Stalinist trial."
  },
  {
   "id": 100,
   "type": "foot",
-  "params": {
-   "q": "courtroom Soviet military tribunal 1950s"
-  },
+  "params": {},
   "text": "It was not a show trial. There were no cameras, no foreign journalists, no audience. It was held in secret before the Military Collegium of the Supreme Court. There were three military judges. There was no prosecutor and no defence lawyer."
  },
  {
   "id": 101,
-  "type": "foot",
-  "params": {
-   "q": "man standing courtroom speaking 1950s"
-  },
+  "type": "photo",
+  "params": {},
   "text": "And then something happened that the organisers had not planned. One by one, the defendants began to take back their confessions."
  },
  {
@@ -923,20 +757,14 @@
  },
  {
   "id": 106,
-  "type": "photo",
-  "params": {
-   "q": "Alexander Cheptsov judge",
-   "cap": "Alexander Cheptsov",
-   "sub": "Presiding judge, Military Collegium"
-  },
+  "type": "foot",
+  "params": {},
   "text": "The presiding judge, Alexander Cheptsov, was a hardened military jurist. But this case troubled even him. Twice, he tried to send it back for further investigation. Both times he was refused."
  },
  {
   "id": 107,
   "type": "foot",
-  "params": {
-   "q": "documents signature stamp 1950s"
-  },
+  "params": {},
   "text": "Even after the verdict, Cheptsov delayed the executions and passed on the prisoners' appeals for clemency. They were rejected. The historian Joshua Rubenstein, who studied the trial transcripts after the Soviet archives opened, called the whole proceeding terror masquerading as law."
  },
  {
@@ -950,9 +778,7 @@
  {
   "id": 109,
   "type": "foot",
-  "params": {
-   "q": "Soviet officials meeting table 1950s"
-  },
+  "params": {},
   "text": "The case had been prepared by the security ministry, approved at the top, and the sentences agreed in advance. The judges were not there to find out what had happened. They were there to sign."
  },
  {
@@ -966,12 +792,8 @@
  },
  {
   "id": 111,
-  "type": "photo",
-  "params": {
-   "q": "Lina Stern scientist",
-   "cap": "Lina Stern",
-   "sub": "Spared, exiled to Kazakhstan"
-  },
+  "type": "foot",
+  "params": {},
   "text": "Lina Stern, the biochemist, was spared, and sent into exile. One more defendant, Solomon Bregman, was not executed. He died in prison the following January."
  },
  {
@@ -996,11 +818,7 @@
  {
   "id": 114,
   "type": "photo",
-  "params": {
-   "q": "David Bergelson portrait",
-   "cap": "David Bergelson",
-   "sub": "1884–1952"
-  },
+  "params": {},
   "text": "David Bergelson."
  },
  {
@@ -1016,11 +834,7 @@
  {
   "id": 116,
   "type": "photo",
-  "params": {
-   "q": "Benjamin Zuskin actor",
-   "cap": "Benjamin Zuskin",
-   "sub": "1899–1952"
-  },
+  "params": {},
   "text": "Benjamin Zuskin."
  },
  {
@@ -1036,19 +850,13 @@
  {
   "id": 118,
   "type": "photo",
-  "params": {
-   "q": "Itzik Feffer portrait",
-   "cap": "Itzik Feffer",
-   "sub": "1900–1952"
-  },
+  "params": {},
   "text": "And Itzik Feffer, the informer, who had helped to build the case, was shot with the people he had informed on."
  },
  {
   "id": 119,
-  "type": "foot",
-  "params": {
-   "q": "candles memorial dark"
-  },
+  "type": "photo",
+  "params": {},
   "text": "Leon Talmi, the translator. Ilya Vatenberg, an editor of the committee's newspaper, and his wife, Chaika Vatenberg-Ostrovskaya, a translator. And Emilia Teumin, an editor at the Soviet information bureau."
  },
  {
@@ -1062,61 +870,43 @@
  {
   "id": 121,
   "type": "photo",
-  "params": {
-   "q": "Ilya Ehrenburg portrait",
-   "cap": "Ilya Ehrenburg"
-  },
+  "params": {},
   "text": "And Ilya Ehrenburg? When the secret police sent Stalin a list of people to be arrested, there was a question mark next to Ehrenburg's name. He was never taken. In 1950, at a press conference in London, he was asked about Bergelson and Feffer. He answered: if anything unpleasant had happened to them, I would have known. Both men were in prison at the time."
  },
  {
   "id": 122,
   "type": "foot",
-  "params": {
-   "q": "Soviet writer congress 1950s"
-  },
-  "text": "Why was Ehrenburg spared, when so many others were not? Nobody knows for certain. He was famous abroad, and useful to Stalin as a face for the West. He had written some of the fiercest anti-German propaganda of the war. Perhaps that was enough. Perhaps it was luck. Ehrenburg himself later wrote that, in those years, surviving was like winning a lottery."
+  "params": {},
+  "text": "Why was Ehrenburg spared, when so many others were not? Nobody knows for certain. He was famous abroad, and useful to Stalin as a face for the West. He had written some of the fiercest anti-German propaganda of the war. Perhaps that was enough. Perhaps it was simply luck. Historians still do not agree."
  },
  {
   "id": 123,
   "type": "foot",
-  "params": {
-   "q": "Stalin portrait film 1952"
-  },
+  "params": {},
   "text": "So, what did Stalin do after fifty thousand Jews greeted Golda Meir in Moscow? He did not order a massacre in the street. He did something slower, and in its way more complete. He dismantled Jewish public life in the Soviet Union, piece by piece."
  },
  {
   "id": 124,
-  "type": "foot",
-  "params": {
-   "q": "empty theatre stage seats"
-  },
+  "type": "photo",
+  "params": {},
   "text": "The committee, gone. The newspaper, gone. The publishing house, gone. The Jewish Theatre, closed in 1949. The Black Book, destroyed. And the men and women who had been the voice of Soviet Jews were dead, in exile, or silent."
  },
  {
   "id": 125,
-  "type": "foot",
-  "params": {
-   "q": "Soviet people street crowd 1950s"
-  },
+  "type": "photo",
+  "params": {},
   "text": "Was it all because of one crowd outside one synagogue? No. Mikhoels was killed before Golda Meir ever arrived. The pressure on the committee had been building for years. But many historians argue that the crowds of October 1948 confirmed Stalin's worst suspicion: that Soviet Jews might have a second loyalty. After that autumn, everything moved faster."
  },
  {
   "id": 126,
   "type": "foot",
-  "params": {
-   "q": "Moscow January 1953 winter street",
-   "tag": "MOSCOW · 13 JANUARY 1953"
-  },
+  "params": {},
   "text": "And Stalin was not finished. Five months after the night in the Lubyanka, on the thirteenth of January 1953, the Soviet press announced a new conspiracy. This time the accused were doctors, most of them Jewish, charged with plotting to murder the Soviet leadership."
  },
  {
   "id": 127,
   "type": "photo",
-  "params": {
-   "q": "Ilya Ehrenburg portrait",
-   "cap": "Ilya Ehrenburg",
-   "sub": "February 1953"
-  },
+  "params": {},
   "text": "This time, Ilya Ehrenburg did something different. In February 1953, he was asked to put his name to a public letter condemning the doctors. He refused. Instead, he wrote to Stalin directly, arguing against punishing Jews as a whole people. It was the bravest thing he did in those years, and he did it while the danger was at its highest."
  },
  {
@@ -1138,10 +928,8 @@
  },
  {
   "id": 130,
-  "type": "foot",
-  "params": {
-   "q": "Kremlin 1953 spring Moscow"
-  },
+  "type": "photo",
+  "params": {},
   "text": "Within weeks of Stalin's funeral, the truth about Solomon Mikhoels came out, at least inside the Kremlin. On the second of April 1953, Lavrentiy Beria, the security chief, informed the leadership that Mikhoels had been murdered by state security officers. Tsanava, who had overseen the killing in Minsk, was arrested."
  },
  {
@@ -1156,50 +944,46 @@
  },
  {
   "id": 132,
-  "type": "foot",
-  "params": {
-   "q": "books library shelves archive"
-  },
+  "type": "photo",
+  "params": {},
   "text": "The Black Book, which had been broken up at the printers in 1948, survived in copies that had been sent abroad. It was finally published in full in Russian in Jerusalem in 1980, and inside the Soviet Union, in Kyiv, only in 1991, the year the Soviet Union itself collapsed."
  },
  {
   "id": 133,
-  "type": "foot",
-  "params": {
-   "q": "Israel 1960s Golda Meir crowd"
-  },
+  "type": "photo",
+  "params": {},
   "text": "Golda Meir went on to become Israel's foreign minister, and in 1969 its prime minister. She never forgot that morning on the street in Moscow."
  },
  {
   "id": 134,
   "type": "foot",
-  "params": {
-   "q": "Soviet Union Arab leaders 1960s Nasser Khrushchev"
-  },
+  "params": {},
   "text": "Relations between Moscow and Israel were restored a few months after Stalin's death. But the friendship of 1948 never returned. The Soviet Union became the main arms supplier of Israel's enemies, and in 1967, after the Six-Day War, it broke off relations again, this time for almost a quarter of a century."
  },
  {
   "id": 135,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Soviet Jews emigration 1970s airport"
+   "cap": "Rally for Soviet Jews",
+   "orig": "New York",
+   "sub": "1980"
   },
   "text": "And the crowd? It turned out that what Stalin had seen in it was real. Many Soviet Jews did feel a bond with Israel. A generation later, that feeling became a movement, and from the 1970s onwards, hundreds of thousands of Soviet Jews would fight for the right to leave. Many of them went to Israel."
  },
  {
   "id": 136,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "crowd Moscow 1948 people faces"
+   "cap": "Outside the Choral Synagogue",
+   "orig": "Moscow",
+   "sub": "October 1948"
   },
   "text": "Stalin had tried to erase that feeling with arrests, exile and a firing squad. He did not succeed. It had been there on the street, outside the Choral Synagogue, on the morning of the fourth of October 1948. Fifty thousand people who called a stranger by her first name."
  },
  {
   "id": 137,
-  "type": "foot",
-  "params": {
-   "q": "candle dark memorial"
-  },
+  "type": "photo",
+  "params": {},
   "text": "Every war sends a bill. For the Jews who survived Hitler's war in the Soviet Union, the bill came three years later, from their own government. And the people who paid it first were the poets."
  }
 ]
