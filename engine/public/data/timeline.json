@@ -1,5 +1,5 @@
 {
- "total": 1623.155,
+ "total": 1878.537,
  "vo": "audio/vo.mp3",
  "scenes": [
   {
@@ -7,2717 +7,2468 @@
    "type": "foot",
    "params": {},
    "start": 0.6,
-   "dur": 5.875,
-   "media": "media/clips/children_en_clip_000_rafARC38919m_4560_0_92143.mp4",
-   "aspect": 1.778
+   "dur": 5.695,
+   "media": "media/clips/golda_en_clip_000_mayday58mp4_4000_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "0b",
    "type": "foot",
    "params": {},
-   "start": 6.475,
-   "dur": 5.875,
-   "media": "media/clips/children_en_clip_000b_rafARC38919m_4770_0_92143.mp4",
-   "aspect": 1.778
+   "start": 6.295,
+   "dur": 5.695,
+   "media": "media/clips/golda_en_clip_000b_mayday58mp4_4900_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 1,
    "type": "foot",
    "params": {},
-   "start": 12.35,
-   "dur": 4.68,
-   "media": "media/clips/children_en_clip_001_rafARC38919m_4410_0_92143.mp4",
-   "aspect": 1.778
+   "start": 11.99,
+   "dur": 6.3,
+   "media": "media/clips/golda_en_clip_001_mayday58mp4_7200_0_95187.mp4",
+   "aspect": 1.475
   },
   {
    "id": "1b",
    "type": "foot",
    "params": {},
-   "start": 17.03,
-   "dur": 4.68,
-   "media": "media/clips/children_en_clip_001b_orph45mp4_720_0_91449.mp4",
-   "aspect": 1.353
+   "start": 18.29,
+   "dur": 6.3,
+   "media": "media/clips/golda_en_clip_001b_mayday58mp4_5000_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 2,
-   "type": "foot",
-   "params": {},
-   "start": 21.71,
-   "dur": 3.8,
-   "media": "media/clips/children_en_clip_002_orph45mp4_90_0_91449.mp4",
-   "aspect": 1.353
+   "type": "photo",
+   "params": {
+    "cap": "Golda Meyerson",
+    "orig": "later Golda Meir",
+    "sub": "speaking in 1947"
+   },
+   "start": 24.59,
+   "dur": 6.97,
+   "media": "media/photos/002_cm_golda_haifa47.jpg",
+   "aspect": 1.5
   },
   {
    "id": "2b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 25.51,
-   "dur": 3.8,
-   "media": "media/clips/children_en_clip_002b_seeds46mp4_5865_0_91465.mp4",
-   "aspect": 1.328
+   "start": 31.56,
+   "dur": 6.97,
+   "media": "media/photos/002b_loc_golda_un66.jpg",
+   "aspect": 1.465
   },
   {
    "id": 3,
-   "type": "foot",
-   "params": {},
-   "start": 29.31,
-   "dur": 4.64,
-   "media": "media/clips/children_en_clip_003_seeds46mp4_1050_0_91465.mp4",
-   "aspect": 1.328
+   "type": "photo",
+   "params": {
+    "cap": "Outside the Choral Synagogue",
+    "orig": "Moscow",
+    "sub": "October 1948"
+   },
+   "start": 38.53,
+   "dur": 6.387,
+   "media": "media/photos/003_cm_golda_moscow48.jpg",
+   "aspect": 1.314
   },
   {
    "id": "3b",
    "type": "foot",
    "params": {},
-   "start": 33.95,
-   "dur": 4.64,
-   "media": "media/clips/children_en_clip_003b_orph45mp4_390_0_91449.mp4",
-   "aspect": 1.353
+   "start": 44.917,
+   "dur": 6.387,
+   "media": "media/clips/golda_en_clip_003b_mayday58mp4_5100_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "3c",
    "type": "foot",
    "params": {},
-   "start": 38.59,
-   "dur": 4.64,
-   "media": "media/clips/children_en_clip_003c_unrra45mp4_4265_0_91706.mp4",
-   "aspect": 1.478
+   "start": 51.304,
+   "dur": 6.387,
+   "media": "media/clips/golda_en_clip_003c_bor43mp4_38300_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": 4,
    "type": "foot",
    "params": {},
-   "start": 43.23,
-   "dur": 4.64,
-   "media": "media/clips/children_en_clip_004_seeds46mp4_400_0_91465.mp4",
-   "aspect": 1.328
+   "start": 57.691,
+   "dur": 5.14,
+   "media": "media/clips/golda_en_clip_004_mayday58mp4_4300_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "4b",
    "type": "foot",
    "params": {},
-   "start": 47.87,
-   "dur": 4.64,
-   "media": "media/clips/children_en_clip_004b_freedjews45m_600_0_92356.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "4c",
-   "type": "foot",
-   "params": {},
-   "start": 52.51,
-   "dur": 4.64,
-   "media": "media/clips/children_en_clip_004c_unrra45mp4_730_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "4d",
-   "type": "foot",
-   "params": {},
-   "start": 57.15,
-   "dur": 4.64,
-   "media": "media/clips/children_en_clip_004d_unrra45mp4_1290_0_91706.mp4",
+   "start": 62.831,
+   "dur": 5.14,
+   "media": "media/clips/golda_en_clip_004b_mayday58mp4_5200_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 5,
-   "type": "foot",
-   "params": {},
-   "start": 61.79,
-   "dur": 4.54,
-   "media": "media/clips/children_en_clip_005_orph45mp4_810_0_91449.mp4",
-   "aspect": 1.353
-  },
-  {
-   "id": "5b",
-   "type": "foot",
-   "params": {},
-   "start": 66.33,
-   "dur": 4.54,
-   "media": "media/clips/children_en_clip_005b_ARC31482mp4_3090_0_12625.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "5c",
-   "type": "foot",
-   "params": {},
-   "start": 70.87,
-   "dur": 4.54,
-   "media": "media/clips/children_en_clip_005c_rafARC38919m_3645_0_92143.mp4",
-   "aspect": 1.778
+   "type": "photo",
+   "params": {
+    "cap": "Joseph Stalin",
+    "orig": "Soviet leader",
+    "sub": "Potsdam, 1945"
+   },
+   "start": 67.971,
+   "dur": 5.081,
+   "media": "media/photos/005_cm_stalin_potsdam45.jpg",
+   "aspect": 1.282
   },
   {
    "id": 6,
    "type": "foot",
-   "params": {
-    "tag": "BUCHENWALD · APRIL 1945"
-   },
-   "start": 75.41,
-   "dur": 4.767,
-   "media": "media/clips/children_en_clip_006_buch4135mp4_130_0_92305.mp4",
-   "aspect": 1.333
+   "params": {},
+   "start": 73.051,
+   "dur": 5.587,
+   "media": "media/clips/golda_en_clip_006_mayday58mp4_6600_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "6b",
    "type": "foot",
    "params": {},
-   "start": 80.177,
-   "dur": 4.767,
-   "media": "media/clips/children_en_clip_006b_buch4135mp4_890_0_92305.mp4",
-   "aspect": 1.333
+   "start": 78.638,
+   "dur": 5.587,
+   "media": "media/clips/golda_en_clip_006b_mayday58mp4_4600_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "6c",
    "type": "foot",
    "params": {},
-   "start": 84.944,
-   "dur": 4.766,
-   "media": "media/clips/children_en_clip_006c_buch4135mp4_1390_0_92305.mp4",
-   "aspect": 1.333
+   "start": 84.225,
+   "dur": 5.586,
+   "media": "media/clips/golda_en_clip_006c_mayday58mp4_7400_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 7,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 89.71,
-   "dur": 6.49,
-   "media": "media/clips/children_en_clip_007_buch4135mp4_2010_0_92305.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "7b",
-   "type": "foot",
-   "params": {},
-   "start": 96.2,
-   "dur": 6.49,
-   "media": "media/clips/children_en_clip_007b_buch4135mp4_2570_0_92305.mp4",
-   "aspect": 1.333
+   "start": 89.811,
+   "dur": 4.68,
+   "media": "media/photos/007_cm_crowd_c2.jpg",
+   "aspect": 1.164
   },
   {
    "id": 8,
-   "type": "foot",
-   "params": {},
-   "start": 102.69,
-   "dur": 5.18,
-   "media": "media/clips/children_en_clip_008_orph45mp4_2050_0_91449.mp4",
-   "aspect": 1.353
-  },
-  {
-   "id": "8b",
-   "type": "foot",
-   "params": {},
-   "start": 107.87,
-   "dur": 5.18,
-   "media": "media/clips/children_en_clip_008b_buch4135mp4_3210_0_92305.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "8c",
-   "type": "foot",
-   "params": {},
-   "start": 113.05,
-   "dur": 5.18,
-   "media": "media/clips/children_en_clip_008c_orph45mp4_2370_0_91449.mp4",
-   "aspect": 1.353
-  },
-  {
-   "id": "8d",
-   "type": "foot",
-   "params": {},
-   "start": 118.23,
-   "dur": 5.18,
-   "media": "media/clips/children_en_clip_008d_buch4135mp4_3750_0_92305.mp4",
-   "aspect": 1.333
+   "type": "map",
+   "params": {
+    "v": "world_moscow"
+   },
+   "start": 94.491,
+   "dur": 17.4
   },
   {
    "id": 9,
-   "type": "foot",
-   "params": {},
-   "start": 123.41,
-   "dur": 5.187,
-   "media": "media/clips/children_en_clip_009_buch4135mp4_4290_0_92305.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "9b",
-   "type": "foot",
-   "params": {},
-   "start": 128.597,
-   "dur": 5.187,
-   "media": "media/clips/children_en_clip_009b_orph45mp4_131_0_91449.mp4",
-   "aspect": 1.353
-  },
-  {
-   "id": "9c",
-   "type": "foot",
-   "params": {},
-   "start": 133.784,
-   "dur": 5.186,
-   "media": "media/clips/children_en_clip_009c_buch4135mp4_5090_0_92305.mp4",
-   "aspect": 1.333
+   "type": "map",
+   "params": {
+    "v": "minsk_moscow"
+   },
+   "start": 111.891,
+   "dur": 11.3
   },
   {
    "id": 10,
-   "type": "foot",
-   "params": {},
-   "start": 138.97,
-   "dur": 5.857,
-   "media": "media/clips/children_en_clip_010_freedjews45m_1890_0_92356.mp4",
-   "aspect": 1.333
+   "type": "spot",
+   "params": {
+    "name": "Solomon Mikhoels",
+    "sub": "Actor, director of the Moscow State Jewish Theatre"
+   },
+   "start": 123.191,
+   "dur": 3.651,
+   "media": "media/photos/010_cm_mikhoels36.jpg",
+   "aspect": 0.787
   },
   {
    "id": "10b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 144.827,
-   "dur": 5.857,
-   "media": "media/clips/children_en_clip_010b_freedjews45m_650_0_92356.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "10c",
-   "type": "foot",
-   "params": {},
-   "start": 150.684,
-   "dur": 5.856,
-   "media": "media/clips/children_en_clip_010c_freedjews45m_1952_0_92356.mp4",
-   "aspect": 1.333
+   "start": 126.842,
+   "dur": 3.652,
+   "media": "media/photos/010b_cm_mikhoels43_c.jpg",
+   "aspect": 0.622
   },
   {
    "id": 11,
-   "type": "foot",
-   "params": {},
-   "start": 156.54,
-   "dur": 6.965,
-   "media": "media/clips/children_en_clip_011_buch4135mp4_5930_0_92305.mp4",
-   "aspect": 1.333
+   "type": "photo",
+   "params": {
+    "cap": "Solomon Mikhoels",
+    "orig": "People's Artist of the USSR",
+    "sub": "1938"
+   },
+   "start": 130.494,
+   "dur": 8.989,
+   "media": "media/photos/011_cm_mikhoels38.jpg",
+   "aspect": 0.665
   },
   {
    "id": "11b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 163.505,
-   "dur": 6.965,
-   "media": "media/clips/children_en_clip_011b_buch4135mp4_4730_0_92305.mp4",
-   "aspect": 1.333
+   "start": 139.483,
+   "dur": 8.988,
+   "media": "media/photos/011b_cm_mikhoels43_c.jpg",
+   "aspect": 0.622
   },
   {
    "id": 12,
    "type": "foot",
    "params": {},
-   "start": 170.47,
-   "dur": 4.663,
-   "media": "media/clips/children_en_clip_012_buch4135mp4_181_0_92305.mp4",
-   "aspect": 1.333
+   "start": 148.471,
+   "dur": 5.62,
+   "media": "media/clips/golda_en_clip_012_mayday58mp4_7120_0_95187.mp4",
+   "aspect": 1.475
   },
   {
    "id": "12b",
    "type": "foot",
    "params": {},
-   "start": 175.133,
-   "dur": 4.663,
-   "media": "media/clips/children_en_clip_012b_buch4135mp4_941_0_92305.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "12c",
-   "type": "foot",
-   "params": {},
-   "start": 179.796,
-   "dur": 4.664,
-   "media": "media/clips/children_en_clip_012c_buch4135mp4_1441_0_92305.mp4",
-   "aspect": 1.333
+   "start": 154.091,
+   "dur": 5.62,
+   "media": "media/clips/golda_en_clip_012b_mayday58mp4_5600_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 13,
    "type": "foot",
    "params": {},
-   "start": 184.46,
-   "dur": 6.34,
-   "media": "media/clips/children_en_clip_013_buch4135mp4_2078_0_92305.mp4",
-   "aspect": 1.333
+   "start": 159.711,
+   "dur": 5.354,
+   "media": "media/clips/golda_en_clip_013_mayday58mp4_10400_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "13b",
    "type": "foot",
    "params": {},
-   "start": 190.8,
-   "dur": 6.34,
-   "media": "media/clips/children_en_clip_013b_orph45mp4_440_0_91449.mp4",
-   "aspect": 1.353
+   "start": 165.065,
+   "dur": 5.354,
+   "media": "media/clips/golda_en_clip_013b_teh330mp4_1680_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "13c",
+   "type": "foot",
+   "params": {},
+   "start": 170.419,
+   "dur": 5.354,
+   "media": "media/clips/golda_en_clip_013c_bor43mp4_7800_0_26330.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "13d",
+   "type": "foot",
+   "params": {},
+   "start": 175.773,
+   "dur": 5.354,
+   "media": "media/clips/golda_en_clip_013d_bor43mp4_7700_0_26330.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "13e",
+   "type": "foot",
+   "params": {},
+   "start": 181.127,
+   "dur": 5.354,
+   "media": "media/clips/golda_en_clip_013e_teh330mp4_1800_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": 14,
-   "type": "foot",
-   "params": {},
-   "start": 197.14,
-   "dur": 6.54,
-   "media": "media/clips/children_en_clip_014_buch4135mp4_2638_0_92305.mp4",
-   "aspect": 1.333
+   "type": "photo",
+   "params": {
+    "cap": "Svetlana Alliluyeva",
+    "orig": "Stalin's daughter",
+    "sub": "photographed in 1967"
+   },
+   "start": 186.481,
+   "dur": 5.95,
+   "media": "media/photos/014_cm_svetlana67.jpg",
+   "aspect": 1.498
   },
   {
    "id": "14b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 203.68,
-   "dur": 6.54,
-   "media": "media/clips/children_en_clip_014b_buch4135mp4_3265_0_92305.mp4",
-   "aspect": 1.333
+   "start": 192.431,
+   "dur": 5.95,
+   "media": "media/photos/014b_cm_stalin_svetlana35.jpg",
+   "aspect": 1.281
   },
   {
    "id": 15,
    "type": "foot",
-   "params": {
-    "tag": "DACHAU · MAY 1945"
-   },
-   "start": 210.22,
-   "dur": 6.98,
-   "media": "media/clips/children_en_clip_015_dachausvc45m_1490_0_92381.mp4",
-   "aspect": 1.492
+   "params": {},
+   "start": 198.381,
+   "dur": 6.3,
+   "media": "media/clips/golda_en_clip_015_bor43mp4_18300_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": "15b",
    "type": "foot",
    "params": {},
-   "start": 217.2,
-   "dur": 6.98,
-   "media": "media/clips/children_en_clip_015b_dachausvc45m_280_0_92381.mp4",
-   "aspect": 1.492
+   "start": 204.681,
+   "dur": 6.3,
+   "media": "media/clips/golda_en_clip_015b_bor43mp4_18393_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": 16,
    "type": "foot",
    "params": {},
-   "start": 224.18,
-   "dur": 6.03,
-   "media": "media/clips/children_en_clip_016_dachausvc45m_2010_0_92381.mp4",
-   "aspect": 1.492
+   "start": 210.981,
+   "dur": 3.707,
+   "media": "media/clips/golda_en_clip_016_bor43mp4_18500_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": "16b",
    "type": "foot",
    "params": {},
-   "start": 230.21,
-   "dur": 6.03,
-   "media": "media/clips/children_en_clip_016b_dachausvc45m_353_0_92381.mp4",
-   "aspect": 1.492
+   "start": 214.688,
+   "dur": 3.707,
+   "media": "media/clips/golda_en_clip_016b_bor43mp4_19600_0_26330.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "16c",
+   "type": "photo",
+   "params": {},
+   "start": 218.395,
+   "dur": 3.706,
+   "media": "media/photos/016c_cm_mikhoels43_c.jpg",
+   "aspect": 0.622
   },
   {
    "id": 17,
-   "type": "photo",
-   "params": {
-    "cap": "Child survivors of Buchenwald",
-    "orig": "photographed by the US Army",
-    "sub": "1945"
-   },
-   "start": 236.24,
-   "dur": 6.25,
-   "media": "media/photos/017_ch_buchenwald_boys.jpg",
-   "aspect": 1.269
+   "type": "foot",
+   "params": {},
+   "start": 222.101,
+   "dur": 6.327,
+   "media": "media/clips/golda_en_clip_017_amday41mp4_240_0_26441.mp4",
+   "aspect": 1.468
   },
   {
    "id": "17b",
    "type": "foot",
    "params": {},
-   "start": 242.49,
-   "dur": 6.25,
-   "media": "media/clips/children_en_clip_017b_orph45mp4_2105_0_91449.mp4",
-   "aspect": 1.353
+   "start": 228.428,
+   "dur": 6.327,
+   "media": "media/clips/golda_en_clip_017b_amday41mp4_306_0_26441.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "17c",
+   "type": "photo",
+   "params": {},
+   "start": 234.755,
+   "dur": 6.326,
+   "media": "media/photos/017c_cm_mikhoels43_c.jpg",
+   "aspect": 0.622
   },
   {
    "id": 18,
    "type": "foot",
    "params": {},
-   "start": 248.74,
-   "dur": 5.395,
-   "media": "media/clips/children_en_clip_018_seeds46mp4_800_0_91465.mp4",
-   "aspect": 1.328
+   "start": 241.081,
+   "dur": 4.52,
+   "media": "media/clips/golda_en_clip_018_amday41mp4_373_0_26441.mp4",
+   "aspect": 1.468
   },
   {
    "id": "18b",
    "type": "foot",
    "params": {},
-   "start": 254.135,
-   "dur": 5.395,
-   "media": "media/clips/children_en_clip_018b_unrra45mp4_1570_0_91706.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "18c",
-   "type": "foot",
-   "params": {},
-   "start": 259.53,
-   "dur": 5.395,
-   "media": "media/clips/children_en_clip_018c_orph45mp4_2425_0_91449.mp4",
-   "aspect": 1.353
-  },
-  {
-   "id": "18d",
-   "type": "foot",
-   "params": {},
-   "start": 264.925,
-   "dur": 5.395,
-   "media": "media/clips/children_en_clip_018d_buch4135mp4_3805_0_92305.mp4",
-   "aspect": 1.333
+   "start": 245.601,
+   "dur": 4.52,
+   "media": "media/clips/golda_en_clip_018b_unny46mp4_390_0_26445.mp4",
+   "aspect": 1.538
   },
   {
    "id": 19,
-   "type": "foot",
-   "params": {},
-   "start": 270.32,
-   "dur": 5.253,
-   "media": "media/clips/children_en_clip_019_orph45mp4_187_0_91449.mp4",
-   "aspect": 1.353
+   "type": "photo",
+   "params": {
+    "cap": "Itzik Feffer, Albert Einstein, Solomon Mikhoels",
+    "orig": "",
+    "sub": "United States, 1943"
+   },
+   "start": 250.121,
+   "dur": 5.7,
+   "media": "media/photos/019_cm_einstein_feffer_mikhoels43.jpg",
+   "aspect": 1.633
   },
   {
    "id": "19b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 275.573,
-   "dur": 5.253,
-   "media": "media/clips/children_en_clip_019b_seeds46mp4_1400_0_91465.mp4",
-   "aspect": 1.328
-  },
-  {
-   "id": "19c",
-   "type": "foot",
-   "params": {},
-   "start": 280.826,
-   "dur": 5.254,
-   "media": "media/clips/children_en_clip_019c_buch4135mp4_4345_0_92305.mp4",
-   "aspect": 1.333
+   "start": 255.821,
+   "dur": 5.7,
+   "media": "media/photos/019b_cm_feffer_c.jpg",
+   "aspect": 0.652
   },
   {
    "id": 20,
    "type": "foot",
    "params": {},
-   "start": 286.08,
-   "dur": 4.807,
-   "media": "media/clips/children_en_clip_020_orph45mp4_507_0_91449.mp4",
-   "aspect": 1.353
+   "start": 261.521,
+   "dur": 9.24,
+   "media": "media/clips/golda_en_clip_020_maymoscow45m_928_0_24202.mp4",
+   "aspect": 1.488
   },
   {
    "id": "20b",
    "type": "foot",
    "params": {},
-   "start": 290.887,
-   "dur": 4.807,
-   "media": "media/clips/children_en_clip_020b_unrra45mp4_1850_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "20c",
-   "type": "foot",
-   "params": {},
-   "start": 295.694,
-   "dur": 4.806,
-   "media": "media/clips/children_en_clip_020c_buch4135mp4_5145_0_92305.mp4",
-   "aspect": 1.333
+   "start": 270.761,
+   "dur": 9.24,
+   "media": "media/clips/golda_en_clip_020b_maymoscow45m_1085_0_24202.mp4",
+   "aspect": 1.485
   },
   {
    "id": 21,
    "type": "foot",
    "params": {},
-   "start": 300.5,
-   "dur": 4.79,
-   "media": "media/clips/children_en_clip_021_unrra45mp4_930_0_91706.mp4",
-   "aspect": 1.475
+   "start": 280.001,
+   "dur": 9.581,
+   "media": "media/clips/golda_en_clip_021_mayday58mp4_5700_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "21b",
    "type": "foot",
    "params": {},
-   "start": 305.29,
-   "dur": 4.79,
-   "media": "media/clips/children_en_clip_021b_seeds46mp4_8195_0_91465.mp4",
-   "aspect": 1.328
-  },
-  {
-   "id": "21c",
-   "type": "foot",
-   "params": {},
-   "start": 310.08,
-   "dur": 4.79,
-   "media": "media/clips/children_en_clip_021c_unrra45mp4_981_0_91706.mp4",
-   "aspect": 1.475
+   "start": 289.582,
+   "dur": 9.58,
+   "media": "media/clips/golda_en_clip_021b_mayday58mp4_5825_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 22,
    "type": "foot",
    "params": {},
-   "start": 314.87,
-   "dur": 6.49,
-   "media": "media/clips/children_en_clip_022_dpstory46mp4_210_0_91776.mp4",
+   "start": 299.162,
+   "dur": 8.03,
+   "media": "media/clips/golda_en_clip_022_bor43mp4_28100_0_26330.mp4",
    "aspect": 1.499
   },
   {
    "id": "22b",
    "type": "foot",
    "params": {},
-   "start": 321.36,
-   "dur": 6.49,
-   "media": "media/clips/children_en_clip_022b_unrra45mp4_4490_0_91706.mp4",
-   "aspect": 1.478
+   "start": 307.192,
+   "dur": 8.03,
+   "media": "media/clips/golda_en_clip_022b_bor43mp4_28180_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": 23,
-   "type": "foot",
-   "params": {},
-   "start": 327.85,
-   "dur": 6.66,
-   "media": "media/clips/children_en_clip_023_dpstory46mp4_2010_0_91776.mp4",
-   "aspect": 1.499
+   "type": "photo",
+   "params": {
+    "cap": "Ilya Ehrenburg",
+    "orig": "writer and war correspondent",
+    "sub": "1946"
+   },
+   "start": 315.222,
+   "dur": 5.455,
+   "media": "media/photos/023_cm_ehrenburg46.jpg",
+   "aspect": 0.675
   },
   {
    "id": "23b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 334.51,
-   "dur": 6.66,
-   "media": "media/clips/children_en_clip_023b_dpstory46mp4_1250_0_91776.mp4",
-   "aspect": 1.499
+   "start": 320.677,
+   "dur": 5.455,
+   "media": "media/photos/023b_cm_grossman41.jpg",
+   "aspect": 0.726
   },
   {
    "id": 24,
    "type": "foot",
-   "params": {
-    "tag": "BUCHENWALD · JUNE 1945"
-   },
-   "start": 341.17,
-   "dur": 5.567,
-   "media": "media/clips/children_en_clip_024_orph45mp4_1210_0_91449.mp4",
-   "aspect": 1.353
+   "params": {},
+   "start": 326.132,
+   "dur": 7.78,
+   "media": "media/clips/golda_en_clip_024_bor43mp4_6800_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": "24b",
    "type": "foot",
    "params": {},
-   "start": 346.737,
-   "dur": 5.567,
-   "media": "media/clips/children_en_clip_024b_orph45mp4_1510_0_91449.mp4",
-   "aspect": 1.353
-  },
-  {
-   "id": "24c",
-   "type": "foot",
-   "params": {},
-   "start": 352.304,
-   "dur": 5.566,
-   "media": "media/clips/children_en_clip_024c_orph45mp4_859_0_91449.mp4",
-   "aspect": 1.353
+   "start": 333.912,
+   "dur": 7.78,
+   "media": "media/clips/golda_en_clip_024b_mayday58mp4_4160_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 25,
    "type": "foot",
    "params": {},
-   "start": 357.87,
-   "dur": 6.54,
-   "media": "media/clips/children_en_clip_025_orph45mp4_1269_0_91449.mp4",
-   "aspect": 1.353
+   "start": 341.692,
+   "dur": 6.533,
+   "media": "media/clips/golda_en_clip_025_yalta45mp4_810_0_26846.mp4",
+   "aspect": 1.441
   },
   {
    "id": "25b",
    "type": "foot",
    "params": {},
-   "start": 364.41,
-   "dur": 6.54,
-   "media": "media/clips/children_en_clip_025b_orph45mp4_2171_0_91449.mp4",
-   "aspect": 1.353
+   "start": 348.225,
+   "dur": 6.533,
+   "media": "media/clips/golda_en_clip_025b_mayday58mp4_4220_0_95187.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "25c",
+   "type": "foot",
+   "params": {},
+   "start": 354.758,
+   "dur": 6.534,
+   "media": "media/clips/golda_en_clip_025c_maymoscow45m_718_0_24202.mp4",
+   "aspect": 1.485
   },
   {
    "id": 26,
-   "type": "foot",
-   "params": {},
-   "start": 370.95,
-   "dur": 6.85,
-   "media": "media/clips/children_en_clip_026_dpstory46mp4_3250_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "26b",
-   "type": "foot",
-   "params": {},
-   "start": 377.8,
-   "dur": 6.85,
-   "media": "media/clips/children_en_clip_026b_orph45mp4_2482_0_91449.mp4",
-   "aspect": 1.353
+   "type": "map",
+   "params": {
+    "v": "birobidzhan"
+   },
+   "start": 361.292,
+   "dur": 17.05
   },
   {
    "id": 27,
-   "type": "foot",
-   "params": {},
-   "start": 384.65,
-   "dur": 6.28,
-   "media": "media/clips/children_en_clip_027_unrra45mp4_4558_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "27b",
-   "type": "foot",
-   "params": {},
-   "start": 390.93,
-   "dur": 6.28,
-   "media": "media/clips/children_en_clip_027b_dpkids48mp4_2470_0_91545.mp4",
-   "aspect": 1.441
+   "type": "card",
+   "params": {
+    "title": "Birobidzhan",
+    "sub": "thousands of kilometres from Moscow"
+   },
+   "start": 378.342,
+   "dur": 20.08,
+   "aspect": 1.5
   },
   {
    "id": 28,
    "type": "foot",
    "params": {},
-   "start": 397.21,
-   "dur": 5.635,
-   "media": "media/clips/children_en_clip_028_orph45mp4_243_0_91449.mp4",
-   "aspect": 1.353
+   "start": 398.422,
+   "dur": 12.45,
+   "media": "media/clips/golda_en_clip_028_bor43mp4_36170_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": "28b",
    "type": "foot",
    "params": {},
-   "start": 402.845,
-   "dur": 5.635,
-   "media": "media/clips/children_en_clip_028b_dpstory46mp4_2570_0_91776.mp4",
+   "start": 410.872,
+   "dur": 12.45,
+   "media": "media/clips/golda_en_clip_028b_bor43mp4_36324_0_26330.mp4",
    "aspect": 1.499
   },
   {
    "id": 29,
    "type": "foot",
    "params": {},
-   "start": 408.48,
-   "dur": 5.703,
-   "media": "media/clips/children_en_clip_029_unrra45mp4_2890_0_91706.mp4",
-   "aspect": 1.475
+   "start": 423.322,
+   "dur": 5.42,
+   "media": "media/clips/golda_en_clip_029_teh330mp4_4260_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "29b",
    "type": "foot",
    "params": {},
-   "start": 414.183,
-   "dur": 5.703,
-   "media": "media/clips/children_en_clip_029b_dpstory46mp4_670_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "29c",
-   "type": "foot",
-   "params": {},
-   "start": 419.886,
-   "dur": 5.704,
-   "media": "media/clips/children_en_clip_029c_unrra45mp4_2950_0_91706.mp4",
-   "aspect": 1.475
+   "start": 428.742,
+   "dur": 5.42,
+   "media": "media/clips/golda_en_clip_029b_teh330mp4_4560_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": 30,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 425.59,
-   "dur": 6.7,
-   "media": "media/clips/children_en_clip_030_dpstory46mp4_3610_0_91776.mp4",
-   "aspect": 1.499
+   "start": 434.162,
+   "dur": 5.015,
+   "media": "media/photos/030_cm_mikhoels36.jpg",
+   "aspect": 0.787
   },
   {
    "id": "30b",
+   "type": "photo",
+   "params": {},
+   "start": 439.177,
+   "dur": 5.015,
+   "media": "media/photos/030b_cm_einstein_feffer_mikhoels43.jpg",
+   "aspect": 1.633
+  },
+  {
+   "id": "30c",
    "type": "foot",
    "params": {},
-   "start": 432.29,
-   "dur": 6.7,
-   "media": "media/clips/children_en_clip_030b_buch4135mp4_6003_0_92305.mp4",
-   "aspect": 1.333
+   "start": 444.192,
+   "dur": 5.015,
+   "media": "media/clips/golda_en_clip_030c_maymoscow45m_845_0_24202.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "30d",
+   "type": "foot",
+   "params": {},
+   "start": 449.207,
+   "dur": 5.015,
+   "media": "media/clips/golda_en_clip_030d_maymoscow45m_1245_0_24202.mp4",
+   "aspect": 1.485
   },
   {
    "id": 31,
-   "type": "photo",
-   "params": {
-    "cap": "Buchenwald, 16 April 1945",
-    "orig": "Elie Wiesel, 16, is among the prisoners in the bunks",
-    "sub": "US Army photograph"
-   },
-   "start": 438.99,
-   "dur": 5.34,
-   "media": "media/photos/031_ch_wiesel_bunks.jpg",
-   "aspect": 0.862
+   "type": "foot",
+   "params": {},
+   "start": 454.222,
+   "dur": 5.64,
+   "media": "media/clips/golda_en_clip_031_unga46mp4_118_0_26466.mp4",
+   "aspect": 1.538
   },
   {
    "id": "31b",
    "type": "foot",
    "params": {},
-   "start": 444.33,
-   "dur": 5.34,
-   "media": "media/clips/children_en_clip_031b_dpstory46mp4_3680_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "31c",
-   "type": "foot",
-   "params": {},
-   "start": 449.67,
-   "dur": 5.34,
-   "media": "media/clips/children_en_clip_031c_orph45mp4_558_0_91449.mp4",
-   "aspect": 1.353
+   "start": 459.862,
+   "dur": 5.64,
+   "media": "media/clips/golda_en_clip_031b_gromyko46mp4_148_0_26540.mp4",
+   "aspect": 1.471
   },
   {
    "id": 32,
    "type": "foot",
    "params": {},
-   "start": 455.01,
-   "dur": 6.64,
-   "media": "media/clips/children_en_clip_032_seeds46mp4_8246_0_91465.mp4",
-   "aspect": 1.328
+   "start": 465.502,
+   "dur": 5.69,
+   "media": "media/clips/golda_en_clip_032_gromyko46mp4_28_0_26540.mp4",
+   "aspect": 1.478
   },
   {
    "id": "32b",
    "type": "foot",
    "params": {},
-   "start": 461.65,
-   "dur": 6.64,
-   "media": "media/clips/children_en_clip_032b_dpstory46mp4_2630_0_91776.mp4",
-   "aspect": 1.499
+   "start": 471.192,
+   "dur": 5.69,
+   "media": "media/clips/golda_en_clip_032b_gromyko46mp4_358_0_26540.mp4",
+   "aspect": 1.492
+  },
+  {
+   "id": "32c",
+   "type": "foot",
+   "params": {},
+   "start": 476.882,
+   "dur": 5.691,
+   "media": "media/clips/golda_en_clip_032c_gromyko46mp4_238_0_26540.mp4",
+   "aspect": 1.471
   },
   {
    "id": 33,
    "type": "foot",
    "params": {},
-   "start": 468.29,
-   "dur": 5.1,
-   "media": "media/clips/children_en_clip_033_dpstory46mp4_2080_0_91776.mp4",
-   "aspect": 1.499
+   "start": 482.573,
+   "dur": 5.105,
+   "media": "media/clips/golda_en_clip_033_unga46mp4_298_0_26466.mp4",
+   "aspect": 1.538
   },
   {
    "id": "33b",
    "type": "foot",
    "params": {},
-   "start": 473.39,
-   "dur": 5.1,
-   "media": "media/clips/children_en_clip_033b_dpstory46mp4_1320_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "33c",
-   "type": "foot",
-   "params": {},
-   "start": 478.49,
-   "dur": 5.1,
-   "media": "media/clips/children_en_clip_033c_dpstory46mp4_2700_0_91776.mp4",
-   "aspect": 1.499
+   "start": 487.678,
+   "dur": 5.105,
+   "media": "media/clips/golda_en_clip_033b_gromyko46mp4_628_0_26540.mp4",
+   "aspect": 1.471
   },
   {
    "id": 34,
    "type": "foot",
    "params": {},
-   "start": 483.59,
-   "dur": 6.33,
-   "media": "media/clips/children_en_clip_034_dpstory46mp4_3322_0_91776.mp4",
-   "aspect": 1.499
+   "start": 492.783,
+   "dur": 4.995,
+   "media": "media/clips/golda_en_clip_034_maymoscow45m_4740_0_24202.mp4",
+   "aspect": 1.485
   },
   {
    "id": "34b",
    "type": "foot",
    "params": {},
-   "start": 489.92,
-   "dur": 6.33,
-   "media": "media/clips/children_en_clip_034b_ARC31482mp4_3139_0_12625.mp4",
-   "aspect": 1.778
+   "start": 497.778,
+   "dur": 4.995,
+   "media": "media/clips/golda_en_clip_034b_maymoscow45m_1485_0_24202.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "34c",
+   "type": "foot",
+   "params": {},
+   "start": 502.773,
+   "dur": 4.995,
+   "media": "media/clips/golda_en_clip_034c_maymoscow45m_5060_0_24202.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "34d",
+   "type": "foot",
+   "params": {},
+   "start": 507.768,
+   "dur": 4.995,
+   "media": "media/clips/golda_en_clip_034d_maymoscow45m_1765_0_24202.mp4",
+   "aspect": 1.488
   },
   {
    "id": 35,
    "type": "foot",
    "params": {},
-   "start": 496.25,
-   "dur": 4.853,
-   "media": "media/clips/children_en_clip_035_ARC31482mp4_3206_0_12625.mp4",
-   "aspect": 1.778
+   "start": 512.763,
+   "dur": 5.01,
+   "media": "media/clips/golda_en_clip_035_telaviv57mp4_120_0_82700.mp4",
+   "aspect": 1.325
   },
   {
    "id": "35b",
-   "type": "photo",
+   "type": "foot",
    "params": {},
-   "start": 501.103,
-   "dur": 4.853,
-   "media": "media/photos/035b_ch_haifa.jpg",
-   "aspect": 1.472
+   "start": 517.773,
+   "dur": 5.01,
+   "media": "media/clips/golda_en_clip_035b_palref46mp4_3120_0_26906.mp4",
+   "aspect": 1.488
   },
   {
    "id": "35c",
    "type": "foot",
    "params": {},
-   "start": 505.956,
-   "dur": 4.854,
-   "media": "media/clips/children_en_clip_035c_ARC31482mp4_3360_0_12625.mp4",
-   "aspect": 1.778
+   "start": 522.783,
+   "dur": 5.01,
+   "media": "media/clips/golda_en_clip_035c_telaviv57mp4_173_0_82700.mp4",
+   "aspect": 1.325
   },
   {
    "id": 36,
    "type": "foot",
    "params": {},
-   "start": 510.81,
-   "dur": 6.59,
-   "media": "media/clips/children_en_clip_036_seeds46mp4_1880_0_91465.mp4",
-   "aspect": 1.328
+   "start": 527.793,
+   "dur": 5.195,
+   "media": "media/clips/golda_en_clip_036_teh330mp4_2160_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "36b",
    "type": "foot",
    "params": {},
-   "start": 517.4,
-   "dur": 6.59,
-   "media": "media/clips/children_en_clip_036b_dpkids48mp4_2536_0_91545.mp4",
-   "aspect": 1.499
+   "start": 532.988,
+   "dur": 5.195,
+   "media": "media/clips/golda_en_clip_036b_yalta45mp4_1285_0_26846.mp4",
+   "aspect": 1.445
+  },
+  {
+   "id": "36c",
+   "type": "foot",
+   "params": {},
+   "start": 538.183,
+   "dur": 5.195,
+   "media": "media/clips/golda_en_clip_036c_teh330mp4_2640_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "36d",
+   "type": "foot",
+   "params": {},
+   "start": 543.378,
+   "dur": 5.195,
+   "media": "media/clips/golda_en_clip_036d_teh330mp4_1737_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": 37,
    "type": "foot",
    "params": {},
-   "start": 523.99,
-   "dur": 6.76,
-   "media": "media/clips/children_en_clip_037_dpkids48mp4_840_0_91545.mp4",
-   "aspect": 1.495
+   "start": 548.573,
+   "dur": 8.34,
+   "media": "media/clips/golda_en_clip_037_berlin48mp4_130_0_26736.mp4",
+   "aspect": 1.538
   },
   {
    "id": "37b",
    "type": "foot",
    "params": {},
-   "start": 530.75,
-   "dur": 6.76,
-   "media": "media/clips/children_en_clip_037b_dpkids48mp4_1200_0_91545.mp4",
+   "start": 556.913,
+   "dur": 8.34,
+   "media": "media/clips/golda_en_clip_037b_airliftmp4_105_0_58361.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "37c",
+   "type": "foot",
+   "params": {},
+   "start": 565.253,
+   "dur": 8.34,
+   "media": "media/clips/golda_en_clip_037c_airliftmp4_360_0_58361.mp4",
    "aspect": 1.499
   },
   {
    "id": 38,
    "type": "foot",
    "params": {},
-   "start": 537.51,
-   "dur": 5.353,
-   "media": "media/clips/children_en_clip_038_seeds46mp4_8655_0_91465.mp4",
-   "aspect": 1.328
+   "start": 573.593,
+   "dur": 5.01,
+   "media": "media/clips/golda_en_clip_038_telaviv57mp4_227_0_82700.mp4",
+   "aspect": 1.325
   },
   {
    "id": "38b",
    "type": "foot",
    "params": {},
-   "start": 542.863,
-   "dur": 5.353,
-   "media": "media/clips/children_en_clip_038b_unrra45mp4_3770_0_91706.mp4",
-   "aspect": 1.478
+   "start": 578.603,
+   "dur": 5.01,
+   "media": "media/clips/golda_en_clip_038b_maymoscow45m_4793_0_24202.mp4",
+   "aspect": 1.485
   },
   {
    "id": "38c",
    "type": "foot",
    "params": {},
-   "start": 548.216,
-   "dur": 5.354,
-   "media": "media/clips/children_en_clip_038c_dpstory46mp4_1375_0_91776.mp4",
-   "aspect": 1.499
+   "start": 583.613,
+   "dur": 5.01,
+   "media": "media/clips/golda_en_clip_038c_unny46mp4_180_0_26445.mp4",
+   "aspect": 1.538
+  },
+  {
+   "id": "38d",
+   "type": "foot",
+   "params": {},
+   "start": 588.623,
+   "dur": 5.01,
+   "media": "media/clips/golda_en_clip_038d_gromyko46mp4_418_0_26540.mp4",
+   "aspect": 1.492
   },
   {
    "id": 39,
-   "type": "foot",
-   "params": {},
-   "start": 553.57,
-   "dur": 3.87,
-   "media": "media/clips/children_en_clip_039_kya43mp4_11400_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "39b",
-   "type": "foot",
-   "params": {},
-   "start": 557.44,
-   "dur": 3.87,
-   "media": "media/clips/children_en_clip_039b_kya43mp4_1950_0_92441.mp4",
-   "aspect": 1.499
+   "type": "map",
+   "params": {
+    "v": "moscow_telaviv"
+   },
+   "start": 593.633,
+   "dur": 13.66
   },
   {
    "id": 40,
    "type": "foot",
    "params": {},
-   "start": 561.31,
-   "dur": 4.168,
-   "media": "media/clips/children_en_clip_040_kya43mp4_2400_0_92441.mp4",
-   "aspect": 1.499
+   "start": 607.293,
+   "dur": 9.69,
+   "media": "media/clips/golda_en_clip_040_palref46mp4_3240_0_26906.mp4",
+   "aspect": 1.485
   },
   {
    "id": "40b",
    "type": "foot",
    "params": {},
-   "start": 565.478,
-   "dur": 4.168,
-   "media": "media/clips/children_en_clip_040b_kya43mp4_24105_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "40c",
-   "type": "foot",
-   "params": {},
-   "start": 569.646,
-   "dur": 4.168,
-   "media": "media/clips/children_en_clip_040c_kya43mp4_24680_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "40d",
-   "type": "foot",
-   "params": {},
-   "start": 573.814,
-   "dur": 4.168,
-   "media": "media/clips/children_en_clip_040d_kya43mp4_24200_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "40e",
-   "type": "foot",
-   "params": {},
-   "start": 577.982,
-   "dur": 4.168,
-   "media": "media/clips/children_en_clip_040e_dpkids48mp4_2606_0_91545.mp4",
-   "aspect": 1.499
+   "start": 616.983,
+   "dur": 9.69,
+   "media": "media/clips/golda_en_clip_040b_palref46mp4_3366_0_26906.mp4",
+   "aspect": 1.485
   },
   {
    "id": 41,
    "type": "foot",
    "params": {},
-   "start": 582.15,
-   "dur": 3.66,
-   "media": "media/clips/children_en_clip_041_seeds46mp4_8316_0_91465.mp4",
-   "aspect": 1.328
+   "start": 626.673,
+   "dur": 4.28,
+   "media": "media/clips/golda_en_clip_041_mayday58mp4_965_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "41b",
    "type": "foot",
    "params": {},
-   "start": 585.81,
-   "dur": 3.66,
-   "media": "media/clips/children_en_clip_041b_kya43mp4_19280_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "41c",
-   "type": "foot",
-   "params": {},
-   "start": 589.47,
-   "dur": 3.66,
-   "media": "media/clips/children_en_clip_041c_kya43mp4_12540_0_92441.mp4",
+   "start": 630.953,
+   "dur": 4.28,
+   "media": "media/clips/golda_en_clip_041b_bor43mp4_30600_0_26330.mp4",
    "aspect": 1.499
   },
   {
    "id": 42,
-   "type": "foot",
-   "params": {},
-   "start": 593.13,
-   "dur": 4.645,
-   "media": "media/clips/children_en_clip_042_kya43mp4_12180_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "42b",
-   "type": "foot",
-   "params": {},
-   "start": 597.775,
-   "dur": 4.645,
-   "media": "media/clips/children_en_clip_042b_kya43mp4_22380_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "42c",
-   "type": "foot",
-   "params": {},
-   "start": 602.42,
-   "dur": 4.645,
-   "media": "media/clips/children_en_clip_042c_kya43mp4_21280_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "42d",
-   "type": "foot",
-   "params": {},
-   "start": 607.065,
-   "dur": 4.645,
-   "media": "media/clips/children_en_clip_042d_dpkids48mp4_2651_0_91545.mp4",
-   "aspect": 1.499
+   "type": "photo",
+   "params": {
+    "cap": "Golda Mabovitch",
+    "orig": "as a child",
+    "sub": ""
+   },
+   "start": 635.233,
+   "dur": 16.13,
+   "media": "media/photos/042_cm_golda_child.jpg",
+   "aspect": 1.359
   },
   {
    "id": 43,
-   "type": "foot",
-   "params": {},
-   "start": 611.71,
-   "dur": 4.73,
-   "media": "media/clips/children_en_clip_043_seeds46mp4_8356_0_91465.mp4",
-   "aspect": 1.328
+   "type": "photo",
+   "params": {
+    "cap": "Golda Mabovitch",
+    "orig": "Milwaukee",
+    "sub": "c. 1914"
+   },
+   "start": 651.364,
+   "dur": 4.877,
+   "media": "media/photos/043_cm_golda_milwaukee14.jpg",
+   "aspect": 0.737
   },
   {
    "id": "43b",
+   "type": "photo",
+   "params": {},
+   "start": 656.241,
+   "dur": 4.877,
+   "media": "media/photos/043b_cm_golda_merhavia.jpg",
+   "aspect": 0.748
+  },
+  {
+   "id": "43c",
    "type": "foot",
    "params": {},
-   "start": 616.44,
-   "dur": 4.73,
-   "media": "media/clips/children_en_clip_043b_refkids45mp4_2130_0_92232.mp4",
-   "aspect": 1.499
+   "start": 661.118,
+   "dur": 4.876,
+   "media": "media/clips/golda_en_clip_043c_palref46mp4_3173_0_26906.mp4",
+   "aspect": 1.485
   },
   {
    "id": 44,
-   "type": "foot",
-   "params": {},
-   "start": 621.17,
-   "dur": 5.18,
-   "media": "media/clips/children_en_clip_044_unrra45mp4_2210_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "44b",
-   "type": "foot",
-   "params": {},
-   "start": 626.35,
-   "dur": 5.18,
-   "media": "media/clips/children_en_clip_044b_buch4135mp4_231_0_92305.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "44c",
-   "type": "foot",
-   "params": {},
-   "start": 631.53,
-   "dur": 5.18,
-   "media": "media/clips/children_en_clip_044c_dpstory46mp4_4250_0_91776.mp4",
-   "aspect": 1.499
+   "type": "photo",
+   "params": {
+    "cap": "Golda Meir",
+    "orig": "speaking for the United Jewish Appeal",
+    "sub": "photographed in 1973"
+   },
+   "start": 665.994,
+   "dur": 13.86,
+   "media": "media/photos/044_loc_golda_uja73.jpg",
+   "aspect": 0.681
   },
   {
    "id": 45,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 636.71,
-   "dur": 4.94,
-   "media": "media/clips/children_en_clip_045_freedjews45m_712_0_92356.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "45b",
-   "type": "foot",
-   "params": {},
-   "start": 641.65,
-   "dur": 4.94,
-   "media": "media/clips/children_en_clip_045b_buch4135mp4_991_0_92305.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "45c",
-   "type": "foot",
-   "params": {},
-   "start": 646.59,
-   "dur": 4.94,
-   "media": "media/clips/children_en_clip_045c_freedjews45m_2014_0_92356.mp4",
-   "aspect": 1.333
+   "start": 679.854,
+   "dur": 21.14,
+   "media": "media/photos/045_cm_golda_haifa47.jpg",
+   "aspect": 1.5
   },
   {
    "id": 46,
-   "type": "photo",
-   "params": {
-    "cap": "Children released from Theresienstadt",
-    "orig": "after reaching Switzerland",
-    "sub": "February 1945"
-   },
-   "start": 651.53,
-   "dur": 4.88,
-   "media": "media/photos/046_ch_theresienstadt_kids.jpg",
-   "aspect": 0.982
+   "type": "foot",
+   "params": {},
+   "start": 700.994,
+   "dur": 4.707,
+   "media": "media/clips/golda_en_clip_046_bor43mp4_37500_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": "46b",
    "type": "foot",
    "params": {},
-   "start": 656.41,
-   "dur": 4.88,
-   "media": "media/clips/children_en_clip_046b_unrra45mp4_780_0_91706.mp4",
+   "start": 705.701,
+   "dur": 4.707,
+   "media": "media/clips/golda_en_clip_046b_mayday58mp4_6400_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": "46c",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 661.29,
-   "dur": 4.88,
-   "media": "media/clips/children_en_clip_046c_unrra45mp4_1340_0_91706.mp4",
-   "aspect": 1.478
+   "start": 710.408,
+   "dur": 4.706,
+   "media": "media/photos/046c_cm_crowd_c1.jpg",
+   "aspect": 1.085
   },
   {
    "id": 47,
    "type": "foot",
    "params": {},
-   "start": 666.17,
-   "dur": 6.41,
-   "media": "media/clips/children_en_clip_047_dpstory46mp4_2754_0_91776.mp4",
-   "aspect": 1.499
+   "start": 715.114,
+   "dur": 5.8,
+   "media": "media/clips/golda_en_clip_047_mayday58mp4_6500_0_95187.mp4",
+   "aspect": 1.475
   },
   {
    "id": "47b",
    "type": "foot",
    "params": {},
-   "start": 672.58,
-   "dur": 6.41,
-   "media": "media/clips/children_en_clip_047b_unrra45mp4_1627_0_91706.mp4",
-   "aspect": 1.475
+   "start": 720.914,
+   "dur": 5.8,
+   "media": "media/clips/golda_en_clip_047b_mayday58mp4_6588_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 48,
-   "type": "foot",
-   "params": {},
-   "start": 678.99,
-   "dur": 6.93,
-   "media": "media/clips/children_en_clip_048_dpstory46mp4_3737_0_91776.mp4",
-   "aspect": 1.499
+   "type": "spot",
+   "params": {
+    "name": "Ilya Ehrenburg",
+    "sub": "His article appeared in Pravda, 21 September 1948"
+   },
+   "start": 726.714,
+   "dur": 6.21,
+   "media": "media/photos/048_cm_ehrenburg46.jpg",
+   "aspect": 0.675
   },
   {
    "id": "48b",
    "type": "foot",
    "params": {},
-   "start": 685.92,
-   "dur": 6.93,
-   "media": "media/clips/children_en_clip_048b_freedjews45m_765_0_92356.mp4",
-   "aspect": 1.333
+   "start": 732.924,
+   "dur": 6.21,
+   "media": "media/clips/golda_en_clip_048b_teh330mp4_2820_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": 49,
    "type": "foot",
    "params": {},
-   "start": 692.85,
-   "dur": 4.763,
-   "media": "media/clips/children_en_clip_049_orph45mp4_2240_0_91449.mp4",
-   "aspect": 1.353
+   "start": 739.134,
+   "dur": 9.645,
+   "media": "media/clips/golda_en_clip_049_mayday58mp4_6900_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "49b",
    "type": "foot",
    "params": {},
-   "start": 697.613,
-   "dur": 4.763,
-   "media": "media/clips/children_en_clip_049b_buch4135mp4_1491_0_92305.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "49c",
-   "type": "foot",
-   "params": {},
-   "start": 702.376,
-   "dur": 4.764,
-   "media": "media/clips/children_en_clip_049c_dpstory46mp4_2822_0_91776.mp4",
-   "aspect": 1.499
+   "start": 748.779,
+   "dur": 9.645,
+   "media": "media/clips/golda_en_clip_049b_mayday58mp4_7000_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 50,
    "type": "foot",
    "params": {},
-   "start": 707.14,
-   "dur": 5.405,
-   "media": "media/clips/children_en_clip_050_dpstory46mp4_3810_0_91776.mp4",
-   "aspect": 1.499
+   "start": 758.424,
+   "dur": 4.89,
+   "media": "media/clips/golda_en_clip_050_mayday58mp4_3420_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "50b",
    "type": "foot",
    "params": {},
-   "start": 712.545,
-   "dur": 5.405,
-   "media": "media/clips/children_en_clip_050b_orph45mp4_2555_0_91449.mp4",
-   "aspect": 1.353
+   "start": 763.314,
+   "dur": 4.89,
+   "media": "media/clips/golda_en_clip_050b_mayday58mp4_7300_0_95187.mp4",
+   "aspect": 1.475
   },
   {
    "id": 51,
    "type": "foot",
    "params": {},
-   "start": 717.95,
-   "dur": 5.173,
-   "media": "media/clips/children_en_clip_051_buch4135mp4_2145_0_92305.mp4",
-   "aspect": 1.333
+   "start": 768.204,
+   "dur": 5.275,
+   "media": "media/clips/golda_en_clip_051_mayday58mp4_5300_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "51b",
    "type": "foot",
    "params": {},
-   "start": 723.123,
-   "dur": 5.173,
-   "media": "media/clips/children_en_clip_051b_orph45mp4_303_0_91449.mp4",
-   "aspect": 1.353
+   "start": 773.479,
+   "dur": 5.275,
+   "media": "media/clips/golda_en_clip_051b_unny46mp4_690_0_26445.mp4",
+   "aspect": 1.538
   },
   {
    "id": "51c",
    "type": "foot",
    "params": {},
-   "start": 728.296,
-   "dur": 5.174,
-   "media": "media/clips/children_en_clip_051c_dpstory46mp4_2873_0_91776.mp4",
-   "aspect": 1.499
+   "start": 778.754,
+   "dur": 5.275,
+   "media": "media/clips/golda_en_clip_051c_mayday58mp4_4520_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "51d",
+   "type": "foot",
+   "params": {},
+   "start": 784.029,
+   "dur": 5.275,
+   "media": "media/clips/golda_en_clip_051d_mayday58mp4_5800_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 52,
    "type": "foot",
    "params": {},
-   "start": 733.47,
-   "dur": 5.357,
-   "media": "media/clips/children_en_clip_052_unrra45mp4_1033_0_91706.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "52b",
-   "type": "foot",
-   "params": {},
-   "start": 738.827,
-   "dur": 5.357,
-   "media": "media/clips/children_en_clip_052b_refkids45mp4_2630_0_92232.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "52c",
-   "type": "foot",
-   "params": {},
-   "start": 744.184,
-   "dur": 5.356,
-   "media": "media/clips/children_en_clip_052c_unrra45mp4_1901_0_91706.mp4",
+   "start": 789.304,
+   "dur": 3.54,
+   "media": "media/clips/golda_en_clip_052_mayday58mp4_6700_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 53,
    "type": "foot",
    "params": {},
-   "start": 749.54,
-   "dur": 6.575,
-   "media": "media/clips/children_en_clip_053_orph45mp4_1569_0_91449.mp4",
-   "aspect": 1.353
+   "start": 792.844,
+   "dur": 5.518,
+   "media": "media/clips/golda_en_clip_053_mayday58mp4_180_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "53b",
    "type": "foot",
    "params": {},
-   "start": 756.115,
-   "dur": 6.575,
-   "media": "media/clips/children_en_clip_053b_benes4514mp4_130_0_92360.mp4",
-   "aspect": 1.499
+   "start": 798.362,
+   "dur": 5.518,
+   "media": "media/clips/golda_en_clip_053b_mayday58mp4_900_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "53c",
+   "type": "foot",
+   "params": {},
+   "start": 803.88,
+   "dur": 5.518,
+   "media": "media/clips/golda_en_clip_053c_mayday58mp4_1260_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "53d",
+   "type": "foot",
+   "params": {},
+   "start": 809.398,
+   "dur": 5.516,
+   "media": "media/clips/golda_en_clip_053d_mayday58mp4_3020_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 54,
-   "type": "foot",
-   "params": {},
-   "start": 762.69,
-   "dur": 6.2,
-   "media": "media/clips/children_en_clip_054_unrra45mp4_1090_0_91706.mp4",
-   "aspect": 1.478
+   "type": "photo",
+   "params": {
+    "cap": "Outside the Choral Synagogue",
+    "orig": "Moscow",
+    "sub": "October 1948"
+   },
+   "start": 814.914,
+   "dur": 6.44,
+   "media": "media/photos/054_cm_golda_moscow48.jpg",
+   "aspect": 1.314
   },
   {
    "id": "54b",
    "type": "foot",
    "params": {},
-   "start": 768.89,
-   "dur": 6.2,
-   "media": "media/clips/children_en_clip_054b_unrra45mp4_2265_0_91706.mp4",
+   "start": 821.354,
+   "dur": 6.44,
+   "media": "media/clips/golda_en_clip_054b_mayday58mp4_4090_0_95187.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "54c",
+   "type": "foot",
+   "params": {},
+   "start": 827.794,
+   "dur": 6.44,
+   "media": "media/clips/golda_en_clip_054c_mayday58mp4_5356_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 55,
    "type": "foot",
    "params": {},
-   "start": 775.09,
-   "dur": 6.58,
-   "media": "media/clips/children_en_clip_055_rafARC38919m_3694_0_92143.mp4",
-   "aspect": 1.778
+   "start": 834.234,
+   "dur": 5.753,
+   "media": "media/clips/golda_en_clip_055_bor43mp4_7400_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": "55b",
    "type": "foot",
    "params": {},
-   "start": 781.67,
-   "dur": 6.58,
-   "media": "media/clips/children_en_clip_055b_rafARC38952m_470_0_92135.mp4",
-   "aspect": 1.778
+   "start": 839.987,
+   "dur": 5.753,
+   "media": "media/clips/golda_en_clip_055b_bor43mp4_26100_0_26330.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "55c",
+   "type": "foot",
+   "params": {},
+   "start": 845.74,
+   "dur": 5.754,
+   "media": "media/clips/golda_en_clip_055c_bor43mp4_18600_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": 56,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 788.25,
-   "dur": 5.14,
-   "media": "media/clips/children_en_clip_056_rafARC38919m_3763_0_92143.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "56b",
-   "type": "foot",
-   "params": {},
-   "start": 793.39,
-   "dur": 5.14,
-   "media": "media/clips/children_en_clip_056b_unrra45mp4_832_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "56c",
-   "type": "foot",
-   "params": {},
-   "start": 798.53,
-   "dur": 5.14,
-   "media": "media/clips/children_en_clip_056c_kya43mp4_6530_0_92441.mp4",
-   "aspect": 1.499
+   "start": 851.494,
+   "dur": 11.26,
+   "media": "media/photos/056_cm_crowd_c1.jpg",
+   "aspect": 1.085
   },
   {
    "id": 57,
    "type": "foot",
    "params": {},
-   "start": 803.67,
-   "dur": 5.59,
-   "media": "media/clips/children_en_clip_057_rafARC38919m_4832_0_92143.mp4",
-   "aspect": 1.778
+   "start": 862.754,
+   "dur": 4.955,
+   "media": "media/clips/golda_en_clip_057_mayday58mp4_3080_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "57b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 809.26,
-   "dur": 5.59,
-   "media": "media/clips/children_en_clip_057b_refkids45mp4_2181_0_92232.mp4",
-   "aspect": 1.499
+   "start": 867.709,
+   "dur": 4.955,
+   "media": "media/photos/057b_cm_crowd_c2.jpg",
+   "aspect": 1.164
   },
   {
    "id": 58,
-   "type": "foot",
-   "params": {},
-   "start": 814.85,
-   "dur": 5.427,
-   "media": "media/clips/children_en_clip_058_dpstory46mp4_2929_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "58b",
-   "type": "foot",
-   "params": {},
-   "start": 820.277,
-   "dur": 5.427,
-   "media": "media/clips/children_en_clip_058b_dpstory46mp4_3389_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "58c",
-   "type": "foot",
-   "params": {},
-   "start": 825.704,
-   "dur": 5.426,
-   "media": "media/clips/children_en_clip_058c_dpstory46mp4_3868_0_91776.mp4",
-   "aspect": 1.499
+   "type": "photo",
+   "params": {
+    "cap": "Golda Meir",
+    "orig": "",
+    "sub": "1973"
+   },
+   "start": 872.664,
+   "dur": 8.85,
+   "media": "media/photos/058_loc_golda1973.jpg",
+   "aspect": 0.696
   },
   {
    "id": 59,
    "type": "foot",
    "params": {},
-   "start": 831.13,
-   "dur": 5.337,
-   "media": "media/clips/children_en_clip_059_dpparty45mp4_3010_0_92335.mp4",
-   "aspect": 1.778
+   "start": 881.514,
+   "dur": 4.907,
+   "media": "media/clips/golda_en_clip_059_mayday58mp4_4400_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "59b",
    "type": "foot",
    "params": {},
-   "start": 836.467,
-   "dur": 5.337,
-   "media": "media/clips/children_en_clip_059b_dpparty45mp4_1570_0_92335.mp4",
-   "aspect": 1.778
+   "start": 886.421,
+   "dur": 4.907,
+   "media": "media/clips/golda_en_clip_059b_mayday58mp4_3140_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "59c",
    "type": "foot",
    "params": {},
-   "start": 841.804,
-   "dur": 5.336,
-   "media": "media/clips/children_en_clip_059c_unrra45mp4_1392_0_91706.mp4",
+   "start": 891.328,
+   "dur": 4.906,
+   "media": "media/clips/golda_en_clip_059c_mayday58mp4_8020_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 60,
    "type": "foot",
    "params": {},
-   "start": 847.14,
-   "dur": 5.693,
-   "media": "media/clips/children_en_clip_060_kya43mp4_22300_0_92441.mp4",
-   "aspect": 1.499
+   "start": 896.234,
+   "dur": 5.36,
+   "media": "media/clips/golda_en_clip_060_mayday58mp4_4460_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "60b",
    "type": "foot",
    "params": {},
-   "start": 852.833,
-   "dur": 5.693,
-   "media": "media/clips/children_en_clip_060b_kya43mp4_1760_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "60c",
-   "type": "foot",
-   "params": {},
-   "start": 858.526,
-   "dur": 5.694,
-   "media": "media/clips/children_en_clip_060c_unrra45mp4_1695_0_91706.mp4",
+   "start": 901.594,
+   "dur": 5.36,
+   "media": "media/clips/golda_en_clip_060b_mayday58mp4_4543_0_95187.mp4",
    "aspect": 1.478
   },
   {
    "id": 61,
    "type": "foot",
    "params": {},
-   "start": 864.22,
-   "dur": 5.2,
-   "media": "media/clips/children_en_clip_061_olymphqmp4_6895_0_92072.mp4",
-   "aspect": 1.471
+   "start": 906.954,
+   "dur": 4.9,
+   "media": "media/clips/golda_en_clip_061_mayday58mp4_8320_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "61b",
    "type": "foot",
    "params": {},
-   "start": 869.42,
-   "dur": 5.2,
-   "media": "media/clips/children_en_clip_061b_kya43mp4_21570_0_92441.mp4",
-   "aspect": 1.499
+   "start": 911.854,
+   "dur": 4.9,
+   "media": "media/clips/golda_en_clip_061b_teh330mp4_1857_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "61c",
    "type": "foot",
    "params": {},
-   "start": 874.62,
-   "dur": 5.2,
-   "media": "media/clips/children_en_clip_061c_kya43mp4_1820_0_92441.mp4",
-   "aspect": 1.499
+   "start": 916.754,
+   "dur": 4.9,
+   "media": "media/clips/golda_en_clip_061c_mayday58mp4_5424_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 62,
    "type": "foot",
    "params": {},
-   "start": 879.82,
-   "dur": 5.433,
-   "media": "media/clips/children_en_clip_062_dpkids48mp4_2701_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "62b",
-   "type": "foot",
-   "params": {},
-   "start": 885.253,
-   "dur": 5.433,
-   "media": "media/clips/children_en_clip_062b_dpparty45mp4_1870_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "62c",
-   "type": "foot",
-   "params": {},
-   "start": 890.686,
-   "dur": 5.434,
-   "media": "media/clips/children_en_clip_062c_dpkids48mp4_4460_0_91545.mp4",
-   "aspect": 1.499
+   "start": 921.654,
+   "dur": 4.5,
+   "media": "media/clips/golda_en_clip_062_mayday58mp4_305_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 63,
    "type": "foot",
    "params": {},
-   "start": 896.12,
-   "dur": 5.427,
-   "media": "media/clips/children_en_clip_063_dpparty45mp4_2450_0_92335.mp4",
-   "aspect": 1.778
+   "start": 926.154,
+   "dur": 4.295,
+   "media": "media/clips/golda_en_clip_063_maymoscow45m_838_0_24202.mp4",
+   "aspect": 1.485
   },
   {
    "id": "63b",
-   "type": "photo",
-   "params": {},
-   "start": 901.547,
-   "dur": 5.427,
-   "media": "media/photos/063b_ch_bread.jpg",
-   "aspect": 1.303
-  },
-  {
-   "id": "63c",
    "type": "foot",
    "params": {},
-   "start": 906.974,
-   "dur": 5.426,
-   "media": "media/clips/children_en_clip_063c_seeds46mp4_9130_0_91465.mp4",
-   "aspect": 1.328
+   "start": 930.449,
+   "dur": 4.295,
+   "media": "media/clips/golda_en_clip_063b_molotov45mp4_80_0_58412.mp4",
+   "aspect": 1.495
   },
   {
    "id": 64,
-   "type": "foot",
-   "params": {},
-   "start": 912.4,
-   "dur": 6.84,
-   "media": "media/clips/children_en_clip_064_dpkids48mp4_200_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "64b",
-   "type": "foot",
-   "params": {},
-   "start": 919.24,
-   "dur": 6.84,
-   "media": "media/clips/children_en_clip_064b_unrra45mp4_3011_0_91706.mp4",
-   "aspect": 1.475
+   "type": "photo",
+   "params": {
+    "cap": "Polina Zhemchuzhina",
+    "orig": "wife of Vyacheslav Molotov",
+    "sub": "1936"
+   },
+   "start": 934.744,
+   "dur": 10.89,
+   "media": "media/photos/064_cm_polina36.jpg",
+   "aspect": 0.705
   },
   {
    "id": 65,
    "type": "foot",
    "params": {},
-   "start": 926.08,
-   "dur": 6.9,
-   "media": "media/clips/children_en_clip_065_dpkids48mp4_1600_0_91545.mp4",
-   "aspect": 1.499
+   "start": 945.634,
+   "dur": 6.72,
+   "media": "media/clips/golda_en_clip_065_molotov45mp4_1920_0_58412.mp4",
+   "aspect": 1.495
   },
   {
    "id": "65b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 932.98,
-   "dur": 6.9,
-   "media": "media/clips/children_en_clip_065b_dpkids48mp4_4518_0_91545.mp4",
-   "aspect": 1.499
+   "start": 952.354,
+   "dur": 6.72,
+   "media": "media/photos/065b_cm_golda_merhavia.jpg",
+   "aspect": 0.748
   },
   {
    "id": 66,
-   "type": "photo",
-   "params": {
-    "cap": "A class for young survivors",
-    "orig": "Schauenstein camp, Germany",
-    "sub": "after the war"
-   },
-   "start": 939.88,
-   "dur": 5.553,
-   "media": "media/photos/066_ch_dp_class.jpg",
-   "aspect": 1.438
+   "type": "foot",
+   "params": {},
+   "start": 959.074,
+   "dur": 5.69,
+   "media": "media/clips/golda_en_clip_066_unga46mp4_208_0_26466.mp4",
+   "aspect": 1.542
   },
   {
    "id": "66b",
    "type": "foot",
    "params": {},
-   "start": 945.433,
-   "dur": 5.553,
-   "media": "media/clips/children_en_clip_066b_unrra45mp4_3827_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "66c",
-   "type": "foot",
-   "params": {},
-   "start": 950.986,
-   "dur": 5.554,
-   "media": "media/clips/children_en_clip_066c_dpkids48mp4_911_0_91545.mp4",
-   "aspect": 1.499
+   "start": 964.764,
+   "dur": 5.69,
+   "media": "media/clips/golda_en_clip_066b_unga46mp4_294_0_26466.mp4",
+   "aspect": 1.538
   },
   {
    "id": 67,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 956.54,
-   "dur": 4.873,
-   "media": "media/clips/children_en_clip_067_dpkids48mp4_4020_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "67b",
-   "type": "foot",
-   "params": {},
-   "start": 961.413,
-   "dur": 4.873,
-   "media": "media/clips/children_en_clip_067b_olymphqmp4_7000_0_92072.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "67c",
-   "type": "foot",
-   "params": {},
-   "start": 966.286,
-   "dur": 4.874,
-   "media": "media/clips/children_en_clip_067c_kya43mp4_1989_0_92441.mp4",
-   "aspect": 1.499
+   "start": 970.454,
+   "dur": 5.36,
+   "media": "media/photos/067_cm_einstein_feffer_mikhoels43.jpg",
+   "aspect": 1.633
   },
   {
    "id": 68,
    "type": "foot",
    "params": {},
-   "start": 971.16,
-   "dur": 5.287,
-   "media": "media/clips/children_en_clip_068_dpparty45mp4_4010_0_92335.mp4",
-   "aspect": 1.778
+   "start": 975.814,
+   "dur": 5.13,
+   "media": "media/clips/golda_en_clip_068_mayday58mp4_10520_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "68b",
    "type": "foot",
    "params": {},
-   "start": 976.447,
-   "dur": 5.287,
-   "media": "media/clips/children_en_clip_068b_dpkids48mp4_4880_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "68c",
-   "type": "foot",
-   "params": {},
-   "start": 981.734,
-   "dur": 5.286,
-   "media": "media/clips/children_en_clip_068c_dpkids48mp4_1360_0_91545.mp4",
-   "aspect": 1.499
+   "start": 980.944,
+   "dur": 5.13,
+   "media": "media/clips/golda_en_clip_068b_mayday58mp4_10720_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 69,
-   "type": "foot",
-   "params": {},
-   "start": 987.02,
-   "dur": 4.793,
-   "media": "media/clips/children_en_clip_069_dpstory46mp4_4305_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "69b",
-   "type": "foot",
-   "params": {},
-   "start": 991.813,
-   "dur": 4.793,
-   "media": "media/clips/children_en_clip_069b_dpkids48mp4_4590_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "69c",
-   "type": "foot",
-   "params": {},
-   "start": 996.606,
-   "dur": 4.794,
-   "media": "media/clips/children_en_clip_069c_dpstory46mp4_4357_0_91776.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "Eynikayt",
+    "sub": "the Yiddish newspaper, closed"
+   },
+   "start": 986.074,
+   "dur": 11.92,
+   "aspect": 1.5
   },
   {
    "id": 70,
    "type": "foot",
    "params": {},
-   "start": 1001.4,
-   "dur": 6.66,
-   "media": "media/clips/children_en_clip_070_seeds46mp4_8430_0_91465.mp4",
-   "aspect": 1.328
+   "start": 997.994,
+   "dur": 6.835,
+   "media": "media/clips/golda_en_clip_070_mayday58mp4_10860_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "70b",
    "type": "foot",
    "params": {},
-   "start": 1008.06,
-   "dur": 6.66,
-   "media": "media/clips/children_en_clip_070b_dpstory46mp4_4408_0_91776.mp4",
-   "aspect": 1.499
+   "start": 1004.829,
+   "dur": 6.835,
+   "media": "media/clips/golda_en_clip_070b_mayday58mp4_10958_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 71,
-   "type": "foot",
-   "params": {},
-   "start": 1014.72,
-   "dur": 6.81,
-   "media": "media/clips/children_en_clip_071_dpkids48mp4_2090_0_91545.mp4",
-   "aspect": 1.499
+   "type": "spot",
+   "params": {
+    "name": "Itzik Feffer",
+    "sub": "Poet, secretary of the Jewish Anti-Fascist Committee"
+   },
+   "start": 1011.664,
+   "dur": 7.67,
+   "media": "media/photos/071_cm_feffer_c.jpg",
+   "aspect": 0.652
   },
   {
    "id": "71b",
-   "type": "foot",
-   "params": {},
-   "start": 1021.53,
-   "dur": 6.81,
-   "media": "media/clips/children_en_clip_071b_dpparty45mp4_2710_0_92335.mp4",
-   "aspect": 1.778
+   "type": "photo",
+   "params": {
+    "closeup": "1"
+   },
+   "start": 1019.334,
+   "dur": 7.67,
+   "media": "media/photos/071_cm_feffer_c.jpg",
+   "aspect": 0.652
   },
   {
    "id": 72,
-   "type": "foot",
-   "params": {},
-   "start": 1028.34,
-   "dur": 3.87,
-   "media": "media/clips/children_en_clip_072_dpparty45mp4_1627_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "72b",
-   "type": "foot",
-   "params": {},
-   "start": 1032.21,
-   "dur": 3.87,
-   "media": "media/clips/children_en_clip_072b_dpparty45mp4_1695_0_92335.mp4",
-   "aspect": 1.778
+   "type": "photo",
+   "params": {
+    "cap": "Peretz Markish",
+    "orig": "with Alter Kacyzne and Moyshe Broderzon",
+    "sub": "1920s"
+   },
+   "start": 1027.004,
+   "dur": 4.86,
+   "media": "media/photos/072_cm_markish_group.jpg",
+   "aspect": 1.599
   },
   {
    "id": 73,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1036.08,
-   "dur": 5.207,
-   "media": "media/clips/children_en_clip_073_dpkids48mp4_2759_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "73b",
-   "type": "foot",
-   "params": {},
-   "start": 1041.287,
-   "dur": 5.207,
-   "media": "media/clips/children_en_clip_073b_dpkids48mp4_4072_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "73c",
-   "type": "foot",
-   "params": {},
-   "start": 1046.494,
-   "dur": 5.206,
-   "media": "media/clips/children_en_clip_073c_dpkids48mp4_4642_0_91545.mp4",
-   "aspect": 1.499
+   "start": 1031.864,
+   "dur": 3.1,
+   "media": "media/photos/073_cm_bergelson_son.jpg",
+   "aspect": 0.709
   },
   {
    "id": 74,
-   "type": "foot",
-   "params": {},
-   "start": 1051.7,
-   "dur": 4.975,
-   "media": "media/clips/children_en_clip_074_dpkids48mp4_2815_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "74b",
-   "type": "foot",
-   "params": {},
-   "start": 1056.675,
-   "dur": 4.975,
-   "media": "media/clips/children_en_clip_074b_dpkids48mp4_272_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "74c",
-   "type": "foot",
-   "params": {},
-   "start": 1061.65,
-   "dur": 4.975,
-   "media": "media/clips/children_en_clip_074c_dpstory46mp4_2135_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "74d",
-   "type": "foot",
-   "params": {},
-   "start": 1066.625,
-   "dur": 4.975,
-   "media": "media/clips/children_en_clip_074d_dpkids48mp4_1672_0_91545.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "Leib Kvitko",
+    "sub": "poet for children"
+   },
+   "start": 1034.964,
+   "dur": 6.5,
+   "aspect": 1.5
   },
   {
    "id": 75,
-   "type": "foot",
-   "params": {},
-   "start": 1071.6,
-   "dur": 5.513,
-   "media": "media/clips/children_en_clip_075_refkids45mp4_2687_0_92232.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "75b",
-   "type": "foot",
-   "params": {},
-   "start": 1077.113,
-   "dur": 5.513,
-   "media": "media/clips/children_en_clip_075b_unrra45mp4_1958_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "75c",
-   "type": "foot",
-   "params": {},
-   "start": 1082.626,
-   "dur": 5.514,
-   "media": "media/clips/children_en_clip_075c_dpstory46mp4_278_0_91776.mp4",
-   "aspect": 1.499
+   "type": "photo",
+   "params": {
+    "cap": "Benjamin Zuskin",
+    "orig": "drawn by Arno Nadel",
+    "sub": ""
+   },
+   "start": 1041.464,
+   "dur": 7.9,
+   "media": "media/photos/075_cm_zuskin_dybbuk.jpg",
+   "aspect": 0.839
   },
   {
    "id": 76,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1088.14,
-   "dur": 5.51,
-   "media": "media/clips/children_en_clip_076_dpstory46mp4_730_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "76b",
-   "type": "foot",
-   "params": {},
-   "start": 1093.65,
-   "dur": 5.51,
-   "media": "media/clips/children_en_clip_076b_unrra45mp4_4315_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "76c",
-   "type": "foot",
-   "params": {},
-   "start": 1099.16,
-   "dur": 5.51,
-   "media": "media/clips/children_en_clip_076c_refkids45mp4_2240_0_92232.mp4",
-   "aspect": 1.499
+   "start": 1049.364,
+   "dur": 7.943,
+   "media": "media/photos/076_cm_lozovsky26.jpg",
+   "aspect": 0.7
   },
   {
    "id": 77,
-   "type": "foot",
-   "params": {},
-   "start": 1104.67,
-   "dur": 3.585,
-   "media": "media/clips/children_en_clip_077_dpkids48mp4_2868_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "77b",
-   "type": "foot",
-   "params": {},
-   "start": 1108.255,
-   "dur": 3.585,
-   "media": "media/clips/children_en_clip_077b_dpkids48mp4_2934_0_91545.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "Lina Stern",
+    "sub": "biochemist"
+   },
+   "start": 1057.307,
+   "dur": 21.493,
+   "aspect": 1.5
   },
   {
    "id": 78,
-   "type": "foot",
-   "params": {},
-   "start": 1111.841,
-   "dur": 6.51,
-   "media": "media/clips/children_en_clip_078_refkids45mp4_3050_0_92232.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "78b",
-   "type": "foot",
-   "params": {},
-   "start": 1118.351,
-   "dur": 6.51,
-   "media": "media/clips/children_en_clip_078b_unrra45mp4_4000_0_91706.mp4",
-   "aspect": 1.478
+   "type": "photo",
+   "params": {
+    "cap": "Detention order",
+    "orig": "for Solomon Lozovsky",
+    "sub": "26 January 1949"
+   },
+   "start": 1078.8,
+   "dur": 14.37,
+   "media": "media/photos/078_cm_lozovsky_order49.jpg",
+   "aspect": 0.8
   },
   {
    "id": 79,
-   "type": "foot",
-   "params": {},
-   "start": 1124.861,
-   "dur": 5.317,
-   "media": "media/clips/children_en_clip_079_benes4514mp4_630_0_92360.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "79b",
-   "type": "foot",
-   "params": {},
-   "start": 1130.178,
-   "dur": 5.317,
-   "media": "media/clips/children_en_clip_079b_refkids45mp4_2745_0_92232.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "79c",
-   "type": "foot",
-   "params": {},
-   "start": 1135.495,
-   "dur": 5.316,
-   "media": "media/clips/children_en_clip_079c_dpparty45mp4_5690_0_92335.mp4",
-   "aspect": 1.778
+   "type": "card",
+   "params": {
+    "title": "January 1949",
+    "sub": "the campaign against “rootless cosmopolitans”"
+   },
+   "start": 1093.17,
+   "dur": 9.97,
+   "aspect": 1.5
   },
   {
    "id": 80,
-   "type": "foot",
-   "params": {},
-   "start": 1140.811,
-   "dur": 6.345,
-   "media": "media/clips/children_en_clip_080_dpparty45mp4_1928_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "80b",
-   "type": "foot",
-   "params": {},
-   "start": 1147.156,
-   "dur": 6.345,
-   "media": "media/clips/children_en_clip_080b_dpparty45mp4_2507_0_92335.mp4",
-   "aspect": 1.778
+   "type": "card",
+   "params": {
+    "title": "Writers. Doctors. Scientists.",
+    "sub": "attacked in the papers by name"
+   },
+   "start": 1103.14,
+   "dur": 16.85,
+   "aspect": 1.5
   },
   {
    "id": 81,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1153.501,
-   "dur": 5.373,
-   "media": "media/clips/children_en_clip_081_dpkids48mp4_4697_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "81b",
-   "type": "foot",
-   "params": {},
-   "start": 1158.874,
-   "dur": 5.373,
-   "media": "media/clips/children_en_clip_081b_dpparty45mp4_2781_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "81c",
-   "type": "foot",
-   "params": {},
-   "start": 1164.247,
-   "dur": 5.374,
-   "media": "media/clips/children_en_clip_081c_dpkids48mp4_2161_0_91545.mp4",
-   "aspect": 1.499
+   "start": 1119.99,
+   "dur": 13.8,
+   "media": "media/photos/081_cm_grossman41.jpg",
+   "aspect": 0.726
   },
   {
    "id": 82,
-   "type": "foot",
-   "params": {},
-   "start": 1169.621,
-   "dur": 5.52,
-   "media": "media/clips/children_en_clip_082_dpparty45mp4_1708_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "82b",
-   "type": "foot",
-   "params": {},
-   "start": 1175.141,
-   "dur": 5.52,
-   "media": "media/clips/children_en_clip_082b_dpkids48mp4_4755_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "82c",
-   "type": "foot",
-   "params": {},
-   "start": 1180.661,
-   "dur": 5.52,
-   "media": "media/clips/children_en_clip_082c_dpparty45mp4_3067_0_92335.mp4",
-   "aspect": 1.778
+   "type": "photo",
+   "params": {
+    "cap": "Peretz Markish",
+    "orig": "with Alter Kacyzne and Moyshe Broderzon",
+    "sub": "1920s"
+   },
+   "start": 1133.79,
+   "dur": 10.35,
+   "media": "media/photos/082_cm_markish_group.jpg",
+   "aspect": 1.599
   },
   {
    "id": 83,
    "type": "foot",
    "params": {},
-   "start": 1186.181,
-   "dur": 5.04,
-   "media": "media/clips/children_en_clip_083_dpparty45mp4_3125_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1144.14,
+   "dur": 4.945,
+   "media": "media/clips/golda_en_clip_083_molotov45mp4_126_0_58412.mp4",
+   "aspect": 1.495
   },
   {
    "id": "83b",
    "type": "foot",
    "params": {},
-   "start": 1191.221,
-   "dur": 5.04,
-   "media": "media/clips/children_en_clip_083b_dpparty45mp4_1995_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "83c",
-   "type": "foot",
-   "params": {},
-   "start": 1196.261,
-   "dur": 5.04,
-   "media": "media/clips/children_en_clip_083c_dpparty45mp4_3179_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1149.085,
+   "dur": 4.945,
+   "media": "media/clips/golda_en_clip_083b_molotov45mp4_1991_0_58412.mp4",
+   "aspect": 1.495
   },
   {
    "id": 84,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1201.301,
-   "dur": 6.95,
-   "media": "media/clips/children_en_clip_084_dpkids48mp4_1726_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "84b",
-   "type": "foot",
-   "params": {},
-   "start": 1208.251,
-   "dur": 6.95,
-   "media": "media/clips/children_en_clip_084b_dpparty45mp4_6330_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1154.03,
+   "dur": 17.87,
+   "media": "media/photos/084_cm_polina36.jpg",
+   "aspect": 0.705
   },
   {
    "id": 85,
-   "type": "foot",
-   "params": {},
-   "start": 1215.201,
-   "dur": 5.213,
-   "media": "media/clips/children_en_clip_085_seeds46mp4_8712_0_91465.mp4",
-   "aspect": 1.328
+   "type": "photo",
+   "params": {
+    "cap": "Polina Zhemchuzhina",
+    "orig": "arrested",
+    "sub": "1949"
+   },
+   "start": 1171.9,
+   "dur": 9.36,
+   "media": "media/photos/085_cm_polina36.jpg",
+   "aspect": 0.705
   },
   {
    "id": "85b",
    "type": "foot",
    "params": {},
-   "start": 1220.414,
-   "dur": 5.213,
-   "media": "media/clips/children_en_clip_085b_dpstory46mp4_1432_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "85c",
-   "type": "foot",
-   "params": {},
-   "start": 1225.627,
-   "dur": 5.214,
-   "media": "media/clips/children_en_clip_085c_kya43mp4_2039_0_92441.mp4",
-   "aspect": 1.499
+   "start": 1181.26,
+   "dur": 9.36,
+   "media": "media/clips/golda_en_clip_085b_yalta45mp4_540_0_26846.mp4",
+   "aspect": 1.441
   },
   {
    "id": 86,
    "type": "foot",
    "params": {},
-   "start": 1230.841,
-   "dur": 6.74,
-   "media": "media/clips/children_en_clip_086_dpstory46mp4_1487_0_91776.mp4",
-   "aspect": 1.499
+   "start": 1190.62,
+   "dur": 4.65,
+   "media": "media/clips/golda_en_clip_086_mayday58mp4_125_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "86b",
    "type": "foot",
    "params": {},
-   "start": 1237.581,
-   "dur": 6.74,
-   "media": "media/clips/children_en_clip_086b_dpparty45mp4_6403_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1195.27,
+   "dur": 4.65,
+   "media": "media/clips/golda_en_clip_086b_yalta45mp4_606_0_26846.mp4",
+   "aspect": 1.441
   },
   {
    "id": 87,
-   "type": "foot",
-   "params": {},
-   "start": 1244.321,
-   "dur": 4.797,
-   "media": "media/clips/children_en_clip_087_telaviv57mp4_120_0_82700.mp4",
-   "aspect": 1.325
+   "type": "photo",
+   "params": {
+    "cap": "Golda Meyerson",
+    "orig": "back in Israel",
+    "sub": "c. 1950"
+   },
+   "start": 1199.92,
+   "dur": 5.73,
+   "media": "media/photos/087_cm_golda_kids50.jpg",
+   "aspect": 1.0
   },
   {
    "id": "87b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1249.118,
-   "dur": 4.797,
-   "media": "media/clips/children_en_clip_087b_dpstory46mp4_2188_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "87c",
-   "type": "foot",
-   "params": {},
-   "start": 1253.915,
-   "dur": 4.796,
-   "media": "media/clips/children_en_clip_087c_telaviv57mp4_171_0_82700.mp4",
-   "aspect": 1.325
+   "start": 1205.65,
+   "dur": 5.73,
+   "media": "media/photos/087b_cm_cabinet51.jpg",
+   "aspect": 1.266
   },
   {
    "id": 88,
    "type": "foot",
    "params": {},
-   "start": 1258.711,
-   "dur": 4.7,
-   "media": "media/clips/children_en_clip_088_olymphqmp4_7810_0_92072.mp4",
-   "aspect": 1.471
+   "start": 1211.38,
+   "dur": 2.367,
+   "media": "media/clips/golda_en_clip_088_bor43mp4_45008_0_26330.mp4",
+   "aspect": 1.499
   },
   {
    "id": "88b",
    "type": "foot",
    "params": {},
-   "start": 1263.411,
-   "dur": 4.7,
-   "media": "media/clips/children_en_clip_088b_olymphqmp4_7905_0_92072.mp4",
-   "aspect": 1.471
+   "start": 1213.747,
+   "dur": 2.367,
+   "media": "media/clips/golda_en_clip_088b_bor43mp4_30646_0_26330.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "88c",
+   "type": "foot",
+   "params": {},
+   "start": 1216.114,
+   "dur": 2.366,
+   "media": "media/clips/golda_en_clip_088c_mayday58mp4_1265_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 89,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1268.111,
-   "dur": 4.887,
-   "media": "media/clips/children_en_clip_089_olymphqmp4_8005_0_92072.mp4",
-   "aspect": 1.471
+   "start": 1218.48,
+   "dur": 11.955,
+   "media": "media/photos/089_cm_polina36.jpg",
+   "aspect": 0.705
   },
   {
    "id": "89b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1272.998,
-   "dur": 4.887,
-   "media": "media/clips/children_en_clip_089b_olymphqmp4_3040_0_92072.mp4",
-   "aspect": 1.471
-  },
-  {
-   "id": "89c",
-   "type": "foot",
-   "params": {},
-   "start": 1277.885,
-   "dur": 4.886,
-   "media": "media/clips/children_en_clip_089c_olymphqmp4_8057_0_92072.mp4",
-   "aspect": 1.471
+   "start": 1230.435,
+   "dur": 11.955,
+   "media": "media/photos/089b_cm_golda_kids50.jpg",
+   "aspect": 1.0
   },
   {
    "id": 90,
-   "type": "foot",
-   "params": {},
-   "start": 1282.771,
-   "dur": 4.86,
-   "media": "media/clips/children_en_clip_090_olymphqmp4_3480_0_92072.mp4",
-   "aspect": 1.471
-  },
-  {
-   "id": "90b",
-   "type": "foot",
-   "params": {},
-   "start": 1287.631,
-   "dur": 4.86,
-   "media": "media/clips/children_en_clip_090b_olymphqmp4_7052_0_92072.mp4",
-   "aspect": 1.471
-  },
-  {
-   "id": "90c",
-   "type": "foot",
-   "params": {},
-   "start": 1292.491,
-   "dur": 4.86,
-   "media": "media/clips/children_en_clip_090c_olymphqmp4_4000_0_92072.mp4",
-   "aspect": 1.471
+   "type": "card",
+   "params": {
+    "title": "The Lubyanka",
+    "sub": "headquarters of the secret police"
+   },
+   "start": 1242.39,
+   "dur": 11.82,
+   "aspect": 1.5
   },
   {
    "id": 91,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1297.351,
-   "dur": 6.1,
-   "media": "media/clips/children_en_clip_091_olymphqmp4_3092_0_92072.mp4",
-   "aspect": 1.471
-  },
-  {
-   "id": "91b",
-   "type": "foot",
-   "params": {},
-   "start": 1303.451,
-   "dur": 6.1,
-   "media": "media/clips/children_en_clip_091b_olymphqmp4_3532_0_92072.mp4",
-   "aspect": 1.471
+   "start": 1254.21,
+   "dur": 11.38,
+   "media": "media/photos/091_cm_lozovsky_order49.jpg",
+   "aspect": 0.8
   },
   {
    "id": 92,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1309.551,
-   "dur": 5.95,
-   "media": "media/clips/children_en_clip_092_olymphqmp4_4052_0_92072.mp4",
-   "aspect": 1.471
+   "start": 1265.59,
+   "dur": 9.19,
+   "media": "media/photos/092_cm_einstein_feffer_mikhoels43.jpg",
+   "aspect": 1.633
   },
   {
    "id": "92b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1315.501,
-   "dur": 5.95,
-   "media": "media/clips/children_en_clip_092b_olymphqmp4_3157_0_92072.mp4",
-   "aspect": 1.471
+   "start": 1274.78,
+   "dur": 9.19,
+   "media": "media/photos/092b_cm_ehrenburg46.jpg",
+   "aspect": 0.675
   },
   {
    "id": 93,
-   "type": "foot",
-   "params": {},
-   "start": 1321.451,
-   "dur": 5.627,
-   "media": "media/clips/children_en_clip_093_telaviv57mp4_223_0_82700.mp4",
-   "aspect": 1.325
-  },
-  {
-   "id": "93b",
-   "type": "foot",
-   "params": {},
-   "start": 1327.078,
-   "dur": 5.627,
-   "media": "media/clips/children_en_clip_093b_dachausvc45m_417_0_92381.mp4",
-   "aspect": 1.492
-  },
-  {
-   "id": "93c",
-   "type": "foot",
-   "params": {},
-   "start": 1332.705,
-   "dur": 5.626,
-   "media": "media/clips/children_en_clip_093c_dachausvc45m_1563_0_92381.mp4",
-   "aspect": 1.492
+   "type": "card",
+   "params": {
+    "title": "Boris Shimeliovich",
+    "sub": "chief physician, Botkin Hospital"
+   },
+   "start": 1283.97,
+   "dur": 15.5,
+   "aspect": 1.5
   },
   {
    "id": 94,
    "type": "foot",
    "params": {},
-   "start": 1338.331,
-   "dur": 4.8,
-   "media": "media/clips/children_en_clip_094_dachausvc45m_477_0_92381.mp4",
-   "aspect": 1.492
+   "start": 1299.47,
+   "dur": 10.06,
+   "media": "media/clips/golda_en_clip_094_unny46mp4_300_0_26445.mp4",
+   "aspect": 1.538
   },
   {
    "id": "94b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1343.131,
-   "dur": 4.8,
-   "media": "media/clips/children_en_clip_094b_dachausvc45m_2074_0_92381.mp4",
-   "aspect": 1.492
-  },
-  {
-   "id": "94c",
-   "type": "foot",
-   "params": {},
-   "start": 1347.931,
-   "dur": 4.8,
-   "media": "media/clips/children_en_clip_094c_dachausvc45m_529_0_92381.mp4",
-   "aspect": 1.492
+   "start": 1309.53,
+   "dur": 10.06,
+   "media": "media/photos/094b_cm_grossman41.jpg",
+   "aspect": 0.726
   },
   {
    "id": 95,
-   "type": "foot",
-   "params": {},
-   "start": 1352.731,
-   "dur": 5.32,
-   "media": "media/clips/children_en_clip_095_buch4135mp4_2707_0_92305.mp4",
-   "aspect": 1.333
+   "type": "spot",
+   "params": {
+    "name": "Itzik Feffer"
+   },
+   "start": 1319.59,
+   "dur": 7.95,
+   "media": "media/photos/095_cm_feffer_c.jpg",
+   "aspect": 0.652
   },
   {
    "id": "95b",
-   "type": "foot",
-   "params": {},
-   "start": 1358.051,
-   "dur": 5.32,
-   "media": "media/clips/children_en_clip_095b_buch4135mp4_3334_0_92305.mp4",
-   "aspect": 1.333
+   "type": "photo",
+   "params": {
+    "closeup": "1"
+   },
+   "start": 1327.54,
+   "dur": 7.95,
+   "media": "media/photos/095_cm_feffer_c.jpg",
+   "aspect": 0.652
   },
   {
    "id": 96,
    "type": "foot",
    "params": {},
-   "start": 1363.371,
-   "dur": 5.42,
-   "media": "media/clips/children_en_clip_096_buch4135mp4_4803_0_92305.mp4",
-   "aspect": 1.333
+   "start": 1335.49,
+   "dur": 4.46,
+   "media": "media/clips/golda_en_clip_096_teh330mp4_4317_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "96b",
    "type": "foot",
    "params": {},
-   "start": 1368.791,
-   "dur": 5.42,
-   "media": "media/clips/children_en_clip_096b_buch4135mp4_3862_0_92305.mp4",
-   "aspect": 1.333
+   "start": 1339.95,
+   "dur": 4.46,
+   "media": "media/clips/golda_en_clip_096b_korea50mp4_800_0_95736.mp4",
+   "aspect": 1.328
   },
   {
    "id": "96c",
    "type": "foot",
    "params": {},
-   "start": 1374.211,
-   "dur": 5.42,
-   "media": "media/clips/children_en_clip_096c_unrra45mp4_1449_0_91706.mp4",
-   "aspect": 1.475
+   "start": 1344.41,
+   "dur": 4.46,
+   "media": "media/clips/golda_en_clip_096c_mayday58mp4_1085_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 97,
    "type": "foot",
    "params": {},
-   "start": 1379.631,
-   "dur": 5.2,
-   "media": "media/clips/children_en_clip_097_seeds46mp4_10915_0_91465.mp4",
-   "aspect": 1.328
+   "start": 1348.87,
+   "dur": 6.28,
+   "media": "media/clips/golda_en_clip_097_teh330mp4_3180_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "97b",
    "type": "foot",
    "params": {},
-   "start": 1384.831,
-   "dur": 5.2,
-   "media": "media/clips/children_en_clip_097b_dpstory46mp4_4478_0_91776.mp4",
-   "aspect": 1.499
+   "start": 1355.15,
+   "dur": 6.28,
+   "media": "media/clips/golda_en_clip_097b_teh330mp4_3360_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "97c",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1390.031,
-   "dur": 5.2,
-   "media": "media/clips/children_en_clip_097c_dpstory46mp4_1559_0_91776.mp4",
-   "aspect": 1.499
+   "start": 1361.43,
+   "dur": 6.28,
+   "media": "media/photos/097c_cm_stalin_potsdam45.jpg",
+   "aspect": 1.282
   },
   {
    "id": 98,
    "type": "foot",
    "params": {},
-   "start": 1395.231,
-   "dur": 6.22,
-   "media": "media/clips/children_en_clip_098_dpstory46mp4_4534_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "98b",
-   "type": "foot",
-   "params": {},
-   "start": 1401.451,
-   "dur": 6.22,
-   "media": "media/clips/children_en_clip_098b_dachausvc45m_580_0_92381.mp4",
-   "aspect": 1.492
+   "start": 1367.71,
+   "dur": 5.94,
+   "media": "media/clips/golda_en_clip_098_mayday58mp4_3472_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": 99,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1407.671,
-   "dur": 5.751,
-   "media": "media/clips/children_en_clip_099_kya43mp4_12000_0_92441.mp4",
-   "aspect": 1.499
+   "start": 1373.65,
+   "dur": 5.2,
+   "media": "media/photos/099_cm_lozovsky_order49.jpg",
+   "aspect": 0.8
   },
   {
    "id": "99b",
    "type": "foot",
    "params": {},
-   "start": 1413.422,
-   "dur": 5.751,
-   "media": "media/clips/children_en_clip_099b_dpkids48mp4_970_0_91545.mp4",
-   "aspect": 1.499
+   "start": 1378.85,
+   "dur": 5.2,
+   "media": "media/clips/golda_en_clip_099b_teh330mp4_3780_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "99c",
    "type": "foot",
    "params": {},
-   "start": 1419.173,
-   "dur": 5.752,
-   "media": "media/clips/children_en_clip_099c_refkids45mp4_2299_0_92232.mp4",
-   "aspect": 1.499
+   "start": 1384.05,
+   "dur": 5.2,
+   "media": "media/clips/golda_en_clip_099c_teh330mp4_4080_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": 100,
    "type": "foot",
    "params": {},
-   "start": 1424.924,
-   "dur": 4.967,
-   "media": "media/clips/children_en_clip_100_kya43mp4_12255_0_92441.mp4",
-   "aspect": 1.499
+   "start": 1389.25,
+   "dur": 7.5,
+   "media": "media/clips/golda_en_clip_100_mayday58mp4_8372_0_95187.mp4",
+   "aspect": 1.478
   },
   {
    "id": "100b",
    "type": "foot",
    "params": {},
-   "start": 1429.891,
-   "dur": 4.967,
-   "media": "media/clips/children_en_clip_100b_unrra45mp4_2017_0_91706.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "100c",
-   "type": "foot",
-   "params": {},
-   "start": 1434.858,
-   "dur": 4.966,
-   "media": "media/clips/children_en_clip_100c_kya43mp4_24245_0_92441.mp4",
-   "aspect": 1.499
+   "start": 1396.75,
+   "dur": 7.5,
+   "media": "media/clips/golda_en_clip_100b_maymoscow45m_475_0_24202.mp4",
+   "aspect": 1.488
   },
   {
    "id": 101,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1439.824,
-   "dur": 5.14,
-   "media": "media/clips/children_en_clip_101_dpstory46mp4_4600_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "101b",
-   "type": "foot",
-   "params": {},
-   "start": 1444.964,
-   "dur": 5.14,
-   "media": "media/clips/children_en_clip_101b_dpkids48mp4_2219_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "101c",
-   "type": "foot",
-   "params": {},
-   "start": 1450.104,
-   "dur": 5.14,
-   "media": "media/clips/children_en_clip_101c_dpparty45mp4_6474_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1404.25,
+   "dur": 8.41,
+   "media": "media/photos/101_cm_bergelson_son.jpg",
+   "aspect": 0.709
   },
   {
    "id": 102,
-   "type": "foot",
-   "params": {},
-   "start": 1455.244,
-   "dur": 4.563,
-   "media": "media/clips/children_en_clip_102_dpkids48mp4_560_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "102b",
-   "type": "foot",
-   "params": {},
-   "start": 1459.807,
-   "dur": 4.563,
-   "media": "media/clips/children_en_clip_102b_dpparty45mp4_4066_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "102c",
-   "type": "foot",
-   "params": {},
-   "start": 1464.37,
-   "dur": 4.564,
-   "media": "media/clips/children_en_clip_102c_dpkids48mp4_4936_0_91545.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "Joseph Yuzefovich",
+    "sub": "historian"
+   },
+   "start": 1412.66,
+   "dur": 8.0,
+   "aspect": 1.5
   },
   {
    "id": 103,
-   "type": "foot",
-   "params": {},
-   "start": 1468.934,
-   "dur": 5.805,
-   "media": "media/clips/children_en_clip_103_dpkids48mp4_325_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "103b",
-   "type": "foot",
-   "params": {},
-   "start": 1474.739,
-   "dur": 5.805,
-   "media": "media/clips/children_en_clip_103b_dpkids48mp4_4128_0_91545.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "More than 2,000 blows",
+    "sub": "He never confessed"
+   },
+   "start": 1420.66,
+   "dur": 8.921,
+   "aspect": 1.5
   },
   {
    "id": 104,
-   "type": "foot",
-   "params": {},
-   "start": 1480.544,
-   "dur": 5.44,
-   "media": "media/clips/children_en_clip_104_dpkids48mp4_1416_0_91545.mp4",
-   "aspect": 1.499
+   "type": "spot",
+   "params": {
+    "name": "Solomon Lozovsky"
+   },
+   "start": 1429.581,
+   "dur": 8.685,
+   "media": "media/photos/104_cm_lozovsky26.jpg",
+   "aspect": 0.7
   },
   {
    "id": "104b",
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1485.984,
-   "dur": 5.44,
-   "media": "media/clips/children_en_clip_104b_kya43mp4_24298_0_92441.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "104c",
-   "type": "foot",
-   "params": {},
-   "start": 1491.424,
-   "dur": 5.44,
-   "media": "media/clips/children_en_clip_104c_dpkids48mp4_1474_0_91545.mp4",
-   "aspect": 1.499
+   "start": 1438.266,
+   "dur": 8.685,
+   "media": "media/photos/104b_cm_lozovsky_order49.jpg",
+   "aspect": 0.8
   },
   {
    "id": 105,
-   "type": "foot",
-   "params": {},
-   "start": 1496.864,
-   "dur": 4.78,
-   "media": "media/clips/children_en_clip_105_olymphqmp4_3596_0_92072.mp4",
-   "aspect": 1.471
-  },
-  {
-   "id": "105b",
-   "type": "foot",
-   "params": {},
-   "start": 1501.644,
-   "dur": 4.78,
-   "media": "media/clips/children_en_clip_105b_unrra45mp4_1507_0_91706.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "105c",
-   "type": "foot",
-   "params": {},
-   "start": 1506.424,
-   "dur": 4.78,
-   "media": "media/clips/children_en_clip_105c_olymphqmp4_4115_0_92072.mp4",
-   "aspect": 1.471
+   "type": "card",
+   "params": {
+    "title": "26 June 1952",
+    "sub": "The experts: incomplete and insufficient"
+   },
+   "start": 1446.951,
+   "dur": 10.32,
+   "aspect": 1.5
   },
   {
    "id": 106,
    "type": "foot",
    "params": {},
-   "start": 1511.204,
-   "dur": 5.977,
-   "media": "media/clips/children_en_clip_106_dpparty45mp4_4115_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1457.271,
+   "dur": 6.41,
+   "media": "media/clips/golda_en_clip_106_teh330mp4_4380_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "106b",
    "type": "foot",
    "params": {},
-   "start": 1517.181,
-   "dur": 5.977,
-   "media": "media/clips/children_en_clip_106b_dpkids48mp4_609_0_91545.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "106c",
-   "type": "foot",
-   "params": {},
-   "start": 1523.158,
-   "dur": 5.976,
-   "media": "media/clips/children_en_clip_106c_dpparty45mp4_3233_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1463.681,
+   "dur": 6.41,
+   "media": "media/clips/golda_en_clip_106b_teh330mp4_4474_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": 107,
-   "type": "foot",
+   "type": "photo",
    "params": {},
-   "start": 1529.134,
-   "dur": 6.47,
-   "media": "media/clips/children_en_clip_107_dpparty45mp4_6529_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1470.091,
+   "dur": 8.41,
+   "media": "media/photos/107_cm_lozovsky_order49.jpg",
+   "aspect": 0.8
   },
   {
    "id": "107b",
    "type": "foot",
    "params": {},
-   "start": 1535.604,
-   "dur": 6.47,
-   "media": "media/clips/children_en_clip_107b_refkids45mp4_2802_0_92232.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "107c",
-   "type": "foot",
-   "params": {},
-   "start": 1542.074,
-   "dur": 6.47,
-   "media": "media/clips/children_en_clip_107c_dpparty45mp4_2575_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1478.501,
+   "dur": 8.41,
+   "media": "media/clips/golda_en_clip_107b_teh330mp4_4680_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": 108,
-   "type": "foot",
-   "params": {},
-   "start": 1548.544,
-   "dur": 4.147,
-   "media": "media/clips/children_en_clip_108_orph45mp4_918_0_91449.mp4",
-   "aspect": 1.353
-  },
-  {
-   "id": "108b",
-   "type": "foot",
-   "params": {},
-   "start": 1552.691,
-   "dur": 4.147,
-   "media": "media/clips/children_en_clip_108b_dpstory46mp4_3447_0_91776.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "108c",
-   "type": "foot",
-   "params": {},
-   "start": 1556.838,
-   "dur": 4.146,
-   "media": "media/clips/children_en_clip_108c_kya43mp4_6585_0_92441.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "Decided in advance",
+    "sub": ""
+   },
+   "start": 1486.911,
+   "dur": 4.98,
+   "aspect": 1.5
   },
   {
    "id": 109,
    "type": "foot",
    "params": {},
-   "start": 1560.984,
-   "dur": 6.63,
-   "media": "media/clips/children_en_clip_109_dpparty45mp4_2839_0_92335.mp4",
-   "aspect": 1.778
+   "start": 1491.891,
+   "dur": 5.59,
+   "media": "media/clips/golda_en_clip_109_teh330mp4_2695_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": "109b",
    "type": "foot",
    "params": {},
-   "start": 1567.614,
-   "dur": 6.63,
-   "media": "media/clips/children_en_clip_109b_dpkids48mp4_4189_0_91545.mp4",
-   "aspect": 1.499
+   "start": 1497.481,
+   "dur": 5.59,
+   "media": "media/clips/golda_en_clip_109b_teh330mp4_3246_0_24129.mp4",
+   "aspect": 1.468
   },
   {
    "id": 110,
-   "type": "foot",
-   "params": {},
-   "start": 1574.244,
-   "dur": 6.55,
-   "media": "media/clips/children_en_clip_110_dpparty45mp4_6597_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "110b",
-   "type": "foot",
-   "params": {},
-   "start": 1580.794,
-   "dur": 6.55,
-   "media": "media/clips/children_en_clip_110b_dpkids48mp4_4259_0_91545.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "18 July 1952",
+    "sub": "Thirteen sentenced to death"
+   },
+   "start": 1503.071,
+   "dur": 7.52,
+   "aspect": 1.5
   },
   {
    "id": 111,
-   "type": "foot",
-   "params": {},
-   "start": 1587.345,
-   "dur": 6.26,
-   "media": "media/clips/children_en_clip_111_dpparty45mp4_1767_0_92335.mp4",
-   "aspect": 1.778
-  },
-  {
-   "id": "111b",
-   "type": "foot",
-   "params": {},
-   "start": 1593.605,
-   "dur": 6.26,
-   "media": "media/clips/children_en_clip_111b_dpparty45mp4_4179_0_92335.mp4",
-   "aspect": 1.778
+   "type": "card",
+   "params": {
+    "title": "Exile",
+    "sub": "Lina Stern was spared"
+   },
+   "start": 1510.591,
+   "dur": 10.76,
+   "aspect": 1.5
   },
   {
    "id": 112,
-   "type": "foot",
-   "params": {},
-   "start": 1599.865,
-   "dur": 4.72,
-   "media": "media/clips/children_en_clip_112_seeds46mp4_1949_0_91465.mp4",
-   "aspect": 1.328
-  },
-  {
-   "id": "112b",
-   "type": "foot",
-   "params": {},
-   "start": 1604.585,
-   "dur": 4.72,
-   "media": "media/clips/children_en_clip_112b_refkids45mp4_2360_0_92232.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "112c",
-   "type": "foot",
-   "params": {},
-   "start": 1609.305,
-   "dur": 4.72,
-   "media": "media/clips/children_en_clip_112c_refkids45mp4_3118_0_92232.mp4",
-   "aspect": 1.499
+   "type": "card",
+   "params": {
+    "title": "12 August 1952",
+    "sub": "The Lubyanka, Moscow"
+   },
+   "start": 1521.351,
+   "dur": 6.84,
+   "aspect": 1.5
   },
   {
    "id": 113,
-   "type": "foot",
-   "params": {},
-   "start": 1614.025,
-   "dur": 4.565,
-   "media": "media/clips/children_en_clip_113_orph45mp4_615_0_91449.mp4",
-   "aspect": 1.353
+   "type": "card",
+   "params": {
+    "title": "Peretz Markish",
+    "sub": "poet"
+   },
+   "start": 1528.191,
+   "dur": 2.39,
+   "aspect": 1.5
   },
   {
-   "id": "113b",
+   "id": 114,
+   "type": "photo",
+   "params": {},
+   "start": 1530.581,
+   "dur": 2.29,
+   "media": "media/photos/114_cm_bergelson_son.jpg",
+   "aspect": 0.709
+  },
+  {
+   "id": 115,
+   "type": "card",
+   "params": {
+    "title": "Leib Kvitko",
+    "sub": "poet"
+   },
+   "start": 1532.871,
+   "dur": 3.78,
+   "aspect": 1.5
+  },
+  {
+   "id": 116,
+   "type": "photo",
+   "params": {},
+   "start": 1536.651,
+   "dur": 1.89,
+   "media": "media/photos/116_cm_zuskin_dybbuk.jpg",
+   "aspect": 0.839
+  },
+  {
+   "id": 117,
+   "type": "photo",
+   "params": {},
+   "start": 1538.541,
+   "dur": 5.63,
+   "media": "media/photos/117_cm_lozovsky26.jpg",
+   "aspect": 0.7
+  },
+  {
+   "id": 118,
+   "type": "photo",
+   "params": {},
+   "start": 1544.171,
+   "dur": 6.91,
+   "media": "media/photos/118_cm_feffer_c.jpg",
+   "aspect": 0.652
+  },
+  {
+   "id": 119,
+   "type": "photo",
+   "params": {},
+   "start": 1551.081,
+   "dur": 14.48,
+   "media": "media/photos/119_cm_einstein_feffer_mikhoels43.jpg",
+   "aspect": 1.633
+  },
+  {
+   "id": 120,
+   "type": "card",
+   "params": {
+    "title": "The Night of the Murdered Poets",
+    "sub": ""
+   },
+   "start": 1565.561,
+   "dur": 11.52,
+   "aspect": 1.5
+  },
+  {
+   "id": 121,
+   "type": "photo",
+   "params": {},
+   "start": 1577.081,
+   "dur": 5.425,
+   "media": "media/photos/121_cm_ehrenburg46.jpg",
+   "aspect": 0.675
+  },
+  {
+   "id": "121b",
+   "type": "photo",
+   "params": {},
+   "start": 1582.506,
+   "dur": 5.425,
+   "media": "media/photos/121b_cm_bergelson_son.jpg",
+   "aspect": 0.709
+  },
+  {
+   "id": "121c",
+   "type": "photo",
+   "params": {},
+   "start": 1587.931,
+   "dur": 5.425,
+   "media": "media/photos/121c_cm_feffer_c.jpg",
+   "aspect": 0.652
+  },
+  {
+   "id": "121d",
    "type": "foot",
    "params": {},
-   "start": 1618.59,
-   "dur": 4.565,
-   "media": "media/clips/children_en_clip_113b_orph45mp4_691_0_91449.mp4",
-   "aspect": 1.353
+   "start": 1593.356,
+   "dur": 5.425,
+   "media": "media/clips/golda_en_clip_121d_teh330mp4_3426_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": 122,
+   "type": "photo",
+   "params": {},
+   "start": 1598.781,
+   "dur": 6.397,
+   "media": "media/photos/122_cm_ehrenburg46.jpg",
+   "aspect": 0.675
+  },
+  {
+   "id": "122b",
+   "type": "foot",
+   "params": {},
+   "start": 1605.178,
+   "dur": 6.397,
+   "media": "media/clips/golda_en_clip_122b_teh330mp4_3835_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "122c",
+   "type": "foot",
+   "params": {},
+   "start": 1611.575,
+   "dur": 6.396,
+   "media": "media/clips/golda_en_clip_122c_teh330mp4_4135_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": 123,
+   "type": "foot",
+   "params": {},
+   "start": 1617.971,
+   "dur": 7.97,
+   "media": "media/clips/golda_en_clip_123_teh330mp4_4617_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "123b",
+   "type": "photo",
+   "params": {},
+   "start": 1625.941,
+   "dur": 7.97,
+   "media": "media/photos/123b_cm_golda_moscow48.jpg",
+   "aspect": 1.314
+  },
+  {
+   "id": 124,
+   "type": "photo",
+   "params": {},
+   "start": 1633.911,
+   "dur": 16.02,
+   "media": "media/photos/124_cm_mikhoels38.jpg",
+   "aspect": 0.665
+  },
+  {
+   "id": 125,
+   "type": "photo",
+   "params": {},
+   "start": 1649.931,
+   "dur": 7.087,
+   "media": "media/photos/125_cm_mikhoels36.jpg",
+   "aspect": 0.787
+  },
+  {
+   "id": "125b",
+   "type": "photo",
+   "params": {},
+   "start": 1657.018,
+   "dur": 7.087,
+   "media": "media/photos/125b_cm_crowd_c2.jpg",
+   "aspect": 1.164
+  },
+  {
+   "id": "125c",
+   "type": "foot",
+   "params": {},
+   "start": 1664.105,
+   "dur": 7.086,
+   "media": "media/clips/golda_en_clip_125c_teh330mp4_4447_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": 126,
+   "type": "card",
+   "params": {
+    "title": "13 January 1953",
+    "sub": "The Doctors' Plot"
+   },
+   "start": 1671.191,
+   "dur": 17.4,
+   "aspect": 1.5
+  },
+  {
+   "id": 127,
+   "type": "photo",
+   "params": {},
+   "start": 1688.591,
+   "dur": 21.2,
+   "media": "media/photos/127_cm_ehrenburg46.jpg",
+   "aspect": 0.675
+  },
+  {
+   "id": 128,
+   "type": "card",
+   "params": {
+    "title": "February 1953",
+    "sub": "Moscow breaks off relations with Israel"
+   },
+   "start": 1709.791,
+   "dur": 15.04,
+   "aspect": 1.5
+  },
+  {
+   "id": 129,
+   "type": "foot",
+   "params": {},
+   "start": 1724.831,
+   "dur": 6.97,
+   "media": "media/clips/golda_en_clip_129_teh330mp4_3484_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "129b",
+   "type": "foot",
+   "params": {},
+   "start": 1731.801,
+   "dur": 6.97,
+   "media": "media/clips/golda_en_clip_129b_teh330mp4_3584_0_24129.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": 130,
+   "type": "photo",
+   "params": {},
+   "start": 1738.771,
+   "dur": 20.0,
+   "media": "media/photos/130_cm_mikhoels43_c.jpg",
+   "aspect": 0.622
+  },
+  {
+   "id": 131,
+   "type": "photo",
+   "params": {},
+   "start": 1758.771,
+   "dur": 10.01,
+   "media": "media/photos/131_cm_polina36.jpg",
+   "aspect": 0.705
+  },
+  {
+   "id": "131b",
+   "type": "photo",
+   "params": {},
+   "start": 1768.781,
+   "dur": 10.01,
+   "media": "media/photos/131b_cm_lozovsky26.jpg",
+   "aspect": 0.7
+  },
+  {
+   "id": 132,
+   "type": "photo",
+   "params": {},
+   "start": 1778.791,
+   "dur": 9.357,
+   "media": "media/photos/132_cm_grossman41.jpg",
+   "aspect": 0.726
+  },
+  {
+   "id": "132b",
+   "type": "photo",
+   "params": {},
+   "start": 1788.148,
+   "dur": 9.356,
+   "media": "media/photos/132b_cm_ehrenburg46.jpg",
+   "aspect": 0.675
+  },
+  {
+   "id": 133,
+   "type": "photo",
+   "params": {},
+   "start": 1797.504,
+   "dur": 10.393,
+   "media": "media/photos/133_loc_golda_uja73.jpg",
+   "aspect": 0.681
+  },
+  {
+   "id": 134,
+   "type": "foot",
+   "params": {},
+   "start": 1807.897,
+   "dur": 10.22,
+   "media": "media/clips/golda_en_clip_134_egypt56mp4_280_0_82707.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": "134b",
+   "type": "foot",
+   "params": {},
+   "start": 1818.117,
+   "dur": 10.221,
+   "media": "media/clips/golda_en_clip_134b_egypt56mp4_560_0_82707.mp4",
+   "aspect": 1.325
+  },
+  {
+   "id": 135,
+   "type": "photo",
+   "params": {
+    "cap": "Rally for Soviet Jews",
+    "orig": "New York",
+    "sub": "1980"
+   },
+   "start": 1828.337,
+   "dur": 6.38,
+   "media": "media/photos/135_loc_freesovjews80a.jpg",
+   "aspect": 1.471
+  },
+  {
+   "id": "135b",
+   "type": "photo",
+   "params": {},
+   "start": 1834.717,
+   "dur": 6.38,
+   "media": "media/photos/135b_loc_freesovjews80c.jpg",
+   "aspect": 0.679
+  },
+  {
+   "id": "135c",
+   "type": "photo",
+   "params": {},
+   "start": 1841.097,
+   "dur": 6.38,
+   "media": "media/photos/135c_loc_freesovjews80b.jpg",
+   "aspect": 1.473
+  },
+  {
+   "id": 136,
+   "type": "photo",
+   "params": {
+    "cap": "Outside the Choral Synagogue",
+    "orig": "Moscow",
+    "sub": "October 1948"
+   },
+   "start": 1847.477,
+   "dur": 8.36,
+   "media": "media/photos/136_cm_golda_moscow48.jpg",
+   "aspect": 1.314
+  },
+  {
+   "id": "136b",
+   "type": "photo",
+   "params": {},
+   "start": 1855.837,
+   "dur": 8.36,
+   "media": "media/photos/136b_cm_crowd_c1.jpg",
+   "aspect": 1.085
+  },
+  {
+   "id": 137,
+   "type": "photo",
+   "params": {},
+   "start": 1864.197,
+   "dur": 14.34,
+   "media": "media/photos/137_cm_crowd_c2.jpg",
+   "aspect": 1.164
   }
  ],
  "fullscreen": true,
  "lang": "en",
+ "world": true,
  "music": "audio/music.mp3",
  "musicVolume": 1.0
 }

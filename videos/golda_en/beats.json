@@ -41,8 +41,9 @@
   "id": 5,
   "type": "photo",
   "params": {
-   "q": "Joseph Stalin portrait 1940s",
-   "cap": "Joseph Stalin"
+   "cap": "Joseph Stalin",
+   "orig": "Soviet leader",
+   "sub": "Potsdam, 1945"
   },
   "text": "And the man who ruled that country had just helped that foreign state to be born."
  },
@@ -88,8 +89,8 @@
   "type": "photo",
   "params": {
    "cap": "Solomon Mikhoels",
-   "orig": "on tour in America",
-   "sub": "1943"
+   "orig": "People's Artist of the USSR",
+   "sub": "1938"
   },
   "text": "Mikhoels was an actor, and a great one. He ran the Moscow State Jewish Theatre, which performed in Yiddish. His King Lear, staged in 1935, was spoken of as one of the great performances of its time. He had won the Stalin Prize. He was a People's Artist of the USSR."
  },
@@ -109,9 +110,9 @@
   "id": 14,
   "type": "photo",
   "params": {
-   "q": "Svetlana Alliluyeva",
    "cap": "Svetlana Alliluyeva",
-   "sub": "Stalin's daughter"
+   "orig": "Stalin's daughter",
+   "sub": "photographed in 1967"
   },
   "text": "Stalin's daughter, Svetlana, later wrote that she overheard her father on the telephone that winter. When he put the receiver down, he said: Well, it's an automobile accident."
  },
@@ -200,7 +201,9 @@
  {
   "id": 27,
   "type": "foot",
-  "params": {},
+  "params": {
+   "q": "Siberia Far East landscape taiga 1930s"
+  },
   "text": "It was thousands of kilometres from where most Soviet Jews lived. Few of them ever moved there. But it was the Soviet answer. If Jews wanted a homeland, the state had already provided one. A proposal to put a Jewish republic in Crimea, in the heart of the country, on the Black Sea, was a different thing altogether."
  },
  {
@@ -248,9 +251,7 @@
  {
   "id": 35,
   "type": "foot",
-  "params": {
-   "q": "Israeli soldiers 1948 war rifles"
-  },
+  "params": {},
   "text": "And when the Arab armies attacked, the weapons that helped the new state survive came, in large part, from the Soviet bloc. Rifles, machine guns, and even fighter planes were shipped from Czechoslovakia, with Moscow's approval."
  },
  {
@@ -323,7 +324,7 @@
  },
  {
   "id": 45,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "In May, she was one of only two women among the thirty-seven people who signed Israel's Declaration of Independence. Four months later, Ben-Gurion sent her to Moscow. It was, in many ways, the most important posting the new state had. The Soviet bloc was supplying its weapons. And the Soviet Union held the largest Jewish community in Europe."
  },
@@ -450,9 +451,9 @@
   "id": 64,
   "type": "photo",
   "params": {
-   "q": "Polina Zhemchuzhina",
    "cap": "Polina Zhemchuzhina",
-   "sub": "Wife of Foreign Minister Molotov"
+   "orig": "wife of Vyacheslav Molotov",
+   "sub": "1936"
   },
   "text": "His wife came over to Golda Meir. Her name was Polina Zhemchuzhina. She was Jewish, a former government minister herself, and one of the most powerful women in the Soviet Union."
  },
@@ -470,7 +471,7 @@
  },
  {
   "id": 67,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "Within weeks, the dominoes began to fall. And the first one was the committee."
  },
@@ -483,7 +484,9 @@
  {
   "id": 69,
   "type": "foot",
-  "params": {},
+  "params": {
+   "q": "printing press stopped newspaper 1940s"
+  },
   "text": "Its Yiddish newspaper, Eynikayt, which means Unity, was closed. So was Der Emes, the publishing house that printed books in Yiddish. Almost overnight, the public voice of Soviet Jews went quiet."
  },
  {
@@ -505,9 +508,9 @@
   "id": 72,
   "type": "photo",
   "params": {
-   "q": "Peretz Markish portrait",
    "cap": "Peretz Markish",
-   "sub": "Poet"
+   "orig": "with Alter Kacyzne and Moyshe Broderzon",
+   "sub": "1920s"
   },
   "text": "Peretz Markish, one of the greatest poets ever to write in Yiddish."
  },
@@ -540,42 +543,49 @@
  {
   "id": 76,
   "type": "photo",
-  "params": {
-   "q": "Solomon Lozovsky portrait",
-   "cap": "Solomon Lozovsky",
-   "sub": "Former deputy foreign minister"
-  },
+  "params": {},
   "text": "Solomon Lozovsky, a veteran Bolshevik and former deputy foreign minister, who had run the Soviet wartime information bureau."
  },
  {
   "id": 77,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "q": "Lina Stern scientist",
+   "cap": "Lina Stern",
+   "sub": "Biochemist, member of the Academy of Sciences"
+  },
   "text": "And Lina Stern, a biochemist. She had made her name in Switzerland, at the University of Geneva, studying how the brain protects itself from substances in the blood. In 1925 she gave up her career in the West and moved to Moscow, out of conviction. In 1939 she became the first woman ever elected to the Soviet Academy of Sciences."
  },
  {
   "id": 78,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "prison corridor doors 1940s"
+   "cap": "Detention order",
+   "orig": "for Solomon Lozovsky",
+   "sub": "26 January 1949"
   },
   "text": "Fifteen people, in the end, would stand trial in the main case. Poets, actors, doctors, a historian, a translator, a newspaper editor. Many others were arrested in connected cases across the country."
  },
  {
   "id": 79,
   "type": "foot",
-  "params": {},
+  "params": {
+   "q": "Moscow 1949 winter crowd street",
+   "tag": "MOSCOW · JANUARY 1949"
+  },
   "text": "Domino number three came out into the open. In January 1949, the Soviet press launched a campaign against what it called rootless cosmopolitans."
  },
  {
   "id": 80,
   "type": "foot",
-  "params": {},
+  "params": {
+   "q": "Soviet newspaper Pravda 1949 people reading"
+  },
   "text": "The phrase sounded abstract. It meant people without roots in the Soviet motherland, who bowed down before the West. But everyone understood who the target was. Theatre critics, writers, scientists and doctors were attacked in the papers by name, and most of the names were Jewish."
  },
  {
   "id": 81,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "People lost their jobs. Students were quietly turned away. And Jewish writers who had used Russian pen names sometimes saw their original Jewish names printed beside them, in brackets, so that nobody could miss the point."
  },
@@ -583,8 +593,9 @@
   "id": 82,
   "type": "photo",
   "params": {
-   "q": "Peretz Markish portrait",
-   "cap": "Peretz Markish"
+   "cap": "Peretz Markish",
+   "orig": "with Alter Kacyzne and Moyshe Broderzon",
+   "sub": "1920s"
   },
   "text": "Peretz Markish, before his arrest, is reported to have put it this way. Hitler wanted to destroy us physically. Stalin wants to do it spiritually."
  },
@@ -596,14 +607,18 @@
  },
  {
   "id": 84,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "Polina had built a career of her own. In the 1930s she had run the Soviet perfume and cosmetics trust, and in 1939 she became People's Commissar for the Fishing Industry, a government minister. She had been a candidate member of the Party's Central Committee. And she spoke Yiddish."
  },
  {
   "id": 85,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "cap": "Polina Zhemchuzhina",
+   "orig": "arrested",
+   "sub": "1949"
+  },
   "text": "That winter, she was arrested for treason. Molotov, the second most powerful man in the Soviet Union, did not or could not protect her. He was pushed into a divorce. One historian writes that it was Stalin himself who recommended it. Polina was sentenced and sent into exile, far from Moscow."
  },
  {
@@ -625,9 +640,7 @@
  {
   "id": 88,
   "type": "foot",
-  "params": {
-   "q": "airplane departure 1949"
-  },
+  "params": {},
   "text": "The crowds of October 1948 did not come back. Not the next year, and not for a very long time."
  },
  {
@@ -648,10 +661,8 @@
  },
  {
   "id": 91,
-  "type": "foot",
-  "params": {
-   "q": "prison interrogation room 1940s"
-  },
+  "type": "photo",
+  "params": {},
   "text": "The interrogators wanted confessions. A Jewish nationalist plot. Spying for America. A scheme to tear Crimea away from the Soviet Union and hand it to the Americans."
  },
  {
@@ -702,7 +713,7 @@
  },
  {
   "id": 99,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "What happened in that courtroom over the next ten weeks stayed locked in the Soviet archives for forty years. Only after the Soviet Union collapsed did historians get to read the transcripts. And what they found was not what anyone expected from a Stalinist trial."
  },
@@ -742,7 +753,6 @@
   "id": 104,
   "type": "spot",
   "params": {
-   "q": "Solomon Lozovsky portrait",
    "name": "Solomon Lozovsky"
   },
   "text": "And Solomon Lozovsky, the old Bolshevik, now seventy-three years old, never admitted guilt and never accused anyone else. He took the charges apart, point by point. And the Crimea letter, at the heart of the case, had never been a secret. It had been addressed to Stalin himself."
@@ -763,7 +773,7 @@
  },
  {
   "id": 107,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "Even after the verdict, Cheptsov delayed the executions and passed on the prisoners' appeals for clemency. They were rejected. The historian Joshua Rubenstein, who studied the trial transcripts after the Soviet archives opened, called the whole proceeding terror masquerading as law."
  },
@@ -792,8 +802,12 @@
  },
  {
   "id": 111,
-  "type": "foot",
-  "params": {},
+  "type": "photo",
+  "params": {
+   "q": "Lina Stern scientist",
+   "cap": "Lina Stern",
+   "sub": "Spared, exiled to Kazakhstan"
+  },
   "text": "Lina Stern, the biochemist, was spared, and sent into exile. One more defendant, Solomon Bregman, was not executed. He died in prison the following January."
  },
  {
@@ -840,11 +854,7 @@
  {
   "id": 117,
   "type": "photo",
-  "params": {
-   "q": "Solomon Lozovsky portrait",
-   "cap": "Solomon Lozovsky",
-   "sub": "1878–1952"
-  },
+  "params": {},
   "text": "Solomon Lozovsky. Boris Shimeliovich. Joseph Yuzefovich."
  },
  {
@@ -875,7 +885,7 @@
  },
  {
   "id": 122,
-  "type": "foot",
+  "type": "photo",
   "params": {},
   "text": "Why was Ehrenburg spared, when so many others were not? Nobody knows for certain. He was famous abroad, and useful to Stalin as a face for the West. He had written some of the fiercest anti-German propaganda of the war. Perhaps that was enough. Perhaps it was simply luck. Historians still do not agree."
  },
@@ -900,7 +910,10 @@
  {
   "id": 126,
   "type": "foot",
-  "params": {},
+  "params": {
+   "q": "Moscow January 1953 winter street",
+   "tag": "MOSCOW · 13 JANUARY 1953"
+  },
   "text": "And Stalin was not finished. Five months after the night in the Lubyanka, on the thirteenth of January 1953, the Soviet press announced a new conspiracy. This time the accused were doctors, most of them Jewish, charged with plotting to murder the Soviet leadership."
  },
  {
@@ -920,10 +933,7 @@
  {
   "id": 129,
   "type": "foot",
-  "params": {
-   "q": "Stalin funeral 1953 crowds",
-   "tag": "MOSCOW · MARCH 1953"
-  },
+  "params": {},
   "text": "And then, on the fifth of March 1953, Stalin died. What he had been planning for the Jews of the Soviet Union in those final weeks is a story of its own, and one of the most disputed questions of the whole Soviet era."
  },
  {
@@ -935,11 +945,7 @@
  {
   "id": 131,
   "type": "photo",
-  "params": {
-   "q": "Polina Zhemchuzhina",
-   "cap": "Polina Zhemchuzhina",
-   "sub": "Released after Stalin's death"
-  },
+  "params": {},
   "text": "After his death, the doctors were freed. Polina Zhemchuzhina came back from exile and returned to Molotov. In November 1955, the Supreme Court reviewed the case of the Jewish Anti-Fascist Committee and found that there had been no substance to the charges. The thirteen were declared innocent, three years after they had been shot."
  },
  {

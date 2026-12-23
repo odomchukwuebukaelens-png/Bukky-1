@@ -71,20 +71,20 @@ POOLS = {
  'stalin_salute': [('maymoscow45', 89.8, 92.8), ('maymoscow45', 131.8, 134.8), ('maymoscow45', 192.5, 195.5)],
  'rs_march': [('maymoscow45', 92.8, 103.5), ('maymoscow45', 108.5, 119.5), ('maymoscow45', 136.5, 147.5), ('maymoscow45', 156.5, 171.5), ('maymoscow45', 120, 123.5)],
  'red_square': [('maymoscow45', 84.5, 91.5), ('maymoscow45', 104.5, 107.5), ('maymoscow45', 124.5, 131.5), ('maymoscow45', 148.5, 155.5), ('maymoscow45', 176.5, 183.5), ('maymoscow45', 204.2, 207.5),
-                ('mayday58', 12.5, 17.5), ('mayday58', 84.5, 89.5), ('mayday58', 108.5, 113.5), ('mayday58', 342, 357), ('mayday58', 802, 808), ('mayday58', 832, 847), ('mayday58', 1052, 1058), ('mayday58', 1072, 1078), ('mayday58', 1086, 1098)],
+                ('mayday58', 12.5, 17.5), ('mayday58', 86, 89.5), ('mayday58', 108.5, 113.5), ('mayday58', 342, 357), ('mayday58', 802, 808), ('mayday58', 832, 847), ('mayday58', 1052, 1058), ('mayday58', 1072, 1078), ('mayday58', 1086, 1098)],
  'mm_officers': [('maymoscow45', 172.5, 175.5)],
  'truman': [('maymoscow45', 474, 500), ('maymoscow45', 506, 530)],
  # Moscow crowds, streets and Kremlin, 1958 (illustrative, never tagged)
  'msk_faces': [('mayday58', 490, 498), ('mayday58', 500, 508), ('mayday58', 510, 518), ('mayday58', 520, 528), ('mayday58', 560, 568),
                ('mayday58', 570, 578), ('mayday58', 640, 648), ('mayday58', 650, 658), ('mayday58', 690, 698), ('mayday58', 700, 708),
-               ('mayday58', 730, 738), ('mayday58', 530, 548), ('mayday58', 580, 588), ('mayday58', 670, 678), ('mayday58', 126.5, 131.5), ('mayday58', 18, 23.8), ('mayday58', 48, 53.8), ('mayday58', 90, 95.8), ('mayday58', 126, 131.8)],
- 'msk_crowd': [('mayday58', 400, 408), ('mayday58', 452, 458), ('mayday58', 592, 598), ('mayday58', 18.5, 23.5), ('bor43', 1800, 1807.5), ('bor43', 3830, 3837.5)],
+               ('mayday58', 730, 738), ('mayday58', 530, 548), ('mayday58', 580, 588), ('mayday58', 670, 678), ('mayday58', 126.5, 131.5), ('mayday58', 18, 23.8), ('mayday58', 50, 53.8), ('mayday58', 90, 95.8), ('mayday58', 126, 131.8)],
+ 'msk_crowd': [('mayday58', 400, 408), ('mayday58', 452, 458), ('mayday58', 594, 598), ('mayday58', 18.5, 23.5), ('bor43', 3830, 3837.5)],
  'black_car': [('mayday58', 720, 728)],
  'msk_street': [('mayday58', 660, 668), ('mayday58', 740, 748), ('mayday58', 712, 718), ('bor43', 780, 787.5), ('bor43', 3060, 3067.5), ('bor43', 3750, 3757.5)],
  'kremlin': [('mayday58', 430, 438), ('mayday58', 460, 468), ('mayday58', 1040, 1048), ('mayday58', 96.5, 101.5), ('mayday58', 30.5, 35.5), ('bor43', 770, 777.5)],
  # 'The Battle of Russia' (US War Department, 1943): Soviet people at war, non-graphic ranges only
  'sov_crowd': [],
- 'sov_faces': [('bor43', 1810, 1817.5), ('bor43', 1830, 1837.5), ('bor43', 680, 687.5), ('bor43', 740, 747.5), ('bor43', 2610, 2617.5), ('bor43', 1860, 1867.5)],
+ 'sov_faces': [('bor43', 1830, 1837.5), ('bor43', 680, 687.5), ('bor43', 740, 747.5), ('bor43', 2610, 2617.5), ('bor43', 1860, 1867.5)],
  'stalin_bor': [],
  'sov_workers': [],
  'bor_factory': [],
@@ -110,7 +110,7 @@ POOLS = {
  'ny_aerial': [('unny46', 30, 35.5)],
  'ny_streets': [('unny46', 39, 44.5)],
  # New York, 1941 (Universal): a mass rally in Central Park
- 'us_crowd': [('amday41', 8, 15.5), ('amday41', 16, 19.5), ('amday41', 24, 43)],
+ 'us_crowd': [('amday41', 16, 19.5), ('amday41', 24, 43)],
  # Yalta / Crimea 1945, Potsdam 1945
  'livadia': [('yalta45', 81, 86.9)],
  'big3_yalta': [('yalta45', 128.5, 134.5), ('yalta45', 137.5, 146.5)],
@@ -126,11 +126,11 @@ POOLS = {
  # Jewish refugees landing in Palestine, 1946; Israel 1957; Berlin 1948; Korea 1950; Suez 1956
  'pal_ref': [('palref46', 312, 323.8), ('palref46', 324, 332.8)],
  'israel_crowd': [('telaviv57', 12, 31)],
- 'blockade': [('berlin48', 9, 20.5), ('berlin48', 42, 47.5)],
- 'airlift': [('airlift', 8, 20), ('airlift', 36, 47), ('airlift', 84, 104)],
+ 'blockade': [('berlin48', 13, 20.5), ('berlin48', 42, 47.5)],
+ 'airlift': [('airlift', 10.5, 20), ('airlift', 36, 47), ('airlift', 84, 104)],
  'korea': [('korea50', 80, 89)],
  'nasser': [('egypt56', 28, 35)],
- 'suez_ships': [('egypt56', 16, 24), ('egypt56', 56, 63)],
+ 'suez_ships': [('egypt56', 19, 24), ('egypt56', 56, 63)],
 }
 # extra clean takes from the 1958 Moscow film (checked frame by frame)
 POOLS['msk_faces'] += [('mayday58', 302, 307.8), ('mayday58', 308, 313.8), ('mayday58', 314, 319.8), ('mayday58', 409, 415.8)]

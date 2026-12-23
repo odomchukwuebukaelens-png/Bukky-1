@@ -13,6 +13,13 @@
   "license": "Public domain",
   "artist": ""
  },
+ "5": {
+  "file": "cm_stalin_potsdam45.jpg",
+  "title": "Stalin with Truman's party at Potsdam, 18 July 1945 (US National Archives)",
+  "page": "https://commons.wikimedia.org/wiki/File:NARA_198809",
+  "license": "Public domain",
+  "artist": ""
+ },
  "7": {
   "file": "cm_crowd_c2.jpg",
   "title": "The crowd near the Choral Synagogue, Moscow, October 1948 (detail)",
@@ -21,16 +28,23 @@
   "artist": ""
  },
  "10": {
-  "file": "cm_mikhoels43_c.jpg",
-  "title": "Solomon Mikhoels, 1943 (detail of a photograph with Einstein and Feffer)",
-  "page": "https://commons.wikimedia.org/wiki/File:Itzik_Feffer,_Albert_Einstein_and_Solomon_Mikhoels_1943.jpg",
+  "file": "cm_mikhoels36.jpg",
+  "title": "Solomon Mikhoels, 1936",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Mikhoels_1936.jpg",
   "license": "Public domain",
   "artist": ""
  },
  "11": {
-  "file": "cm_mikhoels43_c.jpg",
-  "title": "Solomon Mikhoels, 1943 (detail of a photograph with Einstein and Feffer)",
-  "page": "https://commons.wikimedia.org/wiki/File:Itzik_Feffer,_Albert_Einstein_and_Solomon_Mikhoels_1943.jpg",
+  "file": "cm_mikhoels38.jpg",
+  "title": "Solomon Mikhoels, 1938",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Mikhoels_(1938).jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "14": {
+  "file": "cm_svetlana67.jpg",
+  "title": "Svetlana Alliluyeva in New York, 1967",
+  "page": "https://commons.wikimedia.org/wiki/File:Svetlana_Alliluyeva_1967.jpg",
   "license": "Public domain",
   "artist": ""
  },
@@ -49,9 +63,9 @@
   "artist": ""
  },
  "30": {
-  "file": "cm_mikhoels43_c.jpg",
-  "title": "Solomon Mikhoels, 1943 (detail of a photograph with Einstein and Feffer)",
-  "page": "https://commons.wikimedia.org/wiki/File:Itzik_Feffer,_Albert_Einstein_and_Solomon_Mikhoels_1943.jpg",
+  "file": "cm_mikhoels36.jpg",
+  "title": "Solomon Mikhoels, 1936",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Mikhoels_1936.jpg",
   "license": "Public domain",
   "artist": ""
  },
@@ -75,6 +89,13 @@
   "page": "https://www.loc.gov/item/2020732184/",
   "license": "No known restrictions (Library of Congress)",
   "artist": "Gotfryd, Bernard, photographer"
+ },
+ "45": {
+  "file": "cm_golda_haifa47.jpg",
+  "title": "Golda Meir speaking in Haifa, 1947 (JNF photo archive)",
+  "page": "https://commons.wikimedia.org/wiki/File:JNF039656",
+  "license": "Public domain",
+  "artist": ""
  },
  "48": {
   "file": "cm_ehrenburg46.jpg",
@@ -104,10 +125,31 @@
   "license": "No known restrictions (Library of Congress)",
   "artist": ""
  },
+ "64": {
+  "file": "cm_polina36.jpg",
+  "title": "Polina Zhemchuzhina, 1936",
+  "page": "https://commons.wikimedia.org/wiki/File:Polina_Zhemchuzhina_1936.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "67": {
+  "file": "cm_einstein_feffer_mikhoels43.jpg",
+  "title": "Albert Einstein with Itzik Feffer and Solomon Mikhoels, 1943",
+  "page": "https://commons.wikimedia.org/wiki/File:Itzik_Feffer,_Albert_Einstein_and_Solomon_Mikhoels_1943.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
  "71": {
   "file": "cm_feffer_c.jpg",
   "title": "Itzik Feffer, 1943 (detail of a photograph with Einstein and Mikhoels)",
   "page": "https://commons.wikimedia.org/wiki/File:Itzik_Feffer,_Albert_Einstein_and_Solomon_Mikhoels_1943.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "72": {
+  "file": "cm_markish_group.jpg",
+  "title": "Alter Kacyzne, Peretz Markish and Moyshe Broderzon, 1920s",
+  "page": "https://commons.wikimedia.org/wiki/File:Alter_Kacyzne,_Peretz_Markish,_Moyshe_Broderzon.jpg",
   "license": "Public domain",
   "artist": ""
  },
@@ -125,6 +167,48 @@
   "license": "Public domain",
   "artist": ""
  },
+ "76": {
+  "file": "cm_lozovsky26.jpg",
+  "title": "Solomon Lozovsky, 1926",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomonlosovsky.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "78": {
+  "file": "cm_lozovsky_order49.jpg",
+  "title": "Detention order for Solomon Lozovsky, 26 January 1949",
+  "page": "https://commons.wikimedia.org/wiki/File:Lozovsky-detention-order.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "81": {
+  "file": "cm_grossman41.jpg",
+  "title": "Vasily Grossman, war correspondent, 1941",
+  "page": "https://commons.wikimedia.org/wiki/File:Grossman_V.S.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "82": {
+  "file": "cm_markish_group.jpg",
+  "title": "Alter Kacyzne, Peretz Markish and Moyshe Broderzon, 1920s",
+  "page": "https://commons.wikimedia.org/wiki/File:Alter_Kacyzne,_Peretz_Markish,_Moyshe_Broderzon.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "84": {
+  "file": "cm_polina36.jpg",
+  "title": "Polina Zhemchuzhina, 1936",
+  "page": "https://commons.wikimedia.org/wiki/File:Polina_Zhemchuzhina_1936.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "85": {
+  "file": "cm_polina36.jpg",
+  "title": "Polina Zhemchuzhina, 1936",
+  "page": "https://commons.wikimedia.org/wiki/File:Polina_Zhemchuzhina_1936.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
  "87": {
   "file": "cm_golda_kids50.jpg",
   "title": "Golda Meir with children of Kibbutz Shfayim, 1950",
@@ -133,9 +217,16 @@
   "artist": ""
  },
  "89": {
-  "file": "cm_golda_kids50.jpg",
-  "title": "Golda Meir with children of Kibbutz Shfayim, 1950",
-  "page": "https://commons.wikimedia.org/wiki/File:Golda_Meir_with_children_of_Kibbutz_Shfayim.jpg",
+  "file": "cm_polina36.jpg",
+  "title": "Polina Zhemchuzhina, 1936",
+  "page": "https://commons.wikimedia.org/wiki/File:Polina_Zhemchuzhina_1936.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "91": {
+  "file": "cm_lozovsky_order49.jpg",
+  "title": "Detention order for Solomon Lozovsky, 26 January 1949",
+  "page": "https://commons.wikimedia.org/wiki/File:Lozovsky-detention-order.jpg",
   "license": "Public domain",
   "artist": ""
  },
@@ -153,11 +244,32 @@
   "license": "Public domain",
   "artist": ""
  },
+ "99": {
+  "file": "cm_lozovsky_order49.jpg",
+  "title": "Detention order for Solomon Lozovsky, 26 January 1949",
+  "page": "https://commons.wikimedia.org/wiki/File:Lozovsky-detention-order.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
  "101": {
   "file": "cm_bergelson_son.jpg",
   "title": "David Bergelson with his son Lev",
   "page": "https://commons.wikimedia.org/wiki/File:David_Bergelson_with_son_Lev.jpg",
   "license": "CC BY 3.0",
+  "artist": ""
+ },
+ "104": {
+  "file": "cm_lozovsky26.jpg",
+  "title": "Solomon Lozovsky, 1926",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomonlosovsky.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "107": {
+  "file": "cm_lozovsky_order49.jpg",
+  "title": "Detention order for Solomon Lozovsky, 26 January 1949",
+  "page": "https://commons.wikimedia.org/wiki/File:Lozovsky-detention-order.jpg",
+  "license": "Public domain",
   "artist": ""
  },
  "114": {
@@ -171,6 +283,13 @@
   "file": "cm_zuskin_dybbuk.jpg",
   "title": "Benjamin Zuskin as Sender in The Dybbuk (drawing by Arno Nadel)",
   "page": "https://commons.wikimedia.org/wiki/File:Arno_Nadel_Der_Dybuk_Weniamin_Suskin_Sender.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "117": {
+  "file": "cm_lozovsky26.jpg",
+  "title": "Solomon Lozovsky, 1926",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomonlosovsky.jpg",
   "license": "Public domain",
   "artist": ""
  },
@@ -195,17 +314,24 @@
   "license": "Public domain",
   "artist": ""
  },
+ "122": {
+  "file": "cm_ehrenburg46.jpg",
+  "title": "Ilya Ehrenburg in Tallinn, 1946",
+  "page": "https://commons.wikimedia.org/wiki/File:AMN33710_6_%D0%98%D0%BB%D1%8C%D1%8F_%D0%AD%D1%80%D0%B5%D0%BD%D0%B1%D1%83%D1%80%D0%B3.tif",
+  "license": "Public domain",
+  "artist": ""
+ },
  "124": {
-  "file": "cm_mikhoels43_c.jpg",
-  "title": "Solomon Mikhoels, 1943 (detail of a photograph with Einstein and Feffer)",
-  "page": "https://commons.wikimedia.org/wiki/File:Itzik_Feffer,_Albert_Einstein_and_Solomon_Mikhoels_1943.jpg",
+  "file": "cm_mikhoels38.jpg",
+  "title": "Solomon Mikhoels, 1938",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Mikhoels_(1938).jpg",
   "license": "Public domain",
   "artist": ""
  },
  "125": {
-  "file": "cm_mikhoels43_c.jpg",
-  "title": "Solomon Mikhoels, 1943 (detail of a photograph with Einstein and Feffer)",
-  "page": "https://commons.wikimedia.org/wiki/File:Itzik_Feffer,_Albert_Einstein_and_Solomon_Mikhoels_1943.jpg",
+  "file": "cm_mikhoels36.jpg",
+  "title": "Solomon Mikhoels, 1936",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Mikhoels_1936.jpg",
   "license": "Public domain",
   "artist": ""
  },
@@ -220,6 +346,13 @@
   "file": "cm_mikhoels43_c.jpg",
   "title": "Solomon Mikhoels, 1943 (detail of a photograph with Einstein and Feffer)",
   "page": "https://commons.wikimedia.org/wiki/File:Itzik_Feffer,_Albert_Einstein_and_Solomon_Mikhoels_1943.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "131": {
+  "file": "cm_polina36.jpg",
+  "title": "Polina Zhemchuzhina, 1936",
+  "page": "https://commons.wikimedia.org/wiki/File:Polina_Zhemchuzhina_1936.jpg",
   "license": "Public domain",
   "artist": ""
  },
