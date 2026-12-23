@@ -152,7 +152,7 @@ plan = {
  66: S(66, C, 'stalin_trib', 'kremlin', 'rs_rain'),
  67: S(67, C, 'kremlin', 'cars', 'rs_rain'),
  68: S(68, C, 'kremlin', 'rs_rain'),
- 69: S(69, C, R('cm_einstein_feffer_mikhoels43'), R('cm_markish49', cap=('Peretz Markish', 'prison photograph', '1949')), R('cm_feffer_c')),
+ 69: S(69, C, R('cm_markish49', cap=('Peretz Markish', 'prison photograph', '1949')), R('cm_feffer_c')),
  70: S(70, C),
  71: S(71, 'crowd_street'),
  72: S(72, C, 'kremlin'),

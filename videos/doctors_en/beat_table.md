@@ -1,6 +1,6 @@
 # Beat table: doctors_en
 
-One continuous camera journey over a documentary desk. 347 shots, total 29:24.2. Times are taken from the voiceover word timings.
+One continuous camera journey over a documentary desk. 346 shots, total 29:24.2. Times are taken from the voiceover word timings.
 
 | Time | Narration | Hero element | On-screen text | Animation / camera action |
 |---|---|---|---|---|
@@ -159,10 +159,9 @@ One continuous camera journey over a documentary desk. 347 shots, total 29:24.2.
 | 13:25.8 | By the end of 1952, there were confessions. The doctors had admitted to everything they were asked | Photo print:  | by the end of 1952 | Eased move from the film strip to the print, slow drift and push-in |
 | 13:31.0 | to admit. And the story had grown. It was no longer about a few deaths in the Kremlin hospital. | Archive film: doctors_en (mayday58mp4 @4120) | None | Eased move from the print to the film strip, push into the frame until it fills the screen, slow push-in |
 | 13:36.2 | It was about foreign intelligence, about the Joint, about Jews. | Archive film: doctors_en (mayday58mp4 @3600) | None | Eased move from the film strip to the film strip, push into the frame until it fills the screen, slow push-in |
-| 13:41.5 | And all of this was happening in the same months as another secret case. In the summer of 1952, thirteen members | Photo print:  | 13 members of the Jewish Anti-Fascist Committee shot | Eased move from the film strip to the print, slow drift and push-in |
-| 13:48.0 | of the Jewish Anti-Fascist Committee, among them the most famous Yiddish poets in the country, were tried behind closed doors. | Photo print: cm_einstein_feffer_mikhoels43 | None | Eased move from the print to the print, explore across the wide print |
-| 13:54.5 | On the twelfth of August 1952, they were shot in the cellars of the Lubyanka. Nothing about it appeared in any | Photo print: cm_markish49 | None | Eased move from the print to the print, slow drift and push-in |
-| 14:01.0 | newspaper. Five months later, the Doctors' Plot did the opposite. It was put on the front page. | Photo print: cm_feffer_c | None | Eased move from the print to the print, slow drift and push-in |
+| 13:41.5 | And all of this was happening in the same months as another secret case. In the summer of 1952, thirteen members of the Jewish Anti-Fascist Committee, among | Photo print:  | 13 members of the Jewish Anti-Fascist Committee shot | Eased move from the film strip to the print, slow drift and push-in |
+| 13:50.2 | them the most famous Yiddish poets in the country, were tried behind closed doors. On the twelfth of August 1952, they were shot in the cellars of the | Photo print: cm_markish49 | None | Eased move from the print to the print, slow drift and push-in |
+| 13:58.8 | Lubyanka. Nothing about it appeared in any newspaper. Five months later, the Doctors' Plot did the opposite. It was put on the front page. | Photo print: cm_feffer_c | None | Eased move from the print to the print, slow drift and push-in |
 | 14:07.5 | Forty-four days left. | Photo print:  | 20 January 1953 | Eased move from the print to the print, slow drift and push-in |
 | 14:10.3 | Now come back to January 1953. On the twentieth of January, a | Archive film: doctors_en (mayday58mp4 @7000) | None | Eased move from the print to the film strip, push into the frame until it fills the screen, slow push-in |
 | 14:14.8 | week after the announcement, the newspapers carried one more piece of news. | Archive film: doctors_en (mayday58mp4 @7060) | None | Eased move from the film strip to the film strip, push into the frame until it fills the screen, slow push-in |
