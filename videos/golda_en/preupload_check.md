@@ -43,4 +43,12 @@ Length 31:18 (VO 31:16). 258 shots on one continuous "desk world" camera journey
 - 6. Audience: "No, not made for kids".
 
 ## Final-file scan
-PENDING: the render is in progress.
+Run on the finished render (frame sheets every 5 s, scene-cut and white-flash detection, blackdetect, EBU R128 loudness).
+
+- PASS: duration 31:16.04 (1876.04 s); the narration is 1876.09 s. 1920x1080, 30 fps.
+- PASS: no black frames.
+- PASS: no newsreel slates, title cards or third-party logos found in the 5 s sheets.
+- PASS: loudness -16.2 LUFS integrated.
+- PASS with a note: about 90 short white "light-leak" blooms at film cuts. These are the engine's transitions, single and isolated, so not a strobe pattern. Clusters of fast cuts at 8:35–8:37, 8:43–8:45, 9:36–9:38 and 10:13–10:15 are the low frame rate of the 1958 May Day film, not edits.
+- FAIL (minor): at about 23:20, for about 2 s, a real May Day 1945 banner is readable. It shows portraits of Lenin and Stalin and a slogan about the defeat of Hitler's Germany. The narration there is about 1952, so the slogan dates the film. It is real footage, not a slate. To fix: trim the last 2 s of take `maymoscow45 475` and re-render that chunk. Left in for now.
+- UNKNOWN: a full listen-through for pronunciation.
