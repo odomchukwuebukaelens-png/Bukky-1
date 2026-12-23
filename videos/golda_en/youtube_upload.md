@@ -46,7 +46,7 @@ Where historians disagree (why Stalin backed Israel, why Ehrenburg was spared, h
 Film (public domain): "The Battle of Russia" (US War Department, 1943) and other US Government films via the US National Archives (May Day in Moscow, 1945; "May Day parade Moscow", NARA 111-LC-41530; Molotov at the Kaiser shipyard, 1945; the Berlin airlift, 1948; Palestine, 1946); Tehran Conference film, 1943 (Franklin D. Roosevelt Presidential Library, CC0); Universal Newsreels via the Internet Archive (American Day, 1941; Big Three confer, 1945; the UN in 1946; Berlin Siege, 1948; War or Peace? 1950; Tel Aviv, 1957; War in Egypt, 1956).
 Maps and text cards: made for this video.
 Photos: Wikimedia Commons (public domain, except "David Bergelson with his son Lev", CC BY 3.0); Library of Congress (Bernard Gotfryd collection and others, no known restrictions); JNF photo archive via Commons (public domain). Full list in the comments.
-Some film is used to illustrate the period and place, and is not footage of the specific event described. On-screen date tags appear only on footage of the event itself.
+No film of the October 1948 crowds is known to us. The Moscow street and crowd scenes are film of May Day in Moscow (1945 and the 1950s), used to show the city and its people; wartime scenes come from "The Battle of Russia" (1943); and Stalin is shown in film from the Tehran (1943) and Yalta (1945) conferences. Only the photographs of the crowd at the synagogue show the actual 1948 event. There are no date tags on illustrative film.
 
 🎙 Narration is an AI-generated voice. Script researched and written for this channel.
 
