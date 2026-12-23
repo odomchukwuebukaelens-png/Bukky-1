@@ -71,19 +71,17 @@
  },
  {
   "id": 8,
-  "type": "gmap",
+  "type": "map",
   "params": {
-   "view": "world_moscow",
-   "title": "MOSCOW"
+   "v": "world_moscow"
   },
   "text": "To understand why one morning outside a synagogue could set off everything that followed, we have to go back a little. Because the story of that crowd does not begin in 1948. It begins with a murder, a strange alliance, and a newspaper article that almost nobody understood at the time."
  },
  {
   "id": 9,
-  "type": "foot",
+  "type": "map",
   "params": {
-   "q": "Minsk winter snow street 1940s",
-   "tag": "MINSK · 13 JANUARY 1948"
+   "v": "minsk_moscow"
   },
   "text": "The murder came first. Minsk, January 1948. Early in the morning of the thirteenth, workmen found two bodies lying in the snow on a quiet street."
  },
@@ -230,10 +228,9 @@
  },
  {
   "id": 26,
-  "type": "gmap",
+  "type": "map",
   "params": {
-   "view": "birobidzhan",
-   "title": "BIROBIDZHAN"
+   "v": "birobidzhan"
   },
   "text": "To see why that letter was so dangerous, you need to know that the Soviet Union already had an official answer to the question of a Jewish homeland. In 1934, Stalin's government had created a Jewish Autonomous Region called Birobidzhan, in the far east of Siberia, on the border with China."
  },
@@ -339,10 +336,9 @@
  },
  {
   "id": 39,
-  "type": "gmap",
+  "type": "map",
   "params": {
-   "view": "moscow_telaviv",
-   "title": "MOSCOW · TEL AVIV"
+   "v": "moscow_telaviv"
   },
   "text": "But it created a problem that Stalin may not have seen coming. Because for the first time in two thousand years, there was a Jewish state. And inside the Soviet Union, there were around two million Jews."
  },
@@ -498,17 +494,17 @@
   "params": {
    "q": "woman crowd emotional 1940s"
   },
-  "text": "She later wrote that she could barely speak. When she finally found words, they came out in Yiddish, the language of the grandmothers in that crowd. Thank you, she said, for having remained Jews."
+  "text": "She later wrote that she could barely speak. When she finally found a few words of thanks, they came out in Yiddish, the language of the grandmothers in that crowd."
  },
  {
   "id": 58,
-  "type": "quote",
+  "type": "photo",
   "params": {
    "q": "Golda Meir portrait",
-   "who": "Golda Meir, My Life (1975)",
-   "text": "A torrent of love so strong that it had literally taken my breath away."
+   "cap": "Golda Meir",
+   "sub": "Her memoir, My Life, appeared in 1975"
   },
-  "text": "Years later, she tried to describe it in her memoirs. She wrote of a torrent of love so strong that it had literally taken her breath away."
+  "text": "Years later, she tried to describe that morning in her memoirs. She wrote that the love of that crowd had overwhelmed her, and that she never forgot it."
  },
  {
   "id": 59,
@@ -787,10 +783,11 @@
  },
  {
   "id": 90,
-  "type": "gmap",
+  "type": "photo",
   "params": {
-   "view": "moscow_lubyanka",
-   "title": "LUBYANKA · MOSCOW"
+   "q": "Lubyanka building",
+   "cap": "The Lubyanka",
+   "sub": "Headquarters of the Soviet secret police"
   },
   "text": "And the people who had been arrested were now inside the Lubyanka, the headquarters of the secret police. They would spend more than three years there before anyone decided what to do with them."
  },
@@ -1074,7 +1071,7 @@
   "params": {
    "q": "Soviet writer congress 1950s"
   },
-  "text": "Why was Ehrenburg spared, when so many others were not? Nobody knows for certain. He was famous abroad, and useful to Stalin as a face for the West. He had written some of the fiercest anti-German propaganda of the war. Perhaps that was enough. Perhaps it was luck. Ehrenburg himself later wrote that, in those years, surviving was like winning a lottery."
+  "text": "Why was Ehrenburg spared, when so many others were not? Nobody knows for certain. He was famous abroad, and useful to Stalin as a face for the West. He had written some of the fiercest anti-German propaganda of the war. Perhaps that was enough. Perhaps it was simply luck. Historians still do not agree."
  },
  {
   "id": 123,

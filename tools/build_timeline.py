@@ -158,14 +158,14 @@ for b, s, d in zip(beats, starts, durs):
         sc["type"] = "foot"
     if b["type"] == "foot" and str(b["id"]) not in fplan:
         sc["type"] = "photo"
-    if sc["type"] in ("photo", "case"):
+    if sc["type"] in ("photo", "case", "spot", "quote"):
         src, meta = pick_photo(b)
         if src:
             attach_photo(sc, src, meta, f"{b['id']:03d}")
         else:
             missing.append(b["id"])
             p = b["params"]
-            if sc["type"] == "case":
+            if sc["type"] in ("case", "quote"):
                 pass
             elif p.get("cap"):
                 sc["type"], sc["params"] = "title", {"a": p["cap"].upper() + (f" · {p['orig'].upper()}" if p.get("orig") else ""), "b": p.get("sub", "").upper()}
@@ -211,7 +211,7 @@ for b, s, d in zip(beats, starts, durs):
             src, meta = search_photo(br["q"])
             if src:
                 attach_photo(sub, src, meta, f"{b['id']:03d}b"); ok = True
-        elif sc["type"] in ("photo", "case") and sc.get("media"):
+        elif sc["type"] in ("photo", "case", "spot") and sc.get("media"):
             q = b["params"].get("q")
             src, meta = search_photo(q) if q else (None, None)
             if src and not sc["media"].endswith(os.path.basename(src)):

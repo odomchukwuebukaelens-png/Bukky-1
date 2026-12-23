@@ -359,6 +359,64 @@ const CaseScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) =>
   );
 };
 
+/* ---------- spotlight on a face ---------- */
+const SpotScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) => {
+  const f = useCurrentFrame();
+  const p = scene.params;
+  if (!scene.media) return <Card scene={scene} durF={durF} />;
+  const fx = Number(p.fx || 50), fy = Number(p.fy || 33);
+  const r = interpolate(f, [0, 30], [90, 24], { extrapolateRight: "clamp" });
+  const dim = interpolate(f, [0, 30], [0, 0.78], { extrapolateRight: "clamp" });
+  const z = interpolate(f, [0, durF], [1.02, 1.16]);
+  const lab = interpolate(f, [24, 40], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const filt = "grayscale(1) contrast(1.1) sepia(0.12) brightness(0.95)";
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
+      <Img src={staticFile(scene.media)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: `${filt} blur(30px) brightness(0.45)`, transform: "scale(1.2)" }} />
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", transform: `scale(${z})`, transformOrigin: `${fx}% ${fy}%` }}>
+        <div style={{ position: "relative", height: "100%" }}>
+          <Img src={staticFile(scene.media)} style={{ height: "100%", width: "auto", display: "block", filter: filt }} />
+          <div style={{ position: "absolute", inset: 0, background: `radial-gradient(circle at ${fx}% ${fy}%, rgba(0,0,0,0) ${r}%, rgba(0,0,0,${dim}) ${r + 9}%)` }} />
+        </div>
+      </AbsoluteFill>
+      <div style={{ position: "absolute", left: 110, bottom: 110, opacity: lab, transform: `translateX(${(1 - lab) * -40}px)` }}>
+        <div style={{ width: 120 * lab, height: 4, background: "#c9302c", marginBottom: 14 }} />
+        <div style={{ fontFamily: "PTSerif", fontSize: 58, color: "#f1ede4", textShadow: "0 3px 18px #000" }}>{p.name || p.cap}</div>
+        {p.sub ? <div style={{ fontFamily: "PTSerif", fontStyle: "italic", fontSize: 28, color: "#cfc8ba", textShadow: "0 2px 12px #000", marginTop: 6 }}>{p.sub}</div> : null}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/* ---------- sourced quote, words appear ---------- */
+const QuoteScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF }) => {
+  const f = useCurrentFrame();
+  const p = scene.params;
+  const words = String(p.text || "").split(/\s+/).filter(Boolean);
+  const shown = interpolate(f, [12, Math.max(30, durF * 0.6)], [0, words.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const att = interpolate(f, [durF * 0.6, durF * 0.6 + 15], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const z = interpolate(f, [0, durF], [1.0, 1.1]);
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#0b0a09", overflow: "hidden" }}>
+      {scene.media ? (
+        <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: "44%", overflow: "hidden" }}>
+          <Img src={staticFile(scene.media)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 30%", filter: "grayscale(1) contrast(1.1) brightness(0.85)", transform: `scale(${z})` }} />
+          <div style={{ position: "absolute", inset: 0, background: "linear-gradient(90deg, rgba(11,10,9,0) 55%, rgba(11,10,9,1) 100%)" }} />
+        </div>
+      ) : null}
+      <div style={{ position: "absolute", left: scene.media ? "47%" : "12%", right: "8%", top: 0, bottom: 0, display: "flex", flexDirection: "column", justifyContent: "center" }}>
+        <div style={{ fontFamily: "PTSerif", fontSize: 140, color: "#a3141c", lineHeight: 0.6, height: 70 }}>“</div>
+        <div style={{ fontFamily: "PTSerif", fontStyle: "italic", fontSize: 60, lineHeight: 1.3, color: "#f1ede4" }}>
+          {words.map((w, i) => (
+            <span key={i} style={{ opacity: interpolate(shown - i, [0, 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>{w} </span>
+          ))}
+        </div>
+        <div style={{ marginTop: 34, opacity: att, fontFamily: "PTSerif", fontSize: 30, color: "#c9a254", letterSpacing: 1 }}>— {p.who}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const SceneView: React.FC<{ scene: Scene; durF: number; fs?: boolean }> = ({ scene, durF, fs }) => (
   <FsCtx.Provider value={!!fs}><SceneInner scene={scene} durF={durF} fs={!!fs} /></FsCtx.Provider>
 );
@@ -376,6 +434,8 @@ const SceneInner: React.FC<{ scene: Scene; durF: number; fs: boolean }> = ({ sce
     case "doc": return <DocScene scene={scene} />;
     case "case": return <CaseScene scene={scene} durF={durF} />;
     case "map": return <MapScene scene={scene} durF={durF} />;
+    case "spot": return <SpotScene scene={scene} durF={durF} />;
+    case "quote": return <QuoteScene scene={scene} durF={durF} />;
     default: return null;
   }
 };
