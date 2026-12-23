@@ -21,3 +21,4 @@ videos/*/maps/*
 !videos/*/maps/scenes.js
 videos/*/sheets/
 media/music_lib/
+engine/public/world/grain_*.png
