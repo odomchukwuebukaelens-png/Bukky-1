@@ -138,8 +138,8 @@ export const MapScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF
             <g key={n} opacity={pop}>
               <circle cx={x} cy={y} r={18} fill="#c9302c" opacity={0.35} filter="url(#glow)" />
               <circle cx={x} cy={y} r={7} fill="#e04a3f" stroke="#fff" strokeWidth={2} />
-              <rect x={x + 14} y={y - 18} width={n.length * 15 + 24} height={34} fill="rgba(240,233,214,0.95)" />
-              <text x={x + 26} y={y + 6} fontFamily="PTMono" fontSize={20} fill="#1d1b17" letterSpacing={2}>{n}</text>
+              <rect x={x + 14} y={y - 25} width={n.length * 21 + 30} height={46} fill="rgba(240,233,214,0.95)" />
+              <text x={x + 28} y={y + 9} fontFamily="PTMono" fontSize={30} fill="#1d1b17" letterSpacing={2}>{n}</text>
             </g>
           );
         })}
@@ -155,7 +155,7 @@ export const MapScene: React.FC<{ scene: Scene; durF: number }> = ({ scene, durF
         })}
         <rect x={0} y={0} width={W} height={H} fill="url(#vig)" />
       </svg>
-      <div style={{ position: "absolute", left: 40, top: 30, fontFamily: "PTSerif", fontStyle: "italic", fontSize: 22, color: "rgba(230,225,210,0.7)" }}>{v.title}</div>
+      <div style={{ position: "absolute", left: 70, top: 56, fontFamily: "PTSerif", fontStyle: "italic", fontSize: 46, color: "rgba(240,235,222,0.92)", textShadow: "0 2px 14px #000" }}>{v.title}</div>
     </AbsoluteFill>
   );
 };

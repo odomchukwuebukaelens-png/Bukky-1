@@ -21,8 +21,19 @@ export const framing = (o: WObj, i: number, t: number): F => {
   const dir = i % 2 === 0 ? 1 : -1;
   if (o.kind === "film" || o.kind === "sheet") {
     const base = Math.max(W / o.iw, H / o.ih) * 1.035;
-    const push = o.kind === "film" ? 1 + 0.045 * eu : 1 + 0.015 * eu;
-    return { x: o.x, y: o.y, s: base * push, r: o.rot };
+    let push = o.kind === "film" ? 1 + 0.045 * eu : 1 + 0.015 * eu;
+    let ox = 0, oy = 0;
+    if (o.kind === "film" && sc.dur > 7) {
+      // long take: a second, slower move tightens on the upper middle of the frame
+      const k = smooth(sc.dur * 0.45, sc.dur * 0.45 + 2.2, t - sc.start);
+      push *= 1 + 0.16 * k;
+      [ox, oy] = rotv(dir * 0.06 * o.iw * k, -0.07 * o.ih * k, o.rot);
+    }
+    return { x: o.x + ox, y: o.y + oy, s: base * push, r: o.rot };
+  }
+  if (o.kind === "card") {
+    const s = Math.min((0.8 * H) / o.h, (0.8 * W) / o.w);
+    return { x: o.x, y: o.y, s: s * (1 + 0.06 * eu), r: o.rot * 0.85 };
   }
   // print
   const boxH = o.h + o.labelH, boxW = o.w;
@@ -34,7 +45,7 @@ export const framing = (o: WObj, i: number, t: number): F => {
     const fx = Number(sc.params.fx || 50) / 100 - 0.5, fy = Number(sc.params.fy || 33) / 100 - 0.5;
     const [ox, oy] = rotv(fx * o.iw, fy * o.ih, o.rot);
     const k = smooth(1.1, 2.5, t - sc.start); // push in on the face
-    const sFace = s * 2.1;
+    const sFace = s * 1.6;
     return { x: cx + (o.x + ox - cx) * k, y: cy + (o.y + oy - cy) * k, s: s * Math.pow(sFace / s, k) * (1 + 0.04 * eu), r: o.rot * 0.6 };
   }
   if (aspect > 1.55 && !o.labelH) {
@@ -45,6 +56,14 @@ export const framing = (o: WObj, i: number, t: number): F => {
     return { x: o.x + px, y: o.y + py, s: s * (1 + 0.03 * eu), r: o.rot };
   }
   const [dx, dy] = rotv(dir * ((0.03 * W) / s) * (eu - 0.5), ((0.012 * H) / s) * (eu - 0.5), o.rot);
+  if (sc.dur > 7) {
+    // long hold: explore a detail (faces sit in the upper part of most prints), then stay there
+    const k = smooth(sc.dur * 0.42, sc.dur * 0.42 + 2.0, t - sc.start);
+    const fx = Number(sc.params.fx || 50) / 100 - 0.5, fy = Number(sc.params.fy || 36) / 100 - 0.5;
+    const [px, py] = rotv(fx * o.iw, fy * o.ih, o.rot);
+    const s2 = s * 1.75;
+    return { x: cx + dx + (o.x + px - cx - dx) * k, y: cy + dy + (o.y + py - cy - dy) * k, s: s * Math.pow(s2 / s, k) * (1 + 0.05 * eu), r: o.rot * 0.6 };
+  }
   return { x: cx + dx, y: cy + dy, s: s * (1 + 0.07 * eu), r: o.rot * 0.6 };
 };
 

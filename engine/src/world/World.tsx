@@ -86,6 +86,25 @@ const Sheet: React.FC<{ o: WObj; f: number; durF: number }> = ({ o, f, durF }) =
   </div>
 );
 
+/* typographic hero: an index card with one name, date or phrase */
+const Card: React.FC<{ o: WObj; local: number }> = ({ o, local }) => {
+  const p = o.scene.params;
+  const t = interpolate(local, [0.25, 0.85], [0, 1], clamp);
+  const st = interpolate(local, [0.9, 1.4], [0, 1], clamp);
+  const long = String(p.title || "").length > 18;
+  return (
+    <div style={{ position: "absolute", left: -o.w / 2, top: -o.h / 2, width: o.w, height: o.h, boxShadow: SHADOW,
+      backgroundImage: `linear-gradient(135deg, rgba(255,255,255,0.08), rgba(0,0,0,0.10)), url(${staticFile("world/paper.jpg")})`, backgroundSize: "cover",
+      display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 90, boxSizing: "border-box" }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 150, height: 4, background: "rgba(163,20,28,0.55)" }} />
+      <div style={{ fontFamily: "PTSerif", fontWeight: 700, fontSize: long ? 128 : 168, lineHeight: 1.05, color: "#1b1915", textAlign: "center",
+        opacity: t, letterSpacing: (1 - t) * 18 + 1, marginTop: 60 }}>{p.title}</div>
+      {p.sub ? <div style={{ fontFamily: "PTSerif", fontStyle: "italic", fontSize: 78, color: "#4a4136", marginTop: 34, textAlign: "center", opacity: st,
+        transform: `translateY(${(1 - st) * 14}px)` }}>{p.sub}</div> : null}
+    </div>
+  );
+};
+
 /* caption printed on a label card under a print */
 const Label: React.FC<{ o: WObj; local: number }> = ({ o, local }) => {
   const p = o.scene.params;
@@ -188,7 +207,7 @@ export const World: React.FC<{ timeline: Timeline }> = ({ timeline }) => {
                 position: "absolute", left: o.x, top: o.y, transform: `rotate(${o.rot}deg)`,
                 filter: `brightness(${0.42 + 0.58 * w})${dof > 0.3 ? ` blur(${dof.toFixed(1)}px)` : ""}`,
               }}>
-                {o.kind === "print" ? <Print o={o} local={local} /> : o.kind === "film" ? <Film o={o} f={f} durF={durF} /> : <Sheet o={o} f={f} durF={durF} />}
+                {o.kind === "print" ? <Print o={o} local={local} /> : o.kind === "card" ? <Card o={o} local={local} /> : o.kind === "film" ? <Film o={o} f={f} durF={durF} /> : <Sheet o={o} f={f} durF={durF} />}
                 <Label o={o} local={local} />
               </div>
             );
