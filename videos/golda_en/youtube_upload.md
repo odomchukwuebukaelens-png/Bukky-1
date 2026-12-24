@@ -1,7 +1,9 @@
 # YouTube upload: The Crowd That Terrified Stalin (English, The Debt of War)
 
 ## Title
-The Crowd That Terrified Stalin: Golda Meir in Moscow, 1948
+What Stalin Secretly Did After 50,000 Jews Greeted Golda Meir in Moscow
+
+(Earlier working title: The Crowd That Terrified Stalin: Golda Meir in Moscow, 1948)
 
 Alternatives:
 - 50,000 Jews Cheered Golda Meir in Moscow. Then Stalin Struck Back

@@ -47,7 +47,7 @@
   "params": {
    "q": "Mussolini speech balcony crowd"
   },
-  "text": "So here is the question this video will try to answer. Was Mussolini the man who led Italy's Jews to that train? Or, as some people still claim today, was he the dictator who protected them, until the Germans came and took them anyway?"
+  "text": "So here is the question this video will try to answer. What did Mussolini really think about Jews? Was he the man who led Italy's Jews to that train? Or, as some people still claim today, was he the dictator who protected them, until the Germans came and took them anyway?"
  },
  {
   "id": 7,
@@ -915,10 +915,16 @@
   "id": 136,
   "type": "card",
   "params": {},
-  "text": "The best that can be said for Mussolini is that, for most of his rule, he did not want the Jews of Italy dead. The worst that must be said is that when the moment came, he gave his name to the laws and the lists that helped the killers find them."
+  "text": "So what did Mussolini really think about Jews? His words changed with his interests: friendly in 1932, mocking Hitler's racism in 1934, calling world Jewry an irreconcilable enemy in 1938. What did not change, once he had chosen, was what he signed."
  },
  {
   "id": 137,
+  "type": "card",
+  "params": {},
+  "text": "The best that can be said for Mussolini is that, for most of his rule, he did not want the Jews of Italy dead. The worst that must be said is that when the moment came, he gave his name to the laws and the lists that helped the killers find them."
+ },
+ {
+  "id": 138,
   "type": "foot",
   "params": {
    "q": "Rome street 1944 people"
@@ -926,13 +932,13 @@
   "text": "The myth that Italians were good people led astray by Hitler, and that Mussolini himself was never really an antisemite, survived for decades after the war. It survives today. The evidence in this trial does not support it."
  },
  {
-  "id": 138,
+  "id": 139,
   "type": "card",
   "params": {},
   "text": "The verdict, as promised, is yours. But before you give it, there is one more person you should hear from."
  },
  {
-  "id": 139,
+  "id": 140,
   "type": "map",
   "params": {
    "v": "rome_1943"
@@ -940,19 +946,19 @@
   "text": "Settimia Spizzichino was twenty-two years old on the morning of the sixteenth of October 1943. She was taken from her home in the old Jewish quarter of Rome and put on that train to Auschwitz."
  },
  {
-  "id": 140,
+  "id": 141,
   "type": "card",
   "params": {},
   "text": "She was the one woman among the sixteen who came back. She spent the rest of her life telling Italian schoolchildren what had happened."
  },
  {
-  "id": 141,
+  "id": 142,
   "type": "card",
   "params": {},
   "text": "She died in the year 2000. But the questions the children asked her were, in the end, the same questions you have just been asked."
  },
  {
-  "id": 142,
+  "id": 143,
   "type": "foot",
   "params": {
    "q": "Rome 1944 street people"
@@ -960,7 +966,7 @@
   "text": "Who sent the train? Who wrote the lists? Who signed the laws? And who decided, when the trucks came, to hide a neighbour instead?"
  },
  {
-  "id": 143,
+  "id": 144,
   "type": "card",
   "params": {},
   "text": "The court is adjourned."

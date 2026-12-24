@@ -1,7 +1,9 @@
 # YouTube upload: Stalin's Last 51 Days (English, The Debt of War)
 
 ## Title
-Stalin's Last 51 Days: The Doctors' Plot
+What Stalin Was Planning for the Jews Right Before He Died
+
+(Earlier working title: Stalin's Last 51 Days: The Doctors' Plot)
 
 Alternatives:
 - 51 Days Left: The Plot Stalin Never Finished
