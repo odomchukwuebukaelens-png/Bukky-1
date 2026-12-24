@@ -177,7 +177,7 @@ PLAN = {
             marks=[("underline", "practical manner", "practical")])],
     41: [T(["TWO QUESTIONS.", "IN WRITING."], size=100),
          T(["BELZEC"], on="Belzec", marks=[("circle", "BELZEC", "Belzec")], size=150)],
-    42: [T(["10 OCTOBER 1942", "the answer: typed, unsigned"], marks=[("underline", "typed, unsigned", "signature")], size=84)],
+    42: [T(["10 OCTOBER 1942", "the answer: informal, unsigned"], marks=[("underline", "informal, unsigned", "signature")], size=84)],
     43: [Dc("ad662", views=[(None, None), ("not been possible to verify", "verify")],
             marks=[("highlight", "not been possible to verify", "verify")])],
     44: [Dc("ad662", cont=True, views=[("not been possible to verify", None), ("no practical suggestions", "obvious")],

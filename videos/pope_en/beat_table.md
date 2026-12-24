@@ -77,7 +77,7 @@
 | 72 | 7:51 | 40 | doc | document: ad660 | Then Taylor asked two direct questions. Does the Vatican hav... |
 | 73 | 8:03 | 41 | type | TWO QUESTIONS. / IN WRITING. | Two simple questions, in writing, from the President of the ... |
 | 74 | 8:11 | 41 | type | BELZEC | Two simple questions, in writing, from the President of the ... |
-| 75 | 8:16 | 42 | type | 10 OCTOBER 1942 / the answer: typed, unsigned | The answer came on the tenth of October. Cardinal Maglione h... |
+| 75 | 8:16 | 42 | type | 10 OCTOBER 1942 / the answer: informal, unsigned | The answer came on the tenth of October. Cardinal Maglione h... |
 | 76 | 8:24 | 43 | doc | document: ad662 | It thanked Taylor. It said that reports of severe measures a... |
 | 77 | 8:38 | 44 | doc | document: ad662 | And it added that the Holy See was taking every opportunity ... |
 | 78 | 8:53 | 45 | type | "not possible to verify" | Not possible to verify. That was the answer to Washington, o... |
