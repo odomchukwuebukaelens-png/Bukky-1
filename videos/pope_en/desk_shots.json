@@ -1,0 +1,3966 @@
+{
+"duration": 1583.37,
+"shots": [
+{
+"kind": "type",
+"lines": [
+"14 DECEMBER 1942",
+"a German priest > the Pope's secretary"
+],
+"size": 80,
+"marks": [],
+"t0": 0.0,
+"t1": 8.68,
+"beat": 0
+},
+{
+"kind": "map",
+"view": [
+12,
+44,
+26,
+54
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+23.46,
+50.37
+],
+"label": "Belzec",
+"dx": 1,
+"at": 0.08
+},
+{
+"ll": [
+12.48,
+41.89
+],
+"label": "Rome",
+"dx": -1,
+"at": 0.08
+}
+],
+"routes": [],
+"t0": 8.68,
+"t1": 11.347,
+"beat": 0
+},
+{
+"kind": "number",
+"text": "6,000",
+"kicker": "A DAY",
+"t0": 11.347,
+"t1": 15.759,
+"beat": 0
+},
+{
+"kind": "film",
+"seg": "u_pope_close",
+"t0": 15.479,
+"t1": 20.329,
+"beat": 1,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 321.3,
+"desc": "Pius XII close, seated"
+},
+{
+"kind": "film",
+"seg": "u_throne_wide",
+"t0": 20.329,
+"t1": 22.229,
+"beat": 1,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 346.0,
+"desc": "Pius XII on the throne between prelates",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"JEWS\": 0",
+"\"NAZIS\": 0"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "0",
+"at": 0.08
+}
+],
+"t0": 22.229,
+"t1": 25.844,
+"beat": 1
+},
+{
+"kind": "film",
+"seg": "p_fountain",
+"t0": 25.564,
+"t1": 31.864,
+"beat": 2,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 363.6,
+"desc": "St Peter's Square with fountain, few people"
+},
+{
+"kind": "type",
+"lines": [
+"FOUND BY A VATICAN ARCHIVIST",
+"made public: 2023"
+],
+"size": 76,
+"marks": [
+{
+"type": "underline",
+"words": "made public: 2023",
+"at": 2.34
+}
+],
+"t0": 31.864,
+"t1": 41.179,
+"beat": 2
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DID THE POPE",
+"REALLY KNOW",
+"ABOUT THE HOLOCAUST?"
+],
+"size": 88,
+"marks": [
+{
+"type": "highlight",
+"words": "REALLY KNOW",
+"at": 3.84
+}
+],
+"t0": 40.899,
+"t1": 46.419,
+"beat": 3
+},
+{
+"kind": "film",
+"seg": "p_sq_side",
+"t0": 46.419,
+"t1": 54.451,
+"beat": 3,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 15.3,
+"desc": "St Peter's Square from the side, crowd, June 1944"
+},
+{
+"kind": "type",
+"lines": [
+"THE MESSAGES",
+"1 . 2 . 3 . 4 . 5 . 6 . 7 . 8 . 9"
+],
+"size": 84,
+"marks": [],
+"t0": 54.171,
+"t1": 60.631,
+"beat": 4
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DID IT SAY?",
+"WHAT DID HE DO NEXT?"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "WHAT DID HE DO NEXT?",
+"at": 2.48
+}
+],
+"t0": 60.631,
+"t1": 64.588,
+"beat": 4
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/pope_en/media/photos/pacelli_nuncio.jpg",
+"photo": "pacelli_nuncio",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.85,
+0.45
+],
+"at": 1.92
+},
+"t0": 64.308,
+"t1": 67.048,
+"beat": 5
+},
+{
+"kind": "film",
+"seg": "r_pano",
+"t0": 67.048,
+"t1": 72.248,
+"beat": 5,
+"src": "/home/user/footage/pope/src/un39015.mp4",
+"ss": 527.1,
+"desc": "panorama of Rome"
+},
+{
+"kind": "type",
+"lines": [
+"EUGENIO PACELLI",
+"priest, then diplomat"
+],
+"size": 84,
+"marks": [],
+"t0": 72.248,
+"t1": 77.807,
+"beat": 5
+},
+{
+"kind": "map",
+"view": [
+1,
+43,
+27,
+56
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+11.58,
+48.14
+],
+"label": "Munich 1917",
+"dx": 1,
+"at": 3.06
+},
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 4.1
+}
+],
+"routes": [],
+"t0": 77.527,
+"t1": 82.977,
+"beat": 6
+},
+{
+"kind": "number",
+"text": "12",
+"kicker": "YEARS IN GERMANY",
+"t0": 82.977,
+"t1": 90.426,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"REMEMBER",
+"THOSE TWELVE YEARS"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "THOSE TWELVE YEARS",
+"at": 1.28
+}
+],
+"t0": 90.146,
+"t1": 99.387,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"1930",
+"SECRETARY OF STATE",
+"the Vatican's foreign minister"
+],
+"size": 80,
+"marks": [],
+"t0": 99.107,
+"t1": 105.387,
+"beat": 8
+},
+{
+"kind": "type",
+"lines": [
+"1933",
+"HITLER IN POWER"
+],
+"size": 100,
+"marks": [],
+"t0": 105.387,
+"t1": 109.446,
+"beat": 8
+},
+{
+"kind": "type",
+"lines": [
+"JULY 1933",
+"THE REICH CONCORDAT"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "THE REICH CONCORDAT",
+"at": 5.4
+}
+],
+"t0": 109.166,
+"t1": 115.946,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"Catholic schools: protected",
+"Church property: protected",
+"priests: out of politics"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "priests: out of politics",
+"at": 4.0
+}
+],
+"t0": 115.946,
+"t1": 122.508,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"A PRIZE",
+"for a regime in its first months"
+],
+"size": 88,
+"marks": [
+{
+"type": "circle",
+"words": "A PRIZE",
+"at": 3.46
+}
+],
+"t0": 122.228,
+"t1": 130.686,
+"beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"priests arrested",
+"newspapers closed",
+"youth groups shut"
+],
+"size": 80,
+"marks": [],
+"t0": 130.406,
+"t1": 139.806,
+"beat": 11
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/pope_en/media/photos/pius11.jpg",
+"photo": "pius11",
+"focus": {
+"box": [
+0.3,
+0.25,
+0.7,
+0.65
+],
+"at": 7.52
+},
+"t0": 139.806,
+"t1": 150.746,
+"beat": 11
+},
+{
+"kind": "type",
+"lines": [
+"1937: \"WITH BURNING CONCERN\"",
+"drafted with Pacelli's help"
+],
+"size": 72,
+"marks": [],
+"t0": 150.746,
+"t1": 153.022,
+"beat": 11
+},
+{
+"kind": "map",
+"view": [
+6,
+36,
+19,
+47.5
+],
+"spots": [
+{
+"id": "380",
+"label": "ITALY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+12.48,
+41.89
+],
+"label": "Rome",
+"dx": 1,
+"at": 1.4
+}
+],
+"routes": [],
+"t0": 152.742,
+"t1": 160.462,
+"beat": 12
+},
+{
+"kind": "type",
+"lines": [
+"\"spiritually,",
+"we are all Semites\"",
+"- Pius XI, Sept 1938 (as reported)"
+],
+"size": 78,
+"marks": [
+{
+"type": "highlight",
+"words": "we are all Semites\"",
+"at": 7.52
+}
+],
+"t0": 160.462,
+"t1": 169.324,
+"beat": 12
+},
+{
+"kind": "type",
+"lines": [
+"AN ENCYCLICAL",
+"AGAINST RACISM",
+"never published"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "never published",
+"at": 8.18
+}
+],
+"t0": 169.044,
+"t1": 173.724,
+"beat": 13
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/pope_en/media/photos/resolution39.jpg",
+"photo": "resolution39",
+"focus": {
+"box": [
+0.6,
+0.05,
+0.95,
+0.5
+],
+"at": -0.22
+},
+"t0": 173.724,
+"t1": 178.677,
+"beat": 13
+},
+{
+"kind": "film",
+"seg": "p_crowd_wide",
+"t0": 178.397,
+"t1": 184.427,
+"beat": 14,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 78.8,
+"desc": "St Peter's Square packed, wide"
+},
+{
+"kind": "type",
+"lines": [
+"2 MARCH 1939",
+"PIUS XII"
+],
+"size": 110,
+"marks": [],
+"t0": 184.427,
+"t1": 186.507,
+"beat": 14
+},
+{
+"kind": "map",
+"view": [
+-11,
+35,
+42,
+62
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 2.24
+}
+],
+"pins": [
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 0.94
+}
+],
+"routes": [],
+"t0": 186.507,
+"t1": 189.885,
+"beat": 14
+},
+{
+"kind": "type",
+"lines": [
+"\"neither Gentile nor Jew\"",
+"- first encyclical, Oct 1939"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "\"neither Gentile nor Jew\"",
+"at": 7.7
+}
+],
+"t0": 189.605,
+"t1": 202.385,
+"beat": 15
+},
+{
+"kind": "type",
+"lines": [
+"UNIVERSAL.",
+"CAREFUL.",
+"WITHOUT NAMES."
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "WITHOUT NAMES.",
+"at": 2.64
+}
+],
+"t0": 202.385,
+"t1": 206.266,
+"beat": 15
+},
+{
+"kind": "film",
+"seg": "c_air_rome",
+"t0": 205.986,
+"t1": 209.366,
+"beat": 16,
+"src": "/home/user/footage/pope/src/un39102.mp4",
+"ss": 118.3,
+"desc": "Rome from the air, Vatican in view"
+},
+{
+"kind": "film",
+"seg": "c_air_vat",
+"t0": 209.366,
+"t1": 212.226,
+"beat": 16,
+"src": "/home/user/footage/pope/src/un39102.mp4",
+"ss": 123.1,
+"desc": "Vatican City and St Peter's Square from the air",
+"tr": "cut"
+},
+{
+"kind": "number",
+"text": "0.44",
+"kicker": "SQUARE KILOMETRES",
+"t0": 212.226,
+"t1": 214.226,
+"beat": 16
+},
+{
+"kind": "map",
+"view": [
+-11,
+35,
+42,
+62
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+12.48,
+41.89
+],
+"label": "Rome",
+"dx": 1,
+"at": 0.08
+},
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 1.1
+},
+{
+"ll": [
+21.01,
+52.23
+],
+"label": "Warsaw",
+"dx": -1,
+"at": 1.88
+},
+{
+"ll": [
+4.9,
+52.37
+],
+"label": "Amsterdam",
+"dx": 1,
+"at": 2.3
+},
+{
+"ll": [
+19.04,
+47.5
+],
+"label": "Budapest",
+"dx": 1,
+"at": 3.36
+}
+],
+"routes": [],
+"t0": 214.226,
+"t1": 220.086,
+"beat": 16
+},
+{
+"kind": "film",
+"seg": "p_colonnade",
+"t0": 219.806,
+"t1": 221.946,
+"beat": 17,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 25.3,
+"desc": "crowd under Bernini's colonnade"
+},
+{
+"kind": "type",
+"lines": [
+"letter.",
+"courier.",
+"visitor."
+],
+"size": 96,
+"marks": [],
+"t0": 221.946,
+"t1": 224.106,
+"beat": 17
+},
+{
+"kind": "type",
+"lines": [
+"NOT WHETHER IT REACHED HIM",
+"BUT WHAT, AND WHEN"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "BUT WHAT, AND WHEN",
+"at": 5.22
+}
+],
+"t0": 224.106,
+"t1": 230.327,
+"beat": 17
+},
+{
+"kind": "number",
+"text": "1",
+"kicker": "SLOVAKIA, SPRING 1942",
+"t0": 230.047,
+"t1": 234.404,
+"beat": 18
+},
+{
+"kind": "map",
+"view": [
+1,
+43,
+27,
+56
+],
+"spots": [
+{
+"id": "703",
+"label": "SLOVAKIA",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+17.11,
+48.15
+],
+"label": "Bratislava",
+"dx": 1,
+"at": 5.52
+}
+],
+"routes": [],
+"t0": 234.124,
+"t1": 240.444,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"PRESIDENT JOZEF TISO",
+"a Catholic priest"
+],
+"size": 84,
+"marks": [],
+"t0": 240.444,
+"t1": 247.754,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"GIUSEPPE BURZIO",
+"the Vatican's man in Bratislava"
+],
+"size": 80,
+"marks": [],
+"t0": 247.474,
+"t1": 253.954,
+"beat": 20
+},
+{
+"kind": "type",
+"lines": [
+"PROTEST NOTES",
+"in writing, more than once"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "in writing, more than once",
+"at": 2.28
+}
+],
+"t0": 253.954,
+"t1": 259.693,
+"beat": 20
+},
+{
+"kind": "number",
+"text": "58,000",
+"kicker": "DEPORTED BY OCTOBER 1942",
+"t0": 259.413,
+"t1": 267.293,
+"beat": 21
+},
+{
+"kind": "type",
+"lines": [
+"THE PROTEST: real",
+"AND private"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "private",
+"at": 2.0
+}
+],
+"t0": 267.293,
+"t1": 272.207,
+"beat": 21
+},
+{
+"kind": "type",
+"lines": [
+"THE PATTERN:",
+"a quiet note to a government",
+"silence in public"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "silence in public",
+"at": 3.92
+}
+],
+"t0": 271.927,
+"t1": 284.434,
+"beat": 22
+},
+{
+"kind": "number",
+"text": "2",
+"kicker": "THE NETHERLANDS, JULY 1942",
+"t0": 284.154,
+"t1": 288.615,
+"beat": 23
+},
+{
+"kind": "map",
+"view": [
+2,
+50.5,
+8,
+54
+],
+"spots": [
+{
+"id": "528",
+"label": "NETHERLANDS",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+4.9,
+52.37
+],
+"label": "Amsterdam",
+"dx": 1,
+"at": 3.32
+}
+],
+"routes": [],
+"t0": 288.335,
+"t1": 295.495,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"THE OFFER:",
+"stay quiet, and Christians",
+"of Jewish origin are spared"
+],
+"size": 76,
+"marks": [
+{
+"type": "underline",
+"words": "stay quiet, and Christians",
+"at": 2.04
+}
+],
+"t0": 295.495,
+"t1": 301.233,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"26 JULY 1942",
+"read in every Catholic church"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "read in every Catholic church",
+"at": 6.92
+}
+],
+"t0": 300.953,
+"t1": 311.24,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"2 AUGUST 1942",
+"Catholics of Jewish origin arrested"
+],
+"size": 78,
+"marks": [
+{
+"type": "highlight",
+"words": "Catholics of Jewish origin arrested",
+"at": 4.34
+}
+],
+"t0": 310.96,
+"t1": 323.205,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"EDITH STEIN",
+"Carmelite nun, philosopher",
+"killed at Auschwitz, 9 August 1942"
+],
+"size": 78,
+"marks": [],
+"t0": 322.925,
+"t1": 333.186,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"THE ARGUMENT FOR SILENCE:",
+"speak out, and they take revenge"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "speak out, and they take revenge",
+"at": 8.38
+}
+],
+"t0": 332.906,
+"t1": 345.935,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"THE ANSWER:",
+"deported anyway"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "deported anyway",
+"at": 3.21
+}
+],
+"t0": 345.655,
+"t1": 353.165,
+"beat": 29
+},
+{
+"kind": "type",
+"lines": [
+"HOLD ON TO BOTH"
+],
+"size": 110,
+"marks": [],
+"t0": 353.165,
+"t1": 356.254,
+"beat": 29
+},
+{
+"kind": "number",
+"text": "3",
+"kicker": "LVIV, AUGUST 1942",
+"t0": 355.974,
+"t1": 360.462,
+"beat": 30
+},
+{
+"kind": "map",
+"view": [
+14,
+46,
+32,
+54.5
+],
+"spots": [
+{
+"id": "804",
+"label": "UKRAINE",
+"at": 6.58
+}
+],
+"pins": [
+{
+"ll": [
+24.03,
+49.84
+],
+"label": "Lviv",
+"dx": 1,
+"at": 3.2
+}
+],
+"routes": [],
+"t0": 360.182,
+"t1": 372.832,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"ARCHBISHOP ANDREY SHEPTYTSKY",
+"Ukrainian Greek Catholic Church"
+],
+"size": 72,
+"marks": [],
+"t0": 372.832,
+"t1": 374.073,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"\"more than two hundred thousand\"",
+"Jews killed - Sheptytsky to the Pope"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "\"more than two hundred thousand\"",
+"at": 10.815
+}
+],
+"t0": 373.793,
+"t1": 387.736,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"NOT AN ENEMY GOVERNMENT.",
+"ONE OF HIS OWN ARCHBISHOPS."
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "ONE OF HIS OWN ARCHBISHOPS.",
+"at": 5.02
+}
+],
+"t0": 387.456,
+"t1": 399.702,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"AUGUST 1942:",
+"from inside the Church"
+],
+"size": 90,
+"marks": [],
+"t0": 399.422,
+"t1": 407.822,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"NEXT: WASHINGTON"
+],
+"size": 110,
+"marks": [],
+"t0": 407.822,
+"t1": 409.238,
+"beat": 34
+},
+{
+"kind": "number",
+"text": "4",
+"kicker": "WASHINGTON, SEPTEMBER 1942",
+"t0": 408.958,
+"t1": 413.314,
+"beat": 35
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/pope_en/media/photos/taylor_fdr37.jpg",
+"photo": "taylor_fdr37",
+"focus": {
+"box": [
+0.3,
+0.1,
+0.75,
+0.5
+],
+"at": 6.83
+},
+"t0": 413.034,
+"t1": 424.244,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"HAROLD TITTMANN",
+"Taylor's deputy in the Vatican"
+],
+"size": 80,
+"marks": [],
+"t0": 424.244,
+"t1": 429.303,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"FOREIGN RELATIONS",
+"OF THE UNITED STATES",
+"the published diplomatic papers"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "the published diplomatic papers",
+"at": 2.16
+}
+],
+"t0": 429.023,
+"t1": 438.552,
+"beat": 37
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad660.png",
+"page": "ad660",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.3054,
+0.1312,
+0.947,
+0.325
+],
+"at": 12.54
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.5054,
+0.2212,
+0.747,
+0.235
+],
+"at": 14.6
+}
+],
+"t0": 438.272,
+"t1": 454.671,
+"beat": 38
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad660.png",
+"page": "ad660",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.3054,
+0.1312,
+0.947,
+0.325
+],
+"at": 0
+},
+{
+"box": [
+0.038,
+0.2682,
+0.5026,
+0.4587
+],
+"at": 7.94
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.238,
+0.3582,
+0.3026,
+0.3687
+],
+"at": 9.6
+}
+],
+"cont": true,
+"t0": 454.391,
+"t1": 472.174,
+"beat": 39,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad660.png",
+"page": "ad660",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.038,
+0.2682,
+0.5026,
+0.4587
+],
+"at": 0
+},
+{
+"box": [
+0.187,
+0.7374,
+0.7437,
+0.9312
+],
+"at": 1.6
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.387,
+0.8274,
+0.5437,
+0.8412
+],
+"at": 9.3
+}
+],
+"cont": true,
+"t0": 471.894,
+"t1": 484.192,
+"beat": 40,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"TWO QUESTIONS.",
+"IN WRITING."
+],
+"size": 100,
+"marks": [],
+"t0": 483.912,
+"t1": 491.192,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"BELZEC"
+],
+"size": 150,
+"marks": [
+{
+"type": "circle",
+"words": "BELZEC",
+"at": 0.08
+}
+],
+"t0": 491.192,
+"t1": 496.915,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"10 OCTOBER 1942",
+"the answer: typed, unsigned"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "typed, unsigned",
+"at": 7.3
+}
+],
+"t0": 496.635,
+"t1": 505.171,
+"beat": 42
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad662.png",
+"page": "ad662",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.1038,
+0.473,
+0.7455,
+0.6859
+],
+"at": 10.76
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.3038,
+0.563,
+0.5455,
+0.5959
+],
+"at": 11.06
+}
+],
+"t0": 504.891,
+"t1": 518.652,
+"beat": 43
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad662.png",
+"page": "ad662",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.1038,
+0.473,
+0.7455,
+0.6859
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.6957,
+0.5194,
+0.9086
+],
+"at": 10.42
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.0975,
+0.7857,
+0.3194,
+0.8186
+],
+"at": 13.04
+}
+],
+"cont": true,
+"t0": 518.372,
+"t1": 533.752,
+"beat": 44,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"not possible to verify\""
+],
+"size": 110,
+"marks": [],
+"t0": 533.472,
+"t1": 537.852,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"one month after Lviv"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "one month after Lviv",
+"at": 1.58
+}
+],
+"t0": 537.852,
+"t1": 545.169,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"SO WHY?"
+],
+"size": 150,
+"marks": [],
+"t0": 544.889,
+"t1": 548.169,
+"beat": 46
+},
+{
+"kind": "film",
+"seg": "u_close2",
+"t0": 548.169,
+"t1": 552.829,
+"beat": 46,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 408.0,
+"desc": "Pius XII close"
+},
+{
+"kind": "type",
+"lines": [
+"TITTMANN:",
+"wrote down the answers"
+],
+"size": 90,
+"marks": [],
+"t0": 552.829,
+"t1": 557.866,
+"beat": 46
+},
+{
+"kind": "number",
+"text": "5",
+"kicker": "THE DIPLOMATS, AUTUMN 1942",
+"t0": 557.586,
+"t1": 563.066,
+"beat": 47
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad655.png",
+"page": "ad655",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.3855,
+0.1909,
+0.9177,
+0.3929
+],
+"at": 8.4
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.5855,
+0.2809,
+0.7177,
+0.3029
+],
+"at": 8.7
+}
+],
+"t0": 562.786,
+"t1": 575.344,
+"beat": 48
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad655.png",
+"page": "ad655",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.3855,
+0.1909,
+0.9177,
+0.3929
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.3193,
+0.5409,
+0.5157
+],
+"at": 6.34
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.1513,
+0.4093,
+0.3409,
+0.4257
+],
+"at": 15.3
+}
+],
+"cont": true,
+"t0": 575.064,
+"t1": 591.463,
+"beat": 49,
+"tr": "cut"
+},
+{
+"kind": "map",
+"view": [
+-60,
+-30,
+25,
+55
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+-43.2,
+-22.9
+],
+"label": "Brazil",
+"dx": 1,
+"at": 0.72
+},
+{
+"ll": [
+12.48,
+41.89
+],
+"label": "Vatican",
+"dx": -1,
+"at": 5.26
+},
+{
+"ll": [
+-0.13,
+51.51
+],
+"label": "Britain",
+"dx": 1,
+"at": 8.7
+},
+{
+"ll": [
+-77.04,
+38.9
+],
+"label": "United States",
+"dx": 1,
+"at": 9.42
+}
+],
+"routes": [],
+"t0": 591.183,
+"t1": 604.323,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"BRITAIN . USA . URUGUAY . PERU . CUBA",
+"+ POLAND & BELGIUM for 8 occupied countries"
+],
+"size": 66,
+"marks": [],
+"t0": 604.323,
+"t1": 608.941,
+"beat": 50
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad658.png",
+"page": "ad658",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.6248,
+0.8007,
+1,
+1
+],
+"at": 13.42
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.9372,
+0.5558,
+0.9827,
+0.586
+],
+"at": 8.14
+},
+{
+"type": "circle",
+"box": [
+0.8248,
+0.8907,
+0.9318,
+0.9209
+],
+"at": 13.72
+}
+],
+"t0": 608.661,
+"t1": 624.72,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"SAME WEEK.",
+"SAME REQUEST."
+],
+"size": 110,
+"marks": [],
+"t0": 624.44,
+"t1": 628.84,
+"beat": 52
+},
+{
+"kind": "film",
+"seg": "p_loggia",
+"t0": 628.84,
+"t1": 630.991,
+"beat": 52,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 149.1,
+"desc": "the central loggia of St Peter's"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad661.png",
+"page": "ad661",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.4967,
+1,
+0.7234
+],
+"at": 12.1
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.6836,
+0.5873,
+0.8122,
+0.6015
+],
+"at": 12.4
+}
+],
+"t0": 630.711,
+"t1": 645.229,
+"beat": 53
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad661.png",
+"page": "ad661",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.4967,
+1,
+0.7234
+],
+"at": 0
+},
+{
+"box": [
+0.4364,
+0.6553,
+0.9596,
+0.854
+],
+"at": 8.84
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.6364,
+0.7453,
+0.7596,
+0.764
+],
+"at": 9.14
+}
+],
+"cont": true,
+"t0": 644.949,
+"t1": 657.508,
+"beat": 54,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ad661.png",
+"page": "ad661",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.4364,
+0.6553,
+0.9596,
+0.854
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.7668,
+0.6067,
+0.9665
+],
+"at": 6.38
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0395,
+0.8568,
+0.4067,
+0.8765
+],
+"at": 11.52
+}
+],
+"cont": true,
+"t0": 657.228,
+"t1": 670.858,
+"beat": 55,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"FEAR 1:",
+"reprisals against the victims"
+],
+"size": 84,
+"marks": [],
+"t0": 670.578,
+"t1": 675.218,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"FEAR 2:",
+"how Germany would remember him"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "how Germany would remember him",
+"at": 4.68
+}
+],
+"t0": 675.218,
+"t1": 682.275,
+"beat": 56
+},
+{
+"kind": "film",
+"seg": "u_gesture",
+"t0": 681.995,
+"t1": 688.215,
+"beat": 57,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 434.4,
+"desc": "Pius XII gesturing"
+},
+{
+"kind": "type",
+"lines": [
+"SAVING LIVES",
+"vs",
+"THE CHURCH IN GERMANY"
+],
+"size": 90,
+"marks": [
+{
+"type": "circle",
+"words": "vs",
+"at": 0.74
+}
+],
+"t0": 688.215,
+"t1": 692.386,
+"beat": 57
+},
+{
+"kind": "map",
+"view": [
+12,
+49,
+26,
+54
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+23.46,
+50.37
+],
+"label": "Belzec",
+"dx": 1,
+"at": 9.7
+},
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 12.24
+}
+],
+"routes": [],
+"t0": 692.106,
+"t1": 698.086,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"KURT GERSTEIN",
+"SS officer"
+],
+"size": 90,
+"marks": [],
+"t0": 698.086,
+"t1": 708.766,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"THE POPE'S AMBASSADOR, BERLIN:",
+"\"Are you a soldier?\"",
+"turned away"
+],
+"size": 76,
+"marks": [
+{
+"type": "circle",
+"words": "turned away",
+"at": 9.6
+}
+],
+"t0": 708.486,
+"t1": 723.866,
+"beat": 59
+},
+{
+"kind": "type",
+"lines": [
+"ONLY GERSTEIN'S WORD"
+],
+"size": 96,
+"marks": [],
+"t0": 723.586,
+"t1": 730.906,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"FROM INSIDE THE SS"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "FROM INSIDE THE SS",
+"at": 4.92
+}
+],
+"t0": 730.906,
+"t1": 736.851,
+"beat": 60
+},
+{
+"kind": "number",
+"text": "6",
+"kicker": "DECEMBER 1942. THE LETTER.",
+"t0": 736.571,
+"t1": 741.45,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"LOTHAR K\u00d6NIG, SJ",
+">",
+"ROBERT LEIBER, SJ",
+"the Pope's private secretary"
+],
+"size": 76,
+"marks": [
+{
+"type": "underline",
+"words": "the Pope's private secretary",
+"at": 8.84
+}
+],
+"t0": 741.17,
+"t1": 753.206,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"14 DECEMBER 1942",
+"up to 6,000 a day",
+"Belzec: mostly Poles and Jews"
+],
+"size": 82,
+"marks": [
+{
+"type": "highlight",
+"words": "up to 6,000 a day",
+"at": 7.67
+}
+],
+"t0": 752.926,
+"t1": 768.029,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"ALSO NAMED:",
+"AUSCHWITZ . DACHAU"
+],
+"size": 86,
+"marks": [],
+"t0": 768.029,
+"t1": 770.161,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"FOUND BY GIOVANNI COCO",
+"Vatican Apostolic Archive",
+"published September 2023"
+],
+"size": 74,
+"marks": [],
+"t0": 769.881,
+"t1": 778.821,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"READ BY PIUS? UNPROVEN.",
+"SENT TO HIS SECRETARY: YES."
+],
+"size": 76,
+"marks": [
+{
+"type": "underline",
+"words": "READ BY PIUS? UNPROVEN.",
+"at": 0.28
+},
+{
+"type": "highlight",
+"words": "SENT TO HIS SECRETARY: YES.",
+"at": 3.1
+}
+],
+"t0": 778.821,
+"t1": 786.959,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"THE SAME WEEK"
+],
+"size": 120,
+"marks": [],
+"t0": 786.679,
+"t1": 791.323,
+"beat": 65
+},
+{
+"kind": "map",
+"view": [
+-80,
+30,
+45,
+62
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+-0.13,
+51.51
+],
+"label": "London",
+"dx": 1,
+"at": 6.12
+},
+{
+"ll": [
+-77.04,
+38.9
+],
+"label": "Washington",
+"dx": 1,
+"at": 6.82
+},
+{
+"ll": [
+37.62,
+55.75
+],
+"label": "Moscow",
+"dx": 1,
+"at": 7.66
+}
+],
+"routes": [],
+"t0": 791.043,
+"t1": 800.003,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"17 DECEMBER 1942",
+"the extermination of the Jews of Europe"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "the extermination of the Jews of Europe",
+"at": 3.6
+}
+],
+"t0": 800.003,
+"t1": 806.763,
+"beat": 66
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/bd69.png",
+"page": "bd69",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.0231,
+0.4935,
+0.6791,
+0.7077
+],
+"at": 10.0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.2231,
+0.5835,
+0.4791,
+0.6177
+],
+"at": 10.3
+}
+],
+"t0": 806.483,
+"t1": 822.542,
+"beat": 67
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/bd69.png",
+"page": "bd69",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.0231,
+0.4935,
+0.6791,
+0.7077
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.6474,
+0.4201,
+0.8626
+],
+"at": 5.72
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.0006,
+0.6861,
+0.1711,
+0.7123
+],
+"at": 2.64
+},
+{
+"type": "circle",
+"box": [
+0.0772,
+0.7374,
+0.2201,
+0.7726
+],
+"at": 6.02
+}
+],
+"cont": true,
+"t0": 822.262,
+"t1": 831.869,
+"beat": 68,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"RUMOUR: \"a strong stand\"",
+"TITTMANN: \"generalities\""
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "\"generalities\"",
+"at": 7.52
+}
+],
+"t0": 831.589,
+"t1": 840.596,
+"beat": 69
+},
+{
+"kind": "film",
+"seg": "p_banner",
+"t0": 840.316,
+"t1": 843.157,
+"beat": 70,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 160.7,
+"desc": "papal banner hung at the loggia"
+},
+{
+"kind": "number",
+"text": "7",
+"kicker": "CHRISTMAS EVE, 1942",
+"t0": 842.877,
+"t1": 849.167,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"24 DECEMBER 1942",
+"VATICAN RADIO"
+],
+"size": 100,
+"marks": [],
+"t0": 848.887,
+"t1": 854.707,
+"beat": 72
+},
+{
+"kind": "film",
+"seg": "c_pope_wave",
+"t0": 854.707,
+"t1": 858.467,
+"beat": 72,
+"src": "/home/user/footage/pope/src/un39102.mp4",
+"ss": 130.5,
+"desc": "Pius XII seated, raising his hand"
+},
+{
+"kind": "type",
+"lines": [
+"the family . work",
+"the state . the law"
+],
+"size": 88,
+"marks": [],
+"t0": 858.467,
+"t1": 861.733,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"the dead on the battlefields",
+"mothers, widows, orphans",
+"refugees"
+],
+"size": 80,
+"marks": [],
+"t0": 861.453,
+"t1": 872.053,
+"beat": 73
+},
+{
+"kind": "type",
+"lines": [
+"\"...hundreds of thousands of people who,",
+"through no fault of their own,",
+"sometimes only because of",
+"their nationality or descent,",
+"are destined for death or slow decline.\""
+],
+"size": 62,
+"marks": [
+{
+"type": "underline",
+"words": "their nationality or descent,",
+"at": 10.12
+},
+{
+"type": "highlight",
+"words": "are destined for death or slow decline.\"",
+"at": 12.12
+}
+],
+"t0": 871.773,
+"t1": 883.813,
+"beat": 74
+},
+{
+"kind": "type",
+"lines": [
+"translation from the Italian: ours"
+],
+"size": 60,
+"marks": [],
+"t0": 883.813,
+"t1": 886.892,
+"beat": 74
+},
+{
+"kind": "type",
+"lines": [
+"NO \"JEWS\"",
+"NO \"GERMANS\"",
+"NO \"NAZIS\"",
+"NO CAMPS"
+],
+"size": 84,
+"marks": [
+{
+"type": "circle",
+"words": "NO \"JEWS\"",
+"at": 5.36
+},
+{
+"type": "circle",
+"words": "NO CAMPS",
+"at": 7.68
+}
+],
+"t0": 886.612,
+"t1": 895.332,
+"beat": 75
+},
+{
+"kind": "number",
+"text": "100,000s",
+"kicker": "",
+"t0": 895.332,
+"t1": 901.626,
+"beat": 75
+},
+{
+"kind": "film",
+"seg": "u_throne_long",
+"t0": 901.346,
+"t1": 904.006,
+"beat": 76,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 364.8,
+"desc": "Pius XII seated, addressing the soldiers"
+},
+{
+"kind": "type",
+"lines": [
+"A PROTEST?"
+],
+"size": 140,
+"marks": [],
+"t0": 904.006,
+"t1": 907.923,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"DEFENDERS:",
+"a clear signal",
+"for those who listened"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "a clear signal",
+"at": 7.28
+}
+],
+"t0": 907.643,
+"t1": 917.903,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"CRITICS:",
+"a protest you must decode",
+"is not a protest"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "is not a protest",
+"at": 3.74
+}
+],
+"t0": 917.623,
+"t1": 928.302,
+"beat": 78
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/cd799.png",
+"page": "cd799",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.0639,
+0.5361,
+0.2533
+],
+"at": 8.37
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.0484,
+0.1539,
+0.3361,
+0.1633
+],
+"at": 8.67
+}
+],
+"t0": 928.022,
+"t1": 940.398,
+"beat": 79
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/cd799.png",
+"page": "cd799",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.0639,
+0.5361,
+0.2533
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.5083,
+0.4422,
+0.7005
+],
+"at": 3.44
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0401,
+0.5983,
+0.2422,
+0.6105
+],
+"at": 3.74
+}
+],
+"cont": true,
+"t0": 940.118,
+"t1": 952.389,
+"beat": 80,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/cd799.png",
+"page": "cd799",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.5083,
+0.4422,
+0.7005
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.5639,
+0.5696,
+0.7565
+],
+"at": 1.96
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.1453,
+0.6539,
+0.3696,
+0.6665
+],
+"at": 2.86
+}
+],
+"cont": true,
+"t0": 952.109,
+"t1": 960.41,
+"beat": 81,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/cd799.png",
+"page": "cd799",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.5639,
+0.5696,
+0.7565
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.6195,
+0.3346,
+0.8089
+],
+"at": 6.82
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.0353,
+0.7095,
+0.1346,
+0.7189
+],
+"at": 7.12
+}
+],
+"cont": true,
+"t0": 960.13,
+"t1": 970.469,
+"beat": 82,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/cd799.png",
+"page": "cd799",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.6195,
+0.3346,
+0.8089
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.6567,
+0.4237,
+0.849
+],
+"at": 9.22
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.1041,
+0.7467,
+0.2237,
+0.759
+],
+"at": 9.52
+}
+],
+"cont": true,
+"t0": 970.189,
+"t1": 982.304,
+"beat": 83,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_pope_balc1",
+"t0": 982.024,
+"t1": 985.564,
+"beat": 84,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 208.4,
+"desc": "Pius XII on the loggia, arms raised, 5 June 1944"
+},
+{
+"kind": "type",
+"lines": [
+"\"FEARED\" IT WAS TRUE",
+"SUSPECTED EXAGGERATION"
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "\"FEARED\" IT WAS TRUE",
+"at": 2.36
+},
+{
+"type": "underline",
+"words": "SUSPECTED EXAGGERATION",
+"at": 5.4
+}
+],
+"t0": 985.564,
+"t1": 992.206,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"BY CHRISTMAS 1942:",
+"his archbishop . the Americans . the Allies",
+"AND HIS OWN WORDS"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "AND HIS OWN WORDS",
+"at": 11.44
+}
+],
+"t0": 991.926,
+"t1": 1005.425,
+"beat": 85
+},
+{
+"kind": "type",
+"lines": [
+"A SENTENCE",
+"WITHOUT NAMES"
+],
+"size": 110,
+"marks": [],
+"t0": 1005.145,
+"t1": 1008.705,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"NEXT: HIS OWN CITY"
+],
+"size": 96,
+"marks": [],
+"t0": 1008.705,
+"t1": 1011.905,
+"beat": 86
+},
+{
+"kind": "number",
+"text": "8",
+"kicker": "ROME, OCTOBER 1943",
+"t0": 1011.625,
+"t1": 1015.981,
+"beat": 87
+},
+{
+"kind": "film",
+"seg": "r_balcony",
+"t0": 1015.701,
+"t1": 1022.341,
+"beat": 88,
+"src": "/home/user/footage/pope/src/un39015.mp4",
+"ss": 454.2,
+"desc": "Mussolini's balcony at Palazzo Venezia, empty"
+},
+{
+"kind": "film",
+"seg": "u_column",
+"t0": 1022.341,
+"t1": 1025.761,
+"beat": 88,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 81.8,
+"desc": "US soldier at a Rome street corner",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"THE VATICAN:",
+"an island in an SS-controlled city"
+],
+"size": 80,
+"marks": [],
+"t0": 1025.761,
+"t1": 1028.783,
+"beat": 88
+},
+{
+"kind": "map",
+"view": [
+7,
+37,
+18,
+46.5
+],
+"spots": [
+{
+"id": "380",
+"label": "ITALY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+12.48,
+41.89
+],
+"label": "Rome",
+"dx": 1,
+"at": 0.48
+}
+],
+"routes": [],
+"t0": 1028.503,
+"t1": 1036.723,
+"beat": 89
+},
+{
+"kind": "type",
+"lines": [
+"THE OLD GHETTO",
+"about 2 km from St Peter's"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "about 2 km from St Peter's",
+"at": 1.86
+}
+],
+"t0": 1036.723,
+"t1": 1040.592,
+"beat": 89
+},
+{
+"kind": "type",
+"lines": [
+"16 OCTOBER 1943",
+"before dawn"
+],
+"size": 96,
+"marks": [],
+"t0": 1040.312,
+"t1": 1051.112,
+"beat": 90
+},
+{
+"kind": "number",
+"text": "1,259",
+"kicker": "SEIZED IN ONE DAY",
+"t0": 1051.112,
+"t1": 1054.438,
+"beat": 90
+},
+{
+"kind": "type",
+"lines": [
+"HELD AT A MILITARY COLLEGE",
+"about 1 km from the Vatican"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "about 1 km from the Vatican",
+"at": 2.93
+}
+],
+"t0": 1054.158,
+"t1": 1063.718,
+"beat": 91
+},
+{
+"kind": "number",
+"text": "1,000+",
+"kicker": "PUT ON A TRAIN",
+"t0": 1063.718,
+"t1": 1068.546,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"18 OCTOBER 1943",
+"ROME > AUSCHWITZ"
+],
+"size": 96,
+"marks": [],
+"t0": 1068.266,
+"t1": 1075.216,
+"beat": 92
+},
+{
+"kind": "number",
+"text": "16",
+"kicker": "CAME HOME",
+"t0": 1075.216,
+"t1": 1078.421,
+"beat": 92
+},
+{
+"kind": "film",
+"seg": "p_facade_low",
+"t0": 1078.141,
+"t1": 1081.201,
+"beat": 93,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 138.6,
+"desc": "St Peter's facade from below"
+},
+{
+"kind": "type",
+"lines": [
+"THE BISHOP OF ROME"
+],
+"size": 110,
+"marks": [],
+"t0": 1081.201,
+"t1": 1084.379,
+"beat": 93
+},
+{
+"kind": "type",
+"lines": [
+"CARDINAL MAGLIONE",
+"+ AMBASSADOR VON WEIZS\u00c4CKER"
+],
+"size": 84,
+"marks": [],
+"t0": 1084.099,
+"t1": 1096.279,
+"beat": 94
+},
+{
+"kind": "type",
+"lines": [
+"\"for the sake of humanity\"",
+"- Maglione's note"
+],
+"size": 84,
+"marks": [],
+"t0": 1096.279,
+"t1": 1097.702,
+"beat": 94
+},
+{
+"kind": "type",
+"lines": [
+"Q: AND IF THE RAIDS GO ON?",
+"A: we do not want to be forced to protest"
+],
+"size": 72,
+"marks": [
+{
+"type": "underline",
+"words": "we do not want to be forced to protest",
+"at": 6.45
+}
+],
+"t0": 1097.422,
+"t1": 1105.832,
+"beat": 95
+},
+{
+"kind": "type",
+"lines": [
+"REPORT IT OR NOT:",
+"the ambassador's choice"
+],
+"size": 84,
+"marks": [],
+"t0": 1105.832,
+"t1": 1112.724,
+"beat": 95
+},
+{
+"kind": "type",
+"lines": [
+"THE VATICAN'S FOCUS THAT DAY:",
+"the baptised",
+"mixed Catholic families"
+],
+"size": 76,
+"marks": [
+{
+"type": "highlight",
+"words": "the baptised",
+"at": 11.95
+}
+],
+"t0": 1112.444,
+"t1": 1127.746,
+"beat": 96
+},
+{
+"kind": "type",
+"lines": [
+"28 OCTOBER 1943 > BERLIN",
+"no \"demonstrative statement\"",
+"from the Pope"
+],
+"size": 78,
+"marks": [
+{
+"type": "circle",
+"words": "no \"demonstrative statement\"",
+"at": 6.74
+}
+],
+"t0": 1127.466,
+"t1": 1138.902,
+"beat": 97
+},
+{
+"kind": "film",
+"seg": "p_banner_low",
+"t0": 1138.622,
+"t1": 1142.362,
+"beat": 98,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 194.1,
+"desc": "loggia with banner, low angle"
+},
+{
+"kind": "type",
+"lines": [
+"NO PUBLIC PROTEST"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "NO PUBLIC PROTEST",
+"at": 2.84
+}
+],
+"t0": 1142.362,
+"t1": 1147.184,
+"beat": 98
+},
+{
+"kind": "type",
+"lines": [
+"BEHIND CHURCH WALLS"
+],
+"size": 110,
+"marks": [],
+"t0": 1146.904,
+"t1": 1154.866,
+"beat": 99
+},
+{
+"kind": "film",
+"seg": "a_square",
+"t0": 1154.586,
+"t1": 1162.126,
+"beat": 100,
+"src": "/home/user/footage/pope/src/adc9600.mp4",
+"ss": 401.5,
+"desc": "Roman square, people and bicycles, 1944"
+},
+{
+"kind": "number",
+"text": "3,000+",
+"kicker": "SHELTERED IN CATHOLIC BUILDINGS",
+"t0": 1162.126,
+"t1": 1172.813,
+"beat": 100
+},
+{
+"kind": "map",
+"view": [
+12.2,
+41.6,
+12.9,
+42.1
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+12.48,
+41.89
+],
+"label": "Rome",
+"dx": 1,
+"at": 5.9
+},
+{
+"ll": [
+12.65,
+41.75
+],
+"label": "Castel Gandolfo",
+"dx": -1,
+"at": 4.16
+}
+],
+"routes": [],
+"t0": 1172.533,
+"t1": 1181.435,
+"beat": 101
+},
+{
+"kind": "type",
+"lines": [
+"A WRITTEN ORDER?",
+"NONE FOUND"
+],
+"size": 100,
+"marks": [
+{
+"type": "circle",
+"words": "NONE FOUND",
+"at": 6.16
+}
+],
+"t0": 1181.155,
+"t1": 1188.575,
+"beat": 102
+},
+{
+"kind": "type",
+"lines": [
+"HIS APPROVAL?",
+"OR NUNS AND PRIESTS ON THEIR OWN?"
+],
+"size": 80,
+"marks": [],
+"t0": 1188.575,
+"t1": 1198.05,
+"beat": 102
+},
+{
+"kind": "film",
+"seg": "p_crowd_right",
+"t0": 1197.77,
+"t1": 1201.76,
+"beat": 103,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 95.9,
+"desc": "crowd and colonnade, right side"
+},
+{
+"kind": "type",
+"lines": [
+"HID THOUSANDS.",
+"SAID NOTHING IN PUBLIC."
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "HID THOUSANDS.",
+"at": 0.08
+},
+{
+"type": "underline",
+"words": "SAID NOTHING IN PUBLIC.",
+"at": 3.89
+}
+],
+"t0": 1201.76,
+"t1": 1210.878,
+"beat": 103
+},
+{
+"kind": "film",
+"seg": "r_popolo",
+"t0": 1210.598,
+"t1": 1214.378,
+"beat": 104,
+"src": "/home/user/footage/pope/src/un39015.mp4",
+"ss": 308.6,
+"desc": "Allied troops at Porta del Popolo, Rome, June 1944"
+},
+{
+"kind": "film",
+"seg": "r_march",
+"t0": 1214.378,
+"t1": 1215.718,
+"beat": 104,
+"src": "/home/user/footage/pope/src/un39015.mp4",
+"ss": 379.4,
+"desc": "US soldiers marching through Roman crowds",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "u_hall",
+"t0": 1215.718,
+"t1": 1217.478,
+"beat": 104,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 328.2,
+"desc": "audience hall full of Allied soldiers",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "u_enter",
+"t0": 1217.478,
+"t1": 1221.278,
+"beat": 104,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 340.9,
+"desc": "the Pope's entrance, wide",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "u_hall_side",
+"t0": 1221.278,
+"t1": 1222.518,
+"beat": 104,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 337.2,
+"desc": "soldiers' faces in the audience",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "u_bless",
+"t0": 1222.518,
+"t1": 1223.967,
+"beat": 104,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 442.7,
+"desc": "Pius XII blessing",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_crowd_pan",
+"t0": 1223.687,
+"t1": 1227.607,
+"beat": 105,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 34.7,
+"desc": "panning across the crowd in St Peter's Square"
+},
+{
+"kind": "film",
+"seg": "p_pope_balc3",
+"t0": 1227.607,
+"t1": 1230.587,
+"beat": 105,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 237.9,
+"desc": "Pius XII on the loggia, blessing",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r_faces2",
+"t0": 1230.587,
+"t1": 1232.107,
+"beat": 105,
+"src": "/home/user/footage/pope/src/un39015.mp4",
+"ss": 341.2,
+"desc": "crowd around Allied soldiers",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_cheer",
+"t0": 1232.107,
+"t1": 1238.701,
+"beat": 105,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 280.5,
+"desc": "crowd cheering and waving",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"THE KILLING",
+"WAS NOT OVER"
+],
+"size": 110,
+"marks": [],
+"t0": 1238.421,
+"t1": 1243.509,
+"beat": 106
+},
+{
+"kind": "number",
+"text": "9",
+"kicker": "HUNGARY, 1944",
+"t0": 1243.229,
+"t1": 1246.906,
+"beat": 107
+},
+{
+"kind": "map",
+"view": [
+1,
+43,
+27,
+56
+],
+"spots": [
+{
+"id": "348",
+"label": "HUNGARY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.04,
+47.5
+],
+"label": "Budapest",
+"dx": 1,
+"at": 6.52
+},
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": -1,
+"at": 10.98
+}
+],
+"routes": [],
+"t0": 1246.626,
+"t1": 1259.316,
+"beat": 108
+},
+{
+"kind": "number",
+"text": "437,000",
+"kicker": "DEPORTED, MAY - JULY 1944",
+"t0": 1259.036,
+"t1": 1271.099,
+"beat": 109
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ed624.png",
+"page": "ed624",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.5558,
+1,
+0.7864
+],
+"at": 12.88
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.0,
+0.6458,
+0.948,
+0.6964
+],
+"at": 13.18
+}
+],
+"t0": 1270.819,
+"t1": 1286.356,
+"beat": 110
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/pope/docs/ed624.png",
+"page": "ed624",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.5558,
+1,
+0.7864
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.7407,
+0.4799,
+0.9418
+],
+"at": 1.14
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.1346,
+0.8307,
+0.2799,
+0.8518
+],
+"at": 1.44
+}
+],
+"cont": true,
+"t0": 1286.076,
+"t1": 1295.03,
+"beat": 111,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"25 JUNE 1944",
+"AN OPEN TELEGRAM"
+],
+"size": 100,
+"marks": [],
+"t0": 1294.75,
+"t1": 1302.11,
+"beat": 112
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/pope_en/media/photos/horthy.jpg",
+"photo": "horthy",
+"focus": {
+"box": [
+0.15,
+0.1,
+0.85,
+0.7
+],
+"at": -0.22
+},
+"t0": 1302.11,
+"t1": 1305.036,
+"beat": 112
+},
+{
+"kind": "type",
+"lines": [
+"\"...because of their",
+"nationality or race\""
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "nationality or race\"",
+"at": 5.98
+}
+],
+"t0": 1304.756,
+"t1": 1312.536,
+"beat": 113
+},
+{
+"kind": "type",
+"lines": [
+"THE WORD \"JEWS\": absent"
+],
+"size": 84,
+"marks": [
+{
+"type": "circle",
+"words": "absent",
+"at": 2.06
+}
+],
+"t0": 1312.536,
+"t1": 1315.774,
+"beat": 113
+},
+{
+"kind": "type",
+"lines": [
+"KING OF SWEDEN",
+"INTERNATIONAL RED CROSS",
+"US WARNINGS"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "US WARNINGS",
+"at": 6.44
+}
+],
+"t0": 1315.494,
+"t1": 1325.284,
+"beat": 114
+},
+{
+"kind": "type",
+"lines": [
+"2 JULY 1944",
+"US bombers over Budapest"
+],
+"size": 84,
+"marks": [],
+"t0": 1325.284,
+"t1": 1328.575,
+"beat": 114
+},
+{
+"kind": "type",
+"lines": [
+"EARLY JULY",
+"DEPORTATIONS STOPPED"
+],
+"size": 96,
+"marks": [
+{
+"type": "highlight",
+"words": "DEPORTATIONS STOPPED",
+"at": 2.98
+}
+],
+"t0": 1328.295,
+"t1": 1334.815,
+"beat": 115
+},
+{
+"kind": "type",
+"lines": [
+"THE POPE?",
+"OR FEAR OF THE ALLIES?"
+],
+"size": 90,
+"marks": [],
+"t0": 1334.815,
+"t1": 1340.332,
+"beat": 115
+},
+{
+"kind": "type",
+"lines": [
+"THE ONE OPEN APPEAL:",
+"1944"
+],
+"size": 100,
+"marks": [
+{
+"type": "circle",
+"words": "1944",
+"at": 4.18
+}
+],
+"t0": 1340.052,
+"t1": 1351.069,
+"beat": 116
+},
+{
+"kind": "film",
+"seg": "p_pope_balc2",
+"t0": 1350.789,
+"t1": 1353.289,
+"beat": 117,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 225.6,
+"desc": "Pius XII on the loggia speaking"
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DID HE KNOW?"
+],
+"size": 130,
+"marks": [],
+"t0": 1353.289,
+"t1": 1354.519,
+"beat": 117
+},
+{
+"kind": "type",
+"lines": [
+"SLOVAKIA . NETHERLANDS . FRANCE",
+"LVIV: 200,000+",
+"A US LETTER NAMING BELZEC"
+],
+"size": 78,
+"marks": [
+{
+"type": "underline",
+"words": "LVIV: 200,000+",
+"at": 9.62
+},
+{
+"type": "underline",
+"words": "A US LETTER NAMING BELZEC",
+"at": 13.84
+}
+],
+"t0": 1354.239,
+"t1": 1371.134,
+"beat": 118
+},
+{
+"kind": "type",
+"lines": [
+"THE ALLIED DECLARATION",
+"+ 6,000 A DAY AT BELZEC"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "+ 6,000 A DAY AT BELZEC",
+"at": 10.607
+}
+],
+"t0": 1370.854,
+"t1": 1385.19,
+"beat": 119
+},
+{
+"kind": "film",
+"seg": "u_throne_long",
+"t0": 1384.91,
+"t1": 1393.75,
+"beat": 120,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 367.76,
+"desc": "Pius XII seated, addressing the soldiers"
+},
+{
+"kind": "type",
+"lines": [
+"HE KNEW ENOUGH"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "HE KNEW ENOUGH",
+"at": 0.08
+}
+],
+"t0": 1393.75,
+"t1": 1397.573,
+"beat": 120
+},
+{
+"kind": "film",
+"seg": "p_pope_balc4",
+"t0": 1397.293,
+"t1": 1399.613,
+"beat": 121,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 260.3,
+"desc": "Pius XII on the loggia, wider"
+},
+{
+"kind": "type",
+"lines": [
+"IN PUBLIC:",
+"general words, one sentence"
+],
+"size": 84,
+"marks": [],
+"t0": 1399.613,
+"t1": 1403.853,
+"beat": 121
+},
+{
+"kind": "type",
+"lines": [
+"IN PRIVATE:",
+"notes . help . open doors"
+],
+"size": 84,
+"marks": [],
+"t0": 1403.853,
+"t1": 1410.636,
+"beat": 121
+},
+{
+"kind": "type",
+"lines": [
+"WHY:",
+"fear for the victims",
+"fear of Germany's memory"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "fear for the victims",
+"at": 5.92
+},
+{
+"type": "underline",
+"words": "fear of Germany's memory",
+"at": 8.14
+}
+],
+"t0": 1410.356,
+"t1": 1420.564,
+"beat": 122
+},
+{
+"kind": "film",
+"seg": "u_stpeter",
+"t0": 1420.284,
+"t1": 1425.224,
+"beat": 123,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 312.0,
+"desc": "St Peter's basilica exterior"
+},
+{
+"kind": "type",
+"lines": [
+"OCTOBER 1958",
+"GOLDA MEIR, ISRAEL'S FOREIGN MINISTER"
+],
+"size": 72,
+"marks": [],
+"t0": 1425.224,
+"t1": 1431.981,
+"beat": 123
+},
+{
+"kind": "type",
+"lines": [
+"\"the voice of the Pope",
+"was uplifted in condemnation",
+"of the persecutors\"",
+"- Golda Meir, 1958"
+],
+"size": 78,
+"marks": [
+{
+"type": "highlight",
+"words": "was uplifted in condemnation",
+"at": 7.308
+}
+],
+"t0": 1431.701,
+"t1": 1443.45,
+"beat": 124
+},
+{
+"kind": "type",
+"lines": [
+"AMERICAN JEWISH ORGANISATIONS:",
+"thanks for the refugees he helped"
+],
+"size": 74,
+"marks": [],
+"t0": 1443.17,
+"t1": 1448.38,
+"beat": 125
+},
+{
+"kind": "type",
+"lines": [
+"FOR A FEW YEARS,",
+"THE VERDICT"
+],
+"size": 96,
+"marks": [],
+"t0": 1448.38,
+"t1": 1450.583,
+"beat": 125
+},
+{
+"kind": "type",
+"lines": [
+"FEBRUARY 1963, BERLIN",
+"\"THE DEPUTY\"",
+"Rolf Hochhuth"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "\"THE DEPUTY\"",
+"at": 7.82
+}
+],
+"t0": 1450.303,
+"t1": 1467.642,
+"beat": 126
+},
+{
+"kind": "type",
+"lines": [
+"GIOVANNI BATTISTA MONTINI",
+"in Tittmann's telegrams",
+"> POPE PAUL VI, JUNE 1963"
+],
+"size": 76,
+"marks": [
+{
+"type": "highlight",
+"words": "> POPE PAUL VI, JUNE 1963",
+"at": 19.34
+}
+],
+"t0": 1467.362,
+"t1": 1489.612,
+"beat": 127
+},
+{
+"kind": "type",
+"lines": [
+"1999: \"HITLER'S POPE\"",
+"John Cornwell"
+],
+"size": 88,
+"marks": [],
+"t0": 1489.332,
+"t1": 1499.522,
+"beat": 128
+},
+{
+"kind": "type",
+"lines": [
+"DECEMBER 2009:",
+"\"VENERABLE\""
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "\"VENERABLE\"",
+"at": 3.6
+}
+],
+"t0": 1499.522,
+"t1": 1508.187,
+"beat": 128
+},
+{
+"kind": "film",
+"seg": "p_facade1",
+"t0": 1507.907,
+"t1": 1515.247,
+"beat": 129,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 119.8,
+"desc": "facade of St Peter's, detail"
+},
+{
+"kind": "type",
+"lines": [
+"2 MARCH 2020",
+"THE ARCHIVES OPEN"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "THE ARCHIVES OPEN",
+"at": 2.18
+}
+],
+"t0": 1515.247,
+"t1": 1519.447,
+"beat": 129
+},
+{
+"kind": "type",
+"lines": [
+"DAVID KERTZER:",
+"not \"Hitler's Pope\"",
+"not the champion of the Jews"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "not \"Hitler's Pope\"",
+"at": 7.34
+},
+{
+"type": "underline",
+"words": "not the champion of the Jews",
+"at": 10.46
+}
+],
+"t0": 1519.167,
+"t1": 1532.64,
+"beat": 130
+},
+{
+"kind": "type",
+"lines": [
+"2023",
+"THE BELZEC LETTER"
+],
+"size": 110,
+"marks": [],
+"t0": 1532.36,
+"t1": 1540.41,
+"beat": 131
+},
+{
+"kind": "type",
+"lines": [
+"10 DAYS BEFORE CHRISTMAS EVE"
+],
+"size": 88,
+"marks": [],
+"t0": 1540.41,
+"t1": 1543.143,
+"beat": 131
+},
+{
+"kind": "type",
+"lines": [
+"HE KNEW ENOUGH."
+],
+"size": 130,
+"marks": [],
+"t0": 1542.863,
+"t1": 1551.321,
+"beat": 132
+},
+{
+"kind": "type",
+"lines": [
+"WHAT IS A MORAL LEADER FOR,",
+"IF NOT TO SAY IT OUT LOUD?"
+],
+"size": 78,
+"marks": [
+{
+"type": "highlight",
+"words": "IF NOT TO SAY IT OUT LOUD?",
+"at": 9.02
+}
+],
+"t0": 1551.041,
+"t1": 1561.223,
+"beat": 133
+},
+{
+"kind": "film",
+"seg": "u_listen",
+"t0": 1560.943,
+"t1": 1564.203,
+"beat": 134,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 428.0,
+"desc": "soldiers listening"
+},
+{
+"kind": "film",
+"seg": "u_close3",
+"t0": 1564.203,
+"t1": 1573.188,
+"beat": 134,
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 415.7,
+"desc": "Pius XII close on the throne",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_via",
+"t0": 1572.908,
+"t1": 1575.068,
+"beat": 135,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 294.0,
+"desc": "St Peter's seen down the street, people walking"
+},
+{
+"kind": "type",
+"lines": [
+"THE PAPERS ARE OPEN"
+],
+"size": 110,
+"marks": [],
+"t0": 1575.068,
+"t1": 1583.373,
+"beat": 135
+}
+]
+}
