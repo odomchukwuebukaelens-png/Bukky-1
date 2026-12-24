@@ -2,7 +2,7 @@
 (peaking at the fastest moment) + music at one steady level (no ducking), except under archive-sound clips.
 usage: python3 mix.py vo.wav events.json out.wav music1.mp3[,music2.mp3...]
 optional: SYNC=intervals.json ([[t0, t1], ...] seconds): stretches of the "vo" track that are native archive
-sound. They are levelled on their own (speech level, a touch under the narrator) and the music dips under them.
+sound. They are levelled on their own (speech level, close to the narrator) and the music dips under them.
 """
 import json
 import os
@@ -86,7 +86,7 @@ def main():
         seg = vo[a:b]
         loud = seg[np.abs(seg) > 0.01]
         srms = np.sqrt(np.mean(loud ** 2)) + 1e-9 if len(loud) else 1.0
-        out_vo[a:b] = seg / srms * db(-21)
+        out_vo[a:b] = seg / srms * db(-18)
         r = int(0.6 * SR)                                  # music dips 12 dB, 0.6 s ramps either side
         lo = db(-12)
         duck[a:b] = lo
