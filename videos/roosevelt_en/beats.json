@@ -331,7 +331,7 @@
   "params": {
    "q": "ship returning Europe"
   },
-  "text": "The Saint Louis sails back to Europe. Britain, France, Belgium and the Netherlands agree to divide the passengers between them. Months later, Germany invades three of those four countries. It docks at Antwerp on the seventeenth of June 1939."
+  "text": "The Saint Louis sails back to Europe, and docks at Antwerp on the seventeenth of June 1939. Britain, France, Belgium and the Netherlands agree to divide the passengers between them. Months later, Germany invades three of those four countries."
  },
  {
   "id": 45,
@@ -577,6 +577,12 @@
  },
  {
   "id": 80,
+  "type": "card",
+  "params": {},
+  "text": "That one is second-hand. Crowley told Morgenthau, and Morgenthau's office recorded it. Historians cite it, but we have not been able to find the page in the scanned diary ourselves, so treat it with care. Casablanca is different. Casablanca is in the president's own words."
+ },
+ {
+  "id": 81,
   "type": "foot",
   "params": {
    "q": "Roosevelt troops Morocco"
@@ -584,16 +590,10 @@
   "text": "Days after the meeting with Noguès, Roosevelt drives out to review American troops in Morocco. The newsreels show a smiling commander in chief. Nobody outside the room knew what had been said in the villa."
  },
  {
-  "id": 81,
-  "type": "card",
-  "params": {},
-  "text": "And the Crémieux decree? It was not restored until October 1943, nine months after Americans took control of Algeria."
- },
- {
   "id": 82,
   "type": "card",
   "params": {},
-  "text": "That one is second-hand. Crowley told Morgenthau, and Morgenthau's office recorded it. Historians cite it, but we have not been able to find the page in the scanned diary ourselves, so treat it with care. Casablanca is different. Casablanca is in the president's own words."
+  "text": "And the Crémieux decree? It was not restored until October 1943, nine months after Americans took control of Algeria."
  },
  {
   "id": 83,
@@ -745,11 +745,11 @@
  },
  {
   "id": 104,
-  "type": "doc",
+  "type": "map",
   "params": {
    "q": "EO 9417 Hirschmann papers"
   },
-  "text": "The board put its own representatives in neutral countries: Switzerland, Sweden, Portugal and Turkey. This copy of the executive order comes from the papers of Ira Hirschmann, the board's man in Turkey, who worked to get Jews out of Romania and Bulgaria across the Black Sea."
+  "text": "The board put its own representatives in neutral countries: Switzerland, Sweden, Portugal and Turkey. In Turkey, its man was Ira Hirschmann, who worked to get Jews out of Romania and Bulgaria across the Black Sea."
  },
  {
   "id": 105,
@@ -959,13 +959,13 @@
   "id": 134,
   "type": "card",
   "params": {},
-  "text": "The historian Henry Feingold put it this way: \"It is a moral and humanitarian response we seek from the Roosevelt Administration. Such responses are rare in history and practically nonexistent during wartime.\""
+  "text": "Historians have argued over this record for more than half a century, and the argument is not finished."
  },
  {
   "id": 135,
   "type": "card",
   "params": {},
-  "text": "Others, like David Wyman, called it simply The Abandonment of the Jews. Richard Breitman and Allan Lichtman, more recently, concluded that Roosevelt was neither a hero nor a bystander, but a politician who did more than most and less than he could have."
+  "text": "David Wyman called his history of these years simply The Abandonment of the Jews. Richard Breitman and Allan Lichtman, in their book FDR and the Jews, published in 2013, concluded that Roosevelt was neither a villain nor a hero, and that his record changed over his years in office."
  },
  {
   "id": 136,
