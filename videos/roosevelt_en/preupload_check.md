@@ -37,7 +37,7 @@ Checked against `pre-upload-checklist.md`. PASS / FAIL / UNKNOWN.
 - PASS: Same narrator voice as the recent English videos.
 
 ## 4. Audio and edit quality
-- QC_AUDIO
+- PASS: final mp4 measured at -17.7 LUFS integrated, LRA 5.5 LU; music steady under VO (no ducking), SFX barely audible, no Long Note Four.
 - UNKNOWN: A full listen-through of the narration is still to do. Whisper alignment matched 94–97% of words in every batch, so the timing is right.
 - PASS: Card spelling was checked against the script. The typewriter font renders "CRÉMIEUX" and "SCHRÖDER" with their accents (seen in the preview).
 - PASS: Music is Kevin MacLeod (CC BY 4.0, credited): Despair and Triumph, Long Note Two, Ossuary 6 - Air, Echoes of Time v2. Long Note Four is not used. SFX are Kenney (CC0) and Earshot (MIT).
@@ -45,7 +45,8 @@ Checked against `pre-upload-checklist.md`. PASS / FAIL / UNKNOWN.
 ## 5. Policy and copyright
 - PASS: No graphic content. No camp, atrocity or Kristallnacht footage is used. The Ohrdruf ending is a map pin, not film.
 - PASS: No wire-service, Pathé, Movietone, Castle Films, IWM, BBC or Soviet footage. The Fox Movietone reel (camp32) and the duplicate "Casablanca" reel were excluded. Title slates were trimmed from the Crimea/North Africa reel (Livadia, Lenin Embankment, King Farouk, "THE END"). The noisy 1941 inauguration reel was left out.
-- QC_VIDEO
+- PASS: HEVC 1920x1080, 29:04 (1743.7 s), 141.1 MB. blackdetect (0.1 s, pix_th 0.12): 0 black gaps. Flicker scan: 4 frames in 2 events at 23:57-24:02, checked by eye = camera pans inside the Livadia film on the 12 fps cadence, not flashes. Contact sheets (291 frames, every 6 s) checked: no slates, logos or stray text.
+- NOTE: the end card teases the Eisenhower file (video 6); the Pope video (5) uploads first, so point the end screen at the Pope video until Eisenhower is live.
 - PASS: Named people appear only in a photo or film of that person (Roosevelt, Churchill, Stalin, Ibn Saud, Morgenthau, Frankfurter, Rosenman, Coughlin, Lehman, Taylor, Perkins, Wagner, Rogers, Eleanor Roosevelt, LeHand, Long, Straus, Wise, Crowley, Patton, Wallace, Pehle, McCloy). Everyone else gets a typed card.
 - NOTE: In the Pehle photo, the LOC caption names both Pehle and Eddie Cantor. The frame shows one man at a lectern, taken to be Pehle, the younger of the two. Swap in a card if in doubt.
 
