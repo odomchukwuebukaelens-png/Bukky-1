@@ -54,7 +54,7 @@ This documentary counts down from the Pravda announcement to Stalin's death on 5
 Historians still disagree on whether Stalin planned a mass deportation of Soviet Jews in 1953. No document ordering one has been found. The video presents both sides and says so.
 
 🎞 Archive footage and photos
-Film (public domain): "May Day parade Moscow" (US National Archives, 111-LC-41530) and May Day in Moscow, 1945 (United News, via the US National Archives); Universal Newsreels via the Internet Archive (Tito in Moscow, 1956; Nixon in the USSR, 1959; Tel Aviv, 1957; Czechs Fight for Freedom, 1945); "The Pharmacist" (1946), Prelinger Archives.
+Film (public domain): "May Day parade Moscow" (US National Archives, 111-LC-41530) and May Day in Moscow, 1945 (United News, via the US National Archives); Universal Newsreels via the Internet Archive (Tito in Moscow, 1956; Nixon in the USSR, 1959; Czechs Fight for Freedom, 1945); "The Pharmacist" (1946), Prelinger Archives.
 Maps and text cards: made for this video.
 Photos: Wikimedia Commons (public domain) and the US National Archives. Full list in the comments.
 No film of the arrested doctors, of the Kuntsevo dacha or of Stalin's funeral is used. The Moscow streets and crowds are film of 1950s May Day celebrations; the laboratories, hospital wards and doctors in white coats come from a 1946 American educational film and are used to show the medical world in general, never as the men named in the story. Stalin himself appears in film of May Day in Moscow, 1945, and in a 1945 photograph from Potsdam. There are no date tags on illustrative film.

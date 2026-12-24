@@ -17,7 +17,7 @@ Length 29:24 (VO 29:22). 346 shots on one continuous "desk world" camera journey
 - 1. Illustrative film. Most of the film is not of the events described:
   - Moscow streets, crowds and Red Square are 1950s May Day film (NARA). Rain, grey skies and faces were chosen; parades with weapons, portraits, slogans and floats were cut.
   - Doctors, nurses and labs are "The Pharmacist" (1946, US, Prelinger). They are used only for general lines about the medical world, never while a named doctor is introduced.
-  - Prague (Slánský trial lines) is a 1945 Prague street; Tel Aviv is 1957.
+  - Prague (Slánský trial lines) is a 1945 Prague street. The Tel Aviv bomb lines use a map and cards; the 1957 Tel Aviv film was dropped because it showed Hebrew banners.
   - The description states this. No date tags on film.
 - 1. Music: Ossuary 5 - Rest, Ossuary 6 - Air, Lightless Dawn (Kevin MacLeod, CC BY 4.0). This is a new rotation, and "Long Note Four" is excluded as you asked. The library has only 9 tracks; add more soon.
 
@@ -34,7 +34,9 @@ Length 29:24 (VO 29:22). 346 shots on one continuous "desk world" camera journey
     - aircraft parade floats;
     - a legible newspaper ("New drug saves doomed child");
     - a repeated train shot;
-    - title slates (pools start after them).
+    - title slates (pools start after them), including the Tito 1956 slate;
+    - white flash frames, guns in the parade, GUM-store portraits and slogans;
+    - a "DRUGS" shop sign and a magazine close-up in "The Pharmacist".
   - Mean shot length 5.1 s.
 - 1. Named people are shown only in photos or film of that person:
   - Stalin: Potsdam 1945 photo, May Day 1945 film;
