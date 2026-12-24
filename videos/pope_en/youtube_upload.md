@@ -9,7 +9,7 @@ What the Pope Really Knew About the Holocaust
 ```
 14 December 1942. A German Jesuit writes to the Pope's private secretary: at Belzec, up to 6,000 people a day are being killed. Ten days later, Pope Pius XII gives his Christmas address to the world. The words "Jews" and "Nazis" are not in it.
 
-So what did the Pope really know about the Holocaust, and what did he do with it? We follow nine messages that reached the Vatican between 1942 and 1944. For each one: what did it say, and what did the Pope do next? Every quote on screen comes from a document you can check below.
+So what did the Pope really know about the Holocaust, and what did he do with it? We follow nine messages that reached the Vatican between 1942 and 1944. For each one: what did it say, and what did the Pope do next? Every quote on screen comes from a document you can check below, and in 1944 you hear the newsreels, and the Pope himself, in their own words.
 
 ⏱ Chapters
 0:00 Ten days in December 1942
@@ -31,12 +31,13 @@ So what did the Pope really know about the Holocaust, and what did he do with it
 15:28 The Pope explains himself to Tittmann
 16:51 Message 8: Rome, 16 October 1943
 19:14 Hiding behind Church walls
-20:10 Liberation
-20:43 Message 9: Hungary, 1944
-22:30 What did he know?
-23:40 The verdicts: 1958 to today
-25:32 The 2023 letter
-26:12 The papers are open
+20:10 Liberation, in the newsreels' own words
+20:39 Pius XII and the soldiers, in his own voice
+21:29 Message 9: Hungary, 1944
+23:17 What did he know?
+24:26 The verdicts: 1958 to today
+26:18 The 2023 letter
+26:59 The papers are open
 
 📚 Sources
 [1] Foreign Relations of the United States (FRUS), 1942, Vol. III, Europe, doc. 655 (Tittmann, 30 July 1942). https://history.state.gov/historicaldocuments/frus1942v03/d655
@@ -63,7 +64,7 @@ Documents: US Government works (FRUS pages from history.state.gov).
 Photos: Library of Congress (Bain News Service; Harris & Ewing), no known restrictions. Full list in the comments.
 Maps and text cards: made for this video. People for whom we have no public-domain photo (Lothar König, Robert Leiber, Kurt Gerstein, Harold Tittmann, Golda Meir and others) are shown on typed cards, never with someone else's face. Archive film of crowds and soldiers shows the period, not the named people in the story.
 
-Narration: AI voice. Visuals: real archive film, documents and photos.
+Narration: AI voice. Archive sound: the 1944 United News soundtracks, including Pius XII speaking English to Allied soldiers, are played as recorded. Visuals: real archive film, documents and photos.
 ```
 
 ## Tags
