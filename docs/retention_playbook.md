@@ -53,7 +53,25 @@ narration really is about a crowd, a city or an event.
 6. **Eisenhower: the journey.** One road trip: Ohrdruf, 12 April 1945, then what he ordered, cabled and wrote over the next days, following the map.
 7. **Truman: the diary.** Structured around his own diary entries and letters, read on screen with `hl`, set against what he did (the 1945 Harrison Report, recognition of Israel in 1948).
 
+## Hook fixes from our own retention graphs (Dec 2026)
+Graphs checked: Göring (34.9% average, falls to about 47% by 1:30), "How Much Did Germany…" (23.2%, about 35% by 2:00),
+Henry Ford (38.5%, 67% at 0:30, about 45% by 2:30). The script at each collapse point:
+- **0:00–0:30 tells the viewer nothing the title has not.** A guard watching a cell for 30 s to "reveal" Göring; a reporter in an
+  office for 22 s to "reveal" Ford. The title and thumbnail already named them.
+- **A one-minute agenda after the hook** ("Today we will follow the money… Three objects tell this story… As always on this
+  channel…"). Ford 1:28–2:21, Germany 1:46–2:42. The graphs fall hardest exactly here.
+- **A restart from the beginning straight after the hook** ("we have to go back…", "Ford was born on a farm in 1863", "August 1914").
+
+Rules from now on:
+1. Sentence one is the most surprising true fact that answers the title partially, ideally a contrast or a paradox.
+   No atmosphere-only opening. A name in the title is never the "reveal".
+2. The title question is asked by 0:20.
+3. At most one sentence of promise. No agenda, no "today we will", no "three objects", no "as always on this channel".
+4. After the hook, go straight to the first piece of evidence: a concrete scene, number or document. Background comes later, in small doses.
+5. Give a partial payoff or a new question at about 1:30, where all three graphs drop.
+
 ## Checks before render (in addition to pre-upload-checklist.md)
+- Does the opening break any of the five hook rules above? Read the first 60 s out loud with the title on screen.
 - Is the first visual a specific person, place or document? Is the question asked by 0:45?
 - Is there a re-hook in every 3-minute window? Is every loop closed?
 - Does every shot show what the line says? Count generic "crowd/stand-in" shots: aim for under 15%.
