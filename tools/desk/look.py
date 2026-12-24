@@ -76,6 +76,8 @@ def photocopy(img, seed=1, levels=(8, 88)):
     g = img if img.ndim == 2 else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     g = g.astype(np.float32) / 255.0
     lo, hi = np.percentile(g, levels[0]), np.percentile(g, levels[1])
+    if hi - lo < 0.3:                                                # sparse page: anchor black on the ink, not the paper
+        lo = min(lo, np.percentile(g, 0.4))
     g = np.clip((g - lo) / max(hi - lo, 1e-3), 0, 1) ** 1.15       # punchy levels
     h, w = g.shape
     blot = cv2.GaussianBlur(r.normal(0, 1, (h // 16 + 1, w // 16 + 1)).astype(np.float32), (0, 0), 3)

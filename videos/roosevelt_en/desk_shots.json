@@ -1,0 +1,5902 @@
+{
+"duration": 1743.61,
+"shots": [
+{
+"kind": "film",
+"seg": "c_anfa_view",
+"t0": 0.0,
+"t1": 5.72,
+"beat": 0,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1681,
+"desc": "Casablanca/Anfa panorama, Jan 1943"
+},
+{
+"kind": "film",
+"seg": "c_anfa_villas",
+"t0": 5.72,
+"t1": 7.64,
+"beat": 0,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1729,
+"desc": "Anfa villas, Casablanca conference compound",
+"tr": "cut"
+},
+{
+"kind": "map",
+"view": [
+-14,
+24,
+14,
+41
+],
+"spots": [
+{
+"id": "504",
+"label": "MOROCCO",
+"at": 0.0
+},
+{
+"id": "012",
+"label": "ALGERIA",
+"at": 1.36
+}
+],
+"pins": [
+{
+"ll": [
+-7.59,
+33.57
+],
+"label": "Casablanca",
+"dx": 1,
+"at": 0.94
+},
+{
+"ll": [
+3.06,
+36.75
+],
+"label": "Algiers",
+"dx": 1,
+"at": 1.54
+}
+],
+"routes": [],
+"t0": 7.64,
+"t1": 10.352,
+"beat": 0
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/frus606.png",
+"page": "frus606",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.4015,
+1,
+0.6184
+],
+"at": 0.52
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.1539,
+0.4915,
+0.9456,
+0.5284
+],
+"at": 2.08
+}
+],
+"t0": 10.072,
+"t1": 13.192,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"\"understandable\"",
+"- the president, on German",
+"complaints about Jews"
+],
+"size": 72,
+"marks": [
+{
+"type": "circle",
+"words": "\"understandable\"",
+"at": 4.36
+}
+],
+"t0": 13.192,
+"t1": 18.921,
+"beat": 1
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/fdr_radio.jpg",
+"photo": "fdr_radio",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.75,
+0.7
+],
+"at": 1.58
+},
+"t0": 18.641,
+"t1": 23.661,
+"beat": 2
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DID ROOSEVELT",
+"PRIVATELY THINK",
+"ABOUT THE JEWS?"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "PRIVATELY THINK",
+"at": 1.12
+}
+],
+"t0": 23.661,
+"t1": 27.387,
+"beat": 2
+},
+{
+"kind": "type",
+"lines": [
+"\"THE JEW DEAL\"",
+"- what his enemies called it"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "\"THE JEW DEAL\"",
+"at": 2.16
+}
+],
+"t0": 27.107,
+"t1": 30.647,
+"beat": 3
+},
+{
+"kind": "film",
+"seg": "ch_crowd",
+"t0": 30.647,
+"t1": 32.787,
+"beat": 3,
+"src": "/dev/shm/fdr_src/chautauqua36.mp4",
+"ss": 43,
+"desc": "audience at Chautauqua amphitheater, 1936"
+},
+{
+"kind": "type",
+"lines": [
+"FILE 1: IN PUBLIC",
+"FILE 2: IN PRIVATE"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "IN PUBLIC",
+"at": 3.7
+},
+{
+"type": "highlight",
+"words": "IN PRIVATE",
+"at": 4.9
+}
+],
+"t0": 32.787,
+"t1": 40.972,
+"beat": 3
+},
+{
+"kind": "number",
+"text": "FILE 1",
+"kicker": "THE PUBLIC MAN",
+"t0": 40.692,
+"t1": 43.507,
+"beat": 4
+},
+{
+"kind": "film",
+"seg": "i33_stand",
+"t0": 43.227,
+"t1": 46.087,
+"beat": 5,
+"src": "/dev/shm/fdr_src/inaug33.mp4",
+"ss": 25,
+"desc": "Roosevelt takes the oath / inaugural stand, 4 March 1933"
+},
+{
+"kind": "film",
+"seg": "i33_speech",
+"t0": 46.087,
+"t1": 48.727,
+"beat": 5,
+"src": "/dev/shm/fdr_src/inaug33.mp4",
+"ss": 186,
+"desc": "Roosevelt delivering the 1933 inaugural address",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"APRIL 1933",
+"GERMANY'S FIRST LAWS AGAINST JEWS"
+],
+"size": 84,
+"marks": [],
+"t0": 48.727,
+"t1": 53.722,
+"beat": 5
+},
+{
+"kind": "film",
+"seg": "so_capitol",
+"t0": 53.442,
+"t1": 59.322,
+"beat": 6,
+"src": "/dev/shm/fdr_src/sotu42.mp4",
+"ss": 37,
+"desc": "US Capitol exterior"
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/morgenthau.jpg",
+"photo": "morgenthau",
+"focus": {
+"box": [
+0.15,
+0.05,
+0.85,
+0.6
+],
+"at": 2.02
+},
+"t0": 59.322,
+"t1": 64.382,
+"beat": 6
+},
+{
+"kind": "film",
+"seg": "mb_speak",
+"t0": 64.102,
+"t1": 67.942,
+"beat": 7,
+"src": "/dev/shm/fdr_src/morg_bonds.mp4",
+"ss": 19,
+"desc": "Henry Morgenthau Jr speaking to camera"
+},
+{
+"kind": "map",
+"view": [
+-74.6,
+41.2,
+-73.2,
+42.2
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+-73.93,
+41.78
+],
+"label": "Hyde Park: Roosevelt",
+"dx": -1,
+"at": 0.08
+},
+{
+"ll": [
+-73.8,
+41.56
+],
+"label": "Fishkill: Morgenthau",
+"dx": 1,
+"at": 1.16
+}
+],
+"routes": [],
+"t0": 67.942,
+"t1": 71.642,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"could walk into",
+"the president's office",
+"almost any day"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "almost any day",
+"at": 1.4
+}
+],
+"t0": 71.642,
+"t1": 74.675,
+"beat": 7
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/frankfurter.jpg",
+"photo": "frankfurter",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.55
+],
+"at": 3.62
+},
+"t0": 74.395,
+"t1": 81.635,
+"beat": 8
+},
+{
+"kind": "type",
+"lines": [
+"1939",
+"THE SUPREME COURT"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "THE SUPREME COURT",
+"at": 2.2
+}
+],
+"t0": 81.635,
+"t1": 85.204,
+"beat": 8
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/rosenman.jpg",
+"photo": "rosenman",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": 3.24
+},
+"t0": 84.924,
+"t1": 89.344,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"BENJAMIN COHEN",
+"lawyer",
+"drafted New Deal laws"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "drafted New Deal laws",
+"at": 2.36
+}
+],
+"t0": 89.344,
+"t1": 94.244,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"WHAT HIS ENEMIES",
+"SEIZED ON"
+],
+"size": 84,
+"marks": [],
+"t0": 93.964,
+"t1": 96.944,
+"beat": 10
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/coughlin.jpg",
+"photo": "coughlin",
+"focus": {
+"box": [
+0.2,
+0.0,
+0.8,
+0.55
+],
+"at": 1.34
+},
+"t0": 96.944,
+"t1": 104.744,
+"beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"PAMPHLETS CLAIMED:",
+"Roosevelt was secretly Jewish"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "secretly Jewish",
+"at": 1.9
+}
+],
+"t0": 104.744,
+"t1": 108.142,
+"beat": 10
+},
+{
+"kind": "film",
+"seg": "so_house",
+"t0": 107.862,
+"t1": 112.342,
+"beat": 11,
+"src": "/dev/shm/fdr_src/sotu42.mp4",
+"ss": 49,
+"desc": "House wing of the Capitol"
+},
+{
+"kind": "map",
+"view": [
+4,
+42,
+32,
+56
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 1.06
+},
+{
+"id": "348",
+"label": "HUNGARY",
+"at": 1.62
+}
+],
+"pins": [],
+"routes": [],
+"t0": 112.342,
+"t1": 115.354,
+"beat": 11
+},
+{
+"kind": "film",
+"seg": "hp_car",
+"t0": 115.074,
+"t1": 118.954,
+"beat": 12,
+"src": "/dev/shm/fdr_src/hydepark.mp4",
+"ss": 7.3,
+"desc": "Roosevelt greets neighbours from his car, Hyde Park, Nov 1940 (colour)"
+},
+{
+"kind": "number",
+"text": "~90%",
+"kicker": "OF AMERICAN JEWS, HIS LATER ELECTIONS (HISTORIANS' ESTIMATE)",
+"t0": 118.954,
+"t1": 124.974,
+"beat": 12
+},
+{
+"kind": "film",
+"seg": "i45_crowd",
+"t0": 124.974,
+"t1": 127.241,
+"beat": 12,
+"src": "/dev/shm/fdr_src/inaug45.mp4",
+"ss": 37,
+"desc": "crowd on the White House lawn, Jan 1945"
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/fdr_desk.jpg",
+"photo": "fdr_desk",
+"focus": {
+"box": [
+0.3,
+0.2,
+0.85,
+0.75
+],
+"at": 2.44
+},
+"t0": 126.961,
+"t1": 132.381,
+"beat": 13
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/lehman.jpg",
+"photo": "lehman",
+"focus": {
+"box": [
+0.4,
+0.05,
+0.95,
+0.6
+],
+"at": 1.74
+},
+"t0": 132.381,
+"t1": 141.087,
+"beat": 13
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/lehman1.png",
+"page": "lehman1",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.4211,
+0.5576,
+0.9024,
+0.7526
+],
+"at": 2.66
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.3548,
+0.2027,
+0.5478,
+0.2163
+],
+"at": 1.24
+},
+{
+"type": "circle",
+"box": [
+0.6211,
+0.6476,
+0.7024,
+0.6626
+],
+"at": 7.374
+}
+],
+"t0": 140.807,
+"t1": 152.407,
+"beat": 14
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/lehman3.png",
+"page": "lehman3",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.256,
+0.8953,
+0.4647
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.1516,
+0.346,
+0.6953,
+0.3747
+],
+"at": 2.72
+},
+{
+"type": "highlight",
+"box": [
+0.509,
+0.3615,
+0.6823,
+0.3758
+],
+"at": 5.76
+}
+],
+"t0": 152.407,
+"t1": 160.001,
+"beat": 14
+},
+{
+"kind": "type",
+"lines": [
+"\"UNDER THE LAWS",
+"OF THIS COUNTRY\""
+],
+"size": 88,
+"marks": [
+{
+"type": "highlight",
+"words": "OF THIS COUNTRY\"",
+"at": 2.66
+}
+],
+"t0": 159.721,
+"t1": 164.561,
+"beat": 15
+},
+{
+"kind": "type",
+"lines": [
+"THE KEY",
+"TO ALMOST EVERYTHING",
+"THAT FOLLOWS"
+],
+"size": 80,
+"marks": [],
+"t0": 164.561,
+"t1": 167.082,
+"beat": 15
+},
+{
+"kind": "map",
+"view": [
+1,
+43,
+25,
+56
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+},
+{
+"id": "040",
+"label": "AUSTRIA",
+"at": 2.6
+}
+],
+"pins": [
+{
+"ll": [
+16.37,
+48.21
+],
+"label": "Vienna",
+"dx": 1,
+"at": 5.01
+}
+],
+"routes": [],
+"t0": 166.802,
+"t1": 177.802,
+"beat": 16
+},
+{
+"kind": "type",
+"lines": [
+"ROOSEVELT CALLS",
+"AN INTERNATIONAL CONFERENCE",
+"ON REFUGEES"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "ON REFUGEES",
+"at": 1.98
+}
+],
+"t0": 177.802,
+"t1": 180.98,
+"beat": 16
+},
+{
+"kind": "map",
+"view": [
+3.5,
+44.8,
+9.5,
+47.8
+],
+"spots": [
+{
+"id": "250",
+"label": "FRANCE",
+"at": 0.22
+},
+{
+"id": "756",
+"label": "SWITZERLAND",
+"at": 3.41
+}
+],
+"pins": [
+{
+"ll": [
+6.59,
+46.4
+],
+"label": "Evian",
+"dx": 1,
+"at": 2.09
+},
+{
+"ll": [
+6.14,
+46.2
+],
+"label": "Geneva",
+"dx": -1,
+"at": 3.41
+}
+],
+"routes": [],
+"t0": 180.7,
+"t1": 184.8,
+"beat": 17
+},
+{
+"kind": "number",
+"text": "32",
+"kicker": "COUNTRIES SEND DELEGATES",
+"t0": 184.8,
+"t1": 187.81,
+"beat": 17
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/taylor.jpg",
+"photo": "taylor",
+"focus": {
+"box": [
+0.15,
+0.05,
+0.85,
+0.6
+],
+"at": 1.82
+},
+"t0": 187.81,
+"t1": 191.79,
+"beat": 17
+},
+{
+"kind": "type",
+"lines": [
+"INTERGOVERNMENTAL COMMITTEE",
+"ON REFUGEES",
+"achieved very little"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "achieved very little",
+"at": 3.54
+}
+],
+"t0": 191.79,
+"t1": 196.368,
+"beat": 17
+},
+{
+"kind": "type",
+"lines": [
+"THE INVITATION:",
+"no country expected to take more",
+"than its existing laws allowed"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "than its existing laws allowed",
+"at": 6.88
+}
+],
+"t0": 196.088,
+"t1": 205.048,
+"beat": 18
+},
+{
+"kind": "number",
+"text": "9 DAYS",
+"kicker": "DELEGATE AFTER DELEGATE SAYS NO",
+"t0": 205.048,
+"t1": 211.448,
+"beat": 18
+},
+{
+"kind": "map",
+"view": [
+-80,
+14,
+-64,
+24
+],
+"spots": [
+{
+"id": "214",
+"label": "DOMINICAN REPUBLIC",
+"at": 0.94
+}
+],
+"pins": [],
+"routes": [],
+"t0": 211.448,
+"t1": 213.976,
+"beat": 18
+},
+{
+"kind": "type",
+"lines": [
+"THE AMERICAN OFFER:",
+"fill the German-Austrian quota",
+"in full"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "in full",
+"at": 3.16
+}
+],
+"t0": 213.696,
+"t1": 220.456,
+"beat": 19
+},
+{
+"kind": "film",
+"seg": "ch_speech",
+"t0": 220.456,
+"t1": 222.636,
+"beat": 19,
+"src": "/dev/shm/fdr_src/chautauqua36.mp4",
+"ss": 553.5,
+"desc": "Roosevelt speaking at Chautauqua, NY, 14 Aug 1936 (FDR Library, from Universal footage)"
+},
+{
+"kind": "type",
+"lines": [
+"IN PRACTICE:",
+"THE SAME DOORS"
+],
+"size": 90,
+"marks": [
+{
+"type": "highlight",
+"words": "THE SAME DOORS",
+"at": 1.28
+}
+],
+"t0": 222.636,
+"t1": 225.863,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"THE FRIEND",
+"THE MAN THE ANTISEMITES HATED"
+],
+"size": 74,
+"marks": [
+{
+"type": "underline",
+"words": "THE FRIEND",
+"at": 2.48
+},
+{
+"type": "underline",
+"words": "HATED",
+"at": 4.66
+}
+],
+"t0": 225.583,
+"t1": 231.163,
+"beat": 20
+},
+{
+"kind": "film",
+"seg": "c_fdr_close2",
+"t0": 231.163,
+"t1": 235.843,
+"beat": 20,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2447,
+"desc": "Roosevelt close-up, Casablanca"
+},
+{
+"kind": "number",
+"text": "FILE 2",
+"kicker": "THE PRIVATE RECORD",
+"t0": 235.563,
+"t1": 238.523,
+"beat": 21
+},
+{
+"kind": "type",
+"lines": [
+"ENTRY 1:",
+"THE NIGHT OF BROKEN GLASS"
+],
+"size": 84,
+"marks": [],
+"t0": 238.523,
+"t1": 241.722,
+"beat": 21
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/cohen.png",
+"page": "cohen",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.4398,
+0.041,
+0.9608,
+0.2351
+],
+"at": 3.09
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.6398,
+0.131,
+0.7608,
+0.1451
+],
+"at": 3.39
+},
+{
+"type": "underline",
+"box": [
+0.3492,
+0.2873,
+0.3914,
+0.2986
+],
+"at": 10.82
+}
+],
+"t0": 241.442,
+"t1": 248.642,
+"beat": 22
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/lehand.jpg",
+"photo": "lehand",
+"focus": {
+"box": [
+0.3,
+0.2,
+0.8,
+0.7
+],
+"at": 1.54
+},
+"t0": 248.642,
+"t1": 256.143,
+"beat": 22
+},
+{
+"kind": "map",
+"view": [
+1,
+43,
+25,
+56
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 3.61
+}
+],
+"routes": [],
+"t0": 255.863,
+"t1": 260.983,
+"beat": 23
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/kn_draft.png",
+"page": "kn_draft",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0,
+1,
+0.59
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.46,
+1,
+0.87
+],
+"at": 5.86
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.08,
+0.55,
+0.9,
+0.78
+],
+"at": 6.16
+}
+],
+"t0": 260.983,
+"t1": 268.422,
+"beat": 23
+},
+{
+"kind": "type",
+"lines": [
+"\"I myself could scarcely believe",
+"that such things could occur",
+"in a twentieth century civilization.\""
+],
+"size": 60,
+"marks": [
+{
+"type": "underline",
+"words": "scarcely believe",
+"at": 1.38
+}
+],
+"t0": 268.142,
+"t1": 278.082,
+"beat": 24
+},
+{
+"kind": "map",
+"view": [
+-82,
+30,
+22,
+60
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": -1,
+"at": 1.52
+},
+{
+"ll": [
+-77.04,
+38.9
+],
+"label": "Washington",
+"dx": 1,
+"at": 0.08
+}
+],
+"routes": [
+{
+"pts": [
+[
+13.4,
+52.52
+],
+[
+-10,
+52
+],
+[
+-77.04,
+38.9
+]
+],
+"dur": 1.4,
+"at": 0.76
+}
+],
+"t0": 278.082,
+"t1": 280.522,
+"beat": 24
+},
+{
+"kind": "number",
+"text": "NO OTHER",
+"kicker": "MAJOR COUNTRY DID THAT",
+"t0": 280.522,
+"t1": 282.791,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"PRESS CONFERENCE",
+"15 NOVEMBER 1938"
+],
+"size": 84,
+"marks": [],
+"t0": 282.511,
+"t1": 285.711,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"Q: would he recommend relaxing",
+"the immigration rules",
+"for Jewish refugees?"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "relaxing",
+"at": 0.96
+}
+],
+"t0": 285.711,
+"t1": 294.469,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"\"That is not in contemplation;",
+"we have the quota system.\"",
+"- Roosevelt, 15 November 1938"
+],
+"size": 70,
+"marks": [
+{
+"type": "highlight",
+"words": "quota system.\"",
+"at": 3.32
+}
+],
+"t0": 294.189,
+"t1": 298.938,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"3 DAYS LATER",
+"SOMETHING QUIETER"
+],
+"size": 84,
+"marks": [],
+"t0": 298.658,
+"t1": 302.198,
+"beat": 27
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/perkins.jpg",
+"photo": "perkins",
+"focus": {
+"box": [
+0.25,
+0.1,
+0.75,
+0.6
+],
+"at": 1.44
+},
+"t0": 302.198,
+"t1": 305.848,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"12,000-15,000",
+"VISITOR VISAS EXTENDED"
+],
+"size": 84,
+"marks": [],
+"t0": 305.848,
+"t1": 314.377,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"THE PATTERN:",
+"a strong word in public",
+"a small, careful act in private",
+"a firm line: the quota"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "strong word",
+"at": 4.58
+},
+{
+"type": "underline",
+"words": "small, careful act",
+"at": 6.48
+},
+{
+"type": "highlight",
+"words": "the quota",
+"at": 11.4
+}
+],
+"t0": 314.097,
+"t1": 326.5,
+"beat": 28
+},
+{
+"kind": "map",
+"view": [
+1,
+43,
+25,
+56
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 8.207
+},
+{
+"id": "040",
+"label": "AUSTRIA",
+"at": 8.767
+}
+],
+"pins": [],
+"routes": [],
+"t0": 326.22,
+"t1": 331.487,
+"beat": 29
+},
+{
+"kind": "number",
+"text": "27,370",
+"kicker": "A YEAR: GERMANY AND AUSTRIA COMBINED",
+"t0": 331.487,
+"t1": 338.782,
+"beat": 29
+},
+{
+"kind": "number",
+"text": "300,000+",
+"kicker": "ON THE WAITING LIST, 1939",
+"t0": 338.782,
+"t1": 341.809,
+"beat": 29
+},
+{
+"kind": "type",
+"lines": [
+"300,000 waiting",
+"27,370 a year",
+"= MORE THAN 10 YEARS"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "= MORE THAN 10 YEARS",
+"at": 6.78
+}
+],
+"t0": 341.529,
+"t1": 350.069,
+"beat": 30
+},
+{
+"kind": "type",
+"lines": [
+"MOST OF THEM",
+"DID NOT HAVE",
+"TEN YEARS"
+],
+"size": 88,
+"marks": [],
+"t0": 350.069,
+"t1": 353.827,
+"beat": 30
+},
+{
+"kind": "number",
+"text": "ENTRY 2",
+"kicker": "THE CHILDREN",
+"t0": 353.547,
+"t1": 356.466,
+"beat": 31
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/wagner.jpg",
+"photo": "wagner",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": 2.62
+},
+"t0": 356.186,
+"t1": 360.526,
+"beat": 32
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/rogers.jpg",
+"photo": "rogers",
+"focus": {
+"box": [
+0.55,
+0.2,
+0.95,
+0.7
+],
+"at": 1.66
+},
+"t0": 360.526,
+"t1": 364.853,
+"beat": 32
+},
+{
+"kind": "number",
+"text": "20,000",
+"kicker": "CHILDREN, OUTSIDE THE QUOTA, OVER TWO YEARS",
+"t0": 364.853,
+"t1": 370.26,
+"beat": 32
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/children39.jpg",
+"photo": "children39",
+"focus": {
+"box": [
+0.1,
+0.2,
+0.9,
+0.95
+],
+"at": 3.12
+},
+"t0": 369.98,
+"t1": 377.602,
+"beat": 33
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/eleanor.jpg",
+"photo": "eleanor",
+"focus": {
+"box": [
+0.5,
+0.1,
+0.9,
+0.6
+],
+"at": 3.48
+},
+"t0": 377.322,
+"t1": 385.042,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"\"twenty thousand charming children",
+"would all too soon grow into",
+"twenty thousand ugly adults\"",
+"- attributed to Laura Delano Houghteling (USHMM)"
+],
+"size": 54,
+"marks": [
+{
+"type": "highlight",
+"words": "ugly adults\"",
+"at": 11.72
+}
+],
+"t0": 385.042,
+"t1": 398.319,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"WHITE HOUSE MEMO",
+"2 JUNE 1939"
+],
+"size": 84,
+"marks": [],
+"t0": 398.039,
+"t1": 404.789,
+"beat": 35
+},
+{
+"kind": "type",
+"lines": [
+"Rep. Caroline O'Day asks",
+"the president's view",
+"on the bill for 20,000 refugee children"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "20,000 refugee children",
+"at": 4.5
+}
+],
+"t0": 404.789,
+"t1": 410.65,
+"beat": 35
+},
+{
+"kind": "type",
+"lines": [
+"\"File.",
+"No action.",
+"F.D.R.\""
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "No action.",
+"at": 4.72
+}
+],
+"t0": 410.37,
+"t1": 417.548,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"THE BILL",
+"DIED IN COMMITTEE"
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "DIED",
+"at": 1.58
+}
+],
+"t0": 417.268,
+"t1": 420.248,
+"beat": 37
+},
+{
+"kind": "type",
+"lines": [
+"HIS PUBLIC POSITION:",
+"NONE"
+],
+"size": 88,
+"marks": [],
+"t0": 420.248,
+"t1": 422.748,
+"beat": 37
+},
+{
+"kind": "number",
+"text": "ENTRY 3",
+"kicker": "A SHIP",
+"t0": 422.468,
+"t1": 427.164,
+"beat": 38
+},
+{
+"kind": "map",
+"view": [
+-92,
+12,
+22,
+62
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+9.99,
+53.55
+],
+"label": "Hamburg",
+"dx": 1,
+"at": 4.12
+},
+{
+"ll": [
+-82.37,
+23.11
+],
+"label": "Havana",
+"dx": -1,
+"at": 4.94
+}
+],
+"routes": [
+{
+"pts": [
+[
+9.99,
+53.55
+],
+[
+-5,
+47
+],
+[
+-40,
+32
+],
+[
+-82.37,
+23.11
+]
+],
+"dur": 1.8,
+"at": 4.94
+}
+],
+"t0": 426.884,
+"t1": 432.736,
+"beat": 39
+},
+{
+"kind": "number",
+"text": "937",
+"kicker": "PASSENGERS",
+"t0": 432.736,
+"t1": 435.384,
+"beat": 39
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/stlouis_girls.jpg",
+"photo": "stlouis_girls",
+"focus": {
+"box": [
+0.15,
+0.1,
+0.85,
+0.9
+],
+"at": 3.98
+},
+"t0": 435.384,
+"t1": 442.76,
+"beat": 39
+},
+{
+"kind": "map",
+"view": [
+-90,
+18,
+-72,
+30
+],
+"spots": [
+{
+"id": "192",
+"label": "CUBA",
+"at": 2.56
+},
+{
+"id": "840",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+-82.37,
+23.11
+],
+"label": "Havana",
+"dx": 1,
+"at": 4.62
+},
+{
+"ll": [
+-80.19,
+25.76
+],
+"label": "Miami",
+"dx": 1,
+"at": 10.92
+}
+],
+"routes": [
+{
+"pts": [
+[
+-82.37,
+23.11
+],
+[
+-81.0,
+24.4
+],
+[
+-79.6,
+25.6
+]
+],
+"dur": 1.4,
+"at": 8.32
+}
+],
+"t0": 442.48,
+"t1": 454.595,
+"beat": 40
+},
+{
+"kind": "type",
+"lines": [
+"CAPTAIN GUSTAV SCHR\u00d6DER",
+"not a Nazi"
+],
+"size": 72,
+"marks": [
+{
+"type": "underline",
+"words": "not a Nazi",
+"at": 3.74
+}
+],
+"t0": 454.315,
+"t1": 462.855,
+"beat": 41
+},
+{
+"kind": "map",
+"view": [
+-12,
+48,
+12,
+60
+],
+"spots": [
+{
+"id": "826",
+"label": "BRITAIN",
+"at": 0.22
+}
+],
+"pins": [],
+"routes": [],
+"t0": 462.855,
+"t1": 468.735,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"RIGHTEOUS AMONG",
+"THE NATIONS",
+"- Yad Vashem"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "RIGHTEOUS AMONG",
+"at": 0.08
+}
+],
+"t0": 468.735,
+"t1": 470.714,
+"beat": 41
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/wright1.png",
+"page": "wright1",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.5634,
+0.051,
+1,
+0.2453
+],
+"at": 7.75
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.7634,
+0.141,
+0.8476,
+0.1553
+],
+"at": 8.05
+},
+{
+"type": "underline",
+"box": [
+0.2491,
+0.1845,
+0.3575,
+0.1988
+],
+"at": 9.26
+}
+],
+"t0": 470.434,
+"t1": 480.714,
+"beat": 42
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/wright2.png",
+"page": "wright2",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.4957,
+0.2167,
+1,
+0.4088
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.6957,
+0.3067,
+0.8204,
+0.3188
+],
+"at": 0.64
+}
+],
+"t0": 480.714,
+"t1": 484.691,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"WASHINGTON'S OFFER",
+"TO TAKE THE PASSENGERS:",
+"NONE"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "NONE",
+"at": 6.56
+}
+],
+"t0": 484.411,
+"t1": 494.171,
+"beat": 43
+},
+{
+"kind": "map",
+"view": [
+-110,
+22,
+-55,
+60
+],
+"spots": [
+{
+"id": "840",
+"label": "UNITED STATES",
+"at": 0.08
+},
+{
+"id": "124",
+"label": "CANADA",
+"at": 0.94
+}
+],
+"pins": [],
+"routes": [],
+"t0": 494.171,
+"t1": 497.153,
+"beat": 43
+},
+{
+"kind": "map",
+"view": [
+-12,
+42,
+16,
+59
+],
+"spots": [
+{
+"id": "826",
+"label": "BRITAIN",
+"at": 6.65
+},
+{
+"id": "250",
+"label": "FRANCE",
+"at": 7.47
+},
+{
+"id": "056",
+"label": "BELGIUM",
+"at": 8.29
+},
+{
+"id": "528",
+"label": "NETHERLANDS",
+"at": 9.21
+}
+],
+"pins": [
+{
+"ll": [
+4.4,
+51.22
+],
+"label": "Antwerp",
+"dx": 1,
+"at": 3.03
+}
+],
+"routes": [
+{
+"pts": [
+[
+-12,
+47
+],
+[
+-4,
+49.5
+],
+[
+4.4,
+51.22
+]
+],
+"dur": 1.2,
+"at": 2.53
+}
+],
+"t0": 496.873,
+"t1": 511.223,
+"beat": 44
+},
+{
+"kind": "film",
+"seg": "ww_france",
+"t0": 511.223,
+"t1": 514.16,
+"beat": 44,
+"src": "/dev/shm/fdr_src/worldwar2.mp4",
+"ss": 223,
+"desc": "German advance through France, May-June 1940 (road signs, tanks)"
+},
+{
+"kind": "type",
+"lines": [
+"TRACED BY THE",
+"US HOLOCAUST MEMORIAL MUSEUM"
+],
+"size": 72,
+"marks": [],
+"t0": 513.88,
+"t1": 517.7,
+"beat": 45
+},
+{
+"kind": "number",
+"text": "254",
+"kicker": "ST. LOUIS PASSENGERS LATER MURDERED IN THE HOLOCAUST",
+"t0": 517.7,
+"t1": 522.703,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"THE DEFENCE:",
+"the law was the law",
+"the quota was full",
+"Congress would not change it"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "the law was the law",
+"at": 2.06
+},
+{
+"type": "underline",
+"words": "the quota was full",
+"at": 4.76
+},
+{
+"type": "underline",
+"words": "Congress would not change it",
+"at": 6.54
+}
+],
+"t0": 522.423,
+"t1": 531.743,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"BUT:",
+"no political capital spent"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "no political capital spent",
+"at": 5.5
+}
+],
+"t0": 531.743,
+"t1": 539.823,
+"beat": 46
+},
+{
+"kind": "film",
+"seg": "so_house",
+"t0": 539.823,
+"t1": 544.073,
+"beat": 46,
+"src": "/dev/shm/fdr_src/sotu42.mp4",
+"ss": 53.78,
+"desc": "House wing of the Capitol"
+},
+{
+"kind": "number",
+"text": "ENTRY 4",
+"kicker": "THE MAN IN CHARGE OF THE VISAS",
+"t0": 543.793,
+"t1": 547.888,
+"beat": 47
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/long.jpg",
+"photo": "long",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": 5.24
+},
+"t0": 547.608,
+"t1": 554.408,
+"beat": 48
+},
+{
+"kind": "type",
+"lines": [
+"BRECKINRIDGE LONG",
+"Democratic donor",
+"ambassador to Italy, 1933-36",
+"visa division, 1940"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "ambassador to Italy, 1933-36",
+"at": 2.54
+}
+],
+"t0": 554.408,
+"t1": 558.835,
+"beat": 48
+},
+{
+"kind": "film",
+"seg": "ww_paris",
+"t0": 558.555,
+"t1": 561.915,
+"beat": 49,
+"src": "/dev/shm/fdr_src/worldwar2.mp4",
+"ss": 270,
+"desc": "Germans in Paris, June 1940"
+},
+{
+"kind": "film",
+"seg": "ww_compiegne",
+"t0": 561.915,
+"t1": 564.655,
+"beat": 49,
+"src": "/dev/shm/fdr_src/worldwar2.mp4",
+"ss": 319,
+"desc": "French surrender at Compiegne, June 1940",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"FIFTH COLUMN\""
+],
+"size": 100,
+"marks": [],
+"t0": 564.655,
+"t1": 567.355,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"ROOSEVELT TO REPORTERS, 1940:",
+"some refugees forced to spy",
+"a very small percentage"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "forced to spy",
+"at": 3.72
+},
+{
+"type": "underline",
+"words": "very small percentage",
+"at": 5.68
+}
+],
+"t0": 567.355,
+"t1": 576.286,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"MEMORANDUM, 26 JUNE 1940",
+"Breckinridge Long",
+"to two State Department officials",
+"National Archives, RG 59"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "Breckinridge Long",
+"at": 1.98
+}
+],
+"t0": 576.006,
+"t1": 584.006,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"\"We can delay and effectively stop",
+"for a temporary period of indefinite length",
+"the number of immigrants",
+"into the United States.\""
+],
+"size": 54,
+"marks": [
+{
+"type": "highlight",
+"words": "\"We can delay and effectively stop",
+"at": 1.2
+}
+],
+"t0": 584.006,
+"t1": 591.543,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"\"...postpone",
+"and postpone",
+"and postpone",
+"the granting of the visas.\""
+],
+"size": 90,
+"marks": [
+{
+"type": "circle",
+"words": "and postpone",
+"at": 3.68
+}
+],
+"t0": 591.263,
+"t1": 599.068,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"NOT FOR THE PUBLIC",
+"an internal memo"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "an internal memo",
+"at": 2.6
+}
+],
+"t0": 598.788,
+"t1": 607.828,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"TODAY:",
+"NATIONAL ARCHIVES",
+"anyone can read it"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "anyone can read it",
+"at": 2.44
+}
+],
+"t0": 607.828,
+"t1": 611.399,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"THE QUOTAS",
+"WENT LARGELY UNUSED"
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "UNUSED",
+"at": 6.61
+}
+],
+"t0": 611.119,
+"t1": 618.689,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"TENS OF THOUSANDS",
+"LEGAL PLACES LEFT EMPTY"
+],
+"size": 84,
+"marks": [],
+"t0": 618.689,
+"t1": 622.921,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"SUMMER 1941: NEW RULE",
+"close relatives in Nazi territory?",
+"the visa can be refused"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "close relatives",
+"at": 5.88
+},
+{
+"type": "highlight",
+"words": "the visa can be refused",
+"at": 8.08
+}
+],
+"t0": 622.641,
+"t1": 631.781,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"THE FEAR:",
+"relatives held hostage",
+"to make spies"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "hostage",
+"at": 1.86
+}
+],
+"t0": 631.781,
+"t1": 635.905,
+"beat": 54
+},
+{
+"kind": "map",
+"view": [
+2.8,
+50.6,
+7.3,
+53.6
+],
+"spots": [
+{
+"id": "528",
+"label": "NETHERLANDS",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+4.9,
+52.37
+],
+"label": "Amsterdam",
+"dx": 1,
+"at": 5.0
+},
+{
+"ll": [
+4.48,
+51.92
+],
+"label": "Rotterdam",
+"dx": -1,
+"at": 7.88
+}
+],
+"routes": [],
+"t0": 635.625,
+"t1": 646.145,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"14 MAY 1940",
+"ROTTERDAM BOMBED: THE CONSULATE AND ITS FILES DESTROYED"
+],
+"size": 84,
+"marks": [],
+"t0": 646.145,
+"t1": 650.352,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"APRIL 1941",
+"a letter to",
+"Nathan Straus Jr."
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "Nathan Straus Jr.",
+"at": 5.627
+}
+],
+"t0": 650.072,
+"t1": 658.472,
+"beat": 56
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/straus.jpg",
+"photo": "straus",
+"focus": {
+"box": [
+0.3,
+0.1,
+0.8,
+0.6
+],
+"at": -0.22
+},
+"t0": 658.472,
+"t1": 660.932,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"the paperwork",
+"kept multiplying"
+],
+"size": 84,
+"marks": [],
+"t0": 660.932,
+"t1": 667.532,
+"beat": 56
+},
+{
+"kind": "number",
+"text": "DEC 1941",
+"kicker": "GERMANY AND THE UNITED STATES AT WAR",
+"t0": 667.532,
+"t1": 673.968,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"OTTO FRANK"
+],
+"size": 120,
+"marks": [],
+"t0": 673.688,
+"t1": 676.368,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"HIS YOUNGER DAUGHTER:",
+"ANNE"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "ANNE",
+"at": 0.9
+}
+],
+"t0": 676.368,
+"t1": 678.306,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"NO DOCUMENT",
+"in which Roosevelt orders this"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "NO DOCUMENT",
+"at": 1.26
+}
+],
+"t0": 678.026,
+"t1": 684.806,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"LONG'S DIARY:",
+"the president agreed",
+"with his approach"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "the president agreed",
+"at": 1.08
+}
+],
+"t0": 684.806,
+"t1": 691.486,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"HOW MUCH",
+"DID ROOSEVELT KNOW?"
+],
+"size": 96,
+"marks": [],
+"t0": 691.486,
+"t1": 694.033,
+"beat": 58
+},
+{
+"kind": "number",
+"text": "FILE 3",
+"kicker": "WHAT HE KNEW",
+"t0": 693.753,
+"t1": 696.83,
+"beat": 59
+},
+{
+"kind": "map",
+"view": [
+-82,
+28,
+22,
+60
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+-77.04,
+38.9
+],
+"label": "Washington",
+"dx": 1,
+"at": 2.6
+},
+{
+"ll": [
+6.14,
+46.2
+],
+"label": "Geneva",
+"dx": -1,
+"at": 3.82
+}
+],
+"routes": [
+{
+"pts": [
+[
+6.14,
+46.2
+],
+[
+-20,
+50
+],
+[
+-77.04,
+38.9
+]
+],
+"dur": 1.6,
+"at": 3.82
+}
+],
+"t0": 696.55,
+"t1": 704.59,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"REPORTED:",
+"a plan to murder",
+"all the Jews of Europe"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "all the Jews of Europe",
+"at": 1.92
+}
+],
+"t0": 704.59,
+"t1": 710.55,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"RIEGNER'S SOURCE:",
+"a German industrialist"
+],
+"size": 80,
+"marks": [],
+"t0": 710.55,
+"t1": 714.02,
+"beat": 60
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/wise.jpg",
+"photo": "wise",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": 4.08
+},
+"t0": 713.74,
+"t1": 724.92,
+"beat": 61
+},
+{
+"kind": "number",
+"text": "2,000,000",
+"kicker": "JEWS ALREADY KILLED: WISE TO THE PRESS, NOVEMBER 1942",
+"t0": 724.92,
+"t1": 727.265,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"STEPHEN WISE",
+"the most powerful Jewish leader",
+"in America"
+],
+"size": 70,
+"marks": [],
+"t0": 726.985,
+"t1": 733.945,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"\"CHIEF\""
+],
+"size": 130,
+"marks": [],
+"t0": 733.945,
+"t1": 735.225,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"LOYALTY",
+"MADE HIM CAREFUL"
+],
+"size": 90,
+"marks": [],
+"t0": 735.225,
+"t1": 740.119,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"29 MINUTES",
+"OVAL OFFICE, 8 DECEMBER 1942"
+],
+"size": 84,
+"marks": [],
+"t0": 739.839,
+"t1": 747.299,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"THE ONLY MEETING",
+"with Jewish leaders",
+"about the killing"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "THE ONLY MEETING",
+"at": 0.08
+}
+],
+"t0": 747.299,
+"t1": 750.804,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"NOTES OF ADOLPH HELD:",
+"the government already knew",
+"most of the facts"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "already knew",
+"at": 4.6
+}
+],
+"t0": 750.524,
+"t1": 756.984,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"A WARNING: YES",
+"A RESCUE PLAN: NO"
+],
+"size": 90,
+"marks": [
+{
+"type": "highlight",
+"words": "A RESCUE PLAN: NO",
+"at": 3.08
+}
+],
+"t0": 756.984,
+"t1": 761.385,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"17 DECEMBER 1942",
+"ALLIED DECLARATION"
+],
+"size": 84,
+"marks": [],
+"t0": 761.105,
+"t1": 766.885,
+"beat": 65
+},
+{
+"kind": "type",
+"lines": [
+"\"bestial policy",
+"of cold-blooded extermination\""
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "cold-blooded extermination\"",
+"at": 1.5
+}
+],
+"t0": 766.885,
+"t1": 772.965,
+"beat": 65
+},
+{
+"kind": "type",
+"lines": [
+"ONE MONTH LATER:",
+"MOROCCO"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "MOROCCO",
+"at": 3.3
+}
+],
+"t0": 772.965,
+"t1": 777.374,
+"beat": 65
+},
+{
+"kind": "film",
+"seg": "c_anfa_villas",
+"t0": 777.094,
+"t1": 782.051,
+"beat": 66,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1731.22,
+"desc": "Anfa villas, Casablanca conference compound"
+},
+{
+"kind": "film",
+"seg": "c_anfa_hotel",
+"t0": 781.771,
+"t1": 789.011,
+"beat": 67,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1765,
+"desc": "Anfa hotel building"
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/fdr_churchill_casa.jpg",
+"photo": "fdr_churchill_casa",
+"focus": {
+"box": [
+0.1,
+0.0,
+0.95,
+0.7
+],
+"at": 1.28
+},
+"t0": 789.011,
+"t1": 792.631,
+"beat": 67
+},
+{
+"kind": "film",
+"seg": "c_tanks",
+"t0": 792.631,
+"t1": 795.479,
+"beat": 67,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2161,
+"desc": "US tanks and half-tracks on review"
+},
+{
+"kind": "type",
+"lines": [
+"MOROCCO AND ALGERIA:",
+"run by officials who served Vichy"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "served Vichy",
+"at": 6.99
+}
+],
+"t0": 795.199,
+"t1": 805.069,
+"beat": 68
+},
+{
+"kind": "type",
+"lines": [
+"VICHY'S ANTI-JEWISH LAWS",
+"STILL IN FORCE"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "STILL IN FORCE",
+"at": 2.24
+}
+],
+"t0": 805.069,
+"t1": 809.77,
+"beat": 68
+},
+{
+"kind": "type",
+"lines": [
+"1940: VICHY ABOLISHES",
+"THE CR\u00c9MIEUX DECREE"
+],
+"size": 80,
+"marks": [],
+"t0": 809.49,
+"t1": 813.79,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"SINCE 1870:",
+"the Jews of Algeria",
+"were French citizens"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "French citizens",
+"at": 3.48
+}
+],
+"t0": 813.79,
+"t1": 818.69,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"OVERNIGHT, THEY LOST:",
+"citizenship",
+"the vote",
+"many of their jobs"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "citizenship",
+"at": 1.28
+},
+{
+"type": "underline",
+"words": "the vote",
+"at": 2.42
+},
+{
+"type": "underline",
+"words": "many of their jobs",
+"at": 3.92
+}
+],
+"t0": 818.69,
+"t1": 823.747,
+"beat": 69
+},
+{
+"kind": "film",
+"seg": "c_fdr_close",
+"t0": 823.467,
+"t1": 830.397,
+"beat": 70,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2310.8,
+"desc": "Roosevelt close-up with officer, Casablanca"
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/patton.jpg",
+"photo": "patton",
+"focus": {
+"box": [
+0.2,
+0.0,
+0.8,
+0.5
+],
+"at": 0.68
+},
+"t0": 830.397,
+"t1": 833.217,
+"beat": 70
+},
+{
+"kind": "type",
+"lines": [
+"ROBERT MURPHY, diplomat",
+"CAPT. JOHN McCREA, naval aide:",
+"taking the notes"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "taking the notes",
+"at": 5.28
+}
+],
+"t0": 833.217,
+"t1": 839.552,
+"beat": 70
+},
+{
+"kind": "film",
+"seg": "c_tanks",
+"t0": 839.272,
+"t1": 845.672,
+"beat": 71,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2164.15,
+"desc": "US tanks and half-tracks on review"
+},
+{
+"kind": "number",
+"text": "HUNDREDS",
+"kicker": "DEAD ON BOTH SIDES",
+"t0": 845.672,
+"t1": 850.212,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"NOW:",
+"ROOSEVELT'S PARTNER"
+],
+"size": 90,
+"marks": [],
+"t0": 850.212,
+"t1": 852.484,
+"beat": 71
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/frus608.png",
+"page": "frus608",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.1407,
+0.5226,
+0.3377
+],
+"at": 6.39
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.1613,
+0.2307,
+0.3226,
+0.2477
+],
+"at": 11.45
+}
+],
+"t0": 852.204,
+"t1": 865.233,
+"beat": 72
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/frus608.png",
+"page": "frus608",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.1407,
+0.5226,
+0.3377
+],
+"at": 0
+},
+{
+"box": [
+0.0378,
+0.2549,
+0.565,
+0.4514
+],
+"at": 5.36
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.6829,
+0.2875,
+0.8664,
+0.304
+],
+"at": 3.08
+},
+{
+"type": "highlight",
+"box": [
+0.7272,
+0.3438,
+0.9217,
+0.3608
+],
+"at": 9.9
+}
+],
+"cont": true,
+"t0": 864.953,
+"t1": 878.949,
+"beat": 73,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/frus608.png",
+"page": "frus608",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.0378,
+0.2549,
+0.565,
+0.4514
+],
+"at": 0
+},
+{
+"box": [
+0.3539,
+0.3873,
+0.859,
+0.5838
+],
+"at": 0.7
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.5539,
+0.4773,
+0.659,
+0.4938
+],
+"at": 2.9
+}
+],
+"cont": true,
+"t0": 878.669,
+"t1": 889.008,
+"beat": 74,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/frus608.png",
+"page": "frus608",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.3539,
+0.3873,
+0.859,
+0.5838
+],
+"at": 0
+},
+{
+"box": [
+0.3788,
+0.4435,
+1,
+0.64
+],
+"at": 0.9
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.5788,
+0.5335,
+0.9512,
+0.55
+],
+"at": 5.28
+},
+{
+"type": "highlight",
+"box": [
+0.1604,
+0.5705,
+0.9521,
+0.6045
+],
+"at": 14.093
+}
+],
+"cont": true,
+"t0": 888.728,
+"t1": 908.444,
+"beat": 75,
+"tr": "cut"
+},
+{
+"kind": "number",
+"text": "FALSE",
+"kicker": "THE FIFTY PERCENT FIGURE",
+"t0": 908.164,
+"t1": 911.954,
+"beat": 76
+},
+{
+"kind": "number",
+"text": "UNDER 1%",
+"kicker": "JEWS IN GERMANY'S POPULATION, 1933",
+"t0": 911.954,
+"t1": 916.894,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"DOCTORS: ABOUT 1 IN 9",
+"LAWYERS: ABOUT 1 IN 6",
+"NOWHERE NEAR HALF"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "NOWHERE NEAR HALF",
+"at": 3.52
+}
+],
+"t0": 916.894,
+"t1": 927.794,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"THE 50% CLAIM:",
+"a staple of antisemitic propaganda"
+],
+"size": 70,
+"marks": [],
+"t0": 927.794,
+"t1": 929.056,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"NOT A RUMOUR",
+"NOT AN ENEMY'S CLAIM"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "RUMOUR",
+"at": 1.1
+}
+],
+"t0": 928.776,
+"t1": 934.616,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"THE OFFICIAL RECORD",
+"written the same day",
+"published by the US government, 1968",
+"Foreign Relations of the United States"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "written the same day",
+"at": 1.98
+},
+{
+"type": "highlight",
+"words": "1968",
+"at": 5.7
+}
+],
+"t0": 934.616,
+"t1": 945.175,
+"beat": 77
+},
+{
+"kind": "film",
+"seg": "so_chamber",
+"t0": 944.895,
+"t1": 951.295,
+"beat": 78,
+"src": "/dev/shm/fdr_src/sotu42.mp4",
+"ss": 85,
+"desc": "Roosevelt addresses joint session, 6 Jan 1942 (wide)"
+},
+{
+"kind": "film",
+"seg": "so_fdr",
+"t0": 951.295,
+"t1": 953.955,
+"beat": 78,
+"src": "/dev/shm/fdr_src/sotu42.mp4",
+"ss": 625,
+"desc": "Roosevelt speaking, State of the Union 1942 (close)",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"particularly vigilant",
+"against racial discrimination",
+"in any of its ugly forms\"",
+"- to Congress, 6 January 1942"
+],
+"size": 62,
+"marks": [
+{
+"type": "underline",
+"words": "racial discrimination",
+"at": 2.0
+}
+],
+"t0": 953.955,
+"t1": 964.011,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"MORGENTHAU'S DIARY",
+"JANUARY 1942"
+],
+"size": 84,
+"marks": [],
+"t0": 963.731,
+"t1": 969.231,
+"beat": 79
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/crowley.jpg",
+"photo": "crowley",
+"focus": {
+"box": [
+0.25,
+0.1,
+0.75,
+0.6
+],
+"at": 0.62
+},
+"t0": 969.231,
+"t1": 972.551,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"\"this is a Protestant country,",
+"and the Catholics and Jews",
+"are here under sufferance\"",
+"- remark reported by Leo Crowley"
+],
+"size": 58,
+"marks": [
+{
+"type": "highlight",
+"words": "are here under sufferance\"",
+"at": 3.6
+}
+],
+"t0": 972.551,
+"t1": 977.622,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"SECOND-HAND:",
+"Crowley > Morgenthau > diary"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "SECOND-HAND:",
+"at": 0.92
+}
+],
+"t0": 977.342,
+"t1": 985.082,
+"beat": 80
+},
+{
+"kind": "type",
+"lines": [
+"WE COULD NOT FIND",
+"THE DIARY PAGE OURSELVES"
+],
+"size": 80,
+"marks": [],
+"t0": 985.082,
+"t1": 990.082,
+"beat": 80
+},
+{
+"kind": "type",
+"lines": [
+"CASABLANCA:",
+"THE PRESIDENT'S OWN WORDS"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "OWN WORDS",
+"at": 2.76
+}
+],
+"t0": 990.082,
+"t1": 994.238,
+"beat": 80
+},
+{
+"kind": "film",
+"seg": "c_fdr_car",
+"t0": 993.958,
+"t1": 997.478,
+"beat": 81,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1831,
+"desc": "Roosevelt in car with US general, Morocco"
+},
+{
+"kind": "film",
+"seg": "c_review",
+"t0": 997.478,
+"t1": 1000.158,
+"beat": 81,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1885,
+"desc": "Roosevelt in jeep reviewing US troops, Morocco",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "c_troops",
+"t0": 1000.158,
+"t1": 1002.798,
+"beat": 81,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2017,
+"desc": "US troops march past",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "c_fdr_lunch",
+"t0": 1002.798,
+"t1": 1006.046,
+"beat": 81,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2203,
+"desc": "Roosevelt eating with troops in the field",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"CR\u00c9MIEUX DECREE",
+"RESTORED: OCTOBER 1943"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "OCTOBER 1943",
+"at": 3.46
+}
+],
+"t0": 1005.766,
+"t1": 1011.286,
+"beat": 82
+},
+{
+"kind": "number",
+"text": "9 MONTHS",
+"kicker": "AFTER AMERICANS TOOK CONTROL OF ALGERIA",
+"t0": 1011.286,
+"t1": 1015.008,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"DEFENDERS:",
+"keep the French administrators on side",
+"avoid an Arab backlash",
+"win the war first"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "French administrators",
+"at": 6.96
+},
+{
+"type": "underline",
+"words": "Arab backlash",
+"at": 9.36
+},
+{
+"type": "underline",
+"words": "win the war first",
+"at": 10.46
+}
+],
+"t0": 1014.728,
+"t1": 1025.108,
+"beat": 83
+},
+{
+"kind": "film",
+"seg": "c_chiefs",
+"t0": 1025.108,
+"t1": 1027.688,
+"beat": 83,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2256,
+"desc": "Combined Chiefs of Staff seated, Casablanca"
+},
+{
+"kind": "type",
+"lines": [
+"CRITICS:",
+"the language",
+"speaks for itself"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "speaks for itself",
+"at": 1.52
+}
+],
+"t0": 1027.688,
+"t1": 1030.839,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"1920s",
+"HARVARD: A LIMIT",
+"ON JEWISH STUDENTS"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "A LIMIT",
+"at": 5.04
+}
+],
+"t0": 1030.559,
+"t1": 1041.899,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"ROOSEVELT:",
+"Harvard Board of Overseers"
+],
+"size": 80,
+"marks": [],
+"t0": 1041.899,
+"t1": 1044.633,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"THE NEXT 12 MONTHS:",
+"the public file",
+"and the private file",
+"COLLIDE"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "COLLIDE",
+"at": 6.02
+}
+],
+"t0": 1044.353,
+"t1": 1051.61,
+"beat": 85
+},
+{
+"kind": "number",
+"text": "ENTRY 6",
+"kicker": "THE YEAR OF SILENCE",
+"t0": 1051.33,
+"t1": 1054.824,
+"beat": 86
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/oss2.png",
+"page": "oss2",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.1053,
+0.0128,
+0.7659,
+0.2052
+],
+"at": 5.74
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.3053,
+0.1028,
+0.5659,
+0.1152
+],
+"at": 6.04
+}
+],
+"t0": 1054.544,
+"t1": 1062.264,
+"beat": 87
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/oss.png",
+"page": "oss",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.5167,
+0.243,
+0.7671,
+0.2597
+],
+"at": 1.1
+},
+{
+"type": "underline",
+"box": [
+0.6151,
+0.1555,
+0.79,
+0.1722
+],
+"at": 1.8
+}
+],
+"t0": 1062.264,
+"t1": 1068.566,
+"beat": 87
+},
+{
+"kind": "map",
+"view": [
+-82,
+22,
+30,
+62
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+-64.75,
+32.3
+],
+"label": "Bermuda",
+"dx": 1,
+"at": 5.12
+},
+{
+"ll": [
+21.01,
+52.23
+],
+"label": "Warsaw",
+"dx": -1,
+"at": 8.04
+}
+],
+"routes": [],
+"t0": 1068.286,
+"t1": 1085.506,
+"beat": 88
+},
+{
+"kind": "type",
+"lines": [
+"BERMUDA, APRIL 1943",
+"no rescue plan",
+"conclusions kept confidential"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "no rescue plan",
+"at": 0.82
+},
+{
+"type": "highlight",
+"words": "kept confidential",
+"at": 3.14
+}
+],
+"t0": 1085.506,
+"t1": 1089.988,
+"beat": 88
+},
+{
+"kind": "type",
+"lines": [
+"JAN KARSKI",
+"courier, Polish underground"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "JAN KARSKI",
+"at": 4.36
+}
+],
+"t0": 1089.708,
+"t1": 1096.988,
+"beat": 89
+},
+{
+"kind": "map",
+"view": [
+14,
+48.5,
+25,
+55
+],
+"spots": [
+{
+"id": "616",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+21.01,
+52.23
+],
+"label": "Warsaw Ghetto",
+"dx": 1,
+"at": 0.82
+},
+{
+"ll": [
+22.77,
+50.89
+],
+"label": "transit camp (Izbica)",
+"dx": -1,
+"at": 2.1
+}
+],
+"routes": [],
+"t0": 1096.988,
+"t1": 1102.084,
+"beat": 89
+},
+{
+"kind": "number",
+"text": "1 HOUR+",
+"kicker": "KARSKI WITH ROOSEVELT, 28 JULY 1943",
+"t0": 1101.804,
+"t1": 1108.014,
+"beat": 90
+},
+{
+"kind": "type",
+"lines": [
+"AN EYEWITNESS:",
+"the systematic murder",
+"of the Jews"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "the systematic murder",
+"at": 0.08
+}
+],
+"t0": 1108.014,
+"t1": 1113.84,
+"beat": 90
+},
+{
+"kind": "type",
+"lines": [
+"ACCOUNTS",
+"VARY"
+],
+"size": 110,
+"marks": [],
+"t0": 1113.56,
+"t1": 1122.82,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"NO CHANGE",
+"IN AMERICAN POLICY"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "NO CHANGE",
+"at": 1.58
+}
+],
+"t0": 1122.82,
+"t1": 1126.851,
+"beat": 91
+},
+{
+"kind": "film",
+"seg": "so_capitol",
+"t0": 1126.571,
+"t1": 1131.411,
+"beat": 92,
+"src": "/dev/shm/fdr_src/sotu42.mp4",
+"ss": 43.18,
+"desc": "US Capitol exterior"
+},
+{
+"kind": "number",
+"text": "400+",
+"kicker": "ORTHODOX RABBIS MARCH ON WASHINGTON, 6 OCTOBER 1943",
+"t0": 1131.411,
+"t1": 1137.031,
+"beat": 92
+},
+{
+"kind": "type",
+"lines": [
+"THEIR ASK:",
+"A RESCUE AGENCY"
+],
+"size": 90,
+"marks": [
+{
+"type": "highlight",
+"words": "A RESCUE AGENCY",
+"at": 0.32
+}
+],
+"t0": 1137.031,
+"t1": 1138.607,
+"beat": 92
+},
+{
+"kind": "type",
+"lines": [
+"THE PRESIDENT",
+"DOES NOT SEE THEM"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "DOES NOT SEE THEM",
+"at": 1.42
+}
+],
+"t0": 1138.327,
+"t1": 1142.707,
+"beat": 93
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/wallace.jpg",
+"photo": "wallace",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.85,
+0.65
+],
+"at": 0.16
+},
+"t0": 1142.707,
+"t1": 1145.607,
+"beat": 93
+},
+{
+"kind": "type",
+"lines": [
+"THAT AFTERNOON:",
+"a ceremony at an air field"
+],
+"size": 80,
+"marks": [],
+"t0": 1145.607,
+"t1": 1149.084,
+"beat": 93
+},
+{
+"kind": "type",
+"lines": [
+"SOME ADVISERS:",
+"do not meet them"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "do not meet them",
+"at": 2.25
+}
+],
+"t0": 1148.804,
+"t1": 1159.094,
+"beat": 94
+},
+{
+"kind": "type",
+"lines": [
+"THE LAST ENTRY",
+"before someone inside",
+"his own government",
+"had had enough"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "had had enough",
+"at": 4.22
+}
+],
+"t0": 1159.094,
+"t1": 1164.367,
+"beat": 94
+},
+{
+"kind": "number",
+"text": "FILE 4",
+"kicker": "THE TURN",
+"t0": 1164.087,
+"t1": 1167.163,
+"beat": 95
+},
+{
+"kind": "film",
+"seg": "mb_speak2",
+"t0": 1166.883,
+"t1": 1177.843,
+"beat": 96,
+"src": "/dev/shm/fdr_src/morg_bonds.mp4",
+"ss": 72.4,
+"desc": "Henry Morgenthau Jr speaking to camera (2)"
+},
+{
+"kind": "type",
+"lines": [
+"THE STATE DEPARTMENT",
+"not just slow:",
+"BLOCKING RESCUE",
+"and hiding the evidence"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "BLOCKING RESCUE",
+"at": 0.08
+},
+{
+"type": "underline",
+"words": "hiding the evidence",
+"at": 1.94
+}
+],
+"t0": 1177.843,
+"t1": 1181.48,
+"beat": 96
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/acq.png",
+"page": "acq",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.085,
+0.96,
+0.3
+],
+"at": 5.12
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.6,
+0.1,
+0.92,
+0.145
+],
+"at": 2.28
+},
+{
+"type": "underline",
+"box": [
+0.14,
+0.175,
+0.76,
+0.21
+],
+"at": 9.88
+}
+],
+"t0": 1181.2,
+"t1": 1195.352,
+"beat": 97
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/morgenthau2.jpg",
+"photo": "morgenthau2",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": 3.93
+},
+"t0": 1195.072,
+"t1": 1202.972,
+"beat": 98
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/jan16.png",
+"page": "jan16",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.4844,
+0,
+1,
+0.1812
+],
+"at": 1.04
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.6844,
+0.074,
+0.8777,
+0.0912
+],
+"at": 1.18
+}
+],
+"t0": 1202.972,
+"t1": 1209.042,
+"beat": 98
+},
+{
+"kind": "type",
+"lines": [
+"\"PERSONAL REPORT",
+"TO THE PRESIDENT\"",
+"signed: Henry Morgenthau Jr."
+],
+"size": 74,
+"marks": [
+{
+"type": "underline",
+"words": "PERSONAL REPORT",
+"at": 3.28
+}
+],
+"t0": 1208.762,
+"t1": 1214.402,
+"beat": 99
+},
+{
+"kind": "type",
+"lines": [
+"THE CHARGE:",
+"State Department officials used",
+"government machinery",
+"to PREVENT the rescue of Jews"
+],
+"size": 66,
+"marks": [
+{
+"type": "highlight",
+"words": "to PREVENT the rescue of Jews",
+"at": 3.0
+}
+],
+"t0": 1214.402,
+"t1": 1222.382,
+"beat": 99
+},
+{
+"kind": "type",
+"lines": [
+"CONGRESS:",
+"a rescue resolution",
+"already moving"
+],
+"size": 80,
+"marks": [],
+"t0": 1222.382,
+"t1": 1229.001,
+"beat": 99
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/fr_eo.png",
+"page": "fr_eo",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.2582,
+0.4997,
+0.4467
+],
+"at": 1.56
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.2336,
+0.3635,
+0.3608,
+0.3716
+],
+"at": 4.82
+},
+{
+"type": "highlight",
+"box": [
+0.1206,
+0.4108,
+0.3746,
+0.4286
+],
+"at": 10.08
+}
+],
+"t0": 1228.721,
+"t1": 1242.371,
+"beat": 100
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/pehle.jpg",
+"photo": "pehle",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.85,
+0.65
+],
+"at": 1.51
+},
+"t0": 1242.371,
+"t1": 1248.072,
+"beat": 100
+},
+{
+"kind": "type",
+"lines": [
+"1944:",
+"AN ELECTION YEAR"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "ELECTION YEAR",
+"at": 2.27
+}
+],
+"t0": 1247.792,
+"t1": 1257.802,
+"beat": 101
+},
+{
+"kind": "type",
+"lines": [
+"CRITICS:",
+"he acted only when inaction",
+"became more dangerous than action"
+],
+"size": 70,
+"marks": [
+{
+"type": "highlight",
+"words": "more dangerous than action",
+"at": 3.8
+}
+],
+"t0": 1257.802,
+"t1": 1263.407,
+"beat": 101
+},
+{
+"kind": "film",
+"seg": "i45_portico",
+"t0": 1263.127,
+"t1": 1271.559,
+"beat": 102,
+"src": "/dev/shm/fdr_src/inaug45.mp4",
+"ss": 1,
+"desc": "fourth inauguration, White House South Portico, Jan 1945"
+},
+{
+"kind": "type",
+"lines": [
+"BUT HE",
+"DID ACT"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "DID ACT",
+"at": 1.3
+}
+],
+"t0": 1271.279,
+"t1": 1276.68,
+"beat": 103
+},
+{
+"kind": "map",
+"view": [
+-13,
+33,
+46,
+63
+],
+"spots": [
+{
+"id": "756",
+"label": "SWITZERLAND",
+"at": 3.25
+},
+{
+"id": "752",
+"label": "SWEDEN",
+"at": 4.05
+},
+{
+"id": "620",
+"label": "PORTUGAL",
+"at": 4.65
+},
+{
+"id": "792",
+"label": "TURKEY",
+"at": 5.21
+},
+{
+"id": "642",
+"label": "ROMANIA",
+"at": 9.55
+},
+{
+"id": "100",
+"label": "BULGARIA",
+"at": 10.05
+}
+],
+"pins": [],
+"routes": [
+{
+"pts": [
+[
+28.65,
+44.17
+],
+[
+29.6,
+42.6
+],
+[
+28.98,
+41.01
+]
+],
+"dur": 1.2,
+"at": 11.17
+}
+],
+"t0": 1276.4,
+"t1": 1288.802,
+"beat": 104
+},
+{
+"kind": "map",
+"view": [
+12,
+43.5,
+28,
+51.5
+],
+"spots": [
+{
+"id": "348",
+"label": "HUNGARY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.04,
+47.5
+],
+"label": "Budapest",
+"dx": 1,
+"at": 6.24
+}
+],
+"routes": [],
+"t0": 1288.522,
+"t1": 1297.322,
+"beat": 105
+},
+{
+"kind": "type",
+"lines": [
+"RAOUL WALLENBERG",
+"Swedish diplomat",
+"backed by the War Refugee Board"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "RAOUL WALLENBERG",
+"at": 0.08
+}
+],
+"t0": 1297.322,
+"t1": 1307.462,
+"beat": 105
+},
+{
+"kind": "type",
+"lines": [
+"JUNE 1944:",
+"ROOSEVELT WARNS HUNGARY"
+],
+"size": 84,
+"marks": [],
+"t0": 1307.462,
+"t1": 1312.322,
+"beat": 105
+},
+{
+"kind": "number",
+"text": "JULY 1944",
+"kicker": "HORTHY HALTS THE DEPORTATIONS",
+"t0": 1312.322,
+"t1": 1315.475,
+"beat": 105
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/mar24.png",
+"page": "mar24",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0,
+1,
+0.165
+],
+"at": 2.88
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.1,
+0.03,
+0.85,
+0.075
+],
+"at": 3.18
+}
+],
+"t0": 1315.195,
+"t1": 1319.375,
+"beat": 106
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/mar24b.png",
+"page": "mar24b",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.4653,
+0.1126,
+1,
+0.3043
+],
+"at": 0.7
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.6653,
+0.2026,
+0.8762,
+0.2143
+],
+"at": 1.0
+}
+],
+"t0": 1319.375,
+"t1": 1325.635,
+"beat": 106
+},
+{
+"kind": "type",
+"lines": [
+"DROPPED AS LEAFLETS",
+"over occupied territory"
+],
+"size": 80,
+"marks": [],
+"t0": 1325.635,
+"t1": 1328.276,
+"beat": 106
+},
+{
+"kind": "map",
+"view": [
+13,
+45,
+25,
+52.5
+],
+"spots": [
+{
+"id": "348",
+"label": "HUNGARY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.04,
+47.5
+],
+"label": "Budapest",
+"dx": 1,
+"at": 8.22
+},
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": -1,
+"at": 8.82
+}
+],
+"routes": [
+{
+"pts": [
+[
+19.04,
+47.5
+],
+[
+20.5,
+48.6
+],
+[
+20.0,
+49.4
+],
+[
+19.2,
+50.03
+]
+],
+"dur": 1.4,
+"at": 6.42
+}
+],
+"t0": 1327.996,
+"t1": 1338.416,
+"beat": 107
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/mccloy.png",
+"page": "mccloy",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.2645,
+0.3979,
+0.8064,
+0.5911
+],
+"at": 4.46
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.4558,
+0.1516,
+0.5705,
+0.1648
+],
+"at": 0.3
+},
+{
+"type": "underline",
+"box": [
+0.4645,
+0.4879,
+0.6064,
+0.5011
+],
+"at": 4.76
+},
+{
+"type": "highlight",
+"box": [
+0.2128,
+0.5187,
+0.4626,
+0.5304
+],
+"at": 8.84
+}
+],
+"t0": 1338.416,
+"t1": 1350.168,
+"beat": 107
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/roosevelt_en/media/photos/mccloy.jpg",
+"photo": "mccloy",
+"focus": {
+"box": [
+0.15,
+0.05,
+0.85,
+0.6
+],
+"at": 3.58
+},
+"t0": 1349.888,
+"t1": 1356.428,
+"beat": 108
+},
+{
+"kind": "type",
+"lines": [
+"NO DOCUMENT FROM THE TIME",
+"confirms it"
+],
+"size": 74,
+"marks": [
+{
+"type": "underline",
+"words": "confirms it",
+"at": 1.26
+}
+],
+"t0": 1356.428,
+"t1": 1361.388,
+"beat": 108
+},
+{
+"kind": "type",
+"lines": [
+"THE RAILWAYS",
+"WERE NEVER BOMBED"
+],
+"size": 90,
+"marks": [
+{
+"type": "highlight",
+"words": "NEVER BOMBED",
+"at": 2.06
+}
+],
+"t0": 1361.388,
+"t1": 1364.929,
+"beat": 108
+},
+{
+"kind": "type",
+"lines": [
+"HOW MANY",
+"DID THE BOARD SAVE?"
+],
+"size": 90,
+"marks": [],
+"t0": 1364.649,
+"t1": 1367.469,
+"beat": 109
+},
+{
+"kind": "type",
+"lines": [
+"TENS OF THOUSANDS",
+"SAVED, HUNDREDS OF THOUSANDS AIDED (BOARD STAFF ESTIMATE)"
+],
+"size": 84,
+"marks": [],
+"t0": 1367.469,
+"t1": 1373.009,
+"beat": 109
+},
+{
+"kind": "number",
+"text": "200,000+",
+"kicker": "THE FDR LIBRARY'S FIGURE",
+"t0": 1373.009,
+"t1": 1376.569,
+"beat": 109
+},
+{
+"kind": "type",
+"lines": [
+"REAL.",
+"AND LATE."
+],
+"size": 110,
+"marks": [],
+"t0": 1376.569,
+"t1": 1380.081,
+"beat": 109
+},
+{
+"kind": "map",
+"view": [
+-82,
+30,
+22,
+50
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+14.27,
+40.85
+],
+"label": "Italy",
+"dx": 1,
+"at": 7.7
+},
+{
+"ll": [
+-76.51,
+43.46
+],
+"label": "Oswego, NY",
+"dx": -1,
+"at": 9.52
+}
+],
+"routes": [
+{
+"pts": [
+[
+14.27,
+40.85
+],
+[
+0,
+37
+],
+[
+-30,
+38
+],
+[
+-74.0,
+40.7
+],
+[
+-76.51,
+43.46
+]
+],
+"dur": 1.8,
+"at": 6.88
+}
+],
+"t0": 1379.801,
+"t1": 1385.641,
+"beat": 110
+},
+{
+"kind": "number",
+"text": "982",
+"kicker": "REFUGEES TO FORT ONTARIO, OSWEGO",
+"t0": 1385.641,
+"t1": 1392.648,
+"beat": 110
+},
+{
+"kind": "type",
+"lines": [
+"AN ARMY TRANSPORT",
+"across the Atlantic",
+"escort: Ruth Gruber, Interior Dept."
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "Ruth Gruber",
+"at": 6.02
+}
+],
+"t0": 1392.368,
+"t1": 1402.068,
+"beat": 111
+},
+{
+"kind": "type",
+"lines": [
+"YEARS OF FLIGHT",
+"through occupied Europe"
+],
+"size": 84,
+"marks": [],
+"t0": 1402.068,
+"t1": 1405.763,
+"beat": 111
+},
+{
+"kind": "type",
+"lines": [
+"NOT IMMIGRANTS:",
+"\"GUESTS\""
+],
+"size": 100,
+"marks": [
+{
+"type": "highlight",
+"words": "\"GUESTS\"",
+"at": 3.42
+}
+],
+"t0": 1405.483,
+"t1": 1410.663,
+"beat": 112
+},
+{
+"kind": "type",
+"lines": [
+"BEHIND A FENCE",
+"to go home after the war"
+],
+"size": 80,
+"marks": [],
+"t0": 1410.663,
+"t1": 1419.063,
+"beat": 112
+},
+{
+"kind": "type",
+"lines": [
+"AFTER ROOSEVELT'S DEATH:",
+"TRUMAN LETS THEM STAY"
+],
+"size": 74,
+"marks": [
+{
+"type": "underline",
+"words": "LETS THEM STAY",
+"at": 0.88
+}
+],
+"t0": 1419.063,
+"t1": 1425.043,
+"beat": 112
+},
+{
+"kind": "number",
+"text": "1",
+"kicker": "FREE PORT EVER OPENED",
+"t0": 1425.043,
+"t1": 1427.524,
+"beat": 112
+},
+{
+"kind": "number",
+"text": "FILE 5",
+"kicker": "WHAT HE BELIEVED",
+"t0": 1427.244,
+"t1": 1430.712,
+"beat": 113
+},
+{
+"kind": "film",
+"seg": "c_coast",
+"t0": 1430.432,
+"t1": 1435.372,
+"beat": 114,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 493,
+"desc": "Yalta coast and mountains"
+},
+{
+"kind": "film",
+"seg": "c_livadia",
+"t0": 1435.372,
+"t1": 1437.712,
+"beat": 114,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 432.5,
+"desc": "Livadia palace exterior",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "y_bigthree",
+"t0": 1437.712,
+"t1": 1442.756,
+"beat": 114,
+"src": "/dev/shm/fdr_src/yalta45.mp4",
+"ss": 168,
+"desc": "Churchill, Roosevelt, Stalin seated, Yalta",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "y_table",
+"t0": 1442.476,
+"t1": 1444.076,
+"beat": 115,
+"src": "/dev/shm/fdr_src/yalta45.mp4",
+"ss": 25,
+"desc": "conference table at Livadia, Yalta"
+},
+{
+"kind": "type",
+"lines": [
+"MINUTES: CHARLES BOHLEN",
+"American interpreter",
+"published by the State Department, 1955"
+],
+"size": 66,
+"marks": [
+{
+"type": "underline",
+"words": "Charles Bohlen",
+"at": 2.73
+},
+{
+"type": "highlight",
+"words": "1955",
+"at": 4.74
+}
+],
+"t0": 1444.076,
+"t1": 1454.33,
+"beat": 115
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/yalta922.png",
+"page": "yalta922",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.0253,
+0.1986,
+0.5004,
+0.3911
+],
+"at": 7.1
+},
+{
+"box": [
+0.4502,
+0.5316,
+1,
+0.7241
+],
+"at": 12.16
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.2253,
+0.2886,
+0.3004,
+0.3011
+],
+"at": 7.4
+},
+{
+"type": "circle",
+"box": [
+0.6502,
+0.6216,
+0.8232,
+0.6341
+],
+"at": 12.22
+}
+],
+"t0": 1454.05,
+"t1": 1472.983,
+"beat": 116
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/yalta922.png",
+"page": "yalta922",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.4502,
+0.5316,
+1,
+0.7241
+],
+"at": 0
+},
+{
+"box": [
+0.5424,
+0.6799,
+1,
+0.8764
+],
+"at": 2.6
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.7424,
+0.7699,
+0.9382,
+0.7864
+],
+"at": 2.9
+}
+],
+"cont": true,
+"t0": 1472.703,
+"t1": 1482.832,
+"beat": 117,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "y_group",
+"t0": 1482.552,
+"t1": 1484.852,
+"beat": 118,
+"src": "/dev/shm/fdr_src/yalta45.mp4",
+"ss": 234,
+"desc": "Big Three with advisers standing behind, Yalta"
+},
+{
+"kind": "type",
+"lines": [
+"THREE KINGS",
+"waiting in the Near East",
+"including IBN SAUD"
+],
+"size": 74,
+"marks": [
+{
+"type": "underline",
+"words": "IBN SAUD",
+"at": 2.74
+}
+],
+"t0": 1484.852,
+"t1": 1488.832,
+"beat": 118
+},
+{
+"kind": "film",
+"seg": "y_stalin",
+"t0": 1488.832,
+"t1": 1492.133,
+"beat": 118,
+"src": "/dev/shm/fdr_src/yalta45.mp4",
+"ss": 120,
+"desc": "Stalin with Molotov, Yalta"
+},
+{
+"kind": "map",
+"view": [
+118,
+38,
+146,
+56
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+132.93,
+48.79
+],
+"label": "Birobidzhan",
+"dx": 1,
+"at": 6.26
+}
+],
+"routes": [],
+"t0": 1491.853,
+"t1": 1504.373,
+"beat": 119
+},
+{
+"kind": "type",
+"lines": [
+"\"natural traders\"",
+"- Stalin, in the American minutes"
+],
+"size": 80,
+"marks": [],
+"t0": 1504.373,
+"t1": 1506.137,
+"beat": 119
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/yalta924.png",
+"page": "yalta924",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.3095,
+0.7128,
+0.7903,
+0.9053
+],
+"at": 3.76
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.5095,
+0.8028,
+0.5903,
+0.8153
+],
+"at": 4.06
+},
+{
+"type": "underline",
+"box": [
+0.5143,
+0.8398,
+0.7053,
+0.8551
+],
+"at": 9.1
+}
+],
+"t0": 1505.857,
+"t1": 1518.128,
+"beat": 120
+},
+{
+"kind": "type",
+"lines": [
+"A ZIONIST."
+],
+"size": 130,
+"marks": [],
+"t0": 1517.848,
+"t1": 1519.968,
+"beat": 121
+},
+{
+"kind": "map",
+"view": [
+20,
+26,
+46,
+48
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+34.16,
+44.5
+],
+"label": "Yalta",
+"dx": 1,
+"at": 0.08
+},
+{
+"ll": [
+32.4,
+30.35
+],
+"label": "Great Bitter Lake",
+"dx": -1,
+"at": 2.54
+}
+],
+"routes": [
+{
+"pts": [
+[
+34.16,
+44.5
+],
+[
+33.5,
+38
+],
+[
+32.4,
+30.35
+]
+],
+"dur": 1.4,
+"at": 1.66
+}
+],
+"t0": 1519.968,
+"t1": 1523.354,
+"beat": 121
+},
+{
+"kind": "film",
+"seg": "c_bitterlake",
+"t0": 1523.074,
+"t1": 1527.504,
+"beat": 122,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 803.1,
+"desc": "Great Bitter Lake, Egypt, from the air/shore"
+},
+{
+"kind": "film",
+"seg": "c_quincy",
+"t0": 1527.504,
+"t1": 1531.564,
+"beat": 122,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1381,
+"desc": "USS Quincy at anchor",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "c_fdr_saud",
+"t0": 1531.564,
+"t1": 1534.823,
+"beat": 122,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1290,
+"desc": "Roosevelt with King Ibn Saud on Quincy deck (colour)",
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/quincy2.png",
+"page": "quincy2",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.3527,
+0.2219,
+0.8845,
+0.4184
+],
+"at": 5.82
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.5527,
+0.3119,
+0.6845,
+0.3284
+],
+"at": 6.12
+},
+{
+"type": "underline",
+"box": [
+0.7655,
+0.3125,
+0.8164,
+0.325
+],
+"at": 7.36
+},
+{
+"type": "circle",
+"box": [
+0.6909,
+0.5176,
+0.8036,
+0.5301
+],
+"at": 11.1
+}
+],
+"t0": 1534.543,
+"t1": 1549.218,
+"beat": 123
+},
+{
+"kind": "doc",
+"src": "/dev/shm/fdr_docs/quincy2.png",
+"page": "quincy2",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.3527,
+0.2219,
+0.8845,
+0.4184
+],
+"at": 0
+},
+{
+"box": [
+0.0682,
+0.5577,
+0.6882,
+0.7536
+],
+"at": 2.16
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2682,
+0.6477,
+0.4882,
+0.6636
+],
+"at": 2.46
+},
+{
+"type": "underline",
+"box": [
+0.51,
+0.554,
+0.7191,
+0.571
+],
+"at": 6.06
+}
+],
+"cont": true,
+"t0": 1548.938,
+"t1": 1560.458,
+"beat": 124,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "c_alex",
+"t0": 1560.458,
+"t1": 1561.68,
+"beat": 124,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1453,
+"desc": "Alexandria harbour"
+},
+{
+"kind": "type",
+"lines": [
+"1 MARCH 1945",
+"REPORT TO CONGRESS"
+],
+"size": 84,
+"marks": [],
+"t0": 1561.4,
+"t1": 1568.26,
+"beat": 125
+},
+{
+"kind": "type",
+"lines": [
+"SPEAKING SITTING DOWN",
+"for the first time"
+],
+"size": 80,
+"marks": [],
+"t0": 1568.26,
+"t1": 1573.33,
+"beat": 125
+},
+{
+"kind": "type",
+"lines": [
+"\"about ten pounds of steel\"",
+"on his legs"
+],
+"size": 80,
+"marks": [],
+"t0": 1573.33,
+"t1": 1576.14,
+"beat": 125
+},
+{
+"kind": "film",
+"seg": "m_fdr_saud",
+"t0": 1576.14,
+"t1": 1584.72,
+"beat": 125,
+"src": "/dev/shm/fdr_src/mideast45.mp4",
+"ss": 143,
+"desc": "Roosevelt talks with Ibn Saud (United News)"
+},
+{
+"kind": "type",
+"lines": [
+"IBN SAUD: FIVE MINUTES",
+"> two or three dozen letters"
+],
+"size": 74,
+"marks": [],
+"t0": 1584.72,
+"t1": 1589.841,
+"beat": 125
+},
+{
+"kind": "film",
+"seg": "c_bigthree",
+"t0": 1589.561,
+"t1": 1592.521,
+"beat": 126,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 690,
+"desc": "Big Three seated in Livadia courtyard (colour)"
+},
+{
+"kind": "film",
+"seg": "c_saud_deck",
+"t0": 1592.521,
+"t1": 1594.721,
+"beat": 126,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 1008,
+"desc": "Saudi party and US officers on Quincy deck",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"SAME WEEK.",
+"SAME MAN."
+],
+"size": 110,
+"marks": [],
+"t0": 1594.721,
+"t1": 1597.314,
+"beat": 126
+},
+{
+"kind": "type",
+"lines": [
+"THE HABIT:",
+"tell each visitor",
+"what he hopes to hear"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "what he hopes to hear",
+"at": 7.68
+}
+],
+"t0": 1597.034,
+"t1": 1605.494,
+"beat": 127
+},
+{
+"kind": "film",
+"seg": "c_fdr_church2",
+"t0": 1605.494,
+"t1": 1607.895,
+"beat": 127,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2592,
+"desc": "Roosevelt and Churchill close"
+},
+{
+"kind": "type",
+"lines": [
+"THE VERDICT"
+],
+"size": 84,
+"marks": [],
+"t0": 1607.615,
+"t1": 1609.385,
+"beat": 128
+},
+{
+"kind": "film",
+"seg": "ch_speech",
+"t0": 1609.105,
+"t1": 1615.265,
+"beat": 129,
+"src": "/dev/shm/fdr_src/chautauqua36.mp4",
+"ss": 555.98,
+"desc": "Roosevelt speaking at Chautauqua, NY, 14 Aug 1936 (FDR Library, from Universal footage)"
+},
+{
+"kind": "type",
+"lines": [
+"A PATTERN"
+],
+"size": 120,
+"marks": [],
+"t0": 1615.265,
+"t1": 1616.727,
+"beat": 129
+},
+{
+"kind": "type",
+"lines": [
+"NOT A",
+"RACIAL ANTISEMITE"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "RACIAL ANTISEMITE",
+"at": 1.08
+}
+],
+"t0": 1616.447,
+"t1": 1620.487,
+"beat": 130
+},
+{
+"kind": "film",
+"seg": "mb_speak",
+"t0": 1620.487,
+"t1": 1625.487,
+"beat": 130,
+"src": "/dev/shm/fdr_src/morg_bonds.mp4",
+"ss": 23.14,
+"desc": "Henry Morgenthau Jr speaking to camera"
+},
+{
+"kind": "type",
+"lines": [
+"THE WAR REFUGEE BOARD:",
+"the only American agency",
+"created to rescue Jews"
+],
+"size": 70,
+"marks": [
+{
+"type": "highlight",
+"words": "created to rescue Jews",
+"at": 3.56
+}
+],
+"t0": 1625.487,
+"t1": 1630.6,
+"beat": 130
+},
+{
+"kind": "film",
+"seg": "c_fdr_church",
+"t0": 1630.32,
+"t1": 1633.96,
+"beat": 131,
+"src": "/dev/shm/fdr_src/crimea45.mp4",
+"ss": 2545,
+"desc": "Roosevelt and Churchill seated, press meeting, Casablanca"
+},
+{
+"kind": "type",
+"lines": [
+"too many Jews",
+"in a profession",
+"in a country"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "too many Jews",
+"at": 1.7
+}
+],
+"t0": 1633.96,
+"t1": 1639.12,
+"beat": 131
+},
+{
+"kind": "type",
+"lines": [
+"POLITICAL CAPITAL:",
+"spent only when",
+"doing nothing cost more"
+],
+"size": 74,
+"marks": [
+{
+"type": "underline",
+"words": "doing nothing cost more",
+"at": 4.52
+}
+],
+"t0": 1639.12,
+"t1": 1645.465,
+"beat": 131
+},
+{
+"kind": "type",
+"lines": [
+"GROTON",
+"HARVARD",
+"THE HUDSON VALLEY"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "GROTON",
+"at": 2.82
+},
+{
+"type": "underline",
+"words": "HARVARD",
+"at": 3.78
+},
+{
+"type": "underline",
+"words": "THE HUDSON VALLEY",
+"at": 5.64
+}
+],
+"t0": 1645.185,
+"t1": 1654.855,
+"beat": 132
+},
+{
+"kind": "type",
+"lines": [
+"welcome -",
+"but only in limited numbers"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "only in limited numbers",
+"at": 1.13
+}
+],
+"t0": 1654.855,
+"t1": 1657.585,
+"beat": 132
+},
+{
+"kind": "film",
+"seg": "hp_car",
+"t0": 1657.585,
+"t1": 1663.099,
+"beat": 132,
+"src": "/dev/shm/fdr_src/hydepark.mp4",
+"ss": 11.48,
+"desc": "Roosevelt greets neighbours from his car, Hyde Park, Nov 1940 (colour)"
+},
+{
+"kind": "type",
+"lines": [
+"NOT IN THE RECORD:",
+"wishing Jews harm",
+"celebrating their persecution",
+"approving of Nazi crimes"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "wishing Jews harm",
+"at": 7.12
+},
+{
+"type": "underline",
+"words": "celebrating their persecution",
+"at": 8.1
+},
+{
+"type": "underline",
+"words": "approving of Nazi crimes",
+"at": 10.58
+}
+],
+"t0": 1662.819,
+"t1": 1675.759,
+"beat": 133
+},
+{
+"kind": "type",
+"lines": [
+"\"understandable\"",
+"AND",
+"\"scarcely believe\""
+],
+"size": 84,
+"marks": [
+{
+"type": "circle",
+"words": "\"understandable\"",
+"at": 1.96
+},
+{
+"type": "circle",
+"words": "\"scarcely believe\"",
+"at": 5.92
+}
+],
+"t0": 1675.759,
+"t1": 1683.476,
+"beat": 133
+},
+{
+"kind": "type",
+"lines": [
+"HISTORIANS ARE STILL",
+"ARGUING"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "ARGUING",
+"at": 1.16
+}
+],
+"t0": 1683.196,
+"t1": 1689.224,
+"beat": 134
+},
+{
+"kind": "type",
+"lines": [
+"DAVID WYMAN",
+"The Abandonment of the Jews (1984)"
+],
+"size": 74,
+"marks": [
+{
+"type": "underline",
+"words": "The Abandonment of the Jews (1984)",
+"at": 3.56
+}
+],
+"t0": 1688.944,
+"t1": 1694.644,
+"beat": 135
+},
+{
+"kind": "type",
+"lines": [
+"BREITMAN & LICHTMAN",
+"FDR and the Jews (2013)",
+"neither villain nor hero"
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "neither villain nor hero",
+"at": 7.64
+}
+],
+"t0": 1694.644,
+"t1": 1707.172,
+"beat": 135
+},
+{
+"kind": "type",
+"lines": [
+"ONE LAST ENTRY"
+],
+"size": 110,
+"marks": [],
+"t0": 1706.892,
+"t1": 1710.543,
+"beat": 136
+},
+{
+"kind": "film",
+"seg": "f_train",
+"t0": 1710.263,
+"t1": 1717.123,
+"beat": 137,
+"src": "/dev/shm/fdr_src/funeral45.mp4",
+"ss": 85,
+"desc": "crowds as the funeral train passes, April 1945"
+},
+{
+"kind": "film",
+"seg": "f_caisson",
+"t0": 1717.123,
+"t1": 1721.493,
+"beat": 137,
+"src": "/dev/shm/fdr_src/funeral45.mp4",
+"ss": 199,
+"desc": "caisson procession past the White House",
+"tr": "cut"
+},
+{
+"kind": "number",
+"text": "12 YEARS",
+"kicker": "LONGER THAN ANY OTHER PRESIDENT",
+"t0": 1721.493,
+"t1": 1725.46,
+"beat": 137
+},
+{
+"kind": "type",
+"lines": [
+"12 APRIL 1945"
+],
+"size": 110,
+"marks": [],
+"t0": 1725.18,
+"t1": 1731.47,
+"beat": 138
+},
+{
+"kind": "map",
+"view": [
+5,
+47,
+16,
+55
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+10.73,
+50.83
+],
+"label": "Ohrdruf",
+"dx": 1,
+"at": 0.08
+}
+],
+"routes": [],
+"t0": 1731.47,
+"t1": 1737.36,
+"beat": 138
+},
+{
+"kind": "type",
+"lines": [
+"WHAT EISENHOWER",
+"PRIVATELY WROTE",
+"ABOUT THE JEWS"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "PRIVATELY WROTE",
+"at": 0.48
+}
+],
+"t0": 1737.36,
+"t1": 1743.613,
+"beat": 138
+}
+]
+}

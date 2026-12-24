@@ -67,4 +67,7 @@ SEG = {
  "ww_compiegne": ("worldwar2", 319, 374, "French surrender at Compiegne, June 1940"),
  # worldwar1 = gov.fdr.42.1
  "ww_rally":     ("worldwar1", 649, 700, "Nazi party rally, 1930s"),
+    "ch_speech": ("chautauqua36", 553.5, 670.5, "Roosevelt speaking at Chautauqua, NY, 14 Aug 1936 (FDR Library, from Universal footage)"),
+    "ch_crowd": ("chautauqua36", 43, 90, "audience at Chautauqua amphitheater, 1936"),
+    "hp_car": ("hydepark", 7.3, 72, "Roosevelt greets neighbours from his car, Hyde Park, Nov 1940 (colour)"),
 }
