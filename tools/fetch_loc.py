@@ -2,7 +2,7 @@
 usage: loc_fetch.py <queries.json {key: query}> <outdir>  -> writes outdir/loc.json {key:[{file,title,page,license,artist}]}"""
 import json, sys, os, re, time, urllib.request, urllib.parse
 from PIL import Image
-UA = {"User-Agent": "Mozilla/5.0 (documentary research)"}
+UA = {"User-Agent": "DocBot/1.0 (educational video research)"}
 OK = re.compile(r"/pnp/(ggbain|hec|npcc|cph|fsa|fsac|owi|matpc|det|ds|pga|stereo)/")
 CRED = {"ggbain": "Bain News Service / Library of Congress", "hec": "Harris & Ewing / Library of Congress",
         "npcc": "National Photo Company / Library of Congress", "matpc": "Matson Photo Service / Library of Congress"}
