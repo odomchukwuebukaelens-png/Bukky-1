@@ -58,5 +58,9 @@ Length 29:24 (VO 29:22). 346 shots on one continuous "desk world" camera journey
 - 6. Thumbnail is not templated: a dark palette with a calendar device and the portrait on the right. Golda's was a sepia crowd, a tilted print and a red bar.
 - 6. The description is written for this video, with real chapters, sources, film and photo credits, the illustrative-film note, the AI-voice line and the music credit. Audience: "No, not made for kids".
 
-## Final-file scan
-(filled in after the render)
+## Final-file scan (doctors_en.mp4)
+- File: HEVC 1920x1080, 30 fps, 29:22 (1761.7 s, equal to the VO), 142 MB, AAC audio.
+- Loudness: -16.4 LUFS integrated, LRA 4.2 LU.
+- Black: no black segments (0.5 s or longer).
+- Flicker: FIXED. The first scan found 60 white flashes of 1–3 frames, mostly at splices in the 1950s May Day crowd reel. They were a strobe risk (three in two seconds at 0:06–0:09). All 137 affected frames were replaced with the previous clean frame, so length and audio sync are unchanged. A re-scan of the final file found 0 flashes.
+- Contact sheets every 5 s: no portraits, slogans, weapons, logos, slates or legible signs.
