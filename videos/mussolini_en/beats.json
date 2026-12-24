@@ -1,82 +1,42 @@
 [
  {
   "id": 0,
-  "type": "foot",
+  "type": "photo",
   "params": {
-   "q": "Rome street 1943 morning"
+   "q": "Mussolini portrait"
   },
-  "text": "Rome. Saturday, the sixteenth of October 1943. It is just after five in the morning, and it is raining. In the narrow streets around the Portico of Octavia, the old Jewish quarter of the city, most families are still asleep."
+  "text": "In 1932, Benito Mussolini told a Jewish writer that antisemitism did not exist in Italy. Six years later, he threw every Jewish child out of Italy's state schools. And five years after that, his police were arresting Jews and handing them over to the trains for Auschwitz."
  },
  {
   "id": 1,
-  "type": "card",
-  "params": {},
-  "text": "Then the trucks arrive. German police seal off the streets. Men in grey uniforms go from door to door with lists of names and addresses."
+  "type": "foot",
+  "params": {
+   "q": "Mussolini speech balcony crowd"
+  },
+  "text": "So what did Mussolini really think about Jews? Was he a cynic who turned on them to please Hitler? Or a man who had disliked them all along, and only waited for the right moment?"
  },
  {
   "id": 2,
-  "type": "map",
-  "params": {
-   "v": "rome_1943"
-  },
-  "text": "By early afternoon, one thousand two hundred and fifty-nine people have been taken from their homes in Rome. Two days later, more than a thousand of them are put on a train at Tiburtina station. Its destination is Auschwitz."
+  "type": "card",
+  "params": {},
+  "text": "Italians still argue about it. So let's put him on trial, using his own words, his own signatures and the diaries of the men around him. You are the jury."
  },
  {
   "id": 3,
   "type": "card",
   "params": {},
-  "text": "Of the more than one thousand people on that train, sixteen came back. Fifteen men, and one woman."
- },
- {
-  "id": 4,
-  "type": "card",
-  "params": {},
-  "text": "Many others in the old quarter escaped that morning. Some hid on rooftops or in cellars. Some were warned by neighbours. Some were simply not at home. Remember that, too. It matters for the verdict."
- },
- {
-  "id": 5,
-  "type": "photo",
-  "params": {
-   "q": "Benito Mussolini portrait"
-  },
-  "text": "On the morning of that raid, Benito Mussolini was not in Rome. He was no longer the ruler of Italy in the way he had been for twenty years. And the men who knocked on those doors were German, not Italian."
- },
- {
-  "id": 6,
-  "type": "foot",
-  "params": {
-   "q": "Mussolini speech balcony crowd"
-  },
-  "text": "So here is the question this video will try to answer. What did Mussolini really think about Jews? Was he the man who led Italy's Jews to that train? Or, as some people still claim today, was he the dictator who protected them, until the Germans came and took them anyway?"
- },
- {
-  "id": 7,
-  "type": "card",
-  "params": {},
-  "text": "It is a question people still argue about, in Italy and outside it. So instead of a lecture, we are going to hold a trial."
- },
- {
-  "id": 8,
-  "type": "card",
-  "params": {},
-  "text": "Six exhibits. Three for the defence. Three for the prosecution. Each one is a real event, with dates, names and documents. And you are the jury."
- },
- {
-  "id": 9,
-  "type": "foot",
-  "params": {
-   "q": "Rome 1920s street crowd fascist"
-  },
-  "text": "The verdict comes at the end. But to understand the evidence, we first have to go back to a time when, for many Italian Jews, Mussolini did not look like a threat at all."
- },
- {
-  "id": 10,
-  "type": "card",
-  "params": {},
   "text": "Exhibit one. For the defence. The Jewish fascists."
  },
  {
-  "id": 11,
+  "id": 4,
+  "type": "foot",
+  "params": {
+   "q": "black shirts marching Italy 1922"
+  },
+  "text": "October 1922. Mussolini's Blackshirts march on Rome, and the king hands him power. According to the Italian historian Renzo De Felice, about two hundred and thirty of the men in that march were Jewish. How is that possible?"
+ },
+ {
+  "id": 5,
   "type": "map",
   "params": {
    "v": "italy_jews"
@@ -84,7 +44,7 @@
   "text": "In the early twentieth century, Italy had one of the smallest Jewish communities in Europe. About one Italian in a thousand was Jewish. Most lived in a handful of cities: Rome, Milan, Turin, Trieste, Florence, Venice and Ferrara."
  },
  {
-  "id": 12,
+  "id": 6,
   "type": "foot",
   "params": {
    "q": "Italian city street 1920s"
@@ -92,13 +52,13 @@
   "text": "And by the standards of the time, they were among the most integrated Jews anywhere. Italian Jews had fought in the wars that unified the country. They sat in parliament. Italy had already had a Jewish prime minister, Luigi Luzzatti, and a Jewish mayor of Rome, Ernesto Nathan."
  },
  {
-  "id": 13,
+  "id": 7,
   "type": "card",
   "params": {},
   "text": "In the First World War, thousands of Italian Jews served in the army. Many were officers. Many were decorated. Some came home convinced, like millions of other veterans, that the old liberal politicians had betrayed the victory."
  },
  {
-  "id": 14,
+  "id": 8,
   "type": "foot",
   "params": {
    "q": "Mussolini 1920s fascist rally black shirts"
@@ -106,39 +66,31 @@
   "text": "In March 1919, in Milan, a former socialist journalist named Benito Mussolini founded a new movement, the Fasci of Combat. Historians count several Jews among the men who joined it in its first days."
  },
  {
-  "id": 15,
-  "type": "foot",
-  "params": {
-   "q": "black shirts marching Italy 1922"
-  },
-  "text": "In October 1922, Mussolini's Blackshirts marched on Rome, and the king handed him power. According to the Italian historian Renzo De Felice, about two hundred and thirty Jews took part in that march."
- },
- {
-  "id": 16,
+  "id": 9,
   "type": "card",
   "params": {},
   "text": "They were not exceptions who had to hide what they were. Some of them rose high in the new regime."
  },
  {
-  "id": 17,
+  "id": 10,
   "type": "card",
   "params": {},
   "text": "Aldo Finzi, a Jewish aviator and war hero from the Veneto, became undersecretary at the Ministry of the Interior in Mussolini's very first government."
  },
  {
-  "id": 18,
+  "id": 11,
   "type": "card",
   "params": {},
   "text": "Guido Jung, a Jewish businessman from Palermo, was Mussolini's minister of finance from 1932 to 1935."
  },
  {
-  "id": 19,
+  "id": 12,
   "type": "card",
   "params": {},
   "text": "In Ferrara, the mayor appointed by the regime from 1926 was Renzo Ravenna, a Jewish lawyer and a close friend of one of Mussolini's most famous lieutenants."
  },
  {
-  "id": 20,
+  "id": 13,
   "type": "photo",
   "params": {
    "q": "Italo Balbo portrait"
@@ -146,7 +98,7 @@
   "text": "That lieutenant was Italo Balbo, the aviator who later led a squadron of seaplanes across the Atlantic to Chicago, and one of the most popular men in fascist Italy."
  },
  {
-  "id": 21,
+  "id": 14,
   "type": "foot",
   "params": {
    "q": "Balbo Chicago seaplanes 1933 crowd"
@@ -154,31 +106,31 @@
   "text": "When Balbo landed in Chicago in July 1933, he was greeted like a film star. Remember his name. He comes back later in this story, on the side you might not expect."
  },
  {
-  "id": 22,
+  "id": 15,
   "type": "card",
   "params": {},
   "text": "And in Turin there was Ettore Ovazza, a Jewish banker who was so devoted to the regime that in 1934 he founded a newspaper to prove that a Jew could be a perfect fascist. He called it Our Flag."
  },
  {
-  "id": 23,
+  "id": 16,
   "type": "card",
   "params": {},
   "text": "Then there was the woman closest to Mussolini in his rise to power."
  },
  {
-  "id": 24,
+  "id": 17,
   "type": "card",
   "params": {},
   "text": "Margherita Sarfatti came from a wealthy Jewish family in Venice. She was an art critic, a writer and, for many years, Mussolini's lover and adviser."
  },
  {
-  "id": 25,
+  "id": 18,
   "type": "card",
   "params": {},
   "text": "In 1925 and 1926, she published the first major biography of him. It was translated into many languages and helped make him famous abroad. It was called Dux."
  },
  {
-  "id": 26,
+  "id": 19,
   "type": "foot",
   "params": {
    "q": "Mussolini 1930s speech crowd"
@@ -186,19 +138,19 @@
   "text": "The defence argues that a man who surrounded himself with such people could not have been an enemy of the Jews. And it has more than names. It has his own words."
  },
  {
-  "id": 27,
+  "id": 20,
   "type": "card",
   "params": {},
   "text": "In 1932, the German Jewish writer Emil Ludwig held a long series of conversations with Mussolini in Rome. He published the conversations as a book."
  },
  {
-  "id": 28,
+  "id": 21,
   "type": "card",
   "params": {},
   "text": "In it, Mussolini told Ludwig that antisemitism did not exist in Italy, and that Italian Jews had shown themselves to be good citizens and brave soldiers."
  },
  {
-  "id": 29,
+  "id": 22,
   "type": "foot",
   "params": {
    "q": "Hitler 1933 rally Germany"
@@ -206,19 +158,19 @@
   "text": "A year later, Adolf Hitler came to power in Germany. And at first, Mussolini went out of his way to show that he was not Hitler."
  },
  {
-  "id": 30,
+  "id": 23,
   "type": "card",
   "params": {},
   "text": "In September 1934, in a speech in the southern city of Bari, he mocked the racial theories coming out of Germany."
  },
  {
-  "id": 31,
+  "id": 24,
   "type": "card",
   "params": {},
   "text": "Thirty centuries of history allow us to look with supreme pity on certain doctrines from beyond the Alps."
  },
  {
-  "id": 32,
+  "id": 25,
   "type": "photo",
   "params": {
    "q": "Chaim Weizmann portrait"
@@ -226,7 +178,7 @@
   "text": "He received the Zionist leader Chaim Weizmann more than once. And in 1934 he allowed a Zionist youth movement, Betar, to open a naval training school at Civitavecchia, on the coast north of Rome, to train future Jewish sailors."
  },
  {
-  "id": 33,
+  "id": 26,
   "type": "foot",
   "params": {
    "q": "Italy 1930s city street people"
@@ -234,19 +186,19 @@
   "text": "So that is exhibit one. Jewish founders. Jewish ministers. A Jewish biographer. And a dictator who said, on the record, that racism was a German disease."
  },
  {
-  "id": 34,
+  "id": 27,
   "type": "card",
   "params": {},
   "text": "But the prosecution has a question for the defence. If all of that was true in 1934, how do you explain what happened four years later?"
  },
  {
-  "id": 35,
+  "id": 28,
   "type": "card",
   "params": {},
   "text": "Exhibit two. For the prosecution. The manifesto."
  },
  {
-  "id": 36,
+  "id": 29,
   "type": "foot",
   "params": {
    "q": "Hitler Mussolini meeting 1937 Berlin"
@@ -254,7 +206,7 @@
   "text": "Between 1934 and 1938, the world around Mussolini changed. In 1935 he invaded Ethiopia, and the League of Nations turned against him. Hitler did not. In 1936 the two dictators announced what Mussolini called the Rome-Berlin Axis."
  },
  {
-  "id": 37,
+  "id": 30,
   "type": "foot",
   "params": {
    "q": "Mussolini Germany visit 1937 parade"
@@ -262,7 +214,7 @@
   "text": "In September 1937, Mussolini visited Germany. He was shown parades, factories and army manoeuvres. In May 1938, Hitler came to Rome and was given the same treatment in return."
  },
  {
-  "id": 38,
+  "id": 31,
   "type": "map",
   "params": {
    "v": "ethiopia_1937"
@@ -270,19 +222,19 @@
   "text": "But race had already entered Italian law before that, and not because of Germany. In April 1937, after the conquest of Ethiopia, a decree made it a crime for an Italian citizen in the colonies to live as husband or wife with an African. The regime was already teaching Italians that they were a race apart."
  },
  {
-  "id": 39,
+  "id": 32,
   "type": "card",
   "params": {},
   "text": "And on the fourteenth of July 1938, a Roman newspaper, the Giornale d'Italia, published a short document on its front page. It was presented as the work of a group of Italian university scientists."
  },
  {
-  "id": 40,
+  "id": 33,
   "type": "card",
   "params": {},
   "text": "It became known as the Manifesto of Race. It declared that the Italians were an Aryan race. And in its ninth point, it said that Jews did not belong to the Italian race."
  },
  {
-  "id": 41,
+  "id": 34,
   "type": "photo",
   "params": {
    "q": "Galeazzo Ciano portrait"
@@ -290,19 +242,19 @@
   "text": "The scientists' names were on it. But Mussolini's son-in-law and foreign minister, Galeazzo Ciano, kept a diary. And in his entry for that same day, Ciano wrote that Mussolini had told him he had written almost all of it himself."
  },
  {
-  "id": 42,
+  "id": 35,
   "type": "card",
   "params": {},
   "text": "That is the first piece of evidence for the prosecution. The idea that the race laws were forced on Mussolini by Berlin runs into a problem: the man who claimed authorship of the manifesto was Mussolini."
  },
  {
-  "id": 43,
+  "id": 36,
   "type": "card",
   "params": {},
   "text": "Six weeks later, on the twenty-second of August 1938, the government carried out a special census. Every Jew in Italy was to be counted, by name and address."
  },
  {
-  "id": 44,
+  "id": 37,
   "type": "map",
   "params": {
    "v": "italy_jews"
@@ -310,7 +262,7 @@
   "text": "The census counted about forty-seven thousand Jews, Italian and foreign. Roughly one person in a thousand. That list would matter enormously five years later, when other men came looking for those names."
  },
  {
-  "id": 45,
+  "id": 38,
   "type": "foot",
   "params": {
    "q": "Trieste 1938 crowd square speech"
@@ -318,43 +270,43 @@
   "text": "On the eighteenth of September 1938, Mussolini stood in front of a huge crowd in Trieste, a city with one of the oldest Jewish communities in Italy, and explained the new policy in public for the first time."
  },
  {
-  "id": 46,
+  "id": 39,
   "type": "card",
   "params": {},
   "text": "World Jewry, he said, had been an irreconcilable enemy of fascism for sixteen years."
  },
  {
-  "id": 47,
+  "id": 40,
   "type": "card",
   "params": {},
   "text": "Exhibit three. For the prosecution. The laws."
  },
  {
-  "id": 48,
+  "id": 41,
   "type": "card",
   "params": {},
   "text": "In September 1938, the first decrees arrived. Jewish children were expelled from state schools. Jewish teachers and professors were dismissed."
  },
  {
-  "id": 49,
+  "id": 42,
   "type": "card",
   "params": {},
   "text": "Foreign Jews were ordered to leave Italy within six months. Those who had become Italian citizens after 1919 lost their citizenship."
  },
  {
-  "id": 50,
+  "id": 43,
   "type": "card",
   "params": {},
   "text": "Even Jews who had been loyal party members were thrown out of the Fascist Party. Hundreds of families wrote to Mussolini personally, listing their war medals and the year they had joined, and asking to be spared."
  },
  {
-  "id": 51,
+  "id": 44,
   "type": "card",
   "params": {},
   "text": "On the sixth of October, the Grand Council of Fascism, the regime's highest body, approved a declaration on race. And there, for the first time, a few senior fascists objected."
  },
  {
-  "id": 52,
+  "id": 45,
   "type": "photo",
   "params": {
    "q": "Italo Balbo portrait"
@@ -362,13 +314,13 @@
   "text": "One of them was Italo Balbo, the friend of Ferrara's Jewish mayor. According to several accounts of that night, he argued against the measures. It changed nothing."
  },
  {
-  "id": 53,
+  "id": 46,
   "type": "card",
   "params": {},
   "text": "On the seventeenth of November 1938, the laws for the defence of the Italian race were signed. They banned marriages between Jews and other Italians. Jews could no longer serve in the army, work for the state, own large companies or land, or employ Italian servants."
  },
  {
-  "id": 54,
+  "id": 47,
   "type": "photo",
   "params": {
    "q": "Victor Emmanuel III king of Italy"
@@ -376,19 +328,19 @@
   "text": "The man who signed those laws, alongside Mussolini, was the king, Victor Emmanuel the Third."
  },
  {
-  "id": 55,
+  "id": 48,
   "type": "card",
   "params": {},
   "text": "There were exemptions. Families of men killed in war, war volunteers, and those who had joined the party early could apply to be classed as discriminated, which meant they were spared some of the rules. It still meant applying to the state to be treated as less Jewish."
  },
  {
-  "id": 56,
+  "id": 49,
   "type": "card",
   "params": {},
   "text": "The regime had a slogan for its new policy: discriminate, not persecute. The defence likes to quote it. The prosecution answers that a law which takes away a child's school, a father's job and a family's citizenship is already persecution, whatever it is called."
  },
  {
-  "id": 57,
+  "id": 50,
   "type": "foot",
   "params": {
    "q": "Italian classroom 1930s school children"
@@ -396,25 +348,25 @@
   "text": "What did that look like in a real life? In the autumn of 1938, Jewish children went back to school and were told they could not come in. Their communities set up their own schools, often with the very teachers who had just been fired."
  },
  {
-  "id": 58,
+  "id": 51,
   "type": "card",
   "params": {},
   "text": "Renzo Ravenna, the Jewish mayor of Ferrara, left office. Aldo Finzi, once a minister in Mussolini's government, was now officially a member of an inferior race. Ettore Ovazza, the banker who had founded a newspaper to prove a Jew could be a perfect fascist, had his answer."
  },
  {
-  "id": 59,
+  "id": 52,
   "type": "card",
   "params": {},
   "text": "Margherita Sarfatti, the woman who had written Mussolini's biography, left Italy. She would spend the war in South America."
  },
  {
-  "id": 60,
+  "id": 53,
   "type": "card",
   "params": {},
   "text": "Rita Levi-Montalcini, a young Jewish doctor in Turin, lost her university post. She built a small laboratory in her bedroom and carried on her research there. Decades later, in 1986, she won the Nobel Prize in medicine."
  },
  {
-  "id": 61,
+  "id": 54,
   "type": "photo",
   "params": {
    "q": "Enrico Fermi portrait"
@@ -422,13 +374,13 @@
   "text": "Enrico Fermi was not Jewish, but his wife Laura was. In December 1938, Fermi travelled to Stockholm to receive the Nobel Prize in physics. He did not go back to Italy. The family sailed on to New York."
  },
  {
-  "id": 62,
+  "id": 55,
   "type": "card",
   "params": {},
   "text": "And in Modena, on the twenty-ninth of November 1938, the Jewish publisher Angelo Fortunato Formiggini took his own life in protest at the laws."
  },
  {
-  "id": 63,
+  "id": 56,
   "type": "foot",
   "params": {
    "q": "Italian city street 1938 people"
@@ -436,31 +388,31 @@
   "text": "Thousands of Italian Jews left the country in the years that followed. Some converted. Most stayed, poorer, isolated and frightened, but still alive. That last detail matters for what comes next."
  },
  {
-  "id": 64,
+  "id": 57,
   "type": "card",
   "params": {},
   "text": "Now, the defence has a reply to all of this. And it is a serious one. Why did Mussolini do it at all?"
  },
  {
-  "id": 65,
+  "id": 58,
   "type": "card",
   "params": {},
   "text": "For decades, the most influential answer came from Renzo De Felice, the historian we met earlier. In his view, the race laws were mainly a matter of foreign policy, a price Mussolini chose to pay to align himself with Hitler."
  },
  {
-  "id": 66,
+  "id": 59,
   "type": "card",
   "params": {},
   "text": "But later historians found something awkward for that argument. Michele Sarfatti, who spent years studying the documents, found no evidence that Germany ever asked Italy to pass these laws."
  },
  {
-  "id": 67,
+  "id": 60,
   "type": "card",
   "params": {},
   "text": "And Giorgio Fabre, going through Mussolini's own writings, argued that hostility to Jews could be found in them long before 1938."
  },
  {
-  "id": 68,
+  "id": 61,
   "type": "foot",
   "params": {
    "q": "Mussolini speech 1930s crowd balcony"
@@ -468,19 +420,19 @@
   "text": "So the prosecution's case is this. Nobody forced Mussolini's hand. He wrote the manifesto. He ordered the census. He gave the speech. He signed the laws."
  },
  {
-  "id": 69,
+  "id": 62,
   "type": "card",
   "params": {},
   "text": "But the defence has not finished. Because in the next five years, something happened that almost nobody predicted. And it happened in places where Mussolini's soldiers were in charge."
  },
  {
-  "id": 70,
+  "id": 63,
   "type": "card",
   "params": {},
   "text": "Exhibit four. For the defence. The zones."
  },
  {
-  "id": 71,
+  "id": 64,
   "type": "foot",
   "params": {
    "q": "Italian troops marching 1940 war"
@@ -488,7 +440,7 @@
   "text": "In June 1940, Mussolini took Italy into the Second World War on Hitler's side. Within two years, Italian soldiers were occupying large parts of Europe: much of the Balkan coast, parts of Greece and, from November 1942, a large part of south-eastern France."
  },
  {
-  "id": 72,
+  "id": 65,
   "type": "map",
   "params": {
    "v": "italy_zones"
@@ -496,19 +448,19 @@
   "text": "And in those zones, something strange happened. Jews fled into them. Not out of them. Into them."
  },
  {
-  "id": 73,
+  "id": 66,
   "type": "card",
   "params": {},
   "text": "In Croatia, a pro-Nazi regime, the Ustaša, was killing Jews and Serbs on a huge scale. Jews who could reach the coastal areas held by the Italian army were, for the most part, not handed over."
  },
  {
-  "id": 74,
+  "id": 67,
   "type": "card",
   "params": {},
   "text": "This was not an army of saints. In the same years, the same Italian forces were burning villages and interning tens of thousands of Slovene and Croatian civilians in camps where many died. That makes what happened to the Jews in their zone even harder to explain."
  },
  {
-  "id": 75,
+  "id": 68,
   "type": "foot",
   "params": {
    "q": "Mussolini Hitler conference 1942"
@@ -516,25 +468,25 @@
   "text": "In the summer of 1942, Germany formally asked Rome to hand over the Jews in the Italian zone of Croatia. The request went all the way up to Mussolini."
  },
  {
-  "id": 76,
+  "id": 69,
   "type": "card",
   "params": {},
   "text": "And here, the prosecution stands up. Because we know what Mussolini wrote on that request. The historian Jonathan Steinberg published the document. On the twenty-first of August 1942, Mussolini wrote two words on it: nulla osta. No objection."
  },
  {
-  "id": 77,
+  "id": 70,
   "type": "card",
   "params": {},
   "text": "So why were those Jews not handed over? Because the generals and diplomats below Mussolini did not do it. They asked questions. They made lists. They moved the Jews into Italian camps, including one on the island of Rab, and they kept delaying."
  },
  {
-  "id": 78,
+  "id": 71,
   "type": "card",
   "params": {},
   "text": "In Steinberg's account, this was a quiet, collective refusal. Officers and officials sabotaged an order that their own leader had approved."
  },
  {
-  "id": 79,
+  "id": 72,
   "type": "map",
   "params": {
    "v": "italy_greece"
@@ -542,7 +494,7 @@
   "text": "In Greece it was the same story. In Thessaloniki, which was under German control, the Italian consul, Guelfo Zamboni, handed out papers declaring local Jews to be Italian, so the Germans could not deport them. In Athens and the Italian zone, Jews were left alone until the armistice."
  },
  {
-  "id": 80,
+  "id": 73,
   "type": "map",
   "params": {
    "v": "italy_france"
@@ -550,25 +502,25 @@
   "text": "The same thing happened in France. When the Italian army occupied the area around Nice, Jews from all over France crowded into it. The French police of the Vichy regime wanted to arrest them. The Italian authorities stopped them."
  },
  {
-  "id": 81,
+  "id": 74,
   "type": "card",
   "params": {},
   "text": "The Germans complained to Rome. In February 1943, Hitler's foreign minister, Joachim von Ribbentrop, came to Italy and pressed Mussolini in person."
  },
  {
-  "id": 82,
+  "id": 75,
   "type": "card",
   "params": {},
   "text": "According to Steinberg's account, Mussolini agreed to act, and then handed the matter to an Italian police official, Guido Lospinoso. Lospinoso went to Nice. And there, in practice, he did very little to help the Germans."
  },
  {
-  "id": 83,
+  "id": 76,
   "type": "card",
   "params": {},
   "text": "He worked with a Jewish banker from Modena, Angelo Donati, who had a plan to move thousands of Jews out of France, first into Italy and then, if possible, to North Africa."
  },
  {
-  "id": 84,
+  "id": 77,
   "type": "foot",
   "params": {
    "q": "Italy Surrenders 1943 celebration crowd"
@@ -576,25 +528,25 @@
   "text": "The plan ran out of time. On the eighth of September 1943, Italy announced that it had signed an armistice with the Allies. Within days, German troops took over the Italian zones. In Nice, the German hunt for Jews began almost at once."
  },
  {
-  "id": 85,
+  "id": 78,
   "type": "card",
   "params": {},
   "text": "So the defence asks you to weigh this. In the places where Italian soldiers ruled, Jews were safer than almost anywhere else in occupied Europe. That is a fact historians do not dispute."
  },
  {
-  "id": 86,
+  "id": 79,
   "type": "card",
   "params": {},
   "text": "And the prosecution asks you to weigh this. The man who wrote no objection on the German request was Mussolini. The people who saved those lives were the ones who ignored him."
  },
  {
-  "id": 87,
+  "id": 80,
   "type": "card",
   "params": {},
   "text": "Exhibit five. For the defence. The trains that did not leave."
  },
  {
-  "id": 88,
+  "id": 81,
   "type": "foot",
   "params": {
    "q": "Italy 1940s city street wartime"
@@ -602,13 +554,13 @@
   "text": "Here is the defence's strongest point. From 1938 until the summer of 1943, Mussolini's government took away Italian Jews' jobs, schools and rights. But it did not send them to the Nazi camps in the East."
  },
  {
-  "id": 89,
+  "id": 82,
   "type": "card",
   "params": {},
   "text": "While trains were leaving France, the Netherlands, Belgium and Greece for Auschwitz, no train carrying Jews left Italy for the camps while Mussolini was in power."
  },
  {
-  "id": 90,
+  "id": 83,
   "type": "map",
   "params": {
    "v": "ferramonti"
@@ -616,19 +568,19 @@
   "text": "Foreign Jews were interned when Italy entered the war. The largest camp was at Ferramonti di Tarsia, in Calabria, in the far south. By the time British troops reached it in September 1943, it held about two thousand people."
  },
  {
-  "id": 91,
+  "id": 84,
   "type": "card",
   "params": {},
   "text": "Survivors described Ferramonti as a hard place of poverty and boredom. But it had schools, a synagogue, weddings and concerts. And almost everyone in it survived the war."
  },
  {
-  "id": 92,
+  "id": 85,
   "type": "card",
   "params": {},
   "text": "The prosecution does not deny that. But it points out who put those people behind barbed wire in the first place. And that from 1942, Italian Jews were also called up for forced labour, digging and carrying for the state that had just declared them inferior."
  },
  {
-  "id": 93,
+  "id": 86,
   "type": "map",
   "params": {
    "v": "libya_giado"
@@ -636,7 +588,7 @@
   "text": "And in Italy's colony of Libya, in 1942, more than two thousand Jews were sent to a desert camp at Giado. Hundreds of them died there, most of them from typhus."
  },
  {
-  "id": 94,
+  "id": 87,
   "type": "foot",
   "params": {
    "q": "Rome July 1943 crowd street"
@@ -644,7 +596,7 @@
   "text": "Then, in July 1943, everything collapsed. The Allies landed in Sicily. Rome was bombed. And on the night of the twenty-fourth of July, the Grand Council of Fascism voted against Mussolini."
  },
  {
-  "id": 95,
+  "id": 88,
   "type": "photo",
   "params": {
    "q": "Victor Emmanuel III king of Italy"
@@ -652,7 +604,7 @@
   "text": "The next afternoon, the king received him, dismissed him, and had him arrested as he left. For a few weeks, the most powerful man in Italy was a prisoner."
  },
  {
-  "id": 96,
+  "id": 89,
   "type": "foot",
   "params": {
    "q": "Italy surrenders armistice 1943"
@@ -660,7 +612,7 @@
   "text": "Then came the armistice of the eighth of September, and the Germans moved in. On the twelfth of September, German paratroopers landed on the Gran Sasso, in the mountains of Abruzzo, and freed Mussolini from the hotel where he was being held."
  },
  {
-  "id": 97,
+  "id": 90,
   "type": "photo",
   "params": {
    "q": "Otto Skorzeny"
@@ -668,39 +620,59 @@
   "text": "He was flown to Germany to meet Hitler. And a few days later, he was put back in charge of a new state in northern Italy. It was based on the shores of Lake Garda, and it is remembered by the name of a small town there: Salò."
  },
  {
-  "id": 98,
+  "id": 91,
   "type": "map",
   "params": {
    "v": "rome_1943"
   },
-  "text": "Which brings us back to Rome, and the morning of the sixteenth of October. Three weeks before the raid, the German security police chief in Rome, Herbert Kappler, had summoned the leaders of the Jewish community. He demanded fifty kilograms of gold within thirty-six hours."
+  "text": "Now Rome. On the twenty-sixth of September 1943, the German security police chief in the city, Herbert Kappler, summoned the leaders of the Jewish community. He demanded fifty kilograms of gold within thirty-six hours."
  },
  {
-  "id": 99,
+  "id": 92,
   "type": "card",
   "params": {},
-  "text": "Romans, Jewish and not, brought rings, chains and watches. The gold was collected and handed over. The community believed it had bought its safety. On the sixteenth of October, it found out that it had not."
+  "text": "Romans, Jewish and not, brought rings, chains and watches. The gold was collected and handed over. The community believed it had bought its safety."
  },
  {
-  "id": 100,
+  "id": 93,
+  "type": "foot",
+  "params": {
+   "q": "Rome street 1943 morning"
+  },
+  "text": "Three weeks later, on Saturday the sixteenth of October, just after five in the morning, in the rain, German police sealed off the streets around the Portico of Octavia, the old Jewish quarter of Rome. They went from door to door with lists of names and addresses."
+ },
+ {
+  "id": 94,
+  "type": "card",
+  "params": {},
+  "text": "By early afternoon, one thousand two hundred and fifty-nine people had been taken from their homes. Two days later, more than a thousand of them were put on a train at Tiburtina station, bound for Auschwitz. Sixteen came back. Fifteen men, and one woman."
+ },
+ {
+  "id": 95,
+  "type": "card",
+  "params": {},
+  "text": "Many others in the old quarter escaped that morning. Some hid on rooftops or in cellars. Some were warned by neighbours. Some were simply not at home. Remember that. It matters for the verdict."
+ },
+ {
+  "id": 96,
   "type": "card",
   "params": {},
   "text": "The defence says that the raid on Rome was a German operation, ordered from Berlin, carried out by German police. And that is true."
  },
  {
-  "id": 101,
+  "id": 97,
   "type": "card",
   "params": {},
   "text": "But the prosecution has one exhibit left. And it shows what Mussolini's own new state did in the weeks after that train left Rome."
  },
  {
-  "id": 102,
+  "id": 98,
   "type": "card",
   "params": {},
   "text": "Exhibit six. For the prosecution. Salò."
  },
  {
-  "id": 103,
+  "id": 99,
   "type": "map",
   "params": {
    "v": "salo_1943"
@@ -708,25 +680,25 @@
   "text": "In November 1943, the leaders of Mussolini's new state met in the city of Verona. They drew up a programme for what they called the Italian Social Republic. It had eighteen points."
  },
  {
-  "id": 104,
+  "id": 100,
   "type": "card",
   "params": {},
   "text": "Point seven read: those who belong to the Jewish race are foreigners. During this war they belong to an enemy nationality."
  },
  {
-  "id": 105,
+  "id": 101,
   "type": "card",
   "params": {},
   "text": "Two weeks later, on the thirtieth of November 1943, Mussolini's interior minister, Guido Buffarini Guidi, sent out Police Order Number Five. All Jews, whatever their nationality, were to be arrested and sent to concentration camps. Their property was to be seized."
  },
  {
-  "id": 106,
+  "id": 102,
   "type": "card",
   "params": {},
   "text": "This order did not come from Berlin. It came from Mussolini's own government. And the police who carried it out were Italian."
  },
  {
-  "id": 107,
+  "id": 103,
   "type": "foot",
   "params": {
    "q": "Italian police carabinieri 1940s"
@@ -734,13 +706,13 @@
   "text": "Italian police, carabinieri and militiamen now went looking for Jews. And they had an advantage the Germans did not. They had the lists from the census of 1938, with names and addresses."
  },
  {
-  "id": 108,
+  "id": 104,
   "type": "card",
   "params": {},
   "text": "There were informers too. Neighbours, former colleagues, people who wanted a flat or a shop, or simply the reward that the Germans paid for every Jew handed over. Many arrests began with a letter or a phone call."
  },
  {
-  "id": 109,
+  "id": 105,
   "type": "map",
   "params": {
    "v": "fossoli"
@@ -748,55 +720,55 @@
   "text": "The Jews they arrested were taken to provincial camps, and then to a transit camp at Fossoli, near the town of Carpi in the north. Fossoli was run at first by Italians. From there, the trains went to Auschwitz."
  },
  {
-  "id": 110,
+  "id": 106,
   "type": "card",
   "params": {},
   "text": "In December 1943, a young chemist from Turin was captured in the mountains of the Aosta valley, where he had joined a small group of partisans. He told the militia that he was Jewish. He was sent to Fossoli."
  },
  {
-  "id": 111,
+  "id": 107,
   "type": "card",
   "params": {},
   "text": "In his book, he later described the last night at Fossoli before the train left. The mothers stayed up preparing food for the journey and washing their children's clothes, and hung the washing out on the wire to dry."
  },
  {
-  "id": 112,
+  "id": 108,
   "type": "card",
   "params": {},
   "text": "In February 1944, he was put on a train to Auschwitz with about six hundred and fifty other Jews. His name was Primo Levi. He survived, and his book about Auschwitz, If This Is a Man, became one of the most important testimonies of the Holocaust."
  },
  {
-  "id": 113,
+  "id": 109,
   "type": "card",
   "params": {},
   "text": "On the thirtieth of January 1944, a thirteen-year-old girl from Milan was put on a train at Milan Central Station, from a platform underneath the main hall that was used for mail wagons. Her name was Liliana Segre."
  },
  {
-  "id": 114,
+  "id": 110,
   "type": "card",
   "params": {},
   "text": "She came back. Most of the people on that train did not. In 2018, Liliana Segre was appointed a senator for life of the Italian Republic."
  },
  {
-  "id": 115,
+  "id": 111,
   "type": "card",
   "params": {},
   "text": "And the men from exhibit one? Ettore Ovazza, the banker who had founded a newspaper to prove a Jew could be a perfect fascist, was murdered by the SS with his family in October 1943, near Lake Maggiore."
  },
  {
-  "id": 116,
+  "id": 112,
   "type": "card",
   "params": {},
   "text": "Aldo Finzi, once a minister in Mussolini's first government, had joined the resistance. In March 1944, he was among the three hundred and thirty-five men killed by the Germans at the Ardeatine Caves outside Rome."
  },
  {
-  "id": 117,
+  "id": 113,
   "type": "card",
   "params": {},
   "text": "Renzo Ravenna, the Jewish mayor of Ferrara, escaped to Switzerland with his family and survived. Many of the Jews of Ferrara did not."
  },
  {
-  "id": 118,
+  "id": 114,
   "type": "foot",
   "params": {
    "q": "northern Italy 1944 town street"
@@ -804,13 +776,13 @@
   "text": "In total, according to the research of the historian Liliana Picciotto, more than seven thousand Jews living in Italy were killed in the Holocaust. Most of them were murdered at Auschwitz."
  },
  {
-  "id": 119,
+  "id": 115,
   "type": "card",
   "params": {},
   "text": "But here is the final fact the defence wants you to hear. About four out of five Jews in Italy survived the war. That is one of the highest survival rates in occupied Europe."
  },
  {
-  "id": 120,
+  "id": 116,
   "type": "foot",
   "params": {
    "q": "Italian village countryside 1940s"
@@ -818,19 +790,19 @@
   "text": "How? Because thousands of ordinary Italians hid them. Priests, nuns, farmers, neighbours, policemen who looked the other way. Convents and monasteries in Rome alone sheltered thousands. Italians have been honoured as Righteous Among the Nations at Yad Vashem in Israel, in their hundreds."
  },
  {
-  "id": 121,
+  "id": 117,
   "type": "card",
   "params": {},
   "text": "Even the Germans noticed. After the raid on Rome, the German police reported to Berlin that the Italian population had shown what they called passive resistance, and that some people had tried to hide Jews in their own homes."
  },
  {
-  "id": 122,
+  "id": 118,
   "type": "card",
   "params": {},
   "text": "But notice who those rescuers were. They were not Mussolini. They were, very often, people defying the laws of his state."
  },
  {
-  "id": 123,
+  "id": 119,
   "type": "foot",
   "params": {
    "q": "Italian partisans 1945 liberation"
@@ -838,61 +810,61 @@
   "text": "Mussolini's own story ended in April 1945. With the Allies breaking through in the north, he tried to escape towards the Swiss border with a German column. On the twenty-seventh of April, partisans stopped the convoy near the village of Dongo, on Lake Como, and recognised him."
  },
  {
-  "id": 124,
+  "id": 120,
   "type": "card",
   "params": {},
   "text": "The next day, he was shot, together with his companion Claretta Petacci. He was sixty-one years old."
  },
  {
-  "id": 125,
+  "id": 121,
   "type": "card",
   "params": {},
   "text": "Very few of the Italians who had carried out his racial policies were ever punished. In June 1946, the new Italian republic passed a broad amnesty for crimes of the fascist period. Most of the officials, police and militiamen of Salò went back to ordinary life."
  },
  {
-  "id": 126,
+  "id": 122,
   "type": "card",
   "params": {},
   "text": "So, members of the jury. You have heard six exhibits. Let us go through them one last time."
  },
  {
-  "id": 127,
+  "id": 123,
   "type": "card",
   "params": {},
   "text": "For the defence. Exhibit one: in the 1920s and early 1930s, Jews were founders, ministers and leading figures of fascism, and Mussolini publicly mocked German racism."
  },
  {
-  "id": 128,
+  "id": 124,
   "type": "card",
   "params": {},
   "text": "Exhibit four: in the Italian-occupied zones of France, Croatia and Greece, Jews were protected from the Germans."
  },
  {
-  "id": 129,
+  "id": 125,
   "type": "card",
   "params": {},
   "text": "Exhibit five: while Mussolini ruled Italy, no train took Italian Jews to the death camps."
  },
  {
-  "id": 130,
+  "id": 126,
   "type": "card",
   "params": {},
   "text": "For the prosecution. Exhibit two: in 1938 Mussolini launched a racial campaign, and by his own private admission, wrote most of its manifesto himself."
  },
  {
-  "id": 131,
+  "id": 127,
   "type": "card",
   "params": {},
   "text": "Exhibit three: the race laws of 1938 drove Jews out of schools, jobs, the army and public life, and were imposed without any demand from Germany that historians have been able to find."
  },
  {
-  "id": 132,
+  "id": 128,
   "type": "card",
   "params": {},
   "text": "Exhibit six: in late 1943, Mussolini's new state declared all Jews enemies, ordered their arrest, and its police handed them to the trains that went to Auschwitz."
  },
  {
-  "id": 133,
+  "id": 129,
   "type": "foot",
   "params": {
    "q": "Mussolini speech balcony crowd"
@@ -900,31 +872,31 @@
   "text": "Now look closely at the defence's exhibits. Exhibit one describes a time before he turned. Exhibits four and five are about lives saved by Italian officers, officials and ordinary people, often against Mussolini's wishes, or in spite of a signature he had already given."
  },
  {
-  "id": 134,
+  "id": 130,
   "type": "card",
   "params": {},
   "text": "Now look at the prosecution's. The manifesto, the census, the laws, the order of November 1943. Every one of them carries his name."
  },
  {
-  "id": 135,
+  "id": 131,
   "type": "card",
   "params": {},
   "text": "The historians whose work this trial was built on disagree about many things. Why he did it. When the hatred began. How much he cared. But on the record itself, most of them agree."
  },
  {
-  "id": 136,
+  "id": 132,
   "type": "card",
   "params": {},
   "text": "So what did Mussolini really think about Jews? His words changed with his interests: friendly in 1932, mocking Hitler's racism in 1934, calling world Jewry an irreconcilable enemy in 1938. What did not change, once he had chosen, was what he signed."
  },
  {
-  "id": 137,
+  "id": 133,
   "type": "card",
   "params": {},
   "text": "The best that can be said for Mussolini is that, for most of his rule, he did not want the Jews of Italy dead. The worst that must be said is that when the moment came, he gave his name to the laws and the lists that helped the killers find them."
  },
  {
-  "id": 138,
+  "id": 134,
   "type": "foot",
   "params": {
    "q": "Rome street 1944 people"
@@ -932,13 +904,13 @@
   "text": "The myth that Italians were good people led astray by Hitler, and that Mussolini himself was never really an antisemite, survived for decades after the war. It survives today. The evidence in this trial does not support it."
  },
  {
-  "id": 139,
+  "id": 135,
   "type": "card",
   "params": {},
   "text": "The verdict, as promised, is yours. But before you give it, there is one more person you should hear from."
  },
  {
-  "id": 140,
+  "id": 136,
   "type": "map",
   "params": {
    "v": "rome_1943"
@@ -946,19 +918,19 @@
   "text": "Settimia Spizzichino was twenty-two years old on the morning of the sixteenth of October 1943. She was taken from her home in the old Jewish quarter of Rome and put on that train to Auschwitz."
  },
  {
-  "id": 141,
+  "id": 137,
   "type": "card",
   "params": {},
   "text": "She was the one woman among the sixteen who came back. She spent the rest of her life telling Italian schoolchildren what had happened."
  },
  {
-  "id": 142,
+  "id": 138,
   "type": "card",
   "params": {},
   "text": "She died in the year 2000. But the questions the children asked her were, in the end, the same questions you have just been asked."
  },
  {
-  "id": 143,
+  "id": 139,
   "type": "foot",
   "params": {
    "q": "Rome 1944 street people"
@@ -966,7 +938,7 @@
   "text": "Who sent the train? Who wrote the lists? Who signed the laws? And who decided, when the trucks came, to hide a neighbour instead?"
  },
  {
-  "id": 144,
+  "id": 140,
   "type": "card",
   "params": {},
   "text": "The court is adjourned."
