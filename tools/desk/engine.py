@@ -680,8 +680,9 @@ def main():
                            "-crf", "14" if scale == 1.0 else "23", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for p in range(p0, p1):
         fr = sc.frame(p).tobytes()
-        ff.stdin.write(fr)
-        ff.stdin.write(fr)                                  # on twos
+        # 12 poses/s on a 30 fps timeline: each pose holds for 3, 2, 3, 2... frames (exact 2.5 average)
+        for _ in range(3 if p % 2 == 0 else 2):
+            ff.stdin.write(fr)
         if p % 120 == 0:
             print(f"pose {p}/{p1}", flush=True)
     ff.stdin.close()
