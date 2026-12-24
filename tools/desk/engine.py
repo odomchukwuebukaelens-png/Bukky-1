@@ -118,12 +118,31 @@ class Item:
             self.content = np.ones((fh + 2 * b, fw + 2 * b, 3), np.float32) * PAPER
             self.world_h = 1000.0
         elif k == "map":
-            self.sheet = geo.MapSheet(s["view"], w=s.get("px", 2400), seed=seed)
+            lo0, la0, lo1, la1 = s["view"]
+            kk = math.cos(math.radians((la0 + la1) / 2))
+            asp = (lo1 - lo0) * kk / (la1 - la0)
+            if asp < 16 / 9:                                   # too tall: widen longitude
+                ex = ((la1 - la0) * 16 / 9 / kk - (lo1 - lo0)) / 2
+                lo0, lo1 = lo0 - ex, lo1 + ex
+            else:                                              # too wide: add latitude
+                ex = ((lo1 - lo0) * kk * 9 / 16 - (la1 - la0)) / 2
+                la0, la1 = la0 - ex, la1 + ex
+            self.sheet = geo.MapSheet([lo0, la0, lo1, la1], w=s.get("px", 2400), seed=seed)
             self.content = self.sheet.base.copy()
-            self.world_h = s.get("world_h", 1000.0 * min(1.0, self.sheet.h / self.sheet.w * 1.9))
+            self.world_h = s.get("world_h", 1000.0)
             self.labels = {}
         elif k in ("type", "number"):
             self.content, self.word_boxes = render_card(s, seed)
+            for m in s.get("marks", []):
+                if "words" in m and "box" not in m:
+                    bs, used = [], set()
+                    for wd in m["words"].lower().split():
+                        key = wd.strip(".,;:!?\"'")
+                        cand = self.word_boxes.get(key)
+                        if not cand:
+                            raise SystemExit(f"word {wd!r} not on card {s.get('lines')}")
+                        bs.append(cand[0])
+                    m["box"] = [min(b[0] for b in bs), min(b[1] for b in bs), max(b[2] for b in bs), max(b[3] for b in bs)]
             self.world_h = s.get("world_h", 620.0 if k == "type" else 700.0)
         else:
             raise SystemExit("unknown kind " + k)
@@ -230,7 +249,13 @@ class Item:
                 spot = sp
         key = spot["id"] if spot else None
         if key not in self.labels:
-            self.labels[key] = self.sheet.spotlight(key) if (key or s.get("spots")) else self.sheet.base
+            if key or s.get("spots"):
+                lit = self.sheet.spotlight(key)
+                if spot is not None and not spot.get("label"):      # quiet context tint, not a red slab
+                    lit = lit * 0.35 + self.sheet.spotlight(None) * 0.65
+                self.labels[key] = lit
+            else:
+                self.labels[key] = self.sheet.base
         img = self.labels[key].copy()
         sh = self.sheet
         if spot and spot.get("label"):
@@ -238,7 +263,7 @@ class Item:
                 cx, cy = sh.xy(spot["lab_ll"])[0]
             else:
                 cx, cy = sh.centroid(spot["id"])
-            lab = geo.serif_label(spot["label"], int(sh.w * 0.034))
+            lab = geo.serif_label(spot["label"], int(sh.w * 0.05))
             paste(img, lab, cx - lab.shape[1] / 2, cy - lab.shape[0] / 2)
         for r in s.get("routes", []):
             if t > r["at"]:
@@ -255,11 +280,11 @@ class Item:
         for p in s.get("pins", []):
             if t > p["at"]:
                 x, y = sh.xy(p["ll"])[0]
-                rr = max(6, int(sh.w * 0.006))
+                rr = max(8, int(sh.w * 0.008))
                 cv2.circle(img, (int(x), int(y)), rr, (0.12, 0.1, 0.62), -1, cv2.LINE_AA)
                 cv2.circle(img, (int(x), int(y)), rr, (0.1, 0.08, 0.08), 2, cv2.LINE_AA)
                 if p.get("label"):
-                    lab = geo.serif_label(p["label"], int(sh.w * 0.021), font="DMSerifDisplay-Italic.ttf")
+                    lab = geo.serif_label(p["label"], int(sh.w * 0.036), font="DMSerifDisplay-Italic.ttf")
                     dx = p.get("dx", 1)
                     paste(img, lab, x + rr + 6 if dx > 0 else x - rr - 6 - lab.shape[1], y - lab.shape[0] / 2)
         return img
@@ -405,6 +430,8 @@ class Scene:
                 self.items[i] = it0
             it = self.item(i)
             it.pos, it.rot = self.positions[i], self.rots[i]
+            for k in [k for k in self.items if k < i]:
+                del self.items[k]
             prev = it
             rest = it.view_pose((s.get("views") or [{"box": None}])[0]["box"], s.get("fill", 0.9 if s["kind"] != "film" else 0.97))
             t0 = s["t0"]

@@ -1,0 +1,5638 @@
+{
+"duration": 1648.63,
+"shots": [
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/mu_mezzobusto.jpg",
+"photo": "mu_mezzobusto",
+"focus": {
+"box": [
+0.25,
+0.08,
+0.75,
+0.55
+],
+"at": 2.78
+},
+"t0": 0.0,
+"t1": 7.46,
+"beat": 0
+},
+{
+"kind": "doc",
+"src": "/dev/shm/mu_docs/p209-01.png",
+"page": "209_1",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.4393,
+0.1989,
+0.576,
+0.2097
+],
+"at": 0.02
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.4393,
+0.1989,
+0.576,
+0.2097
+],
+"at": 3.68
+}
+],
+"t0": 7.46,
+"t1": 12.18,
+"beat": 0
+},
+{
+"kind": "map",
+"view": [
+2,
+36,
+26,
+54
+],
+"spots": [
+{
+"id": "380",
+"label": "ITALY",
+"at": 0.0
+}
+],
+"pins": [
+{
+"ll": [
+12.5,
+41.9
+],
+"label": "Rome",
+"dx": 1,
+"at": 1.76
+},
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": -1,
+"at": 4.32
+}
+],
+"routes": [
+{
+"pts": [
+[
+12.5,
+41.9
+],
+[
+11.3,
+46.5
+],
+[
+14.5,
+48.5
+],
+[
+19.2,
+50.03
+]
+],
+"dur": 1.6,
+"at": 3.36
+}
+],
+"t0": 12.18,
+"t1": 18.398,
+"beat": 0
+},
+{
+"kind": "film",
+"seg": "speech_white",
+"t0": 18.118,
+"t1": 21.518,
+"beat": 1,
+"src": "/dev/shm/mu_src/muobit45.mp4",
+"ss": 3.2,
+"desc": "Mussolini speaking, white uniform (Universal, 1945 obituary reel)"
+},
+{
+"kind": "film",
+"seg": "walk_hitler",
+"t0": 21.518,
+"t1": 24.378,
+"beat": 1,
+"src": "/dev/shm/mu_src/muobit45.mp4",
+"ss": 15.2,
+"desc": "Mussolini walking with Hitler",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "duce_close",
+"t0": 24.378,
+"t1": 29.135,
+"beat": 1,
+"src": "/dev/shm/mu_src/duce33.mp4",
+"ss": 60.2,
+"desc": "Mussolini close-ups with Blackshirts, 1933 (Prelinger)",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DID MUSSOLINI",
+"REALLY THINK",
+"ABOUT JEWS?"
+],
+"size": 78,
+"marks": [
+{
+"type": "highlight",
+"words": "REALLY THINK",
+"at": 1.52
+}
+],
+"t0": 28.855,
+"t1": 33.315,
+"beat": 2
+},
+{
+"kind": "type",
+"lines": [
+"THE EVIDENCE:",
+"his own words",
+"his own signatures",
+"the diaries of the men around him"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "words",
+"at": 0.82
+},
+{
+"type": "underline",
+"words": "signatures",
+"at": 1.86
+},
+{
+"type": "underline",
+"words": "diaries",
+"at": 3.32
+}
+],
+"t0": 33.315,
+"t1": 40.578,
+"beat": 2
+},
+{
+"kind": "number",
+"text": "EXHIBIT 1",
+"kicker": "FOR THE DEFENCE: THE JEWISH FASCISTS",
+"t0": 40.298,
+"t1": 45.099,
+"beat": 3
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/march_rome22.jpg",
+"photo": "march_rome22",
+"focus": {
+"box": [
+0.2,
+0.15,
+0.8,
+0.7
+],
+"at": 4.6
+},
+"t0": 44.819,
+"t1": 51.139,
+"beat": 4
+},
+{
+"kind": "film",
+"seg": "prel_march",
+"t0": 51.139,
+"t1": 54.319,
+"beat": 4,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 480.2,
+"desc": "Blackshirt columns march"
+},
+{
+"kind": "number",
+"text": "230",
+"kicker": "JEWS IN THE MARCH ON ROME (DE FELICE)",
+"t0": 54.319,
+"t1": 59.624,
+"beat": 4
+},
+{
+"kind": "map",
+"view": [
+5.5,
+36.0,
+19.5,
+47.6
+],
+"spots": [
+{
+"id": "380",
+"label": "ITALY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+12.5,
+41.9
+],
+"label": "Rome",
+"dx": 1,
+"at": 10.74
+},
+{
+"ll": [
+9.19,
+45.46
+],
+"label": "Milan",
+"dx": 1,
+"at": 11.52
+},
+{
+"ll": [
+7.69,
+45.07
+],
+"label": "Turin",
+"dx": -1,
+"at": 12.24
+},
+{
+"ll": [
+13.78,
+45.65
+],
+"label": "Trieste",
+"dx": 1,
+"at": 12.84
+},
+{
+"ll": [
+11.26,
+43.77
+],
+"label": "Florence",
+"dx": 1,
+"at": 13.52
+},
+{
+"ll": [
+12.33,
+45.44
+],
+"label": "Venice",
+"dx": -1,
+"at": 14.28
+},
+{
+"ll": [
+11.62,
+44.84
+],
+"label": "Ferrara",
+"dx": 1,
+"at": 14.88
+}
+],
+"routes": [],
+"t0": 59.344,
+"t1": 75.43,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"AMONG THE MOST INTEGRATED",
+"JEWS IN EUROPE",
+"they fought in the wars",
+"that unified Italy"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "INTEGRATED",
+"at": 3.46
+},
+{
+"type": "underline",
+"words": "unified Italy",
+"at": 7.52
+}
+],
+"t0": 75.15,
+"t1": 84.19,
+"beat": 6
+},
+{
+"kind": "film",
+"seg": "montecitorio",
+"t0": 84.19,
+"t1": 85.51,
+"beat": 6,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 780.2,
+"desc": "Palazzo Montecitorio, the Italian parliament"
+},
+{
+"kind": "type",
+"lines": [
+"LUIGI LUZZATTI",
+"prime minister, 1910",
+"",
+"ERNESTO NATHAN",
+"mayor of Rome, 1907"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "LUIGI LUZZATTI",
+"at": 3.65
+},
+{
+"type": "underline",
+"words": "ERNESTO NATHAN",
+"at": 6.14
+}
+],
+"t0": 85.51,
+"t1": 92.777,
+"beat": 6
+},
+{
+"kind": "number",
+"text": "1915-1918",
+"kicker": "THOUSANDS OF ITALIAN JEWS IN UNIFORM",
+"t0": 92.497,
+"t1": 100.317,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"\"A MUTILATED VICTORY\"",
+"the cry of the angry veterans"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "MUTILATED VICTORY",
+"at": 4.88
+}
+],
+"t0": 100.317,
+"t1": 106.937,
+"beat": 7
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/mu_psi.jpg",
+"photo": "mu_psi",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": 3.82
+},
+"t0": 106.657,
+"t1": 112.457,
+"beat": 8
+},
+{
+"kind": "film",
+"seg": "fascio_torino",
+"t0": 112.457,
+"t1": 116.357,
+"beat": 8,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 883.7,
+"desc": "speaker under the banner 'Fascio di Combattimento Torino'"
+},
+{
+"kind": "type",
+"lines": [
+"MILAN, 23 MARCH 1919",
+"Fasci Italiani di Combattimento"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "Combattimento",
+"at": 2.54
+}
+],
+"t0": 116.357,
+"t1": 120.992,
+"beat": 8
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/mu_blackshirts.jpg",
+"photo": "mu_blackshirts",
+"t0": 120.712,
+"t1": 126.453,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"ALDO FINZI",
+"aviator, war hero",
+"Undersecretary of the Interior",
+"Mussolini's first government, 1922"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "FINZI",
+"at": 0.86
+},
+{
+"type": "underline",
+"words": "Undersecretary",
+"at": 4.82
+}
+],
+"t0": 126.173,
+"t1": 133.413,
+"beat": 10
+},
+{
+"kind": "film",
+"seg": "prel_tophat",
+"t0": 133.413,
+"t1": 135.989,
+"beat": 10,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 486.2,
+"desc": "Mussolini in morning dress, early 1920s"
+},
+{
+"kind": "type",
+"lines": [
+"GUIDO JUNG",
+"businessman, Palermo",
+"Minister of Finance",
+"1932-1935"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "JUNG",
+"at": 0.86
+},
+{
+"type": "highlight",
+"words": "Minister of Finance",
+"at": 4.38
+}
+],
+"t0": 135.709,
+"t1": 143.984,
+"beat": 11
+},
+{
+"kind": "map",
+"view": [
+9.0,
+43.3,
+14.0,
+46.4
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+11.62,
+44.84
+],
+"label": "Ferrara",
+"dx": 1,
+"at": 0.94
+}
+],
+"routes": [],
+"t0": 143.704,
+"t1": 148.084,
+"beat": 12
+},
+{
+"kind": "type",
+"lines": [
+"RENZO RAVENNA",
+"lawyer",
+"mayor (podesta) of Ferrara",
+"from 1926"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "RAVENNA",
+"at": 0.56
+},
+{
+"type": "underline",
+"words": "Ferrara",
+"at": 1.68
+}
+],
+"t0": 148.084,
+"t1": 154.278,
+"beat": 12
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/balbo.jpg",
+"photo": "balbo",
+"focus": {
+"box": [
+0.25,
+0.05,
+0.75,
+0.5
+],
+"at": 2.78
+},
+"t0": 153.998,
+"t1": 158.258,
+"beat": 13
+},
+{
+"kind": "film",
+"seg": "seaplanes",
+"t0": 158.258,
+"t1": 160.578,
+"beat": 13,
+"src": "/dev/shm/mu_src/balbo33.mp4",
+"ss": 7.4,
+"desc": "Balbo's seaplanes in formation, 1933"
+},
+{
+"kind": "film",
+"seg": "balbo_lake",
+"t0": 160.578,
+"t1": 164.467,
+"beat": 13,
+"src": "/dev/shm/mu_src/balbo33.mp4",
+"ss": 22.0,
+"desc": "Balbo's seaplanes over Lake Michigan, Chicago 1933",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "chicago_crowd",
+"t0": 164.187,
+"t1": 170.227,
+"beat": 14,
+"src": "/dev/shm/mu_src/balbo33.mp4",
+"ss": 42.2,
+"desc": "crowds in Chicago greet Balbo, 1933"
+},
+{
+"kind": "type",
+"lines": [
+"REMEMBER THIS NAME:",
+"ITALO BALBO"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "BALBO",
+"at": 0.54
+}
+],
+"t0": 170.227,
+"t1": 175.335,
+"beat": 14
+},
+{
+"kind": "map",
+"view": [
+5.5,
+43.6,
+10.5,
+46.6
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+7.69,
+45.07
+],
+"label": "Turin",
+"dx": 1,
+"at": 0.76
+}
+],
+"routes": [],
+"t0": 175.055,
+"t1": 178.315,
+"beat": 15
+},
+{
+"kind": "type",
+"lines": [
+"ETTORE OVAZZA",
+"banker, Turin",
+"1934: founds the newspaper",
+"LA NOSTRA BANDIERA",
+"(\"Our Flag\")"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "OVAZZA",
+"at": 0.24
+}
+],
+"t0": 178.315,
+"t1": 179.655,
+"beat": 15
+},
+{
+"kind": "film",
+"seg": "prel_bikes",
+"t0": 179.655,
+"t1": 183.035,
+"beat": 15,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 468.2,
+"desc": "Blackshirts marching"
+},
+{
+"kind": "type",
+"lines": [
+"1934: LA NOSTRA BANDIERA",
+"(\"Our Flag\")",
+"a Jew can be",
+"a perfect fascist"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "NOSTRA BANDIERA",
+"at": 0.62
+},
+{
+"type": "underline",
+"words": "perfect fascist",
+"at": 2.92
+}
+],
+"t0": 183.035,
+"t1": 190.096,
+"beat": 15
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/mu_fez.jpg",
+"photo": "mu_fez",
+"focus": {
+"box": [
+0.15,
+0.05,
+0.85,
+0.65
+],
+"at": 1.26
+},
+"t0": 189.816,
+"t1": 194.46,
+"beat": 16
+},
+{
+"kind": "type",
+"lines": [
+"MARGHERITA SARFATTI",
+"born Venice, 1880",
+"art critic, writer",
+"Mussolini's lover and adviser"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "SARFATTI",
+"at": 1.127
+}
+],
+"t0": 194.18,
+"t1": 202.673,
+"beat": 17
+},
+{
+"kind": "film",
+"seg": "duce_close",
+"t0": 202.673,
+"t1": 205.041,
+"beat": 17,
+"src": "/dev/shm/mu_src/duce33.mp4",
+"ss": 65.26,
+"desc": "Mussolini close-ups with Blackshirts, 1933 (Prelinger)"
+},
+{
+"kind": "number",
+"text": "DUX",
+"kicker": "THE BIOGRAPHY, 1926 - BY MARGHERITA SARFATTI",
+"t0": 204.761,
+"t1": 210.391,
+"beat": 18
+},
+{
+"kind": "type",
+"lines": [
+"translated into many languages",
+"made him famous abroad"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "famous abroad",
+"at": 2.6
+}
+],
+"t0": 210.391,
+"t1": 216.719,
+"beat": 18
+},
+{
+"kind": "type",
+"lines": [
+"THE DEFENCE ARGUES:",
+"a man surrounded by Jews",
+"could not be their enemy"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "could not be their enemy",
+"at": 4.81
+}
+],
+"t0": 216.439,
+"t1": 223.269,
+"beat": 19
+},
+{
+"kind": "film",
+"seg": "rome_steps",
+"t0": 223.269,
+"t1": 225.109,
+"beat": 19,
+"src": "/dev/shm/mu_src/ethiopia35.mp4",
+"ss": 6.2,
+"desc": "crowd on steps in Rome, 1935"
+},
+{
+"kind": "film",
+"seg": "duce_1935",
+"t0": 225.109,
+"t1": 226.542,
+"beat": 19,
+"src": "/dev/shm/mu_src/ethiopia35.mp4",
+"ss": 9.2,
+"desc": "Mussolini speaking, 1935",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"EMIL LUDWIG",
+"German Jewish writer",
+"conversations with Mussolini",
+"Rome, 1932"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "LUDWIG",
+"at": 3.0
+}
+],
+"t0": 226.262,
+"t1": 232.802,
+"beat": 20
+},
+{
+"kind": "film",
+"seg": "rome_aerial",
+"t0": 232.802,
+"t1": 236.261,
+"beat": 20,
+"src": "/dev/shm/mu_src/romecap44.mp4",
+"ss": 186.0,
+"desc": "Rome from the air"
+},
+{
+"kind": "type",
+"lines": [
+"\"Anti-Semitism does not exist",
+"in Italy.\"",
+"",
+"- Mussolini to Emil Ludwig, 1932"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "does not exist",
+"at": 3.17
+}
+],
+"t0": 235.981,
+"t1": 241.781,
+"beat": 21
+},
+{
+"kind": "type",
+"lines": [
+"Italian Jews:",
+"good citizens",
+"brave soldiers"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "citizens",
+"at": 2.4
+},
+{
+"type": "underline",
+"words": "brave soldiers",
+"at": 3.72
+}
+],
+"t0": 241.781,
+"t1": 246.712,
+"beat": 21
+},
+{
+"kind": "number",
+"text": "1933",
+"kicker": "HITLER TAKES POWER IN GERMANY",
+"t0": 246.432,
+"t1": 250.182,
+"beat": 22
+},
+{
+"kind": "film",
+"seg": "duce_close43",
+"t0": 250.182,
+"t1": 255.281,
+"beat": 22,
+"src": "/dev/shm/mu_src/italysurr43.mp4",
+"ss": 324.2,
+"desc": "Mussolini close-up and salute"
+},
+{
+"kind": "map",
+"view": [
+5.5,
+36.0,
+19.5,
+47.6
+],
+"spots": [
+{
+"id": "380",
+"label": "ITALY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+16.87,
+41.12
+],
+"label": "Bari",
+"dx": 1,
+"at": 3.74
+}
+],
+"routes": [],
+"t0": 255.001,
+"t1": 259.561,
+"beat": 23
+},
+{
+"kind": "film",
+"seg": "speech_white",
+"t0": 259.561,
+"t1": 263.041,
+"beat": 23,
+"src": "/dev/shm/mu_src/muobit45.mp4",
+"ss": 6.9,
+"desc": "Mussolini speaking, white uniform (Universal, 1945 obituary reel)"
+},
+{
+"kind": "type",
+"lines": [
+"\"Thirty centuries of history",
+"allow us to look with supreme pity",
+"on certain doctrines",
+"from beyond the Alps.\"",
+"- Mussolini, Bari, 6 September 1934"
+],
+"size": 58,
+"marks": [
+{
+"type": "highlight",
+"words": "supreme pity",
+"at": 4.37
+},
+{
+"type": "underline",
+"words": "beyond the Alps",
+"at": 7.73
+}
+],
+"t0": 262.761,
+"t1": 271.689,
+"beat": 24
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/weizmann.jpg",
+"photo": "weizmann",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": 2.4
+},
+"t0": 271.409,
+"t1": 279.329,
+"beat": 25
+},
+{
+"kind": "map",
+"view": [
+9.5,
+40.5,
+14.5,
+43.5
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+11.8,
+42.09
+],
+"label": "Civitavecchia",
+"dx": 1,
+"at": 2.5
+},
+{
+"ll": [
+12.5,
+41.9
+],
+"label": "Rome",
+"dx": -1,
+"at": 4.18
+}
+],
+"routes": [],
+"t0": 279.329,
+"t1": 286.92,
+"beat": 25
+},
+{
+"kind": "film",
+"seg": "duce_close",
+"t0": 286.64,
+"t1": 289.24,
+"beat": 26,
+"src": "/dev/shm/mu_src/duce33.mp4",
+"ss": 67.93,
+"desc": "Mussolini close-ups with Blackshirts, 1933 (Prelinger)"
+},
+{
+"kind": "type",
+"lines": [
+"EXHIBIT 1, IN SHORT",
+"Jewish founders",
+"Jewish ministers",
+"a Jewish biographer",
+"\"racism is a German disease\""
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "founders",
+"at": 0.36
+},
+{
+"type": "underline",
+"words": "ministers",
+"at": 1.8
+},
+{
+"type": "underline",
+"words": "biographer",
+"at": 3.32
+},
+{
+"type": "highlight",
+"words": "German disease",
+"at": 8.48
+}
+],
+"t0": 289.24,
+"t1": 299.382,
+"beat": 26
+},
+{
+"kind": "number",
+"text": "1934 > 1938",
+"kicker": "WHAT CHANGED IN FOUR YEARS?",
+"t0": 299.102,
+"t1": 308.395,
+"beat": 27
+},
+{
+"kind": "number",
+"text": "EXHIBIT 2",
+"kicker": "FOR THE PROSECUTION: THE MANIFESTO",
+"t0": 308.115,
+"t1": 313.229,
+"beat": 28
+},
+{
+"kind": "film",
+"seg": "empire_map",
+"t0": 312.949,
+"t1": 321.089,
+"beat": 29,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 2004.2,
+"desc": "animated map: Italy's empire in Africa (Prelude to War)"
+},
+{
+"kind": "film",
+"seg": "league",
+"t0": 321.089,
+"t1": 325.029,
+"beat": 29,
+"src": "/dev/shm/mu_src/ethiopia35.mp4",
+"ss": 45.2,
+"desc": "League of Nations assembly",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "germany37",
+"t0": 325.029,
+"t1": 331.49,
+"beat": 29,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 1884.2,
+"desc": "Mussolini's state visit to Germany, 1937",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "germany37",
+"t0": 331.21,
+"t1": 335.7,
+"beat": 30,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 1890.96,
+"desc": "Mussolini's state visit to Germany, 1937"
+},
+{
+"kind": "film",
+"seg": "berlin_crowd37",
+"t0": 335.7,
+"t1": 339.3,
+"beat": 30,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 1902.2,
+"desc": "mass rally with flags, Berlin 1937",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"MAY 1938",
+"HITLER IN ROME"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "ROME",
+"at": 2.16
+}
+],
+"t0": 339.3,
+"t1": 344.736,
+"beat": 30
+},
+{
+"kind": "map",
+"view": [
+5,
+-2,
+50,
+46
+],
+"spots": [
+{
+"id": "380",
+"label": "ITALY",
+"at": 0.22
+},
+{
+"id": "231",
+"label": "ETHIOPIA",
+"at": 9.0
+}
+],
+"pins": [],
+"routes": [],
+"t0": 344.456,
+"t1": 352.776,
+"beat": 31
+},
+{
+"kind": "film",
+"seg": "desert_troops",
+"t0": 352.776,
+"t1": 354.656,
+"beat": 31,
+"src": "/dev/shm/mu_src/ethiopia35.mp4",
+"ss": 93.2,
+"desc": "troops in the desert, Ethiopia"
+},
+{
+"kind": "type",
+"lines": [
+"APRIL 1937",
+"a crime for an Italian in the colonies",
+"to live as husband or wife",
+"with an African",
+"",
+"a race apart"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "crime",
+"at": 0.88
+},
+{
+"type": "highlight",
+"words": "a race apart",
+"at": 10.46
+}
+],
+"t0": 354.656,
+"t1": 366.236,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"IL GIORNALE D'ITALIA",
+"Rome, 14 July 1938",
+"front page"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "14 July 1938",
+"at": 1.21
+},
+{
+"type": "underline",
+"words": "front page",
+"at": 8.18
+}
+],
+"t0": 365.956,
+"t1": 375.516,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"presented as the work of",
+"\"a group of fascist",
+"university scholars\""
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "university scholars\"",
+"at": 2.5
+}
+],
+"t0": 375.516,
+"t1": 379.508,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"THE MANIFESTO OF RACE",
+"Italians: an \"Aryan\" race"
+],
+"size": 72,
+"marks": [
+{
+"type": "highlight",
+"words": "\"Aryan\"",
+"at": 5.76
+}
+],
+"t0": 379.228,
+"t1": 386.708,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"POINT 9",
+"\"Gli ebrei non appartengono",
+"alla razza italiana.\"",
+"(The Jews do not belong to the Italian race.)"
+],
+"size": 58,
+"marks": [
+{
+"type": "circle",
+"words": "9",
+"at": 0.08
+},
+{
+"type": "highlight",
+"words": "non appartengono",
+"at": 1.98
+}
+],
+"t0": 386.708,
+"t1": 391.865,
+"beat": 33
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/ciano.jpg",
+"photo": "ciano",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.55
+],
+"at": 5.08
+},
+"t0": 391.585,
+"t1": 395.265,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"CIANO'S DIARY",
+"14 July 1938",
+"Mussolini says he wrote",
+"almost all of it himself."
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "almost all of it himself.",
+"at": 8.24
+}
+],
+"t0": 395.265,
+"t1": 405.816,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"PROSECUTION, EVIDENCE 1",
+"Who claimed to have written",
+"the manifesto?"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "written",
+"at": 5.74
+}
+],
+"t0": 405.536,
+"t1": 414.956,
+"beat": 35
+},
+{
+"kind": "number",
+"text": "MUSSOLINI",
+"kicker": "BY HIS OWN ACCOUNT",
+"t0": 414.956,
+"t1": 419.323,
+"beat": 35
+},
+{
+"kind": "type",
+"lines": [
+"22 AUGUST 1938",
+"A SPECIAL CENSUS",
+"OF JEWS"
+],
+"size": 78,
+"marks": [
+{
+"type": "circle",
+"words": "22 AUGUST 1938",
+"at": 2.05
+}
+],
+"t0": 419.043,
+"t1": 427.463,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"surname . . . . . . . . . . .",
+"address . . . . . . . . . . ."
+],
+"size": 70,
+"marks": [
+{
+"type": "underline",
+"words": "surname",
+"at": 1.08
+},
+{
+"type": "underline",
+"words": "address",
+"at": 1.9
+}
+],
+"t0": 427.463,
+"t1": 430.452,
+"beat": 36
+},
+{
+"kind": "map",
+"view": [
+5.5,
+36.0,
+19.5,
+47.6
+],
+"spots": [
+{
+"id": "380",
+"label": "ABOUT 47,000",
+"at": 0.22
+}
+],
+"pins": [],
+"routes": [],
+"t0": 430.172,
+"t1": 435.232,
+"beat": 37
+},
+{
+"kind": "number",
+"text": "1 IN 1,000",
+"kicker": "OF ITALY'S PEOPLE",
+"t0": 435.232,
+"t1": 437.552,
+"beat": 37
+},
+{
+"kind": "type",
+"lines": [
+"the list",
+"would matter",
+"five years later"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "five years later",
+"at": 1.56
+}
+],
+"t0": 437.552,
+"t1": 443.123,
+"beat": 37
+},
+{
+"kind": "film",
+"seg": "rostrum38",
+"t0": 442.843,
+"t1": 447.143,
+"beat": 38,
+"src": "/dev/shm/mu_src/crisis38.mp4",
+"ss": 123.4,
+"desc": "Mussolini on a rostrum, September 1938"
+},
+{
+"kind": "map",
+"view": [
+11.5,
+44.8,
+15.0,
+46.6
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+13.78,
+45.65
+],
+"label": "Trieste",
+"dx": 1,
+"at": 1.06
+}
+],
+"routes": [],
+"t0": 447.143,
+"t1": 452.363,
+"beat": 38
+},
+{
+"kind": "film",
+"seg": "rostrum38",
+"t0": 452.363,
+"t1": 456.238,
+"beat": 38,
+"src": "/dev/shm/mu_src/crisis38.mp4",
+"ss": 128.0,
+"desc": "Mussolini on a rostrum, September 1938"
+},
+{
+"kind": "type",
+"lines": [
+"\"l'ebraismo mondiale e stato,",
+"durante sedici anni,",
+"un nemico irreconciliabile",
+"del fascismo\"",
+"- Mussolini, Trieste, 18 September 1938"
+],
+"size": 60,
+"marks": [
+{
+"type": "highlight",
+"words": "nemico irreconciliabile",
+"at": 2.56
+}
+],
+"t0": 455.958,
+"t1": 462.901,
+"beat": 39
+},
+{
+"kind": "number",
+"text": "EXHIBIT 3",
+"kicker": "FOR THE PROSECUTION: THE LAWS",
+"t0": 462.621,
+"t1": 466.873,
+"beat": 40
+},
+{
+"kind": "doc",
+"src": "/dev/shm/mu_docs/p209-06.png",
+"page": "209_6",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.28290000000000004,
+0.71,
+0.49360000000000004
+],
+"at": 0
+},
+{
+"box": [
+0.01429999999999998,
+0.6305000000000001,
+0.7414000000000001,
+0.8015
+],
+"at": 4.87
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.1214,
+0.3829,
+0.49,
+0.3936
+],
+"at": 2.75
+}
+],
+"reveal": {
+"phrases": [
+{
+"box": [
+0.2643,
+0.7105,
+0.4914,
+0.7215
+],
+"at": 5.92
+},
+{
+"box": [
+0.0957,
+0.7216,
+0.2029,
+0.7314
+],
+"at": 5.92
+}
+],
+"at": 4.97
+},
+"t0": 466.593,
+"t1": 473.603,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"Jewish teachers and professors:",
+"DISMISSED"
+],
+"size": 72,
+"marks": [
+{
+"type": "highlight",
+"words": "DISMISSED",
+"at": 1.68
+}
+],
+"t0": 473.603,
+"t1": 476.461,
+"beat": 41
+},
+{
+"kind": "doc",
+"src": "/dev/shm/mu_docs/p208-07.png",
+"page": "208_7",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.38139999999999996,
+0.05059999999999999,
+0.9857,
+0.22149999999999997
+],
+"at": 0
+},
+{
+"box": [
+0.20290000000000002,
+0.4994,
+0.8956999999999999,
+0.6291
+],
+"at": 1.8
+},
+{
+"box": [
+0.25429999999999997,
+0.3951,
+0.9643,
+0.5271
+],
+"at": 3.54
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.5314,
+0.1306,
+0.8357,
+0.1415
+],
+"at": 0.48
+},
+{
+"type": "circle",
+"box": [
+0.5029,
+0.5594,
+0.5957,
+0.5691
+],
+"at": 2.44
+},
+{
+"type": "underline",
+"box": [
+0.5043,
+0.4551,
+0.7143,
+0.4671
+],
+"at": 7.42
+}
+],
+"t0": 476.181,
+"t1": 484.9,
+"beat": 42
+},
+{
+"kind": "film",
+"seg": "prel_crowd",
+"t0": 484.62,
+"t1": 489.32,
+"beat": 43,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 456.2,
+"desc": "fascist crowd, Italy"
+},
+{
+"kind": "type",
+"lines": [
+"EXPELLED",
+"from the National Fascist Party",
+"",
+"\"my war medals . . .",
+"member since . . .\""
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "medals",
+"at": 4.08
+},
+{
+"type": "underline",
+"words": "since",
+"at": 4.84
+}
+],
+"t0": 489.32,
+"t1": 497.545,
+"beat": 43
+},
+{
+"kind": "film",
+"seg": "palazzo_venezia",
+"t0": 497.265,
+"t1": 502.205,
+"beat": 44,
+"src": "/dev/shm/mu_src/romecap44.mp4",
+"ss": 141.2,
+"desc": "Palazzo Venezia, Mussolini's balcony, empty"
+},
+{
+"kind": "type",
+"lines": [
+"6 OCTOBER 1938",
+"GRAND COUNCIL OF FASCISM",
+"declaration on race"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "declaration on race",
+"at": 0.54
+}
+],
+"t0": 502.205,
+"t1": 509.353,
+"beat": 44
+},
+{
+"kind": "type",
+"lines": [
+"ITALO BALBO",
+"friend of Ferrara's Jewish mayor"
+],
+"size": 72,
+"marks": [
+{
+"type": "circle",
+"words": "BALBO",
+"at": 1.31
+}
+],
+"t0": 509.073,
+"t1": 513.323,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"\"he argued against",
+"the measures\"",
+"- several accounts"
+],
+"size": 72,
+"marks": [
+{
+"type": "underline",
+"words": "argued against",
+"at": 2.42
+}
+],
+"t0": 513.323,
+"t1": 519.255,
+"beat": 45
+},
+{
+"kind": "doc",
+"src": "/dev/shm/mu_docs/p264-01.png",
+"page": "264_1",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.3825,
+0.5654,
+0.5543
+],
+"at": 2.94
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.1252,
+0.4625,
+0.4154,
+0.4743
+],
+"at": 3.92
+}
+],
+"t0": 518.975,
+"t1": 524.795,
+"beat": 46
+},
+{
+"kind": "doc",
+"src": "/dev/shm/mu_docs/p264-02.png",
+"page": "264_2",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.6377999999999999,
+0.5241,
+0.7874000000000001
+],
+"at": 0
+}
+],
+"marks": [],
+"reveal": {
+"phrases": [
+{
+"box": [
+0.1181,
+0.7078,
+0.3741,
+0.7174
+],
+"at": 1.31
+},
+{
+"box": [
+0.1041,
+0.7187,
+0.4107,
+0.7304
+],
+"at": 2.28
+}
+],
+"at": 0.36
+},
+"t0": 524.795,
+"t1": 526.275,
+"beat": 46
+},
+{
+"kind": "doc",
+"src": "/dev/shm/mu_docs/p264-03.png",
+"page": "264_3",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.2118,
+0.5543,
+0.3826
+],
+"at": 0
+},
+{
+"box": [
+0.032899999999999985,
+0.6622999999999999,
+0.5929,
+0.8145
+],
+"at": 6.78
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.1029,
+0.2918,
+0.4343,
+0.3026
+],
+"at": 2.08
+},
+{
+"type": "circle",
+"box": [
+0.2329,
+0.7323,
+0.3929,
+0.7445
+],
+"at": 7.82
+}
+],
+"t0": 526.275,
+"t1": 535.296,
+"beat": 46
+},
+{
+"kind": "doc",
+"src": "/dev/shm/mu_docs/p264-04.png",
+"page": "264_4",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.41709999999999997,
+0.7656000000000001,
+0.9814,
+0.9352999999999999
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.6857,
+0.8663,
+0.7514,
+0.8761
+],
+"at": 2.08
+},
+{
+"type": "circle",
+"box": [
+0.6171,
+0.8456,
+0.7814,
+0.8553
+],
+"at": 3.48
+}
+],
+"t0": 535.016,
+"t1": 539.216,
+"beat": 47
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/vittorio3.jpg",
+"photo": "vittorio3",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": -0.22
+},
+"t0": 539.216,
+"t1": 541.645,
+"beat": 47
+},
+{
+"kind": "type",
+"lines": [
+"EXEMPTIONS",
+"families of men killed in war",
+"war volunteers",
+"early party members"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "killed",
+"at": 2.37
+},
+{
+"type": "underline",
+"words": "volunteers",
+"at": 3.81
+},
+{
+"type": "underline",
+"words": "early",
+"at": 5.93
+}
+],
+"t0": 541.365,
+"t1": 548.855,
+"beat": 48
+},
+{
+"kind": "number",
+"text": "\"DISCRIMINATO\"",
+"kicker": "SPARED SOME OF THE RULES",
+"t0": 548.855,
+"t1": 552.375,
+"beat": 48
+},
+{
+"kind": "type",
+"lines": [
+"applying to the state",
+"to be treated as",
+"less Jewish"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "less Jewish",
+"at": 2.44
+}
+],
+"t0": 552.375,
+"t1": 556.223,
+"beat": 48
+},
+{
+"kind": "type",
+"lines": [
+"\"discriminare,",
+"non perseguitare\"",
+"(discriminate, not persecute)"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "non perseguitare",
+"at": 3.62
+}
+],
+"t0": 555.943,
+"t1": 560.883,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"a child's school",
+"a father's job",
+"a family's citizenship"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "school",
+"at": 4.78
+},
+{
+"type": "underline",
+"words": "job",
+"at": 6.12
+},
+{
+"type": "underline",
+"words": "citizenship",
+"at": 7.66
+}
+],
+"t0": 560.883,
+"t1": 572.786,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"AUTUMN 1938",
+"the first day of school"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "first day of school",
+"at": 2.82
+}
+],
+"t0": 572.506,
+"t1": 576.826,
+"beat": 50
+},
+{
+"kind": "film",
+"seg": "school_mussolini",
+"t0": 576.826,
+"t1": 578.666,
+"beat": 50,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 1160.0,
+"desc": "pupil at the 'Benito Mussolini' state elementary school"
+},
+{
+"kind": "type",
+"lines": [
+"Jewish pupils:",
+"NOT ADMITTED"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "NOT ADMITTED",
+"at": 0.88
+}
+],
+"t0": 578.666,
+"t1": 580.146,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"JEWISH SCHOOLS",
+"taught by the teachers",
+"who had just been fired"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "just been fired",
+"at": 4.56
+}
+],
+"t0": 580.146,
+"t1": 585.849,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"RENZO RAVENNA",
+"mayor of Ferrara",
+"LEFT OFFICE"
+],
+"size": 72,
+"marks": [
+{
+"type": "highlight",
+"words": "LEFT OFFICE",
+"at": 3.04
+}
+],
+"t0": 585.569,
+"t1": 589.789,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"ALDO FINZI",
+"once in Mussolini's government",
+"now: \"an inferior race\""
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "inferior race",
+"at": 5.2
+}
+],
+"t0": 589.789,
+"t1": 596.636,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"ETTORE OVAZZA",
+"the perfect fascist",
+"had his answer"
+],
+"size": 72,
+"marks": [
+{
+"type": "underline",
+"words": "had his answer",
+"at": 6.633
+}
+],
+"t0": 596.636,
+"t1": 604.449,
+"beat": 51
+},
+{
+"kind": "map",
+"view": [
+-70,
+-40,
+25,
+50
+],
+"spots": [
+{
+"id": "380",
+"label": "ITALY",
+"at": 0.22
+},
+{
+"id": "032",
+"label": "ARGENTINA",
+"at": 6.29
+}
+],
+"pins": [],
+"routes": [
+{
+"pts": [
+[
+12.5,
+41.9
+],
+[
+-5,
+36
+],
+[
+-30,
+0
+],
+[
+-58.4,
+-34.6
+]
+],
+"dur": 2.0,
+"at": 4.33
+}
+],
+"t0": 604.169,
+"t1": 611.843,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"RITA LEVI-MONTALCINI",
+"Turin",
+"dismissed from the university, 1938",
+"a laboratory in her bedroom"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "LEVI-MONTALCINI",
+"at": 1.64
+},
+{
+"type": "underline",
+"words": "bedroom",
+"at": 7.68
+}
+],
+"t0": 611.563,
+"t1": 621.823,
+"beat": 53
+},
+{
+"kind": "number",
+"text": "1986",
+"kicker": "NOBEL PRIZE IN MEDICINE",
+"t0": 621.823,
+"t1": 626.734,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"ENRICO FERMI",
+"not Jewish",
+"his wife, LAURA FERMI: Jewish"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "not Jewish",
+"at": 1.4
+},
+{
+"type": "highlight",
+"words": "LAURA FERMI: Jewish",
+"at": 2.72
+}
+],
+"t0": 626.454,
+"t1": 630.854,
+"beat": 54
+},
+{
+"kind": "map",
+"view": [
+-80,
+25,
+30,
+65
+],
+"spots": [
+{
+"id": "380",
+"label": "ITALY",
+"at": 0.22
+},
+{
+"id": "752",
+"label": "SWEDEN",
+"at": 2.52
+},
+{
+"id": "840",
+"label": "UNITED STATES",
+"at": 8.24
+}
+],
+"pins": [],
+"routes": [
+{
+"pts": [
+[
+12.5,
+41.9
+],
+[
+18.07,
+59.33
+]
+],
+"dur": 1.0,
+"at": 2.19
+},
+{
+"pts": [
+[
+18.07,
+59.33
+],
+[
+0,
+55
+],
+[
+-40,
+48
+],
+[
+-74,
+40.7
+]
+],
+"dur": 1.6,
+"at": 7.56
+}
+],
+"t0": 630.854,
+"t1": 640.293,
+"beat": 54
+},
+{
+"kind": "map",
+"view": [
+8.5,
+43.6,
+12.5,
+45.8
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+10.93,
+44.65
+],
+"label": "Modena",
+"dx": 1,
+"at": 0.86
+}
+],
+"routes": [],
+"t0": 640.013,
+"t1": 644.413,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"ANGELO FORTUNATO FORMIGGINI",
+"publisher, Modena",
+"29 November 1938"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "FORMIGGINI",
+"at": 2.55
+}
+],
+"t0": 644.413,
+"t1": 650.43,
+"beat": 55
+},
+{
+"kind": "film",
+"seg": "refugees",
+"t0": 650.15,
+"t1": 653.89,
+"beat": 56,
+"src": "/dev/shm/mu_src/romelib44.mp4",
+"ss": 402.2,
+"desc": "Italian civilians carrying bundles"
+},
+{
+"kind": "type",
+"lines": [
+"left",
+"converted",
+"stayed"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "converted",
+"at": 0.28
+},
+{
+"type": "highlight",
+"words": "stayed",
+"at": 1.56
+}
+],
+"t0": 653.89,
+"t1": 662.997,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"THE DEFENCE REPLIES",
+"and it is a serious reply"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "serious",
+"at": 3.66
+}
+],
+"t0": 662.717,
+"t1": 667.437,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"WHY DID HE DO IT?"
+],
+"size": 96,
+"marks": [
+{
+"type": "highlight",
+"words": "WHY",
+"at": 0.08
+}
+],
+"t0": 667.437,
+"t1": 670.156,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"RENZO DE FELICE",
+"historian, 1929-1996",
+"a matter of foreign policy:",
+"a price paid to align with Hitler"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "DE FELICE",
+"at": 0.68
+},
+{
+"type": "highlight",
+"words": "foreign policy:",
+"at": 8.34
+}
+],
+"t0": 669.876,
+"t1": 683.323,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"MICHELE SARFATTI",
+"historian",
+"years in the documents"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "SARFATTI",
+"at": 4.693
+}
+],
+"t0": 683.043,
+"t1": 690.903,
+"beat": 59
+},
+{
+"kind": "type",
+"lines": [
+"no evidence that Germany",
+"ever asked Italy",
+"to pass these laws"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "no evidence",
+"at": 0.08
+},
+{
+"type": "underline",
+"words": "ever asked",
+"at": 1.14
+}
+],
+"t0": 690.903,
+"t1": 694.426,
+"beat": 59
+},
+{
+"kind": "type",
+"lines": [
+"GIORGIO FABRE",
+"historian",
+"hostility to Jews in",
+"Mussolini's writings",
+"long before 1938"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "FABRE",
+"at": 1.23
+},
+{
+"type": "underline",
+"words": "long before 1938",
+"at": 6.89
+}
+],
+"t0": 694.146,
+"t1": 703.336,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"THE PROSECUTION'S CASE",
+"nobody forced",
+"Mussolini's hand"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "nobody forced",
+"at": 2.8
+}
+],
+"t0": 703.056,
+"t1": 707.836,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"wrote the manifesto",
+"ordered the census",
+"gave the speech",
+"signed the laws"
+],
+"size": 70,
+"marks": [
+{
+"type": "underline",
+"words": "manifesto",
+"at": 0.4
+},
+{
+"type": "underline",
+"words": "census",
+"at": 1.98
+},
+{
+"type": "underline",
+"words": "speech",
+"at": 3.32
+},
+{
+"type": "underline",
+"words": "signed",
+"at": 4.38
+}
+],
+"t0": 707.836,
+"t1": 713.76,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"IN THE NEXT FIVE YEARS",
+"something almost nobody predicted"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "nobody predicted",
+"at": 5.92
+}
+],
+"t0": 713.48,
+"t1": 721.5,
+"beat": 62
+},
+{
+"kind": "film",
+"seg": "it_troops",
+"t0": 721.5,
+"t1": 725.124,
+"beat": 62,
+"src": "/dev/shm/mu_src/romelib44.mp4",
+"ss": 126.2,
+"desc": "Italian troops march with their flag"
+},
+{
+"kind": "number",
+"text": "EXHIBIT 4",
+"kicker": "FOR THE DEFENCE: THE ZONES",
+"t0": 724.844,
+"t1": 728.966,
+"beat": 63
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/mu_hitler_jun40.jpg",
+"photo": "mu_hitler_jun40",
+"focus": {
+"box": [
+0.15,
+0.1,
+0.85,
+0.75
+],
+"at": 5.08
+},
+"t0": 728.686,
+"t1": 734.846,
+"beat": 64
+},
+{
+"kind": "map",
+"view": [
+-5,
+35,
+25,
+49
+],
+"spots": [
+{
+"id": "191",
+"label": "BALKAN COAST",
+"at": 5.02
+},
+{
+"id": "300",
+"label": "GREECE",
+"at": 6.52
+},
+{
+"id": "250",
+"label": "FRANCE",
+"at": 7.6
+}
+],
+"pins": [],
+"routes": [],
+"t0": 734.846,
+"t1": 746.626,
+"beat": 64
+},
+{
+"kind": "map",
+"view": [
+-5,
+38,
+22,
+50
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [],
+"routes": [
+{
+"pts": [
+[
+2.35,
+48.86
+],
+[
+5.0,
+45.5
+],
+[
+7.27,
+43.7
+]
+],
+"dur": 1.2,
+"at": 4.18
+},
+{
+"pts": [
+[
+15.98,
+45.81
+],
+[
+15.5,
+44.5
+],
+[
+16.44,
+43.51
+]
+],
+"dur": 1.0,
+"at": 4.98
+}
+],
+"t0": 746.346,
+"t1": 754.804,
+"beat": 65
+},
+{
+"kind": "map",
+"view": [
+12,
+41.5,
+21,
+46.8
+],
+"spots": [
+{
+"id": "191",
+"label": "CROATIA",
+"at": 0.22
+}
+],
+"pins": [],
+"routes": [],
+"t0": 754.524,
+"t1": 759.034,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"Jews who reached",
+"the Italian zone",
+"were not handed over"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "not handed over",
+"at": 7.68
+}
+],
+"t0": 759.034,
+"t1": 768.311,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"NOT AN ARMY",
+"OF SAINTS"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "SAINTS",
+"at": 1.68
+}
+],
+"t0": 768.031,
+"t1": 772.871,
+"beat": 67
+},
+{
+"kind": "type",
+"lines": [
+"villages burned",
+"tens of thousands of Slovene",
+"and Croatian civilians",
+"interned in camps"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "villages burned",
+"at": 0.38
+},
+{
+"type": "highlight",
+"words": "interned in camps",
+"at": 5.3
+}
+],
+"t0": 772.871,
+"t1": 780.271,
+"beat": 67
+},
+{
+"kind": "type",
+"lines": [
+"so why were the Jews",
+"of their zone spared?"
+],
+"size": 76,
+"marks": [
+{
+"type": "highlight",
+"words": "spared?",
+"at": 2.44
+}
+],
+"t0": 780.271,
+"t1": 784.56,
+"beat": 67
+},
+{
+"kind": "type",
+"lines": [
+"SUMMER 1942",
+"Germany asks Rome",
+"to hand over the Jews",
+"of the Italian zone of Croatia"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "hand over",
+"at": 4.06
+},
+{
+"type": "circle",
+"words": "Rome",
+"at": 3.62
+}
+],
+"t0": 784.28,
+"t1": 791.86,
+"beat": 68
+},
+{
+"kind": "film",
+"seg": "prel_balcony",
+"t0": 791.86,
+"t1": 794.54,
+"beat": 68,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 750.2,
+"desc": "Mussolini on a balcony, pointing"
+},
+{
+"kind": "type",
+"lines": [
+"THE PROSECUTION",
+"STANDS UP"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "STANDS UP",
+"at": 1.64
+}
+],
+"t0": 794.26,
+"t1": 800.3,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"Jonathan Steinberg",
+"published the document"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "Steinberg",
+"at": 0.92
+}
+],
+"t0": 800.3,
+"t1": 806.8,
+"beat": 69
+},
+{
+"kind": "number",
+"text": "\"NULLA OSTA\"",
+"kicker": "MUSSOLINI, 21 AUGUST 1942: NO OBJECTION",
+"t0": 806.8,
+"t1": 810.894,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"the generals and diplomats",
+"asked questions",
+"made lists",
+"kept delaying"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "questions",
+"at": 7.73
+},
+{
+"type": "underline",
+"words": "lists",
+"at": 8.99
+},
+{
+"type": "underline",
+"words": "delaying",
+"at": 14.73
+}
+],
+"t0": 810.614,
+"t1": 822.804,
+"beat": 70
+},
+{
+"kind": "map",
+"view": [
+13.5,
+43.8,
+16.5,
+45.8
+],
+"spots": [
+{
+"id": "191",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+14.76,
+44.76
+],
+"label": "Rab",
+"dx": 1,
+"at": 1.61
+}
+],
+"routes": [],
+"t0": 822.804,
+"t1": 826.752,
+"beat": 70
+},
+{
+"kind": "type",
+"lines": [
+"\"ALL OR NOTHING\"",
+"Jonathan Steinberg, 1990",
+"a quiet, collective refusal"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "collective refusal",
+"at": 3.08
+}
+],
+"t0": 826.472,
+"t1": 836.053,
+"beat": 71
+},
+{
+"kind": "map",
+"view": [
+19,
+36.5,
+27,
+42
+],
+"spots": [
+{
+"id": "300",
+"label": "GREECE",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+22.94,
+40.64
+],
+"label": "Thessaloniki",
+"dx": 1,
+"at": 2.82
+},
+{
+"ll": [
+23.73,
+37.98
+],
+"label": "Athens",
+"dx": 1,
+"at": 13.56
+}
+],
+"routes": [],
+"t0": 835.773,
+"t1": 843.353,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"GUELFO ZAMBONI",
+"Italian consul, Thessaloniki",
+"papers declaring Jews Italian"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "Jews Italian",
+"at": 2.66
+}
+],
+"t0": 843.353,
+"t1": 853.87,
+"beat": 72
+},
+{
+"kind": "map",
+"view": [
+-2,
+42,
+9,
+49.5
+],
+"spots": [
+{
+"id": "250",
+"label": "FRANCE",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+7.27,
+43.7
+],
+"label": "Nice",
+"dx": 1,
+"at": 4.9
+}
+],
+"routes": [
+{
+"pts": [
+[
+2.35,
+48.86
+],
+[
+4.8,
+45.8
+],
+[
+7.27,
+43.7
+]
+],
+"dur": 1.4,
+"at": 6.54
+},
+{
+"pts": [
+[
+-0.58,
+44.84
+],
+[
+3.9,
+43.6
+],
+[
+7.27,
+43.7
+]
+],
+"dur": 1.2,
+"at": 7.96
+}
+],
+"t0": 853.59,
+"t1": 867.351,
+"beat": 73
+},
+{
+"kind": "type",
+"lines": [
+"FEBRUARY 1943",
+"JOACHIM VON RIBBENTROP",
+"Hitler's foreign minister",
+"presses Mussolini in Rome"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "RIBBENTROP",
+"at": 6.26
+},
+{
+"type": "underline",
+"words": "presses",
+"at": 8.16
+}
+],
+"t0": 867.071,
+"t1": 877.488,
+"beat": 74
+},
+{
+"kind": "type",
+"lines": [
+"GUIDO LOSPINOSO",
+"Italian police inspector",
+"sent to Nice"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "LOSPINOSO",
+"at": 8.113
+}
+],
+"t0": 877.208,
+"t1": 887.988,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"in practice:",
+"very little",
+"to help the Germans"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "very little",
+"at": 1.98
+}
+],
+"t0": 887.988,
+"t1": 891.909,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"ANGELO DONATI",
+"banker from Modena"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "DONATI",
+"at": 2.8
+}
+],
+"t0": 891.629,
+"t1": 897.289,
+"beat": 76
+},
+{
+"kind": "map",
+"view": [
+-2,
+30,
+16,
+47
+],
+"spots": [
+{
+"id": "250",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+7.27,
+43.7
+],
+"label": "Nice",
+"dx": 1,
+"at": 0.42
+}
+],
+"routes": [
+{
+"pts": [
+[
+7.27,
+43.7
+],
+[
+9.0,
+44.4
+]
+],
+"dur": 0.8,
+"at": 1.6
+},
+{
+"pts": [
+[
+9.0,
+44.4
+],
+[
+9.5,
+40
+],
+[
+10.2,
+36.8
+]
+],
+"dur": 1.0,
+"at": 3.46
+}
+],
+"t0": 897.289,
+"t1": 902.124,
+"beat": 76
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/armistice43.jpg",
+"photo": "armistice43",
+"focus": {
+"box": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"at": 5.42
+},
+"t0": 901.844,
+"t1": 908.324,
+"beat": 77
+},
+{
+"kind": "film",
+"seg": "italy_quits",
+"t0": 908.324,
+"t1": 910.344,
+"beat": 77,
+"src": "/dev/shm/mu_src/italysurr43.mp4",
+"ss": 42.2,
+"desc": "ITALY QUITS headline and New York celebration, Sept 1943"
+},
+{
+"kind": "film",
+"seg": "germans_colosseum",
+"t0": 910.344,
+"t1": 916.754,
+"beat": 77,
+"src": "/dev/shm/mu_src/romecap44.mp4",
+"ss": 6.2,
+"desc": "German troops at the Colosseum, 1943-44",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"FOR THE DEFENCE",
+"where Italian soldiers ruled,",
+"Jews were safer"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "Jews were safer",
+"at": 5.72
+}
+],
+"t0": 916.474,
+"t1": 927.962,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"FOR THE PROSECUTION",
+"\"nulla osta\" - Mussolini",
+"the rescuers ignored him"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "Mussolini",
+"at": 6.3
+},
+{
+"type": "highlight",
+"words": "ignored him",
+"at": 10.06
+}
+],
+"t0": 927.682,
+"t1": 939.17,
+"beat": 79
+},
+{
+"kind": "number",
+"text": "EXHIBIT 5",
+"kicker": "FOR THE DEFENCE: THE TRAINS THAT DID NOT LEAVE",
+"t0": 938.89,
+"t1": 943.926,
+"beat": 80
+},
+{
+"kind": "type",
+"lines": [
+"THE DEFENCE'S",
+"STRONGEST POINT"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "STRONGEST",
+"at": 1.44
+}
+],
+"t0": 943.646,
+"t1": 946.366,
+"beat": 81
+},
+{
+"kind": "type",
+"lines": [
+"1938 - SUMMER 1943",
+"jobs, schools, rights: taken",
+"the Nazi camps: no"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "taken",
+"at": 4.0
+},
+{
+"type": "highlight",
+"words": "the Nazi camps: no",
+"at": 8.04
+}
+],
+"t0": 946.366,
+"t1": 956.988,
+"beat": 81
+},
+{
+"kind": "map",
+"view": [
+-6,
+35,
+28,
+56
+],
+"spots": [
+{
+"id": "250",
+"label": "FRANCE",
+"at": 1.42
+},
+{
+"id": "528",
+"label": "NETHERLANDS",
+"at": 2.16
+},
+{
+"id": "056",
+"label": "BELGIUM",
+"at": 2.88
+},
+{
+"id": "300",
+"label": "GREECE",
+"at": 3.38
+},
+{
+"id": "380",
+"label": "ITALY: NO TRAIN",
+"at": 4.88
+}
+],
+"pins": [],
+"routes": [],
+"t0": 956.708,
+"t1": 966.028,
+"beat": 82
+},
+{
+"kind": "map",
+"view": [
+12.5,
+37.5,
+18.6,
+41.5
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+16.23,
+39.56
+],
+"label": "Ferramonti di Tarsia",
+"dx": 1,
+"at": 5.15
+}
+],
+"routes": [],
+"t0": 965.748,
+"t1": 974.248,
+"beat": 83
+},
+{
+"kind": "number",
+"text": "~2,000",
+"kicker": "INTERNEES, SEPTEMBER 1943",
+"t0": 974.248,
+"t1": 980.005,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"FERRAMONTI",
+"schools",
+"a synagogue",
+"weddings",
+"concerts"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "schools",
+"at": 5.32
+},
+{
+"type": "underline",
+"words": "synagogue",
+"at": 6.24
+},
+{
+"type": "underline",
+"words": "weddings",
+"at": 7.06
+},
+{
+"type": "underline",
+"words": "concerts",
+"at": 7.68
+}
+],
+"t0": 979.725,
+"t1": 991.291,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"who put them",
+"behind barbed wire?"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "barbed wire?",
+"at": 5.44
+}
+],
+"t0": 991.011,
+"t1": 998.191,
+"beat": 85
+},
+{
+"kind": "type",
+"lines": [
+"1942: FORCED LABOUR",
+"for Italian Jews"
+],
+"size": 72,
+"marks": [
+{
+"type": "underline",
+"words": "FORCED LABOUR",
+"at": 3.76
+}
+],
+"t0": 998.191,
+"t1": 1007.332,
+"beat": 85
+},
+{
+"kind": "map",
+"view": [
+8,
+26,
+26,
+37.5
+],
+"spots": [
+{
+"id": "434",
+"label": "LIBYA",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+12.02,
+31.87
+],
+"label": "Giado",
+"dx": 1,
+"at": 6.74
+},
+{
+"ll": [
+13.19,
+32.89
+],
+"label": "Tripoli",
+"dx": -1,
+"at": 6.1
+}
+],
+"routes": [],
+"t0": 1007.052,
+"t1": 1018.671,
+"beat": 86
+},
+{
+"kind": "film",
+"seg": "sicily_map",
+"t0": 1018.391,
+"t1": 1024.491,
+"beat": 87,
+"src": "/dev/shm/mu_src/italysurr43.mp4",
+"ss": 352.6,
+"desc": "animated map: Allied landings in Sicily"
+},
+{
+"kind": "film",
+"seg": "bombers",
+"t0": 1024.491,
+"t1": 1026.091,
+"beat": 87,
+"src": "/dev/shm/mu_src/italysurr43.mp4",
+"ss": 111.2,
+"desc": "Allied bombers over Italy, 1943",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "palazzo_venezia",
+"t0": 1026.091,
+"t1": 1031.681,
+"beat": 87,
+"src": "/dev/shm/mu_src/romecap44.mp4",
+"ss": 146.44,
+"desc": "Palazzo Venezia, Mussolini's balcony, empty",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"25 JULY 1943",
+"the king dismisses Mussolini",
+"arrested as he leaves"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "dismisses",
+"at": 3.1
+},
+{
+"type": "highlight",
+"words": "arrested",
+"at": 4.46
+}
+],
+"t0": 1031.401,
+"t1": 1037.321,
+"beat": 88
+},
+{
+"kind": "film",
+"seg": "duce_walls",
+"t0": 1037.321,
+"t1": 1041.478,
+"beat": 88,
+"src": "/dev/shm/mu_src/italysurr43.mp4",
+"ss": 339.2,
+"desc": "crowds and DUCE painted on walls"
+},
+{
+"kind": "film",
+"seg": "fleet",
+"t0": 1041.198,
+"t1": 1045.618,
+"beat": 89,
+"src": "/dev/shm/mu_src/italysurr43.mp4",
+"ss": 384.2,
+"desc": "Italian fleet surrenders, Sept 1943"
+},
+{
+"kind": "map",
+"view": [
+12.5,
+41.0,
+15.5,
+43.2
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+13.56,
+42.44
+],
+"label": "Gran Sasso",
+"dx": 1,
+"at": 3.48
+}
+],
+"routes": [],
+"t0": 1045.618,
+"t1": 1054.802,
+"beat": 89
+},
+{
+"kind": "map",
+"view": [
+6,
+40.5,
+22,
+55
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 1.12
+}
+],
+"pins": [
+{
+"ll": [
+13.56,
+42.44
+],
+"label": "Gran Sasso",
+"dx": 1,
+"at": 0.0
+}
+],
+"routes": [
+{
+"pts": [
+[
+13.56,
+42.44
+],
+[
+12.5,
+45.5
+],
+[
+11.58,
+48.14
+]
+],
+"dur": 1.2,
+"at": 0.74
+}
+],
+"t0": 1054.522,
+"t1": 1056.122,
+"beat": 90
+},
+{
+"kind": "film",
+"seg": "hitler_greets43",
+"t0": 1056.122,
+"t1": 1060.322,
+"beat": 90,
+"src": "/dev/shm/mu_src/muobit45.mp4",
+"ss": 30.2,
+"desc": "Hitler greets Mussolini, 1943"
+},
+{
+"kind": "map",
+"view": [
+9.5,
+44.8,
+12.5,
+46.6
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+10.49,
+45.61
+],
+"label": "Salo",
+"dx": 1,
+"at": 6.16
+}
+],
+"routes": [],
+"t0": 1060.322,
+"t1": 1067.63,
+"beat": 90
+},
+{
+"kind": "map",
+"view": [
+11.6,
+41.4,
+13.4,
+42.4
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+12.5,
+41.9
+],
+"label": "Rome",
+"dx": 1,
+"at": 1.22
+}
+],
+"routes": [],
+"t0": 1067.35,
+"t1": 1074.57,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"HERBERT KAPPLER",
+"German security police, Rome"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "KAPPLER",
+"at": 0.7
+}
+],
+"t0": 1074.57,
+"t1": 1078.86,
+"beat": 91
+},
+{
+"kind": "number",
+"text": "50 KG",
+"kicker": "OF GOLD IN 36 HOURS",
+"t0": 1078.86,
+"t1": 1082.312,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"rings",
+"chains",
+"watches"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "rings",
+"at": 2.8
+},
+{
+"type": "underline",
+"words": "chains",
+"at": 3.74
+},
+{
+"type": "underline",
+"words": "watches",
+"at": 4.38
+}
+],
+"t0": 1082.032,
+"t1": 1087.432,
+"beat": 92
+},
+{
+"kind": "film",
+"seg": "old_woman",
+"t0": 1087.432,
+"t1": 1092.971,
+"beat": 92,
+"src": "/dev/shm/mu_src/romelib44.mp4",
+"ss": 1188.2,
+"desc": "an elderly Roman woman"
+},
+{
+"kind": "film",
+"seg": "rome_panorama",
+"t0": 1092.691,
+"t1": 1094.291,
+"beat": 93,
+"src": "/dev/shm/mu_src/romelib44.mp4",
+"ss": 36.2,
+"desc": "Rome skyline with St Peter's"
+},
+{
+"kind": "type",
+"lines": [
+"SATURDAY 16 OCTOBER 1943",
+"after 5 a.m., in the rain"
+],
+"size": 70,
+"marks": [
+{
+"type": "underline",
+"words": "in the rain",
+"at": 3.94
+}
+],
+"t0": 1094.291,
+"t1": 1100.951,
+"beat": 93
+},
+{
+"kind": "type",
+"lines": [
+"PORTICO OF OCTAVIA",
+"the old Jewish quarter of Rome"
+],
+"size": 70,
+"marks": [
+{
+"type": "circle",
+"words": "PORTICO OF OCTAVIA",
+"at": 0.08
+}
+],
+"t0": 1100.951,
+"t1": 1105.091,
+"beat": 93
+},
+{
+"kind": "type",
+"lines": [
+"door to door",
+"with lists of",
+"names and addresses"
+],
+"size": 76,
+"marks": [
+{
+"type": "highlight",
+"words": "names and addresses",
+"at": 1.9
+}
+],
+"t0": 1105.091,
+"t1": 1108.646,
+"beat": 93
+},
+{
+"kind": "number",
+"text": "1,259",
+"kicker": "TAKEN FROM THEIR HOMES",
+"t0": 1108.366,
+"t1": 1110.452,
+"beat": 94
+},
+{
+"kind": "type",
+"lines": [
+"18 OCTOBER 1943",
+"TIBURTINA STATION",
+"a train to Auschwitz"
+],
+"size": 72,
+"marks": [
+{
+"type": "underline",
+"words": "TIBURTINA STATION",
+"at": 6.774
+}
+],
+"t0": 1110.452,
+"t1": 1119.576,
+"beat": 94
+},
+{
+"kind": "number",
+"text": "16",
+"kicker": "CAME BACK",
+"t0": 1119.576,
+"t1": 1124.034,
+"beat": 94
+},
+{
+"kind": "film",
+"seg": "rome_people",
+"t0": 1123.754,
+"t1": 1126.974,
+"beat": 95,
+"src": "/dev/shm/mu_src/romelib44.mp4",
+"ss": 42.2,
+"desc": "people in a Rome street"
+},
+{
+"kind": "type",
+"lines": [
+"rooftops",
+"cellars",
+"warned by neighbours"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "rooftops",
+"at": 0.5
+},
+{
+"type": "underline",
+"words": "cellars",
+"at": 1.62
+},
+{
+"type": "highlight",
+"words": "neighbours",
+"at": 3.84
+}
+],
+"t0": 1126.974,
+"t1": 1136.391,
+"beat": 95
+},
+{
+"kind": "type",
+"lines": [
+"THE DEFENCE:",
+"a German operation",
+"ordered from Berlin",
+"carried out by German police"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "ordered from Berlin",
+"at": 4.62
+},
+{
+"type": "underline",
+"words": "German police",
+"at": 6.28
+},
+{
+"type": "highlight",
+"words": "a German operation",
+"at": 8.1
+}
+],
+"t0": 1136.111,
+"t1": 1145.222,
+"beat": 96
+},
+{
+"kind": "type",
+"lines": [
+"ONE EXHIBIT LEFT",
+"Mussolini's new state",
+"after the train left Rome"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "new state",
+"at": 4.76
+}
+],
+"t0": 1144.942,
+"t1": 1153.452,
+"beat": 97
+},
+{
+"kind": "number",
+"text": "EXHIBIT 6",
+"kicker": "FOR THE PROSECUTION: SALO",
+"t0": 1153.172,
+"t1": 1157.868,
+"beat": 98
+},
+{
+"kind": "map",
+"view": [
+9.5,
+44.6,
+12.5,
+46.2
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+10.99,
+45.44
+],
+"label": "Verona",
+"dx": 1,
+"at": 5.26
+}
+],
+"routes": [],
+"t0": 1157.588,
+"t1": 1169.188,
+"beat": 99
+},
+{
+"kind": "number",
+"text": "18 POINTS",
+"kicker": "THE VERONA PROGRAMME, NOVEMBER 1943",
+"t0": 1169.188,
+"t1": 1170.565,
+"beat": 99
+},
+{
+"kind": "type",
+"lines": [
+"POINT 7",
+"\"Gli appartenenti alla razza ebraica",
+"sono stranieri. Durante questa guerra",
+"appartengono a nazionalita nemica.\""
+],
+"size": 58,
+"marks": [
+{
+"type": "highlight",
+"words": "sono stranieri.",
+"at": 3.5
+},
+{
+"type": "underline",
+"words": "nemica.\"",
+"at": 6.56
+}
+],
+"t0": 1170.285,
+"t1": 1178.717,
+"beat": 100
+},
+{
+"kind": "type",
+"lines": [
+"POLICE ORDER No. 5",
+"30 November 1943",
+"Guido Buffarini Guidi"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "No. 5",
+"at": 10.27
+}
+],
+"t0": 1178.437,
+"t1": 1189.237,
+"beat": 101
+},
+{
+"kind": "type",
+"lines": [
+"\"Tutti gli ebrei . . .",
+"debbono essere inviati",
+"in appositi campi di concentramento\"",
+"(All Jews ... must be sent to concentration camps)"
+],
+"size": 56,
+"marks": [
+{
+"type": "highlight",
+"words": "campi di concentramento\"",
+"at": 4.52
+}
+],
+"t0": 1189.237,
+"t1": 1196.978,
+"beat": 101
+},
+{
+"kind": "type",
+"lines": [
+"not from Berlin",
+"from Mussolini's government"
+],
+"size": 76,
+"marks": [
+{
+"type": "underline",
+"words": "Mussolini's government",
+"at": 4.05
+}
+],
+"t0": 1196.698,
+"t1": 1203.228,
+"beat": 102
+},
+{
+"kind": "number",
+"text": "ITALIAN",
+"kicker": "THE POLICE WHO CARRIED IT OUT",
+"t0": 1203.228,
+"t1": 1206.174,
+"beat": 102
+},
+{
+"kind": "film",
+"seg": "rome_streets44",
+"t0": 1205.894,
+"t1": 1211.714,
+"beat": 103,
+"src": "/dev/shm/mu_src/nazirome44.mp4",
+"ss": 54.2,
+"desc": "Rome streets, 1944"
+},
+{
+"kind": "type",
+"lines": [
+"THE 1938 CENSUS",
+"names",
+"addresses"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "names",
+"at": 5.96
+},
+{
+"type": "underline",
+"words": "addresses",
+"at": 6.66
+}
+],
+"t0": 1211.714,
+"t1": 1219.707,
+"beat": 103
+},
+{
+"kind": "type",
+"lines": [
+"informers",
+"a flat, a shop",
+"a reward for every Jew"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "informers",
+"at": 1.11
+},
+{
+"type": "underline",
+"words": "flat,",
+"at": 5.93
+},
+{
+"type": "highlight",
+"words": "reward",
+"at": 8.15
+}
+],
+"t0": 1219.427,
+"t1": 1231.037,
+"beat": 104
+},
+{
+"kind": "type",
+"lines": [
+"a letter",
+"a phone call"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "letter",
+"at": 1.72
+},
+{
+"type": "underline",
+"words": "phone",
+"at": 2.3
+}
+],
+"t0": 1231.037,
+"t1": 1234.416,
+"beat": 104
+},
+{
+"kind": "map",
+"view": [
+8,
+43.5,
+21,
+51.5
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+10.88,
+44.8
+],
+"label": "Fossoli",
+"dx": 1,
+"at": 4.37
+},
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": -1,
+"at": 12.19
+}
+],
+"routes": [
+{
+"pts": [
+[
+10.88,
+44.8
+],
+[
+11.4,
+46.5
+],
+[
+14.5,
+48.5
+],
+[
+19.2,
+50.03
+]
+],
+"dur": 1.6,
+"at": 11.17
+}
+],
+"t0": 1234.136,
+"t1": 1247.583,
+"beat": 105
+},
+{
+"kind": "map",
+"view": [
+6.5,
+44.8,
+9.0,
+46.2
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+7.32,
+45.74
+],
+"label": "Aosta valley",
+"dx": 1,
+"at": 5.06
+}
+],
+"routes": [],
+"t0": 1247.303,
+"t1": 1253.743,
+"beat": 106
+},
+{
+"kind": "type",
+"lines": [
+"a young chemist from Turin",
+"\"I am Jewish\""
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "\"I am Jewish\"",
+"at": 3.66
+}
+],
+"t0": 1253.743,
+"t1": 1260.515,
+"beat": 106
+},
+{
+"kind": "type",
+"lines": [
+"THE LAST NIGHT",
+"AT FOSSOLI"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "LAST NIGHT",
+"at": 2.1
+}
+],
+"t0": 1260.235,
+"t1": 1265.175,
+"beat": 107
+},
+{
+"kind": "type",
+"lines": [
+"the mothers prepared food",
+"washed the children's clothes",
+"and hung the washing on the wire"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "food",
+"at": 1.46
+},
+{
+"type": "underline",
+"words": "washed",
+"at": 3.28
+},
+{
+"type": "highlight",
+"words": "on the wire",
+"at": 6.68
+}
+],
+"t0": 1265.175,
+"t1": 1273.499,
+"beat": 107
+},
+{
+"kind": "number",
+"text": "~650",
+"kicker": "JEWS ON THE TRAIN FROM FOSSOLI, FEBRUARY 1944",
+"t0": 1273.219,
+"t1": 1280.199,
+"beat": 108
+},
+{
+"kind": "type",
+"lines": [
+"PRIMO LEVI",
+"If This Is a Man"
+],
+"size": 84,
+"marks": [
+{
+"type": "circle",
+"words": "PRIMO LEVI",
+"at": 0.5
+},
+{
+"type": "underline",
+"words": "If This Is a Man",
+"at": 4.52
+}
+],
+"t0": 1280.199,
+"t1": 1289.383,
+"beat": 108
+},
+{
+"kind": "map",
+"view": [
+8.0,
+44.9,
+10.6,
+46.2
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+9.19,
+45.46
+],
+"label": "Milan Central",
+"dx": 1,
+"at": 5.11
+}
+],
+"routes": [],
+"t0": 1289.103,
+"t1": 1293.933,
+"beat": 109
+},
+{
+"kind": "type",
+"lines": [
+"30 JANUARY 1944",
+"Milan Central Station",
+"a platform under the main hall",
+"LILIANA SEGRE, 13"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "under the main hall",
+"at": 3.78
+},
+{
+"type": "circle",
+"words": "SEGRE,",
+"at": 7.52
+}
+],
+"t0": 1293.933,
+"t1": 1303.177,
+"beat": 109
+},
+{
+"kind": "number",
+"text": "2018",
+"kicker": "LILIANA SEGRE: SENATOR FOR LIFE",
+"t0": 1302.897,
+"t1": 1313.471,
+"beat": 110
+},
+{
+"kind": "type",
+"lines": [
+"ETTORE OVAZZA",
+"founded a newspaper to prove",
+"a Jew could be a perfect fascist"
+],
+"size": 64,
+"marks": [
+{
+"type": "circle",
+"words": "OVAZZA",
+"at": 2.965
+},
+{
+"type": "underline",
+"words": "perfect fascist",
+"at": 6.58
+}
+],
+"t0": 1313.191,
+"t1": 1321.411,
+"beat": 111
+},
+{
+"kind": "map",
+"view": [
+7.5,
+45.3,
+9.6,
+46.4
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+8.6,
+45.95
+],
+"label": "Lake Maggiore",
+"dx": 1,
+"at": 3.86
+}
+],
+"routes": [],
+"t0": 1321.411,
+"t1": 1326.821,
+"beat": 111
+},
+{
+"kind": "type",
+"lines": [
+"ALDO FINZI",
+"joined the resistance"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "resistance",
+"at": 4.74
+}
+],
+"t0": 1326.541,
+"t1": 1334.905,
+"beat": 112
+},
+{
+"kind": "number",
+"text": "335",
+"kicker": "KILLED AT THE ARDEATINE CAVES, MARCH 1944",
+"t0": 1334.905,
+"t1": 1339.962,
+"beat": 112
+},
+{
+"kind": "map",
+"view": [
+5,
+43.5,
+13,
+48.5
+],
+"spots": [
+{
+"id": "756",
+"label": "SWITZERLAND",
+"at": 3.98
+}
+],
+"pins": [
+{
+"ll": [
+11.62,
+44.84
+],
+"label": "Ferrara",
+"dx": 1,
+"at": 2.62
+}
+],
+"routes": [
+{
+"pts": [
+[
+11.62,
+44.84
+],
+[
+10.2,
+45.6
+],
+[
+8.95,
+46.0
+]
+],
+"dur": 1.2,
+"at": 3.46
+}
+],
+"t0": 1339.682,
+"t1": 1348.348,
+"beat": 113
+},
+{
+"kind": "number",
+"text": "7,000+",
+"kicker": "JEWS LIVING IN ITALY KILLED (PICCIOTTO)",
+"t0": 1348.068,
+"t1": 1358.851,
+"beat": 114
+},
+{
+"kind": "number",
+"text": "4 IN 5",
+"kicker": "SURVIVED",
+"t0": 1358.571,
+"t1": 1365.611,
+"beat": 115
+},
+{
+"kind": "type",
+"lines": [
+"one of the highest survival rates",
+"in occupied Europe"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "highest",
+"at": 0.74
+}
+],
+"t0": 1365.611,
+"t1": 1369.354,
+"beat": 115
+},
+{
+"kind": "type",
+"lines": [
+"HOW?",
+"ordinary Italians",
+"hid them"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "hid them",
+"at": 3.36
+}
+],
+"t0": 1369.074,
+"t1": 1373.534,
+"beat": 116
+},
+{
+"kind": "film",
+"seg": "priest",
+"t0": 1373.534,
+"t1": 1378.714,
+"beat": 116,
+"src": "/dev/shm/mu_src/romelib44.mp4",
+"ss": 1128.2,
+"desc": "a priest crosses a Rome street"
+},
+{
+"kind": "type",
+"lines": [
+"CONVENTS AND MONASTERIES",
+"in Rome alone:",
+"thousands sheltered"
+],
+"size": 70,
+"marks": [
+{
+"type": "highlight",
+"words": "thousands sheltered",
+"at": 2.96
+}
+],
+"t0": 1378.714,
+"t1": 1382.774,
+"beat": 116
+},
+{
+"kind": "number",
+"text": "HUNDREDS",
+"kicker": "ITALIANS HONOURED AS RIGHTEOUS AMONG THE NATIONS",
+"t0": 1382.774,
+"t1": 1388.947,
+"beat": 116
+},
+{
+"kind": "type",
+"lines": [
+"GERMAN POLICE REPORT",
+"TO BERLIN"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "TO BERLIN",
+"at": 5.3
+}
+],
+"t0": 1388.667,
+"t1": 1394.907,
+"beat": 117
+},
+{
+"kind": "film",
+"seg": "stpeter_crowd",
+"t0": 1394.907,
+"t1": 1396.667,
+"beat": 117,
+"src": "/dev/shm/mu_src/romelib44.mp4",
+"ss": 1164.2,
+"desc": "Romans crowd St Peter's Square, 1944"
+},
+{
+"kind": "type",
+"lines": [
+"\"passive resistance\"",
+"Jews hidden",
+"in Italian homes"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "\"passive resistance\"",
+"at": 0.08
+},
+{
+"type": "underline",
+"words": "Italian homes",
+"at": 4.78
+}
+],
+"t0": 1396.667,
+"t1": 1402.61,
+"beat": 117
+},
+{
+"kind": "type",
+"lines": [
+"the rescuers",
+"were not Mussolini"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "not Mussolini",
+"at": 0.78
+}
+],
+"t0": 1402.33,
+"t1": 1407.11,
+"beat": 118
+},
+{
+"kind": "film",
+"seg": "newspapers",
+"t0": 1407.11,
+"t1": 1410.736,
+"beat": 118,
+"src": "/dev/shm/mu_src/romelib44.mp4",
+"ss": 1152.2,
+"desc": "Romans reading newspapers"
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/mu_milan45.jpg",
+"photo": "mu_milan45",
+"focus": {
+"box": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"at": 6.16
+},
+"t0": 1410.456,
+"t1": 1419.916,
+"beat": 119
+},
+{
+"kind": "map",
+"view": [
+8.6,
+45.6,
+9.8,
+46.4
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+9.28,
+46.14
+],
+"label": "Dongo",
+"dx": 1,
+"at": 3.86
+}
+],
+"routes": [],
+"t0": 1419.916,
+"t1": 1427.142,
+"beat": 119
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/petacci.jpg",
+"photo": "petacci",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.8,
+0.6
+],
+"at": 3.82
+},
+"t0": 1426.862,
+"t1": 1433.622,
+"beat": 120
+},
+{
+"kind": "type",
+"lines": [
+"JUNE 1946",
+"AMNESTY",
+"for crimes of the fascist period"
+],
+"size": 76,
+"marks": [
+{
+"type": "circle",
+"words": "AMNESTY",
+"at": 8.1
+}
+],
+"t0": 1433.342,
+"t1": 1444.322,
+"beat": 121
+},
+{
+"kind": "film",
+"seg": "rome_streets44",
+"t0": 1444.322,
+"t1": 1449.637,
+"beat": 121,
+"src": "/dev/shm/mu_src/nazirome44.mp4",
+"ss": 60.32,
+"desc": "Rome streets, 1944"
+},
+{
+"kind": "number",
+"text": "THE VERDICT",
+"kicker": "SIX EXHIBITS, ONE LAST TIME",
+"t0": 1449.357,
+"t1": 1455.724,
+"beat": 122
+},
+{
+"kind": "type",
+"lines": [
+"DEFENCE 1",
+"founders, ministers, leading figures",
+"mocked German racism"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "mocked German racism",
+"at": 10.44
+}
+],
+"t0": 1455.444,
+"t1": 1467.925,
+"beat": 123
+},
+{
+"kind": "type",
+"lines": [
+"DEFENCE 4",
+"France, Croatia, Greece:",
+"Jews protected"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "Jews protected",
+"at": 5.56
+}
+],
+"t0": 1467.645,
+"t1": 1475.006,
+"beat": 124
+},
+{
+"kind": "type",
+"lines": [
+"DEFENCE 5",
+"no train while he ruled"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "no train",
+"at": 3.28
+}
+],
+"t0": 1474.726,
+"t1": 1480.832,
+"beat": 125
+},
+{
+"kind": "type",
+"lines": [
+"PROSECUTION 2",
+"the racial campaign",
+"\"wrote most of it himself\""
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "himself\"",
+"at": 8.5
+}
+],
+"t0": 1480.552,
+"t1": 1488.192,
+"beat": 126
+},
+{
+"kind": "film",
+"seg": "rostrum38",
+"t0": 1488.192,
+"t1": 1492.223,
+"beat": 126,
+"src": "/dev/shm/mu_src/crisis38.mp4",
+"ss": 132.17,
+"desc": "Mussolini on a rostrum, September 1938"
+},
+{
+"kind": "type",
+"lines": [
+"PROSECUTION 3",
+"schools, jobs, army, public life",
+"no German demand found"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "schools,",
+"at": 4.04
+},
+{
+"type": "highlight",
+"words": "no German demand found",
+"at": 8.04
+}
+],
+"t0": 1491.943,
+"t1": 1504.11,
+"beat": 127
+},
+{
+"kind": "type",
+"lines": [
+"PROSECUTION 6",
+"enemies - arrest - the trains"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "arrest",
+"at": 6.66
+},
+{
+"type": "underline",
+"words": "the trains",
+"at": 8.92
+}
+],
+"t0": 1503.83,
+"t1": 1514.848,
+"beat": 128
+},
+{
+"kind": "type",
+"lines": [
+"EXHIBIT 1",
+"before he turned"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "before he turned",
+"at": 4.28
+}
+],
+"t0": 1514.568,
+"t1": 1520.828,
+"beat": 129
+},
+{
+"kind": "type",
+"lines": [
+"EXHIBITS 4 & 5",
+"lives saved by others",
+"often against his wishes"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "against his wishes",
+"at": 5.96
+}
+],
+"t0": 1520.828,
+"t1": 1531.385,
+"beat": 129
+},
+{
+"kind": "type",
+"lines": [
+"the manifesto",
+"the census",
+"the laws",
+"the order of November 1943"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "manifesto",
+"at": 2.6
+},
+{
+"type": "underline",
+"words": "census",
+"at": 3.82
+},
+{
+"type": "underline",
+"words": "laws",
+"at": 4.86
+},
+{
+"type": "underline",
+"words": "order",
+"at": 5.82
+}
+],
+"t0": 1531.105,
+"t1": 1539.245,
+"beat": 130
+},
+{
+"kind": "number",
+"text": "HIS NAME",
+"kicker": "ON EVERY ONE",
+"t0": 1539.245,
+"t1": 1541.627,
+"beat": 130
+},
+{
+"kind": "type",
+"lines": [
+"why he did it",
+"when the hatred began",
+"how much he cared"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "why",
+"at": 4.42
+},
+{
+"type": "underline",
+"words": "hatred",
+"at": 5.84
+},
+{
+"type": "underline",
+"words": "cared",
+"at": 7.68
+}
+],
+"t0": 1541.347,
+"t1": 1549.907,
+"beat": 131
+},
+{
+"kind": "type",
+"lines": [
+"on the record:",
+"most of them agree"
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "agree",
+"at": 2.08
+}
+],
+"t0": 1549.907,
+"t1": 1553.017,
+"beat": 131
+},
+{
+"kind": "photo",
+"src": "/home/user/Bukky-1/videos/mussolini_en/media/photos/mu_fasci_anniv.jpg",
+"photo": "mu_fasci_anniv",
+"focus": {
+"box": [
+0.2,
+0.1,
+0.8,
+0.7
+],
+"at": 0.64
+},
+"t0": 1552.737,
+"t1": 1556.037,
+"beat": 132
+},
+{
+"kind": "type",
+"lines": [
+"1932: friendly",
+"1934: mocking Hitler's racism",
+"1938: \"irreconcilable enemy\""
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "friendly",
+"at": 1.82
+},
+{
+"type": "underline",
+"words": "mocking",
+"at": 3.78
+},
+{
+"type": "highlight",
+"words": "\"irreconcilable enemy\"",
+"at": 8.3
+}
+],
+"t0": 1556.037,
+"t1": 1566.817,
+"beat": 132
+},
+{
+"kind": "type",
+"lines": [
+"what did not change:",
+"what he signed"
+],
+"size": 84,
+"marks": [
+{
+"type": "highlight",
+"words": "what he signed",
+"at": 2.76
+}
+],
+"t0": 1566.817,
+"t1": 1570.756,
+"beat": 132
+},
+{
+"kind": "type",
+"lines": [
+"the best that can be said:",
+"he did not want them dead"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "did not want them dead",
+"at": 4.92
+}
+],
+"t0": 1570.476,
+"t1": 1574.536,
+"beat": 133
+},
+{
+"kind": "type",
+"lines": [
+"the worst that must be said:",
+"he gave his name",
+"to the laws and the lists"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "the laws and the lists",
+"at": 6.58
+}
+],
+"t0": 1574.536,
+"t1": 1583.897,
+"beat": 133
+},
+{
+"kind": "film",
+"seg": "venezia_crowd",
+"t0": 1583.617,
+"t1": 1586.057,
+"beat": 134,
+"src": "/dev/shm/mu_src/ethiopia35.mp4",
+"ss": 12.2,
+"desc": "huge crowd in Piazza Venezia, 1935"
+},
+{
+"kind": "type",
+"lines": [
+"THE MYTH",
+"\"Italiani brava gente\"",
+"(Italians, good people)"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "\"Italiani brava gente\"",
+"at": 6.86
+}
+],
+"t0": 1586.057,
+"t1": 1597.142,
+"beat": 134
+},
+{
+"kind": "type",
+"lines": [
+"the verdict is yours",
+"but first, one more witness"
+],
+"size": 64,
+"marks": [
+{
+"type": "underline",
+"words": "one more witness",
+"at": 4.4
+}
+],
+"t0": 1596.862,
+"t1": 1603.439,
+"beat": 135
+},
+{
+"kind": "number",
+"text": "22",
+"kicker": "SETTIMIA SPIZZICHINO, 16 OCTOBER 1943",
+"t0": 1603.159,
+"t1": 1611.132,
+"beat": 136
+},
+{
+"kind": "map",
+"view": [
+8,
+40.5,
+22,
+51.5
+],
+"spots": [
+{
+"id": "380",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+12.5,
+41.9
+],
+"label": "Rome",
+"dx": 1,
+"at": 2.5
+},
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": -1,
+"at": 5.0
+}
+],
+"routes": [
+{
+"pts": [
+[
+12.5,
+41.9
+],
+[
+12.0,
+44.5
+],
+[
+13.0,
+47.5
+],
+[
+16.5,
+49.5
+],
+[
+19.2,
+50.03
+]
+],
+"dur": 1.6,
+"at": 4.56
+}
+],
+"t0": 1611.132,
+"t1": 1617.39,
+"beat": 136
+},
+{
+"kind": "number",
+"text": "1 OF 16",
+"kicker": "THE ONE WOMAN WHO CAME BACK",
+"t0": 1617.11,
+"t1": 1621.33,
+"beat": 137
+},
+{
+"kind": "film",
+"seg": "balilla",
+"t0": 1621.33,
+"t1": 1626.012,
+"beat": 137,
+"src": "/dev/shm/mu_src/prelude42.mp4",
+"ss": 1224.2,
+"desc": "Italian schoolchildren in fascist youth uniform"
+},
+{
+"kind": "type",
+"lines": [
+"SETTIMIA SPIZZICHINO",
+"1921-2000"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "1921-2000",
+"at": 1.0
+}
+],
+"t0": 1625.732,
+"t1": 1627.012,
+"beat": 138
+},
+{
+"kind": "type",
+"lines": [
+"the children's questions",
+"= your questions"
+],
+"size": 64,
+"marks": [
+{
+"type": "highlight",
+"words": "your questions",
+"at": 5.46
+}
+],
+"t0": 1627.012,
+"t1": 1635.052,
+"beat": 138
+},
+{
+"kind": "type",
+"lines": [
+"Who sent the train?",
+"Who wrote the lists?",
+"Who signed the laws?",
+"Who hid a neighbour?"
+],
+"size": 76,
+"marks": [
+{
+"type": "underline",
+"words": "sent",
+"at": 0.8
+},
+{
+"type": "underline",
+"words": "wrote",
+"at": 2.44
+},
+{
+"type": "underline",
+"words": "signed",
+"at": 3.98
+},
+{
+"type": "highlight",
+"words": "hid a neighbour?",
+"at": 8.64
+}
+],
+"t0": 1634.772,
+"t1": 1645.293,
+"beat": 139
+},
+{
+"kind": "type",
+"lines": [
+"THE COURT",
+"IS ADJOURNED."
+],
+"size": 110,
+"marks": [],
+"t0": 1645.013,
+"t1": 1648.634,
+"beat": 140
+}
+]
+}
