@@ -10,6 +10,7 @@ import subprocess
 import sys
 
 import cv2
+cv2.setNumThreads(1)
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -675,7 +676,7 @@ def main():
         p0, p1 = [int(v) for v in a[a.index("--poses") + 1].split(":")]
         p1 = min(p1, n)
     ff = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24",
-                           "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
+                           "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-c:v", "libx264", "-threads", "2", "-preset", "veryfast",
                            "-crf", "14" if scale == 1.0 else "23", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for p in range(p0, p1):
         fr = sc.frame(p).tobytes()
