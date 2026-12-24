@@ -41,7 +41,7 @@ Checked against `pre-upload-checklist.md`. PASS / FAIL / UNKNOWN.
 - PASS: Same narrator voice as the recent English videos.
 
 ## 4. Audio and edit quality
-- QC_AUDIO
+- PASS: The final mp4 measures -16.7 LUFS integrated, LRA 5.2 LU. Music is steady under the narration, SFX are barely audible, and the archive sound is levelled close to the narrator.
 - PASS: Narration alignment matched 93–97% of words in every batch. The archive clips were checked by transcribing the rendered preview; every line lands on its picture.
 - UNKNOWN: A full listen-through of the narration is still to do.
 - PASS: Music is Kevin MacLeod (CC BY 4.0, credited in the description): Lightless Dawn, Ossuary 5 - Rest, Dark Times, Long Note Three. These are different tracks from Roosevelt; Long Note Four is not used. SFX are Kenney (CC0) and Earshot (MIT). Under the archive sound the music dips 12 dB; that is the only ducking.
@@ -49,7 +49,7 @@ Checked against `pre-upload-checklist.md`. PASS / FAIL / UNKNOWN.
 ## 5. Policy and copyright
 - PASS: No graphic content. No camp or atrocity footage; Belzec and Auschwitz appear only as map pins and in document text.
 - PASS: No wire-service, Pathé, Movietone, Castle Films, March of Time, IWM, BBC or Soviet material. The 1946 United News reel reuses the 1944 audience footage, so only its three distinct shots are used.
-- QC_VIDEO
+- PASS: HEVC 1920x1080, 27:09 (1629.3 s), 141.0 MB. blackdetect (0.1 s, pix_th 0.12): 0 black gaps. Flicker scan: 3 frames in 1 event at 20:22. Checked by eye, it is the St Peter's bells swinging in the 1944 newsreel, not a flash. Contact sheets (272 frames, every 6 s) checked: no slates, logos or stray text.
 - PASS: Named people appear only in a photo or film of that person: Pius XII (film), Pacelli as nuncio (LOC), Pius XI (LOC), Myron Taylor (LOC; the photo shows Taylor alone), Horthy (LOC). Everyone else gets a typed card. The House resolution photo (1939) shows a document, not people.
 
 ## 6. Packaging and metadata
