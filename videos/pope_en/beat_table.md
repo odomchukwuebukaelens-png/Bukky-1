@@ -40,7 +40,7 @@
 | 35 | 3:25 | 16 | film | Rome from the air, Vatican in view | And here is the first thing to understand. The Vatican is th... |
 | 36 | 3:29 | 16 | film | Vatican City and St Peter's Square from the air | And here is the first thing to understand. The Vatican is th... |
 | 37 | 3:32 | 16 | number | 0.44 SQUARE KILOMETRES | And here is the first thing to understand. The Vatican is th... |
-| 38 | 3:34 | 16 | map | map Rome, Berlin, Warsaw, Amsterdam, Budapest | And here is the first thing to understand. The Vatican is th... |
+| 38 | 3:34 | 16 | map | map Rome, Berlin, Bern, Amsterdam, Budapest | And here is the first thing to understand. The Vatican is th... |
 | 39 | 3:39 | 17 | film | crowd under Bernini's colonnade | News came in by letter, by courier and by visitor. The quest... |
 | 40 | 3:41 | 17 | type | letter. / courier. / visitor. | News came in by letter, by courier and by visitor. The quest... |
 | 41 | 3:44 | 17 | type | NOT WHETHER IT REACHED HIM / BUT WHAT, AND WHEN | News came in by letter, by courier and by visitor. The quest... |
@@ -200,29 +200,28 @@
 | 195 | 22:33 | 117 | type | WHAT DID HE KNOW? | So, what did the Pope really know? Let's add it up.... |
 | 196 | 22:34 | 118 | type | SLOVAKIA . NETHERLANDS . FRANCE / LVIV: 200,000+ / A US LETTER NAMING  | By the autumn of 1942, he had reports of deportations from S... |
 | 197 | 22:50 | 119 | type | THE ALLIED DECLARATION / + 6,000 A DAY AT BELZEC | By December 1942, he had the Allied declaration on the exter... |
-| 198 | 23:04 | 120 | film | Pius XII seated, addressing the soldiers | And by his own account to Tittmann, he feared the reports we... |
-| 199 | 23:13 | 120 | type | HE KNEW ENOUGH | And by his own account to Tittmann, he feared the reports we... |
-| 200 | 23:17 | 121 | film | Pius XII on the loggia, wider | And what did he do with that knowledge? In public: general w... |
-| 201 | 23:19 | 121 | type | IN PUBLIC: / general words, one sentence | And what did he do with that knowledge? In public: general w... |
-| 202 | 23:23 | 121 | type | IN PRIVATE: / notes . help . open doors | And what did he do with that knowledge? In public: general w... |
-| 203 | 23:30 | 122 | type | WHY: / fear for the victims / fear of Germany's memory | And the reasons, as his own officials gave them to the Ameri... |
-| 204 | 23:40 | 123 | film | St Peter's basilica exterior | When Pius the Twelfth died, in October 1958, the reaction wa... |
-| 205 | 23:45 | 123 | type | OCTOBER 1958 / GOLDA MEIR, ISRAEL'S FOREIGN MINISTER | When Pius the Twelfth died, in October 1958, the reaction wa... |
-| 206 | 23:51 | 124 | type | "the voice of the Pope / was uplifted in condemnation / of the persecu | She said: When fearful martyrdom came to our people in the d... |
-| 207 | 24:03 | 125 | type | AMERICAN JEWISH ORGANISATIONS: / thanks for the refugees he helped | American Jewish organisations thanked him for the refugees h... |
-| 208 | 24:08 | 125 | type | FOR A FEW YEARS, / THE VERDICT | American Jewish organisations thanked him for the refugees h... |
-| 209 | 24:10 | 126 | type | FEBRUARY 1963, BERLIN / "THE DEPUTY" / Rolf Hochhuth | Then, in February 1963, a young German playwright, Rolf Hoch... |
-| 210 | 24:27 | 127 | type | GIOVANNI BATTISTA MONTINI / in Tittmann's telegrams / > POPE PAUL VI,  | Among those who defended Pius was a cardinal who had worked ... |
-| 211 | 24:49 | 128 | type | 1999: "HITLER'S POPE" / John Cornwell | The argument grew louder for decades. In 1999, the British w... |
-| 212 | 24:59 | 128 | type | DECEMBER 2009: / "VENERABLE" | The argument grew louder for decades. In 1999, the British w... |
-| 213 | 25:07 | 129 | film | facade of St Peter's, detail | Everyone agreed on one thing. The answer was locked in the V... |
-| 214 | 25:15 | 129 | type | 2 MARCH 2020 / THE ARCHIVES OPEN | Everyone agreed on one thing. The answer was locked in the V... |
-| 215 | 25:19 | 130 | type | DAVID KERTZER: / not "Hitler's Pope" / not the champion of the Jews | What came out did not make him a monster. The historian Davi... |
-| 216 | 25:32 | 131 | type | 2023 / THE BELZEC LETTER | And then, in 2023, the letter about Belzec. Written by a Ger... |
-| 217 | 25:40 | 131 | type | 10 DAYS BEFORE CHRISTMAS EVE | And then, in 2023, the letter about Belzec. Written by a Ger... |
-| 218 | 25:42 | 132 | type | HE KNEW ENOUGH. | Which brings us back to where we started. Not to a question ... |
-| 219 | 25:51 | 133 | type | WHAT IS A MORAL LEADER FOR, / IF NOT TO SAY IT OUT LOUD? | The real question is the one the diplomats were already aski... |
-| 220 | 26:00 | 134 | film | soldiers listening | Pius the Twelfth decided that his voice could do more harm t... |
-| 221 | 26:04 | 134 | film | Pius XII close on the throne | Pius the Twelfth decided that his voice could do more harm t... |
-| 222 | 26:12 | 135 | film | St Peter's seen down the street, people walking | The papers are open now. Historians are still reading them. ... |
-| 223 | 26:15 | 135 | type | THE PAPERS ARE OPEN | The papers are open now. Historians are still reading them. ... |
+| 198 | 23:04 | 120 | type | HE KNEW ENOUGH | And by his own account to Tittmann, he feared the reports we... |
+| 199 | 23:17 | 121 | film | Pius XII on the loggia, wider | And what did he do with that knowledge? In public: general w... |
+| 200 | 23:19 | 121 | type | IN PUBLIC: / general words, one sentence | And what did he do with that knowledge? In public: general w... |
+| 201 | 23:23 | 121 | type | IN PRIVATE: / notes . help . open doors | And what did he do with that knowledge? In public: general w... |
+| 202 | 23:30 | 122 | type | WHY: / fear for the victims / fear of Germany's memory | And the reasons, as his own officials gave them to the Ameri... |
+| 203 | 23:40 | 123 | film | St Peter's basilica exterior | When Pius the Twelfth died, in October 1958, the reaction wa... |
+| 204 | 23:45 | 123 | type | OCTOBER 1958 / GOLDA MEIR, ISRAEL'S FOREIGN MINISTER | When Pius the Twelfth died, in October 1958, the reaction wa... |
+| 205 | 23:51 | 124 | type | "the voice of the Pope / was uplifted in condemnation / of the persecu | She said: When fearful martyrdom came to our people in the d... |
+| 206 | 24:03 | 125 | type | AMERICAN JEWISH ORGANISATIONS: / thanks for the refugees he helped | American Jewish organisations thanked him for the refugees h... |
+| 207 | 24:08 | 125 | type | FOR A FEW YEARS, / THE VERDICT | American Jewish organisations thanked him for the refugees h... |
+| 208 | 24:10 | 126 | type | FEBRUARY 1963, BERLIN / "THE DEPUTY" / Rolf Hochhuth | Then, in February 1963, a young German playwright, Rolf Hoch... |
+| 209 | 24:27 | 127 | type | GIOVANNI BATTISTA MONTINI / in Tittmann's telegrams / > POPE PAUL VI,  | Among those who defended Pius was a cardinal who had worked ... |
+| 210 | 24:49 | 128 | type | 1999: "HITLER'S POPE" / John Cornwell | The argument grew louder for decades. In 1999, the British w... |
+| 211 | 24:59 | 128 | type | DECEMBER 2009: / "VENERABLE" | The argument grew louder for decades. In 1999, the British w... |
+| 212 | 25:07 | 129 | film | facade of St Peter's, detail | Everyone agreed on one thing. The answer was locked in the V... |
+| 213 | 25:15 | 129 | type | 2 MARCH 2020 / THE ARCHIVES OPEN | Everyone agreed on one thing. The answer was locked in the V... |
+| 214 | 25:19 | 130 | type | DAVID KERTZER: / not "Hitler's Pope" / not the champion of the Jews | What came out did not make him a monster. The historian Davi... |
+| 215 | 25:32 | 131 | type | 2023 / THE BELZEC LETTER | And then, in 2023, the letter about Belzec. Written by a Ger... |
+| 216 | 25:40 | 131 | type | 10 DAYS BEFORE CHRISTMAS EVE | And then, in 2023, the letter about Belzec. Written by a Ger... |
+| 217 | 25:42 | 132 | type | HE KNEW ENOUGH. | Which brings us back to where we started. Not to a question ... |
+| 218 | 25:51 | 133 | type | WHAT IS A MORAL LEADER FOR, / IF NOT TO SAY IT OUT LOUD? | The real question is the one the diplomats were already aski... |
+| 219 | 26:00 | 134 | film | soldiers listening | Pius the Twelfth decided that his voice could do more harm t... |
+| 220 | 26:04 | 134 | film | Pius XII close on the throne | Pius the Twelfth decided that his voice could do more harm t... |
+| 221 | 26:12 | 135 | film | St Peter's seen down the street, people walking | The papers are open now. Historians are still reading them. ... |
+| 222 | 26:15 | 135 | type | THE PAPERS ARE OPEN | The papers are open now. Historians are still reading them. ... |

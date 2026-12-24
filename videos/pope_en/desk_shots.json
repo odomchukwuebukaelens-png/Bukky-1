@@ -16,9 +16,9 @@
 {
 "kind": "map",
 "view": [
-12,
-44,
-26,
+10,
+40,
+27,
 54
 ],
 "spots": [],
@@ -643,10 +643,10 @@
 },
 {
 "ll": [
-21.01,
-52.23
+7.45,
+46.95
 ],
-"label": "Warsaw",
+"label": "Bern",
 "dx": -1,
 "at": 1.88
 },
@@ -3042,10 +3042,10 @@
 {
 "kind": "map",
 "view": [
-12.2,
-41.6,
-12.9,
-42.1
+10.5,
+40.8,
+15,
+43.2
 ],
 "spots": [],
 "pins": [
@@ -3598,16 +3598,6 @@
 "beat": 119
 },
 {
-"kind": "film",
-"seg": "u_throne_long",
-"t0": 1384.91,
-"t1": 1393.75,
-"beat": 120,
-"src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 367.76,
-"desc": "Pius XII seated, addressing the soldiers"
-},
-{
 "kind": "type",
 "lines": [
 "HE KNEW ENOUGH"
@@ -3617,10 +3607,10 @@
 {
 "type": "underline",
 "words": "HE KNEW ENOUGH",
-"at": 0.08
+"at": 8.92
 }
 ],
-"t0": 1393.75,
+"t0": 1384.91,
 "t1": 1397.573,
 "beat": 120
 },
