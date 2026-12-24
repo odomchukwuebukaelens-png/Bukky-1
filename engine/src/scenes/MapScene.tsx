@@ -31,6 +31,7 @@ const P: Record<string, [number, number]> = {
   "КИЇВ": [30.52, 50.45], "БАКУ": [49.87, 40.41], "ТОКІО": [139.69, 35.69], "БАТАВІЯ": [106.85, -6.2], "ПЕРЛ-ГАРБОР": [-157.95, 21.36],
   "СЕУЛ": [126.98, 37.57], "БЕРЛІН": [13.4, 52.52], "ГАМБУРГ": [9.99, 53.55], "ГАННОВЕР": [9.73, 52.37], "ФРАНКФУРТ": [8.68, 50.11],
   "MOSCOW": [37.6, 55.75], "MINSK": [27.56, 53.9], "TEL AVIV": [34.78, 32.08], "BIROBIDZHAN": [132.93, 48.79], "PRAGUE": [14.42, 50.09], "VALDAI": [33.24, 57.98],
+  "ROME": [12.48, 41.89], "MILAN": [9.19, 45.46], "TURIN": [7.69, 45.07], "TRIESTE": [13.77, 45.65], "FLORENCE": [11.25, 43.77], "VENICE": [12.33, 45.44], "FERRARA": [11.62, 44.84], "NICE": [7.26, 43.70], "RAB": [14.76, 44.76], "THESSALONIKI": [22.94, 40.64], "ATHENS": [23.73, 37.98], "FERRAMONTI": [16.25, 39.57], "GIADO": [12.02, 31.96], "SALÒ": [10.52, 45.61], "VERONA": [10.99, 45.44], "FOSSOLI": [10.89, 44.79], "AUSCHWITZ": [19.20, 50.03], "ADDIS ABABA": [38.74, 9.03],
   "CRIMEA": [34.1, 44.95], "KYIV": [30.52, 50.45], "LONDON": [-0.13, 51.5], "NEW YORK": [-74.0, 40.71],
   "ШТЕТТІН": [14.55, 53.43], "ТРІЄСТ": [13.77, 45.65], "ЛОНДОН ": [-0.13, 51.5],
 };
@@ -91,6 +92,16 @@ const VIEWS: Record<string, View> = {
   telaviv_1953: { box: [[10, 62], [55, 27]], hi: { ...paint(USSR, "#a3141c"), "376": "#c9a254" }, pins: ["MOSCOW", "TEL AVIV"], title: "February 1953" },
   valdai_1948: { box: [[24, 62], [44, 53]], hi: { "643": "#5a1a1c" }, pins: ["VALDAI", "MOSCOW"], title: "Valdai · August 1948" },
   minsk_moscow: { box: [[18, 60], [45, 48]], hi: { "112": "#a3141c", "643": "#5a1a1c" }, pins: ["MINSK", "MOSCOW"], title: "Minsk · January 1948" },
+  rome_1943: { box: [[4, 53], [26, 37]], hi: { "380": "#a3141c", "616": "#5a1a1c" }, pins: ["ROME", "AUSCHWITZ"], routes: [["ROME", "AUSCHWITZ"]], title: "Rome · Auschwitz · October 1943" },
+  italy_jews: { box: [[5, 48], [20, 36]], hi: { "380": "#a3141c" }, pins: ["ROME", "MILAN", "TURIN", "TRIESTE", "FLORENCE", "VENICE", "FERRARA"], title: "Italy's Jewish communities" },
+  ethiopia_1937: { box: [[2, 48], [52, 0]], hi: { "380": "#a3141c", "231": "#5a1a1c", "232": "#5a1a1c", "706": "#5a1a1c" }, pins: ["ROME", "ADDIS ABABA"], routes: [["ROME", "ADDIS ABABA"]], title: "Italian East Africa · 1937" },
+  italy_zones: { box: [[0, 50], [28, 34]], hi: { "380": "#a3141c", "191": "#c9a254", "499": "#c9a254", "008": "#c9a254", "300": "#c9a254", "705": "#c9a254", "250": "#5a1a1c" }, pins: ["NICE", "RAB", "ATHENS"], title: "Italian-occupied zones · 1942–43" },
+  italy_france: { box: [[1, 48], [15, 40.5]], hi: { "380": "#a3141c", "250": "#5a1a1c" }, pins: ["NICE", "TURIN"], title: "Nice · 1943" },
+  italy_greece: { box: [[12, 44], [29, 35]], hi: { "380": "#a3141c", "300": "#c9a254" }, pins: ["THESSALONIKI", "ATHENS"], title: "Greece · 1943" },
+  ferramonti: { box: [[7, 47], [21, 37]], hi: { "380": "#a3141c" }, pins: ["FERRAMONTI", "ROME"], title: "Ferramonti di Tarsia · 1940–1943" },
+  libya_giado: { box: [[4, 43], [27, 28]], hi: { "380": "#a3141c", "434": "#5a1a1c" }, pins: ["GIADO", "ROME"], title: "Giado, Libya · 1942" },
+  salo_1943: { box: [[6, 47.5], [16.5, 42]], hi: { "380": "#a3141c" }, pins: ["SALÒ", "VERONA", "MILAN"], title: "Italian Social Republic · 1943" },
+  fossoli: { box: [[5, 53], [24, 40]], hi: { "380": "#a3141c", "616": "#5a1a1c" }, pins: ["FOSSOLI", "AUSCHWITZ"], routes: [["FOSSOLI", "AUSCHWITZ"]], title: "Fossoli · Auschwitz · 1944" },
   patagonia: { box: [[-76, -36], [-62, -46]], hi: { "032": "#3a3a3a" }, pins: ["ОСТРІВ УЕМУЛЬ"], title: "Патагонія" },
 };
 
