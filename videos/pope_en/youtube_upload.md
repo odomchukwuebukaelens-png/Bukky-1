@@ -59,10 +59,12 @@ So what did the Pope really know about the Holocaust, and what did he do with it
 Second-hand or contested points are flagged in the video: the "spiritually we are all Semites" remark (from the Belgian pilgrims' account), Gerstein's visit to the nuncio (his word only), the Maglione-Weizsäcker conversation (from Maglione's own note), and whether Pius XII personally ordered Church buildings to hide Jews (no written order has been found).
 
 🎞 Archive footage, documents and photos
-Film (US Government, public domain): US National Archives: "Pope Speaks to People in Public Square, Rome; Scenes Around Vatican" (428-NPC-4280, US Navy, 1944); United News "Nazi Exodus from Rome" (208-UN-1011 / ARC 39130, 1944); United News "U.S. Planes Attack Japan [etc.]" incl. "Liberation of Rome" (208-UN-108 / ARC 39015, 1944); United News "Gateway to Victory" (208-UN-1004 / ARC 39123, 1944); United News "New Cardinals Go to Rome" (208-UN-195 / ARC 39102, 1946); US Army Signal Corps, scenes in Rome (111-ADC-9600, 1944).
+Film (US Government, public domain): US National Archives: "Pope Speaks to People in Public Square, Rome; Scenes Around Vatican" (428-NPC-4280, US Navy, 1944); United News "Nazi Exodus from Rome" (208-UN-1011 / ARC 39130, 1944); United News "U.S. Planes Attack Japan [etc.]" incl. "Liberation of Rome" (208-UN-108 / ARC 39015, 1944); United News "New Cardinals Go to Rome" (208-UN-195 / ARC 39102, 1946); US Army Signal Corps, scenes in Rome (111-ADC-9600, 1944).
 Documents: US Government works (FRUS pages from history.state.gov).
 Photos: Library of Congress (Bain News Service; Harris & Ewing), no known restrictions. Full list in the comments.
 Maps and text cards: made for this video. People for whom we have no public-domain photo (Lothar König, Robert Leiber, Kurt Gerstein, Harold Tittmann, Golda Meir and others) are shown on typed cards, never with someone else's face. Archive film of crowds and soldiers shows the period, not the named people in the story.
+
+🎵 Music: Kevin MacLeod (incompetech.com), "Lightless Dawn", "Ossuary 5 - Rest", "Dark Times", "Long Note Three". Licensed under Creative Commons: By Attribution 4.0 http://creativecommons.org/licenses/by/4.0/
 
 Narration: AI voice. Archive sound: the 1944 United News soundtracks, including Pius XII speaking English to Allied soldiers, are played as recorded. Visuals: real archive film, documents and photos.
 ```
