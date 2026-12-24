@@ -6,7 +6,7 @@
 | 1 | 0:08 | 0 | map | map Belzec, Rome | On the fourteenth of December 1942, a German priest sent a l... |
 | 2 | 0:11 | 0 | number | 6,000 A DAY | On the fourteenth of December 1942, a German priest sent a l... |
 | 3 | 0:15 | 1 | film | Pius XII close, seated | Ten days later, Pope Pius the Twelfth spoke to the world on ... |
-| 4 | 0:20 | 1 | film | Pius XII on the throne between prelates | Ten days later, Pope Pius the Twelfth spoke to the world on ... |
+| 4 | 0:20 | 1 | film | throne, papal court | Ten days later, Pope Pius the Twelfth spoke to the world on ... |
 | 5 | 0:22 | 1 | type | "JEWS": 0 / "NAZIS": 0 | Ten days later, Pope Pius the Twelfth spoke to the world on ... |
 | 6 | 0:25 | 2 | film | St Peter's Square with fountain, few people | That letter sat unnoticed in the Vatican's own archive for e... |
 | 7 | 0:31 | 2 | type | FOUND BY A VATICAN ARCHIVIST / made public: 2023 | That letter sat unnoticed in the Vatican's own archive for e... |
@@ -171,57 +171,56 @@
 | 166 | 19:48 | 102 | type | HIS APPROVAL? / OR NUNS AND PRIESTS ON THEIR OWN? | Did the Pope order it? Here the evidence runs out. No writte... |
 | 167 | 19:57 | 103 | film | crowd and colonnade, right side | Both facts are true at the same time. The Church in Rome hid... |
 | 168 | 20:01 | 103 | type | HID THOUSANDS. / SAID NOTHING IN PUBLIC. | Both facts are true at the same time. The Church in Rome hid... |
-| 169 | 20:10 | 104 | film | Allied troops at Porta del Popolo, Rome, June 1944 | On the fourth of June 1944, Allied troops entered Rome. With... |
-| 170 | 20:14 | 104 | film | US soldiers marching through Roman crowds | On the fourth of June 1944, Allied troops entered Rome. With... |
-| 171 | 20:15 | 104 | film | audience hall full of Allied soldiers | On the fourth of June 1944, Allied troops entered Rome. With... |
-| 172 | 20:17 | 104 | film | the Pope's entrance, wide | On the fourth of June 1944, Allied troops entered Rome. With... |
-| 173 | 20:21 | 104 | film | soldiers' faces in the audience | On the fourth of June 1944, Allied troops entered Rome. With... |
-| 174 | 20:22 | 104 | film | Pius XII blessing | On the fourth of June 1944, Allied troops entered Rome. With... |
-| 175 | 20:23 | 105 | film | panning across the crowd in St Peter's Square | Huge crowds filled Saint Peter's Square to see him. To many ... |
-| 176 | 20:27 | 105 | film | Pius XII on the loggia, blessing | Huge crowds filled Saint Peter's Square to see him. To many ... |
-| 177 | 20:30 | 105 | film | crowd around Allied soldiers | Huge crowds filled Saint Peter's Square to see him. To many ... |
-| 178 | 20:32 | 105 | film | crowd cheering and waving | Huge crowds filled Saint Peter's Square to see him. To many ... |
-| 179 | 20:38 | 106 | type | THE KILLING / WAS NOT OVER | But the killing was not over. And the last big test of the w... |
-| 180 | 20:43 | 107 | number | 9 HUNGARY, 1944 | Message nine. Hungary, 1944.... |
-| 181 | 20:46 | 108 | map | map HUNGARY, Budapest, Auschwitz | In March 1944, Germany occupied Hungary, its own ally. Hunga... |
-| 182 | 20:59 | 109 | number | 437,000 DEPORTED, MAY - JULY 1944 | Between the middle of May and early July 1944, Hungarian pol... |
-| 183 | 21:10 | 110 | doc | document: ed624 | On the thirteenth of June, the American government's new War... |
-| 184 | 21:26 | 111 | doc | document: ed624 | And it asked the Pope to speak to the authorities and the pe... |
-| 185 | 21:34 | 112 | type | 25 JUNE 1944 / AN OPEN TELEGRAM | This time, the Pope acted openly. On the twenty-fifth of Jun... |
-| 186 | 21:42 | 112 | photo | horthy | This time, the Pope acted openly. On the twenty-fifth of Jun... |
-| 187 | 21:44 | 113 | type | "...because of their / nationality or race" | He asked Horthy to do everything in his power to spare a gre... |
-| 188 | 21:52 | 113 | type | THE WORD "JEWS": absent | He asked Horthy to do everything in his power to spare a gre... |
-| 189 | 21:55 | 114 | type | KING OF SWEDEN / INTERNATIONAL RED CROSS / US WARNINGS | Other appeals reached Horthy in the same days, from the King... |
-| 190 | 22:05 | 114 | type | 2 JULY 1944 / US bombers over Budapest | Other appeals reached Horthy in the same days, from the King... |
-| 191 | 22:08 | 115 | type | EARLY JULY / DEPORTATIONS STOPPED | In early July, Horthy ordered the deportations stopped. Most... |
-| 192 | 22:14 | 115 | type | THE POPE? / OR FEAR OF THE ALLIES? | In early July, Horthy ordered the deportations stopped. Most... |
-| 193 | 22:20 | 116 | type | THE ONE OPEN APPEAL: / 1944 | What is not in doubt is the timing. The Pope's one open appe... |
-| 194 | 22:30 | 117 | film | Pius XII on the loggia speaking | So, what did the Pope really know? Let's add it up.... |
-| 195 | 22:33 | 117 | type | WHAT DID HE KNOW? | So, what did the Pope really know? Let's add it up.... |
-| 196 | 22:34 | 118 | type | SLOVAKIA . NETHERLANDS . FRANCE / LVIV: 200,000+ / A US LETTER NAMING  | By the autumn of 1942, he had reports of deportations from S... |
-| 197 | 22:50 | 119 | type | THE ALLIED DECLARATION / + 6,000 A DAY AT BELZEC | By December 1942, he had the Allied declaration on the exter... |
-| 198 | 23:04 | 120 | type | HE KNEW ENOUGH | And by his own account to Tittmann, he feared the reports we... |
-| 199 | 23:17 | 121 | film | Pius XII on the loggia, wider | And what did he do with that knowledge? In public: general w... |
-| 200 | 23:19 | 121 | type | IN PUBLIC: / general words, one sentence | And what did he do with that knowledge? In public: general w... |
-| 201 | 23:23 | 121 | type | IN PRIVATE: / notes . help . open doors | And what did he do with that knowledge? In public: general w... |
-| 202 | 23:30 | 122 | type | WHY: / fear for the victims / fear of Germany's memory | And the reasons, as his own officials gave them to the Ameri... |
-| 203 | 23:40 | 123 | film | St Peter's basilica exterior | When Pius the Twelfth died, in October 1958, the reaction wa... |
-| 204 | 23:45 | 123 | type | OCTOBER 1958 / GOLDA MEIR, ISRAEL'S FOREIGN MINISTER | When Pius the Twelfth died, in October 1958, the reaction wa... |
-| 205 | 23:51 | 124 | type | "the voice of the Pope / was uplifted in condemnation / of the persecu | She said: When fearful martyrdom came to our people in the d... |
-| 206 | 24:03 | 125 | type | AMERICAN JEWISH ORGANISATIONS: / thanks for the refugees he helped | American Jewish organisations thanked him for the refugees h... |
-| 207 | 24:08 | 125 | type | FOR A FEW YEARS, / THE VERDICT | American Jewish organisations thanked him for the refugees h... |
-| 208 | 24:10 | 126 | type | FEBRUARY 1963, BERLIN / "THE DEPUTY" / Rolf Hochhuth | Then, in February 1963, a young German playwright, Rolf Hoch... |
-| 209 | 24:27 | 127 | type | GIOVANNI BATTISTA MONTINI / in Tittmann's telegrams / > POPE PAUL VI,  | Among those who defended Pius was a cardinal who had worked ... |
-| 210 | 24:49 | 128 | type | 1999: "HITLER'S POPE" / John Cornwell | The argument grew louder for decades. In 1999, the British w... |
-| 211 | 24:59 | 128 | type | DECEMBER 2009: / "VENERABLE" | The argument grew louder for decades. In 1999, the British w... |
-| 212 | 25:07 | 129 | film | facade of St Peter's, detail | Everyone agreed on one thing. The answer was locked in the V... |
-| 213 | 25:15 | 129 | type | 2 MARCH 2020 / THE ARCHIVES OPEN | Everyone agreed on one thing. The answer was locked in the V... |
-| 214 | 25:19 | 130 | type | DAVID KERTZER: / not "Hitler's Pope" / not the champion of the Jews | What came out did not make him a monster. The historian Davi... |
-| 215 | 25:32 | 131 | type | 2023 / THE BELZEC LETTER | And then, in 2023, the letter about Belzec. Written by a Ger... |
-| 216 | 25:40 | 131 | type | 10 DAYS BEFORE CHRISTMAS EVE | And then, in 2023, the letter about Belzec. Written by a Ger... |
-| 217 | 25:42 | 132 | type | HE KNEW ENOUGH. | Which brings us back to where we started. Not to a question ... |
-| 218 | 25:51 | 133 | type | WHAT IS A MORAL LEADER FOR, / IF NOT TO SAY IT OUT LOUD? | The real question is the one the diplomats were already aski... |
-| 219 | 26:00 | 134 | film | soldiers listening | Pius the Twelfth decided that his voice could do more harm t... |
-| 220 | 26:04 | 134 | film | Pius XII close on the throne | Pius the Twelfth decided that his voice could do more harm t... |
-| 221 | 26:12 | 135 | film | St Peter's seen down the street, people walking | The papers are open now. Historians are still reading them. ... |
-| 222 | 26:15 | 135 | type | THE PAPERS ARE OPEN | The papers are open now. Historians are still reading them. ... |
+| 169 | 20:10 | 103s0 | film | United News, June 1944: 'Europe's first capital to fall to allied armi | [archive sound] United News, June 1944: 'Europe's first capi... |
+| 170 | 20:20 | 103s1 | film | United News: St Peter's bells; '250,000 fill the square' | [archive sound] United News: St Peter's bells; '250,000 fill... |
+| 171 | 20:39 | 103s2 | film | United News: 'Pope Pius gives audience to allied soldiers...' | [archive sound] United News: 'Pope Pius gives audience to al... |
+| 172 | 20:44 | 103s3 | film | Pius XII in English: 'It is a real joy for us to welcome you all here. | [archive sound] Pius XII in English: 'It is a real joy for u... |
+| 173 | 21:00 | 105 | film | Pius XII on the loggia, blessing | To many Romans, he was the man who had kept the city from be... |
+| 174 | 21:03 | 105 | film | crowd around Allied soldiers | To many Romans, he was the man who had kept the city from be... |
+| 175 | 21:05 | 105 | film | crowd cheering and waving | To many Romans, he was the man who had kept the city from be... |
+| 176 | 21:11 | 105s0 | film | Pius XII: 'the dangers and uncertainties of life in the midst of a war | [archive sound] Pius XII: 'the dangers and uncertainties of ... |
+| 177 | 21:24 | 106 | type | THE KILLING / WAS NOT OVER | But the killing was not over. And the last big test of the w... |
+| 178 | 21:29 | 107 | number | 9 HUNGARY, 1944 | Message nine. Hungary, 1944.... |
+| 179 | 21:32 | 108 | map | map HUNGARY, Budapest, Auschwitz | In March 1944, Germany occupied Hungary, its own ally. Hunga... |
+| 180 | 21:45 | 109 | number | 437,000 DEPORTED, MAY - JULY 1944 | Between the middle of May and early July 1944, Hungarian pol... |
+| 181 | 21:57 | 110 | doc | document: ed624 | On the thirteenth of June, the American government's new War... |
+| 182 | 22:12 | 111 | doc | document: ed624 | And it asked the Pope to speak to the authorities and the pe... |
+| 183 | 22:20 | 112 | type | 25 JUNE 1944 / AN OPEN TELEGRAM | This time, the Pope acted openly. On the twenty-fifth of Jun... |
+| 184 | 22:28 | 112 | photo | horthy | This time, the Pope acted openly. On the twenty-fifth of Jun... |
+| 185 | 22:30 | 113 | type | "...because of their / nationality or race" | He asked Horthy to do everything in his power to spare a gre... |
+| 186 | 22:38 | 113 | type | THE WORD "JEWS": absent | He asked Horthy to do everything in his power to spare a gre... |
+| 187 | 22:41 | 114 | type | KING OF SWEDEN / INTERNATIONAL RED CROSS / US WARNINGS | Other appeals reached Horthy in the same days, from the King... |
+| 188 | 22:51 | 114 | type | 2 JULY 1944 / US bombers over Budapest | Other appeals reached Horthy in the same days, from the King... |
+| 189 | 22:54 | 115 | type | EARLY JULY / DEPORTATIONS STOPPED | In early July, Horthy ordered the deportations stopped. Most... |
+| 190 | 23:01 | 115 | type | THE POPE? / OR FEAR OF THE ALLIES? | In early July, Horthy ordered the deportations stopped. Most... |
+| 191 | 23:06 | 116 | type | THE ONE OPEN APPEAL: / 1944 | What is not in doubt is the timing. The Pope's one open appe... |
+| 192 | 23:17 | 117 | film | Pius XII on the loggia speaking | So, what did the Pope really know? Let's add it up.... |
+| 193 | 23:19 | 117 | type | WHAT DID HE KNOW? | So, what did the Pope really know? Let's add it up.... |
+| 194 | 23:20 | 118 | type | SLOVAKIA . NETHERLANDS . FRANCE / LVIV: 200,000+ / A US LETTER NAMING  | By the autumn of 1942, he had reports of deportations from S... |
+| 195 | 23:37 | 119 | type | THE ALLIED DECLARATION / + 6,000 A DAY AT BELZEC | By December 1942, he had the Allied declaration on the exter... |
+| 196 | 23:51 | 120 | type | HE KNEW ENOUGH | And by his own account to Tittmann, he feared the reports we... |
+| 197 | 24:03 | 121 | film | Pius XII on the loggia, wider | And what did he do with that knowledge? In public: general w... |
+| 198 | 24:05 | 121 | type | IN PUBLIC: / general words, one sentence | And what did he do with that knowledge? In public: general w... |
+| 199 | 24:10 | 121 | type | IN PRIVATE: / notes . help . open doors | And what did he do with that knowledge? In public: general w... |
+| 200 | 24:16 | 122 | type | WHY: / fear for the victims / fear of Germany's memory | And the reasons, as his own officials gave them to the Ameri... |
+| 201 | 24:26 | 123 | film | crowd filling the square | When Pius the Twelfth died, in October 1958, the reaction wa... |
+| 202 | 24:31 | 123 | type | OCTOBER 1958 / GOLDA MEIR, ISRAEL'S FOREIGN MINISTER | When Pius the Twelfth died, in October 1958, the reaction wa... |
+| 203 | 24:37 | 124 | type | "the voice of the Pope / was uplifted in condemnation / of the persecu | She said: When fearful martyrdom came to our people in the d... |
+| 204 | 24:49 | 125 | type | AMERICAN JEWISH ORGANISATIONS: / thanks for the refugees he helped | American Jewish organisations thanked him for the refugees h... |
+| 205 | 24:54 | 125 | type | FOR A FEW YEARS, / THE VERDICT | American Jewish organisations thanked him for the refugees h... |
+| 206 | 24:56 | 126 | type | FEBRUARY 1963, BERLIN / "THE DEPUTY" / Rolf Hochhuth | Then, in February 1963, a young German playwright, Rolf Hoch... |
+| 207 | 25:13 | 127 | type | GIOVANNI BATTISTA MONTINI / in Tittmann's telegrams / > POPE PAUL VI,  | Among those who defended Pius was a cardinal who had worked ... |
+| 208 | 25:35 | 128 | type | 1999: "HITLER'S POPE" / John Cornwell | The argument grew louder for decades. In 1999, the British w... |
+| 209 | 25:45 | 128 | type | DECEMBER 2009: / "VENERABLE" | The argument grew louder for decades. In 1999, the British w... |
+| 210 | 25:54 | 129 | film | facade of St Peter's, detail | Everyone agreed on one thing. The answer was locked in the V... |
+| 211 | 26:01 | 129 | type | 2 MARCH 2020 / THE ARCHIVES OPEN | Everyone agreed on one thing. The answer was locked in the V... |
+| 212 | 26:05 | 130 | type | DAVID KERTZER: / not "Hitler's Pope" / not the champion of the Jews | What came out did not make him a monster. The historian Davi... |
+| 213 | 26:18 | 131 | type | 2023 / THE BELZEC LETTER | And then, in 2023, the letter about Belzec. Written by a Ger... |
+| 214 | 26:26 | 131 | type | 10 DAYS BEFORE CHRISTMAS EVE | And then, in 2023, the letter about Belzec. Written by a Ger... |
+| 215 | 26:29 | 132 | type | HE KNEW ENOUGH. | Which brings us back to where we started. Not to a question ... |
+| 216 | 26:37 | 133 | type | WHAT IS A MORAL LEADER FOR, / IF NOT TO SAY IT OUT LOUD? | The real question is the one the diplomats were already aski... |
+| 217 | 26:47 | 134 | film | Pius XII blessing | Pius the Twelfth decided that his voice could do more harm t... |
+| 218 | 26:50 | 134 | film | soldiers listening | Pius the Twelfth decided that his voice could do more harm t... |
+| 219 | 26:53 | 134 | film | panning across the crowd in St Peter's Square | Pius the Twelfth decided that his voice could do more harm t... |
+| 220 | 26:59 | 135 | film | St Peter's seen down the street, people walking | The papers are open now. Historians are still reading them. ... |
+| 221 | 27:01 | 135 | type | THE PAPERS ARE OPEN | The papers are open now. Historians are still reading them. ... |

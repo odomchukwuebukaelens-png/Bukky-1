@@ -1,5 +1,5 @@
 {
-"duration": 1583.37,
+"duration": 1629.6,
 "shots": [
 {
 "kind": "type",
@@ -67,13 +67,13 @@
 },
 {
 "kind": "film",
-"seg": "u_throne_wide",
+"seg": "u_throne2",
 "t0": 20.329,
 "t1": 22.229,
 "beat": 1,
 "src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 346.0,
-"desc": "Pius XII on the throne between prelates",
+"ss": 360.2,
+"desc": "throne, papal court",
 "tr": "cut"
 },
 {
@@ -3138,95 +3138,71 @@
 },
 {
 "kind": "film",
-"seg": "r_popolo",
+"seg": "sync_un39015_320.9",
 "t0": 1210.598,
-"t1": 1214.378,
-"beat": 104,
+"t1": 1220.928,
+"beat": "103s0",
 "src": "/home/user/footage/pope/src/un39015.mp4",
-"ss": 308.6,
-"desc": "Allied troops at Porta del Popolo, Rome, June 1944"
+"ss": 320.57,
+"desc": "United News, June 1944: 'Europe's first capital to fall to allied armies of liberation...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
 },
 {
 "kind": "film",
-"seg": "r_march",
-"t0": 1214.378,
-"t1": 1215.718,
-"beat": 104,
+"seg": "sync_un39015_489.7",
+"t0": 1220.648,
+"t1": 1239.578,
+"beat": "103s1",
 "src": "/home/user/footage/pope/src/un39015.mp4",
-"ss": 379.4,
-"desc": "US soldiers marching through Roman crowds",
+"ss": 489.37,
+"desc": "United News: St Peter's bells; '250,000 fill the square'",
+"sync": true,
+"fill": 1.12,
 "tr": "cut"
 },
 {
 "kind": "film",
-"seg": "u_hall",
-"t0": 1215.718,
-"t1": 1217.478,
-"beat": 104,
+"seg": "sync_un39130_313.3",
+"t0": 1239.298,
+"t1": 1245.028,
+"beat": "103s2",
 "src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 328.2,
-"desc": "audience hall full of Allied soldiers",
+"ss": 312.97,
+"desc": "United News: 'Pope Pius gives audience to allied soldiers...'",
+"sync": true,
+"fill": 1.12,
 "tr": "cut"
 },
 {
 "kind": "film",
-"seg": "u_enter",
-"t0": 1217.478,
-"t1": 1221.278,
-"beat": 104,
+"seg": "sync_un39130_338.1",
+"t0": 1244.748,
+"t1": 1260.878,
+"beat": "103s3",
 "src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 340.9,
-"desc": "the Pope's entrance, wide",
+"ss": 337.77,
+"desc": "Pius XII in English: 'It is a real joy for us to welcome you all here.'",
+"sync": true,
+"fill": 1.12,
 "tr": "cut"
-},
-{
-"kind": "film",
-"seg": "u_hall_side",
-"t0": 1221.278,
-"t1": 1222.518,
-"beat": 104,
-"src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 337.2,
-"desc": "soldiers' faces in the audience",
-"tr": "cut"
-},
-{
-"kind": "film",
-"seg": "u_bless",
-"t0": 1222.518,
-"t1": 1223.967,
-"beat": 104,
-"src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 442.7,
-"desc": "Pius XII blessing",
-"tr": "cut"
-},
-{
-"kind": "film",
-"seg": "p_crowd_pan",
-"t0": 1223.687,
-"t1": 1227.607,
-"beat": 105,
-"src": "/home/user/footage/pope/src/p4280.mp4",
-"ss": 34.7,
-"desc": "panning across the crowd in St Peter's Square"
 },
 {
 "kind": "film",
 "seg": "p_pope_balc3",
-"t0": 1227.607,
-"t1": 1230.587,
+"t0": 1260.598,
+"t1": 1263.968,
 "beat": 105,
 "src": "/home/user/footage/pope/src/p4280.mp4",
 "ss": 237.9,
-"desc": "Pius XII on the loggia, blessing",
-"tr": "cut"
+"desc": "Pius XII on the loggia, blessing"
 },
 {
 "kind": "film",
 "seg": "r_faces2",
-"t0": 1230.587,
-"t1": 1232.107,
+"t0": 1263.968,
+"t1": 1265.348,
 "beat": 105,
 "src": "/home/user/footage/pope/src/un39015.mp4",
 "ss": 341.2,
@@ -3236,12 +3212,25 @@
 {
 "kind": "film",
 "seg": "p_cheer",
-"t0": 1232.107,
-"t1": 1238.701,
+"t0": 1265.348,
+"t1": 1271.877,
 "beat": 105,
 "src": "/home/user/footage/pope/src/p4280.mp4",
 "ss": 280.5,
 "desc": "crowd cheering and waving",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_un39130_413.7",
+"t0": 1271.597,
+"t1": 1284.927,
+"beat": "105s0",
+"src": "/home/user/footage/pope/src/un39130.mp4",
+"ss": 413.37,
+"desc": "Pius XII: 'the dangers and uncertainties of life in the midst of a war'",
+"sync": true,
+"fill": 1.12,
 "tr": "cut"
 },
 {
@@ -3252,16 +3241,16 @@
 ],
 "size": 110,
 "marks": [],
-"t0": 1238.421,
-"t1": 1243.509,
+"t0": 1284.647,
+"t1": 1289.735,
 "beat": 106
 },
 {
 "kind": "number",
 "text": "9",
 "kicker": "HUNGARY, 1944",
-"t0": 1243.229,
-"t1": 1246.906,
+"t0": 1289.455,
+"t1": 1293.132,
 "beat": 107
 },
 {
@@ -3300,16 +3289,16 @@
 }
 ],
 "routes": [],
-"t0": 1246.626,
-"t1": 1259.316,
+"t0": 1292.852,
+"t1": 1305.542,
 "beat": 108
 },
 {
 "kind": "number",
 "text": "437,000",
 "kicker": "DEPORTED, MAY - JULY 1944",
-"t0": 1259.036,
-"t1": 1271.099,
+"t0": 1305.262,
+"t1": 1317.324,
 "beat": 109
 },
 {
@@ -3344,8 +3333,8 @@
 "at": 13.18
 }
 ],
-"t0": 1270.819,
-"t1": 1286.356,
+"t0": 1317.044,
+"t1": 1332.581,
 "beat": 110
 },
 {
@@ -3386,8 +3375,8 @@
 }
 ],
 "cont": true,
-"t0": 1286.076,
-"t1": 1295.03,
+"t0": 1332.301,
+"t1": 1341.255,
 "beat": 111,
 "tr": "cut"
 },
@@ -3399,8 +3388,8 @@
 ],
 "size": 100,
 "marks": [],
-"t0": 1294.75,
-"t1": 1302.11,
+"t0": 1340.975,
+"t1": 1348.335,
 "beat": 112
 },
 {
@@ -3416,8 +3405,8 @@
 ],
 "at": -0.22
 },
-"t0": 1302.11,
-"t1": 1305.036,
+"t0": 1348.335,
+"t1": 1351.262,
 "beat": 112
 },
 {
@@ -3434,8 +3423,8 @@
 "at": 5.98
 }
 ],
-"t0": 1304.756,
-"t1": 1312.536,
+"t0": 1350.982,
+"t1": 1358.762,
 "beat": 113
 },
 {
@@ -3451,8 +3440,8 @@
 "at": 2.06
 }
 ],
-"t0": 1312.536,
-"t1": 1315.774,
+"t0": 1358.762,
+"t1": 1361.999,
 "beat": 113
 },
 {
@@ -3470,8 +3459,8 @@
 "at": 6.44
 }
 ],
-"t0": 1315.494,
-"t1": 1325.284,
+"t0": 1361.719,
+"t1": 1371.509,
 "beat": 114
 },
 {
@@ -3482,8 +3471,8 @@
 ],
 "size": 84,
 "marks": [],
-"t0": 1325.284,
-"t1": 1328.575,
+"t0": 1371.509,
+"t1": 1374.801,
 "beat": 114
 },
 {
@@ -3500,8 +3489,8 @@
 "at": 2.98
 }
 ],
-"t0": 1328.295,
-"t1": 1334.815,
+"t0": 1374.521,
+"t1": 1381.041,
 "beat": 115
 },
 {
@@ -3512,8 +3501,8 @@
 ],
 "size": 90,
 "marks": [],
-"t0": 1334.815,
-"t1": 1340.332,
+"t0": 1381.041,
+"t1": 1386.557,
 "beat": 115
 },
 {
@@ -3530,15 +3519,15 @@
 "at": 4.18
 }
 ],
-"t0": 1340.052,
-"t1": 1351.069,
+"t0": 1386.277,
+"t1": 1397.295,
 "beat": 116
 },
 {
 "kind": "film",
 "seg": "p_pope_balc2",
-"t0": 1350.789,
-"t1": 1353.289,
+"t0": 1397.015,
+"t1": 1399.515,
 "beat": 117,
 "src": "/home/user/footage/pope/src/p4280.mp4",
 "ss": 225.6,
@@ -3551,8 +3540,8 @@
 ],
 "size": 130,
 "marks": [],
-"t0": 1353.289,
-"t1": 1354.519,
+"t0": 1399.515,
+"t1": 1400.745,
 "beat": 117
 },
 {
@@ -3575,8 +3564,8 @@
 "at": 13.84
 }
 ],
-"t0": 1354.239,
-"t1": 1371.134,
+"t0": 1400.465,
+"t1": 1417.36,
 "beat": 118
 },
 {
@@ -3593,8 +3582,8 @@
 "at": 10.607
 }
 ],
-"t0": 1370.854,
-"t1": 1385.19,
+"t0": 1417.08,
+"t1": 1431.415,
 "beat": 119
 },
 {
@@ -3610,15 +3599,15 @@
 "at": 8.92
 }
 ],
-"t0": 1384.91,
-"t1": 1397.573,
+"t0": 1431.135,
+"t1": 1443.799,
 "beat": 120
 },
 {
 "kind": "film",
 "seg": "p_pope_balc4",
-"t0": 1397.293,
-"t1": 1399.613,
+"t0": 1443.519,
+"t1": 1445.839,
 "beat": 121,
 "src": "/home/user/footage/pope/src/p4280.mp4",
 "ss": 260.3,
@@ -3632,8 +3621,8 @@
 ],
 "size": 84,
 "marks": [],
-"t0": 1399.613,
-"t1": 1403.853,
+"t0": 1445.839,
+"t1": 1450.079,
 "beat": 121
 },
 {
@@ -3644,8 +3633,8 @@
 ],
 "size": 84,
 "marks": [],
-"t0": 1403.853,
-"t1": 1410.636,
+"t0": 1450.079,
+"t1": 1456.861,
 "beat": 121
 },
 {
@@ -3668,19 +3657,19 @@
 "at": 8.14
 }
 ],
-"t0": 1410.356,
-"t1": 1420.564,
+"t0": 1456.581,
+"t1": 1466.789,
 "beat": 122
 },
 {
 "kind": "film",
-"seg": "u_stpeter",
-"t0": 1420.284,
-"t1": 1425.224,
+"seg": "p_sq_crowd",
+"t0": 1466.509,
+"t1": 1471.449,
 "beat": 123,
-"src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 312.0,
-"desc": "St Peter's basilica exterior"
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 510.0,
+"desc": "crowd filling the square"
 },
 {
 "kind": "type",
@@ -3690,8 +3679,8 @@
 ],
 "size": 72,
 "marks": [],
-"t0": 1425.224,
-"t1": 1431.981,
+"t0": 1471.449,
+"t1": 1478.206,
 "beat": 123
 },
 {
@@ -3710,8 +3699,8 @@
 "at": 7.308
 }
 ],
-"t0": 1431.701,
-"t1": 1443.45,
+"t0": 1477.926,
+"t1": 1489.676,
 "beat": 124
 },
 {
@@ -3722,8 +3711,8 @@
 ],
 "size": 74,
 "marks": [],
-"t0": 1443.17,
-"t1": 1448.38,
+"t0": 1489.396,
+"t1": 1494.606,
 "beat": 125
 },
 {
@@ -3734,8 +3723,8 @@
 ],
 "size": 96,
 "marks": [],
-"t0": 1448.38,
-"t1": 1450.583,
+"t0": 1494.606,
+"t1": 1496.808,
 "beat": 125
 },
 {
@@ -3753,8 +3742,8 @@
 "at": 7.82
 }
 ],
-"t0": 1450.303,
-"t1": 1467.642,
+"t0": 1496.528,
+"t1": 1513.868,
 "beat": 126
 },
 {
@@ -3772,8 +3761,8 @@
 "at": 19.34
 }
 ],
-"t0": 1467.362,
-"t1": 1489.612,
+"t0": 1513.588,
+"t1": 1535.838,
 "beat": 127
 },
 {
@@ -3784,8 +3773,8 @@
 ],
 "size": 88,
 "marks": [],
-"t0": 1489.332,
-"t1": 1499.522,
+"t0": 1535.558,
+"t1": 1545.748,
 "beat": 128
 },
 {
@@ -3802,15 +3791,15 @@
 "at": 3.6
 }
 ],
-"t0": 1499.522,
-"t1": 1508.187,
+"t0": 1545.748,
+"t1": 1554.413,
 "beat": 128
 },
 {
 "kind": "film",
 "seg": "p_facade1",
-"t0": 1507.907,
-"t1": 1515.247,
+"t0": 1554.133,
+"t1": 1561.473,
 "beat": 129,
 "src": "/home/user/footage/pope/src/p4280.mp4",
 "ss": 119.8,
@@ -3830,8 +3819,8 @@
 "at": 2.18
 }
 ],
-"t0": 1515.247,
-"t1": 1519.447,
+"t0": 1561.473,
+"t1": 1565.673,
 "beat": 129
 },
 {
@@ -3854,8 +3843,8 @@
 "at": 10.46
 }
 ],
-"t0": 1519.167,
-"t1": 1532.64,
+"t0": 1565.393,
+"t1": 1578.866,
 "beat": 130
 },
 {
@@ -3866,8 +3855,8 @@
 ],
 "size": 110,
 "marks": [],
-"t0": 1532.36,
-"t1": 1540.41,
+"t0": 1578.586,
+"t1": 1586.636,
 "beat": 131
 },
 {
@@ -3877,8 +3866,8 @@
 ],
 "size": 88,
 "marks": [],
-"t0": 1540.41,
-"t1": 1543.143,
+"t0": 1586.636,
+"t1": 1589.369,
 "beat": 131
 },
 {
@@ -3888,8 +3877,8 @@
 ],
 "size": 130,
 "marks": [],
-"t0": 1542.863,
-"t1": 1551.321,
+"t0": 1589.089,
+"t1": 1597.547,
 "beat": 132
 },
 {
@@ -3906,36 +3895,47 @@
 "at": 9.02
 }
 ],
-"t0": 1551.041,
-"t1": 1561.223,
+"t0": 1597.267,
+"t1": 1607.448,
 "beat": 133
 },
 {
 "kind": "film",
-"seg": "u_listen",
-"t0": 1560.943,
-"t1": 1564.203,
+"seg": "u_bless",
+"t0": 1607.168,
+"t1": 1610.428,
 "beat": 134,
 "src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 428.0,
-"desc": "soldiers listening"
+"ss": 442.7,
+"desc": "Pius XII blessing"
 },
 {
 "kind": "film",
-"seg": "u_close3",
-"t0": 1564.203,
-"t1": 1573.188,
+"seg": "u_listen",
+"t0": 1610.428,
+"t1": 1613.588,
 "beat": 134,
 "src": "/home/user/footage/pope/src/un39130.mp4",
-"ss": 415.7,
-"desc": "Pius XII close on the throne",
+"ss": 428.0,
+"desc": "soldiers listening",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_crowd_pan",
+"t0": 1613.588,
+"t1": 1619.414,
+"beat": 134,
+"src": "/home/user/footage/pope/src/p4280.mp4",
+"ss": 34.7,
+"desc": "panning across the crowd in St Peter's Square",
 "tr": "cut"
 },
 {
 "kind": "film",
 "seg": "p_via",
-"t0": 1572.908,
-"t1": 1575.068,
+"t0": 1619.134,
+"t1": 1621.294,
 "beat": 135,
 "src": "/home/user/footage/pope/src/p4280.mp4",
 "ss": 294.0,
@@ -3948,8 +3948,8 @@
 ],
 "size": 110,
 "marks": [],
-"t0": 1575.068,
-"t1": 1583.373,
+"t0": 1621.294,
+"t1": 1629.599,
 "beat": 135
 }
 ]

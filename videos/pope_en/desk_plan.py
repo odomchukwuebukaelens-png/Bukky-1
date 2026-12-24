@@ -100,7 +100,7 @@ PLAN = {
     0: [T(["14 DECEMBER 1942", "a German priest > the Pope's secretary"], size=80),
         M([10, 40, 27, 54], on="Belzec", pins=[(BELZEC, "Belzec", "Belzec"), (ROME, "Rome", "Belzec", -1)]),
         N("6,000", "A DAY", on="six")],
-    1: [F("u_pope_close"), F("u_throne_wide", on="talked"),
+    1: [F("u_pope_close"), F("u_throne2", on="talked"),
         T(["\"JEWS\": 0", "\"NAZIS\": 0"], on="never", marks=[("circle", "0", "never")], size=110)],
     2: [F("p_fountain"), T(["FOUND BY A VATICAN ARCHIVIST", "made public: 2023"], on="archivists", marks=[("underline", "made public: 2023", "public")], size=76)],
     3: [T(["WHAT DID THE POPE", "REALLY KNOW", "ABOUT THE HOLOCAUST?"], marks=[("highlight", "REALLY KNOW", "messages")], size=88),
@@ -288,7 +288,7 @@ PLAN = {
     103: [F("p_crowd_right"), T(["HID THOUSANDS.", "SAID NOTHING IN PUBLIC."], on="hid", marks=[("underline", "HID THOUSANDS.", "hid"), ("underline", "SAID NOTHING IN PUBLIC.", "nothing")], size=96)],
     # ---- liberation
     104: [F("r_popolo"), F("r_march", on="entered"), F("u_hall", on="Within"), F("u_enter", on="receiving"), F("u_hall_side", on="thousand"), F("u_bless", on="blessing")],
-    105: [F("p_crowd_pan"), F("p_pope_balc3", on="Romans"), F("r_faces2", on="destroyed"), F("p_cheer", on="image")],
+    105: [F("p_pope_balc3"), F("r_faces2", on="destroyed"), F("p_cheer", on="image")],
     106: [T(["THE KILLING", "WAS NOT OVER"], size=110)],
     # ---- message 9: Hungary
     107: [N("9", "HUNGARY, 1944")],
@@ -316,7 +316,7 @@ PLAN = {
           T(["IN PRIVATE:", "notes . help . open doors"], on="private", size=84)],
     122: [T(["WHY:", "fear for the victims", "fear of Germany's memory"], marks=[("underline", "fear for the victims", "worse"), ("underline", "fear of Germany's memory", "Germany")], size=84)],
     # ---- the verdicts
-    123: [F("u_stpeter"), T(["OCTOBER 1958", "GOLDA MEIR, ISRAEL'S FOREIGN MINISTER"], on="different", size=72)],
+    123: [F("p_sq_crowd"), T(["OCTOBER 1958", "GOLDA MEIR, ISRAEL'S FOREIGN MINISTER"], on="different", size=72)],
     124: [T(["\"the voice of the Pope", "was uplifted in condemnation", "of the persecutors\"", "- Golda Meir, 1958"], on="voice",
             marks=[("highlight", "was uplifted in condemnation", "uplifted")], size=78)],
     125: [T(["AMERICAN JEWISH ORGANISATIONS:", "thanks for the refugees he helped"], size=74),
@@ -331,9 +331,21 @@ PLAN = {
     131: [T(["2023", "THE BELZEC LETTER"], size=110), T(["10 DAYS BEFORE CHRISTMAS EVE"], on="ten", size=88)],
     132: [T(["HE KNEW ENOUGH."], size=130)],
     133: [T(["WHAT IS A MORAL LEADER FOR,", "IF NOT TO SAY IT OUT LOUD?"], marks=[("highlight", "IF NOT TO SAY IT OUT LOUD?", "loud")], size=78)],
-    134: [F("u_listen"), F("u_close3", on="good")],
+    134: [F("u_bless"), F("u_listen", on="good"), F("p_crowd_pan", on="Millions")],
     135: [F("p_via"), T(["THE PAPERS ARE OPEN"], on="Historians", size=110)],
 }
+# ---------------- archive sound (native audio, no narration) ----------------
+# beat id -> clips played AFTER that beat with their own sound: (reel, in, out, what is heard)
+AUD = "/home/user/footage/pope/aud/"
+SYNC = {
+    103: [("un39015", 320.9, 330.4, "United News, June 1944: 'Europe's first capital to fall to allied armies of liberation...'"),
+          ("un39015", 489.7, 507.8, "United News: St Peter's bells; '250,000 fill the square'"),
+          ("un39130", 313.3, 318.2, "United News: 'Pope Pius gives audience to allied soldiers...'"),
+          ("un39130", 338.1, 353.4, "Pius XII in English: 'It is a real joy for us to welcome you all here.'")],
+    105: [("un39130", 413.7, 426.2, "Pius XII: 'the dangers and uncertainties of life in the midst of a war'")],
+}
+SKIP = {104}   # narration replaced by the archive sound above
+
 # ---------------- timing ----------------
 def dur(p):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]))
@@ -348,12 +360,18 @@ def main():
     t = LEAD
     info = []
     for b in beats:
+        if b["id"] in SKIP:
+            continue
         a = f"{EP}/audio/beats/beat_{b['id']:03d}.mp3"
         d = dur(a)
         ws = json.load(open(a[:-4] + ".json"))[0]["words"]
         words = [(norm(w["text"]), t + w["start"]) for w in ws if w.get("type", "word") == "word" and norm(w["text"])]
         info.append(dict(id=b["id"], text=b["text"], start=t, dur=d, audio=a, words=words))
         t += d + GAP
+        for n, (reel, i0, i1, what) in enumerate(SYNC.get(b["id"], [])):
+            info.append(dict(id=f"{b['id']}s{n}", text="[archive sound] " + what, start=t, dur=i1 - i0, words=[],
+                             audio=f"{AUD}{reel}.wav", sync=(reel, i0, i1, what)))
+            t += (i1 - i0) + GAP
     total = t + 1.2
 
     def wt(bi, word, after=0.0):
@@ -367,6 +385,14 @@ def main():
     shots = []
     used_photo, used_page = set(), set()
     for k, bi in enumerate(info):
+        if bi.get("sync"):
+            reel, i0, i1, what = bi["sync"]
+            end = info[k + 1]["start"] - 0.05 if k + 1 < len(info) else total
+            t0 = bi["start"] - GAP * 0.6
+            shots.append({"kind": "film", "seg": f"sync_{reel}_{i0}", "t0": round(t0, 3), "t1": round(end, 3), "beat": bi["id"],
+                          "src": SRC + reel + ".mp4", "ss": round(i0 - (bi["start"] - t0), 2), "desc": what, "sync": True,
+                          "fill": 1.12, "tr": "cut"})
+            continue
         plan = PLAN[bi["id"]]
         end = info[k + 1]["start"] - 0.05 if k + 1 < len(info) else total
         starts = []
@@ -435,6 +461,8 @@ def main():
         for (a0, a1), (b0, b1) in zip(rs, rs[1:]):
             assert b0 >= a1 - 0.05, f"overlapping film in {src}: {a0}-{a1} / {b0}-{b1}"
     json.dump({"duration": round(total, 2), "shots": shots}, open(EP + "/desk_shots.json", "w"), indent=0)
+    json.dump([[round(bi["start"], 3), round(bi["start"] + bi["dur"], 3)] for bi in info if bi.get("sync")],
+              open(EP + "/audio/sync_intervals.json", "w"))
     # VO track
     lst = EP + "/audio/desk_vo_list.txt"
     with open(lst, "w") as f:
@@ -444,7 +472,11 @@ def main():
     inputs = []
     for n, bi in enumerate(info):
         inputs += ["-i", bi["audio"]]
-        filt.append(f"[{n}:a]aresample=48000,adelay={int(bi['start'] * 1000)}|{int(bi['start'] * 1000)}[a{n}]")
+        pre = ""
+        if bi.get("sync"):
+            _, i0, i1, _ = bi["sync"]
+            pre = f"atrim={i0}:{i1},asetpts=PTS-STARTPTS,afade=t=in:d=0.25,afade=t=out:st={i1 - i0 - 0.35}:d=0.35,"
+        filt.append(f"[{n}:a]{pre}aresample=48000,adelay={int(bi['start'] * 1000)}|{int(bi['start'] * 1000)}[a{n}]")
     filt.append("".join(f"[a{n}]" for n in range(len(info))) + f"amix=inputs={len(info)}:normalize=0,apad,atrim=0:{total}[out]")
     open(EP + "/audio/desk_vo_filter.txt", "w").write(";\n".join(filt))
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y"] + inputs + ["-filter_complex_script", EP + "/audio/desk_vo_filter.txt",

@@ -1,6 +1,8 @@
 """Sound mix for desk videos: VO + barely-audible paper/pencil + one soft woosh per camera move
-(peaking at the fastest moment) + music at one steady level (no ducking).
+(peaking at the fastest moment) + music at one steady level (no ducking), except under archive-sound clips.
 usage: python3 mix.py vo.wav events.json out.wav music1.mp3[,music2.mp3...]
+optional: SYNC=intervals.json ([[t0, t1], ...] seconds): stretches of the "vo" track that are native archive
+sound. They are levelled on their own (speech level, a touch under the narrator) and the music dips under them.
 """
 import json
 import os
@@ -71,8 +73,27 @@ def main():
     fade = int(3 * SR)
     mus[:fade] *= np.linspace(0, 1, fade)
     mus[-fade:] *= np.linspace(1, 0, fade)
-    vrms = np.sqrt(np.mean(vo[vo != 0] ** 2)) + 1e-9
-    vo = vo / vrms * db(-19)
+    sync = json.load(open(os.environ["SYNC"])) if os.environ.get("SYNC") else []
+    is_sync = np.zeros(n, bool)
+    for t0, t1 in sync:
+        is_sync[int(t0 * SR):int(t1 * SR)] = True
+    nar = vo[(vo != 0) & ~is_sync]
+    vrms = np.sqrt(np.mean(nar ** 2)) + 1e-9
+    out_vo = vo / vrms * db(-19)
+    duck = np.ones(n, np.float32)
+    for t0, t1 in sync:
+        a, b = int(t0 * SR), min(n, int(t1 * SR))
+        seg = vo[a:b]
+        loud = seg[np.abs(seg) > 0.01]
+        srms = np.sqrt(np.mean(loud ** 2)) + 1e-9 if len(loud) else 1.0
+        out_vo[a:b] = seg / srms * db(-21)
+        r = int(0.6 * SR)                                  # music dips 12 dB, 0.6 s ramps either side
+        lo = db(-12)
+        duck[a:b] = lo
+        pa = max(0, a - r); duck[pa:a] = np.minimum(duck[pa:a], np.linspace(1, lo, a - pa))
+        pb = min(n, b + r); duck[b:pb] = np.minimum(duck[b:pb], np.linspace(lo, 1, pb - b))
+    vo = out_vo
+    mus = mus * duck
     mix = vo + fx + mus
     pk = np.abs(mix).max()
     if pk > 0.97:
