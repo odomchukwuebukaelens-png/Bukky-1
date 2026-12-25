@@ -32,7 +32,7 @@ Checked against `pre-upload-checklist.md`. PASS / FAIL / UNKNOWN.
 |---|---|---|
 | Full narration listened through | UNKNOWN | I can't listen. I checked the word timings, the loudness and silence. Please listen to German names (Kurfürstenstrasse, Gürtner, Wisliceny, Klessheim). |
 | On-screen text spelled correctly | PASS (re-checked) | Cards read in the contact sheets. |
-| Loudness consistent; music licensed | PASS for loudness after QC; ACTION for licence lines | Fill in the music credit lines from your music library licence file. |
+| Loudness consistent; music licensed | PASS for loudness (−17.1 LUFS integrated, LRA 5.5 LU); ACTION for licence lines | Fill in the music credit lines from your music library licence file. |
 
 ## 5. Policy and copyright
 | Item | Result | Note |
@@ -54,3 +54,14 @@ Checked against `pre-upload-checklist.md`. PASS / FAIL / UNKNOWN.
 2. Add the music licence lines to the description.
 3. Optional: verify the 4 UNKNOWN secondary quotes (above) against the printed editions.
 4. Listen once for German pronunciation.
+
+## Final file QC (hitler_order_en.mp4)
+
+| Check | Result |
+|---|---|
+| Length | 52:22.7 (3142.7 s), inside the 52–55 min target |
+| File | HEVC 1920×1080, AAC 160k, 272 MB (two-pass) |
+| Loudness | −17.1 LUFS integrated, LRA 5.5 LU |
+| Black frames (≥0.5 s) | none |
+| Flicker frames | 0 of 94,280 |
+| Contact sheets | contact_sheet_1–5.jpg (one tile every 6 s). Checked by eye: no graphic images, no stray logos, no colour bars |
