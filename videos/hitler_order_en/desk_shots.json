@@ -1,5 +1,5 @@
 {
-"duration": 164.59,
+"duration": 3142.71,
 "shots": [
 {
 "kind": "map",
@@ -60,7 +60,7 @@
 }
 ],
 "t0": 9.82,
-"t1": 14.819,
+"t1": 15.369,
 "beat": 0
 },
 {
@@ -75,11 +75,11 @@
 {
 "type": "underline",
 "words": "Slovakia",
-"at": 3.86
+"at": 4.19
 }
 ],
-"t0": 14.539,
-"t1": 19.899,
+"t0": 14.759,
+"t1": 20.449,
 "beat": 1
 },
 {
@@ -97,8 +97,8 @@
 "at": 2.8
 }
 ],
-"t0": 19.899,
-"t1": 23.859,
+"t0": 20.449,
+"t1": 24.959,
 "beat": 1,
 "src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
 "ss": 47.5,
@@ -116,7 +116,7 @@
 {
 "id": "616",
 "label": "POLAND",
-"at": 4.36
+"at": 4.69
 }
 ],
 "pins": [
@@ -127,7 +127,7 @@
 ],
 "label": "Slovakia",
 "dx": 1,
-"at": 3.32
+"at": 3.65
 },
 {
 "ll": [
@@ -136,7 +136,7 @@
 ],
 "label": "Poland",
 "dx": -1,
-"at": 4.36
+"at": 4.69
 }
 ],
 "routes": [
@@ -156,11 +156,11 @@
 ]
 ],
 "dur": 1.6,
-"at": 3.98
+"at": 4.31
 }
 ],
-"t0": 23.579,
-"t1": 29.619,
+"t0": 24.349,
+"t1": 30.719,
 "beat": 2
 },
 {
@@ -179,8 +179,8 @@
 "at": 2.24
 }
 ],
-"t0": 29.619,
-"t1": 33.599,
+"t0": 30.719,
+"t1": 34.699,
 "beat": 2
 },
 {
@@ -211,8 +211,8 @@
 "at": 1.48
 }
 ],
-"t0": 33.599,
-"t1": 38.227,
+"t0": 34.699,
+"t1": 39.877,
 "beat": 2
 },
 {
@@ -237,7 +237,7 @@
 1,
 0.8431
 ],
-"at": 13.56
+"at": 13.89
 }
 ],
 "marks": [
@@ -249,7 +249,7 @@
 0.9347,
 0.6931
 ],
-"at": 1.13
+"at": 1.46
 },
 {
 "type": "circle",
@@ -259,7 +259,7 @@
 0.4534,
 0.8627
 ],
-"at": 9.23
+"at": 9.56
 },
 {
 "type": "highlight",
@@ -269,12 +269,12 @@
 0.9341,
 0.7531
 ],
-"at": 13.86
+"at": 14.19
 }
 ],
 "cont": true,
-"t0": 37.947,
-"t1": 54.555,
+"t0": 39.267,
+"t1": 56.755,
 "beat": 3,
 "tr": "cut"
 },
@@ -295,7 +295,7 @@
 ],
 "label": "Berlin",
 "dx": 1,
-"at": 3.22
+"at": 3.55
 },
 {
 "ll": [
@@ -304,7 +304,7 @@
 ],
 "label": "Moscow",
 "dx": 1,
-"at": 4.02
+"at": 4.35
 },
 {
 "ll": [
@@ -313,12 +313,12 @@
 ],
 "label": "Washington",
 "dx": 1,
-"at": 4.9
+"at": 5.23
 }
 ],
 "routes": [],
-"t0": 54.275,
-"t1": 61.015,
+"t0": 56.145,
+"t1": 63.215,
 "beat": 4
 },
 {
@@ -335,8 +335,8 @@
 "at": 0.72
 }
 ],
-"t0": 61.015,
-"t1": 62.759,
+"t0": 63.215,
+"t1": 65.509,
 "beat": 4
 },
 {
@@ -356,7 +356,7 @@
 0.95,
 0.88
 ],
-"at": 5.24
+"at": 5.57
 }
 ],
 "marks": [
@@ -368,7 +368,7 @@
 0.3898,
 0.6892
 ],
-"at": 7.64
+"at": 7.97
 },
 {
 "type": "circle",
@@ -378,7 +378,7 @@
 0.8446,
 0.8542
 ],
-"at": 8.92
+"at": 9.25
 },
 {
 "type": "underline",
@@ -388,11 +388,11 @@
 0.907,
 0.7088
 ],
-"at": 10.78
+"at": 11.11
 }
 ],
-"t0": 62.479,
-"t1": 74.499,
+"t0": 64.899,
+"t1": 77.249,
 "beat": 5
 },
 {
@@ -410,8 +410,8 @@
 "at": 1.92
 }
 ],
-"t0": 74.499,
-"t1": 78.46,
+"t0": 77.249,
+"t1": 81.76,
 "beat": 5
 },
 {
@@ -426,19 +426,19 @@
 {
 "type": "circle",
 "words": "NOT JEWS",
-"at": 1.98
+"at": 2.31
 }
 ],
-"t0": 78.18,
-"t1": 82.04,
+"t0": 81.15,
+"t1": 85.34,
 "beat": 6
 },
 {
 "kind": "number",
 "text": "6,000,000",
 "kicker": "JEWS MURDERED",
-"t0": 82.04,
-"t1": 85.5,
+"t0": 85.34,
+"t1": 88.8,
 "beat": 6
 },
 {
@@ -448,16 +448,10 @@
 "pieces": [
 {
 "type": "cutout",
-"src": "/home/user/footage/hitler/photos/hitler42.png",
-"crop": [
-0,
-0,
-1,
-0.8
-],
+"src": "/home/user/footage/hitler/photos/hitler_b.png",
 "x": 0.5,
 "y": 0.45,
-"w": 0.42,
+"w": 0.36,
 "rot": -1.5,
 "pin": true,
 "at": 0.0
@@ -469,12 +463,13 @@
 "y": 0.86,
 "w": 0.5,
 "rot": -6,
+"mustard": false,
 "at": 2.08
 }
 ],
 "strings": [],
-"t0": 85.5,
-"t1": 89.198,
+"t0": 88.8,
+"t1": 93.048,
 "beat": 6
 },
 {
@@ -489,19 +484,19 @@
 {
 "type": "highlight",
 "words": "SIGN",
-"at": 1.9
+"at": 2.23
 }
 ],
-"t0": 88.918,
-"t1": 92.978,
+"t0": 92.438,
+"t1": 96.828,
 "beat": 7
 },
 {
 "kind": "film",
 "seg": "ga_speech",
 "marks": [],
-"t0": 92.978,
-"t1": 96.698,
+"t0": 96.828,
+"t1": 100.548,
 "beat": 7,
 "src": "/home/user/footage/hitler/raw/1942-01-07_Gen_Adolph_Takes_Over.mpeg",
 "ss": 36.2,
@@ -521,16 +516,16 @@
 "at": 2.38
 }
 ],
-"t0": 96.698,
-"t1": 100.458,
+"t0": 100.548,
+"t1": 104.858,
 "beat": 7
 },
 {
 "kind": "film",
 "seg": "r1_palace",
 "marks": [],
-"t0": 100.178,
-"t1": 104.598,
+"t0": 104.248,
+"t1": 108.998,
 "beat": 8,
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
 "ss": 118.5,
@@ -540,8 +535,8 @@
 "kind": "film",
 "seg": "r1_indict",
 "marks": [],
-"t0": 104.598,
-"t1": 113.638,
+"t0": 108.998,
+"t1": 118.038,
 "beat": 8,
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
 "ss": 135.0,
@@ -552,8 +547,8 @@
 "kind": "film",
 "seg": "r1_jackson",
 "marks": [],
-"t0": 113.638,
-"t1": 115.698,
+"t0": 118.038,
+"t1": 120.098,
 "beat": 8,
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
 "ss": 200.0,
@@ -564,8 +559,8 @@
 "kind": "film",
 "seg": "en_defend",
 "marks": [],
-"t0": 115.698,
-"t1": 117.491,
+"t0": 120.098,
+"t1": 122.391,
 "beat": 8,
 "src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
 "ss": 38.9,
@@ -575,11 +570,11 @@
 {
 "kind": "film",
 "seg": "sync_r1_216.9",
-"t0": 117.211,
-"t1": 132.641,
+"t0": 122.391,
+"t1": 137.191,
 "beat": "8s0",
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
-"ss": 216.57,
+"ss": 216.8,
 "desc": "Robert H. Jackson, opening statement, Nuremberg, 21 Nov 1945: 'The wrongs which we seek to condemn and punish...'",
 "sync": true,
 "fill": 1.12,
@@ -592,109 +587,119 @@
 "pieces": [
 {
 "type": "type",
-"text": "EXHIBIT 01\nA LAW",
+"text": "THE EVIDENCE TABLE",
+"x": 0.5,
+"y": 0.2,
+"w": 0.3,
+"rot": -1,
+"size": 60,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "EVIDENCE\nA LAW",
 "x": 0.13,
 "y": 0.15,
 "w": 0.2,
 "rot": 2,
 "pin": true,
-"at": 3.15
+"at": 3.82
 },
 {
 "type": "type",
-"text": "EXHIBIT 02\nA SPEECH",
+"text": "EVIDENCE\nA SPEECH",
 "x": 0.37,
 "y": 0.12,
 "w": 0.2,
 "rot": -2,
 "pin": true,
-"at": 3.89
+"at": 4.56
 },
 {
 "type": "type",
-"text": "EXHIBIT 03\nA LETTER",
+"text": "EVIDENCE\nA LETTER",
 "x": 0.63,
 "y": 0.12,
 "w": 0.2,
 "rot": 1.5,
 "pin": true,
-"at": 4.75
+"at": 5.42
 },
 {
 "type": "type",
-"text": "EXHIBIT 04\nA DIARY",
+"text": "EVIDENCE\nA DIARY",
 "x": 0.87,
 "y": 0.15,
 "w": 0.2,
 "rot": -1,
 "pin": true,
-"at": 5.67
+"at": 6.34
 },
 {
 "type": "type",
-"text": "EXHIBIT 05\nMINUTES",
+"text": "EVIDENCE\nMINUTES",
 "x": 0.12,
 "y": 0.5,
 "w": 0.2,
 "rot": -2.5,
 "pin": true,
-"at": 7.05
+"at": 7.72
 },
 {
 "type": "type",
-"text": "EXHIBIT 06\nA CONVERSATION\nIN A CASTLE",
+"text": "EVIDENCE\nA CONVERSATION\nIN A CASTLE",
 "x": 0.88,
 "y": 0.5,
 "w": 0.24,
 "rot": 2,
 "pin": true,
-"at": 7.95
+"at": 8.62
 },
 {
 "type": "type",
-"text": "EXHIBIT 07\nA SECRET SPEECH",
+"text": "EVIDENCE\nA SECRET SPEECH",
 "x": 0.15,
 "y": 0.84,
 "w": 0.24,
 "rot": 1.5,
 "pin": true,
-"at": 9.97
+"at": 10.64
 },
 {
 "type": "type",
-"text": "EXHIBIT 08\nA WILL",
+"text": "EVIDENCE\nA WILL",
 "x": 0.38,
 "y": 0.88,
 "w": 0.2,
 "rot": -1,
 "pin": true,
-"at": 11.29
+"at": 11.96
 },
 {
 "type": "type",
-"text": "EXHIBITS 09-10\nTWO MEN IN\nA WITNESS BOX",
+"text": "EVIDENCE\nTWO MEN IN\nA WITNESS BOX",
 "x": 0.85,
 "y": 0.84,
 "w": 0.24,
 "rot": -2,
 "pin": true,
-"at": 12.53
+"at": 13.2
 },
 {
 "type": "cutout",
 "src": "/home/user/footage/hitler/photos/hitler42.png",
+"x": 0.5,
+"y": 0.5,
+"w": 0.3,
+"rot": -1.5,
+"pin": true,
 "crop": [
 0,
 0,
 1,
 0.8
 ],
-"x": 0.5,
-"y": 0.5,
-"w": 0.3,
-"rot": -1.5,
-"pin": true,
-"at": 16.11
+"at": 16.78
 },
 {
 "type": "stamp",
@@ -704,67 +709,67 @@
 "w": 0.24,
 "rot": -5,
 "mustard": true,
-"at": 18.77
+"at": 19.44
 }
 ],
 "strings": [
 {
-"a": 9,
-"b": 0,
-"dur": 0.7,
-"at": 16.21
-},
-{
-"a": 9,
+"a": 10,
 "b": 1,
 "dur": 0.7,
-"at": 16.36
+"at": 17.03
 },
 {
-"a": 9,
+"a": 10,
 "b": 2,
 "dur": 0.7,
-"at": 16.51
+"at": 17.18
 },
 {
-"a": 9,
+"a": 10,
 "b": 3,
 "dur": 0.7,
-"at": 16.66
+"at": 17.33
 },
 {
-"a": 9,
+"a": 10,
 "b": 4,
 "dur": 0.7,
-"at": 16.81
+"at": 17.48
 },
 {
-"a": 9,
+"a": 10,
 "b": 5,
 "dur": 0.7,
-"at": 16.96
+"at": 17.63
 },
 {
-"a": 9,
+"a": 10,
 "b": 6,
 "dur": 0.7,
-"at": 17.11
+"at": 17.78
 },
 {
-"a": 9,
+"a": 10,
 "b": 7,
 "dur": 0.7,
-"at": 17.26
+"at": 17.93
 },
 {
-"a": 9,
+"a": 10,
 "b": 8,
 "dur": 0.7,
-"at": 17.41
+"at": 18.08
+},
+{
+"a": 10,
+"b": 9,
+"dur": 0.7,
+"at": 16.88
 }
 ],
-"t0": 132.361,
-"t1": 154.586,
+"t0": 137.191,
+"t1": 160.636,
 "beat": 9
 },
 {
@@ -779,22 +784,6924 @@
 {
 "type": "underline",
 "words": "FILES PROVE",
-"at": 2.46
+"at": 2.79
 },
 {
 "type": "circle",
 "words": "NOT",
-"at": 3.84
+"at": 4.17
 },
 {
 "type": "highlight",
 "words": "MISSING",
-"at": 5.44
+"at": 5.77
 }
 ],
-"t0": 154.306,
-"t1": 164.588,
+"t0": 160.026,
+"t1": 169.938,
 "beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"THE THING HE DID SIGN",
+"openly. again and again."
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "openly.",
+"at": 4.51
+}
+],
+"t0": 169.328,
+"t1": 177.308,
+"beat": 11
+},
+{
+"kind": "type",
+"lines": [
+"30 JANUARY 1933",
+"HITLER: CHANCELLOR"
+],
+"size": 96,
+"marks": [],
+"t0": 176.698,
+"t1": 182.648,
+"beat": 12
+},
+{
+"kind": "film",
+"seg": "p33_title",
+"marks": [],
+"t0": 182.648,
+"t1": 184.188,
+"beat": 12,
+"src": "/home/user/footage/hitler/raw/1933-03-16_Hitlerites_Parade_In_Rain.mpeg",
+"ss": 0.4,
+"desc": "Newsreel title, March 1933: 'Hitlerites parade in rain to demonstrate great Nazi strength'"
+},
+{
+"kind": "film",
+"seg": "p33_gate",
+"marks": [],
+"t0": 184.188,
+"t1": 189.64,
+"beat": 12,
+"src": "/home/user/footage/hitler/raw/1933-03-16_Hitlerites_Parade_In_Rain.mpeg",
+"ss": 8.3,
+"desc": "Nazi columns march through the Brandenburg Gate in the rain, 1933",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r2_sa",
+"marks": [],
+"t0": 189.03,
+"t1": 192.28,
+"beat": 13,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 120.0,
+"desc": "SA men in Germany, 1930s (US Army film 'Nuremberg', 1948)"
+},
+{
+"kind": "type",
+"lines": [
+"OUT OF THE CIVIL SERVICE",
+"OUT OF THE UNIVERSITIES",
+"OUT OF THE COURTS"
+],
+"size": 74,
+"marks": [
+{
+"type": "underline",
+"words": "CIVIL SERVICE",
+"at": 0.08
+},
+{
+"type": "underline",
+"words": "UNIVERSITIES",
+"at": 1.46
+},
+{
+"type": "underline",
+"words": "COURTS",
+"at": 2.86
+}
+],
+"t0": 192.28,
+"t1": 197.84,
+"beat": 13
+},
+{
+"kind": "type",
+"lines": [
+"EVERY STEP:",
+"A LAW OR A DECREE",
+"printed in the official gazette"
+],
+"size": 76,
+"marks": [
+{
+"type": "highlight",
+"words": "official gazette",
+"at": 3.1
+}
+],
+"t0": 197.84,
+"t1": 203.932,
+"beat": 13
+},
+{
+"kind": "film",
+"seg": "r2_nbg",
+"marks": [],
+"t0": 203.322,
+"t1": 213.332,
+"beat": 14,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 398.0,
+"desc": "Nazi party parades at Nuremberg, 1930s"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/1416ps.png",
+"page": "1416ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.05,
+0.6,
+0.95,
+0.98
+],
+"at": 3.62
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.7508,
+0.3296,
+0.9077,
+0.3423
+],
+"at": 11.72
+},
+{
+"type": "circle",
+"box": [
+0.8387,
+0.3696,
+0.9083,
+0.3823
+],
+"at": 10.8
+}
+],
+"t0": 213.332,
+"t1": 227.001,
+"beat": 14
+},
+{
+"kind": "film",
+"seg": "ga_march",
+"marks": [],
+"t0": 226.391,
+"t1": 233.841,
+"beat": 15,
+"src": "/home/user/footage/hitler/raw/1942-01-07_Gen_Adolph_Takes_Over.mpeg",
+"ss": 41.0,
+"desc": "SS columns marching (Universal Newsreel, 1942)"
+},
+{
+"kind": "type",
+"lines": [
+"HE SIGNED IT.",
+"HE PUBLISHED IT.",
+"HE WANTED GERMANS TO SEE IT."
+],
+"size": 78,
+"marks": [
+{
+"type": "underline",
+"words": "SIGNED",
+"at": 0.08
+},
+{
+"type": "underline",
+"words": "PUBLISHED",
+"at": 1.0
+},
+{
+"type": "circle",
+"words": "SEE",
+"at": 2.9
+}
+],
+"t0": 233.841,
+"t1": 238.472,
+"beat": 15
+},
+{
+"kind": "type",
+"lines": [
+"THE PEN",
+"STOPS MOVING."
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "STOPS",
+"at": 4.49
+}
+],
+"t0": 237.862,
+"t1": 244.352,
+"beat": 16
+},
+{
+"kind": "type",
+"lines": [
+"9-10 NOVEMBER 1938"
+],
+"size": 110,
+"marks": [],
+"t0": 243.742,
+"t1": 247.872,
+"beat": 17
+},
+{
+"kind": "type",
+"lines": [
+"SYNAGOGUES BURNED",
+"THOUSANDS OF JEWISH MEN",
+"SENT TO CAMPS"
+],
+"size": 78,
+"marks": [],
+"t0": 247.872,
+"t1": 256.072,
+"beat": 17
+},
+{
+"kind": "film",
+"seg": "fdr_desk",
+"marks": [],
+"t0": 256.072,
+"t1": 260.004,
+"beat": 17,
+"src": "/home/user/footage/hitler/raw/1938-11-16_FDR_Leads_Nation_Against_Nazi_Persecutions.mpeg",
+"ss": 4.2,
+"desc": "President Roosevelt at his desk, November 1938"
+},
+{
+"kind": "film",
+"seg": "sync_fdr_128.6",
+"t0": 260.004,
+"t1": 268.204,
+"beat": "17s0",
+"src": "/home/user/footage/hitler/raw/1938-11-16_FDR_Leads_Nation_Against_Nazi_Persecutions.mpeg",
+"ss": 128.5,
+"desc": "Universal Newsreel, Nov 1938: 'A plea for the Jew is now a moral plea for ourselves, that humanity cannot afford to be silent.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_fdr_16.2",
+"t0": 269.104,
+"t1": 299.104,
+"beat": "17s1",
+"src": "/home/user/footage/hitler/raw/1938-11-16_FDR_Leads_Nation_Against_Nazi_Persecutions.mpeg",
+"ss": 16.1,
+"desc": "Universal Newsreel, Nov 1938: Herbert Hoover: 'Americans are and should be indignant at the terrible outbreak of Jewish persecution in Germany...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r2_goering",
+"marks": [],
+"t0": 299.104,
+"t1": 305.214,
+"beat": 18,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 236.0,
+"desc": "Hermann G\u00f6ring (US Army film 'Nuremberg', 1948)"
+},
+{
+"kind": "type",
+"lines": [
+"12 NOVEMBER 1938",
+"AIR MINISTRY, BERLIN"
+],
+"size": 90,
+"marks": [],
+"t0": 305.214,
+"t1": 311.934,
+"beat": 18
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/1816ps_a.png",
+"page": "1816ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.8134,
+0.0312,
+0.9058,
+0.0435
+],
+"at": 5.72
+}
+],
+"t0": 311.934,
+"t1": 320.119,
+"beat": 18
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/1816ps_a.png",
+"page": "1816ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.1948,
+0.7046,
+0.7369,
+0.7185
+],
+"at": 12.95
+}
+],
+"cont": true,
+"t0": 319.509,
+"t1": 336.606,
+"beat": 19,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/1816ps_b.png",
+"page": "1816ps_b",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2511,
+0.1208,
+0.58,
+0.1338
+],
+"at": 11.35
+}
+],
+"t0": 335.996,
+"t1": 349.8,
+"beat": 20
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/1816ps_b.png",
+"page": "1816ps_b",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.0892,
+0.1808,
+0.2416,
+0.1946
+],
+"at": 9.79
+},
+{
+"type": "highlight",
+"box": [
+0.3782,
+0.1796,
+0.759,
+0.195
+],
+"at": 11.35
+}
+],
+"cont": true,
+"t0": 349.19,
+"t1": 363.648,
+"beat": 21,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "G\u00d6RING\nruns the meeting",
+"x": 0.2,
+"y": 0.25,
+"w": 0.2,
+"rot": -2,
+"pin": true,
+"at": 3.79
+},
+{
+"type": "type",
+"text": "HEYDRICH\ntakes the tasks",
+"x": 0.5,
+"y": 0.18,
+"w": 0.2,
+"rot": 1.5,
+"pin": true,
+"at": 4.87
+},
+{
+"type": "type",
+"text": "THE STENOGRAPHER\nwrites it down",
+"x": 0.8,
+"y": 0.25,
+"w": 0.24,
+"rot": -1,
+"pin": true,
+"at": 6.81
+},
+{
+"type": "type",
+"text": "A CONVERSATION WITH HITLER\nTHAT NOBODY ELSE HEARD",
+"x": 0.5,
+"y": 0.62,
+"w": 0.42,
+"rot": -1,
+"pin": true,
+"at": 8.91
+},
+{
+"type": "stamp",
+"text": "REPEATS UNTIL 1945",
+"x": 0.5,
+"y": 0.88,
+"w": 0.36,
+"rot": -5,
+"mustard": false,
+"at": 14.71
+}
+],
+"strings": [
+{
+"a": 3,
+"b": 0,
+"dur": 0.7,
+"at": 11.09
+},
+{
+"a": 3,
+"b": 1,
+"dur": 0.7,
+"at": 11.24
+},
+{
+"a": 3,
+"b": 2,
+"dur": 0.7,
+"at": 11.39
+}
+],
+"t0": 363.038,
+"t1": 380.63,
+"beat": 22
+},
+{
+"kind": "type",
+"lines": [
+"EVIDENCE NO. 1",
+"A SPEECH"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "A SPEECH",
+"at": 4.31
+}
+],
+"t0": 380.02,
+"t1": 386.09,
+"beat": 23
+},
+{
+"kind": "film",
+"seg": "r2_rally2",
+"marks": [],
+"t0": 386.09,
+"t1": 391.134,
+"beat": 23,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 570.0,
+"desc": "Nazi party rally, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"30 JANUARY 1939",
+"six years in power"
+],
+"size": 96,
+"marks": [],
+"t0": 390.524,
+"t1": 396.714,
+"beat": 24
+},
+{
+"kind": "film",
+"seg": "r2_reich2",
+"marks": [],
+"t0": 396.714,
+"t1": 402.135,
+"beat": 24,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 318.0,
+"desc": "Reichstag session, Kroll Opera House, Berlin"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/3418ps.png",
+"page": "3418ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.7946,
+1,
+1
+],
+"at": 2.25
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0242,
+0.8846,
+0.8784,
+0.9208
+],
+"at": 12.55
+}
+],
+"t0": 401.525,
+"t1": 417.341,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"NOT AN ORDER.",
+"A THREAT",
+"WITH A CONDITION."
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "NOT",
+"at": 0.81
+},
+{
+"type": "underline",
+"words": "CONDITION.",
+"at": 5.67
+}
+],
+"t0": 416.731,
+"t1": 424.081,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"IF: WORLD WAR",
+"THEN: DESTRUCTION"
+],
+"size": 100,
+"marks": [
+{
+"type": "highlight",
+"words": "WORLD WAR",
+"at": 0.66
+}
+],
+"t0": 424.081,
+"t1": 432.678,
+"beat": 26
+},
+{
+"kind": "film",
+"seg": "ggu_rally",
+"marks": [],
+"t0": 432.068,
+"t1": 441.558,
+"beat": 27,
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 97.0,
+"desc": "Nazi rally with swastika banners (newsreel retrospective)"
+},
+{
+"kind": "type",
+"lines": [
+"REPEATED IN PUBLIC",
+"AT LEAST 6 TIMES"
+],
+"size": 96,
+"marks": [],
+"t0": 441.558,
+"t1": 450.898,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"\"WORLD WAR\"",
+"= THE TRIGGER"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "TRIGGER",
+"at": 3.64
+}
+],
+"t0": 450.898,
+"t1": 456.086,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"A PLAN?",
+"OR A THREAT THAT",
+"BECAME A PLAN?"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "BECAME",
+"at": 7.59
+}
+],
+"t0": 455.476,
+"t1": 468.666,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"ONE PAPER, ONE DAY?",
+"OR SOMETHING ELSE?"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "ELSE?",
+"at": 3.7
+}
+],
+"t0": 468.666,
+"t1": 474.375,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"1 SEPTEMBER 1939",
+"WAR"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "WAR",
+"at": 2.33
+}
+],
+"t0": 473.765,
+"t1": 477.983,
+"beat": 29
+},
+{
+"kind": "type",
+"lines": [
+"EVIDENCE NO. 2",
+"THE ORDER HE DID SIGN"
+],
+"size": 96,
+"marks": [],
+"t0": 477.373,
+"t1": 484.043,
+"beat": 30
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt26_630.png",
+"page": "imt26_630",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0,
+0.2077,
+1,
+0.4031
+],
+"at": 3.84
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.5226,
+0.2088,
+0.6701,
+0.2208
+],
+"at": 2.82
+},
+{
+"type": "underline",
+"box": [
+0.0921,
+0.1069,
+0.2573,
+0.1169
+],
+"at": 5.79
+}
+],
+"t0": 484.043,
+"t1": 495.043,
+"beat": 30
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt26_630.png",
+"page": "imt26_630",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.0085,
+0.4035,
+0.5341,
+0.595
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.3787,
+0.0888,
+0.6872,
+0.0992
+],
+"at": 4.397
+},
+{
+"type": "underline",
+"box": [
+0.2067,
+0.3788,
+0.439,
+0.3908
+],
+"at": 6.33
+},
+{
+"type": "highlight",
+"box": [
+0.2085,
+0.4935,
+0.3341,
+0.505
+],
+"at": 11.43
+}
+],
+"cont": true,
+"t0": 494.433,
+"t1": 507.023,
+"beat": 31,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"GNADENTOD\"",
+"= \"MERCY DEATH\""
+],
+"size": 110,
+"marks": [],
+"t0": 507.023,
+"t1": 509.91,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"IN PLAIN WORDS:",
+"THE KILLING OF",
+"DISABLED PEOPLE"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "DISABLED PEOPLE",
+"at": 3.63
+}
+],
+"t0": 509.3,
+"t1": 514.21,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"hospitals. asylums.",
+"adults. children."
+],
+"size": 96,
+"marks": [],
+"t0": 514.21,
+"t1": 524.15,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"\"T4\"",
+"TIERGARTENSTRASSE 4",
+"BERLIN"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "4",
+"at": 6.586
+}
+],
+"t0": 523.54,
+"t1": 535.39,
+"beat": 33
+},
+{
+"kind": "map",
+"view": [
+5,
+46,
+17,
+55
+],
+"spots": [
+{
+"id": "276",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+9.43,
+48.39
+],
+"label": "Grafeneck",
+"dx": 1,
+"at": 0.98
+},
+{
+"ll": [
+12.56,
+52.41
+],
+"label": "Brandenburg",
+"dx": 1,
+"at": 0.98
+},
+{
+"ll": [
+14.11,
+48.28
+],
+"label": "Hartheim",
+"dx": 1,
+"at": 0.98
+},
+{
+"ll": [
+13.94,
+50.96
+],
+"label": "Pirna",
+"dx": 1,
+"at": 0.98
+},
+{
+"ll": [
+11.74,
+51.79
+],
+"label": "Bernburg",
+"dx": 1,
+"at": 0.98
+},
+{
+"ll": [
+8.04,
+50.45
+],
+"label": "Hadamar",
+"dx": 1,
+"at": 0.98
+}
+],
+"routes": [],
+"t0": 535.39,
+"t1": 543.177,
+"beat": 33
+},
+{
+"kind": "number",
+"text": "70,000+",
+"kicker": "MURDERED BY AUGUST 1941",
+"t0": 543.177,
+"t1": 546.278,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"CLUE 1: THE DATE"
+],
+"size": 110,
+"marks": [],
+"t0": 545.668,
+"t1": 554.598,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"WRITTEN: OCTOBER 1939",
+"DATED: 1 SEPTEMBER 1939"
+],
+"size": 90,
+"marks": [
+{
+"type": "circle",
+"words": "OCTOBER",
+"at": 0.5
+},
+{
+"type": "underline",
+"words": "1 SEPTEMBER 1939",
+"at": 2.64
+}
+],
+"t0": 554.598,
+"t1": 563.052,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"A NOTE BY HAND:",
+"\"Given to me by Bouhler",
+"on 27 August 1940\"",
+"- Dr. G\u00fcrtner"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "27 August 1940\"",
+"at": 6.52
+}
+],
+"t0": 562.442,
+"t1": 573.382,
+"beat": 35
+},
+{
+"kind": "type",
+"lines": [
+"FRANZ G\u00dcRTNER",
+"MINISTER OF JUSTICE"
+],
+"size": 96,
+"marks": [],
+"t0": 573.382,
+"t1": 577.282,
+"beat": 35
+},
+{
+"kind": "type",
+"lines": [
+"SHOWN THE ORDER:",
+"ALMOST A YEAR LATER"
+],
+"size": 90,
+"marks": [
+{
+"type": "circle",
+"words": "A YEAR",
+"at": 0.6
+}
+],
+"t0": 577.282,
+"t1": 581.053,
+"beat": 35
+},
+{
+"kind": "type",
+"lines": [
+"NEVER PUBLISHED.",
+"NOT A LAW.",
+"NOT IN THE GAZETTE."
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "NEVER PUBLISHED.",
+"at": 3.71
+}
+],
+"t0": 580.443,
+"t1": 592.813,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"ON PAPER:",
+"TO PROTECT THE DOCTORS"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "PROTECT",
+"at": 0.62
+}
+],
+"t0": 592.813,
+"t1": 600.099,
+"beat": 36
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/615ps.png",
+"page": "615ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2583,
+0.7404,
+0.3745,
+0.7554
+],
+"at": 8.38
+}
+],
+"t0": 599.489,
+"t1": 609.109,
+"beat": 37
+},
+{
+"kind": "type",
+"lines": [
+"\"...to prevent further",
+"transgressions of the",
+"Fifth Commandment of God\""
+],
+"size": 84,
+"marks": [],
+"t0": 609.109,
+"t1": 615.189,
+"beat": 37
+},
+{
+"kind": "type",
+"lines": [
+"THOU SHALT NOT KILL"
+],
+"size": 110,
+"marks": [],
+"t0": 615.189,
+"t1": 617.865,
+"beat": 37
+},
+{
+"kind": "type",
+"lines": [
+"SUDDEN DEATHS.",
+"STRANGE CAUSES."
+],
+"size": 100,
+"marks": [],
+"t0": 617.255,
+"t1": 628.255,
+"beat": 38
+},
+{
+"kind": "map",
+"view": [
+3,
+47,
+16,
+55
+],
+"spots": [
+{
+"id": "276",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+7.63,
+51.96
+],
+"label": "M\u00fcnster",
+"dx": 1,
+"at": 0.08
+}
+],
+"routes": [],
+"t0": 628.255,
+"t1": 629.505,
+"beat": 38
+},
+{
+"kind": "type",
+"lines": [
+"AUGUST 1941",
+"BISHOP VON GALEN",
+"DENOUNCES THE KILLINGS"
+],
+"size": 86,
+"marks": [],
+"t0": 629.505,
+"t1": 636.546,
+"beat": 38
+},
+{
+"kind": "type",
+"lines": [
+"AUGUST 1941",
+"THE GASSING STOPS",
+"IN THE SIX CENTRES"
+],
+"size": 86,
+"marks": [],
+"t0": 635.936,
+"t1": 642.266,
+"beat": 39
+},
+{
+"kind": "type",
+"lines": [
+"THE KILLING",
+"DID NOT END"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "DID NOT END",
+"at": 0.48
+}
+],
+"t0": 642.266,
+"t1": 652.065,
+"beat": 39
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "A SIGNED ORDER",
+"x": 0.5,
+"y": 0.42,
+"w": 0.34,
+"rot": -1,
+"pin": true,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "COPIED",
+"x": 0.15,
+"y": 0.18,
+"w": 0.16,
+"rot": -3,
+"pin": true,
+"at": 3.203
+},
+{
+"type": "type",
+"text": "SHOWN TO\nA JUDGE",
+"x": 0.5,
+"y": 0.12,
+"w": 0.18,
+"rot": 2,
+"pin": true,
+"at": 4.523
+},
+{
+"type": "type",
+"text": "READ BY\nA BISHOP",
+"x": 0.85,
+"y": 0.18,
+"w": 0.18,
+"rot": -2,
+"pin": true,
+"at": 5.983
+},
+{
+"type": "stamp",
+"text": "A SIGNATURE IS A RISK",
+"x": 0.5,
+"y": 0.68,
+"w": 0.44,
+"rot": -5,
+"mustard": false,
+"at": 7.683
+},
+{
+"type": "type",
+"text": "T4 STAFF:\nA NEW JOB",
+"x": 0.2,
+"y": 0.86,
+"w": 0.2,
+"rot": 2,
+"pin": true,
+"at": 12.583
+},
+{
+"type": "stamp",
+"text": "THE GAS CHAMBERS",
+"x": 0.72,
+"y": 0.88,
+"w": 0.34,
+"rot": -5,
+"mustard": true,
+"at": 14.023
+}
+],
+"strings": [
+{
+"a": 0,
+"b": 1,
+"dur": 0.7,
+"at": 3.453
+},
+{
+"a": 0,
+"b": 2,
+"dur": 0.7,
+"at": 4.923
+},
+{
+"a": 0,
+"b": 3,
+"dur": 0.7,
+"at": 6.533
+}
+],
+"t0": 651.455,
+"t1": 667.48,
+"beat": 40
+},
+{
+"kind": "map",
+"view": [
+-11,
+35,
+42,
+62
+],
+"spots": [
+{
+"id": "643",
+"label": "SOVIET UNION",
+"at": 11.51
+}
+],
+"pins": [],
+"routes": [],
+"t0": 666.87,
+"t1": 674.4,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"NOT A GAS CHAMBER.",
+"RIFLES.",
+"SUMMER 1941."
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "RIFLES.",
+"at": 0.08
+}
+],
+"t0": 674.4,
+"t1": 680.518,
+"beat": 41
+},
+{
+"kind": "map",
+"view": [
+12,
+48,
+26,
+56
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+21.01,
+52.23
+],
+"label": "Warsaw",
+"dx": 1,
+"at": 1.71
+}
+],
+"routes": [],
+"t0": 679.908,
+"t1": 688.188,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"3,000,000+",
+"JEWS IN POLAND"
+],
+"size": 84,
+"marks": [],
+"t0": 688.188,
+"t1": 692.378,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"BEHIND THE ARMY:",
+"SECURITY POLICE",
+"TASK FORCES"
+],
+"size": 86,
+"marks": [],
+"t0": 692.378,
+"t1": 697.057,
+"beat": 42
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/3363ps.png",
+"page": "3363ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.2492,
+0.235,
+0.7268,
+0.2512
+],
+"at": 10.01
+},
+{
+"type": "highlight",
+"box": [
+0.1208,
+0.2942,
+0.3036,
+0.3096
+],
+"at": 21.63
+}
+],
+"t0": 696.447,
+"t1": 719.89,
+"beat": 43
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/3363ps.png",
+"page": "3363ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.5977,
+0.2758,
+0.7755,
+0.2904
+],
+"at": 2.07
+},
+{
+"type": "circle",
+"box": [
+0.2081,
+0.8688,
+0.3099,
+0.8815
+],
+"at": 13.47
+}
+],
+"cont": true,
+"t0": 719.28,
+"t1": 734.914,
+"beat": 44,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"THE ULTIMATE GOAL:",
+"?"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "?",
+"at": 1.9
+}
+],
+"t0": 734.304,
+"t1": 748.764,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"NO NAME.",
+"EVEN IN A SECRET LETTER."
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "NO NAME.",
+"at": 4.44
+}
+],
+"t0": 748.764,
+"t1": 754.874,
+"beat": 45
+},
+{
+"kind": "map",
+"view": [
+14,
+48,
+26,
+55.5
+],
+"spots": [
+{
+"id": "616",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+21.01,
+52.23
+],
+"label": "Warsaw",
+"dx": 1,
+"at": 2.37
+},
+{
+"ll": [
+19.46,
+51.76
+],
+"label": "Lodz",
+"dx": -1,
+"at": 3.18
+}
+],
+"routes": [],
+"t0": 754.264,
+"t1": 760.314,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"WALLED IN.",
+"STARVED.",
+"FORCED TO WORK."
+],
+"size": 100,
+"marks": [],
+"t0": 760.314,
+"t1": 763.274,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"HUNDREDS OF THOUSANDS DEAD",
+"BEFORE ANY DEATH CAMP"
+],
+"size": 84,
+"marks": [],
+"t0": 763.274,
+"t1": 769.166,
+"beat": 46
+},
+{
+"kind": "film",
+"seg": "ru_ranks",
+"marks": [],
+"t0": 768.556,
+"t1": 774.586,
+"beat": 47,
+"src": "/home/user/footage/hitler/raw/1941-06-23_Nazis_War_On_Russia.mpeg",
+"ss": 4.2,
+"desc": "German troops, tanks and planes, June 1941 (Universal Newsreel)"
+},
+{
+"kind": "type",
+"lines": [
+"3,000,000+",
+"SOLDIERS"
+],
+"size": 84,
+"marks": [],
+"t0": 774.586,
+"t1": 777.206,
+"beat": 47
+},
+{
+"kind": "map",
+"view": [
+14,
+43,
+40,
+61
+],
+"spots": [
+{
+"id": "643",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+24.1,
+56.95
+],
+"label": "A",
+"dx": 1,
+"at": 0.66
+},
+{
+"ll": [
+27.56,
+53.9
+],
+"label": "B",
+"dx": 1,
+"at": 0.66
+},
+{
+"ll": [
+30.52,
+50.45
+],
+"label": "C",
+"dx": 1,
+"at": 0.66
+},
+{
+"ll": [
+32.0,
+46.97
+],
+"label": "D",
+"dx": 1,
+"at": 0.66
+}
+],
+"routes": [],
+"t0": 777.206,
+"t1": 781.086,
+"beat": 47
+},
+{
+"kind": "type",
+"lines": [
+"EINSATZGRUPPEN",
+"\"TASK FORCES\""
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "EINSATZGRUPPEN",
+"at": 1.14
+}
+],
+"t0": 781.086,
+"t1": 784.32,
+"beat": 47
+},
+{
+"kind": "type",
+"lines": [
+"OTTO OHLENDORF",
+"EINSATZGRUPPE D"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "EINSATZGRUPPE D",
+"at": 4.99
+}
+],
+"t0": 783.71,
+"t1": 793.7,
+"beat": 48
+},
+{
+"kind": "film",
+"seg": "c_ohl",
+"marks": [],
+"t0": 793.7,
+"t1": 795.96,
+"beat": 48,
+"src": "/home/user/footage/hitler/raw/111-adc-5693.mp4",
+"ss": 177.0,
+"desc": "Otto Ohlendorf in the witness box, Nuremberg, 3 Jan 1946"
+},
+{
+"kind": "type",
+"lines": [
+"COL. JOHN AMEN",
+"U.S. PROSECUTOR"
+],
+"size": 96,
+"marks": [],
+"t0": 795.96,
+"t1": 801.252,
+"beat": 48
+},
+{
+"kind": "film",
+"seg": "sync_c5693_9.6",
+"t0": 801.252,
+"t1": 811.452,
+"beat": "48s0",
+"src": "/home/user/footage/hitler/raw/111-adc-5693.mp4",
+"ss": 9.5,
+"desc": "Nuremberg, 3 Jan 1946: Col. John Amen: 'I wish to call as a witness for the prosecution Mr. Otto Ohlendorf'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_c5693_544.0",
+"t0": 812.352,
+"t1": 840.352,
+"beat": "48s1",
+"src": "/home/user/footage/hitler/raw/111-adc-5693.mp4",
+"ss": 543.9,
+"desc": "Amen to Ohlendorf: 'please explain to the tribunal the significance of the terms Einsatz Group and Einsatz Commandos'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt4_316.png",
+"page": "imt4_316",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.1094,
+0.7515,
+0.3089,
+0.7662
+],
+"at": 9.37
+}
+],
+"t0": 840.352,
+"t1": 852.851,
+"beat": 49
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt4_316.png",
+"page": "imt4_316",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.367,
+0.85,
+0.6312,
+0.8646
+],
+"at": 7.27
+},
+{
+"type": "underline",
+"box": [
+0.1106,
+0.8727,
+0.9244,
+0.9054
+],
+"at": 11.21
+}
+],
+"cont": true,
+"t0": 852.241,
+"t1": 868.423,
+"beat": 50,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r8_court2",
+"marks": [],
+"t0": 867.813,
+"t1": 869.963,
+"beat": 51,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 60.0,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"ORALLY INSTRUCTED\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "INSTRUCTED\"",
+"at": 0.08
+}
+],
+"t0": 869.963,
+"t1": 875.623,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"THEY LIED ABOUT",
+"ALMOST EVERYTHING.",
+"THEY AGREED ON THIS."
+],
+"size": 90,
+"marks": [
+{
+"type": "circle",
+"words": "AGREED",
+"at": 1.78
+}
+],
+"t0": 875.623,
+"t1": 879.423,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"MAY 1941",
+"SOVIET COMMISSARS:",
+"SHOOT THEM"
+],
+"size": 96,
+"marks": [],
+"t0": 878.813,
+"t1": 883.763,
+"beat": 52
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/884ps.png",
+"page": "884ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2607,
+0.3615,
+0.7623,
+0.3773
+],
+"at": 13.88
+}
+],
+"t0": 883.763,
+"t1": 900.429,
+"beat": 52
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "1. HITLER DECIDES",
+"x": 0.3,
+"y": 0.3,
+"w": 0.3,
+"rot": -2,
+"pin": true,
+"at": 1.51
+},
+{
+"type": "type",
+"text": "2. OTHERS SIGN",
+"x": 0.7,
+"y": 0.3,
+"w": 0.28,
+"rot": 2,
+"pin": true,
+"at": 3.47
+},
+{
+"type": "stamp",
+"text": "SKIPPED",
+"x": 0.7,
+"y": 0.33,
+"w": 0.24,
+"rot": -12,
+"mustard": false,
+"at": 8.49
+},
+{
+"type": "type",
+"text": "THE WORDS STAYED SPOKEN",
+"x": 0.5,
+"y": 0.75,
+"w": 0.5,
+"rot": -1,
+"pin": true,
+"at": 10.39
+}
+],
+"strings": [
+{
+"a": 0,
+"b": 1,
+"dur": 0.7,
+"at": 4.98
+}
+],
+"t0": 899.819,
+"t1": 912.161,
+"beat": 53
+},
+{
+"kind": "film",
+"seg": "r6_court2",
+"marks": [],
+"t0": 911.551,
+"t1": 913.231,
+"beat": 54,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 470.0,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"OHLENDORF:",
+"THE ORDERS CAME",
+"FROM HIMMLER"
+],
+"size": 96,
+"marks": [],
+"t0": 913.231,
+"t1": 916.251,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"HIMMLER:",
+"HITLER TOLD",
+"THE GENERALS"
+],
+"size": 96,
+"marks": [],
+"t0": 916.251,
+"t1": 924.441,
+"beat": 54
+},
+{
+"kind": "number",
+"text": "90,000",
+"kicker": "KILLED BY HIS UNIT IN ONE YEAR",
+"t0": 923.831,
+"t1": 931.501,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"OHLENDORF",
+"HANGED 1951"
+],
+"size": 110,
+"marks": [],
+"t0": 931.501,
+"t1": 940.481,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"1,000,000+",
+"JEWS SHOT IN THE EAST"
+],
+"size": 110,
+"marks": [],
+"t0": 940.481,
+"t1": 946.491,
+"beat": 55
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/twc4.png",
+"page": "twc4",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2637,
+0.0435,
+0.8141,
+0.0588
+],
+"at": 19.61
+},
+{
+"type": "circle",
+"box": [
+0.4257,
+0.0838,
+0.4682,
+0.0962
+],
+"at": 24.39
+}
+],
+"t0": 945.881,
+"t1": 971.833,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"THEY DID NOT DENY",
+"THE ORDER."
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "DID NOT DENY",
+"at": 4.37
+}
+],
+"t0": 971.223,
+"t1": 976.793,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"THEY BUILT THEIR",
+"DEFENCE ON IT."
+],
+"size": 100,
+"marks": [],
+"t0": 976.793,
+"t1": 985.693,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"COPIES ON THE TABLE: 0"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "0",
+"at": 1.92
+}
+],
+"t0": 985.693,
+"t1": 990.957,
+"beat": 57
+},
+{
+"kind": "film",
+"seg": "r6_files",
+"marks": [],
+"t0": 990.347,
+"t1": 1003.437,
+"beat": 58,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 327.0,
+"desc": "captured German files piled up for the prosecution"
+},
+{
+"kind": "type",
+"lines": [
+"THE KILLING: SECRET",
+"THE COUNTING: NOT"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "NOT",
+"at": 2.54
+}
+],
+"t0": 1003.437,
+"t1": 1007.626,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"WALTER STAHLECKER",
+"EINSATZGRUPPE A, BALTIC"
+],
+"size": 90,
+"marks": [],
+"t0": 1007.016,
+"t1": 1019.886,
+"beat": 59
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/2273ps.png",
+"page": "2273ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2075,
+0.2738,
+0.6705,
+0.2885
+],
+"at": 7.88
+}
+],
+"t0": 1019.886,
+"t1": 1033.882,
+"beat": 59
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/2273ps.png",
+"page": "2273ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.4434,
+0.3346,
+0.5383,
+0.3488
+],
+"at": 3.148
+},
+{
+"type": "underline",
+"box": [
+0.5414,
+0.4373,
+0.6445,
+0.4519
+],
+"at": 10.97
+}
+],
+"cont": true,
+"t0": 1033.272,
+"t1": 1050.891,
+"beat": 60,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"IN ACCORDANCE WITH",
+"THE BASIC ORDERS\""
+],
+"size": 96,
+"marks": [],
+"t0": 1050.281,
+"t1": 1054.591,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"WHAT ORDERS?",
+"BERLIN ALREADY KNEW."
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "ALREADY KNEW.",
+"at": 6.72
+}
+],
+"t0": 1054.591,
+"t1": 1062.988,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"EVIDENCE NO. 3"
+],
+"size": 130,
+"marks": [],
+"t0": 1062.378,
+"t1": 1068.908,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"THE CLOSEST THING",
+"TO A SIGNED ORDER"
+],
+"size": 100,
+"marks": [
+{
+"type": "highlight",
+"words": "SIGNED ORDER",
+"at": 1.0
+}
+],
+"t0": 1068.908,
+"t1": 1073.179,
+"beat": 62
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/710ps_a.png",
+"page": "710ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.3938,
+0.8415,
+0.5153,
+0.8565
+],
+"at": 13.74
+}
+],
+"t0": 1072.569,
+"t1": 1089.352,
+"beat": 63
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/710ps_b.png",
+"page": "710ps_b",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.1873,
+0.1069,
+0.7351,
+0.1219
+],
+"at": 15.37
+}
+],
+"t0": 1088.742,
+"t1": 1110.096,
+"beat": 64
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/710ps_b.png",
+"page": "710ps_b",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.0742,
+0.1862,
+0.9465,
+0.2212
+],
+"at": 6.73
+},
+{
+"type": "circle",
+"box": [
+0.7177,
+0.2638,
+0.8562,
+0.2769
+],
+"at": 10.61
+}
+],
+"cont": true,
+"t0": 1109.486,
+"t1": 1123.499,
+"beat": 65,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"KILL\": 0",
+"\"HITLER\": 0"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "0",
+"at": 3.71
+}
+],
+"t0": 1122.889,
+"t1": 1132.159,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"preparations.",
+"organisational matters.",
+"a solution."
+],
+"size": 96,
+"marks": [],
+"t0": 1132.159,
+"t1": 1136.779,
+"beat": 66
+},
+{
+"kind": "map",
+"view": [
+-11,
+35,
+42,
+62
+],
+"spots": [
+{
+"id": "276",
+"label": "",
+"at": 0.6
+},
+{
+"id": "616",
+"label": "",
+"at": 0.6
+},
+{
+"id": "250",
+"label": "",
+"at": 0.6
+},
+{
+"id": "528",
+"label": "",
+"at": 0.6
+},
+{
+"id": "056",
+"label": "",
+"at": 0.6
+},
+{
+"id": "203",
+"label": "",
+"at": 0.6
+}
+],
+"pins": [],
+"routes": [],
+"t0": 1136.779,
+"t1": 1141.083,
+"beat": 66
+},
+{
+"kind": "film",
+"seg": "r8_court",
+"marks": [],
+"t0": 1140.473,
+"t1": 1146.383,
+"beat": 67,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 9.0,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"JACKSON: \"That document is signed",
+"by you, is it not?\"",
+"G\u00d6RING: \"That is correct.\""
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "correct.\"",
+"at": 7.5
+}
+],
+"t0": 1146.383,
+"t1": 1155.505,
+"beat": 67
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt9_519.png",
+"page": "imt9_519",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0787,
+0.7008,
+0.2782,
+0.7142
+],
+"at": 14.55
+}
+],
+"t0": 1154.895,
+"t1": 1173.977,
+"beat": 68
+},
+{
+"kind": "film",
+"seg": "r8_court2",
+"marks": [],
+"t0": 1173.367,
+"t1": 1181.757,
+"beat": 69,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 62.45,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"TOTAL.",
+"NOT FINAL."
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "FINAL.",
+"at": 1.28
+}
+],
+"t0": 1181.757,
+"t1": 1189.783,
+"beat": 69
+},
+{
+"kind": "film",
+"seg": "r6_court",
+"marks": [],
+"t0": 1189.173,
+"t1": 1194.213,
+"beat": 70,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 362.0,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"OVERALL PLAN\"",
+"G\u00d6RING: A FAIR TRANSLATION"
+],
+"size": 86,
+"marks": [
+{
+"type": "underline",
+"words": "FAIR",
+"at": 2.8
+}
+],
+"t0": 1194.213,
+"t1": 1202.299,
+"beat": 70
+},
+{
+"kind": "type",
+"lines": [
+"SIGNED: G\u00d6RING",
+"NOT HITLER"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "NOT",
+"at": 3.95
+}
+],
+"t0": 1201.689,
+"t1": 1213.719,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"THE TRAIL",
+"GOES COLD?"
+],
+"size": 120,
+"marks": [],
+"t0": 1213.719,
+"t1": 1216.225,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"G\u00d6RING ALONE?",
+"NO."
+],
+"size": 120,
+"marks": [],
+"t0": 1215.615,
+"t1": 1225.465,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"AUTUMN 1941:",
+"THEY START",
+"WRITING THINGS DOWN"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "WRITING",
+"at": 2.96
+}
+],
+"t0": 1225.465,
+"t1": 1230.778,
+"beat": 72
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "1933-35\nA LAW, SIGNED BY HITLER",
+"x": 0.17,
+"y": 0.15,
+"w": 0.24,
+"rot": -2,
+"pin": true,
+"at": 2.93
+},
+{
+"type": "type",
+"text": "1938\nG\u00d6RING SPEAKS FOR HITLER",
+"x": 0.5,
+"y": 0.11,
+"w": 0.26,
+"rot": 1,
+"pin": true,
+"at": 6.41
+},
+{
+"type": "type",
+"text": "1939\nA PROPHECY",
+"x": 0.83,
+"y": 0.15,
+"w": 0.2,
+"rot": 2,
+"pin": true,
+"at": 10.09
+},
+{
+"type": "type",
+"text": "1939\nKILLING ORDER, SIGNED",
+"x": 0.17,
+"y": 0.85,
+"w": 0.24,
+"rot": 1.5,
+"pin": true,
+"at": 12.91
+},
+{
+"type": "type",
+"text": "1941\nORAL INSTRUCTIONS",
+"x": 0.5,
+"y": 0.89,
+"w": 0.22,
+"rot": -1.5,
+"pin": true,
+"at": 16.57
+},
+{
+"type": "type",
+"text": "1941\nG\u00d6RING'S LETTER",
+"x": 0.83,
+"y": 0.85,
+"w": 0.22,
+"rot": -2,
+"pin": true,
+"at": 19.91
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/hitler/photos/hitler_c.png",
+"x": 0.5,
+"y": 0.5,
+"w": 0.24,
+"rot": -1.5,
+"pin": true,
+"at": 25.35
+},
+{
+"type": "stamp",
+"text": "SIGNATURE AT THE TOP: NONE",
+"x": 0.74,
+"y": 0.5,
+"w": 0.3,
+"rot": -8,
+"mustard": false,
+"at": 27.45
+}
+],
+"strings": [
+{
+"a": 6,
+"b": 0,
+"dur": 0.7,
+"at": 25.45
+},
+{
+"a": 6,
+"b": 1,
+"dur": 0.7,
+"at": 25.6
+},
+{
+"a": 6,
+"b": 2,
+"dur": 0.7,
+"at": 25.75
+},
+{
+"a": 6,
+"b": 3,
+"dur": 0.7,
+"at": 25.9
+},
+{
+"a": 6,
+"b": 4,
+"dur": 0.7,
+"at": 26.05
+},
+{
+"a": 6,
+"b": 5,
+"dur": 0.7,
+"at": 26.2
+}
+],
+"t0": 1230.168,
+"t1": 1260.012,
+"beat": 73
+},
+{
+"kind": "map",
+"view": [
+4,
+45,
+30,
+59
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 5.57
+},
+{
+"ll": [
+16.37,
+48.21
+],
+"label": "Vienna",
+"dx": 1,
+"at": 6.43
+},
+{
+"ll": [
+14.42,
+50.08
+],
+"label": "Prague",
+"dx": 1,
+"at": 7.31
+},
+{
+"ll": [
+8.68,
+50.11
+],
+"label": "Frankfurt",
+"dx": 1,
+"at": 8.05
+},
+{
+"ll": [
+6.96,
+50.94
+],
+"label": "Cologne",
+"dx": 1,
+"at": 8.75
+},
+{
+"ll": [
+9.99,
+53.55
+],
+"label": "Hamburg",
+"dx": 1,
+"at": 9.61
+},
+{
+"ll": [
+19.46,
+51.76
+],
+"label": "Lodz",
+"dx": 1,
+"at": 17.543
+},
+{
+"ll": [
+27.56,
+53.9
+],
+"label": "Minsk",
+"dx": 1,
+"at": 17.87
+},
+{
+"ll": [
+23.9,
+54.9
+],
+"label": "Kaunas",
+"dx": 1,
+"at": 18.23
+},
+{
+"ll": [
+24.1,
+56.95
+],
+"label": "Riga",
+"dx": 1,
+"at": 19.27
+}
+],
+"routes": [
+{
+"pts": [
+[
+13.4,
+52.52
+],
+[
+24.1,
+56.95
+]
+],
+"dur": 1.3,
+"at": 16.19
+},
+{
+"pts": [
+[
+14.42,
+50.08
+],
+[
+19.46,
+51.76
+]
+],
+"dur": 1.3,
+"at": 16.19
+},
+{
+"pts": [
+[
+16.37,
+48.21
+],
+[
+27.56,
+53.9
+]
+],
+"dur": 1.3,
+"at": 16.19
+},
+{
+"pts": [
+[
+9.99,
+53.55
+],
+[
+23.9,
+54.9
+]
+],
+"dur": 1.3,
+"at": 16.19
+}
+],
+"t0": 1259.402,
+"t1": 1280.286,
+"beat": 74
+},
+{
+"kind": "type",
+"lines": [
+"SOME TRAINS: THE GHETTO",
+"OTHERS: SHOT"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "SHOT",
+"at": 8.65
+}
+],
+"t0": 1279.676,
+"t1": 1289.286,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DID",
+"BERLIN WANT?"
+],
+"size": 120,
+"marks": [],
+"t0": 1289.286,
+"t1": 1293.167,
+"beat": 75
+},
+{
+"kind": "map",
+"view": [
+12,
+51,
+26,
+57.5
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+21.49,
+54.08
+],
+"label": "Hitler's HQ, East Prussia",
+"dx": 1,
+"at": 9.01
+},
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 12.51
+}
+],
+"routes": [],
+"t0": 1292.557,
+"t1": 1306.947,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"HIMMLER'S PHONE LOG",
+"30 NOV 1941, 13:30"
+],
+"size": 90,
+"marks": [],
+"t0": 1306.947,
+"t1": 1308.627,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"\"Jewish transport from Berlin.",
+"No liquidation.\""
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "No liquidation.\"",
+"at": 0.08
+}
+],
+"t0": 1308.627,
+"t1": 1314.225,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"FOUND IN HIMMLER'S PAPERS"
+],
+"size": 96,
+"marks": [],
+"t0": 1313.615,
+"t1": 1319.385,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"DAVID IRVING'S CLAIM:",
+"HITLER PROTECTED THE JEWS"
+],
+"size": 86,
+"marks": [],
+"t0": 1319.385,
+"t1": 1326.531,
+"beat": 77
+},
+{
+"kind": "map",
+"view": [
+20,
+54.5,
+27,
+58.5
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+24.1,
+56.95
+],
+"label": "Riga",
+"dx": 1,
+"at": 9.91
+}
+],
+"routes": [],
+"t0": 1325.921,
+"t1": 1330.971,
+"beat": 78
+},
+{
+"kind": "number",
+"text": "~1,000",
+"kicker": "BERLIN JEWS SHOT AT DAWN",
+"t0": 1330.971,
+"t1": 1339.611,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"THE CALL CAME FROM",
+"HITLER'S HEADQUARTERS"
+],
+"size": 86,
+"marks": [
+{
+"type": "underline",
+"words": "HITLER'S HEADQUARTERS",
+"at": 4.16
+}
+],
+"t0": 1339.611,
+"t1": 1350.959,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"DECEMBER 1941"
+],
+"size": 120,
+"marks": [],
+"t0": 1350.349,
+"t1": 1356.519,
+"beat": 79
+},
+{
+"kind": "film",
+"seg": "bn_pearl",
+"marks": [],
+"t0": 1356.519,
+"t1": 1359.229,
+"beat": 79,
+"src": "/home/user/footage/hitler/raw/1941-12-24_Big_News_of_1941.mpeg",
+"ss": 367.0,
+"desc": "Pearl Harbor burning, 7 Dec 1941"
+},
+{
+"kind": "film",
+"seg": "bn_head",
+"marks": [],
+"t0": 1359.229,
+"t1": 1363.019,
+"beat": 79,
+"src": "/home/user/footage/hitler/raw/1941-12-24_Big_News_of_1941.mpeg",
+"ss": 383.5,
+"desc": "headlines: 'War is declared'",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"NOW:",
+"A WORLD WAR"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "A WORLD WAR",
+"at": 1.0
+}
+],
+"t0": 1363.019,
+"t1": 1365.877,
+"beat": 79
+},
+{
+"kind": "film",
+"seg": "ga_parade",
+"marks": [],
+"t0": 1365.267,
+"t1": 1371.597,
+"beat": 80,
+"src": "/home/user/footage/hitler/raw/1942-01-07_Gen_Adolph_Takes_Over.mpeg",
+"ss": 10.3,
+"desc": "Hitler and SS columns (Universal Newsreel, 1942)"
+},
+{
+"kind": "film",
+"seg": "ga_title",
+"marks": [],
+"t0": 1371.597,
+"t1": 1375.284,
+"beat": 80,
+"src": "/home/user/footage/hitler/raw/1942-01-07_Gen_Adolph_Takes_Over.mpeg",
+"ss": 0.3,
+"desc": "Universal Newsreel title: 'Gen. Adolf Takes Over - By Intuition!' (Jan 1942)",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"THE PROPHECY:",
+"IF WORLD WAR..."
+],
+"size": 110,
+"marks": [],
+"t0": 1374.674,
+"t1": 1382.034,
+"beat": 81
+},
+{
+"kind": "type",
+"lines": [
+"12 DECEMBER 1941",
+"HITLER'S PRIVATE ROOMS",
+"REICH CHANCELLERY"
+],
+"size": 86,
+"marks": [],
+"t0": 1382.034,
+"t1": 1388.804,
+"beat": 81
+},
+{
+"kind": "film",
+"seg": "r2_chanc",
+"marks": [],
+"t0": 1388.804,
+"t1": 1393.124,
+"beat": 81,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 451.0,
+"desc": "the Reich Chancellery, Berlin"
+},
+{
+"kind": "type",
+"lines": [
+"MINUTES: NONE",
+"A DIARY: YES"
+],
+"size": 100,
+"marks": [
+{
+"type": "circle",
+"words": "DIARY",
+"at": 2.76
+}
+],
+"t0": 1393.124,
+"t1": 1397.517,
+"beat": 81
+},
+{
+"kind": "type",
+"lines": [
+"GOEBBELS' DIARY, 13 DEC 1941",
+"\"...the F\u00fchrer is determined",
+"to make a clean sweep of it.\"",
+"(as translated by historians)"
+],
+"size": 72,
+"marks": [
+{
+"type": "underline",
+"words": "clean sweep",
+"at": 11.41
+}
+],
+"t0": 1396.907,
+"t1": 1411.637,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"\"The world war is here.",
+"The annihilation of the Jews",
+"must be the necessary consequence.\""
+],
+"size": 72,
+"marks": [
+{
+"type": "highlight",
+"words": "annihilation of the Jews",
+"at": 2.4
+}
+],
+"t0": 1411.637,
+"t1": 1424.139,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"1998: CHRISTIAN GERLACH",
+"THE MOMENT OF DECISION?"
+],
+"size": 86,
+"marks": [],
+"t0": 1423.529,
+"t1": 1442.299,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"PETER LONGERICH:",
+"ONE STEP IN A PROCESS"
+],
+"size": 86,
+"marks": [],
+"t0": 1442.299,
+"t1": 1445.919,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"WHAT THE WORDS MEANT:",
+"NOT IN DOUBT"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "NOT IN DOUBT",
+"at": 1.84
+}
+],
+"t0": 1445.919,
+"t1": 1451.597,
+"beat": 83
+},
+{
+"kind": "map",
+"view": [
+12,
+47,
+26,
+55
+],
+"spots": [
+{
+"id": "616",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.94,
+50.06
+],
+"label": "Krak\u00f3w",
+"dx": 1,
+"at": 4.34
+},
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 11.39
+}
+],
+"routes": [],
+"t0": 1450.987,
+"t1": 1457.517,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"HANS FRANK",
+"GOVERNOR GENERAL",
+"16 DECEMBER 1941"
+],
+"size": 86,
+"marks": [],
+"t0": 1457.517,
+"t1": 1465.941,
+"beat": 84
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/2233ps_a.png",
+"page": "2233ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.1549,
+0.3796,
+0.5275,
+0.3927
+],
+"at": 16.07
+},
+{
+"type": "underline",
+"box": [
+0.411,
+0.4185,
+0.7201,
+0.4335
+],
+"at": 20.75
+}
+],
+"t0": 1465.331,
+"t1": 1488.566,
+"beat": 85
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/2233ps_a.png",
+"page": "2233ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2416,
+0.4681,
+0.6367,
+0.4823
+],
+"at": 5.63
+}
+],
+"cont": true,
+"t0": 1487.956,
+"t1": 1507.429,
+"beat": 86,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"NOT ORDERED.",
+"NOT SIGNED.",
+"TOLD."
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "TOLD.",
+"at": 1.55
+}
+],
+"t0": 1506.819,
+"t1": 1513.429,
+"beat": 87
+},
+{
+"kind": "type",
+"lines": [
+"FRANK HAD JUST BEEN",
+"IN BERLIN"
+],
+"size": 100,
+"marks": [],
+"t0": 1513.429,
+"t1": 1516.81,
+"beat": 87
+},
+{
+"kind": "type",
+"lines": [
+"18 DECEMBER 1941",
+"HIMMLER'S APPOINTMENT BOOK",
+"(published 1999)"
+],
+"size": 86,
+"marks": [],
+"t0": 1516.2,
+"t1": 1530.05,
+"beat": 88
+},
+{
+"kind": "type",
+"lines": [
+"\"Judenfrage |",
+"als Partisanen auszurotten\""
+],
+"size": 96,
+"marks": [],
+"t0": 1530.05,
+"t1": 1533.91,
+"beat": 88
+},
+{
+"kind": "type",
+"lines": [
+"\"Jewish question |",
+"to be exterminated as partisans\""
+],
+"size": 86,
+"marks": [
+{
+"type": "underline",
+"words": "exterminated",
+"at": 1.74
+}
+],
+"t0": 1533.91,
+"t1": 1538.363,
+"beat": 88
+},
+{
+"kind": "type",
+"lines": [
+"30 JAN 1939: THE PROPHECY",
+"12 DEC 1941: TO PARTY LEADERS",
+"16 DEC 1941: FRANK, KRAK\u00d3W",
+"18 DEC 1941: HIMMLER'S NOTE"
+],
+"size": 70,
+"marks": [
+{
+"type": "underline",
+"words": "PARTY LEADERS",
+"at": 8.69
+},
+{
+"type": "underline",
+"words": "FRANK,",
+"at": 10.81
+},
+{
+"type": "underline",
+"words": "HIMMLER'S NOTE",
+"at": 16.38
+}
+],
+"t0": 1537.753,
+"t1": 1558.123,
+"beat": 89
+},
+{
+"kind": "type",
+"lines": [
+"NONE OF THEM IS AN ORDER.",
+"TOGETHER: ONE ROOM."
+],
+"size": 86,
+"marks": [
+{
+"type": "circle",
+"words": "ONE ROOM.",
+"at": 3.26
+}
+],
+"t0": 1558.123,
+"t1": 1562.974,
+"beat": 89
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "12 DEC 1941\nHITLER TO THE\nPARTY LEADERS",
+"x": 0.18,
+"y": 0.22,
+"w": 0.24,
+"rot": -2,
+"pin": true,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "16 DEC 1941\nFRANK:\n\"TOLD IN BERLIN\"",
+"x": 0.5,
+"y": 0.18,
+"w": 0.24,
+"rot": 1.5,
+"pin": true,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "18 DEC 1941\nHIMMLER:\n\"TO BE EXTERMINATED\"",
+"x": 0.82,
+"y": 0.22,
+"w": 0.26,
+"rot": -1,
+"pin": true,
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "NEXT: THE MOST FAMOUS DOCUMENT",
+"x": 0.5,
+"y": 0.62,
+"w": 0.56,
+"rot": -4,
+"mustard": false,
+"at": 5.21
+},
+{
+"type": "stamp",
+"text": "IT DOES NOT SAY WHAT YOU THINK",
+"x": 0.5,
+"y": 0.84,
+"w": 0.5,
+"rot": 3,
+"mustard": true,
+"at": 8.97
+}
+],
+"strings": [
+{
+"a": 0,
+"b": 1,
+"dur": 0.7,
+"at": 2.06
+},
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 2.21
+}
+],
+"t0": 1562.364,
+"t1": 1573.373,
+"beat": 90
+},
+{
+"kind": "type",
+"lines": [
+"20 JANUARY 1942",
+"AM GROSSEN WANNSEE 56-58",
+"BERLIN"
+],
+"size": 86,
+"marks": [],
+"t0": 1572.763,
+"t1": 1582.156,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"15 MEN",
+"HEYDRICH IN THE CHAIR",
+"EICHMANN TAKES THE NOTES"
+],
+"size": 86,
+"marks": [
+{
+"type": "underline",
+"words": "EICHMANN",
+"at": 7.817
+}
+],
+"t0": 1582.156,
+"t1": 1592.341,
+"beat": 91
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/wannsee_a.png",
+"page": "wannsee_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.6504,
+0.2173,
+0.8512,
+0.2323
+],
+"at": 3.59
+},
+{
+"type": "circle",
+"box": [
+0.6917,
+0.2173,
+0.9212,
+0.2327
+],
+"at": 8.52
+}
+],
+"t0": 1591.731,
+"t1": 1608.409,
+"beat": 92
+},
+{
+"kind": "type",
+"lines": [
+"11,000,000",
+"JEWS, COUNTED COUNTRY BY COUNTRY"
+],
+"size": 84,
+"marks": [],
+"t0": 1607.799,
+"t1": 1619.697,
+"beat": 93
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/wannsee_c.png",
+"page": "wannsee_c",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.4887,
+0.4838,
+0.728,
+0.4962
+],
+"at": 7.75
+},
+{
+"type": "underline",
+"box": [
+0.0578,
+0.5623,
+0.3028,
+0.5773
+],
+"at": 13.51
+},
+{
+"type": "circle",
+"box": [
+0.108,
+0.6015,
+0.223,
+0.6158
+],
+"at": 15.63
+}
+],
+"t0": 1619.087,
+"t1": 1637.829,
+"beat": 94
+},
+{
+"kind": "type",
+"lines": [
+"\"TREATED ACCORDINGLY\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "ACCORDINGLY\"",
+"at": 1.31
+}
+],
+"t0": 1637.219,
+"t1": 1640.349,
+"beat": 95
+},
+{
+"kind": "type",
+"lines": [
+"MURDER,",
+"AS AN OFFICE WRITES IT"
+],
+"size": 100,
+"marks": [],
+"t0": 1640.349,
+"t1": 1643.709,
+"beat": 95
+},
+{
+"kind": "map",
+"view": [
+14,
+48.5,
+26,
+55
+],
+"spots": [
+{
+"id": "616",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+23.46,
+50.37
+],
+"label": "Belzec",
+"dx": 1,
+"at": 8.47
+},
+{
+"ll": [
+23.65,
+51.45
+],
+"label": "Sobibor",
+"dx": 1,
+"at": 9.11
+},
+{
+"ll": [
+22.05,
+52.63
+],
+"label": "Treblinka",
+"dx": 1,
+"at": 10.07
+}
+],
+"routes": [],
+"t0": 1643.099,
+"t1": 1654.689,
+"beat": 96
+},
+{
+"kind": "type",
+"lines": [
+"NO FACTORIES.",
+"ALMOST NO BARRACKS."
+],
+"size": 100,
+"marks": [],
+"t0": 1654.689,
+"t1": 1660.089,
+"beat": 96
+},
+{
+"kind": "type",
+"lines": [
+"MURDERED",
+"WITHIN HOURS"
+],
+"size": 120,
+"marks": [],
+"t0": 1660.089,
+"t1": 1661.841,
+"beat": 96
+},
+{
+"kind": "type",
+"lines": [
+"EVIDENCE NO. 2",
+"COMES BACK"
+],
+"size": 110,
+"marks": [],
+"t0": 1661.231,
+"t1": 1665.081,
+"beat": 97
+},
+{
+"kind": "type",
+"lines": [
+"T4 STAFF",
+"\u2192 BELZEC, SOBIBOR, TREBLINKA"
+],
+"size": 84,
+"marks": [],
+"t0": 1665.081,
+"t1": 1674.661,
+"beat": 97
+},
+{
+"kind": "type",
+"lines": [
+"SAME STAFF.",
+"SAME METHOD: GAS."
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "GAS.",
+"at": 2.66
+}
+],
+"t0": 1674.661,
+"t1": 1683.761,
+"beat": 97
+},
+{
+"kind": "type",
+"lines": [
+"GOEBBELS' DIARY",
+"27 MARCH 1942",
+"(English edition, 1948)"
+],
+"size": 86,
+"marks": [],
+"t0": 1683.151,
+"t1": 1694.671,
+"beat": 98
+},
+{
+"kind": "type",
+"lines": [
+"\"The procedure is a pretty",
+"barbaric one and not to be",
+"described here more definitely.\""
+],
+"size": 78,
+"marks": [],
+"t0": 1694.671,
+"t1": 1696.771,
+"beat": 98
+},
+{
+"kind": "type",
+"lines": [
+"\"Not much will remain",
+"of the Jews.\""
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "Not much will remain",
+"at": 2.76
+}
+],
+"t0": 1696.771,
+"t1": 1701.657,
+"beat": 98
+},
+{
+"kind": "type",
+"lines": [
+"\"...the prophecy which the F\u00fchrer",
+"made about them... is beginning",
+"to come true in a most",
+"terrible manner.\""
+],
+"size": 74,
+"marks": [],
+"t0": 1701.047,
+"t1": 1713.817,
+"beat": 99
+},
+{
+"kind": "type",
+"lines": [
+"\"...the F\u00fchrer is the undismayed",
+"champion and spokesman",
+"of a radical solution.\""
+],
+"size": 74,
+"marks": [
+{
+"type": "highlight",
+"words": "radical solution.\"",
+"at": 1.76
+}
+],
+"t0": 1713.817,
+"t1": 1717.882,
+"beat": 99
+},
+{
+"kind": "type",
+"lines": [
+"\"NOT TO BE DESCRIBED",
+"HERE MORE DEFINITELY\""
+],
+"size": 100,
+"marks": [],
+"t0": 1717.272,
+"t1": 1725.942,
+"beat": 100
+},
+{
+"kind": "type",
+"lines": [
+"BUT HE WROTE DOWN",
+"WHO STOOD BEHIND IT"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "WHO",
+"at": 0.52
+}
+],
+"t0": 1725.942,
+"t1": 1728.909,
+"beat": 100
+},
+{
+"kind": "map",
+"view": [
+-5,
+40,
+25,
+56
+],
+"spots": [
+{
+"id": "756",
+"label": "",
+"at": 6.93
+}
+],
+"pins": [
+{
+"ll": [
+6.14,
+46.2
+],
+"label": "Switzerland",
+"dx": 1,
+"at": 6.93
+}
+],
+"routes": [],
+"t0": 1728.299,
+"t1": 1731.989,
+"beat": 101
+},
+{
+"kind": "type",
+"lines": [
+"AUGUST 1942:",
+"A WARNING:",
+"A PLAN TO MURDER ALL THE JEWS"
+],
+"size": 80,
+"marks": [],
+"t0": 1731.989,
+"t1": 1744.169,
+"beat": 101
+},
+{
+"kind": "type",
+"lines": [
+"DECEMBER 1942:",
+"11 ALLIED GOVERNMENTS"
+],
+"size": 96,
+"marks": [],
+"t0": 1744.169,
+"t1": 1752.265,
+"beat": 101
+},
+{
+"kind": "type",
+"lines": [
+"\"...Hitler's oft repeated",
+"intention to exterminate",
+"the Jewish people in Europe\"",
+"- Allied declaration, Dec 1942"
+],
+"size": 78,
+"marks": [
+{
+"type": "underline",
+"words": "\"...Hitler's",
+"at": 4.91
+}
+],
+"t0": 1751.655,
+"t1": 1762.545,
+"beat": 102
+},
+{
+"kind": "type",
+"lines": [
+"CAPTURED DOCUMENTS: NONE",
+"THE NAME: HITLER"
+],
+"size": 86,
+"marks": [
+{
+"type": "circle",
+"words": "HITLER",
+"at": 2.8
+}
+],
+"t0": 1762.545,
+"t1": 1767.863,
+"beat": 102
+},
+{
+"kind": "type",
+"lines": [
+"WHAT PEOPLE GET WRONG",
+"ABOUT WANNSEE"
+],
+"size": 96,
+"marks": [],
+"t0": 1767.253,
+"t1": 1771.383,
+"beat": 103
+},
+{
+"kind": "type",
+"lines": [
+"THE DECISION WAS NOT",
+"TAKEN IN THE VILLA"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "NOT",
+"at": 1.34
+}
+],
+"t0": 1771.383,
+"t1": 1778.183,
+"beat": 103
+},
+{
+"kind": "map",
+"view": [
+14,
+49,
+24,
+54.5
+],
+"spots": [
+{
+"id": "616",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+18.73,
+52.15
+],
+"label": "Chelmno",
+"dx": 1,
+"at": 0.08
+}
+],
+"routes": [],
+"t0": 1778.183,
+"t1": 1782.863,
+"beat": 103
+},
+{
+"kind": "type",
+"lines": [
+"TO ORGANISE.",
+"TO SHARE THE RESPONSIBILITY."
+],
+"size": 86,
+"marks": [],
+"t0": 1782.863,
+"t1": 1790.697,
+"beat": 103
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/wannsee_b.png",
+"page": "wannsee_b",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.3532,
+0.2015,
+1,
+0.3969
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.118,
+0.2719,
+0.5697,
+0.2842
+],
+"at": 8.87
+},
+{
+"type": "highlight",
+"box": [
+0.5532,
+0.2915,
+0.9309,
+0.3069
+],
+"at": 12.31
+}
+],
+"t0": 1790.087,
+"t1": 1805.224,
+"beat": 104
+},
+{
+"kind": "match",
+"word_h": 120,
+"hold": 0.55,
+"frames": [
+{
+"src": "/home/user/footage/hitler/docs/m1.png",
+"box": [
+0.4347,
+0.4477,
+0.5444,
+0.46
+]
+},
+{
+"src": "/home/user/footage/hitler/docs/m2.png",
+"box": [
+0.7234,
+0.2819,
+0.8311,
+0.2942
+]
+},
+{
+"src": "/home/user/footage/hitler/docs/m3.png",
+"box": [
+0.177,
+0.1608,
+0.2816,
+0.1727
+]
+},
+{
+"src": "/home/user/footage/hitler/docs/m4.png",
+"box": [
+0.3,
+0.5812,
+0.4053,
+0.5935
+]
+}
+],
+"t0": 1804.614,
+"t1": 1825.942,
+"beat": 105
+},
+{
+"kind": "type",
+"lines": [
+"THE MAN WHO SIGNS NOTHING",
+"IS EVERYWHERE",
+"IN THE PAPERWORK"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "EVERYWHERE",
+"at": 2.09
+}
+],
+"t0": 1825.332,
+"t1": 1829.302,
+"beat": 106
+},
+{
+"kind": "film",
+"seg": "r8_archive",
+"marks": [],
+"t0": 1829.302,
+"t1": 1832.919,
+"beat": 106,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 437.0,
+"desc": "captured Nazi files, Nuremberg"
+},
+{
+"kind": "film",
+"seg": "c_court16",
+"marks": [],
+"t0": 1832.309,
+"t1": 1834.869,
+"beat": 107,
+"src": "/home/user/footage/hitler/raw/111-adc-5870.mp4",
+"ss": 40.0,
+"desc": "Nuremberg courtroom, 16 Apr 1946"
+},
+{
+"kind": "type",
+"lines": [
+"HANS LAMMERS",
+"HEAD OF THE REICH CHANCELLERY"
+],
+"size": 86,
+"marks": [],
+"t0": 1834.869,
+"t1": 1844.849,
+"beat": 107
+},
+{
+"kind": "type",
+"lines": [
+"\"No comments.\""
+],
+"size": 120,
+"marks": [],
+"t0": 1844.849,
+"t1": 1851.678,
+"beat": 107
+},
+{
+"kind": "type",
+"lines": [
+"EVEN HITLER'S OWN CHANCELLERY:",
+"A MATTER FOR HITLER"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "A MATTER FOR HITLER",
+"at": 4.83
+}
+],
+"t0": 1851.068,
+"t1": 1857.977,
+"beat": 108
+},
+{
+"kind": "type",
+"lines": [
+"RUDOLF H\u00d6SS",
+"COMMANDANT OF AUSCHWITZ"
+],
+"size": 96,
+"marks": [],
+"t0": 1857.367,
+"t1": 1862.587,
+"beat": 109
+},
+{
+"kind": "film",
+"seg": "r6_court",
+"marks": [],
+"t0": 1862.587,
+"t1": 1866.227,
+"beat": 109,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 367.34,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"15 APRIL 1946",
+"A DEFENCE WITNESS"
+],
+"size": 96,
+"marks": [],
+"t0": 1866.227,
+"t1": 1871.929,
+"beat": 109
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt11_hoess.png",
+"page": "imt11_hoess",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.4273,
+0.5192,
+0.7728,
+0.5308
+],
+"at": 11.15
+}
+],
+"t0": 1871.319,
+"t1": 1889.695,
+"beat": 110
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt11_secret.png",
+"page": "imt11_secret",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.2812,
+0.0938,
+0.5439,
+0.1058
+],
+"at": 2.67
+},
+{
+"type": "highlight",
+"box": [
+0.2957,
+0.1296,
+0.4429,
+0.1442
+],
+"at": 12.55
+}
+],
+"t0": 1889.085,
+"t1": 1905.397,
+"beat": 111
+},
+{
+"kind": "type",
+"lines": [
+"H\u00d6SS'S DATES:",
+"SOMETIMES WRONG"
+],
+"size": 100,
+"marks": [
+{
+"type": "circle",
+"words": "WRONG",
+"at": 2.91
+}
+],
+"t0": 1904.787,
+"t1": 1914.837,
+"beat": 112
+},
+{
+"kind": "type",
+"lines": [
+"THE SOURCE:",
+"HIMMLER, FROM HITLER"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "FROM HITLER",
+"at": 5.0
+}
+],
+"t0": 1914.837,
+"t1": 1921.466,
+"beat": 112
+},
+{
+"kind": "type",
+"lines": [
+"BACK TO",
+"THE SAFE"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "SAFE",
+"at": 9.47
+}
+],
+"t0": 1920.856,
+"t1": 1931.917,
+"beat": 113
+},
+{
+"kind": "film",
+"seg": "r6_court2",
+"marks": [],
+"t0": 1931.307,
+"t1": 1941.08,
+"beat": 114,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 471.98,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"WISLICENY AT NUREMBERG:",
+"\"The F\u00fchrer had ordered",
+"the final solution of",
+"the Jewish question\""
+],
+"size": 80,
+"marks": [
+{
+"type": "highlight",
+"words": "F\u00fchrer had ordered",
+"at": 2.547
+}
+],
+"t0": 1941.08,
+"t1": 1947.987,
+"beat": 114
+},
+{
+"kind": "type",
+"lines": [
+"JEWS ABLE TO WORK:",
+"SPARED FOR THE TIME BEING"
+],
+"size": 86,
+"marks": [],
+"t0": 1947.987,
+"t1": 1953.785,
+"beat": 114
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt4_359.png",
+"page": "imt4_359",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.5472,
+0.2946,
+0.6765,
+0.3096
+],
+"at": 1.25
+},
+{
+"type": "circle",
+"box": [
+0.283,
+0.3385,
+0.5719,
+0.3535
+],
+"at": 6.13
+},
+{
+"type": "highlight",
+"box": [
+0.5901,
+0.4996,
+0.8615,
+0.5146
+],
+"at": 14.99
+}
+],
+"t0": 1953.175,
+"t1": 1974.215,
+"beat": 115
+},
+{
+"kind": "type",
+"lines": [
+"A WITNESS WHO HELD",
+"THE DOCUMENT"
+],
+"size": 100,
+"marks": [],
+"t0": 1973.605,
+"t1": 1986.855,
+"beat": 116
+},
+{
+"kind": "type",
+"lines": [
+"WISLICENY",
+"HANGED 1948"
+],
+"size": 110,
+"marks": [],
+"t0": 1986.855,
+"t1": 1990.695,
+"beat": 116
+},
+{
+"kind": "type",
+"lines": [
+"DESTROYED?",
+"OR NEVER WRITTEN?"
+],
+"size": 110,
+"marks": [],
+"t0": 1990.695,
+"t1": 1997.049,
+"beat": 116
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "DEC 1941\nTHE PROPHECY\n\"FULFILLED\"",
+"x": 0.17,
+"y": 0.17,
+"w": 0.22,
+"rot": -2,
+"pin": true,
+"at": 3.09
+},
+{
+"type": "type",
+"text": "FRANK\n\"TOLD IN BERLIN\"",
+"x": 0.5,
+"y": 0.12,
+"w": 0.22,
+"rot": 1,
+"pin": true,
+"at": 8.45
+},
+{
+"type": "type",
+"text": "HIMMLER\n\"TO BE\nEXTERMINATED\"",
+"x": 0.83,
+"y": 0.17,
+"w": 0.2,
+"rot": 2,
+"pin": true,
+"at": 11.49
+},
+{
+"type": "type",
+"text": "WANNSEE\n\"AUTHORIZATION\nBY THE F\u00dcHRER\"",
+"x": 0.2,
+"y": 0.82,
+"w": 0.24,
+"rot": 1.5,
+"pin": true,
+"at": 14.66
+},
+{
+"type": "type",
+"text": "H\u00d6SS + WISLICENY\n\"THE F\u00dcHRER'S\nORDER\"",
+"x": 0.8,
+"y": 0.82,
+"w": 0.26,
+"rot": -1.5,
+"pin": true,
+"at": 17.53
+},
+{
+"type": "type",
+"text": "?",
+"x": 0.5,
+"y": 0.5,
+"w": 0.1,
+"rot": 0,
+"pin": true,
+"size": 120,
+"at": 24.45
+},
+{
+"type": "stamp",
+"text": "VANISHED",
+"x": 0.5,
+"y": 0.75,
+"w": 0.26,
+"rot": -7,
+"mustard": false,
+"at": 28.33
+}
+],
+"strings": [
+{
+"a": 5,
+"b": 0,
+"dur": 0.7,
+"at": 24.55
+},
+{
+"a": 5,
+"b": 1,
+"dur": 0.7,
+"at": 24.7
+},
+{
+"a": 5,
+"b": 2,
+"dur": 0.7,
+"at": 24.85
+},
+{
+"a": 5,
+"b": 3,
+"dur": 0.7,
+"at": 25.0
+},
+{
+"a": 5,
+"b": 4,
+"dur": 0.7,
+"at": 25.15
+}
+],
+"t0": 1996.439,
+"t1": 2026.518,
+"beat": 117
+},
+{
+"kind": "type",
+"lines": [
+"ONE MORE WITNESS"
+],
+"size": 120,
+"marks": [],
+"t0": 2025.908,
+"t1": 2030.018,
+"beat": 118
+},
+{
+"kind": "film",
+"seg": "ei_calm",
+"marks": [],
+"t0": 2030.018,
+"t1": 2032.503,
+"beat": 118,
+"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
+"ss": 102.0,
+"desc": "Adolf Eichmann in court, Jerusalem, 1961"
+},
+{
+"kind": "type",
+"lines": [
+"FROM HITLER'S",
+"OWN MOUTH"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "OWN MOUTH",
+"at": 4.45
+}
+],
+"t0": 2031.893,
+"t1": 2039.303,
+"beat": 119
+},
+{
+"kind": "type",
+"lines": [
+"A PRIVATE CONVERSATION",
+"WRITTEN DOWN BY",
+"HIS INTERPRETER"
+],
+"size": 90,
+"marks": [],
+"t0": 2039.303,
+"t1": 2043.765,
+"beat": 119
+},
+{
+"kind": "map",
+"view": [
+8,
+44,
+24,
+52
+],
+"spots": [
+{
+"id": "348",
+"label": "HUNGARY",
+"at": 7.27
+}
+],
+"pins": [
+{
+"ll": [
+13.04,
+47.8
+],
+"label": "Klessheim",
+"dx": 1,
+"at": 3.33
+},
+{
+"ll": [
+19.04,
+47.5
+],
+"label": "Budapest",
+"dx": 1,
+"at": 9.13
+}
+],
+"routes": [],
+"t0": 2043.155,
+"t1": 2056.755,
+"beat": 120
+},
+{
+"kind": "number",
+"text": "700,000+",
+"kicker": "JEWS IN HUNGARY",
+"t0": 2056.755,
+"t1": 2061.897,
+"beat": 120
+},
+{
+"kind": "type",
+"lines": [
+"INTERPRETER: PAUL SCHMIDT",
+"17 APRIL 1943"
+],
+"size": 86,
+"marks": [],
+"t0": 2061.287,
+"t1": 2066.317,
+"beat": 121
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/d736_a.png",
+"page": "d736_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.8588,
+0.0535,
+0.9268,
+0.0646
+],
+"at": 8.356
+}
+],
+"t0": 2066.317,
+"t1": 2077.05,
+"beat": 121
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/d736_a.png",
+"page": "d736_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0654,
+0.375,
+0.9235,
+0.4088
+],
+"at": 11.32
+}
+],
+"cont": true,
+"t0": 2076.44,
+"t1": 2093.589,
+"beat": 122,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/d736_a.png",
+"page": "d736_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.3739,
+0.7027,
+0.5771,
+0.7173
+],
+"at": 9.23
+}
+],
+"cont": true,
+"t0": 2092.979,
+"t1": 2106.496,
+"beat": 123,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/d736_a.png",
+"page": "d736_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0667,
+0.7223,
+0.9229,
+0.7554
+],
+"at": 2.55
+}
+],
+"cont": true,
+"t0": 2105.886,
+"t1": 2117.497,
+"beat": 124,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"A GOVERNMENT RECORD",
+"MADE AT THE TIME"
+],
+"size": 100,
+"marks": [],
+"t0": 2116.887,
+"t1": 2131.637,
+"beat": 125
+},
+{
+"kind": "type",
+"lines": [
+"NOT AN ORDER.",
+"A BOAST."
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "BOAST.",
+"at": 2.04
+}
+],
+"t0": 2131.637,
+"t1": 2135.237,
+"beat": 125
+},
+{
+"kind": "map",
+"view": [
+14,
+45.5,
+24,
+52
+],
+"spots": [
+{
+"id": "348",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.04,
+47.5
+],
+"label": "Budapest",
+"dx": 1,
+"at": 2.87
+},
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": 1,
+"at": 9.83
+}
+],
+"routes": [
+{
+"pts": [
+[
+19.04,
+47.5
+],
+[
+19.0,
+48.8
+],
+[
+19.2,
+50.03
+]
+],
+"dur": 1.5,
+"at": 8.13
+}
+],
+"t0": 2134.627,
+"t1": 2141.144,
+"beat": 126
+},
+{
+"kind": "number",
+"text": "430,000",
+"kicker": "HUNGARIAN JEWS DEPORTED",
+"t0": 2141.144,
+"t1": 2148.957,
+"beat": 126
+},
+{
+"kind": "film",
+"seg": "ei_head",
+"marks": [],
+"t0": 2148.957,
+"t1": 2150.808,
+"beat": 126,
+"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
+"ss": 79.5,
+"desc": "Adolf Eichmann with headphones, Jerusalem, 1961"
+},
+{
+"kind": "map",
+"view": [
+12,
+49,
+22,
+55
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+16.93,
+52.41
+],
+"label": "Posen",
+"dx": 1,
+"at": 10.39
+}
+],
+"routes": [],
+"t0": 2150.198,
+"t1": 2158.838,
+"beat": 127
+},
+{
+"kind": "type",
+"lines": [
+"4 OCTOBER 1943",
+"POSEN",
+"SS GENERALS"
+],
+"size": 96,
+"marks": [],
+"t0": 2158.838,
+"t1": 2165.278,
+"beat": 127
+},
+{
+"kind": "type",
+"lines": [
+"RECORDED.",
+"FOUND AFTER THE WAR."
+],
+"size": 100,
+"marks": [],
+"t0": 2165.278,
+"t1": 2169.071,
+"beat": 127
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/1919ps_a.png",
+"page": "1919ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0942,
+0.3042,
+0.5427,
+0.3192
+],
+"at": 9.49
+}
+],
+"t0": 2168.461,
+"t1": 2180.541,
+"beat": 128
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/1919ps_a.png",
+"page": "1919ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0468,
+0.4888,
+0.8944,
+0.5208
+],
+"at": 2.93
+}
+],
+"cont": true,
+"t0": 2179.931,
+"t1": 2196.583,
+"beat": 129,
+"tr": "cut"
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/1919ps_a.png",
+"page": "1919ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0506,
+0.7488,
+0.4339,
+0.7615
+],
+"at": 8.62
+}
+],
+"cont": true,
+"t0": 2195.973,
+"t1": 2208.08,
+"beat": 130,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"NEVER TO BE WRITTEN\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "WRITTEN\"",
+"at": 1.33
+}
+],
+"t0": 2207.47,
+"t1": 2218.58,
+"beat": 131
+},
+{
+"kind": "type",
+"lines": [
+"TYPED UP.",
+"SURVIVED.",
+"READ OUT AT NUREMBERG."
+],
+"size": 96,
+"marks": [],
+"t0": 2218.58,
+"t1": 2221.18,
+"beat": 131
+},
+{
+"kind": "film",
+"seg": "r8_court2",
+"marks": [],
+"t0": 2221.18,
+"t1": 2223.182,
+"beat": 131,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 71.14,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"WHERE IS THE",
+"SIGNED ORDER?"
+],
+"size": 110,
+"marks": [],
+"t0": 2222.572,
+"t1": 2232.482,
+"beat": 132
+},
+{
+"kind": "type",
+"lines": [
+"THE CODE:",
+"final solution. evacuation.",
+"special treatment. treated accordingly."
+],
+"size": 74,
+"marks": [],
+"t0": 2232.482,
+"t1": 2240.502,
+"beat": 132
+},
+{
+"kind": "type",
+"lines": [
+"BY MOUTH."
+],
+"size": 140,
+"marks": [],
+"t0": 2240.502,
+"t1": 2250.457,
+"beat": 132
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "HITLER",
+"x": 0.5,
+"y": 0.1,
+"w": 0.16,
+"rot": -1,
+"pin": true,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "HIMMLER",
+"x": 0.5,
+"y": 0.33,
+"w": 0.18,
+"rot": 1,
+"pin": true,
+"at": 1.1
+},
+{
+"type": "type",
+"text": "HEYDRICH",
+"x": 0.5,
+"y": 0.56,
+"w": 0.18,
+"rot": -1.5,
+"pin": true,
+"at": 1.48
+},
+{
+"type": "type",
+"text": "EICHMANN",
+"x": 0.5,
+"y": 0.79,
+"w": 0.18,
+"rot": 1,
+"pin": true,
+"at": 1.92
+},
+{
+"type": "type",
+"text": "OHLENDORF",
+"x": 0.16,
+"y": 0.3,
+"w": 0.18,
+"rot": -2,
+"pin": true,
+"at": 6.68
+},
+{
+"type": "type",
+"text": "H\u00d6SS",
+"x": 0.84,
+"y": 0.3,
+"w": 0.14,
+"rot": 2,
+"pin": true,
+"at": 8.27
+},
+{
+"type": "type",
+"text": "FRANK\n\"BERLIN\"",
+"x": 0.16,
+"y": 0.7,
+"w": 0.16,
+"rot": 1.5,
+"pin": true,
+"at": 13.72
+},
+{
+"type": "type",
+"text": "WANNSEE\nMINUTES",
+"x": 0.84,
+"y": 0.7,
+"w": 0.18,
+"rot": -2,
+"pin": true,
+"at": 16.14
+},
+{
+"type": "stamp",
+"text": "NOBODY POINTS ANYWHERE ELSE",
+"x": 0.5,
+"y": 0.94,
+"w": 0.5,
+"rot": -3,
+"mustard": false,
+"at": 17.9
+}
+],
+"strings": [
+{
+"a": 1,
+"b": 0,
+"dur": 0.7,
+"at": 7.74
+},
+{
+"a": 2,
+"b": 1,
+"dur": 0.7,
+"at": 11.17
+},
+{
+"a": 3,
+"b": 2,
+"dur": 0.7,
+"at": 11.32
+},
+{
+"a": 4,
+"b": 1,
+"dur": 0.7,
+"at": 6.93
+},
+{
+"a": 5,
+"b": 1,
+"dur": 0.7,
+"at": 8.52
+},
+{
+"a": 6,
+"b": 0,
+"dur": 0.7,
+"at": 13.82
+},
+{
+"a": 7,
+"b": 0,
+"dur": 0.7,
+"at": 16.24
+}
+],
+"t0": 2249.847,
+"t1": 2272.143,
+"beat": 133
+},
+{
+"kind": "film",
+"seg": "sync_dc_49.6",
+"t0": 2272.143,
+"t1": 2283.743,
+"beat": "133s0",
+"src": "/home/user/footage/hitler/raw/1945-12-06_Nazis_Face_War_Crime_Evidence.mpeg",
+"ss": 49.5,
+"desc": "Universal Newsreel, Dec 1945: 'The entire Hitler dynasty is charted so that the blame can be squarely placed on the guilty men...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"ONE MORE SIGNATURE:",
+"THE LAST ONE"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "THE LAST ONE",
+"at": 5.03
+}
+],
+"t0": 2283.743,
+"t1": 2291.305,
+"beat": 134
+},
+{
+"kind": "film",
+"seg": "ggu_ruins",
+"marks": [],
+"t0": 2290.695,
+"t1": 2297.945,
+"beat": 135,
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 68.5,
+"desc": "ruined German city, 1945"
+},
+{
+"kind": "type",
+"lines": [
+"29 APRIL 1945",
+"THE BUNKER",
+"4 A.M."
+],
+"size": 110,
+"marks": [],
+"t0": 2297.945,
+"t1": 2306.354,
+"beat": 135
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/3569ps_a.png",
+"page": "3569ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.091,
+0.5265,
+0.4859,
+0.5496
+],
+"at": 7.05
+}
+],
+"t0": 2305.744,
+"t1": 2326.733,
+"beat": 136
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/3569ps_a.png",
+"page": "3569ps_a",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0943,
+0.8904,
+0.9352,
+0.9196
+],
+"at": 12.33
+}
+],
+"cont": true,
+"t0": 2326.123,
+"t1": 2340.737,
+"beat": 137,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"EVEN IF BY",
+"MORE HUMANE MEANS\""
+],
+"size": 110,
+"marks": [],
+"t0": 2340.127,
+"t1": 2355.417,
+"beat": 138
+},
+{
+"kind": "type",
+"lines": [
+"HIS SIGNATURE.",
+"THE DAY BEFORE HIS DEATH."
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "HIS SIGNATURE.",
+"at": 2.78
+}
+],
+"t0": 2355.417,
+"t1": 2359.836,
+"beat": 138
+},
+{
+"kind": "type",
+"lines": [
+"30 APRIL 1945"
+],
+"size": 130,
+"marks": [],
+"t0": 2359.226,
+"t1": 2362.576,
+"beat": 139
+},
+{
+"kind": "film",
+"seg": "ggu_title",
+"marks": [],
+"t0": 2362.576,
+"t1": 2365.431,
+"beat": 139,
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 0.3,
+"desc": "Universal Newsreel title: 'Germany Gives Up!' (May 1945)"
+},
+{
+"kind": "film",
+"seg": "sync_ggu_6.0",
+"t0": 2365.431,
+"t1": 2403.331,
+"beat": "139s0",
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 5.9,
+"desc": "President Truman, 8 May 1945: 'This is a solemn but glorious hour... the forces of Germany have surrendered'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_fp_62.0",
+"t0": 2404.231,
+"t1": 2434.431,
+"beat": "139s1",
+"src": "/home/user/footage/hitler/raw/1945-05-10_Funeral_Pyres_of_Nazidom.mpeg",
+"ss": 61.9,
+"desc": "Universal Newsreel, May 1945: US troops at the Nuremberg rally grounds; the swastika is blown up",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "en_gate",
+"marks": [],
+"t0": 2434.431,
+"t1": 2437.411,
+"beat": 140,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 8.6,
+"desc": "guard at the gate of the Nuremberg Palace of Justice"
+},
+{
+"kind": "type",
+"lines": [
+"NOVEMBER 1945",
+"NUREMBERG"
+],
+"size": 110,
+"marks": [],
+"t0": 2437.411,
+"t1": 2442.691,
+"beat": 140
+},
+{
+"kind": "film",
+"seg": "en_jackson",
+"marks": [],
+"t0": 2442.691,
+"t1": 2445.287,
+"beat": 140,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 52.0,
+"desc": "Robert Jackson at the Nuremberg tribunal, Nov 1945"
+},
+{
+"kind": "film",
+"seg": "sync_r1_232.6",
+"t0": 2445.287,
+"t1": 2461.487,
+"beat": "140s0",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
+"ss": 232.5,
+"desc": "Jackson: 'That four great nations, flushed with victory and stung with injury, stay the hand of vengeance...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "fp_ruins",
+"marks": [],
+"t0": 2461.487,
+"t1": 2468.21,
+"beat": 141,
+"src": "/home/user/footage/hitler/raw/1945-05-10_Funeral_Pyres_of_Nazidom.mpeg",
+"ss": 4.5,
+"desc": "the ruins of Nuremberg, April 1945"
+},
+{
+"kind": "film",
+"seg": "en_court",
+"marks": [],
+"t0": 2468.21,
+"t1": 2471.457,
+"beat": 141,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 17.3,
+"desc": "the Nuremberg courtroom, wide",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "v_dock",
+"marks": [],
+"t0": 2471.457,
+"t1": 2474.837,
+"beat": 141,
+"src": "/home/user/footage/hitler/raw/1946-10-08_21_Nazi_Chiefs_Guilty.mpeg",
+"ss": 68.0,
+"desc": "the defendants' dock, Nuremberg, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "dc_press",
+"marks": [],
+"t0": 2474.837,
+"t1": 2481.119,
+"beat": 141,
+"src": "/home/user/footage/hitler/raw/1945-12-06_Nazis_Face_War_Crime_Evidence.mpeg",
+"ss": 20.0,
+"desc": "translators and press at Nuremberg",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_en_103.8",
+"t0": 2481.119,
+"t1": 2506.119,
+"beat": "141s0",
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 103.7,
+"desc": "Universal Newsreel, Nov 1945: the defendants are called to plead; Hermann G\u00f6ring answers",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r6_reader",
+"marks": [],
+"t0": 2506.119,
+"t1": 2512.789,
+"beat": 142,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 349.0,
+"desc": "the Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"A SIGNED ORDER: NO",
+"THE PAPERWORK: YES"
+],
+"size": 100,
+"marks": [
+{
+"type": "circle",
+"words": "NO",
+"at": 3.84
+}
+],
+"t0": 2512.789,
+"t1": 2517.889,
+"beat": 142
+},
+{
+"kind": "film",
+"seg": "r8_dock",
+"marks": [],
+"t0": 2517.889,
+"t1": 2522.617,
+"beat": 142,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 516.0,
+"desc": "the defendants' dock, Nuremberg"
+},
+{
+"kind": "film",
+"seg": "sync_r1_382.1",
+"t0": 2522.617,
+"t1": 2531.317,
+"beat": "142s0",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
+"ss": 382.0,
+"desc": "Jackson: 'We will give you undeniable proof of incredible events. The catalog of crimes will omit nothing.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_r1_413.2",
+"t0": 2532.217,
+"t1": 2543.617,
+"beat": "142s1",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
+"ss": 413.1,
+"desc": "Jackson: 'There is no count of the indictment that cannot be proved by books and records.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"18 APRIL 1946",
+"HANS FRANK TAKES THE STAND"
+],
+"size": 90,
+"marks": [],
+"t0": 2543.617,
+"t1": 2554.627,
+"beat": 143
+},
+{
+"kind": "film",
+"seg": "r8_court",
+"marks": [],
+"t0": 2554.627,
+"t1": 2559.887,
+"beat": 143,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 15.21,
+"desc": "Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"Did you ever participate",
+"in the annihilation of Jews?\""
+],
+"size": 86,
+"marks": [],
+"t0": 2559.887,
+"t1": 2564.815,
+"beat": 143
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt12_frank.png",
+"page": "imt12_frank",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2473,
+0.1496,
+0.3907,
+0.1681
+],
+"at": 2.29
+}
+],
+"t0": 2564.205,
+"t1": 2576.625,
+"beat": 144
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt12_frank.png",
+"page": "imt12_frank",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.105,
+0.2408,
+0.9066,
+0.2735
+],
+"at": 4.55
+},
+{
+"type": "underline",
+"box": [
+0.105,
+0.33,
+0.9072,
+0.3623
+],
+"at": 11.85
+}
+],
+"cont": true,
+"t0": 2576.015,
+"t1": 2594.078,
+"beat": 145,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"FRANK",
+"HANGED OCTOBER 1946"
+],
+"size": 110,
+"marks": [],
+"t0": 2593.468,
+"t1": 2599.668,
+"beat": 146
+},
+{
+"kind": "type",
+"lines": [
+"NOT HIMMLER.",
+"NOT HEYDRICH.",
+"ADOLF HITLER, PERSONALLY."
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "ADOLF HITLER, PERSONALLY.",
+"at": 4.46
+}
+],
+"t0": 2599.668,
+"t1": 2606.254,
+"beat": 146
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/judgment.png",
+"page": "judgment",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0714,
+0.4738,
+0.9305,
+0.51
+],
+"at": 13.243
+}
+],
+"t0": 2605.644,
+"t1": 2626.687,
+"beat": 147
+},
+{
+"kind": "film",
+"seg": "sync_v46_4.6",
+"t0": 2626.687,
+"t1": 2649.887,
+"beat": "147s0",
+"src": "/home/user/footage/hitler/raw/1946-10-08_21_Nazi_Chiefs_Guilty.mpeg",
+"ss": 4.5,
+"desc": "Universal Newsreel, Oct 1946: 'At the Hall of Justice in Nuremberg, history's greatest trial nears its fateful close...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"NO SIGNED ORDER.",
+"THEY WROTE IT ANYWAY."
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "ANYWAY.",
+"at": 6.55
+}
+],
+"t0": 2649.887,
+"t1": 2658.817,
+"beat": 148
+},
+{
+"kind": "film",
+"seg": "v_def2",
+"marks": [],
+"t0": 2658.817,
+"t1": 2669.284,
+"beat": 148,
+"src": "/home/user/footage/hitler/raw/1946-10-08_21_Nazi_Chiefs_Guilty.mpeg",
+"ss": 156.0,
+"desc": "the defendants hear the verdicts, Nuremberg, Oct 1946"
+},
+{
+"kind": "film",
+"seg": "sync_r8_351.5",
+"t0": 2669.284,
+"t1": 2683.984,
+"beat": "148s0",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 351.4,
+"desc": "Nuremberg (1948): the sentences: 'Hermann G\u00f6ring, guilty... Death by hanging'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_r8_426.7",
+"t0": 2684.884,
+"t1": 2693.184,
+"beat": "148s1",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 426.6,
+"desc": "'Hans Frank, guilty of war crimes and crimes against humanity. Death by hanging.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"NOT IN THE DOCK:",
+"ADOLF EICHMANN"
+],
+"size": 110,
+"marks": [],
+"t0": 2693.184,
+"t1": 2701.734,
+"beat": 149
+},
+{
+"kind": "map",
+"view": [
+-80,
+-42,
+50,
+45
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+-58.38,
+-34.6
+],
+"label": "Buenos Aires",
+"dx": 1,
+"at": 0.08
+},
+{
+"ll": [
+35.21,
+31.77
+],
+"label": "Jerusalem",
+"dx": 1,
+"at": 6.92
+}
+],
+"routes": [
+{
+"pts": [
+[
+-58.38,
+-34.6
+],
+[
+-20,
+0
+],
+[
+35.21,
+31.77
+]
+],
+"dur": 1.6,
+"at": 6.5
+}
+],
+"t0": 2701.734,
+"t1": 2710.385,
+"beat": 149
+},
+{
+"kind": "type",
+"lines": [
+"APRIL 1961",
+"JERUSALEM"
+],
+"size": 120,
+"marks": [],
+"t0": 2709.775,
+"t1": 2714.085,
+"beat": 150
+},
+{
+"kind": "film",
+"seg": "ei_judges",
+"marks": [],
+"t0": 2714.085,
+"t1": 2720.238,
+"beat": 150,
+"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
+"ss": 36.0,
+"desc": "the judges of the Eichmann trial, Jerusalem, 1961"
+},
+{
+"kind": "film",
+"seg": "sync_ei_4.6",
+"t0": 2720.238,
+"t1": 2747.138,
+"beat": "150s0",
+"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
+"ss": 4.5,
+"desc": "Universal Newsreel, April 1961: 'In Jerusalem, the trial of Adolf Eichmann begins...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_ei_53.3",
+"t0": 2748.038,
+"t1": 2763.938,
+"beat": "150s1",
+"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
+"ss": 53.2,
+"desc": "'...responsible for the execution of the Nazi plan for the physical extermination of the Jews, known as the final solution'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_ei_87.6",
+"t0": 2764.838,
+"t1": 2777.738,
+"beat": "150s2",
+"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
+"ss": 87.5,
+"desc": "Israeli Attorney General Gideon Hausner replies, and cites the Nuremberg trials as precedent",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"CAPT. AVNER LESS",
+"ISRAELI POLICE"
+],
+"size": 96,
+"marks": [],
+"t0": 2777.738,
+"t1": 2788.988,
+"beat": 151
+},
+{
+"kind": "type",
+"lines": [
+"A WRITTEN ORDER FROM HITLER:",
+"NEVER SEEN"
+],
+"size": 86,
+"marks": [
+{
+"type": "underline",
+"words": "NEVER SEEN",
+"at": 0.68
+}
+],
+"t0": 2788.988,
+"t1": 2791.883,
+"beat": 151
+},
+{
+"kind": "type",
+"lines": [
+"HEYDRICH TO EICHMANN, 1941",
+"(as Eichmann told it to Less)"
+],
+"size": 86,
+"marks": [],
+"t0": 2791.273,
+"t1": 2800.003,
+"beat": 152
+},
+{
+"kind": "type",
+"lines": [
+"\"The F\u00fchrer has ordered",
+"the physical extermination",
+"of the Jews.\""
+],
+"size": 90,
+"marks": [
+{
+"type": "highlight",
+"words": "physical extermination",
+"at": 2.34
+}
+],
+"t0": 2800.003,
+"t1": 2805.287,
+"beat": 152
+},
+{
+"kind": "type",
+"lines": [
+"BY WORD OF MOUTH:",
+"HITLER \u2192 HIMMLER",
+"\u2192 HEYDRICH"
+],
+"size": 96,
+"marks": [],
+"t0": 2804.677,
+"t1": 2813.987,
+"beat": 153
+},
+{
+"kind": "type",
+"lines": [
+"EICHMANN",
+"HANGED 1962"
+],
+"size": 110,
+"marks": [],
+"t0": 2813.987,
+"t1": 2816.287,
+"beat": 153
+},
+{
+"kind": "film",
+"seg": "v_def3",
+"marks": [],
+"t0": 2815.677,
+"t1": 2819.067,
+"beat": 154,
+"src": "/home/user/footage/hitler/raw/1946-10-08_21_Nazi_Chiefs_Guilty.mpeg",
+"ss": 256.0,
+"desc": "the defendants' dock, Oct 1946"
+},
+{
+"kind": "type",
+"lines": [
+"1977:",
+"THE QUESTION AS A WEAPON"
+],
+"size": 96,
+"marks": [],
+"t0": 2819.067,
+"t1": 2825.328,
+"beat": 154
+},
+{
+"kind": "type",
+"lines": [
+"DAVID IRVING",
+"\"HITLER'S WAR\", 1977"
+],
+"size": 96,
+"marks": [],
+"t0": 2824.718,
+"t1": 2829.528,
+"beat": 155
+},
+{
+"kind": "type",
+"lines": [
+"HIS CLAIM: HITLER DID NOT",
+"ORDER IT, MAYBE DID NOT KNOW"
+],
+"size": 80,
+"marks": [],
+"t0": 2829.528,
+"t1": 2838.398,
+"beat": 155
+},
+{
+"kind": "number",
+"text": "$1,000",
+"kicker": "FOR ONE DOCUMENT",
+"t0": 2838.398,
+"t1": 2843.382,
+"beat": 155
+},
+{
+"kind": "type",
+"lines": [
+"HISTORIANS ANSWER"
+],
+"size": 120,
+"marks": [],
+"t0": 2842.772,
+"t1": 2849.462,
+"beat": 156
+},
+{
+"kind": "type",
+"lines": [
+"1982: GERALD FLEMING",
+"\"HITLER AND",
+"THE FINAL SOLUTION\""
+],
+"size": 90,
+"marks": [],
+"t0": 2849.462,
+"t1": 2856.742,
+"beat": 156
+},
+{
+"kind": "type",
+"lines": [
+"NO SIGNATURE:",
+"NOT INNOCENCE.",
+"THE METHOD."
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "THE METHOD.",
+"at": 4.1
+}
+],
+"t0": 2856.742,
+"t1": 2862.428,
+"beat": 156
+},
+{
+"kind": "type",
+"lines": [
+"1977: MARTIN BROSZAT"
+],
+"size": 100,
+"marks": [],
+"t0": 2861.818,
+"t1": 2878.368,
+"beat": 157
+},
+{
+"kind": "type",
+"lines": [
+"STEP BY STEP?"
+],
+"size": 130,
+"marks": [],
+"t0": 2878.368,
+"t1": 2884.139,
+"beat": 157
+},
+{
+"kind": "type",
+"lines": [
+"INTENTIONALISTS",
+"vs",
+"FUNCTIONALISTS"
+],
+"size": 100,
+"marks": [],
+"t0": 2883.529,
+"t1": 2897.939,
+"beat": 158
+},
+{
+"kind": "type",
+"lines": [
+"AFTER 1990:",
+"THE ARCHIVES OPEN"
+],
+"size": 100,
+"marks": [],
+"t0": 2897.939,
+"t1": 2907.338,
+"beat": 158
+},
+{
+"kind": "type",
+"lines": [
+"THE DRIVING FORCE:",
+"HITLER'S HATRED"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "HITLER'S HATRED",
+"at": 1.19
+}
+],
+"t0": 2906.728,
+"t1": 2914.158,
+"beat": 159
+},
+{
+"kind": "type",
+"lines": [
+"METHOD. TIMING. SCALE.",
+"THOUSANDS OF OFFICIALS"
+],
+"size": 90,
+"marks": [],
+"t0": 2914.158,
+"t1": 2927.037,
+"beat": 159
+},
+{
+"kind": "type",
+"lines": [
+"1996: IRVING SUES",
+"DEBORAH LIPSTADT"
+],
+"size": 96,
+"marks": [],
+"t0": 2926.427,
+"t1": 2940.167,
+"beat": 160
+},
+{
+"kind": "number",
+"text": "30+",
+"kicker": "DAYS IN COURT",
+"t0": 2940.167,
+"t1": 2942.877,
+"beat": 160
+},
+{
+"kind": "type",
+"lines": [
+"HIS FOOTNOTES,",
+"ONE BY ONE"
+],
+"size": 110,
+"marks": [],
+"t0": 2942.877,
+"t1": 2948.226,
+"beat": 160
+},
+{
+"kind": "type",
+"lines": [
+"APRIL 2000",
+"MR JUSTICE GRAY"
+],
+"size": 110,
+"marks": [],
+"t0": 2947.616,
+"t1": 2958.666,
+"beat": 161
+},
+{
+"kind": "type",
+"lines": [
+"\"persistently and deliberately",
+"misrepresented and manipulated",
+"historical evidence\""
+],
+"size": 78,
+"marks": [],
+"t0": 2958.666,
+"t1": 2970.746,
+"beat": 161
+},
+{
+"kind": "type",
+"lines": [
+"\"an active",
+"Holocaust denier\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "Holocaust denier\"",
+"at": 0.98
+}
+],
+"t0": 2970.746,
+"t1": 2973.541,
+"beat": 161
+},
+{
+"kind": "type",
+"lines": [
+"2006: AUSTRIA",
+"3 YEARS FOR HOLOCAUST DENIAL"
+],
+"size": 86,
+"marks": [],
+"t0": 2972.931,
+"t1": 2991.721,
+"beat": 162
+},
+{
+"kind": "type",
+"lines": [
+"THE DOCUMENTS",
+"POINT THE OTHER WAY"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "OTHER WAY",
+"at": 1.2
+}
+],
+"t0": 2991.721,
+"t1": 2994.572,
+"beat": 162
+},
+{
+"kind": "type",
+"lines": [
+"THE QUESTION",
+"WE STARTED WITH"
+],
+"size": 110,
+"marks": [],
+"t0": 2993.962,
+"t1": 3000.252,
+"beat": 163
+},
+{
+"kind": "type",
+"lines": [
+"A TEST",
+"OF HOW WE READ EVIDENCE"
+],
+"size": 96,
+"marks": [],
+"t0": 3000.252,
+"t1": 3005.207,
+"beat": 163
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "WHAT THE FILES PROVE",
+"x": 0.5,
+"y": 0.1,
+"w": 0.4,
+"rot": -1,
+"size": 60,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "HE SIGNED\nTHE LAWS",
+"x": 0.15,
+"y": 0.32,
+"w": 0.2,
+"rot": -2,
+"pin": true,
+"at": 4.99
+},
+{
+"type": "type",
+"text": "HE SIGNED\nA KILLING ORDER",
+"x": 0.38,
+"y": 0.3,
+"w": 0.22,
+"rot": 1.5,
+"pin": true,
+"at": 9.37
+},
+{
+"type": "type",
+"text": "HE PROMISED\nDESTRUCTION",
+"x": 0.62,
+"y": 0.3,
+"w": 0.22,
+"rot": -1,
+"pin": true,
+"at": 12.77
+},
+{
+"type": "type",
+"text": "\"THE PROPHECY\nWILL BE FULFILLED\"",
+"x": 0.85,
+"y": 0.32,
+"w": 0.22,
+"rot": 2,
+"pin": true,
+"at": 20.69
+},
+{
+"type": "type",
+"text": "HIS MEN\nNAMED HIM",
+"x": 0.22,
+"y": 0.7,
+"w": 0.2,
+"rot": 1,
+"pin": true,
+"at": 24.29
+},
+{
+"type": "type",
+"text": "HE BOASTED\nIN PRIVATE",
+"x": 0.5,
+"y": 0.72,
+"w": 0.22,
+"rot": -1.5,
+"pin": true,
+"at": 27.27
+},
+{
+"type": "type",
+"text": "HIS LAST\nSIGNATURE",
+"x": 0.78,
+"y": 0.7,
+"w": 0.2,
+"rot": 2,
+"pin": true,
+"at": 30.63
+},
+{
+"type": "stamp",
+"text": "PROVEN",
+"x": 0.5,
+"y": 0.92,
+"w": 0.3,
+"rot": -4,
+"mustard": false,
+"at": 32.49
+}
+],
+"strings": [
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 32.89
+},
+{
+"a": 2,
+"b": 3,
+"dur": 0.7,
+"at": 33.04
+},
+{
+"a": 3,
+"b": 4,
+"dur": 0.7,
+"at": 33.19
+},
+{
+"a": 4,
+"b": 5,
+"dur": 0.7,
+"at": 33.34
+},
+{
+"a": 5,
+"b": 6,
+"dur": 0.7,
+"at": 33.49
+},
+{
+"a": 6,
+"b": 7,
+"dur": 0.7,
+"at": 33.64
+}
+],
+"t0": 3004.597,
+"t1": 3038.777,
+"beat": 164
+},
+{
+"kind": "type",
+"lines": [
+"WHAT THE FILES",
+"DO NOT PROVE"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "NOT",
+"at": 2.01
+}
+],
+"t0": 3038.167,
+"t1": 3042.517,
+"beat": 165
+},
+{
+"kind": "type",
+"lines": [
+"A WRITTEN ORDER",
+"FROM HITLER: NOT FOUND"
+],
+"size": 96,
+"marks": [],
+"t0": 3042.517,
+"t1": 3052.437,
+"beat": 165
+},
+{
+"kind": "type",
+"lines": [
+"SUMMER \u2192 WINTER 1941:",
+"SIGNALS. CONVERSATIONS. APPROVALS."
+],
+"size": 80,
+"marks": [],
+"t0": 3052.437,
+"t1": 3061.611,
+"beat": 165
+},
+{
+"kind": "type",
+"lines": [
+"IAN KERSHAW:",
+"\"WORKING TOWARDS",
+"THE F\u00dcHRER\""
+],
+"size": 96,
+"marks": [],
+"t0": 3061.001,
+"t1": 3074.571,
+"beat": 166
+},
+{
+"kind": "type",
+"lines": [
+"PETER LONGERICH:",
+"\"THE UNWRITTEN ORDER\""
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "UNWRITTEN",
+"at": 3.96
+}
+],
+"t0": 3074.571,
+"t1": 3080.84,
+"beat": 166
+},
+{
+"kind": "type",
+"lines": [
+"THE ORDER WAS GIVEN.",
+"IT WAS NOT WRITTEN."
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "NOT WRITTEN.",
+"at": 4.19
+}
+],
+"t0": 3080.23,
+"t1": 3088.64,
+"beat": 167
+},
+{
+"kind": "type",
+"lines": [
+"IT WAS",
+"THE PLAN."
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "PLAN.",
+"at": 0.08
+}
+],
+"t0": 3088.64,
+"t1": 3090.404,
+"beat": 167
+},
+{
+"kind": "film",
+"seg": "r2_docs",
+"marks": [],
+"t0": 3089.794,
+"t1": 3102.444,
+"beat": 168,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 480.0,
+"desc": "captured Nazi documents (US Army film 'Nuremberg', 1948)"
+},
+{
+"kind": "type",
+"lines": [
+"HE WAS RIGHT",
+"TO DOUBT IT"
+],
+"size": 110,
+"marks": [],
+"t0": 3102.444,
+"t1": 3106.759,
+"beat": 168
+},
+{
+"kind": "type",
+"lines": [
+"WRITTEN EVERYWHERE:",
+"minutes. diaries. reports.",
+"testimony. a last will."
+],
+"size": 86,
+"marks": [],
+"t0": 3106.149,
+"t1": 3107.759,
+"beat": 169
+},
+{
+"kind": "type",
+"lines": [
+"NEVER IN ONE PLACE."
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "ONE PLACE.",
+"at": 11.02
+}
+],
+"t0": 3107.759,
+"t1": 3123.01,
+"beat": 169
+},
+{
+"kind": "type",
+"lines": [
+"THE FILES ARE PUBLIC"
+],
+"size": 120,
+"marks": [],
+"t0": 3122.4,
+"t1": 3126.61,
+"beat": 170
+},
+{
+"kind": "type",
+"lines": [
+"NAZI CONSPIRACY AND AGGRESSION (1946)",
+"TRIAL OF THE MAJOR WAR CRIMINALS",
+"TRIALS OF WAR CRIMINALS"
+],
+"size": 70,
+"marks": [],
+"t0": 3126.61,
+"t1": 3135.13,
+"beat": 170
+},
+{
+"kind": "type",
+"lines": [
+"NO SIGNATURE?",
+"YOU KNOW WHERE TO LOOK."
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "WHERE TO LOOK.",
+"at": 4.1
+}
+],
+"t0": 3135.13,
+"t1": 3142.706,
+"beat": 170
 }
 ]
 }
