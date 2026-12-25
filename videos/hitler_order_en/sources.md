@@ -35,3 +35,28 @@ NCA = Nazi Conspiracy and Aggression (Office of US Chief of Counsel, US GPO 1946
 - Nuremberg (1948, US Army version), NARA 35957 — https://archive.org/details/gov.archives.arc.35957.r1.usa (reels 1–8), CC0
 - Universal Newsreel items (archive.org universal_newsreels, NARA public domain): 1933-03-16, 1938-11-16, 1941-06-23, 1942-01-07, 1945-05-08, 1945-11-29, 1945-12-06, 1946-10-08, 1947-02-20, 1961-04-13
 - US Army Signal Corps 111-ADC-5693 (Nuremberg, 3 Jan 1946), 111-ADC-5870, 111-ADC-10098
+
+## Added for the full cut
+| Lead | Document | Where |
+|---|---|---|
+| 630-PS in German, with the handwritten note "Von Bouhler mir übergeben am 27.8.40 Dr. Gürtner" and "Gnadentod" | 630-PS | IMT XXVI p.169 — https://archive.org/details/trialofmajorwarc26inte |
+| Bishop of Limburg to Reich Minister of Justice, 13 Aug 1941, Hadamar, "Fifth Commandment" | 615-PS | NCA III p.449 |
+| Göring meeting of 12 Nov 1938 (stenographic record): "I would not like to be a Jew in Germany", "showdown with the Jews", Madagascar | 1816-PS | NCA IV p.425ff (pages used: two) |
+| Heydrich express letter 21 Sep 1939, "Jewish question in the occupied territory", "ultimate goal", "strictly secret" | 3363-PS | NCA VI p.97 |
+| Commissar order draft, May 1941: "a decision of the Fuehrer is required" | 884-PS | NCA III p.637 |
+| Stahlecker report, Einsatzgruppe A (229,052 Jews) | L-180 / 2273-PS | NCA VII / NCA IV |
+| Einsatzgruppen case: Ohlendorf on the Führer Order | TWC IV p.289 | https://archive.org/details/trialsofwarcrimi04inte |
+| Hans Frank, 18 Apr 1946: "A thousand years will pass..." | IMT XII p.13 | https://archive.org/details/trialofmajorwarc12inte |
+| IMT judgment on Eichmann "put in charge of this program by Hitler" | IMT I p.252 (judgment, "Persecution of the Jews") | https://avalon.law.yale.edu/imt/judwarcr.asp |
+| Match-cut pages: four NCA III pages carrying "Fuehrer has ordered" | NCA III pp.67, 185, 194, 238 | https://archive.org/details/naziconspiracyag03unit |
+
+## Secondary — wording not checked against the original edition (flagged)
+- Goebbels diary, 27 Mar 1942, English edition by Louis Lochner (The Goebbels Diaries, 1948): "pretty barbaric", "not much will remain of the Jews", "undismayed champion and spokesman of a radical solution". Quoted from the standard Lochner text as reproduced by historians; not checked against a scan of the 1948 book. UNKNOWN.
+- Allied Joint Declaration, 17 Dec 1942: "Hitler's oft repeated intention to exterminate the Jewish people in Europe" — https://en.wikipedia.org/wiki/Joint_Declaration_by_Members_of_the_United_Nations ; check the Hansard text of 17 Dec 1942 before upload.
+- Riegner telegram (Aug 1942) and Eduard Schulte as its source — https://en.wikipedia.org/wiki/Riegner_Telegram
+- Martin Broszat, "Hitler und die Genesis der 'Endlösung'", VfZ 25 (1977).
+- Irving's $1,000 offer for a document; Irving sentenced in Vienna, 20 Feb 2006, to 3 years — https://en.wikipedia.org/wiki/David_Irving
+- Gray J quotes ("persistently and deliberately misrepresented and manipulated historical evidence"; "an active Holocaust denier"): Irving v Penguin, judgment §13.163–13.167 — paragraph numbers not re-checked.
+
+## Native-sound clips (played without narration)
+NARA "Nuremberg" (1948) reel 1 (Jackson, 3 passages) and reel 8 (sentences of Göring and Frank, picture replaced with Universal Newsreel 1946 dock footage); Universal Newsreel 1938-11-16 (Herbert Hoover; Charles Evans Hughes), 1945-05-08 (President Truman), 1945-05-10, 1945-11-29, 1945-12-06, 1946-10-08, 1961-04-13; US Army Signal Corps 111-ADC-5693 (Col. Amen calls Ohlendorf).

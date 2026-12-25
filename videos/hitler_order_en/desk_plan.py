@@ -27,7 +27,9 @@ cursor = {k: v[1] for k, v in SEG.items()}
 PROBLEMS = []
 
 # boxes set by hand on labelled check grids (OCR cannot read these lines)
-MAN = {}
+MAN = {"imt26_630": {"ADOLF HITLER": [0.0921, 0.2977, 0.2957, 0.3092], "1. Sept.1939.": [0.7634, 0.2985, 0.9055, 0.3131],
+                     "ADOLF HITLER BERLIN, DEN 1. Sept.1939.": [0.0921, 0.2977, 0.9055, 0.3131],
+                     "Reichsleiter Bouhler": [0.2067, 0.3519, 0.4848, 0.3638], "Dr. med. Brandt": [0.2067, 0.3788, 0.4390, 0.3908]}}
 
 
 def B(page, phrase):
@@ -393,7 +395,7 @@ PLAN = {
     105: [dict(kind="match", on=None, word_h=120, hold=0.55,
                frames=[dict(src=DOC + p + ".png", box=B(p, w)) for p, w in [("m1", "Fuehrer"), ("m2", "Fuehrer"), ("m3", "Fuehrer"), ("m4", "Fuehrer")]])],
     106: [T(["THE MAN WHO SIGNS NOTHING", "IS EVERYWHERE", "IN THE PAPERWORK"], marks=[("underline", "EVERYWHERE", "everywhere")], size=90),
-          F("r8_archive", on="name")],
+          F("r6_files2", on="name")],
     107: [F("c_court16"), T(["HANS LAMMERS", "HEAD OF THE REICH CHANCELLERY"], on="Lammers", size=86),
           T(["\"No comments.\""], on="comments", size=120)],
     108: [T(["EVEN HITLER'S OWN CHANCELLERY:", "A MATTER FOR HITLER"], marks=[("underline", "A MATTER FOR HITLER", "belonged")], size=80)],
@@ -434,8 +436,7 @@ PLAN = {
           T(["NOT AN ORDER.", "A BOAST."], on="order", marks=[("circle", "BOAST.", "boast")], size=120)],
     126: [M([14, 45.5, 24, 52], spots=[(HU, "", None)], pins=[(BUDAPEST, "Budapest", "occupied"), (AUSCHWITZ, "Auschwitz", "Auschwitz")],
             routes=[([BUDAPEST, [19.0, 48.8], AUSCHWITZ], "deported", 1.5)]),
-          N("430,000", "HUNGARIAN JEWS DEPORTED", on="thirty"),
-          F("ei_head", on="Eichmann")],
+          N("430,000", "HUNGARIAN JEWS DEPORTED", on="thirty")],
     127: [M([12, 49, 22, 55], pins=[(POSEN, "Posen", "Posen")]),
           T(["4 OCTOBER 1943", "POSEN", "SS GENERALS"], on="fourth", size=96),
           T(["RECORDED.", "FOUND AFTER THE WAR."], on="recorded", size=100)],
@@ -465,7 +466,7 @@ PLAN = {
     140: [F("en_gate"), T(["NOVEMBER 1945", "NUREMBERG"], on="trial", size=110), F("en_jackson", on="Jackson")],
     141: [F("fp_ruins"), F("en_court", on="Twenty"), F("v_dock", on="military"), F("dc_press", on="first")],
     142: [F("r6_reader"), T(["A SIGNED ORDER: NO", "THE PAPERWORK: YES"], on="did", marks=[("circle", "NO", "need")], size=100),
-          F("r8_dock", on="paperwork")],
+          F("dc_dock", on="paperwork")],
     143: [T(["18 APRIL 1946", "HANS FRANK TAKES THE STAND"], size=90), F("r8_court", on="same"),
           T(["\"Did you ever participate", "in the annihilation of Jews?\""], on="lawyer", size=86)],
     144: [Dc("imt12_frank", marks=[("highlight", "I say yes", "say")])],
@@ -548,8 +549,8 @@ SYNC = {
     142: [("r1", 382.1, 390.6, "Jackson: 'We will give you undeniable proof of incredible events. The catalog of crimes will omit nothing.'"),
           ("r1", 413.2, 424.4, "Jackson: 'There is no count of the indictment that cannot be proved by books and records.'")],
     147: [("v46", 4.6, 27.6, "Universal Newsreel, Oct 1946: 'At the Hall of Justice in Nuremberg, history's greatest trial nears its fateful close...'")],
-    148: [("r8", 351.5, 366.0, "Nuremberg (1948): the sentences: 'Hermann Göring, guilty... Death by hanging'"),
-          ("r8", 426.7, 434.8, "'Hans Frank, guilty of war crimes and crimes against humanity. Death by hanging.'")],
+    148: [("r8", 351.5, 366.0, "Nuremberg (1948): the sentences: 'Hermann Göring, guilty... Death by hanging'", V46, 92.5, "the defendants' dock, Nuremberg, Oct 1946"),
+          ("r8", 426.7, 434.8, "'Hans Frank, guilty of war crimes and crimes against humanity. Death by hanging.'", V46, 108.6, "the defendants' dock, Nuremberg, Oct 1946")],
     150: [("ei", 4.6, 31.3, "Universal Newsreel, April 1961: 'In Jerusalem, the trial of Adolf Eichmann begins...'"),
           ("ei", 53.3, 69.0, "'...responsible for the execution of the Nazi plan for the physical extermination of the Jews, known as the final solution'"),
           ("ei", 87.6, 100.3, "Israeli Attorney General Gideon Hausner replies, and cites the Nuremberg trials as precedent")],
@@ -579,9 +580,9 @@ def main():
         words = [(norm(w["text"]), t + w["start"]) for w in ws if w.get("type", "word") == "word" and norm(w["text"])]
         info.append(dict(id=b["id"], text=b["text"], start=t, dur=d, audio=a, words=words))
         t += d + GAP
-        for n, (reel, i0, i1, what) in enumerate(SYNC.get(b["id"], [])):
+        for n, (reel, i0, i1, what, *vis) in enumerate(SYNC.get(b["id"], [])):
             info.append(dict(id=f"{b['id']}s{n}", text="[archive sound] " + what, start=t, dur=i1 - i0, words=[],
-                             audio=f"{AUD}{reel}.wav", sync=(reel, i0, i1, what)))
+                             audio=f"{AUD}{reel}.wav", sync=(reel, i0, i1, what), vis=vis))
             t += (i1 - i0) + GAP
     total = t + 1.2
 
@@ -606,6 +607,9 @@ def main():
             shots.append({"kind": "film", "seg": f"sync_{reel}_{i0}", "t0": round(t0, 3), "t1": round(end, 3), "beat": bi["id"],
                           "src": SYNC_SRC[reel], "ss": round(i0 - (bi["start"] - t0), 2), "desc": what, "sync": True,
                           "fill": 1.12, "tr": "cut"})
+            if bi.get("vis"):                     # picture from another reel (the reel's own picture is unusable here)
+                vsrc, vss, vdesc = bi["vis"]
+                shots[-1].update(src=vsrc, ss=vss, desc=vdesc + " | sound: " + what)
             continue
         plan = PLAN[bi["id"]]
         nxt = info[k + 1] if k + 1 < len(info) else None

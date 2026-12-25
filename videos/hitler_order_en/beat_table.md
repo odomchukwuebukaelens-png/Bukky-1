@@ -45,7 +45,7 @@
 | 40 | 4:16 | 17 | film | President Roosevelt at his desk, November 1938 | In November 1938, the regime went further. Synagogues were b... |
 | 41 | 4:20 | 17s0 | film | Universal Newsreel, Nov 1938: 'A plea for the Jew is now a moral plea  | [archive sound] Universal Newsreel, Nov 1938: 'A plea for th... |
 | 42 | 4:29 | 17s1 | film | Universal Newsreel, Nov 1938: Herbert Hoover: 'Americans are and shoul | [archive sound] Universal Newsreel, Nov 1938: Herbert Hoover... |
-| 43 | 4:59 | 18 | film | Hermann Göring (US Army film 'Nuremberg', 1948) | Two days after that night, on the twelfth of November 1938, ... |
+| 43 | 4:59 | 18 | film | Hermann Göring in the dock at Nuremberg (US Army film, 1948) | Two days after that night, on the twelfth of November 1938, ... |
 | 44 | 5:05 | 18 | type | 12 NOVEMBER 1938 / AIR MINISTRY, BERLIN | Two days after that night, on the twelfth of November 1938, ... |
 | 45 | 5:11 | 18 | doc | document: 1816ps_a | Two days after that night, on the twelfth of November 1938, ... |
 | 46 | 5:19 | 19 | doc | document: 1816ps_a | The men in that room decide that the Jews of Germany will pa... |
@@ -53,7 +53,7 @@
 | 48 | 5:49 | 21 | doc | document: 1816ps_b | And where does that idea come from? Göring tells them. The F... |
 | 49 | 6:03 | 22 | board | board: GÖRING runs the meeting | HEYDRICH takes the tasks | THE STENOG | Look at the pattern already, in 1938. Göring runs the meetin... |
 | 50 | 6:20 | 23 | type | EVIDENCE NO. 1 / A SPEECH | Now we come to the first piece of evidence. Not a document, ... |
-| 51 | 6:26 | 23 | film | Nazi party rally, 1930s | Now we come to the first piece of evidence. Not a document, ... |
+| 51 | 6:26 | 23 | film | Nazi party rally at night, 1930s | Now we come to the first piece of evidence. Not a document, ... |
 | 52 | 6:30 | 24 | type | 30 JANUARY 1939 / six years in power | The thirtieth of January, 1939. Six years to the day since h... |
 | 53 | 6:36 | 24 | film | Reichstag session, Kroll Opera House, Berlin | The thirtieth of January, 1939. Six years to the day since h... |
 | 54 | 6:41 | 25 | doc | document: 3418ps | Near the end, he makes what he calls a prophecy. If internat... |
@@ -226,8 +226,8 @@
 | 221 | 29:50 | 104 | doc | document: wannsee_b | And in the middle of those minutes, there is a sentence that... |
 | 222 | 30:04 | 105 | match | text match cut: the word Fuehrer across 4 NCA pages | Previous authorization by the Führer. Look how often that wo... |
 | 223 | 30:25 | 106 | type | THE MAN WHO SIGNS NOTHING / IS EVERYWHERE / IN THE PAPERWORK | The man who signs nothing is everywhere in the paperwork. Hi... |
-| 224 | 30:29 | 106 | film | captured Nazi files, Nuremberg | The man who signs nothing is everywhere in the paperwork. Hi... |
-| 225 | 30:32 | 107 | film | Nuremberg courtroom, 16 Apr 1946 | At Nuremberg, Hans Lammers, the head of the Reich Chanceller... |
+| 224 | 30:29 | 106 | film | captured German files for the prosecution | The man who signs nothing is everywhere in the paperwork. Hi... |
+| 225 | 30:32 | 107 | film | Nuremberg courtroom, April 1946 | At Nuremberg, Hans Lammers, the head of the Reich Chanceller... |
 | 226 | 30:34 | 107 | type | HANS LAMMERS / HEAD OF THE REICH CHANCELLERY | At Nuremberg, Hans Lammers, the head of the Reich Chanceller... |
 | 227 | 30:44 | 107 | type | "No comments." | At Nuremberg, Hans Lammers, the head of the Reich Chanceller... |
 | 228 | 30:51 | 108 | type | EVEN HITLER'S OWN CHANCELLERY: / A MATTER FOR HITLER | In other words, even the head of Hitler's own chancellery tr... |
@@ -262,108 +262,107 @@
 | 257 | 35:31 | 125 | type | NOT AN ORDER. / A BOAST. | This is not a rumour or a memory recalled years later. It is... |
 | 258 | 35:34 | 126 | map | map Budapest, Auschwitz | A year later, in 1944, Germany occupied Hungary. In less tha... |
 | 259 | 35:41 | 126 | number | 430,000 HUNGARIAN JEWS DEPORTED | A year later, in 1944, Germany occupied Hungary. In less tha... |
-| 260 | 35:48 | 126 | film | Adolf Eichmann with headphones, Jerusalem, 1961 | A year later, in 1944, Germany occupied Hungary. In less tha... |
-| 261 | 35:50 | 127 | map | map Posen | Six months after Klessheim, in October 1943, Himmler gave a ... |
-| 262 | 35:58 | 127 | type | 4 OCTOBER 1943 / POSEN / SS GENERALS | Six months after Klessheim, in October 1943, Himmler gave a ... |
-| 263 | 36:05 | 127 | type | RECORDED. / FOUND AFTER THE WAR. | Six months after Klessheim, in October 1943, Himmler gave a ... |
-| 264 | 36:08 | 128 | doc | document: 1919ps_a | I also want to talk to you, quite frankly, he says, on a ver... |
-| 265 | 36:19 | 129 | doc | document: 1919ps_a | I mean the clearing out of the Jews, the extermination of th... |
-| 266 | 36:35 | 130 | doc | document: 1919ps_a | And then he says the sentence that answers our question bett... |
-| 267 | 36:47 | 131 | type | "NEVER TO BE WRITTEN" | Never to be written. The man who ran the Holocaust, standing... |
-| 268 | 36:58 | 131 | type | TYPED UP. / SURVIVED. / READ OUT AT NUREMBERG. | Never to be written. The man who ran the Holocaust, standing... |
-| 269 | 37:01 | 131 | film | Nuremberg courtroom, 1946 | Never to be written. The man who ran the Holocaust, standing... |
-| 270 | 37:02 | 132 | type | WHERE IS THE / SIGNED ORDER? | So when someone asks, where is the signed order, part of the... |
-| 271 | 37:12 | 132 | type | THE CODE: / final solution. evacuation. / special treatment. treated a | So when someone asks, where is the signed order, part of the... |
-| 272 | 37:20 | 132 | type | BY MOUTH. | So when someone asks, where is the signed order, part of the... |
-| 273 | 37:29 | 133 | board | board: HITLER | HIMMLER | HEYDRICH | EICHMANN | OHLENDORF | HÖSS | FRA | Write that chain on the board, and notice something. Every l... |
-| 274 | 37:52 | 133s0 | film | Universal Newsreel, Dec 1945: 'The entire Hitler dynasty is charted so | [archive sound] Universal Newsreel, Dec 1945: 'The entire Hi... |
-| 275 | 38:03 | 134 | type | ONE MORE SIGNATURE: / THE LAST ONE | There is one more document with Hitler's real signature, and... |
-| 276 | 38:10 | 135 | film | ruined German city, 1945 | Berlin, the twenty ninth of April, 1945. The Red Army is a f... |
-| 277 | 38:17 | 135 | type | 29 APRIL 1945 / THE BUNKER / 4 A.M. | Berlin, the twenty ninth of April, 1945. The Red Army is a f... |
-| 278 | 38:25 | 136 | doc | document: 3569ps_a | Even now, at the very end, it is about the Jews. He writes t... |
-| 279 | 38:46 | 137 | doc | document: 3569ps_a | And he writes that he left no one in doubt that this time, w... |
-| 280 | 39:00 | 138 | type | "EVEN IF BY / MORE HUMANE MEANS" | Even if by more humane means. It is a strange, ugly phrase. ... |
-| 281 | 39:15 | 138 | type | HIS SIGNATURE. / THE DAY BEFORE HIS DEATH. | Even if by more humane means. It is a strange, ugly phrase. ... |
-| 282 | 39:19 | 139 | type | 30 APRIL 1945 | The next afternoon, Hitler shot himself. A week later, Germa... |
-| 283 | 39:22 | 139 | film | Universal Newsreel title: 'Germany Gives Up!' (May 1945) | The next afternoon, Hitler shot himself. A week later, Germa... |
-| 284 | 39:25 | 139s0 | film | President Truman, 8 May 1945: 'This is a solemn but glorious hour... t | [archive sound] President Truman, 8 May 1945: 'This is a sol... |
-| 285 | 40:04 | 139s1 | film | Universal Newsreel, May 1945: US troops at the Nuremberg rally grounds | [archive sound] Universal Newsreel, May 1945: US troops at t... |
-| 286 | 40:34 | 140 | film | guard at the gate of the Nuremberg Palace of Justice | In November 1945, the trial of the major war criminals opene... |
-| 287 | 40:37 | 140 | type | NOVEMBER 1945 / NUREMBERG | In November 1945, the trial of the major war criminals opene... |
-| 288 | 40:42 | 140 | film | Robert Jackson at the Nuremberg tribunal, Nov 1945 | In November 1945, the trial of the major war criminals opene... |
-| 289 | 40:45 | 140s0 | film | Jackson: 'That four great nations, flushed with victory and stung with | [archive sound] Jackson: 'That four great nations, flushed w... |
-| 290 | 41:01 | 141 | film | the ruins of Nuremberg, April 1945 | Courtroom six hundred in the Palace of Justice was one of th... |
-| 291 | 41:08 | 141 | film | the Nuremberg courtroom, wide | Courtroom six hundred in the Palace of Justice was one of th... |
-| 292 | 41:11 | 141 | film | the defendants' dock, Nuremberg, 1946 | Courtroom six hundred in the Palace of Justice was one of th... |
-| 293 | 41:14 | 141 | film | translators and press at Nuremberg | Courtroom six hundred in the Palace of Justice was one of th... |
-| 294 | 41:21 | 141s0 | film | Universal Newsreel, Nov 1945: the defendants are called to plead; Herm | [archive sound] Universal Newsreel, Nov 1945: the defendants... |
-| 295 | 41:46 | 142 | film | the Nuremberg courtroom, 1946 | Over the next ten months the prosecutors read out the docume... |
-| 296 | 41:52 | 142 | type | A SIGNED ORDER: NO / THE PAPERWORK: YES | Over the next ten months the prosecutors read out the docume... |
-| 297 | 41:57 | 142 | film | the defendants' dock, Nuremberg | Over the next ten months the prosecutors read out the docume... |
-| 298 | 42:02 | 142s0 | film | Jackson: 'We will give you undeniable proof of incredible events. The  | [archive sound] Jackson: 'We will give you undeniable proof ... |
-| 299 | 42:12 | 142s1 | film | Jackson: 'There is no count of the indictment that cannot be proved by | [archive sound] Jackson: 'There is no count of the indictmen... |
-| 300 | 42:23 | 143 | type | 18 APRIL 1946 / HANS FRANK TAKES THE STAND | And something happened in that courtroom that nobody expecte... |
-| 301 | 42:34 | 143 | film | Nuremberg courtroom, 1946 | And something happened in that courtroom that nobody expecte... |
-| 302 | 42:39 | 143 | type | "Did you ever participate / in the annihilation of Jews?" | And something happened in that courtroom that nobody expecte... |
-| 303 | 42:44 | 144 | doc | document: imt12_frank | Frank said: I say yes. After hearing the testimony of the wi... |
-| 304 | 42:56 | 145 | doc | document: imt12_frank | And then, in the same breath, he said who had given the orde... |
-| 305 | 43:13 | 146 | type | FRANK / HANGED OCTOBER 1946 | Frank later tried to take back some of what he said. He was ... |
-| 306 | 43:19 | 146 | type | NOT HIMMLER. / NOT HEYDRICH. / ADOLF HITLER, PERSONALLY. | Frank later tried to take back some of what he said. He was ... |
-| 307 | 43:25 | 147 | doc | document: judgment | On the first of October 1946, the tribunal gave its judgment... |
-| 308 | 43:46 | 147s0 | film | Universal Newsreel, Oct 1946: 'At the Hall of Justice in Nuremberg, hi | [archive sound] Universal Newsreel, Oct 1946: 'At the Hall o... |
-| 309 | 44:09 | 148 | type | NO SIGNED ORDER. / THEY WROTE IT ANYWAY. | Put in charge of this program by Hitler. The judges had no s... |
-| 310 | 44:18 | 148 | film | the defendants hear the verdicts, Nuremberg, Oct 1946 | Put in charge of this program by Hitler. The judges had no s... |
-| 311 | 44:29 | 148s0 | film | Nuremberg (1948): the sentences: 'Hermann Göring, guilty... Death by h | [archive sound] Nuremberg (1948): the sentences: 'Hermann Gö... |
-| 312 | 44:44 | 148s1 | film | 'Hans Frank, guilty of war crimes and crimes against humanity. Death b | [archive sound] 'Hans Frank, guilty of war crimes and crimes... |
-| 313 | 44:53 | 149 | type | NOT IN THE DOCK: / ADOLF EICHMANN | But the man who could have explained the chain from the top ... |
-| 314 | 45:01 | 149 | map | map Buenos Aires, Jerusalem | But the man who could have explained the chain from the top ... |
-| 315 | 45:09 | 150 | type | APRIL 1961 / JERUSALEM | His trial opened in April 1961. For the first time, the worl... |
-| 316 | 45:14 | 150 | film | the judges of the Eichmann trial, Jerusalem, 1961 | His trial opened in April 1961. For the first time, the worl... |
-| 317 | 45:20 | 150s0 | film | Universal Newsreel, April 1961: 'In Jerusalem, the trial of Adolf Eich | [archive sound] Universal Newsreel, April 1961: 'In Jerusale... |
-| 318 | 45:48 | 150s1 | film | '...responsible for the execution of the Nazi plan for the physical ex | [archive sound] '...responsible for the execution of the Naz... |
-| 319 | 46:04 | 150s2 | film | Israeli Attorney General Gideon Hausner replies, and cites the Nurembe | [archive sound] Israeli Attorney General Gideon Hausner repl... |
-| 320 | 46:17 | 151 | type | CAPT. AVNER LESS / ISRAELI POLICE | Before the trial, Eichmann was questioned for months by an I... |
-| 321 | 46:28 | 151 | type | A WRITTEN ORDER FROM HITLER: / NEVER SEEN | Before the trial, Eichmann was questioned for months by an I... |
-| 322 | 46:31 | 152 | type | HEYDRICH TO EICHMANN, 1941 / (as Eichmann told it to Less) | But he said he remembered the day Heydrich called him in, in... |
-| 323 | 46:40 | 152 | type | "The Führer has ordered / the physical extermination / of the Jews." | But he said he remembered the day Heydrich called him in, in... |
-| 324 | 46:44 | 153 | type | BY WORD OF MOUTH: / HITLER → HIMMLER / → HEYDRICH | He said the orders came down by word of mouth, from Hitler t... |
-| 325 | 46:53 | 153 | type | EICHMANN / HANGED 1962 | He said the orders came down by word of mouth, from Hitler t... |
-| 326 | 46:55 | 154 | film | the defendants' dock, Oct 1946 | So, at the end of the trials, the case looked settled. But i... |
-| 327 | 46:59 | 154 | type | 1977: / THE QUESTION AS A WEAPON | So, at the end of the trials, the case looked settled. But i... |
-| 328 | 47:04 | 155 | type | DAVID IRVING / "HITLER'S WAR", 1977 | That year, a British writer named David Irving published a b... |
-| 329 | 47:09 | 155 | type | HIS CLAIM: HITLER DID NOT / ORDER IT, MAYBE DID NOT KNOW | That year, a British writer named David Irving published a b... |
-| 330 | 47:18 | 155 | number | $1,000 FOR ONE DOCUMENT | That year, a British writer named David Irving published a b... |
-| 331 | 47:22 | 156 | type | HISTORIANS ANSWER | Historians answered him with exactly the material you have j... |
-| 332 | 47:29 | 156 | type | 1982: GERALD FLEMING / "HITLER AND / THE FINAL SOLUTION" | Historians answered him with exactly the material you have j... |
-| 333 | 47:36 | 156 | type | NO SIGNATURE: / NOT INNOCENCE. / THE METHOD. | Historians answered him with exactly the material you have j... |
-| 334 | 47:41 | 157 | type | 1977: MARTIN BROSZAT | Irving's challenge also pushed historians into a long argume... |
-| 335 | 47:58 | 157 | type | STEP BY STEP? | Irving's challenge also pushed historians into a long argume... |
-| 336 | 48:03 | 158 | type | INTENTIONALISTS / vs / FUNCTIONALISTS | Others disagreed. They argued that Hitler had wanted this fr... |
-| 337 | 48:17 | 158 | type | AFTER 1990: / THE ARCHIVES OPEN | Others disagreed. They argued that Hitler had wanted this fr... |
-| 338 | 48:26 | 159 | type | THE DRIVING FORCE: / HITLER'S HATRED | Hitler's hatred of the Jews was the driving force. His wishe... |
-| 339 | 48:34 | 159 | type | METHOD. TIMING. SCALE. / THOUSANDS OF OFFICIALS | Hitler's hatred of the Jews was the driving force. His wishe... |
-| 340 | 48:46 | 160 | type | 1996: IRVING SUES / DEBORAH LIPSTADT | Irving went further over the years, until he was denying the... |
-| 341 | 49:00 | 160 | number | 30+ DAYS IN COURT | Irving went further over the years, until he was denying the... |
-| 342 | 49:02 | 160 | type | HIS FOOTNOTES, / ONE BY ONE | Irving went further over the years, until he was denying the... |
-| 343 | 49:07 | 161 | type | APRIL 2000 / MR JUSTICE GRAY | In April 2000, the judge, Mr Justice Charles Gray, ruled aga... |
-| 344 | 49:18 | 161 | type | "persistently and deliberately / misrepresented and manipulated / hist | In April 2000, the judge, Mr Justice Charles Gray, ruled aga... |
-| 345 | 49:30 | 161 | type | "an active / Holocaust denier" | In April 2000, the judge, Mr Justice Charles Gray, ruled aga... |
-| 346 | 49:32 | 162 | type | 2006: AUSTRIA / 3 YEARS FOR HOLOCAUST DENIAL | Irving's later history matters for how we judge the question... |
-| 347 | 49:51 | 162 | type | THE DOCUMENTS / POINT THE OTHER WAY | Irving's later history matters for how we judge the question... |
-| 348 | 49:53 | 163 | type | THE QUESTION / WE STARTED WITH | And so the question we started with, did Hitler ever sign an... |
-| 349 | 50:00 | 163 | type | A TEST / OF HOW WE READ EVIDENCE | And so the question we started with, did Hitler ever sign an... |
-| 350 | 50:04 | 164 | board | board: WHAT THE FILES PROVE | HE SIGNED THE LAWS | HE SIGNED A KILLING | So let's lay it out. Here is what the files prove. Hitler si... |
-| 351 | 50:38 | 165 | type | WHAT THE FILES / DO NOT PROVE | And here is what the files do not prove. No one has ever fou... |
-| 352 | 50:42 | 165 | type | A WRITTEN ORDER / FROM HITLER: NOT FOUND | And here is what the files do not prove. No one has ever fou... |
-| 353 | 50:52 | 165 | type | SUMMER → WINTER 1941: / SIGNALS. CONVERSATIONS. APPROVALS. | And here is what the files do not prove. No one has ever fou... |
-| 354 | 51:01 | 166 | type | IAN KERSHAW: / "WORKING TOWARDS / THE FÜHRER" | The British historian Ian Kershaw borrowed a phrase from a N... |
-| 355 | 51:14 | 166 | type | PETER LONGERICH: / "THE UNWRITTEN ORDER" | The British historian Ian Kershaw borrowed a phrase from a N... |
-| 356 | 51:20 | 167 | type | THE ORDER WAS GIVEN. / IT WAS NOT WRITTEN. | That is the answer. The order was given. It was not written.... |
-| 357 | 51:28 | 167 | type | IT WAS / THE PLAN. | That is the answer. The order was given. It was not written.... |
-| 358 | 51:29 | 168 | film | captured Nazi documents (US Army film 'Nuremberg', 1948) | Think back to the beginning. Two SS officers in an office in... |
-| 359 | 51:42 | 168 | type | HE WAS RIGHT / TO DOUBT IT | Think back to the beginning. Two SS officers in an office in... |
-| 360 | 51:46 | 169 | type | WRITTEN EVERYWHERE: / minutes. diaries. reports. / testimony. a last w | Himmler said it would never be written. In the end, it was w... |
-| 361 | 51:47 | 169 | type | NEVER IN ONE PLACE. | Himmler said it would never be written. In the end, it was w... |
-| 362 | 52:02 | 170 | type | THE FILES ARE PUBLIC | The files are public. Most of the documents in this video ar... |
-| 363 | 52:06 | 170 | type | NAZI CONSPIRACY AND AGGRESSION (1946) / TRIAL OF THE MAJOR WAR CRIMINA | The files are public. Most of the documents in this video ar... |
-| 364 | 52:15 | 170 | type | NO SIGNATURE? / YOU KNOW WHERE TO LOOK. | The files are public. Most of the documents in this video ar... |
+| 260 | 35:50 | 127 | map | map Posen | Six months after Klessheim, in October 1943, Himmler gave a ... |
+| 261 | 35:58 | 127 | type | 4 OCTOBER 1943 / POSEN / SS GENERALS | Six months after Klessheim, in October 1943, Himmler gave a ... |
+| 262 | 36:05 | 127 | type | RECORDED. / FOUND AFTER THE WAR. | Six months after Klessheim, in October 1943, Himmler gave a ... |
+| 263 | 36:08 | 128 | doc | document: 1919ps_a | I also want to talk to you, quite frankly, he says, on a ver... |
+| 264 | 36:19 | 129 | doc | document: 1919ps_a | I mean the clearing out of the Jews, the extermination of th... |
+| 265 | 36:35 | 130 | doc | document: 1919ps_a | And then he says the sentence that answers our question bett... |
+| 266 | 36:47 | 131 | type | "NEVER TO BE WRITTEN" | Never to be written. The man who ran the Holocaust, standing... |
+| 267 | 36:58 | 131 | type | TYPED UP. / SURVIVED. / READ OUT AT NUREMBERG. | Never to be written. The man who ran the Holocaust, standing... |
+| 268 | 37:01 | 131 | film | Nuremberg courtroom, 1946 | Never to be written. The man who ran the Holocaust, standing... |
+| 269 | 37:02 | 132 | type | WHERE IS THE / SIGNED ORDER? | So when someone asks, where is the signed order, part of the... |
+| 270 | 37:12 | 132 | type | THE CODE: / final solution. evacuation. / special treatment. treated a | So when someone asks, where is the signed order, part of the... |
+| 271 | 37:20 | 132 | type | BY MOUTH. | So when someone asks, where is the signed order, part of the... |
+| 272 | 37:29 | 133 | board | board: HITLER | HIMMLER | HEYDRICH | EICHMANN | OHLENDORF | HÖSS | FRA | Write that chain on the board, and notice something. Every l... |
+| 273 | 37:52 | 133s0 | film | Universal Newsreel, Dec 1945: 'The entire Hitler dynasty is charted so | [archive sound] Universal Newsreel, Dec 1945: 'The entire Hi... |
+| 274 | 38:03 | 134 | type | ONE MORE SIGNATURE: / THE LAST ONE | There is one more document with Hitler's real signature, and... |
+| 275 | 38:10 | 135 | film | ruined German city, 1945 | Berlin, the twenty ninth of April, 1945. The Red Army is a f... |
+| 276 | 38:17 | 135 | type | 29 APRIL 1945 / THE BUNKER / 4 A.M. | Berlin, the twenty ninth of April, 1945. The Red Army is a f... |
+| 277 | 38:25 | 136 | doc | document: 3569ps_a | Even now, at the very end, it is about the Jews. He writes t... |
+| 278 | 38:46 | 137 | doc | document: 3569ps_a | And he writes that he left no one in doubt that this time, w... |
+| 279 | 39:00 | 138 | type | "EVEN IF BY / MORE HUMANE MEANS" | Even if by more humane means. It is a strange, ugly phrase. ... |
+| 280 | 39:15 | 138 | type | HIS SIGNATURE. / THE DAY BEFORE HIS DEATH. | Even if by more humane means. It is a strange, ugly phrase. ... |
+| 281 | 39:19 | 139 | type | 30 APRIL 1945 | The next afternoon, Hitler shot himself. A week later, Germa... |
+| 282 | 39:22 | 139 | film | Universal Newsreel title: 'Germany Gives Up!' (May 1945) | The next afternoon, Hitler shot himself. A week later, Germa... |
+| 283 | 39:25 | 139s0 | film | President Truman, 8 May 1945: 'This is a solemn but glorious hour... t | [archive sound] President Truman, 8 May 1945: 'This is a sol... |
+| 284 | 40:04 | 139s1 | film | Universal Newsreel, May 1945: US troops at the Nuremberg rally grounds | [archive sound] Universal Newsreel, May 1945: US troops at t... |
+| 285 | 40:34 | 140 | film | guard at the gate of the Nuremberg Palace of Justice | In November 1945, the trial of the major war criminals opene... |
+| 286 | 40:37 | 140 | type | NOVEMBER 1945 / NUREMBERG | In November 1945, the trial of the major war criminals opene... |
+| 287 | 40:42 | 140 | film | Robert Jackson at the Nuremberg tribunal, Nov 1945 | In November 1945, the trial of the major war criminals opene... |
+| 288 | 40:45 | 140s0 | film | Jackson: 'That four great nations, flushed with victory and stung with | [archive sound] Jackson: 'That four great nations, flushed w... |
+| 289 | 41:01 | 141 | film | the ruins of Nuremberg, April 1945 | Courtroom six hundred in the Palace of Justice was one of th... |
+| 290 | 41:08 | 141 | film | the Nuremberg courtroom, wide | Courtroom six hundred in the Palace of Justice was one of th... |
+| 291 | 41:11 | 141 | film | the defendants' dock, Nuremberg, 1946 | Courtroom six hundred in the Palace of Justice was one of th... |
+| 292 | 41:14 | 141 | film | translators and press at Nuremberg | Courtroom six hundred in the Palace of Justice was one of th... |
+| 293 | 41:21 | 141s0 | film | Universal Newsreel, Nov 1945: the defendants are called to plead; Herm | [archive sound] Universal Newsreel, Nov 1945: the defendants... |
+| 294 | 41:46 | 142 | film | the Nuremberg courtroom, 1946 | Over the next ten months the prosecutors read out the docume... |
+| 295 | 41:52 | 142 | type | A SIGNED ORDER: NO / THE PAPERWORK: YES | Over the next ten months the prosecutors read out the docume... |
+| 296 | 41:57 | 142 | film | defendants in the dock, Dec 1945 | Over the next ten months the prosecutors read out the docume... |
+| 297 | 42:02 | 142s0 | film | Jackson: 'We will give you undeniable proof of incredible events. The  | [archive sound] Jackson: 'We will give you undeniable proof ... |
+| 298 | 42:12 | 142s1 | film | Jackson: 'There is no count of the indictment that cannot be proved by | [archive sound] Jackson: 'There is no count of the indictmen... |
+| 299 | 42:23 | 143 | type | 18 APRIL 1946 / HANS FRANK TAKES THE STAND | And something happened in that courtroom that nobody expecte... |
+| 300 | 42:34 | 143 | film | Nuremberg courtroom, 1946 | And something happened in that courtroom that nobody expecte... |
+| 301 | 42:39 | 143 | type | "Did you ever participate / in the annihilation of Jews?" | And something happened in that courtroom that nobody expecte... |
+| 302 | 42:44 | 144 | doc | document: imt12_frank | Frank said: I say yes. After hearing the testimony of the wi... |
+| 303 | 42:56 | 145 | doc | document: imt12_frank | And then, in the same breath, he said who had given the orde... |
+| 304 | 43:13 | 146 | type | FRANK / HANGED OCTOBER 1946 | Frank later tried to take back some of what he said. He was ... |
+| 305 | 43:19 | 146 | type | NOT HIMMLER. / NOT HEYDRICH. / ADOLF HITLER, PERSONALLY. | Frank later tried to take back some of what he said. He was ... |
+| 306 | 43:25 | 147 | doc | document: judgment | On the first of October 1946, the tribunal gave its judgment... |
+| 307 | 43:46 | 147s0 | film | Universal Newsreel, Oct 1946: 'At the Hall of Justice in Nuremberg, hi | [archive sound] Universal Newsreel, Oct 1946: 'At the Hall o... |
+| 308 | 44:09 | 148 | type | NO SIGNED ORDER. / THEY WROTE IT ANYWAY. | Put in charge of this program by Hitler. The judges had no s... |
+| 309 | 44:18 | 148 | film | the defendants hear the verdicts, Nuremberg, Oct 1946 | Put in charge of this program by Hitler. The judges had no s... |
+| 310 | 44:29 | 148s0 | film | the defendants' dock, Nuremberg, Oct 1946 | sound: Nuremberg (1948): t | [archive sound] Nuremberg (1948): the sentences: 'Hermann Gö... |
+| 311 | 44:44 | 148s1 | film | the defendants' dock, Nuremberg, Oct 1946 | sound: 'Hans Frank, guilty | [archive sound] 'Hans Frank, guilty of war crimes and crimes... |
+| 312 | 44:53 | 149 | type | NOT IN THE DOCK: / ADOLF EICHMANN | But the man who could have explained the chain from the top ... |
+| 313 | 45:01 | 149 | map | map Buenos Aires, Jerusalem | But the man who could have explained the chain from the top ... |
+| 314 | 45:09 | 150 | type | APRIL 1961 / JERUSALEM | His trial opened in April 1961. For the first time, the worl... |
+| 315 | 45:14 | 150 | film | the judges of the Eichmann trial, Jerusalem, 1961 | His trial opened in April 1961. For the first time, the worl... |
+| 316 | 45:20 | 150s0 | film | Universal Newsreel, April 1961: 'In Jerusalem, the trial of Adolf Eich | [archive sound] Universal Newsreel, April 1961: 'In Jerusale... |
+| 317 | 45:48 | 150s1 | film | '...responsible for the execution of the Nazi plan for the physical ex | [archive sound] '...responsible for the execution of the Naz... |
+| 318 | 46:04 | 150s2 | film | Israeli Attorney General Gideon Hausner replies, and cites the Nurembe | [archive sound] Israeli Attorney General Gideon Hausner repl... |
+| 319 | 46:17 | 151 | type | CAPT. AVNER LESS / ISRAELI POLICE | Before the trial, Eichmann was questioned for months by an I... |
+| 320 | 46:28 | 151 | type | A WRITTEN ORDER FROM HITLER: / NEVER SEEN | Before the trial, Eichmann was questioned for months by an I... |
+| 321 | 46:31 | 152 | type | HEYDRICH TO EICHMANN, 1941 / (as Eichmann told it to Less) | But he said he remembered the day Heydrich called him in, in... |
+| 322 | 46:40 | 152 | type | "The Führer has ordered / the physical extermination / of the Jews." | But he said he remembered the day Heydrich called him in, in... |
+| 323 | 46:44 | 153 | type | BY WORD OF MOUTH: / HITLER → HIMMLER / → HEYDRICH | He said the orders came down by word of mouth, from Hitler t... |
+| 324 | 46:53 | 153 | type | EICHMANN / HANGED 1962 | He said the orders came down by word of mouth, from Hitler t... |
+| 325 | 46:55 | 154 | film | the defendants' dock, Oct 1946 | So, at the end of the trials, the case looked settled. But i... |
+| 326 | 46:59 | 154 | type | 1977: / THE QUESTION AS A WEAPON | So, at the end of the trials, the case looked settled. But i... |
+| 327 | 47:04 | 155 | type | DAVID IRVING / "HITLER'S WAR", 1977 | That year, a British writer named David Irving published a b... |
+| 328 | 47:09 | 155 | type | HIS CLAIM: HITLER DID NOT / ORDER IT, MAYBE DID NOT KNOW | That year, a British writer named David Irving published a b... |
+| 329 | 47:18 | 155 | number | $1,000 FOR ONE DOCUMENT | That year, a British writer named David Irving published a b... |
+| 330 | 47:22 | 156 | type | HISTORIANS ANSWER | Historians answered him with exactly the material you have j... |
+| 331 | 47:29 | 156 | type | 1982: GERALD FLEMING / "HITLER AND / THE FINAL SOLUTION" | Historians answered him with exactly the material you have j... |
+| 332 | 47:36 | 156 | type | NO SIGNATURE: / NOT INNOCENCE. / THE METHOD. | Historians answered him with exactly the material you have j... |
+| 333 | 47:41 | 157 | type | 1977: MARTIN BROSZAT | Irving's challenge also pushed historians into a long argume... |
+| 334 | 47:58 | 157 | type | STEP BY STEP? | Irving's challenge also pushed historians into a long argume... |
+| 335 | 48:03 | 158 | type | INTENTIONALISTS / vs / FUNCTIONALISTS | Others disagreed. They argued that Hitler had wanted this fr... |
+| 336 | 48:17 | 158 | type | AFTER 1990: / THE ARCHIVES OPEN | Others disagreed. They argued that Hitler had wanted this fr... |
+| 337 | 48:26 | 159 | type | THE DRIVING FORCE: / HITLER'S HATRED | Hitler's hatred of the Jews was the driving force. His wishe... |
+| 338 | 48:34 | 159 | type | METHOD. TIMING. SCALE. / THOUSANDS OF OFFICIALS | Hitler's hatred of the Jews was the driving force. His wishe... |
+| 339 | 48:46 | 160 | type | 1996: IRVING SUES / DEBORAH LIPSTADT | Irving went further over the years, until he was denying the... |
+| 340 | 49:00 | 160 | number | 30+ DAYS IN COURT | Irving went further over the years, until he was denying the... |
+| 341 | 49:02 | 160 | type | HIS FOOTNOTES, / ONE BY ONE | Irving went further over the years, until he was denying the... |
+| 342 | 49:07 | 161 | type | APRIL 2000 / MR JUSTICE GRAY | In April 2000, the judge, Mr Justice Charles Gray, ruled aga... |
+| 343 | 49:18 | 161 | type | "persistently and deliberately / misrepresented and manipulated / hist | In April 2000, the judge, Mr Justice Charles Gray, ruled aga... |
+| 344 | 49:30 | 161 | type | "an active / Holocaust denier" | In April 2000, the judge, Mr Justice Charles Gray, ruled aga... |
+| 345 | 49:32 | 162 | type | 2006: AUSTRIA / 3 YEARS FOR HOLOCAUST DENIAL | Irving's later history matters for how we judge the question... |
+| 346 | 49:51 | 162 | type | THE DOCUMENTS / POINT THE OTHER WAY | Irving's later history matters for how we judge the question... |
+| 347 | 49:53 | 163 | type | THE QUESTION / WE STARTED WITH | And so the question we started with, did Hitler ever sign an... |
+| 348 | 50:00 | 163 | type | A TEST / OF HOW WE READ EVIDENCE | And so the question we started with, did Hitler ever sign an... |
+| 349 | 50:04 | 164 | board | board: WHAT THE FILES PROVE | HE SIGNED THE LAWS | HE SIGNED A KILLING | So let's lay it out. Here is what the files prove. Hitler si... |
+| 350 | 50:38 | 165 | type | WHAT THE FILES / DO NOT PROVE | And here is what the files do not prove. No one has ever fou... |
+| 351 | 50:42 | 165 | type | A WRITTEN ORDER / FROM HITLER: NOT FOUND | And here is what the files do not prove. No one has ever fou... |
+| 352 | 50:52 | 165 | type | SUMMER → WINTER 1941: / SIGNALS. CONVERSATIONS. APPROVALS. | And here is what the files do not prove. No one has ever fou... |
+| 353 | 51:01 | 166 | type | IAN KERSHAW: / "WORKING TOWARDS / THE FÜHRER" | The British historian Ian Kershaw borrowed a phrase from a N... |
+| 354 | 51:14 | 166 | type | PETER LONGERICH: / "THE UNWRITTEN ORDER" | The British historian Ian Kershaw borrowed a phrase from a N... |
+| 355 | 51:20 | 167 | type | THE ORDER WAS GIVEN. / IT WAS NOT WRITTEN. | That is the answer. The order was given. It was not written.... |
+| 356 | 51:28 | 167 | type | IT WAS / THE PLAN. | That is the answer. The order was given. It was not written.... |
+| 357 | 51:29 | 168 | film | captured Nazi documents (US Army film 'Nuremberg', 1948) | Think back to the beginning. Two SS officers in an office in... |
+| 358 | 51:42 | 168 | type | HE WAS RIGHT / TO DOUBT IT | Think back to the beginning. Two SS officers in an office in... |
+| 359 | 51:46 | 169 | type | WRITTEN EVERYWHERE: / minutes. diaries. reports. / testimony. a last w | Himmler said it would never be written. In the end, it was w... |
+| 360 | 51:47 | 169 | type | NEVER IN ONE PLACE. | Himmler said it would never be written. In the end, it was w... |
+| 361 | 52:02 | 170 | type | THE FILES ARE PUBLIC | The files are public. Most of the documents in this video ar... |
+| 362 | 52:06 | 170 | type | NAZI CONSPIRACY AND AGGRESSION (1946) / TRIAL OF THE MAJOR WAR CRIMINA | The files are public. Most of the documents in this video ar... |
+| 363 | 52:15 | 170 | type | NO SIGNATURE? / YOU KNOW WHERE TO LOOK. | The files are public. Most of the documents in this video ar... |

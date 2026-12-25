@@ -1097,8 +1097,8 @@
 "t1": 305.214,
 "beat": 18,
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
-"ss": 236.0,
-"desc": "Hermann G\u00f6ring (US Army film 'Nuremberg', 1948)"
+"ss": 243.0,
+"desc": "Hermann G\u00f6ring in the dock at Nuremberg (US Army film, 1948)"
 },
 {
 "kind": "type",
@@ -1340,8 +1340,8 @@
 "t1": 391.134,
 "beat": 23,
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
-"ss": 570.0,
-"desc": "Nazi party rally, 1930s"
+"ss": 575.0,
+"desc": "Nazi party rally at night, 1930s"
 },
 {
 "kind": "type",
@@ -1363,7 +1363,7 @@
 "t1": 402.135,
 "beat": 24,
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
-"ss": 318.0,
+"ss": 321.0,
 "desc": "Reichstag session, Kroll Opera House, Berlin"
 },
 {
@@ -1576,20 +1576,20 @@
 {
 "type": "circle",
 "box": [
-0.5226,
-0.2088,
-0.6701,
-0.2208
+0.0921,
+0.2977,
+0.2957,
+0.3092
 ],
 "at": 2.82
 },
 {
 "type": "underline",
 "box": [
-0.0921,
-0.1069,
-0.2573,
-0.1169
+0.7634,
+0.2985,
+0.9055,
+0.3131
 ],
 "at": 5.79
 }
@@ -1618,10 +1618,10 @@
 {
 "type": "underline",
 "box": [
-0.3787,
-0.0888,
-0.6872,
-0.0992
+0.2067,
+0.3519,
+0.4848,
+0.3638
 ],
 "at": 4.397
 },
@@ -5111,14 +5111,14 @@
 },
 {
 "kind": "film",
-"seg": "r8_archive",
+"seg": "r6_files2",
 "marks": [],
 "t0": 1829.302,
 "t1": 1832.919,
 "beat": 106,
-"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
-"ss": 437.0,
-"desc": "captured Nazi files, Nuremberg"
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 341.0,
+"desc": "captured German files for the prosecution"
 },
 {
 "kind": "film",
@@ -5128,8 +5128,8 @@
 "t1": 1834.869,
 "beat": 107,
 "src": "/home/user/footage/hitler/raw/111-adc-5870.mp4",
-"ss": 40.0,
-"desc": "Nuremberg courtroom, 16 Apr 1946"
+"ss": 80.0,
+"desc": "Nuremberg courtroom, April 1946"
 },
 {
 "kind": "type",
@@ -5885,19 +5885,8 @@
 "text": "430,000",
 "kicker": "HUNGARIAN JEWS DEPORTED",
 "t0": 2141.144,
-"t1": 2148.957,
-"beat": 126
-},
-{
-"kind": "film",
-"seg": "ei_head",
-"marks": [],
-"t0": 2148.957,
 "t1": 2150.808,
-"beat": 126,
-"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
-"ss": 79.5,
-"desc": "Adolf Eichmann with headphones, Jerusalem, 1961"
+"beat": 126
 },
 {
 "kind": "map",
@@ -6582,14 +6571,14 @@
 },
 {
 "kind": "film",
-"seg": "r8_dock",
+"seg": "dc_dock",
 "marks": [],
 "t0": 2517.889,
 "t1": 2522.617,
 "beat": 142,
-"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
-"ss": 516.0,
-"desc": "the defendants' dock, Nuremberg"
+"src": "/home/user/footage/hitler/raw/1945-12-06_Nazis_Face_War_Crime_Evidence.mpeg",
+"ss": 4.3,
+"desc": "defendants in the dock, Dec 1945"
 },
 {
 "kind": "film",
@@ -6824,9 +6813,9 @@
 "t0": 2669.284,
 "t1": 2683.984,
 "beat": "148s0",
-"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
-"ss": 351.4,
-"desc": "Nuremberg (1948): the sentences: 'Hermann G\u00f6ring, guilty... Death by hanging'",
+"src": "/home/user/footage/hitler/raw/1946-10-08_21_Nazi_Chiefs_Guilty.mpeg",
+"ss": 92.5,
+"desc": "the defendants' dock, Nuremberg, Oct 1946 | sound: Nuremberg (1948): the sentences: 'Hermann G\u00f6ring, guilty... Death by hanging'",
 "sync": true,
 "fill": 1.12,
 "tr": "cut"
@@ -6837,9 +6826,9 @@
 "t0": 2684.884,
 "t1": 2693.184,
 "beat": "148s1",
-"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
-"ss": 426.6,
-"desc": "'Hans Frank, guilty of war crimes and crimes against humanity. Death by hanging.'",
+"src": "/home/user/footage/hitler/raw/1946-10-08_21_Nazi_Chiefs_Guilty.mpeg",
+"ss": 108.6,
+"desc": "the defendants' dock, Nuremberg, Oct 1946 | sound: 'Hans Frank, guilty of war crimes and crimes against humanity. Death by hanging.'",
 "sync": true,
 "fill": 1.12,
 "tr": "cut"
