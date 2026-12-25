@@ -1,0 +1,800 @@
+{
+"duration": 164.59,
+"shots": [
+{
+"kind": "map",
+"view": [
+4,
+46,
+24,
+56
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.0
+}
+],
+"pins": [
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 0.5
+}
+],
+"routes": [],
+"t0": 0.0,
+"t1": 6.17,
+"beat": 0
+},
+{
+"kind": "type",
+"lines": [
+"KURF\u00dcRSTENSTRASSE 116",
+"BERLIN",
+"summer 1942"
+],
+"size": 80,
+"marks": [],
+"t0": 6.17,
+"t1": 9.82,
+"beat": 0
+},
+{
+"kind": "type",
+"lines": [
+"TWO SS OFFICERS",
+"ONE OFFICE"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "ONE OFFICE",
+"at": 3.7
+}
+],
+"t0": 9.82,
+"t1": 14.819,
+"beat": 0
+},
+{
+"kind": "type",
+"lines": [
+"DIETER WISLICENY",
+"SS officer, Jewish affairs",
+"Slovakia"
+],
+"size": 78,
+"marks": [
+{
+"type": "underline",
+"words": "Slovakia",
+"at": 3.86
+}
+],
+"t0": 14.539,
+"t1": 19.899,
+"beat": 1
+},
+{
+"kind": "film",
+"seg": "ei_stand",
+"marks": [
+{
+"type": "circle",
+"box": [
+0.36,
+0.04,
+0.62,
+0.42
+],
+"at": 2.8
+}
+],
+"t0": 19.899,
+"t1": 23.859,
+"beat": 1,
+"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
+"ss": 47.5,
+"desc": "Adolf Eichmann standing in court, Jerusalem, 1961"
+},
+{
+"kind": "map",
+"view": [
+-11,
+35,
+42,
+62
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 4.36
+}
+],
+"pins": [
+{
+"ll": [
+17.11,
+48.15
+],
+"label": "Slovakia",
+"dx": 1,
+"at": 3.32
+},
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Poland",
+"dx": -1,
+"at": 4.36
+}
+],
+"routes": [
+{
+"pts": [
+[
+17.11,
+48.15
+],
+[
+18.2,
+49.2
+],
+[
+19.2,
+50.03
+]
+],
+"dur": 1.6,
+"at": 3.98
+}
+],
+"t0": 23.579,
+"t1": 29.619,
+"beat": 2
+},
+{
+"kind": "type",
+"lines": [
+"\"WHY?\"",
+"\"MOST OF THESE JEWS",
+"WERE NO LONGER ALIVE\"",
+"- Wisliceny's testimony, 1946"
+],
+"size": 72,
+"marks": [
+{
+"type": "underline",
+"words": "LONGER ALIVE",
+"at": 2.24
+}
+],
+"t0": 29.619,
+"t1": 33.599,
+"beat": 2
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt4_358.png",
+"page": "imt4_358",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.193,
+0.3296,
+1,
+0.5242
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.393,
+0.4196,
+0.9365,
+0.4342
+],
+"at": 1.48
+}
+],
+"t0": 33.599,
+"t1": 38.227,
+"beat": 2
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/imt4_358.png",
+"page": "imt4_358",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.5692,
+1,
+0.7831
+],
+"at": 0
+},
+{
+"box": [
+0,
+0.6481,
+1,
+0.8431
+],
+"at": 13.56
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.1173,
+0.6592,
+0.9347,
+0.6931
+],
+"at": 1.13
+},
+{
+"type": "circle",
+"box": [
+0.1179,
+0.8477,
+0.4534,
+0.8627
+],
+"at": 9.23
+},
+{
+"type": "highlight",
+"box": [
+0.1554,
+0.7381,
+0.9341,
+0.7531
+],
+"at": 13.86
+}
+],
+"cont": true,
+"t0": 37.947,
+"t1": 54.555,
+"beat": 3,
+"tr": "cut"
+},
+{
+"kind": "map",
+"view": [
+-85,
+22,
+48,
+64
+],
+"spots": [],
+"pins": [
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 3.22
+},
+{
+"ll": [
+37.62,
+55.75
+],
+"label": "Moscow",
+"dx": 1,
+"at": 4.02
+},
+{
+"ll": [
+-77.04,
+38.9
+],
+"label": "Washington",
+"dx": 1,
+"at": 4.9
+}
+],
+"routes": [],
+"t0": 54.275,
+"t1": 61.015,
+"beat": 4
+},
+{
+"kind": "type",
+"lines": [
+"THE LETTER:",
+"NEVER FOUND"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "NEVER FOUND",
+"at": 0.72
+}
+],
+"t0": 61.015,
+"t1": 62.759,
+"beat": 4
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/hitler/docs/630ps.png",
+"page": "630ps",
+"fill": 0.9,
+"views": [
+{
+"box": null,
+"at": 0
+},
+{
+"box": [
+0.04,
+0.64,
+0.95,
+0.88
+],
+"at": 5.24
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.0538,
+0.6738,
+0.3898,
+0.6892
+],
+"at": 7.64
+},
+{
+"type": "circle",
+"box": [
+0.5498,
+0.8388,
+0.8446,
+0.8542
+],
+"at": 8.92
+},
+{
+"type": "underline",
+"box": [
+0.6554,
+0.6935,
+0.907,
+0.7088
+],
+"at": 10.78
+}
+],
+"t0": 62.479,
+"t1": 74.499,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"PRINTED BY THE",
+"U.S. GOVERNMENT",
+"1946"
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "U.S. GOVERNMENT",
+"at": 1.92
+}
+],
+"t0": 74.499,
+"t1": 78.46,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"THAT ORDER:",
+"the \"incurable\"",
+"NOT JEWS"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "NOT JEWS",
+"at": 1.98
+}
+],
+"t0": 78.18,
+"t1": 82.04,
+"beat": 6
+},
+{
+"kind": "number",
+"text": "6,000,000",
+"kicker": "JEWS MURDERED",
+"t0": 82.04,
+"t1": 85.5,
+"beat": 6
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/hitler/photos/hitler42.png",
+"crop": [
+0,
+0,
+1,
+0.8
+],
+"x": 0.5,
+"y": 0.45,
+"w": 0.42,
+"rot": -1.5,
+"pin": true,
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "NO SIGNED PAGE",
+"x": 0.5,
+"y": 0.86,
+"w": 0.5,
+"rot": -6,
+"at": 2.08
+}
+],
+"strings": [],
+"t0": 85.5,
+"t1": 89.198,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"DID HITLER EVER SIGN",
+"AN ORDER FOR",
+"THE HOLOCAUST?"
+],
+"size": 96,
+"marks": [
+{
+"type": "highlight",
+"words": "SIGN",
+"at": 1.9
+}
+],
+"t0": 88.918,
+"t1": 92.978,
+"beat": 7
+},
+{
+"kind": "film",
+"seg": "ga_speech",
+"marks": [],
+"t0": 92.978,
+"t1": 96.698,
+"beat": 7,
+"src": "/home/user/footage/hitler/raw/1942-01-07_Gen_Adolph_Takes_Over.mpeg",
+"ss": 36.2,
+"desc": "Hitler speaking (Universal Newsreel, 1942)"
+},
+{
+"kind": "type",
+"lines": [
+"NO SIGNED ORDER?",
+"THEN WHO GAVE IT?"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "WHO GAVE IT?",
+"at": 2.38
+}
+],
+"t0": 96.698,
+"t1": 100.458,
+"beat": 7
+},
+{
+"kind": "film",
+"seg": "r1_palace",
+"marks": [],
+"t0": 100.178,
+"t1": 104.598,
+"beat": 8,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
+"ss": 118.5,
+"desc": "Palace of Justice, Nuremberg, exterior (1945)"
+},
+{
+"kind": "film",
+"seg": "r1_indict",
+"marks": [],
+"t0": 104.598,
+"t1": 113.638,
+"beat": 8,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
+"ss": 135.0,
+"desc": "the indictment: names of the accused",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r1_jackson",
+"marks": [],
+"t0": 113.638,
+"t1": 115.698,
+"beat": 8,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
+"ss": 200.0,
+"desc": "Robert Jackson opens for the prosecution, 21 Nov 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "en_defend",
+"marks": [],
+"t0": 115.698,
+"t1": 117.491,
+"beat": 8,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 38.9,
+"desc": "the defendants' dock at Nuremberg",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_r1_216.9",
+"t0": 117.211,
+"t1": 132.641,
+"beat": "8s0",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r1.usa.mpeg",
+"ss": 216.57,
+"desc": "Robert H. Jackson, opening statement, Nuremberg, 21 Nov 1945: 'The wrongs which we seek to condemn and punish...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "EXHIBIT 01\nA LAW",
+"x": 0.13,
+"y": 0.15,
+"w": 0.2,
+"rot": 2,
+"pin": true,
+"at": 3.15
+},
+{
+"type": "type",
+"text": "EXHIBIT 02\nA SPEECH",
+"x": 0.37,
+"y": 0.12,
+"w": 0.2,
+"rot": -2,
+"pin": true,
+"at": 3.89
+},
+{
+"type": "type",
+"text": "EXHIBIT 03\nA LETTER",
+"x": 0.63,
+"y": 0.12,
+"w": 0.2,
+"rot": 1.5,
+"pin": true,
+"at": 4.75
+},
+{
+"type": "type",
+"text": "EXHIBIT 04\nA DIARY",
+"x": 0.87,
+"y": 0.15,
+"w": 0.2,
+"rot": -1,
+"pin": true,
+"at": 5.67
+},
+{
+"type": "type",
+"text": "EXHIBIT 05\nMINUTES",
+"x": 0.12,
+"y": 0.5,
+"w": 0.2,
+"rot": -2.5,
+"pin": true,
+"at": 7.05
+},
+{
+"type": "type",
+"text": "EXHIBIT 06\nA CONVERSATION\nIN A CASTLE",
+"x": 0.88,
+"y": 0.5,
+"w": 0.24,
+"rot": 2,
+"pin": true,
+"at": 7.95
+},
+{
+"type": "type",
+"text": "EXHIBIT 07\nA SECRET SPEECH",
+"x": 0.15,
+"y": 0.84,
+"w": 0.24,
+"rot": 1.5,
+"pin": true,
+"at": 9.97
+},
+{
+"type": "type",
+"text": "EXHIBIT 08\nA WILL",
+"x": 0.38,
+"y": 0.88,
+"w": 0.2,
+"rot": -1,
+"pin": true,
+"at": 11.29
+},
+{
+"type": "type",
+"text": "EXHIBITS 09-10\nTWO MEN IN\nA WITNESS BOX",
+"x": 0.85,
+"y": 0.84,
+"w": 0.24,
+"rot": -2,
+"pin": true,
+"at": 12.53
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/hitler/photos/hitler42.png",
+"crop": [
+0,
+0,
+1,
+0.8
+],
+"x": 0.5,
+"y": 0.5,
+"w": 0.3,
+"rot": -1.5,
+"pin": true,
+"at": 16.11
+},
+{
+"type": "stamp",
+"text": "CLOSEST TO A SIGNED ORDER?",
+"x": 0.61,
+"y": 0.93,
+"w": 0.24,
+"rot": -5,
+"mustard": true,
+"at": 18.77
+}
+],
+"strings": [
+{
+"a": 9,
+"b": 0,
+"dur": 0.7,
+"at": 16.21
+},
+{
+"a": 9,
+"b": 1,
+"dur": 0.7,
+"at": 16.36
+},
+{
+"a": 9,
+"b": 2,
+"dur": 0.7,
+"at": 16.51
+},
+{
+"a": 9,
+"b": 3,
+"dur": 0.7,
+"at": 16.66
+},
+{
+"a": 9,
+"b": 4,
+"dur": 0.7,
+"at": 16.81
+},
+{
+"a": 9,
+"b": 5,
+"dur": 0.7,
+"at": 16.96
+},
+{
+"a": 9,
+"b": 6,
+"dur": 0.7,
+"at": 17.11
+},
+{
+"a": 9,
+"b": 7,
+"dur": 0.7,
+"at": 17.26
+},
+{
+"a": 9,
+"b": 8,
+"dur": 0.7,
+"at": 17.41
+}
+],
+"t0": 132.361,
+"t1": 154.586,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"WHAT THE FILES PROVE",
+"WHAT THEY DO NOT PROVE",
+"WHY THE PAGE IS MISSING"
+],
+"size": 80,
+"marks": [
+{
+"type": "underline",
+"words": "FILES PROVE",
+"at": 2.46
+},
+{
+"type": "circle",
+"words": "NOT",
+"at": 3.84
+},
+{
+"type": "highlight",
+"words": "MISSING",
+"at": 5.44
+}
+],
+"t0": 154.306,
+"t1": 164.588,
+"beat": 10
+}
+]
+}

@@ -18,6 +18,7 @@ from look import (W, H, PAPER, FONTS, desk_tile, grid_patch, trim_border, photoc
                   with_shadow, Finish)
 import marks as MK
 import geo
+import collage
 
 POSE_FPS = 12
 CREEP = 0.006          # slow creep in after every landing (per second)
@@ -132,6 +133,14 @@ class Item:
             self.content = self.sheet.base.copy()
             self.world_h = s.get("world_h", 1000.0)
             self.labels = {}
+        elif k == "board":
+            self.board = collage.Board(s, seed)
+            self.content = self.board.base
+            self.world_h = s.get("world_h", 1000.0)
+        elif k == "match":
+            self.mc = collage.MatchCut(s)
+            self.content = self.mc.frames[0]
+            self.world_h = s.get("world_h", 1000.0)
         elif k in ("type", "number"):
             self.content, self.word_boxes = render_card(s, seed)
             for m in s.get("marks", []):
@@ -180,6 +189,10 @@ class Item:
             img = self.film_frame(src_t)
         elif k == "map":
             img = self.map_at(t)
+        elif k == "board":
+            img = self.board.at(t)
+        elif k == "match":
+            img = self.mc.at(t)
         if self.focus is not None:
             ft = s["focus"]["at"]
             prog = MK.ease_io((t - ft - 0.55) / 0.5, 2.0) if t > ft + 0.55 else 0.0
@@ -222,7 +235,7 @@ class Item:
             dur = s["t1"] - s["t0"] + 1.5
             crop = film_crop(s["src"], s.get("ss", 0), dur)
             cmd = ["ffmpeg", "-nostdin", "-v", "error", "-ss", str(s.get("ss", 0)), "-t", str(dur), "-i", s["src"],
-                   "-vf", f"fps={POSE_FPS},{crop}scale={fw}:{fh}:force_original_aspect_ratio=increase,crop={fw}:{fh},format=gray",
+                   "-vf", f"yadif=deint=1,fps={POSE_FPS},{crop}scale={fw}:{fh}:force_original_aspect_ratio=increase,crop={fw}:{fh},format=gray",
                    "-f", "rawvideo", "-"]
             raw = subprocess.run(cmd, capture_output=True).stdout
             n = len(raw) // (fw * fh)
@@ -461,6 +474,11 @@ class Scene:
             for m in s.get("marks", []):
                 self.events.append({"t": t0 + m["at"], "sfx": "pencil" if m["type"] != "highlight" else "marker",
                                     "dur": m.get("dur", 0.6)})
+            if s["kind"] == "board":
+                for pc in s.get("pieces", []):
+                    self.events.append({"t": t0 + pc["at"] + 0.2, "sfx": "paper"})
+                for st in s.get("strings", []):
+                    self.events.append({"t": t0 + st["at"], "sfx": "pencil", "dur": st.get("dur", 0.9)})
         self.items.clear()
 
     def shot_at(self, t):
