@@ -47,7 +47,7 @@ NCA = Nazi Conspiracy and Aggression (Office of US Chief of Counsel, US GPO 1946
 | Stahlecker report, Einsatzgruppe A (229,052 Jews) | L-180 / 2273-PS | NCA VII / NCA IV |
 | Einsatzgruppen case: Ohlendorf on the Führer Order | TWC IV p.289 | https://archive.org/details/trialsofwarcrimi04inte |
 | Hans Frank, 18 Apr 1946: "A thousand years will pass..." | IMT XII p.13 | https://archive.org/details/trialofmajorwarc12inte |
-| IMT judgment on Eichmann "put in charge of this program by Hitler" | IMT I p.252 (judgment, "Persecution of the Jews") | https://avalon.law.yale.edu/imt/judwarcr.asp |
+| IMT judgment on Eichmann "put in charge of this program by Hitler" | IMT judgment, "Persecution of the Jews" (page image: judgment.png, p.82 of the edition used) | https://avalon.law.yale.edu/imt/judwarcr.asp |
 | Match-cut pages: four NCA III pages carrying "Fuehrer has ordered" | NCA III pp.67, 185, 194, 238 | https://archive.org/details/naziconspiracyag03unit |
 
 ## Secondary — wording not checked against the original edition (flagged)

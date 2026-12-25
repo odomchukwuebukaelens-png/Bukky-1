@@ -10,21 +10,20 @@ We go through the files themselves: the laws Hitler signed openly, the 1939 "pro
 
 Chapters
 0:00 The letter in Eichmann's safe
-0:40 The question
-2:20 The things Hitler did sign
-5:50 Evidence 1: the 1939 "prophecy"
-8:10 Evidence 2: the order he did sign (630-PS)
-11:30 Rifles in the East: the Einsatzgruppen
-16:00 Evidence 3: Göring's letter to Heydrich
-20:30 Autumn 1941 and the week in December
-26:30 Wannsee
-31:00 "The Führer had ordered": the witnesses
-35:00 Klessheim and Posen: "never to be written"
-39:00 The last signature
-40:30 Nuremberg and Jerusalem
-47:00 The question as a weapon: Irving
-50:00 What the files prove, and what they do not
-(Check chapter times against the final render before publishing.)
+1:32 The question
+2:49 The things Hitler did sign
+6:20 Evidence 1: the 1939 "prophecy"
+7:57 Evidence 2: the order he did sign (630-PS)
+11:06 Rifles in the East: the Einsatzgruppen
+17:42 Evidence 3: Göring's letter to Heydrich
+20:59 Autumn 1941 and the week in December
+26:12 Wannsee
+30:25 "The Führer had ordered": the witnesses
+34:03 Klessheim and Posen: "never to be written"
+38:03 The last signature
+40:34 Nuremberg and Jerusalem
+46:55 The question as a weapon: Irving
+49:53 What the files prove, and what they do not
 
 Sources (US Government publications, public domain)
 - Nazi Conspiracy and Aggression, vols. I, III, IV, VI, VII (US GPO 1946): 630-PS, 615-PS, 710-PS, 1416-PS, 1816-PS, 1919-PS, 2233-PS, 2273-PS, 3363-PS, 3418-PS, 3569-PS, 884-PS, D-736. https://archive.org/details/naziconspiracyag03unit
