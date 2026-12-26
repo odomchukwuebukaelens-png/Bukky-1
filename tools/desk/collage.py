@@ -34,24 +34,25 @@ def halftone(gray, cell=7, angle=45):
     return np.clip(1.0 - 0.88 * ink, 0, 1)
 
 
-def _alpha(img, key):
+_SESS = {}
+
+
+def _alpha(img, key, model="human"):
     os.makedirs(_CUT_CACHE, exist_ok=True)
-    p = os.path.join(_CUT_CACHE, key + ".png")
+    p = os.path.join(_CUT_CACHE, key + ("" if model == "human" else "_" + model) + ".png")
     if os.path.exists(p):
         return cv2.imread(p, cv2.IMREAD_GRAYSCALE).astype(np.float32) / 255.0
     from rembg import remove, new_session
-    global _SESS
-    try:
-        _SESS
-    except NameError:
-        _SESS = new_session("u2net_human_seg")
-    rgba = remove(cv2.cvtColor(img, cv2.COLOR_BGR2RGB), session=_SESS)
+    name = {"human": "u2net_human_seg", "general": "isnet-general-use"}[model]
+    if name not in _SESS:
+        _SESS[name] = new_session(name)
+    rgba = remove(cv2.cvtColor(img, cv2.COLOR_BGR2RGB), session=_SESS[name])
     a = np.asarray(rgba)[..., 3]
     cv2.imwrite(p, a)
     return a.astype(np.float32) / 255.0
 
 
-def cutout(src, crop=None, maxpx=1400, margin=0.018, seed=5, accent=False):
+def cutout(src, crop=None, maxpx=1400, margin=0.018, seed=5, accent=False, model="human"):
     """Halftone cutout of the people in a real photo. Returns premultiplied BGRA float32 (with white margin)."""
     im = cv2.imread(src, cv2.IMREAD_COLOR)
     if crop:
@@ -62,7 +63,7 @@ def cutout(src, crop=None, maxpx=1400, margin=0.018, seed=5, accent=False):
     if f < 1:
         im = cv2.resize(im, None, fx=f, fy=f, interpolation=cv2.INTER_AREA)
     key = f"{abs(hash((os.path.basename(src), tuple(crop or ()), im.shape))) % 10**12}"
-    a = _alpha(im, key)
+    a = _alpha(im, key, model)
     a = (cv2.GaussianBlur(a, (0, 0), 1.2) > 0.5).astype(np.uint8)
     n, lab, st, _ = cv2.connectedComponentsWithStats(a)
     if n > 1:                                               # keep sizeable blobs only
@@ -204,17 +205,23 @@ class Board:
         base = np.ones((self.H, self.W, 3), np.float32) * np.array([0.80, 0.885, 0.93], np.float32)   # manila card
         n = cv2.GaussianBlur(rng.normal(0, 1, (self.H // 4, self.W // 4)).astype(np.float32), (0, 0), 3)
         base *= (1 + 0.025 * cv2.resize(n, (self.W, self.H)))[..., None]
-        step = 90                                            # faint blueprint grid
-        for x in range(0, self.W, step):
-            base[:, x:x + 2] *= 0.95
-        for y in range(0, self.H, step):
-            base[y:y + 2, :] *= 0.95
+        if s.get("scene"):                                   # a Vox scene: plain cream desk, no grid, no pins
+            base = np.ones((self.H, self.W, 3), np.float32) * np.array([0.886, 0.933, 0.961], np.float32)
+            base *= (1 + 0.02 * cv2.resize(n, (self.W, self.H)))[..., None]
+            for p in s.get("pieces", []):
+                p.setdefault("pin", False)
+        else:
+            step = 90                                        # faint blueprint grid
+            for x in range(0, self.W, step):
+                base[:, x:x + 2] *= 0.95
+            for y in range(0, self.H, step):
+                base[y:y + 2, :] *= 0.95
         self.base = base
         self.pieces = []
         for i, p in enumerate(s.get("pieces", [])):
             t = p["type"]
             if t == "cutout":
-                im = cutout(p["src"], p.get("crop"), seed=20 + i, accent=p.get("accent", False))
+                im = cutout(p["src"], p.get("crop"), seed=20 + i, accent=p.get("accent", False), model=p.get("model", "human"))
             elif t == "photo":
                 im = photo_piece(p["src"], p.get("crop"), seed=20 + i)
             elif t == "doc":
@@ -258,7 +265,7 @@ class Board:
         img[y0:y1, x0:x1] = MK.multiply(img[y0:y1, x0:x1], msk, RED, 1.0)
 
     def at(self, t):
-        landed = tuple(i for i, (p, _) in enumerate(self.pieces) if t >= p["at"] + SLIDE)
+        landed = tuple(i for i, (p, _) in enumerate(self.pieces) if t >= p["at"] + SLIDE and not p.get("drift"))
         strs = self.s.get("strings", [])
         done = tuple(k for k, st in enumerate(strs) if t >= st["at"] + st.get("dur", 0.9))
         key = (landed, done)
@@ -277,10 +284,19 @@ class Board:
             self.cache[key] = img
         img = self.cache[key]
         active = [i for i, (p, _) in enumerate(self.pieces) if p["at"] <= t < p["at"] + SLIDE]
+        drifting = [i for i, (p, _) in enumerate(self.pieces) if p.get("drift") and t >= p["at"] + SLIDE]
+        if drifting:
+            img = img.copy()
+            for i in drifting:
+                p, im = self.pieces[i]
+                dt = t - p["at"] - SLIDE
+                dx, dy = p["drift"]
+                over(img, im, (p["x"] + dx * dt) * self.W, (p["y"] + dy * dt) * self.H, 1.0,
+                     p.get("rot", 0) + 1.2 * math.sin(dt * 2.4) * p.get("wobble", 0))
         actstr = [k for k, st in enumerate(strs) if st["at"] <= t < st["at"] + st.get("dur", 0.9)]
         if not active and not actstr:
             return img
-        img = img.copy()
+        img = img.copy() if not drifting else img
         for i in active:
             p, im = self.pieces[i]
             u = (t - p["at"]) / (0.3 if p["type"] == "stamp" else SLIDE)
@@ -289,6 +305,9 @@ class Board:
             e = 1 - (1 - u) ** 3
             if p["type"] == "stamp":
                 over(img, im, p["x"] * self.W, p["y"] * self.H, 1.6 - 0.6 * e, p.get("rot", 0), min(1, u * 2.5))
+            elif p.get("enter") == "pop":
+                k = 1 + 2.2 * (u - 1) ** 3 + 1.2 * (u - 1) ** 2
+                over(img, im, p["x"] * self.W, p["y"] * self.H, max(0.02, k), p.get("rot", 0), min(1, u * 3))
             else:
                 x, y = p["x"] * self.W, p["y"] * self.H
                 side = p.get("enter") or min((("left", x), ("right", self.W - x), ("top", y), ("bottom", self.H - y)),

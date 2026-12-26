@@ -1,0 +1,255 @@
+{
+ "planks_a": {
+  "loc": "planks:4"
+ },
+ "planks_b": {
+  "loc": "planks:3"
+ },
+ "lumber_horse": {
+  "loc": "planks:13"
+ },
+ "pistol_hand": {
+  "loc": "pistol:9"
+ },
+ "pistol_hand2": {
+  "loc": "pistol:8"
+ },
+ "soldiers_line": {
+  "loc": "pistol:13"
+ },
+ "typist": {
+  "loc": "stenographer:2"
+ },
+ "typewriters": {
+  "loc": "typist:0"
+ },
+ "newsreader": {
+  "loc": "newspaper:8"
+ },
+ "newsreader2": {
+  "loc": "newspaper:15"
+ },
+ "newspaper_man": {
+  "loc": "newspaper:3"
+ },
+ "whitehouse": {
+  "loc": "capitol:11"
+ },
+ "whitehouse_old": {
+  "loc": "capitol:0"
+ },
+ "worldmap": {
+  "loc": "globe:0"
+ },
+ "dogmen": {
+  "loc": "wardog:0"
+ },
+ "geneva_bldg": {
+  "loc": "geneva:1"
+ },
+ "geneva_conf": {
+  "loc": "geneva:0"
+ },
+ "child": {
+  "loc": "budapest:11"
+ },
+ "child2": {
+  "loc": "budapest:12"
+ },
+ "rails": {
+  "loc": "rails:5"
+ },
+ "station": {
+  "loc": "rails:12"
+ },
+ "microphone": {
+  "loc": "radio:0"
+ },
+ "courtroom": {
+  "loc": "court:0"
+ },
+ "tower": {
+  "loc": "tower:2"
+ },
+ "tower_b": {
+  "loc": "tower:7"
+ },
+ "tower_c": {
+  "loc": "tower:14"
+ },
+ "wire": {
+  "loc": "wire:8"
+ },
+ "wire_b": {
+  "loc": "wire:9"
+ },
+ "searchlight": {
+  "loc": "searchlight:14"
+ },
+ "searchlight0": {
+  "loc": "searchlight:0"
+ },
+ "mgun": {
+  "loc": "mgun:15"
+ },
+ "mgun_b": {
+  "loc": "mgun:10"
+ },
+ "siren": {
+  "loc": "siren:11"
+ },
+ "tobacco": {
+  "loc": "tobacco:10"
+ },
+ "tobacco_b": {
+  "loc": "tobacco:11"
+ },
+ "teletype": {
+  "loc": "teletype:3"
+ },
+ "vatican": {
+  "loc": "vatican:14"
+ },
+ "stpeters": {
+  "loc": "vatican:13"
+ },
+ "lumber_yard": {
+  "loc": "lumber:7"
+ },
+ "loco": {
+  "loc": "train:3"
+ },
+ "loco_b": {
+  "loc": "train:2"
+ },
+ "switchboard": {
+  "loc": "telephone:8"
+ },
+ "phone_op": {
+  "loc": "telephone:2"
+ },
+ "lumber_stack": {
+  "loc": "construction:2"
+ },
+ "envelope": {
+  "loc": "envelope:3"
+ },
+ "capitol_night": {
+  "loc": "night:1"
+ },
+ "forest": {
+  "loc": "forest:9"
+ },
+ "farmhouse": {
+  "loc": "farmhouse:0"
+ },
+ "farmhouse_b": {
+  "loc": "farmhouse:11"
+ },
+ "ledger": {
+  "loc": "ledger:13"
+ },
+ "conf_table": {
+  "loc": "conference:3"
+ },
+ "b17": {
+  "film": "/home/user/footage/vrba/raw/un_1006.mpeg",
+  "t": 62,
+  "rights": "United News newsreel 1944, public domain (NARA, see sources.md)"
+ },
+ "binoc_man": {
+  "loc": "binoculars:6"
+ },
+ "binoc_ship": {
+  "loc": "binoculars:2"
+ },
+ "nur_court": {
+  "film": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+  "t": 537,
+  "rights": "'Nazi Concentration Camps'/NARA 111-M reel, US Government work, public domain"
+ },
+ "hitler42": {
+  "file": "/home/user/footage/hitler/photos/hitler42.png",
+  "source": "see Hitler video sources.md",
+  "rights": "public domain (see sources.md)"
+ },
+ "de_march": {
+  "film": "/home/user/footage/hitler/raw/1941-06-23_Nazis_War_On_Russia.mpeg",
+  "t": 6,
+  "rights": "Universal Newsreel (public domain, NARA/Internet Archive; see sources.md)"
+ },
+ "de_mass": {
+  "film": "/home/user/footage/hitler/raw/1941-06-23_Nazis_War_On_Russia.mpeg",
+  "t": 54,
+  "rights": "Universal Newsreel (public domain, NARA/Internet Archive; see sources.md)"
+ },
+ "de_moto": {
+  "film": "/home/user/footage/hitler/raw/1941-06-23_Nazis_War_On_Russia.mpeg",
+  "t": 58,
+  "rights": "Universal Newsreel (public domain, NARA/Internet Archive; see sources.md)"
+ },
+ "de_tanks": {
+  "film": "/home/user/footage/hitler/raw/1941-06-23_Nazis_War_On_Russia.mpeg",
+  "t": 10,
+  "rights": "Universal Newsreel (public domain, NARA/Internet Archive; see sources.md)"
+ },
+ "ss_march": {
+  "film": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+  "t": 435,
+  "rights": "NARA 111-M reel, US Government work, public domain"
+ },
+ "de_soldiers": {
+  "film": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+  "t": 525,
+  "rights": "NARA 111-M reel, US Government work, public domain"
+ },
+ "b17_form": {
+  "film": "/home/user/footage/hitler/raw/1944-03-20_Blast_Berlin_By_Daylight.mpeg",
+  "t": 6,
+  "rights": "Universal Newsreel (public domain, NARA/Internet Archive; see sources.md)"
+ },
+ "alps": {
+  "film": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+  "t": 519,
+  "rights": "NARA 111-M reel, US Government work, public domain"
+ },
+ "loco_c": {
+  "loc": "train:6"
+ },
+ "loco_d": {
+  "loc": "train:7"
+ },
+ "wheels": {
+  "loc": "train:14"
+ },
+ "rails_b": {
+  "loc": "rails:13"
+ },
+ "rails_c": {
+  "loc": "rails:6"
+ },
+ "tower_d": {
+  "loc": "tower:15"
+ },
+ "tower_e": {
+  "loc": "tower:10"
+ },
+ "sl_beams": {
+  "loc": "searchlight:3"
+ },
+ "sl_man": {
+  "loc": "searchlight:10"
+ },
+ "phone_op2": {
+  "loc": "telephone:0"
+ },
+ "wire_c": {
+  "loc": "wire:7"
+ },
+ "wire_d": {
+  "loc": "wire:14"
+ },
+ "farmhouse_c": {
+  "loc": "farmhouse:13"
+ }
+}
