@@ -77,93 +77,231 @@
 "beat": 0
 },
 {
-"kind": "type",
-"lines": [
-"ALMOST NO ONE",
-"ESCAPES FROM AUSCHWITZ"
-],
-"size": 90,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "NO ONE",
-"at": 0.26
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wire.jpg",
+"asset": "wire",
+"x": 0.5,
+"y": 0.86,
+"w": 1.05,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.25,
+1.0,
+0.75
+],
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower.jpg",
+"asset": "tower",
+"x": 0.2,
+"y": 0.45,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/searchlight.jpg",
+"asset": "searchlight",
+"x": 0.8,
+"y": 0.3,
+"w": 0.26,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 1.02
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/mgun.jpg",
+"asset": "mgun",
+"x": 0.62,
+"y": 0.62,
+"w": 0.36,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 1.72
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 13.3,
 "t1": 16.14,
 "beat": 0
 },
 {
-"kind": "type",
-"lines": [
-"THESE TWO WILL."
-],
-"size": 130,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "highlight",
-"words": "WILL.",
-"at": 0.56
+"type": "photo",
+"src": "/home/user/footage/vrba/photos/telegram.jpg",
+"asset": "telegram",
+"x": 0.3,
+"y": 0.3,
+"w": 0.5,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"crop": [
+0.12,
+0.505,
+1.0,
+0.6
+],
+"at": 0.0
+},
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/photos/telegram.jpg",
+"asset": "telegram",
+"x": 0.7,
+"y": 0.55,
+"w": 0.5,
+"rot": 2,
+"pin": false,
+"enter": "right",
+"crop": [
+0.04,
+0.6,
+1.0,
+0.665
+],
+"at": 0.46
+},
+{
+"type": "stamp",
+"text": "ENTFLOHEN",
+"x": 0.5,
+"y": 0.82,
+"w": 0.3,
+"rot": -6,
+"mustard": false,
+"at": 1.82
+},
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0013.png",
+"asset": "wrb_0013",
+"x": 0.5,
+"y": 0.42,
+"w": 0.24,
+"rot": 1.5,
+"pin": false,
+"enter": "top",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.45
+],
+"at": 3.3
 }
 ],
+"strings": [
+{
+"a": 0,
+"b": 3,
+"dur": 0.7,
+"at": 4.81
+},
+{
+"a": 1,
+"b": 3,
+"dur": 0.7,
+"at": 4.81
+}
+],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 16.14,
-"t1": 17.98,
-"beat": 0
-},
-{
-"kind": "type",
-"lines": [
-"THE CAMP'S DARKEST SECRET",
-"IN THEIR HEADS"
-],
-"size": 86,
-"marks": [
-{
-"type": "underline",
-"words": "IN THEIR HEADS",
-"at": 2.52
-}
-],
-"t0": 17.98,
 "t1": 22.308,
-"beat": 0
+"beat": 0,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"HOW DID TWO MEN ESCAPE",
-"THE MOST HEAVILY GUARDED",
-"CAMP IN EUROPE?"
-],
-"size": 86,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "ESCAPE",
-"at": 1.72
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_b.jpg",
+"asset": "tower_b",
+"x": 0.5,
+"y": 0.5,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/de_march.jpg",
+"asset": "de_march",
+"x": 0.2,
+"y": 0.62,
+"w": 0.3,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 2.4
+},
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/sl_beams.jpg",
+"asset": "sl_beams",
+"x": 0.82,
+"y": 0.64,
+"w": 0.28,
+"rot": 2,
+"pin": false,
+"enter": "right",
+"at": 2.86
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/searchlight0.jpg",
+"asset": "searchlight0",
+"x": 0.78,
+"y": 0.2,
+"w": 0.2,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "top",
+"at": 3.3
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 21.578,
 "t1": 26.338,
-"beat": 1
-},
-{
-"kind": "type",
-"lines": [
-"WHAT DID THEY",
-"WARN THE WORLD ABOUT?"
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "WARN THE WORLD",
-"at": 1.02
-}
-],
-"t0": 26.338,
-"t1": 29.278,
 "beat": 1
 },
 {
@@ -172,57 +310,164 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "SAVED SOME",
-"x": 0.27,
-"y": 0.4,
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/teletype.jpg",
+"asset": "teletype",
+"x": 0.22,
+"y": 0.52,
 "w": 0.34,
 "rot": -2,
-"size": 80,
+"pin": false,
 "enter": "left",
+"crop": [
+0.05,
+0.35,
+1.0,
+1.0
+],
 "at": 0.0
 },
 {
-"type": "type",
-"text": "TOO LATE FOR\nSO MANY",
-"x": 0.73,
-"y": 0.45,
-"w": 0.36,
-"rot": 2,
-"size": 80,
-"enter": "right",
-"at": 2.84
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/newsreader.jpg",
+"asset": "newsreader",
+"x": 0.55,
+"y": 0.5,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 0.92
 },
 {
-"type": "stamp",
-"text": "WHY?",
-"x": 0.5,
-"y": 0.8,
-"w": 0.22,
-"rot": -6,
-"mustard": false,
-"at": 3.68
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/phone_op2.jpg",
+"asset": "phone_op2",
+"x": 0.84,
+"y": 0.52,
+"w": 0.24,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 1.42
 }
 ],
 "strings": [],
-"t0": 29.278,
-"t1": 34.867,
-"beat": 1
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 26.338,
+"t1": 29.278,
+"beat": 1,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"ESCAPES ALMOST",
-"NEVER ENDED WELL"
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "NEVER",
-"at": 2.72
+"type": "photo",
+"src": "/home/user/footage/vrba/photos/album_rollcall.jpg",
+"asset": "album_rollcall",
+"x": 0.62,
+"y": 0.48,
+"w": 0.52,
+"rot": 1.5,
+"pin": false,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/child.jpg",
+"asset": "child",
+"x": 0.2,
+"y": 0.55,
+"w": 0.22,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.68
+},
+{
+"type": "stamp",
+"text": "TOO LATE?",
+"x": 0.62,
+"y": 0.84,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 2.84
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 29.278,
+"t1": 34.867,
+"beat": 1,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wire_b.jpg",
+"asset": "wire_b",
+"x": 0.5,
+"y": 0.5,
+"w": 0.9,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"crop": [
+0.0,
+0.2,
+1.0,
+0.8
+],
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/mgun_b.jpg",
+"asset": "mgun_b",
+"x": 0.75,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 2.62
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/siren.jpg",
+"asset": "siren",
+"x": 0.22,
+"y": 0.4,
+"w": 0.2,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 3.34
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 34.137,
 "t1": 38.577,
 "beat": 2
@@ -275,80 +520,43 @@
 }
 ],
 "t0": 38.577,
-"t1": 43.077,
-"beat": 2
-},
-{
-"kind": "type",
-"lines": [
-"CAUGHT ALIVE:",
-"HANGED BEFORE THE CAMP"
-],
-"size": 84,
-"marks": [],
-"t0": 43.077,
-"t1": 46.817,
-"beat": 2
-},
-{
-"kind": "type",
-"lines": [
-"FOUND DEAD:",
-"SEATED AT THE GATE",
-"WITH A SIGN"
-],
-"size": 84,
-"marks": [
-{
-"type": "underline",
-"words": "WITH A SIGN",
-"at": 3.82
-}
-],
-"t0": 46.817,
-"t1": 51.137,
-"beat": 2
-},
-{
-"kind": "type",
-"lines": [
-"\"HERE I AM.\""
-],
-"size": 140,
-"marks": [
-{
-"type": "circle",
-"words": "\"HERE I AM.\"",
-"at": 2.24
-}
-],
-"t0": 51.137,
 "t1": 55.524,
 "beat": 2
 },
 {
-"kind": "type",
-"lines": [
-"NEVER",
-"BROUGHT BACK"
-],
-"size": 120,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "NEVER",
-"at": 1.64
-}
-],
-"t0": 54.794,
-"t1": 58.194,
-"beat": 3
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_d.jpg",
+"asset": "tower_d",
+"x": 0.75,
+"y": 0.5,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 0.0
 },
 {
-"kind": "number",
-"text": "17",
-"kicker": "DAYS LATER",
-"t0": 58.194,
+"type": "stamp",
+"text": "NEVER BROUGHT BACK",
+"x": 0.38,
+"y": 0.5,
+"w": 0.44,
+"rot": -5,
+"mustard": false,
+"at": 2.1
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 54.794,
 "t1": 59.514,
 "beat": 3
 },
@@ -380,7 +588,7 @@
 ],
 "routes": [],
 "t0": 59.514,
-"t1": 64.754,
+"t1": 61.734,
 "beat": 3
 },
 {
@@ -389,97 +597,141 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "NUMBERS",
-"x": 0.2,
-"y": 0.3,
-"w": 0.2,
-"rot": -3,
-"pin": true,
-"size": 68,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/typewriters.jpg",
+"asset": "typewriters",
+"x": 0.5,
+"y": 0.62,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
 "at": 0.0
 },
 {
-"type": "type",
-"text": "DATES",
-"x": 0.45,
-"y": 0.22,
-"w": 0.2,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 0.94
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0010.png",
+"asset": "wrb_0010",
+"x": 0.2,
+"y": 0.3,
+"w": 0.24,
+"rot": -3,
+"pin": false,
+"enter": "left",
+"crop": [
+0.05,
+0.1,
+0.95,
+0.45
+],
+"at": 3.0
+},
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0015.png",
+"asset": "wrb_0015",
+"x": 0.8,
+"y": 0.3,
+"w": 0.24,
+"rot": 3,
+"pin": false,
+"enter": "right",
+"crop": [
+0.05,
+0.1,
+0.95,
+0.45
+],
+"at": 3.96
 },
 {
 "type": "type",
 "text": "TRAIN AFTER TRAIN",
-"x": 0.74,
-"y": 0.32,
-"w": 0.3,
-"rot": -1.5,
-"pin": true,
-"size": 68,
-"at": 1.98
+"x": 0.2,
+"y": 0.75,
+"w": 0.26,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 5.0
 },
 {
-"type": "type",
-"text": "A HAND-DRAWN PLAN",
-"x": 0.5,
-"y": 0.72,
-"w": 0.34,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 3.5
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0017.png",
+"asset": "wrb_0017",
+"x": 0.8,
+"y": 0.74,
+"w": 0.3,
+"rot": 2,
+"pin": false,
+"enter": "right",
+"crop": [
+0.05,
+0.1,
+0.95,
+0.45
+],
+"at": 6.52
 }
 ],
 "strings": [],
-"t0": 64.754,
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 61.734,
 "t1": 71.766,
 "beat": 3
 },
 {
-"kind": "type",
-"lines": [
-"TIMING"
-],
-"size": 150,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "TIMING",
-"at": 1.12
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/station.jpg",
+"asset": "station",
+"x": 0.32,
+"y": 0.5,
+"w": 0.42,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "WORSE",
+"x": 0.72,
+"y": 0.36,
+"w": 0.16,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 2.06
+},
+{
+"type": "type",
+"text": "OR BETTER",
+"x": 0.72,
+"y": 0.6,
+"w": 0.2,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 2.96
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 71.036,
 "t1": 74.976,
-"beat": 4
-},
-{
-"kind": "type",
-"lines": [
-"IN 3 WEEKS:",
-"THE LARGEST DEPORTATION",
-"IN THE CAMP'S HISTORY"
-],
-"size": 82,
-"marks": [
-{
-"type": "highlight",
-"words": "LARGEST",
-"at": 1.02
-}
-],
-"t0": 74.976,
-"t1": 80.476,
-"beat": 4
-},
-{
-"kind": "number",
-"text": "~500,000",
-"kicker": "PEOPLE, ONE COUNTRY",
-"t0": 80.476,
-"t1": 82.636,
 "beat": 4
 },
 {
@@ -494,7 +746,7 @@
 {
 "id": "348",
 "label": "HUNGARY",
-"at": 0.08
+"at": 7.74
 }
 ],
 "pins": [
@@ -505,7 +757,7 @@
 ],
 "label": "Auschwitz",
 "dx": 1,
-"at": 1.94
+"at": 1.02
 }
 ],
 "routes": [
@@ -525,10 +777,46 @@
 ]
 ],
 "dur": 1.1,
-"at": 1.94
+"at": 9.6
 }
 ],
-"t0": 82.636,
+"t0": 74.976,
+"t1": 80.476,
+"beat": 4
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/hu_platform.jpg",
+"asset": "hu_platform",
+"x": 0.5,
+"y": 0.46,
+"w": 0.7,
+"rot": 0.0,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "~500,000",
+"x": 0.5,
+"y": 0.86,
+"w": 0.3,
+"rot": -4,
+"mustard": false,
+"at": 4.0
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 80.476,
 "t1": 86.362,
 "beat": 4
 },
@@ -541,146 +829,203 @@
 "type": "type",
 "text": "FOLLOW THE PAPER",
 "x": 0.5,
-"y": 0.13,
-"w": 0.42,
-"rot": -1,
-"size": 70,
+"y": 0.12,
+"w": 0.3,
+"rot": -2,
+"pin": false,
+"size": 60,
 "enter": "top",
 "at": 0.0
 },
 {
 "type": "type",
 "text": "A TELEGRAM",
-"x": 0.14,
-"y": 0.36,
-"w": 0.2,
+"x": 0.24,
+"y": 0.45,
+"w": 0.22,
 "rot": -3,
-"pin": true,
-"size": 68,
+"pin": false,
+"size": 60,
+"enter": "left",
 "at": 3.74
 },
 {
-"type": "type",
-"text": "A HIDING PLACE",
-"x": 0.37,
-"y": 0.3,
-"w": 0.2,
-"rot": 2,
-"pin": true,
-"size": 68,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_a.jpg",
+"asset": "planks_a",
+"x": 0.72,
+"y": 0.42,
+"w": 0.34,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
 "at": 4.82
 },
 {
-"type": "type",
-"text": "A PAGE FROM\nA CHILDREN'S ATLAS",
-"x": 0.62,
-"y": 0.36,
-"w": 0.24,
-"rot": -1.5,
-"pin": true,
-"size": 68,
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/worldmap.jpg",
+"asset": "worldmap",
+"x": 0.4,
+"y": 0.76,
+"w": 0.3,
+"rot": 3,
+"pin": false,
+"enter": "bottom",
 "at": 6.18
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 85.632,
+"t1": 94.812,
+"beat": 5
 },
 {
-"type": "doc",
-"src": "/home/user/footage/vrba/docs/wrb_0013.png",
-"crop": [
-0.05,
-0.05,
-0.95,
-0.4
-],
-"x": 0.86,
-"y": 0.38,
-"w": 0.2,
-"rot": 3,
-"pin": true,
-"at": 9.16
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "THE REPORT",
+"x": 0.14,
+"y": 0.45,
+"w": 0.18,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
 },
 {
 "type": "type",
 "text": "BUDAPEST",
-"x": 0.12,
-"y": 0.72,
-"w": 0.16,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 11.52
+"x": 0.36,
+"y": 0.3,
+"w": 0.14,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 2.34
 },
 {
 "type": "type",
 "text": "GENEVA",
-"x": 0.33,
-"y": 0.78,
-"w": 0.16,
-"rot": -2,
-"pin": true,
-"size": 68,
-"at": 12.76
-},
-{
-"type": "type",
-"text": "THE VATICAN",
 "x": 0.55,
-"y": 0.72,
+"y": 0.62,
+"w": 0.13,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 3.58
+},
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/vatican.jpg",
+"asset": "vatican",
+"x": 0.7,
+"y": 0.3,
 "w": 0.18,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 13.82
+"rot": 2,
+"pin": false,
+"enter": "top",
+"at": 4.64
 },
 {
-"type": "type",
-"text": "WASHINGTON",
-"x": 0.78,
-"y": 0.78,
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/whitehouse.jpg",
+"asset": "whitehouse",
+"x": 0.86,
+"y": 0.62,
 "w": 0.2,
-"rot": -1,
-"pin": true,
-"size": 68,
-"at": 15.46
-},
-{
-"type": "stamp",
-"text": "EVERY STEP CAN BE CHECKED",
-"x": 0.5,
-"y": 0.93,
-"w": 0.42,
-"rot": -5,
-"mustard": true,
-"at": 18.18
+"rot": 3,
+"pin": false,
+"enter": "right",
+"crop": [
+0.0,
+0.0,
+1.0,
+0.72
+],
+"at": 6.28
 }
 ],
 "strings": [
 {
-"a": 4,
-"b": 5,
+"a": 0,
+"b": 1,
 "dur": 0.7,
-"at": 12.37
+"at": 2.59
 },
 {
-"a": 5,
-"b": 6,
+"a": 1,
+"b": 2,
 "dur": 0.7,
-"at": 13.76
+"at": 3.98
 },
 {
-"a": 6,
-"b": 7,
+"a": 2,
+"b": 3,
 "dur": 0.7,
-"at": 14.97
+"at": 5.19
 },
 {
-"a": 7,
-"b": 8,
+"a": 3,
+"b": 4,
 "dur": 0.7,
-"at": 16.76
+"at": 6.98
 }
 ],
-"t0": 85.632,
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 94.812,
+"t1": 102.392,
+"beat": 5,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/newspaper_man.jpg",
+"asset": "newspaper_man",
+"x": 0.5,
+"y": 0.58,
+"w": 0.4,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "EVERY STEP CAN STILL BE CHECKED",
+"x": 0.5,
+"y": 0.2,
+"w": 0.5,
+"rot": -4,
+"mustard": true,
+"at": 1.42
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 102.392,
 "t1": 106.079,
-"beat": 5
+"beat": 5,
+"tr": "cut"
 },
 {
 "kind": "doc",
@@ -699,7 +1044,7 @@
 0.7984,
 0.344
 ],
-"at": 10.14
+"at": 3.16
 }
 ],
 "marks": [
@@ -719,51 +1064,62 @@
 "beat": 6
 },
 {
-"kind": "type",
-"lines": [
-"WAR REFUGEE BOARD",
-"Washington, November 1944",
-"an office of the President"
-],
-"size": 78,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "WAR REFUGEE BOARD",
-"at": 0.08
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/whitehouse_old.jpg",
+"asset": "whitehouse_old",
+"x": 0.5,
+"y": 0.45,
+"w": 0.5,
+"rot": -1.5,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "WAR REFUGEE BOARD",
+"x": 0.5,
+"y": 0.12,
+"w": 0.36,
+"rot": 0.0,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "NOVEMBER 1944",
+"x": 0.2,
+"y": 0.82,
+"w": 0.24,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.54
+},
+{
+"type": "stamp",
+"text": "TWO EYE-WITNESS REPORTS",
+"x": 0.62,
+"y": 0.84,
+"w": 0.46,
+"rot": -4,
+"mustard": false,
+"at": 8.92
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 111.129,
-"t1": 115.529,
-"beat": 6
-},
-{
-"kind": "type",
-"lines": [
-"\"THE GERMAN EXTERMINATION CAMPS",
-"OF AUSCHWITZ AND BIRKENAU\""
-],
-"size": 72,
-"marks": [],
-"t0": 115.529,
-"t1": 120.069,
-"beat": 6
-},
-{
-"kind": "type",
-"lines": [
-"\"TWO EYE-WITNESS",
-"REPORTS\""
-],
-"size": 110,
-"marks": [
-{
-"type": "circle",
-"words": "EYE-WITNESS",
-"at": 0.18
-}
-],
-"t0": 120.069,
 "t1": 122.634,
 "beat": 6
 },
@@ -819,32 +1175,47 @@
 "h": 1350,
 "pieces": [
 {
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/envelope.jpg",
+"asset": "envelope",
+"x": 0.5,
+"y": 0.42,
+"w": 0.34,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 0.0
+},
+{
 "type": "type",
 "text": "RUDOLF VRBA",
-"x": 0.3,
-"y": 0.4,
-"w": 0.3,
-"rot": -2,
-"pin": true,
-"size": 68,
+"x": 0.2,
+"y": 0.3,
+"w": 0.26,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
 "at": 1.68
 },
 {
 "type": "type",
 "text": "ALFR\u00c9D WETZLER",
-"x": 0.7,
-"y": 0.4,
-"w": 0.32,
-"rot": 2,
-"pin": true,
-"size": 68,
+"x": 0.8,
+"y": 0.3,
+"w": 0.28,
+"rot": 3,
+"pin": false,
+"size": 60,
+"enter": "right",
 "at": 2.84
 },
 {
 "type": "stamp",
 "text": "NOT THEIR NAMES YET",
 "x": 0.5,
-"y": 0.78,
+"y": 0.82,
 "w": 0.44,
 "rot": -4,
 "mustard": false,
@@ -852,6 +1223,9 @@
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 133.224,
 "t1": 142.507,
 "beat": 7
@@ -874,38 +1248,71 @@
 "beat": 8
 },
 {
-"kind": "type",
-"lines": [
-"WALTER ROSENBERG",
-"born 1924, Topo\u013e\u010dany"
-],
-"size": 88,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "WALTER ROSENBERG",
-"at": 0.08
-}
+"type": "photo",
+"src": "/home/user/footage/vrba/photos/vrba_school.jpg",
+"asset": "vrba_school",
+"x": 0.28,
+"y": 0.52,
+"w": 0.34,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"crop": [
+0.36,
+0.62,
+0.6,
+0.95
 ],
-"t0": 151.357,
-"t1": 154.557,
-"beat": 8
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"HE LIKED CHEMISTRY.",
-"HE WANTED TO STUDY."
-],
-"size": 86,
-"marks": [
+"type": "type",
+"text": "WALTER ROSENBERG",
+"x": 0.68,
+"y": 0.3,
+"w": 0.34,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
 {
-"type": "circle",
-"words": "STUDY.",
-"at": 2.4
+"type": "type",
+"text": "born 1924, Topo\u013e\u010dany",
+"x": 0.68,
+"y": 0.46,
+"w": 0.3,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 1.96
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/chemistry.jpg",
+"asset": "chemistry",
+"x": 0.72,
+"y": 0.72,
+"w": 0.32,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 3.86
 }
 ],
-"t0": 154.557,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 151.357,
 "t1": 158.749,
 "beat": 8
 },
@@ -936,32 +1343,67 @@
 "beat": 9
 },
 {
-"kind": "type",
-"lines": [
-"ANTI-JEWISH LAWS",
-"OF ITS OWN"
-],
-"size": 96,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "OF ITS OWN",
-"at": 0.78
-}
-],
-"t0": 165.679,
-"t1": 167.599,
-"beat": 9
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/newspaper_man.jpg",
+"asset": "newspaper_man",
+"x": 0.3,
+"y": 0.5,
+"w": 0.36,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"JEWISH CHILDREN",
-"PUSHED OUT OF SCHOOLS"
+"type": "stamp",
+"text": "ANTI-JEWISH LAWS",
+"x": 0.68,
+"y": 0.36,
+"w": 0.38,
+"rot": -4,
+"mustard": false,
+"at": 0.0
+},
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/classroom.jpg",
+"asset": "classroom",
+"x": 0.7,
+"y": 0.66,
+"w": 0.34,
+"rot": 2,
+"pin": false,
+"enter": "right",
+"at": 1.9
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/child2.jpg",
+"asset": "child2",
+"x": 0.88,
+"y": 0.7,
+"w": 0.14,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"drift": [
+0.05,
+0
 ],
-"size": 86,
-"marks": [],
-"t0": 167.599,
+"at": 2.96
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 165.679,
 "t1": 169.839,
 "beat": 9
 },
@@ -972,20 +1414,21 @@
 "pieces": [
 {
 "type": "type",
-"text": "WALTER\nNO LONGER ALLOWED\nAT HIS GYMNASIUM",
+"text": "WALTER: NO LONGER ALLOWED AT HIS GYMNASIUM",
 "x": 0.5,
-"y": 0.42,
-"w": 0.4,
-"rot": -1.5,
-"pin": true,
-"size": 68,
+"y": 0.4,
+"w": 0.56,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
 "at": 0.0
 },
 {
 "type": "stamp",
 "text": "EXCLUDED",
 "x": 0.5,
-"y": 0.82,
+"y": 0.7,
 "w": 0.3,
 "rot": -6,
 "mustard": false,
@@ -993,23 +1436,53 @@
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 169.839,
 "t1": 174.312,
-"beat": 9
+"beat": 9,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"MARCH 1942"
-],
-"size": 140,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "MARCH 1942",
-"at": 1.68
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco.jpg",
+"asset": "loco",
+"x": 0.62,
+"y": 0.55,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"drift": [
+-0.04,
+0
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "MARCH 1942",
+"x": 0.22,
+"y": 0.25,
+"w": 0.26,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 173.582,
 "t1": 181.002,
 "beat": 10
@@ -1092,35 +1565,109 @@
 "beat": 10
 },
 {
-"kind": "number",
-"text": "500 RM",
-"kicker": "PER PERSON, PAID TO GERMANY",
-"t0": 186.262,
-"t1": 189.882,
-"beat": 10
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_c.jpg",
+"asset": "loco_c",
+"x": 0.3,
+"y": 0.62,
+"w": 0.42,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+0.03,
+0
+],
+"at": 0.0
 },
 {
-"kind": "number",
+"type": "stamp",
+"text": "500 RM",
+"x": 0.72,
+"y": 0.36,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "PER PERSON, PAID TO GERMANY",
+"x": 0.72,
+"y": 0.56,
+"w": 0.36,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 1.94
+},
+{
+"type": "stamp",
 "text": "~58,000",
-"kicker": "SLOVAK JEWS, MARCH\u2013OCT 1942",
-"t0": 189.882,
+"x": 0.68,
+"y": 0.82,
+"w": 0.26,
+"rot": 4,
+"mustard": true,
+"at": 3.6
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 186.262,
 "t1": 196.823,
 "beat": 10
 },
 {
-"kind": "type",
-"lines": [
-"17 YEARS OLD.",
-"HE TRIED TO RUN."
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "RUN.",
-"at": 3.02
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/forest.jpg",
+"asset": "forest",
+"x": 0.5,
+"y": 0.5,
+"w": 0.9,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "17 YEARS OLD",
+"x": 0.2,
+"y": 0.18,
+"w": 0.24,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 1.24
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 196.093,
 "t1": 200.433,
 "beat": 11
@@ -1171,38 +1718,61 @@
 "beat": 11
 },
 {
-"kind": "type",
-"lines": [
-"ARRESTED AT THE BORDER",
-"\u2192 NOV\u00c1KY CAMP"
-],
-"size": 86,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "NOV\u00c1KY",
-"at": 2.06
-}
-],
-"t0": 204.213,
-"t1": 208.093,
-"beat": 11
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_b.jpg",
+"asset": "tower_b",
+"x": 0.3,
+"y": 0.5,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"ESCAPED ONCE.",
-"CAUGHT AGAIN."
-],
-"size": 100,
-"marks": [
+"type": "type",
+"text": "NOV\u00c1KY",
+"x": 0.62,
+"y": 0.3,
+"w": 0.18,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 2.44
+},
 {
-"type": "underline",
-"words": "CAUGHT AGAIN.",
-"at": 1.84
+"type": "stamp",
+"text": "ESCAPED ONCE",
+"x": 0.68,
+"y": 0.55,
+"w": 0.32,
+"rot": -5,
+"mustard": false,
+"at": 3.86
+},
+{
+"type": "stamp",
+"text": "CAUGHT AGAIN",
+"x": 0.66,
+"y": 0.78,
+"w": 0.32,
+"rot": 4,
+"mustard": false,
+"at": 5.62
 }
 ],
-"t0": 208.093,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 204.213,
 "t1": 211.942,
 "beat": 11
 },
@@ -1271,19 +1841,39 @@
 "beat": 12
 },
 {
-"kind": "type",
-"lines": [
-"\"VOLUNTEER",
-"FOR FARM WORK\""
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "highlight",
-"words": "FARM WORK",
-"at": 1.76
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/farmhouse_b.jpg",
+"asset": "farmhouse_b",
+"x": 0.5,
+"y": 0.45,
+"w": 0.5,
+"rot": 1.5,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "\"VOLUNTEER FOR FARM WORK\"",
+"x": 0.5,
+"y": 0.86,
+"w": 0.5,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 1.0
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 220.692,
 "t1": 222.372,
 "beat": 12
@@ -1348,57 +1938,162 @@
 "beat": 12
 },
 {
-"kind": "type",
-"lines": [
-"END OF JUNE 1942"
-],
-"size": 130,
-"marks": [],
-"t0": 229.492,
-"t1": 233.432,
-"beat": 13
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/rails_b.jpg",
+"asset": "rails_b",
+"x": 0.5,
+"y": 0.55,
+"w": 0.7,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
 },
 {
-"kind": "number",
+"type": "type",
+"text": "END OF JUNE 1942",
+"x": 0.5,
+"y": 0.14,
+"w": 0.34,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 0.0
+},
+{
+"type": "stamp",
 "text": "44070",
-"kicker": "HIS PRISONER NUMBER",
-"t0": 233.432,
-"t1": 237.892,
-"beat": 13
+"x": 0.5,
+"y": 0.5,
+"w": 0.34,
+"rot": -5,
+"mustard": false,
+"at": 3.92
 },
 {
-"kind": "type",
-"lines": [
-"HE WAS EIGHTEEN."
-],
-"size": 120,
-"marks": [
-{
-"type": "underline",
-"words": "EIGHTEEN.",
-"at": 0.18
+"type": "type",
+"text": "AGE 18",
+"x": 0.82,
+"y": 0.8,
+"w": 0.14,
+"rot": 3,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 8.48
 }
 ],
-"t0": 237.892,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 229.492,
 "t1": 239.959,
 "beat": 13
 },
 {
-"kind": "type",
-"lines": [
-"THE OTHER MAN",
-"10 WEEKS EARLIER"
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "10 WEEKS",
-"at": 2.56
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco.jpg",
+"asset": "loco",
+"x": 0.3,
+"y": 0.6,
+"w": 0.46,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+0.035,
+0
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "10 WEEKS EARLIER",
+"x": 0.68,
+"y": 0.22,
+"w": 0.32,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 2.46
+},
+{
+"type": "type",
+"text": "ALFR\u00c9D WETZLER",
+"x": 0.7,
+"y": 0.42,
+"w": 0.32,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 4.08
+},
+{
+"type": "type",
+"text": "born 1918, Trnava \u00b7 age 24",
+"x": 0.68,
+"y": 0.6,
+"w": 0.4,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 4.96
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 239.229,
-"t1": 243.329,
+"t1": 248.589,
+"beat": 14
+},
+{
+"kind": "map",
+"view": [
+15.5,
+47.0,
+24.5,
+52.2
+],
+"spots": [
+{
+"id": "703",
+"label": "SLOVAKIA",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+17.59,
+48.38
+],
+"label": "Trnava",
+"dx": 1,
+"at": 0.0
+}
+],
+"routes": [],
+"t0": 248.589,
+"t1": 253.485,
 "beat": 14
 },
 {
@@ -1407,71 +2102,44 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "ALFR\u00c9D WETZLER",
-"x": 0.5,
-"y": 0.3,
-"w": 0.4,
-"rot": -1.5,
-"pin": true,
-"size": 68,
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/rails_c.jpg",
+"asset": "rails_c",
+"x": 0.26,
+"y": 0.5,
+"w": 0.32,
+"rot": -3,
+"pin": false,
+"enter": "left",
 "at": 0.0
 },
 {
 "type": "type",
-"text": "born 1918, Trnava",
-"x": 0.36,
-"y": 0.58,
-"w": 0.3,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 0.86
+"text": "\"ON APRIL 13, 1942, OUR GROUP,\nCONSISTING OF 1,000 MEN...\"",
+"x": 0.66,
+"y": 0.36,
+"w": 0.5,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
 },
 {
-"type": "type",
-"text": "age 24",
-"x": 0.68,
-"y": 0.62,
-"w": 0.16,
-"rot": -2,
-"pin": true,
-"size": 68,
-"at": 3.52
+"type": "stamp",
+"text": "1,000",
+"x": 0.66,
+"y": 0.7,
+"w": 0.22,
+"rot": -5,
+"mustard": false,
+"at": 4.06
 }
 ],
 "strings": [],
-"t0": 243.329,
-"t1": 248.589,
-"beat": 14
-},
-{
-"kind": "type",
-"lines": [
-"HIS JOURNEY,",
-"IN A FEW FLAT SENTENCES"
-],
-"size": 86,
-"marks": [],
-"t0": 248.589,
-"t1": 253.485,
-"beat": 14
-},
-{
-"kind": "type",
-"lines": [
-"\"ON APRIL 13, 1942,",
-"OUR GROUP, CONSISTING OF",
-"1,000 MEN...\""
-],
-"size": 76,
-"marks": [
-{
-"type": "underline",
-"words": "1,000 MEN",
-"at": 4.16
-}
-],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 252.755,
 "t1": 257.875,
 "beat": 15
@@ -1536,237 +2204,339 @@
 "beat": 15
 },
 {
-"kind": "type",
-"lines": [
-"SOME CARS",
-"UNCOUPLED ON THE WAY"
-],
-"size": 90,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "UNCOUPLED",
-"at": 0.98
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_b.jpg",
+"asset": "loco_b",
+"x": 0.62,
+"y": 0.45,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"drift": [
+-0.05,
+0
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "SOME CARS UNCOUPLED",
+"x": 0.26,
+"y": 0.24,
+"w": 0.32,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "COUNTED IN ROWS OF FIVE",
+"x": 0.3,
+"y": 0.72,
+"w": 0.36,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 3.52
+},
+{
+"type": "stamp",
+"text": "\"THERE WERE 643 OF US\"",
+"x": 0.62,
+"y": 0.84,
+"w": 0.46,
+"rot": -4,
+"mustard": false,
+"at": 5.26
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 268.515,
-"t1": 272.055,
-"beat": 15
-},
-{
-"kind": "type",
-"lines": [
-"COUNTED IN ROWS OF FIVE"
-],
-"size": 100,
-"marks": [],
-"t0": 272.055,
-"t1": 273.795,
-"beat": 15
-},
-{
-"kind": "type",
-"lines": [
-"\"THERE WERE",
-"643 OF US.\""
-],
-"size": 130,
-"marks": [
-{
-"type": "circle",
-"words": "643",
-"at": 0.08
-}
-],
-"t0": 273.795,
 "t1": 276.963,
 "beat": 15
 },
 {
-"kind": "number",
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/switchboard.jpg",
+"asset": "switchboard",
+"x": 0.5,
+"y": 0.62,
+"w": 0.44,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "stamp",
 "text": "28,600",
-"kicker": "WETZLER'S GROUP STARTS HERE",
+"x": 0.5,
+"y": 0.25,
+"w": 0.3,
+"rot": -4,
+"mustard": false,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "NUMBERS ONLY WENT UP",
+"x": 0.22,
+"y": 0.86,
+"w": 0.32,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 5.54
+},
+{
+"type": "type",
+"text": "NEVER USED TWICE",
+"x": 0.78,
+"y": 0.86,
+"w": 0.28,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 14.42
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 276.233,
-"t1": 286.433,
-"beat": 16
-},
-{
-"kind": "type",
-"lines": [
-"THE KEY TO",
-"EVERYTHING"
-],
-"size": 120,
-"marks": [
-{
-"type": "circle",
-"words": "EVERYTHING",
-"at": 0.48
-}
-],
-"t0": 286.433,
-"t1": 288.813,
-"beat": 16
-},
-{
-"kind": "type",
-"lines": [
-"NUMBERS ONLY WENT UP.",
-"NEVER USED TWICE."
-],
-"size": 84,
-"marks": [
-{
-"type": "underline",
-"words": "ONLY WENT UP.",
-"at": 0.88
-},
-{
-"type": "underline",
-"words": "NEVER USED TWICE.",
-"at": 1.94
-}
-],
-"t0": 288.813,
 "t1": 293.126,
 "beat": 16
 },
 {
-"kind": "type",
-"lines": [
-"\"AT THE TIME",
-"OF OUR ESCAPE...\""
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/envelope.jpg",
+"asset": "envelope",
+"x": 0.28,
+"y": 0.56,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "\"AT THE TIME OF OUR ESCAPE...\"",
+"x": 0.68,
+"y": 0.24,
+"w": 0.44,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "180,000",
+"x": 0.68,
+"y": 0.48,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 7.34
+},
+{
+"type": "type",
+"text": "28,600 \u2192 180,000",
+"x": 0.68,
+"y": 0.7,
+"w": 0.34,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 10.3
+}
 ],
-"size": 110,
-"marks": [],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 292.396,
-"t1": 299.376,
-"beat": 17
-},
-{
-"kind": "type",
-"lines": [
-"\"...THE NUMBER HAD RISEN",
-"UP TO 180,000\""
-],
-"size": 96,
-"marks": [
-{
-"type": "circle",
-"words": "180,000",
-"at": 0.46
-}
-],
-"t0": 299.376,
-"t1": 302.716,
-"beat": 17
-},
-{
-"kind": "type",
-"lines": [
-"28,600 \u2192 180,000"
-],
-"size": 120,
-"marks": [
-{
-"type": "underline",
-"words": "180,000",
-"at": 0.88
-}
-],
-"t0": 302.716,
-"t1": 307.396,
-"beat": 17
-},
-{
-"kind": "type",
-"lines": [
-"ONLY THE",
-"REGISTERED"
-],
-"size": 120,
-"marks": [
-{
-"type": "underline",
-"words": "REGISTERED",
-"at": 0.9
-}
-],
-"t0": 307.396,
 "t1": 309.496,
 "beat": 17
 },
 {
-"kind": "type",
-"lines": [
-"MOST WERE NEVER",
-"GIVEN A NUMBER"
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "NEVER",
-"at": 1.18
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/de_mass.jpg",
+"asset": "de_mass",
+"x": 0.5,
+"y": 0.44,
+"w": 0.5,
+"rot": -1.5,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "MOST: NEVER GIVEN A NUMBER",
+"x": 0.5,
+"y": 0.84,
+"w": 0.5,
+"rot": -4,
+"mustard": false,
+"at": 1.08
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 309.496,
 "t1": 313.548,
-"beat": 17
+"beat": 17,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"TWO YOUNG MEN.",
-"TWO YEARS INSIDE."
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "TWO YEARS",
-"at": 2.16
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wire_b.jpg",
+"asset": "wire_b",
+"x": 0.5,
+"y": 0.75,
+"w": 1.0,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.3,
+1.0,
+0.7
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "TWO YOUNG MEN",
+"x": 0.3,
+"y": 0.3,
+"w": 0.28,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "TWO YEARS INSIDE",
+"x": 0.7,
+"y": 0.36,
+"w": 0.3,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 2.06
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 312.818,
-"t1": 318.958,
+"t1": 316.498,
 "beat": 18
 },
 {
-"kind": "type",
-"lines": [
-"WHAT THEY WERE",
-"UP AGAINST"
-],
-"size": 110,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "UP AGAINST",
-"at": 0.7
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_e.jpg",
+"asset": "tower_e",
+"x": 0.2,
+"y": 0.5,
+"w": 0.24,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/searchlight.jpg",
+"asset": "searchlight",
+"x": 0.5,
+"y": 0.35,
+"w": 0.22,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "top",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/mgun.jpg",
+"asset": "mgun",
+"x": 0.8,
+"y": 0.55,
+"w": 0.32,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 3.06
 }
 ],
-"t0": 318.958,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 316.498,
 "t1": 321.614,
-"beat": 18
-},
-{
-"kind": "type",
-"lines": [
-"A ROUGH GROUND PLAN",
-"drawn from memory"
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "drawn from memory",
-"at": 4.14
-}
-],
-"t0": 320.884,
-"t1": 326.084,
-"beat": 19
+"beat": 18,
+"tr": "cut"
 },
 {
 "kind": "doc",
@@ -1785,7 +2555,7 @@
 1,
 0.57
 ],
-"at": 0.16
+"at": 5.36
 }
 ],
 "marks": [
@@ -1797,7 +2567,7 @@
 0.3427,
 0.1258
 ],
-"at": 4.04
+"at": 9.24
 },
 {
 "type": "circle",
@@ -1807,10 +2577,10 @@
 0.84,
 0.425
 ],
-"at": 7.82
+"at": 13.02
 }
 ],
-"t0": 326.084,
+"t0": 320.884,
 "t1": 337.49,
 "beat": 19
 },
@@ -1849,58 +2619,141 @@
 "tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"\"A DENSE NETTING OF",
-"HIGH-TENSION WIRES\""
-],
-"size": 96,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "highlight",
-"words": "HIGH-TENSION",
-"at": 0.88
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wire.jpg",
+"asset": "wire",
+"x": 0.5,
+"y": 0.5,
+"w": 1.0,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"crop": [
+0.0,
+0.2,
+1.0,
+0.8
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "\"A DENSE NETTING OF HIGH-TENSION WIRES\"",
+"x": 0.5,
+"y": 0.14,
+"w": 0.56,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 0.0
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 341.9,
 "t1": 344.4,
 "beat": 20
 },
 {
-"kind": "type",
-"lines": [
-"TOWERS EVERY 150 M",
-"MACHINE GUNS \u00b7 SEARCHLIGHTS"
-],
-"size": 80,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "MACHINE GUNS",
-"at": 2.4
-}
-],
-"t0": 344.4,
-"t1": 349.0,
-"beat": 20
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower.jpg",
+"asset": "tower",
+"x": 0.2,
+"y": 0.5,
+"w": 0.26,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"\"ANSWERED BY",
-"A STREAM OF BULLETS\""
-],
-"size": 100,
-"marks": [
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/mgun_b.jpg",
+"asset": "mgun_b",
+"x": 0.52,
+"y": 0.6,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 2.3
+},
 {
-"type": "circle",
-"words": "BULLETS",
-"at": 3.4
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/searchlight0.jpg",
+"asset": "searchlight0",
+"x": 0.82,
+"y": 0.4,
+"w": 0.26,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 3.12
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 344.4,
+"t1": 349.0,
+"beat": 20,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/mgun.jpg",
+"asset": "mgun",
+"x": 0.6,
+"y": 0.55,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "\"A STREAM OF BULLETS\"",
+"x": 0.32,
+"y": 0.3,
+"w": 0.42,
+"rot": -5,
+"mustard": false,
+"at": 2.72
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 349.0,
 "t1": 355.09,
-"beat": 20
+"beat": 20,
+"tr": "cut"
 },
 {
 "kind": "board",
@@ -1911,448 +2764,185 @@
 "type": "type",
 "text": "THE SMALL CHAIN",
 "x": 0.5,
-"y": 0.5,
-"w": 0.3,
-"rot": -1,
-"size": 60,
+"y": 0.52,
+"w": 0.2,
+"rot": 0.0,
+"pin": false,
+"size": 54,
 "at": 0.0
 },
 {
-"type": "type",
-"text": "THE BIG OR OUTER CHAIN\n~2 km out",
-"x": 0.5,
-"y": 0.12,
-"w": 0.42,
-"rot": 1.5,
-"size": 60,
-"enter": "top",
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.647,
+"y": 0.617,
+"w": 0.07,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.438,
+"y": 0.75,
+"w": 0.07,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.353,
+"y": 0.423,
+"w": 0.07,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.562,
+"y": 0.29,
+"w": 0.07,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.9,
+"y": 0.5,
+"w": 0.06,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
 "at": 6.06
 },
 {
-"type": "type",
-"text": "BY DAY:\nguards move out",
-"x": 0.15,
-"y": 0.4,
-"w": 0.22,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.699,
+"y": 0.83,
+"w": 0.06,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 6.06
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.298,
+"y": 0.828,
+"w": 0.06,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 6.28
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.1,
+"y": 0.501,
+"w": 0.06,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 6.28
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.3,
+"y": 0.171,
+"w": 0.06,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 6.64
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.701,
+"y": 0.172,
+"w": 0.06,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 6.64
+},
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/ss_march.jpg",
+"asset": "ss_march",
+"x": 0.5,
+"y": 0.88,
+"w": 0.14,
+"rot": 2,
+"pin": false,
+"enter": "bottom",
 "at": 9.9
 },
 {
 "type": "type",
-"text": "FIELDS &\nWORKSHOPS",
-"x": 0.85,
-"y": 0.42,
-"w": 0.2,
+"text": "FIELDS & WORKSHOPS",
+"x": 0.78,
+"y": 0.16,
+"w": 0.22,
 "rot": 2,
-"pin": true,
-"size": 68,
+"pin": false,
+"size": 60,
+"enter": "right",
 "at": 13.68
-},
-{
-"type": "type",
-"text": "AT NIGHT:\neveryone back inside",
-"x": 0.17,
-"y": 0.82,
-"w": 0.28,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 16.6
 },
 {
 "type": "stamp",
 "text": "CURRENT ON",
-"x": 0.78,
-"y": 0.84,
-"w": 0.28,
+"x": 0.5,
+"y": 0.3,
+"w": 0.24,
 "rot": -6,
 "mustard": false,
 "at": 20.24
 }
 ],
-"strings": [
-{
-"a": 0,
-"b": 1,
-"dur": 0.7,
-"at": 6.31
-},
-{
-"a": 2,
-"b": 1,
-"dur": 0.7,
-"at": 10.15
-},
-{
-"a": 4,
-"b": 0,
-"dur": 0.7,
-"at": 16.7
-}
-],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 354.36,
 "t1": 377.001,
 "beat": 21
-},
-{
-"kind": "type",
-"lines": [
-"THE RULE",
-"THAT MATTERS"
-],
-"size": 120,
-"marks": [
-{
-"type": "underline",
-"words": "THAT MATTERS",
-"at": 2.28
-}
-],
-"t0": 376.271,
-"t1": 380.591,
-"beat": 22
-},
-{
-"kind": "type",
-"lines": [
-"MISSING AT ROLL CALL",
-"\u2192 SIRENS",
-"\u2192 OUTER CHAIN STAYS UP"
-],
-"size": 80,
-"marks": [
-{
-"type": "underline",
-"words": "SIRENS",
-"at": 2.44
-}
-],
-"t0": 380.591,
-"t1": 388.631,
-"beat": 22
-},
-{
-"kind": "type",
-"lines": [
-"\"FOR THREE DAYS",
-"AND NIGHTS\""
-],
-"size": 120,
-"marks": [
-{
-"type": "circle",
-"words": "THREE DAYS",
-"at": 0.08
-}
-],
-"t0": 388.631,
-"t1": 394.831,
-"beat": 22
-},
-{
-"kind": "type",
-"lines": [
-"\"THE FOLLOWING NIGHT",
-"THE OUTER GUARD",
-"IS WITHDRAWN\""
-],
-"size": 86,
-"marks": [
-{
-"type": "highlight",
-"words": "WITHDRAWN",
-"at": 2.16
-}
-],
-"t0": 394.831,
-"t1": 398.99,
-"beat": 22
-},
-{
-"kind": "type",
-"lines": [
-"READ THAT AGAIN."
-],
-"size": 120,
-"marks": [],
-"t0": 398.26,
-"t1": 401.5,
-"beat": 23
-},
-{
-"kind": "number",
-"text": "3",
-"kicker": "DAYS",
-"t0": 401.5,
-"t1": 402.72,
-"beat": 23
-},
-{
-"kind": "type",
-"lines": [
-"3 FULL DAYS",
-"WITHOUT BEING FOUND"
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "WITHOUT BEING FOUND",
-"at": 4.78
-}
-],
-"t0": 402.72,
-"t1": 405.28,
-"beat": 23
-},
-{
-"kind": "type",
-"lines": [
-"\u2192 THE RING OPENS",
-"BY ITSELF"
-],
-"size": 110,
-"marks": [
-{
-"type": "circle",
-"words": "OPENS",
-"at": 3.78
-}
-],
-"t0": 405.28,
-"t1": 411.679,
-"beat": 23
-},
-{
-"kind": "type",
-"lines": [
-"ALMOST NO ONE",
-"MANAGED IT"
-],
-"size": 110,
-"marks": [
-{
-"type": "underline",
-"words": "NO ONE",
-"at": 1.18
-}
-],
-"t0": 410.949,
-"t1": 418.729,
-"beat": 24
-},
-{
-"kind": "type",
-"lines": [
-"\"BROUGHT BACK",
-"DEAD OR ALIVE\""
-],
-"size": 110,
-"marks": [
-{
-"type": "circle",
-"words": "DEAD OR ALIVE",
-"at": 1.1
-}
-],
-"t0": 418.729,
-"t1": 427.589,
-"beat": 24
-},
-{
-"kind": "type",
-"lines": [
-"\"WE ARE THE ONLY TWO",
-"WHO WERE LUCKY ENOUGH",
-"TO SAVE OURSELVES\""
-],
-"size": 80,
-"marks": [
-{
-"type": "highlight",
-"words": "ONLY TWO",
-"at": 0.08
-}
-],
-"t0": 427.589,
-"t1": 431.944,
-"beat": 24
-},
-{
-"kind": "type",
-"lines": [
-"WHY WOULD THEY",
-"EVEN TRY?"
-],
-"size": 120,
-"marks": [
-{
-"type": "circle",
-"words": "TRY?",
-"at": 4.72
-}
-],
-"t0": 431.214,
-"t1": 436.834,
-"beat": 25
-},
-{
-"kind": "type",
-"lines": [
-"WHAT DID",
-"THEY KNOW?"
-],
-"size": 120,
-"marks": [
-{
-"type": "underline",
-"words": "KNOW?",
-"at": 0.46
-}
-],
-"t0": 436.834,
-"t1": 441.354,
-"beat": 25
-},
-{
-"kind": "type",
-"lines": [
-"WHAT THEY DID",
-"INSIDE THE CAMP"
-],
-"size": 100,
-"marks": [],
-"t0": 441.354,
-"t1": 444.059,
-"beat": 25
-},
-{
-"kind": "type",
-"lines": [
-"AUGUST 1942"
-],
-"size": 130,
-"marks": [],
-"t0": 443.329,
-"t1": 450.709,
-"beat": 26
-},
-{
-"kind": "type",
-"lines": [
-"\"KANADA\""
-],
-"size": 150,
-"marks": [
-{
-"type": "circle",
-"words": "\"KANADA\"",
-"at": 0.48
-}
-],
-"t0": 450.709,
-"t1": 453.149,
-"beat": 26
-},
-{
-"kind": "type",
-"lines": [
-"SORTING WHAT PEOPLE",
-"BROUGHT ON THE TRAINS"
-],
-"size": 86,
-"marks": [
-{
-"type": "underline",
-"words": "BROUGHT",
-"at": 1.56
-}
-],
-"t0": 453.149,
-"t1": 457.589,
-"beat": 26
-},
-{
-"kind": "type",
-"lines": [
-"\"CANADA\":",
-"A LAND OF PLENTY"
-],
-"size": 110,
-"marks": [
-{
-"type": "underline",
-"words": "A LAND OF PLENTY",
-"at": 2.08
-}
-],
-"t0": 457.589,
-"t1": 461.477,
-"beat": 26
-},
-{
-"kind": "type",
-"lines": [
-"THE OLD RAILWAY PLATFORM",
-"between Auschwitz and Birkenau"
-],
-"size": 80,
-"marks": [
-{
-"type": "underline",
-"words": "PLATFORM",
-"at": 2.89
-}
-],
-"t0": 460.747,
-"t1": 467.337,
-"beat": 27
-},
-{
-"kind": "type",
-"lines": [
-"THE DOORS OPEN.",
-"THE SELECTIONS."
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "SELECTIONS.",
-"at": 2.18
-}
-],
-"t0": 467.337,
-"t1": 471.597,
-"beat": 27
-},
-{
-"kind": "number",
-"text": "200+",
-"kicker": "TRAINS HE SAID HE SAW",
-"t0": 471.597,
-"t1": 475.42,
-"beat": 27
-},
-{
-"kind": "type",
-"lines": [
-"HE STARTED",
-"TO COUNT."
-],
-"size": 130,
-"marks": [
-{
-"type": "circle",
-"words": "COUNT.",
-"at": 1.9
-}
-],
-"t0": 474.69,
-"t1": 477.47,
-"beat": 28
 },
 {
 "kind": "board",
@@ -2360,62 +2950,592 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "WHERE FROM?",
-"x": 0.2,
-"y": 0.3,
-"w": 0.2,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/siren.jpg",
+"asset": "siren",
+"x": 0.25,
+"y": 0.4,
+"w": 0.22,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
 "at": 0.0
 },
 {
 "type": "type",
-"text": "HOW MANY?",
+"text": "MISSING AT ROLL CALL",
+"x": 0.65,
+"y": 0.3,
+"w": 0.32,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 4.3
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/searchlight.jpg",
+"asset": "searchlight",
+"x": 0.68,
+"y": 0.62,
+"w": 0.26,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 7.88
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 376.271,
+"t1": 388.631,
+"beat": 22
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0020.png",
+"asset": "wrb_0020",
+"x": 0.32,
+"y": 0.46,
+"w": 0.34,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"crop": [
+0.05,
+0.08,
+0.95,
+0.5
+],
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "\"FOR THREE DAYS AND NIGHTS\"",
+"x": 0.68,
+"y": 0.4,
+"w": 0.44,
+"rot": -4,
+"mustard": false,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "\"THE FOLLOWING NIGHT THE OUTER GUARD IS WITHDRAWN\"",
+"x": 0.66,
+"y": 0.74,
+"w": 0.5,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 6.18
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 388.631,
+"t1": 398.99,
+"beat": 22,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_b.jpg",
+"asset": "planks_b",
+"x": 0.5,
+"y": 0.62,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "3 DAYS",
 "x": 0.5,
 "y": 0.24,
-"w": 0.2,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 3.22
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.12,
+"y": 0.5,
+"w": 0.12,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+-0.06,
+0
+],
+"at": 7.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_c.jpg",
+"asset": "tower_c",
+"x": 0.88,
+"y": 0.5,
+"w": 0.12,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"drift": [
+0.06,
+0
+],
+"at": 7.0
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 398.26,
+"t1": 411.679,
+"beat": 23
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_d.jpg",
+"asset": "tower_d",
+"x": 0.28,
+"y": 0.5,
+"w": 0.26,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "\"BROUGHT BACK DEAD OR ALIVE\"",
+"x": 0.7,
+"y": 0.4,
+"w": 0.4,
+"rot": -4,
+"mustard": false,
+"at": 7.76
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 410.949,
+"t1": 427.589,
+"beat": 24
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0022.png",
+"asset": "wrb_0022",
+"x": 0.5,
+"y": 0.44,
+"w": 0.46,
 "rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 1.52
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.4
+],
+"at": 0.0
 },
 {
 "type": "type",
-"text": "NUMBERED?",
-"x": 0.8,
+"text": "\"WE ARE THE ONLY TWO WHO WERE LUCKY ENOUGH\"",
+"x": 0.5,
+"y": 0.84,
+"w": 0.6,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 1.2
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 427.589,
+"t1": 431.944,
+"beat": 24,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wire_d.jpg",
+"asset": "wire_d",
+"x": 0.5,
+"y": 0.82,
+"w": 1.0,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.3,
+1.0,
+0.7
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "WHY TRY?",
+"x": 0.3,
 "y": 0.32,
 "w": 0.2,
-"rot": -1,
-"pin": true,
-"size": 68,
-"at": 3.62
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 4.62
 },
 {
 "type": "type",
-"text": "NOT NUMBERED?",
-"x": 0.36,
-"y": 0.66,
+"text": "WHAT DID THEY KNOW?",
+"x": 0.68,
+"y": 0.38,
+"w": 0.32,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 5.98
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 431.214,
+"t1": 444.059,
+"beat": 25
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/kanada_sort.jpg",
+"asset": "kanada_sort",
+"x": 0.5,
+"y": 0.46,
+"w": 0.66,
+"rot": -1,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "AUGUST 1942",
+"x": 0.16,
+"y": 0.12,
+"w": 0.2,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "\"KANADA\"",
+"x": 0.76,
+"y": 0.16,
+"w": 0.26,
+"rot": 5,
+"mustard": false,
+"at": 7.76
+},
+{
+"type": "type",
+"text": "SORTING THE BELONGINGS",
+"x": 0.5,
+"y": 0.88,
+"w": 0.34,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 9.8
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 443.329,
+"t1": 457.589,
+"beat": 26
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0004.png",
+"asset": "wrb_0004",
+"x": 0.5,
+"y": 0.46,
+"w": 0.4,
+"rot": 1.5,
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.6
+],
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "CANADA = A LAND OF PLENTY",
+"x": 0.5,
+"y": 0.84,
+"w": 0.44,
+"rot": -4,
+"mustard": false,
+"at": 1.98
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 457.589,
+"t1": 461.477,
+"beat": 26,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/rails.jpg",
+"asset": "rails",
+"x": 0.5,
+"y": 0.62,
+"w": 0.56,
+"rot": 1.5,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "THE OLD PLATFORM",
+"x": 0.25,
+"y": 0.2,
+"w": 0.26,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_d.jpg",
+"asset": "loco_d",
+"x": 0.75,
+"y": 0.42,
+"w": 0.4,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"drift": [
+-0.05,
+0
+],
+"at": 5.23
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 460.747,
+"t1": 470.717,
+"beat": 27
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_c.jpg",
+"asset": "loco_c",
+"x": 0.3,
+"y": 0.5,
+"w": 0.42,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+0.04,
+0
+],
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "200+ TRAINS",
+"x": 0.7,
+"y": 0.5,
+"w": 0.32,
+"rot": -5,
+"mustard": false,
+"at": 1.06
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 470.717,
+"t1": 475.42,
+"beat": 27,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/ledger.jpg",
+"asset": "ledger",
+"x": 0.5,
+"y": 0.5,
+"w": 0.34,
+"rot": -2,
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.0,
+1.0,
+0.6
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "WHERE FROM?",
+"x": 0.18,
+"y": 0.25,
+"w": 0.2,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 2.76
+},
+{
+"type": "type",
+"text": "HOW MANY?",
+"x": 0.82,
+"y": 0.25,
+"w": 0.18,
+"rot": 3,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 4.3
+},
+{
+"type": "type",
+"text": "NUMBERED OR NOT?",
+"x": 0.2,
+"y": 0.72,
 "w": 0.26,
 "rot": 2,
-"pin": true,
-"size": 68,
-"at": 4.62
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 6.18
 },
 {
 "type": "stamp",
 "text": "NO PAPER. MEMORY.",
-"x": 0.68,
-"y": 0.8,
-"w": 0.38,
+"x": 0.75,
+"y": 0.75,
+"w": 0.34,
 "rot": -5,
 "mustard": false,
-"at": 8.18
+"at": 10.96
 }
 ],
 "strings": [],
-"t0": 477.47,
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 474.69,
 "t1": 487.9,
 "beat": 28
 },
@@ -2462,54 +3582,58 @@
 }
 ],
 "t0": 487.17,
-"t1": 503.29,
-"beat": 29
-},
-{
-"kind": "type",
-"lines": [
-"\u2248 70 GIRLS ADMITTED.",
-"THE REST: KILLED."
-],
-"size": 90,
-"marks": [
-{
-"type": "underline",
-"words": "THE REST",
-"at": 2.62
-}
-],
-"t0": 503.29,
 "t1": 508.897,
 "beat": 29
 },
 {
-"kind": "type",
-"lines": [
-"1943: A NEW JOB"
-],
-"size": 120,
-"marks": [],
-"t0": 508.167,
-"t1": 512.247,
-"beat": 30
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/typist.jpg",
+"asset": "typist",
+"x": 0.3,
+"y": 0.55,
+"w": 0.36,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"REGISTRAR",
-"block clerk, Birkenau"
-],
-"size": 110,
-"marks": [
+"type": "type",
+"text": "1943: BLOCK REGISTRAR",
+"x": 0.7,
+"y": 0.24,
+"w": 0.32,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 4.06
+},
 {
-"type": "circle",
-"words": "REGISTRAR",
-"at": 0.08
+"type": "type",
+"text": "SAW LISTS \u00b7 HEARD NUMBERS",
+"x": 0.7,
+"y": 0.44,
+"w": 0.38,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 12.14
 }
 ],
-"t0": 512.247,
-"t1": 517.107,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 508.167,
+"t1": 522.807,
 "beat": 30
 },
 {
@@ -2518,136 +3642,185 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "MOVED MORE FREELY",
-"x": 0.28,
-"y": 0.3,
-"w": 0.3,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "photo",
+"src": "/home/user/footage/vrba/photos/album_barracks.jpg",
+"asset": "album_barracks",
+"x": 0.5,
+"y": 0.46,
+"w": 0.62,
+"rot": 1,
+"pin": false,
+"enter": "bottom",
 "at": 0.0
 },
 {
 "type": "type",
-"text": "SAW LISTS",
-"x": 0.72,
-"y": 0.28,
-"w": 0.2,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 3.2
-},
-{
-"type": "type",
-"text": "HEARD NUMBERS",
-"x": 0.3,
-"y": 0.68,
-"w": 0.26,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 4.44
-},
-{
-"type": "type",
-"text": "SAW THE TRUCKS",
-"x": 0.72,
-"y": 0.7,
-"w": 0.26,
-"rot": -1.5,
-"pin": true,
-"size": 68,
-"at": 7.94
+"text": "FROM HIS BLOCK: THE TRUCKS",
+"x": 0.5,
+"y": 0.86,
+"w": 0.4,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 2.24
 }
 ],
 "strings": [],
-"t0": 517.107,
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 522.807,
 "t1": 529.606,
-"beat": 30
+"beat": 30,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"WETZLER:",
-"THE SAME KIND OF JOB"
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "SAME",
-"at": 1.44
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/typewriters.jpg",
+"asset": "typewriters",
+"x": 0.3,
+"y": 0.6,
+"w": 0.42,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "WETZLER: THE SAME KIND OF JOB",
+"x": 0.66,
+"y": 0.2,
+"w": 0.44,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0023.png",
+"asset": "wrb_0023",
+"x": 0.7,
+"y": 0.55,
+"w": 0.36,
+"rot": 2,
+"pin": false,
+"enter": "right",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.4
+],
+"at": 3.58
+},
+{
+"type": "stamp",
+"text": "\"BLOCK RECORDERS\"",
+"x": 0.66,
+"y": 0.84,
+"w": 0.36,
+"rot": -5,
+"mustard": false,
+"at": 11.74
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 528.876,
-"t1": 538.376,
+"t1": 542.356,
 "beat": 31
 },
 {
-"kind": "type",
-"lines": [
-"\"SINCE THE TWO HAD",
-"HELD POSTS AS",
-"BLOCK RECORDERS\""
-],
-"size": 86,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "highlight",
-"words": "BLOCK RECORDERS",
-"at": 2.34
-}
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0000.png",
+"asset": "wrb_0000",
+"x": 0.3,
+"y": 0.5,
+"w": 0.3,
+"rot": -3,
+"pin": false,
+"enter": "left",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.6
 ],
-"t0": 538.376,
-"t1": 546.936,
-"beat": 31
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"AN EXACT,",
-"FIRST-HAND RECORD"
-],
-"size": 110,
-"marks": [
-{
-"type": "underline",
-"words": "FIRST-HAND",
-"at": 0.58
+"type": "stamp",
+"text": "AN EXACT, FIRST-HAND RECORD",
+"x": 0.66,
+"y": 0.5,
+"w": 0.46,
+"rot": -4,
+"mustard": false,
+"at": 4.56
 }
 ],
-"t0": 546.936,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 542.356,
 "t1": 553.083,
-"beat": 31
+"beat": 31,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"SOMETHING ELSE"
-],
-"size": 130,
-"marks": [],
-"t0": 552.353,
-"t1": 556.233,
-"beat": 32
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/lumber_stack.jpg",
+"asset": "lumber_stack",
+"x": 0.5,
+"y": 0.6,
+"w": 0.7,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"1943: FOUR NEW",
-"BUILDINGS IN BIRKENAU"
-],
-"size": 90,
-"marks": [
-{
-"type": "underline",
-"words": "FOUR",
-"at": 0.08
+"type": "type",
+"text": "1943: FOUR NEW BUILDINGS",
+"x": 0.5,
+"y": 0.16,
+"w": 0.4,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 3.86
 }
 ],
-"t0": 556.233,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 552.353,
 "t1": 560.993,
 "beat": 32
 },
@@ -2704,103 +3877,164 @@
 "beat": 32
 },
 {
-"kind": "type",
-"lines": [
-"WE WILL NOT SHOW",
-"WHAT HAPPENED INSIDE."
+"kind": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0012.png",
+"page": "wrb_0012",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.455,
+0.605,
+1,
+0.805
 ],
-"size": 96,
-"marks": [],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.655,
+0.695,
+0.86,
+0.715
+],
+"at": 9.36
+}
+],
+"cont": true,
 "t0": 570.685,
-"t1": 578.645,
-"beat": 33
-},
-{
-"kind": "type",
-"lines": [
-"THEY KNEW WHERE",
-"EVERY DOOR WAS."
-],
-"size": 100,
-"marks": [
-{
-"type": "underline",
-"words": "EVERY DOOR",
-"at": 1.4
-}
-],
-"t0": 578.645,
 "t1": 582.224,
-"beat": 33
+"beat": 33,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"EARLY 1944:",
-"CONSTRUCTION"
-],
-"size": 110,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "CONSTRUCTION",
-"at": 3.8
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/lumber_yard.jpg",
+"asset": "lumber_yard",
+"x": 0.3,
+"y": 0.55,
+"w": 0.42,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "EARLY 1944",
+"x": 0.72,
+"y": 0.2,
+"w": 0.2,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/rails_b.jpg",
+"asset": "rails_b",
+"x": 0.72,
+"y": 0.62,
+"w": 0.42,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 5.86
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 581.494,
-"t1": 587.374,
+"t1": 592.654,
 "beat": 34
 },
 {
-"kind": "type",
-"lines": [
-"A NEW RAIL LINE",
-"INTO BIRKENAU",
-"TO THE CREMATORIA"
-],
-"size": 86,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "INTO BIRKENAU",
-"at": 1.5
-}
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_c.jpg",
+"asset": "loco_c",
+"x": 0.5,
+"y": 0.55,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"drift": [
+-0.06,
+0
 ],
-"t0": 587.374,
-"t1": 596.174,
-"beat": 34
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"SOMETHING BIG",
-"WAS BEING PREPARED."
-],
-"size": 100,
-"marks": [
-{
-"type": "underline",
-"words": "BIG",
-"at": 0.34
+"type": "stamp",
+"text": "SOMETHING BIG",
+"x": 0.5,
+"y": 0.2,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 3.76
 }
 ],
-"t0": 596.174,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 592.654,
 "t1": 599.25,
-"beat": 34
+"beat": 34,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"\"HUNGARIAN SALAMI\""
-],
-"size": 120,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "SALAMI",
-"at": 6.96
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/de_soldiers.jpg",
+"asset": "de_soldiers",
+"x": 0.3,
+"y": 0.5,
+"w": 0.42,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "\"HUNGARIAN SALAMI\"",
+"x": 0.7,
+"y": 0.45,
+"w": 0.4,
+"rot": -5,
+"mustard": false,
+"at": 6.86
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 598.52,
 "t1": 607.28,
 "beat": 35
@@ -2826,21 +4060,13 @@
 19.04,
 47.5
 ],
-"label": "Budapest",
+"label": "~800,000 Jews",
 "dx": 1,
-"at": 0.42
+"at": 4.4
 }
 ],
 "routes": [],
 "t0": 607.28,
-"t1": 611.6,
-"beat": 35
-},
-{
-"kind": "number",
-"text": "~800,000",
-"kicker": "JEWS IN HUNGARY",
-"t0": 611.6,
 "t1": 614.473,
 "beat": 35
 },
@@ -2850,161 +4076,240 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "WHAT MANY RETELLINGS GET WRONG",
-"x": 0.5,
-"y": 0.3,
-"w": 0.6,
-"rot": -1,
-"size": 66,
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0024.png",
+"asset": "wrb_0024",
+"x": 0.3,
+"y": 0.48,
+"w": 0.4,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.55
+],
 "at": 0.0
 },
 {
 "type": "stamp",
 "text": "CORRECTION",
-"x": 0.5,
-"y": 0.66,
-"w": 0.4,
+"x": 0.72,
+"y": 0.3,
+"w": 0.3,
 "rot": -5,
 "mustard": false,
 "at": 2.26
+},
+{
+"type": "type",
+"text": "\u2014 Randolph Braham, Miroslav K\u00e1rn\u00fd",
+"x": 0.7,
+"y": 0.7,
+"w": 0.4,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 9.64
+},
+{
+"type": "type",
+"text": "NEVER MENTIONS HUNGARY'S JEWS",
+"x": 0.7,
+"y": 0.55,
+"w": 0.4,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 12.44
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 613.743,
-"t1": 617.183,
-"beat": 36
-},
-{
-"kind": "type",
-"lines": [
-"THE REPORT NEVER MENTIONS",
-"HUNGARY'S JEWS"
-],
-"size": 84,
-"marks": [
-{
-"type": "circle",
-"words": "NEVER",
-"at": 9.1
-}
-],
-"t0": 617.183,
-"t1": 621.323,
-"beat": 36
-},
-{
-"kind": "type",
-"lines": [
-"HISTORIANS:",
-"RANDOLPH BRAHAM",
-"MIROSLAV K\u00c1RN\u00dd"
-],
-"size": 86,
-"marks": [],
-"t0": 621.323,
 "t1": 627.783,
 "beat": 36
 },
 {
-"kind": "type",
-"lines": [
-"THE WARNING ABOUT HUNGARY:",
-"SPOKEN, NOT WRITTEN"
-],
-"size": 80,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "SPOKEN",
-"at": 2.28
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/phone_op.jpg",
+"asset": "phone_op",
+"x": 0.3,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "SPOKEN, NOT WRITTEN",
+"x": 0.68,
+"y": 0.5,
+"w": 0.4,
+"rot": -4,
+"mustard": false,
+"at": 2.18
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 627.783,
 "t1": 633.275,
-"beat": 36
+"beat": 36,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"SPRING 1944"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wire.jpg",
+"asset": "wire",
+"x": 0.5,
+"y": 0.8,
+"w": 1.0,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.3,
+1.0,
+0.7
 ],
-"size": 130,
-"marks": [],
-"t0": 632.545,
-"t1": 638.805,
-"beat": 37
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"GET OUT",
-"OR DIE TRYING"
-],
-"size": 120,
-"marks": [
+"type": "type",
+"text": "SPRING 1944",
+"x": 0.2,
+"y": 0.2,
+"w": 0.2,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
 {
-"type": "circle",
-"words": "OR DIE TRYING",
-"at": 1.18
+"type": "stamp",
+"text": "GET OUT OR DIE TRYING",
+"x": 0.55,
+"y": 0.42,
+"w": 0.48,
+"rot": -4,
+"mustard": false,
+"at": 7.34
+},
+{
+"type": "type",
+"text": "AND A PARTNER",
+"x": 0.78,
+"y": 0.66,
+"w": 0.22,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 9.04
 }
 ],
-"t0": 638.805,
-"t1": 641.605,
-"beat": 37
-},
-{
-"kind": "type",
-"lines": [
-"A PARTNER",
-"WHO DECIDED THE SAME"
-],
-"size": 96,
-"marks": [],
-"t0": 641.605,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 632.545,
 "t1": 644.763,
 "beat": 37
 },
 {
-"kind": "type",
-"lines": [
-"THEY HAD WATCHED",
-"OTHERS TRY"
-],
-"size": 110,
-"marks": [],
-"t0": 644.033,
-"t1": 648.253,
-"beat": 38
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wire_c.jpg",
+"asset": "wire_c",
+"x": 0.25,
+"y": 0.55,
+"w": 0.42,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"JANUARY 1944",
-"CHARLES UNGLICK",
-"a French prisoner"
-],
-"size": 86,
-"marks": [
+"type": "type",
+"text": "JANUARY 1944",
+"x": 0.68,
+"y": 0.2,
+"w": 0.22,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 4.2
+},
 {
-"type": "underline",
-"words": "CHARLES UNGLICK",
-"at": 2.96
+"type": "type",
+"text": "CHARLES UNGLICK, a French prisoner",
+"x": 0.68,
+"y": 0.38,
+"w": 0.44,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 7.08
+},
+{
+"type": "stamp",
+"text": "THE PLAN FELL APART",
+"x": 0.68,
+"y": 0.6,
+"w": 0.4,
+"rot": -5,
+"mustard": false,
+"at": 9.98
+},
+{
+"type": "stamp",
+"text": "KILLED",
+"x": 0.68,
+"y": 0.82,
+"w": 0.24,
+"rot": 4,
+"mustard": false,
+"at": 13.66
 }
 ],
-"t0": 648.253,
-"t1": 649.933,
-"beat": 38
-},
-{
-"kind": "type",
-"lines": [
-"THE PLAN FELL APART."
-],
-"size": 100,
-"marks": [],
-"t0": 649.933,
-"t1": 656.153,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 644.033,
+"t1": 662.285,
 "beat": 38
 },
 {
@@ -3013,45 +4318,33 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "UNGLICK TRIED ALONE",
-"x": 0.5,
-"y": 0.35,
-"w": 0.46,
-"rot": -1.5,
-"size": 70,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_d.jpg",
+"asset": "tower_d",
+"x": 0.2,
+"y": 0.5,
+"w": 0.2,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
 "at": 0.0
 },
 {
 "type": "stamp",
-"text": "KILLED",
-"x": 0.5,
-"y": 0.7,
-"w": 0.32,
-"rot": -6,
+"text": "USE THE RULE AGAINST THE SS",
+"x": 0.6,
+"y": 0.45,
+"w": 0.52,
+"rot": -4,
 "mustard": false,
-"at": 1.54
+"at": 2.32
 }
 ],
 "strings": [],
-"t0": 656.153,
-"t1": 662.285,
-"beat": 38
-},
-{
-"kind": "type",
-"lines": [
-"USE THE RULE",
-"AGAINST THE SS"
-],
-"size": 110,
-"marks": [
-{
-"type": "underline",
-"words": "AGAINST THE SS",
-"at": 2.42
-}
-],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 661.555,
 "t1": 665.495,
 "beat": 39
@@ -3091,26 +4384,19 @@
 0.852
 ],
 "at": 3.92
+},
+{
+"type": "circle",
+"box": [
+0.28,
+0.82,
+0.71,
+0.852
+],
+"at": 6.36
 }
 ],
 "t0": 665.495,
-"t1": 671.775,
-"beat": 39
-},
-{
-"kind": "type",
-"lines": [
-"\"MEXICO\""
-],
-"size": 150,
-"marks": [
-{
-"type": "circle",
-"words": "\"MEXICO\"",
-"at": 0.08
-}
-],
-"t0": 671.775,
 "t1": 673.355,
 "beat": 39
 },
@@ -3120,49 +4406,121 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "TIMBER FOR\nNEW BARRACKS",
-"x": 0.3,
-"y": 0.32,
-"w": 0.3,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_a.jpg",
+"asset": "planks_a",
+"x": 0.45,
+"y": 0.58,
+"w": 0.62,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
 "at": 0.0
 },
 {
 "type": "type",
-"text": "A HOLLOW SPACE\nINSIDE THE PILE",
-"x": 0.66,
-"y": 0.6,
+"text": "TIMBER FOR NEW BARRACKS",
+"x": 0.25,
+"y": 0.16,
 "w": 0.34,
-"rot": 1.5,
-"pin": true,
-"size": 68,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "A HOLLOW SPACE INSIDE",
+"x": 0.72,
+"y": 0.84,
+"w": 0.4,
+"rot": -4,
+"mustard": false,
 "at": 3.78
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 673.355,
 "t1": 681.714,
 "beat": 39
 },
 {
-"kind": "type",
-"lines": [
-"SIMPLE.",
-"TERRIFYING."
-],
-"size": 130,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "TERRIFYING.",
-"at": 2.08
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_b.jpg",
+"asset": "planks_b",
+"x": 0.5,
+"y": 0.6,
+"w": 0.56,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "1. SLIP IN BY DAY",
+"x": 0.2,
+"y": 0.18,
+"w": 0.26,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 3.38
+},
+{
+"type": "type",
+"text": "2. LIE STILL WHILE THE CAMP SEARCHES",
+"x": 0.5,
+"y": 0.88,
+"w": 0.5,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 7.46
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/sl_man.jpg",
+"asset": "sl_man",
+"x": 0.82,
+"y": 0.2,
+"w": 0.18,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 9.42
+},
+{
+"type": "stamp",
+"text": "3. WAIT OUT 3 DAYS",
+"x": 0.2,
+"y": 0.5,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 10.68
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 680.984,
-"t1": 684.384,
+"t1": 694.821,
 "beat": 40
 },
 {
@@ -3171,85 +4529,104 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "1. SLIP INTO THE\nWOODPILE BY DAY",
-"x": 0.22,
-"y": 0.3,
-"w": 0.32,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/dogmen.jpg",
+"asset": "dogmen",
+"x": 0.5,
+"y": 0.55,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.22,
+0.25,
+0.72,
+0.75
+],
 "at": 0.0
 },
 {
-"type": "type",
-"text": "2. LIE THERE WHILE\nTHE CAMP SEARCHES",
-"x": 0.6,
-"y": 0.45,
-"w": 0.34,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 4.06
-},
-{
-"type": "type",
-"text": "3. WAIT OUT\nTHE 3 DAYS",
-"x": 0.3,
-"y": 0.75,
-"w": 0.3,
-"rot": -1,
-"pin": true,
-"size": 68,
-"at": 7.28
+"type": "stamp",
+"text": "THE DOGS",
+"x": 0.2,
+"y": 0.2,
+"w": 0.22,
+"rot": -5,
+"mustard": false,
+"at": 0.96
 }
 ],
-"strings": [
-{
-"a": 0,
-"b": 1,
-"dur": 0.7,
-"at": 4.31
-},
-{
-"a": 1,
-"b": 2,
-"dur": 0.7,
-"at": 7.68
-}
-],
-"t0": 684.384,
-"t1": 694.821,
-"beat": 40
-},
-{
-"kind": "type",
-"lines": [
-"THE DOGS"
-],
-"size": 150,
-"marks": [
-{
-"type": "circle",
-"words": "DOGS",
-"at": 1.06
-}
-],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 694.091,
 "t1": 700.291,
 "beat": 41
 },
 {
-"kind": "type",
-"lines": [
-"A SOVIET PRISONER OF WAR",
-"GAVE THEM THE ANSWER"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/tobacco.jpg",
+"asset": "tobacco",
+"x": 0.3,
+"y": 0.5,
+"w": 0.36,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 3.24
+},
+{
+"type": "type",
+"text": "RUSSIAN TOBACCO",
+"x": 0.6,
+"y": 0.18,
+"w": 0.28,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 3.24
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/jerrycan.jpg",
+"asset": "jerrycan",
+"x": 0.78,
+"y": 0.4,
+"w": 0.2,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 4.5
+},
+{
+"type": "stamp",
+"text": "NO SCENT",
+"x": 0.6,
+"y": 0.78,
+"w": 0.26,
+"rot": -5,
+"mustard": false,
+"at": 8.4
+}
 ],
-"size": 84,
-"marks": [],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 700.291,
-"t1": 703.551,
-"beat": 41
+"t1": 710.645,
+"beat": 41,
+"tr": "cut"
 },
 {
 "kind": "board",
@@ -3258,69 +4635,35 @@
 "pieces": [
 {
 "type": "type",
-"text": "RUSSIAN TOBACCO",
-"x": 0.3,
-"y": 0.3,
-"w": 0.3,
-"rot": -2,
-"pin": true,
-"size": 68,
+"text": "7 APRIL 1944, A FRIDAY",
+"x": 0.5,
+"y": 0.16,
+"w": 0.36,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "top",
 "at": 0.0
 },
 {
-"type": "type",
-"text": "+ PETROL",
-"x": 0.7,
-"y": 0.34,
-"w": 0.24,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 1.24
-},
-{
-"type": "stamp",
-"text": "NO SCENT",
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_a.jpg",
+"asset": "planks_a",
 "x": 0.5,
-"y": 0.72,
-"w": 0.3,
-"rot": -5,
-"mustard": false,
-"at": 5.14
+"y": 0.62,
+"w": 0.56,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 6.22
 }
 ],
 "strings": [],
-"t0": 703.551,
-"t1": 710.645,
-"beat": 41
-},
-{
-"kind": "type",
-"lines": [
-"7 APRIL 1944",
-"a Friday"
-],
-"size": 120,
-"marks": [
-{
-"type": "underline",
-"words": "a Friday",
-"at": 3.12
-}
-],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 709.915,
-"t1": 715.555,
-"beat": 42
-},
-{
-"kind": "type",
-"lines": [
-"THEY WALK",
-"TO THE WOODPILE"
-],
-"size": 110,
-"marks": [],
-"t0": 715.555,
 "t1": 717.275,
 "beat": 42
 },
@@ -3330,306 +4673,517 @@
 "h": 1350,
 "pieces": [
 {
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_b.jpg",
+"asset": "planks_b",
+"x": 0.5,
+"y": 0.58,
+"w": 0.6,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
 "type": "type",
 "text": "BOLEK",
-"x": 0.3,
-"y": 0.32,
-"w": 0.2,
-"rot": -2,
-"pin": true,
-"size": 68,
+"x": 0.18,
+"y": 0.2,
+"w": 0.14,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
 "at": 2.0
 },
 {
 "type": "type",
 "text": "ADAMEK",
-"x": 0.7,
-"y": 0.32,
-"w": 0.22,
-"rot": 2,
-"pin": true,
-"size": 68,
+"x": 0.82,
+"y": 0.2,
+"w": 0.15,
+"rot": 3,
+"pin": false,
+"size": 60,
+"enter": "right",
 "at": 2.64
 },
 {
-"type": "type",
-"text": "THE PLANKS SLIDE\nBACK INTO PLACE",
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_b.jpg",
+"asset": "planks_b",
 "x": 0.5,
-"y": 0.68,
-"w": 0.36,
-"rot": -1,
-"pin": true,
-"size": 68,
+"y": 0.3,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "top",
+"crop": [
+0.0,
+0.0,
+1.0,
+0.5
+],
 "at": 3.54
+},
+{
+"type": "stamp",
+"text": "AS IF NOTHING HAD HAPPENED",
+"x": 0.5,
+"y": 0.9,
+"w": 0.44,
+"rot": -3,
+"mustard": false,
+"at": 8.26
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 717.275,
-"t1": 721.795,
-"beat": 42
-},
-{
-"kind": "type",
-"lines": [
-"AS IF NOTHING",
-"HAD HAPPENED"
-],
-"size": 110,
-"marks": [
-{
-"type": "underline",
-"words": "NOTHING",
-"at": 3.84
-}
-],
-"t0": 721.795,
 "t1": 727.958,
-"beat": 42
+"beat": 42,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"EVENING ROLL CALL:",
-"2 NUMBERS MISSING"
-],
-"size": 96,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "MISSING",
-"at": 2.94
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/siren.jpg",
+"asset": "siren",
+"x": 0.22,
+"y": 0.38,
+"w": 0.24,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 3.72
+},
+{
+"type": "type",
+"text": "ROLL CALL: 2 NUMBERS MISSING",
+"x": 0.66,
+"y": 0.2,
+"w": 0.44,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/searchlight0.jpg",
+"asset": "searchlight0",
+"x": 0.7,
+"y": 0.6,
+"w": 0.26,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 5.14
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 727.228,
-"t1": 730.968,
-"beat": 43
-},
-{
-"kind": "type",
-"lines": [
-"SIRENS.",
-"THE OUTER RING STAYS UP."
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "STAYS UP.",
-"at": 1.5
-}
-],
-"t0": 730.968,
 "t1": 734.288,
 "beat": 43
 },
 {
-"kind": "type",
-"lines": [
-"HUNDREDS OF SS",
-"AND DOGS SEARCH"
-],
-"size": 110,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "DOGS",
-"at": 0.96
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/de_moto.jpg",
+"asset": "de_moto",
+"x": 0.24,
+"y": 0.5,
+"w": 0.36,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/dogmen.jpg",
+"asset": "dogmen",
+"x": 0.75,
+"y": 0.6,
+"w": 0.4,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"crop": [
+0.22,
+0.25,
+0.72,
+0.75
+],
+"at": 0.86
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_a.jpg",
+"asset": "planks_a",
+"x": 0.5,
+"y": 0.82,
+"w": 0.28,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 3.6
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 734.288,
 "t1": 740.987,
-"beat": 43
+"beat": 43,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"8 APRIL 1944",
-"GESTAPO AUSCHWITZ \u2192 BERLIN",
-"2 PRISONERS ESCAPED"
-],
-"size": 84,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "GESTAPO",
-"at": 2.08
+"type": "photo",
+"src": "/home/user/footage/vrba/photos/telegram.jpg",
+"asset": "telegram",
+"x": 0.5,
+"y": 0.36,
+"w": 0.5,
+"rot": -1.5,
+"pin": false,
+"enter": "top",
+"crop": [
+0.0,
+0.0,
+1.0,
+0.45
+],
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/phone_op.jpg",
+"asset": "phone_op",
+"x": 0.2,
+"y": 0.7,
+"w": 0.26,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 3.96
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/switchboard.jpg",
+"asset": "switchboard",
+"x": 0.8,
+"y": 0.7,
+"w": 0.26,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 5.1
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 740.257,
-"t1": 744.237,
+"t1": 747.177,
 "beat": 44
 },
 {
-"kind": "map",
-"view": [
-15.5,
-47.0,
-24.5,
-52.2
-],
-"spots": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"id": "616",
-"label": "",
-"at": 0.22
-}
-],
-"pins": [
-{
-"ll": [
-19.2,
-50.03
-],
-"label": "Auschwitz",
-"dx": 1,
-"at": 1.22
-}
-],
-"routes": [
-{
-"pts": [
-[
-19.2,
-50.03
-],
-[
-18.0,
-51.2
-]
-],
-"dur": 0.8,
-"at": 0.08
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_b.jpg",
+"asset": "planks_b",
+"x": 0.5,
+"y": 0.62,
+"w": 0.6,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
 },
 {
-"pts": [
-[
-19.2,
-50.03
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/sl_man.jpg",
+"asset": "sl_man",
+"x": 0.15,
+"y": 0.4,
+"w": 0.2,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+0.03,
+0
 ],
-[
-21.0,
-50.6
-]
-],
-"dur": 0.8,
-"at": 0.08
-}
-],
-"t0": 744.237,
-"t1": 748.497,
-"beat": 44
+"at": 1.3
 },
 {
-"kind": "type",
-"lines": [
-"SOLDIERS AND DOGS",
-"PASSING CLOSE BY"
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/dogmen.jpg",
+"asset": "dogmen",
+"x": 0.85,
+"y": 0.42,
+"w": 0.24,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"crop": [
+0.22,
+0.25,
+0.72,
+0.75
 ],
-"size": 96,
-"marks": [],
-"t0": 748.497,
-"t1": 751.857,
-"beat": 44
+"drift": [
+-0.04,
+0
+],
+"at": 2.12
 },
 {
-"kind": "type",
-"lines": [
-"THEY DID NOT MOVE.",
-"THEY DID NOT SPEAK."
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "SPEAK.",
-"at": 1.68
+"type": "stamp",
+"text": "THEY DID NOT MOVE",
+"x": 0.5,
+"y": 0.15,
+"w": 0.36,
+"rot": -4,
+"mustard": false,
+"at": 5.02
 }
 ],
-"t0": 751.857,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 747.177,
 "t1": 755.427,
-"beat": 44
+"beat": 44,
+"tr": "cut"
 },
 {
-"kind": "number",
-"text": "1",
-"kicker": "NIGHT",
-"t0": 754.697,
-"t1": 758.077,
-"beat": 45
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_a.jpg",
+"asset": "planks_a",
+"x": 0.5,
+"y": 0.6,
+"w": 0.66,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
 },
 {
-"kind": "number",
-"text": "3",
-"kicker": "NIGHTS",
-"t0": 758.077,
-"t1": 762.077,
-"beat": 45
+"type": "stamp",
+"text": "NIGHT 1",
+"x": 0.2,
+"y": 0.2,
+"w": 0.2,
+"rot": -5,
+"mustard": false,
+"at": 0.8
 },
 {
-"kind": "type",
-"lines": [
-"IN THE DARK,",
-"LISTENING."
-],
-"size": 120,
-"marks": [
+"type": "stamp",
+"text": "NIGHT 2",
+"x": 0.5,
+"y": 0.18,
+"w": 0.2,
+"rot": 3,
+"mustard": false,
+"at": 2.24
+},
 {
-"type": "underline",
-"words": "LISTENING.",
-"at": 1.06
+"type": "stamp",
+"text": "NIGHT 3",
+"x": 0.8,
+"y": 0.2,
+"w": 0.2,
+"rot": -4,
+"mustard": false,
+"at": 3.36
+},
+{
+"type": "type",
+"text": "IN THE DARK, LISTENING",
+"x": 0.5,
+"y": 0.9,
+"w": 0.34,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 8.34
 }
 ],
-"t0": 762.077,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 754.697,
 "t1": 765.086,
 "beat": 45
 },
 {
-"kind": "type",
-"lines": [
-"10 APRIL 1944",
-"evening"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower.jpg",
+"asset": "tower",
+"x": 0.3,
+"y": 0.5,
+"w": 0.2,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+-0.08,
+0
 ],
-"size": 120,
-"marks": [],
-"t0": 764.356,
-"t1": 769.536,
-"beat": 46
+"at": 5.16
 },
 {
-"kind": "type",
-"lines": [
-"THE OUTER CHAIN",
-"IS CALLED OFF"
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/tower_e.jpg",
+"asset": "tower_e",
+"x": 0.7,
+"y": 0.5,
+"w": 0.2,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"drift": [
+0.07,
+0
 ],
-"size": 110,
-"marks": [
+"at": 6.78
+},
 {
-"type": "circle",
-"words": "CALLED OFF",
-"at": 1.7
+"type": "type",
+"text": "10 APRIL 1944, EVENING",
+"x": 0.5,
+"y": 0.14,
+"w": 0.38,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 0.0
 }
 ],
-"t0": 769.536,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 764.356,
 "t1": 772.676,
 "beat": 46
 },
 {
-"kind": "type",
-"lines": [
-"~9 P.M.:",
-"THEY CLIMB OUT"
-],
-"size": 110,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "CLIMB OUT",
-"at": 2.94
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_b.jpg",
+"asset": "planks_b",
+"x": 0.5,
+"y": 0.62,
+"w": 0.6,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_b.jpg",
+"asset": "planks_b",
+"x": 0.5,
+"y": 0.3,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "top",
+"crop": [
+0.0,
+0.0,
+1.0,
+0.5
+],
+"drift": [
+0.0,
+-0.12
+],
+"at": 1.48
+},
+{
+"type": "stamp",
+"text": "~9 P.M.",
+"x": 0.18,
+"y": 0.2,
+"w": 0.2,
+"rot": -5,
+"mustard": false,
+"at": 0.0
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 772.676,
 "t1": 777.645,
-"beat": 46
+"beat": 46,
+"tr": "cut"
 },
 {
 "kind": "map",
@@ -3683,24 +5237,6 @@
 }
 ],
 "t0": 776.915,
-"t1": 780.715,
-"beat": 47
-},
-{
-"kind": "type",
-"lines": [
-"\u2248130 KM",
-"MOUNTAINS \u00b7 A GUARDED BORDER"
-],
-"size": 86,
-"marks": [
-{
-"type": "underline",
-"words": "GUARDED BORDER",
-"at": 3.94
-}
-],
-"t0": 780.715,
 "t1": 786.315,
 "beat": 47
 },
@@ -3710,59 +5246,68 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "NO PAPERS",
-"x": 0.2,
-"y": 0.3,
-"w": 0.2,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/forest.jpg",
+"asset": "forest",
+"x": 0.5,
+"y": 0.55,
+"w": 0.8,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
 "at": 0.0
 },
 {
-"type": "type",
+"type": "stamp",
+"text": "NO PAPERS",
+"x": 0.2,
+"y": 0.2,
+"w": 0.22,
+"rot": -5,
+"mustard": false,
+"at": 0.0
+},
+{
+"type": "stamp",
 "text": "NO MONEY",
 "x": 0.5,
-"y": 0.25,
-"w": 0.2,
-"rot": 1.5,
-"pin": true,
-"size": 68,
+"y": 0.16,
+"w": 0.22,
+"rot": 3,
+"mustard": false,
 "at": 0.96
 },
 {
 "type": "type",
-"text": "ONE MAP:\nA PAGE FROM A\nCHILDREN'S ATLAS",
-"x": 0.78,
-"y": 0.4,
-"w": 0.28,
-"rot": -1,
-"pin": true,
-"size": 68,
+"text": "ONE MAP: A PAGE FROM A CHILDREN'S ATLAS",
+"x": 0.76,
+"y": 0.34,
+"w": 0.36,
+"rot": 4,
+"pin": false,
+"size": 60,
+"enter": "right",
 "at": 2.34
+},
+{
+"type": "type",
+"text": "WALK BY NIGHT, HIDE BY DAY",
+"x": 0.5,
+"y": 0.9,
+"w": 0.42,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 6.24
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 786.315,
-"t1": 792.575,
-"beat": 47
-},
-{
-"kind": "type",
-"lines": [
-"WALK BY NIGHT.",
-"HIDE BY DAY."
-],
-"size": 110,
-"marks": [
-{
-"type": "underline",
-"words": "HIDE",
-"at": 1.28
-}
-],
-"t0": 792.575,
 "t1": 796.186,
 "beat": 47
 },
@@ -3820,100 +5365,159 @@
 "beat": 48
 },
 {
-"kind": "type",
-"lines": [
-"13 APRIL:",
-"A KNOCK ON A DOOR"
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "A DOOR",
-"at": 5.18
-}
-],
-"t0": 799.036,
-"t1": 805.136,
-"beat": 48
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/farmhouse.jpg",
+"asset": "farmhouse",
+"x": 0.5,
+"y": 0.46,
+"w": 0.56,
+"rot": -1.5,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"A POLISH WOMAN",
-"FED THEM. HID THEM."
-],
-"size": 96,
-"marks": [
+"type": "type",
+"text": "13 APRIL: A KNOCK ON A DOOR",
+"x": 0.5,
+"y": 0.12,
+"w": 0.42,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 5.08
+},
 {
-"type": "underline",
-"words": "HID THEM.",
-"at": 2.42
+"type": "type",
+"text": "A POLISH WOMAN FED THEM, HID THEM",
+"x": 0.5,
+"y": 0.88,
+"w": 0.48,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 6.08
 }
 ],
-"t0": 805.136,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 799.036,
 "t1": 809.894,
 "beat": 48
 },
 {
-"kind": "type",
-"lines": [
-"16 APRIL:",
-"A GERMAN PATROL OPENS FIRE"
-],
-"size": 86,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "OPENS FIRE",
-"at": 3.56
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/pistol_hand.jpg",
+"asset": "pistol_hand",
+"x": 0.68,
+"y": 0.45,
+"w": 0.48,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "16 APRIL: A GERMAN PATROL",
+"x": 0.26,
+"y": 0.24,
+"w": 0.38,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "OPEN FIRE",
+"x": 0.28,
+"y": 0.55,
+"w": 0.26,
+"rot": -6,
+"mustard": false,
+"at": 3.46
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 809.164,
 "t1": 813.684,
 "beat": 49
 },
 {
-"kind": "type",
-"lines": [
-"THEY GOT AWAY."
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/forest.jpg",
+"asset": "forest",
+"x": 0.5,
+"y": 0.55,
+"w": 0.8,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"crop": [
+0.0,
+0.0,
+1.0,
+0.8
 ],
-"size": 120,
-"marks": [],
-"t0": 813.684,
-"t1": 816.024,
-"beat": 49
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"FEET SO SWOLLEN",
-"HE COULD BARELY",
-"PUT ON HIS SHOES"
-],
-"size": 86,
-"marks": [],
-"t0": 816.024,
-"t1": 820.204,
-"beat": 49
+"type": "stamp",
+"text": "THEY GOT AWAY",
+"x": 0.5,
+"y": 0.2,
+"w": 0.3,
+"rot": -4,
+"mustard": false,
+"at": 1.14
 },
 {
-"kind": "type",
-"lines": [
-"A PAIR OF",
-"SLIPPERS"
-],
-"size": 120,
-"marks": [
-{
-"type": "circle",
-"words": "SLIPPERS",
-"at": 1.94
+"type": "type",
+"text": "FEET SWOLLEN \u00b7 A PAIR OF SLIPPERS",
+"x": 0.5,
+"y": 0.88,
+"w": 0.46,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 8.36
 }
 ],
-"t0": 820.204,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 813.684,
 "t1": 823.968,
-"beat": 49
+"beat": 49,
+"tr": "cut"
 },
 {
 "kind": "map",
@@ -3975,46 +5579,110 @@
 "beat": 50
 },
 {
-"kind": "type",
-"lines": [
-"A PEASANT FAMILY",
-"TOOK THEM IN"
-],
-"size": 96,
-"marks": [],
-"t0": 830.218,
-"t1": 833.798,
-"beat": 50
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/farmhouse_c.jpg",
+"asset": "farmhouse_c",
+"x": 0.3,
+"y": 0.46,
+"w": 0.4,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"DR. POLLACK",
-"a Jewish doctor, \u010cadca"
-],
-"size": 96,
-"marks": [
+"type": "type",
+"text": "A PEASANT FAMILY TOOK THEM IN",
+"x": 0.3,
+"y": 0.84,
+"w": 0.4,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
 {
-"type": "underline",
-"words": "DR. POLLACK",
-"at": 3.32
+"type": "type",
+"text": "DR. POLLACK, a Jewish doctor, \u010cadca",
+"x": 0.72,
+"y": 0.3,
+"w": 0.42,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 6.8
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/switchboard.jpg",
+"asset": "switchboard",
+"x": 0.72,
+"y": 0.66,
+"w": 0.24,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 8.24
 }
 ],
-"t0": 833.798,
-"t1": 838.478,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 830.218,
+"t1": 842.247,
 "beat": 50
 },
 {
-"kind": "type",
-"lines": [
-"\u2192 THE JEWISH LEADERSHIP",
-"IN SLOVAKIA"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_b.jpg",
+"asset": "loco_b",
+"x": 0.5,
+"y": 0.55,
+"w": 0.56,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+0.05,
+0
 ],
-"size": 90,
-"marks": [],
-"t0": 838.478,
-"t1": 842.247,
-"beat": 50
+"at": 0.0
+},
+{
+"type": "type",
+"text": "\u017dILINA",
+"x": 0.5,
+"y": 0.16,
+"w": 0.16,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 5.08
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 841.517,
+"t1": 850.517,
+"beat": 51
 },
 {
 "kind": "map",
@@ -4042,7 +5710,7 @@
 ],
 "label": "\u017dilina",
 "dx": 1,
-"at": 5.18
+"at": 0.0
 }
 ],
 "routes": [
@@ -4058,24 +5726,6 @@
 ]
 ],
 "dur": 1.0,
-"at": 3.58
-}
-],
-"t0": 841.517,
-"t1": 850.517,
-"beat": 51
-},
-{
-"kind": "type",
-"lines": [
-"BEFORE THE LEADERS OF",
-"SLOVAKIA'S JEWISH COMMUNITY"
-],
-"size": 84,
-"marks": [
-{
-"type": "underline",
-"words": "LEADERS",
 "at": 0.08
 }
 ],
@@ -4089,96 +5739,193 @@
 "h": 1350,
 "pieces": [
 {
+"type": "stamp",
+"text": "\u017dILINA, 25 APRIL 1944",
+"x": 0.5,
+"y": 0.5,
+"w": 0.42,
+"rot": -4,
+"mustard": false,
+"at": 0.0
+},
+{
 "type": "type",
-"text": "OSKAR NEUMANN\nhead of the Jewish Council",
-"x": 0.3,
-"y": 0.3,
-"w": 0.36,
-"rot": -2,
-"pin": true,
-"size": 68,
+"text": "OSKAR NEUMANN, head of the Jewish Council",
+"x": 0.5,
+"y": 0.12,
+"w": 0.56,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "top",
 "at": 1.34
 },
 {
 "type": "type",
-"text": "OSKAR KRAS\u0147ANSK\u00dd\nengineer, stenographer",
-"x": 0.7,
-"y": 0.36,
-"w": 0.36,
-"rot": 2,
-"pin": true,
-"size": 68,
+"text": "OSKAR KRAS\u0147ANSK\u00dd, engineer & stenographer",
+"x": 0.5,
+"y": 0.9,
+"w": 0.56,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
 "at": 4.56
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 853.971,
 "t1": 862.731,
 "beat": 52
 },
 {
-"kind": "type",
-"lines": [
-"RUMOURS",
-"FOR TWO YEARS"
-],
-"size": 110,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "RUMOURS",
-"at": 0.08
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/newsreader2.jpg",
+"asset": "newsreader2",
+"x": 0.3,
+"y": 0.55,
+"w": 0.34,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "RUMOURS FOR TWO YEARS",
+"x": 0.7,
+"y": 0.36,
+"w": 0.4,
+"rot": -5,
+"mustard": false,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "NOW: TWO MEN WHO WALKED OUT",
+"x": 0.7,
+"y": 0.66,
+"w": 0.4,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 3.84
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 862.731,
-"t1": 864.551,
-"beat": 52
-},
-{
-"kind": "type",
-"lines": [
-"NOW: TWO MEN",
-"WHO WALKED OUT"
-],
-"size": 110,
-"marks": [
-{
-"type": "underline",
-"words": "WALKED OUT",
-"at": 2.12
-}
-],
-"t0": 864.551,
 "t1": 869.167,
-"beat": 52
+"beat": 52,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"25 APRIL 1944"
-],
-"size": 140,
-"marks": [],
-"t0": 868.437,
-"t1": 872.857,
-"beat": 53
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/typist.jpg",
+"asset": "typist",
+"x": 0.5,
+"y": 0.58,
+"w": 0.42,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"3 DAYS OF",
-"QUESTIONS"
-],
-"size": 120,
-"marks": [
+"type": "type",
+"text": "FROM 25 APRIL 1944: THREE DAYS",
+"x": 0.5,
+"y": 0.12,
+"w": 0.46,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 0.0
+},
 {
-"type": "underline",
-"words": "QUESTIONS",
-"at": 0.08
+"type": "type",
+"text": "DATES",
+"x": 0.14,
+"y": 0.4,
+"w": 0.12,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 6.1
+},
+{
+"type": "type",
+"text": "PLACES",
+"x": 0.86,
+"y": 0.4,
+"w": 0.13,
+"rot": 3,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 6.4
+},
+{
+"type": "type",
+"text": "NUMBERS",
+"x": 0.14,
+"y": 0.7,
+"w": 0.15,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 6.92
+},
+{
+"type": "type",
+"text": "SKETCHES",
+"x": 0.86,
+"y": 0.7,
+"w": 0.16,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 8.02
+},
+{
+"type": "stamp",
+"text": "\u2192 GERMAN",
+"x": 0.5,
+"y": 0.9,
+"w": 0.2,
+"rot": -4,
+"mustard": false,
+"at": 12.64
 }
 ],
-"t0": 872.857,
-"t1": 874.557,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 868.437,
+"t1": 883.659,
 "beat": 53
 },
 {
@@ -4187,80 +5934,74 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "DATES",
-"x": 0.2,
-"y": 0.3,
-"w": 0.2,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0025.png",
+"asset": "wrb_0025",
+"x": 0.3,
+"y": 0.5,
+"w": 0.3,
+"rot": -4,
+"pin": false,
+"enter": "left",
+"crop": [
+0.0,
+0.0,
+1.0,
+1.0
+],
 "at": 0.0
 },
 {
-"type": "type",
-"text": "PLACES",
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0026.png",
+"asset": "wrb_0026",
 "x": 0.5,
-"y": 0.26,
-"w": 0.2,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 0.28
+"y": 0.48,
+"w": 0.3,
+"rot": 1,
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"at": 0.0
 },
 {
-"type": "type",
-"text": "NUMBERS",
-"x": 0.8,
-"y": 0.3,
-"w": 0.2,
-"rot": -1,
-"pin": true,
-"size": 68,
-"at": 0.8
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0027.png",
+"asset": "wrb_0027",
+"x": 0.7,
+"y": 0.5,
+"w": 0.3,
+"rot": 4,
+"pin": false,
+"enter": "right",
+"crop": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"at": 0.0
 },
 {
-"type": "type",
-"text": "SKETCHES",
+"type": "stamp",
+"text": "\u2248 30 PAGES",
 "x": 0.5,
-"y": 0.65,
-"w": 0.24,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 1.9
+"y": 0.86,
+"w": 0.26,
+"rot": -4,
+"mustard": false,
+"at": 2.72
 }
 ],
 "strings": [],
-"t0": 874.557,
-"t1": 878.617,
-"beat": 53
-},
-{
-"kind": "type",
-"lines": [
-"TAKEN DOWN,",
-"TRANSLATED INTO GERMAN"
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "GERMAN",
-"at": 2.56
-}
-],
-"t0": 878.617,
-"t1": 883.659,
-"beat": 53
-},
-{
-"kind": "type",
-"lines": [
-"\u2248 30 PAGES"
-],
-"size": 150,
-"marks": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 882.929,
 "t1": 887.869,
 "beat": 54
@@ -4294,61 +6035,6 @@
 }
 ],
 "t0": 887.869,
-"t1": 891.409,
-"beat": 54
-},
-{
-"kind": "board",
-"w": 2400,
-"h": 1350,
-"pieces": [
-{
-"type": "type",
-"text": "THE NUMBERING SYSTEM",
-"x": 0.3,
-"y": 0.28,
-"w": 0.36,
-"rot": -2,
-"pin": true,
-"size": 68,
-"at": 0.0
-},
-{
-"type": "type",
-"text": "THE SELECTIONS",
-"x": 0.72,
-"y": 0.3,
-"w": 0.3,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 0.98
-},
-{
-"type": "type",
-"text": "TRANSPORTS,\nMONTH BY MONTH",
-"x": 0.3,
-"y": 0.68,
-"w": 0.3,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 2.22
-},
-{
-"type": "type",
-"text": "SKETCHES OF THE\nGAS CHAMBERS",
-"x": 0.72,
-"y": 0.7,
-"w": 0.32,
-"rot": -1.5,
-"pin": true,
-"size": 68,
-"at": 6.04
-}
-],
-"strings": [],
-"t0": 891.409,
 "t1": 901.312,
 "beat": 54
 },
@@ -4382,10 +6068,20 @@
 0.1888
 ],
 "at": 3.02
+},
+{
+"type": "circle",
+"box": [
+0.2874,
+0.1157,
+0.3289,
+0.1245
+],
+"at": 17.2
 }
 ],
 "t0": 900.582,
-"t1": 912.242,
+"t1": 923.692,
 "beat": 55
 },
 {
@@ -4394,117 +6090,51 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "POLAND",
-"x": 0.15,
-"y": 0.3,
-"w": 0.16,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0018.png",
+"asset": "wrb_0018",
+"x": 0.32,
+"y": 0.5,
+"w": 0.3,
+"rot": -3,
+"pin": false,
+"enter": "left",
+"crop": [
+0.0,
+0.6,
+1.0,
+0.95
+],
 "at": 0.0
 },
 {
-"type": "type",
-"text": "HOLLAND",
-"x": 0.38,
-"y": 0.26,
-"w": 0.16,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 0.56
-},
-{
-"type": "type",
-"text": "GREECE",
-"x": 0.62,
-"y": 0.3,
-"w": 0.16,
-"rot": -1,
-"pin": true,
-"size": 68,
-"at": 1.2
-},
-{
-"type": "type",
-"text": "FRANCE",
-"x": 0.85,
-"y": 0.26,
-"w": 0.16,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 2.2
-},
-{
-"type": "type",
-"text": "BELGIUM",
-"x": 0.3,
-"y": 0.6,
-"w": 0.16,
-"rot": 1,
-"pin": true,
-"size": 68,
-"at": 3.36
-},
-{
-"type": "type",
-"text": "GERMANY",
+"type": "stamp",
+"text": "TOO HIGH",
 "x": 0.7,
-"y": 0.6,
-"w": 0.16,
-"rot": -2,
-"pin": true,
-"size": 68,
-"at": 4.6
+"y": 0.3,
+"w": 0.26,
+"rot": -6,
+"mustard": false,
+"at": 2.0
+},
+{
+"type": "type",
+"text": "REAL FIGURE: HUNDREDS OF THOUSANDS",
+"x": 0.7,
+"y": 0.55,
+"w": 0.44,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 8.66
 }
 ],
 "strings": [],
-"t0": 912.242,
-"t1": 917.702,
-"beat": 55
-},
-{
-"kind": "number",
-"text": "1,765,000",
-"kicker": "\"APPROXIMATELY\"",
-"t0": 917.702,
-"t1": 923.692,
-"beat": 55
-},
-{
-"kind": "type",
-"lines": [
-"TOO HIGH."
-],
-"size": 150,
-"marks": [
-{
-"type": "circle",
-"words": "TOO HIGH.",
-"at": 2.1
-}
-],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 922.962,
-"t1": 926.002,
-"beat": 56
-},
-{
-"kind": "type",
-"lines": [
-"REAL NUMBER FOR THAT PERIOD:",
-"HUNDREDS OF THOUSANDS"
-],
-"size": 80,
-"marks": [
-{
-"type": "underline",
-"words": "HUNDREDS OF THOUSANDS",
-"at": 5.72
-}
-],
-"t0": 926.002,
 "t1": 935.102,
 "beat": 56
 },
@@ -4514,80 +6144,118 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "THE SYSTEM",
-"x": 0.22,
-"y": 0.32,
-"w": 0.2,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0012.png",
+"asset": "wrb_0012",
+"x": 0.25,
+"y": 0.5,
+"w": 0.3,
+"rot": -3,
+"pin": false,
+"enter": "left",
+"crop": [
+0.18,
+0.64,
+0.98,
+0.93
+],
 "at": 0.0
 },
 {
-"type": "type",
-"text": "THE BUILDINGS",
-"x": 0.5,
-"y": 0.26,
-"w": 0.24,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 1.16
-},
-{
-"type": "type",
-"text": "THE METHOD",
-"x": 0.78,
-"y": 0.32,
-"w": 0.2,
-"rot": -1,
-"pin": true,
-"size": 68,
-"at": 2.5
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0014.png",
+"asset": "wrb_0014",
+"x": 0.75,
+"y": 0.5,
+"w": 0.3,
+"rot": 3,
+"pin": false,
+"enter": "right",
+"crop": [
+0.05,
+0.49,
+0.98,
+0.93
+],
+"at": 0.0
 },
 {
 "type": "stamp",
 "text": "HELD UP",
 "x": 0.5,
-"y": 0.72,
-"w": 0.3,
+"y": 0.82,
+"w": 0.26,
 "rot": -5,
 "mustard": false,
 "at": 3.7
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 935.102,
 "t1": 943.174,
-"beat": 56
+"beat": 56,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"THE LEADERS",
-"BELIEVED THEM"
-],
-"size": 110,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "BELIEVED",
-"at": 2.0
+"type": "stamp",
+"text": "THEY BELIEVED THEM",
+"x": 0.5,
+"y": 0.14,
+"w": 0.36,
+"rot": -3,
+"mustard": false,
+"at": 1.9
+},
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0028.png",
+"asset": "wrb_0028",
+"x": 0.3,
+"y": 0.5,
+"w": 0.26,
+"rot": -5,
+"pin": false,
+"enter": "left",
+"at": 3.26
+},
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0029.png",
+"asset": "wrb_0029",
+"x": 0.5,
+"y": 0.48,
+"w": 0.26,
+"rot": 0,
+"pin": false,
+"enter": "bottom",
+"at": 3.26
+},
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0030.png",
+"asset": "wrb_0030",
+"x": 0.7,
+"y": 0.5,
+"w": 0.26,
+"rot": 5,
+"pin": false,
+"enter": "right",
+"at": 3.74
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 942.444,
-"t1": 945.724,
-"beat": 57
-},
-{
-"kind": "type",
-"lines": [
-"COPIES WERE MADE."
-],
-"size": 120,
-"marks": [],
-"t0": 945.724,
 "t1": 948.684,
 "beat": 57
 },
@@ -4600,80 +6268,84 @@
 "type": "type",
 "text": "WALTER ROSENBERG",
 "x": 0.5,
-"y": 0.3,
-"w": 0.42,
+"y": 0.34,
+"w": 0.4,
 "rot": -2,
-"pin": true,
-"size": 68,
+"pin": false,
+"size": 60,
+"enter": "left",
 "at": 0.0
 },
 {
 "type": "stamp",
 "text": "RUDOLF VRBA",
 "x": 0.5,
-"y": 0.68,
-"w": 0.44,
-"rot": -4,
+"y": 0.62,
+"w": 0.4,
+"rot": -5,
 "mustard": true,
 "at": 1.24
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 948.684,
 "t1": 953.93,
-"beat": 57
+"beat": 57,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"TO THE PEOPLE",
-"WHO COULD ACT"
-],
-"size": 110,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "ACT",
-"at": 3.1
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco.jpg",
+"asset": "loco",
+"x": 0.62,
+"y": 0.58,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"drift": [
+-0.05,
+0
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "THE CLOCK STARTS RUNNING",
+"x": 0.3,
+"y": 0.2,
+"w": 0.38,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 5.18
+},
+{
+"type": "stamp",
+"text": "15 MAY 1944",
+"x": 0.28,
+"y": 0.5,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 8.72
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 953.2,
-"t1": 958.4,
-"beat": 58
-},
-{
-"kind": "type",
-"lines": [
-"THE CLOCK STARTS",
-"RUNNING FAST"
-],
-"size": 110,
-"marks": [
-{
-"type": "circle",
-"words": "FAST",
-"at": 1.24
-}
-],
-"t0": 958.4,
-"t1": 960.54,
-"beat": 58
-},
-{
-"kind": "type",
-"lines": [
-"15 MAY 1944:",
-"THE TRAINS FROM HUNGARY"
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "HUNGARY",
-"at": 3.6
-}
-],
-"t0": 960.54,
 "t1": 966.698,
 "beat": 58
 },
@@ -4704,15 +6376,55 @@
 "beat": 59
 },
 {
-"kind": "film",
-"seg": "ei_box",
-"marks": [],
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/eichmann42.jpg",
+"asset": "eichmann42",
+"x": 0.3,
+"y": 0.52,
+"w": 0.32,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "ADOLF EICHMANN",
+"x": 0.7,
+"y": 0.36,
+"w": 0.3,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "BUDAPEST, MARCH 1944",
+"x": 0.7,
+"y": 0.54,
+"w": 0.32,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.88
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 970.468,
 "t1": 975.268,
-"beat": 59,
-"src": "/home/user/footage/hitler/raw/1961-04-13_Eichmann_trial.mpeg",
-"ss": 31.4,
-"desc": "Adolf Eichmann in the prisoner's box, Jerusalem, 1961"
+"beat": 59
 },
 {
 "kind": "map",
@@ -4818,71 +6530,52 @@
 "beat": 59
 },
 {
-"kind": "type",
-"lines": [
-"THE OTHER END"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/lumber_horse.jpg",
+"asset": "lumber_horse",
+"x": 0.5,
+"y": 0.62,
+"w": 0.5,
+"rot": -1.5,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "\"ON MAY 15 MASS TRANSPORTS FROM HUNGARY BEGAN TO ARRIVE IN BIRKENAU\"",
+"x": 0.5,
+"y": 0.16,
+"w": 0.7,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 4.26
+},
+{
+"type": "stamp",
+"text": "\"NIGHT AND DAY\"",
+"x": 0.5,
+"y": 0.42,
+"w": 0.32,
+"rot": -5,
+"mustard": false,
+"at": 13.42
+}
 ],
-"size": 130,
-"marks": [],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 985.109,
-"t1": 989.389,
-"beat": 60
-},
-{
-"kind": "type",
-"lines": [
-"\"ON MAY 15 MASS TRANSPORTS",
-"FROM HUNGARY BEGAN TO ARRIVE",
-"IN BIRKENAU\""
-],
-"size": 78,
-"marks": [
-{
-"type": "highlight",
-"words": "ON MAY 15",
-"at": 0.08
-}
-],
-"t0": 989.389,
-"t1": 996.089,
-"beat": 60
-},
-{
-"kind": "type",
-"lines": [
-"\"COMPLETED IN GREAT HASTE,",
-"THE CREWS WORKING",
-"NIGHT AND DAY\""
-],
-"size": 84,
-"marks": [
-{
-"type": "underline",
-"words": "NIGHT AND DAY",
-"at": 2.54
-}
-],
-"t0": 996.089,
 "t1": 1004.302,
 "beat": 60
-},
-{
-"kind": "type",
-"lines": [
-"THE MOMENT VRBA",
-"NEVER FORGAVE"
-],
-"size": 100,
-"marks": [
-{
-"type": "circle",
-"words": "NEVER FORGAVE",
-"at": 2.4
-}
-],
-"t0": 1003.572,
-"t1": 1007.172,
-"beat": 61
 },
 {
 "kind": "board",
@@ -4891,35 +6584,37 @@
 "pieces": [
 {
 "type": "type",
-"text": "REPORT FINISHED\nend of April",
-"x": 0.25,
-"y": 0.35,
-"w": 0.3,
+"text": "REPORT FINISHED: END OF APRIL",
+"x": 0.26,
+"y": 0.3,
+"w": 0.38,
 "rot": -2,
-"pin": true,
-"size": 68,
-"at": 0.0
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 3.58
 },
 {
 "type": "type",
-"text": "TRAINS START\nmid-May",
-"x": 0.75,
-"y": 0.35,
-"w": 0.28,
+"text": "TRAINS START: MID-MAY",
+"x": 0.74,
+"y": 0.3,
+"w": 0.32,
 "rot": 2,
-"pin": true,
-"size": 68,
-"at": 2.34
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 5.94
 },
 {
 "type": "stamp",
 "text": "~2 WEEKS",
 "x": 0.5,
-"y": 0.72,
-"w": 0.3,
+"y": 0.62,
+"w": 0.28,
 "rot": -5,
 "mustard": false,
-"at": 5.42
+"at": 9.02
 }
 ],
 "strings": [
@@ -4927,37 +6622,104 @@
 "a": 0,
 "b": 1,
 "dur": 0.7,
-"at": 5.05
+"at": 8.65
 }
 ],
-"t0": 1007.172,
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1003.572,
 "t1": 1014.352,
 "beat": 61
 },
 {
 "kind": "photo",
-"src": "/home/user/footage/vrba/photos/album_barracks.jpg",
-"photo": "album_barracks",
+"src": "/home/user/footage/vrba/photos/album_elderly.jpg",
+"photo": "album_elderly",
 "t0": 1014.352,
 "t1": 1017.958,
 "beat": 61
 },
 {
-"kind": "type",
-"lines": [
-"A COPY REACHED",
-"BUDAPEST EARLY"
-],
-"size": 110,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "EARLY",
-"at": 3.04
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0031.png",
+"asset": "wrb_0031",
+"x": 0.24,
+"y": 0.5,
+"w": 0.26,
+"rot": -3,
+"pin": false,
+"enter": "left",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.6
+],
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/kasztner.jpg",
+"asset": "kasztner",
+"x": 0.66,
+"y": 0.55,
+"w": 0.4,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"crop": [
+0.45,
+0.2,
+1.0,
+0.85
+],
+"at": 5.4
+},
+{
+"type": "type",
+"text": "REZS\u0150 KASZTNER, rescue committee, Budapest",
+"x": 0.66,
+"y": 0.12,
+"w": 0.5,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 6.8
+},
+{
+"type": "type",
+"text": "\u2014 historian Randolph Braham",
+"x": 0.3,
+"y": 0.88,
+"w": 0.34,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 12.94
 }
 ],
+"strings": [
+{
+"a": 0,
+"b": 1,
+"dur": 0.7,
+"at": 4.83
+}
+],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1017.228,
-"t1": 1021.828,
+"t1": 1038.614,
 "beat": 62
 },
 {
@@ -4966,145 +6728,155 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "KRAS\u0147ANSK\u00dd",
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/child.jpg",
+"asset": "child",
 "x": 0.25,
-"y": 0.35,
-"w": 0.28,
-"rot": -2,
-"pin": true,
-"size": 68,
+"y": 0.55,
+"w": 0.26,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
 "at": 0.0
 },
 {
-"type": "type",
-"text": "REZS\u0150 KASZTNER\nJewish rescue committee",
-"x": 0.72,
-"y": 0.38,
-"w": 0.36,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 0.8
+"type": "stamp",
+"text": "NOT SPREAD IN THE PROVINCES",
+"x": 0.66,
+"y": 0.4,
+"w": 0.46,
+"rot": -4,
+"mustard": false,
+"at": 3.04
 }
 ],
-"strings": [
-{
-"a": 0,
-"b": 1,
-"dur": 0.7,
-"at": 0.23
-}
-],
-"t0": 1021.828,
-"t1": 1028.008,
-"beat": 62
-},
-{
-"kind": "type",
-"lines": [
-"EARLY MAY: KASZTNER HAS IT",
-"\u2014 historian Randolph Braham"
-],
-"size": 80,
-"marks": [
-{
-"type": "underline",
-"words": "HAS IT",
-"at": 3.66
-}
-],
-"t0": 1028.008,
-"t1": 1032.608,
-"beat": 62
-},
-{
-"kind": "type",
-"lines": [
-"HUNGARIAN TRANSLATION",
-"\u2192 LEADERS, OFFICIALS"
-],
-"size": 90,
-"marks": [],
-"t0": 1032.608,
-"t1": 1038.614,
-"beat": 62
-},
-{
-"kind": "type",
-"lines": [
-"NOT SPREAD",
-"IN THE PROVINCES"
-],
-"size": 110,
-"marks": [
-{
-"type": "circle",
-"words": "NOT",
-"at": 1.56
-}
-],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1037.884,
-"t1": 1042.064,
-"beat": 63
-},
-{
-"kind": "photo",
-"src": "/home/user/footage/vrba/photos/album_elderly.jpg",
-"photo": "album_elderly",
-"t0": 1042.064,
 "t1": 1046.444,
 "beat": 63
 },
 {
-"kind": "type",
-"lines": [
-"NEGOTIATING",
-"DIRECTLY WITH EICHMANN"
-],
-"size": 96,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "EICHMANN",
-"at": 1.66
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/kasztner.jpg",
+"asset": "kasztner",
+"x": 0.2,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"crop": [
+0.45,
+0.2,
+1.0,
+0.85
+],
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/eichmann42.jpg",
+"asset": "eichmann42",
+"x": 0.8,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 1.56
+},
+{
+"type": "type",
+"text": "1,000,000 JEWS",
+"x": 0.5,
+"y": 0.3,
+"w": 0.24,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 6.1
+},
+{
+"type": "type",
+"text": "\u21c5",
+"x": 0.5,
+"y": 0.47,
+"w": 0.06,
+"rot": 0.0,
+"pin": false,
+"size": 60,
+"enter": "pop",
+"at": 7.56
+},
+{
+"type": "type",
+"text": "TRUCKS AND GOODS",
+"x": 0.5,
+"y": 0.64,
+"w": 0.26,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 8.16
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1046.444,
-"t1": 1051.184,
-"beat": 63
-},
-{
-"kind": "type",
-"lines": [
-"\"1,000,000 JEWS",
-"FOR TRUCKS AND GOODS\""
-],
-"size": 96,
-"marks": [
-{
-"type": "circle",
-"words": "TRUCKS",
-"at": 3.52
-}
-],
-"t0": 1051.184,
 "t1": 1057.834,
-"beat": 63
+"beat": 63,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"JERUSALEM, 1961"
-],
-"size": 130,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "1961",
-"at": 5.46
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/eichmann61.jpg",
+"asset": "eichmann61",
+"x": 0.4,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "JERUSALEM, 1961",
+"x": 0.74,
+"y": 0.3,
+"w": 0.26,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 5.36
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1057.104,
 "t1": 1064.466,
 "beat": 64
@@ -5123,17 +6895,6 @@
 "tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"ONE RESULT"
-],
-"size": 140,
-"marks": [],
-"t0": 1081.666,
-"t1": 1086.426,
-"beat": 65
-},
-{
 "kind": "map",
 "view": [
 5,
@@ -5145,7 +6906,7 @@
 {
 "id": "756",
 "label": "SWITZERLAND",
-"at": 5.96
+"at": 10.72
 }
 ],
 "pins": [
@@ -5176,17 +6937,50 @@
 ]
 ],
 "dur": 1.4,
-"at": 3.28
+"at": 8.04
 }
 ],
-"t0": 1086.426,
+"t0": 1081.666,
 "t1": 1088.266,
 "beat": 65
 },
 {
-"kind": "number",
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_d.jpg",
+"asset": "loco_d",
+"x": 0.5,
+"y": 0.5,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+0.04,
+0
+],
+"at": 0.0
+},
+{
+"type": "stamp",
 "text": "~1,600",
-"kicker": "JEWS ON THE TRAIN",
+"x": 0.5,
+"y": 0.84,
+"w": 0.24,
+"rot": -5,
+"mustard": false,
+"at": 0.14
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1088.266,
 "t1": 1094.126,
 "beat": 65
@@ -5197,119 +6991,235 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "VRBA: HE KEPT THE\nWARNING QUIET",
-"x": 0.27,
-"y": 0.35,
-"w": 0.36,
-"rot": -2,
-"pin": true,
-"size": 68,
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/kasztner.jpg",
+"asset": "kasztner",
+"x": 0.5,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.45,
+0.2,
+1.0,
+0.85
+],
 "at": 0.0
 },
 {
 "type": "type",
-"text": "DEFENDERS: NO WAY\nTO STOP IT",
-"x": 0.73,
-"y": 0.35,
+"text": "VRBA: HE KEPT THE WARNING QUIET",
+"x": 0.2,
+"y": 0.3,
 "w": 0.34,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "DEFENDERS: NO WAY TO STOP IT",
+"x": 0.8,
+"y": 0.3,
+"w": 0.32,
 "rot": 2,
-"pin": true,
-"size": 68,
+"pin": false,
+"size": 60,
+"enter": "right",
 "at": 5.94
 },
 {
 "type": "stamp",
 "text": "STILL DEBATED",
 "x": 0.5,
-"y": 0.75,
-"w": 0.34,
+"y": 0.88,
+"w": 0.3,
 "rot": -4,
 "mustard": true,
 "at": 11.4
 }
 ],
 "strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1094.126,
 "t1": 1107.6,
-"beat": 65
+"beat": 65,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"A COURTROOM",
-"IN ISRAEL"
-],
-"size": 120,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "ISRAEL",
-"at": 3.74
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/courtroom.jpg",
+"asset": "courtroom",
+"x": 0.5,
+"y": 0.46,
+"w": 0.5,
+"rot": -1.5,
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "ISRAEL, 1955",
+"x": 0.2,
+"y": 0.14,
+"w": 0.2,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "\"SOLD HIS SOUL TO THE DEVIL\"",
+"x": 0.5,
+"y": 0.86,
+"w": 0.48,
+"rot": -3,
+"mustard": false,
+"at": 9.68
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1106.87,
-"t1": 1113.21,
-"beat": 66
-},
-{
-"kind": "type",
-"lines": [
-"1955:",
-"\"SOLD HIS SOUL",
-"TO THE DEVIL\""
-],
-"size": 96,
-"marks": [
-{
-"type": "circle",
-"words": "SOUL",
-"at": 3.44
-}
-],
-"t0": 1113.21,
 "t1": 1120.03,
 "beat": 66
 },
 {
-"kind": "type",
-"lines": [
-"1957: SHOT OUTSIDE",
-"HIS HOME, TEL AVIV"
-],
-"size": 90,
-"marks": [],
-"t0": 1120.03,
-"t1": 1124.27,
-"beat": 66
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/pistol_hand2.jpg",
+"asset": "pistol_hand2",
+"x": 0.66,
+"y": 0.45,
+"w": 0.46,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"1958: SUPREME COURT",
-"OVERTURNS MOST OF IT"
-],
-"size": 86,
-"marks": [
+"type": "type",
+"text": "1957: SHOT OUTSIDE HIS HOME, TEL AVIV",
+"x": 0.28,
+"y": 0.36,
+"w": 0.4,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
 {
-"type": "underline",
-"words": "OVERTURNS",
-"at": 1.72
+"type": "type",
+"text": "1958: SUPREME COURT OVERTURNS MOST OF IT",
+"x": 0.3,
+"y": 0.7,
+"w": 0.44,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 4.22
 }
 ],
-"t0": 1124.27,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1120.03,
 "t1": 1129.537,
-"beat": 66
+"beat": 66,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"27 MAY 1944"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wire_b.jpg",
+"asset": "wire_b",
+"x": 0.5,
+"y": 0.82,
+"w": 1.0,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.3,
+1.0,
+0.7
 ],
-"size": 140,
-"marks": [],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "27 MAY 1944",
+"x": 0.5,
+"y": 0.12,
+"w": 0.22,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "ARNO\u0160T ROSIN",
+"x": 0.27,
+"y": 0.42,
+"w": 0.24,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 4.96
+},
+{
+"type": "type",
+"text": "CZES\u0141AW MORDOWICZ",
+"x": 0.73,
+"y": 0.42,
+"w": 0.3,
+"rot": 3,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 6.6
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1128.807,
-"t1": 1130.867,
+"t1": 1140.847,
 "beat": 67
 },
 {
@@ -5318,68 +7228,41 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "ARNO\u0160T ROSIN",
-"x": 0.3,
-"y": 0.32,
-"w": 0.3,
-"rot": -2,
-"pin": true,
-"size": 68,
-"at": 2.9
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_d.jpg",
+"asset": "loco_d",
+"x": 0.55,
+"y": 0.55,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"drift": [
+-0.06,
+0
+],
+"at": 0.0
 },
 {
-"type": "type",
-"text": "CZES\u0141AW MORDOWICZ",
-"x": 0.7,
-"y": 0.36,
-"w": 0.34,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 4.02
+"type": "stamp",
+"text": "THOUSANDS EVERY DAY",
+"x": 0.4,
+"y": 0.2,
+"w": 0.4,
+"rot": -5,
+"mustard": false,
+"at": 3.02
 }
 ],
 "strings": [],
-"t0": 1130.867,
-"t1": 1140.847,
-"beat": 67
-},
-{
-"kind": "type",
-"lines": [
-"THE TRANSPORTS",
-"WERE ALREADY ARRIVING"
-],
-"size": 96,
-"marks": [
-{
-"type": "underline",
-"words": "ALREADY",
-"at": 1.34
-}
-],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1140.847,
-"t1": 1143.887,
-"beat": 67
-},
-{
-"kind": "type",
-"lines": [
-"THOUSANDS",
-"EVERY DAY"
-],
-"size": 130,
-"marks": [
-{
-"type": "circle",
-"words": "EVERY DAY",
-"at": 0.82
-}
-],
-"t0": 1143.887,
 "t1": 1146.876,
-"beat": 67
+"beat": 67,
+"tr": "cut"
 },
 {
 "kind": "doc",
@@ -5418,71 +7301,70 @@
 "beat": 68
 },
 {
-"kind": "type",
-"lines": [
-"JUNE 1944:",
-"THE REPORT BREAKS OUT"
-],
-"size": 100,
-"marks": [
-{
-"type": "underline",
-"words": "BREAKS OUT",
-"at": 2.26
-}
-],
-"t0": 1157.424,
-"t1": 1160.984,
-"beat": 69
-},
-{
 "kind": "board",
 "w": 2400,
 "h": 1350,
 "pieces": [
 {
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/stpeters.jpg",
+"asset": "stpeters",
+"x": 0.7,
+"y": 0.45,
+"w": 0.44,
+"rot": 2,
+"pin": false,
+"enter": "right",
+"crop": [
+0.0,
+0.0,
+0.5,
+1.0
+],
+"at": 0.0
+},
+{
 "type": "type",
 "text": "20 JUNE 1944",
-"x": 0.5,
-"y": 0.16,
-"w": 0.3,
-"rot": -1,
-"pin": true,
-"size": 68,
+"x": 0.24,
+"y": 0.2,
+"w": 0.22,
+"rot": -3,
+"pin": false,
+"size": 60,
+"enter": "left",
 "at": 0.0
 },
 {
 "type": "type",
 "text": "VRBA + MORDOWICZ",
-"x": 0.27,
-"y": 0.45,
-"w": 0.32,
-"rot": -2,
-"pin": true,
-"size": 68,
-"at": 1.36
+"x": 0.26,
+"y": 0.42,
+"w": 0.28,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 4.92
 },
 {
 "type": "type",
-"text": "MSGR. MARIO MARTILOTTI\nVatican diplomat",
-"x": 0.73,
-"y": 0.45,
-"w": 0.36,
-"rot": 2,
-"pin": true,
-"size": 68,
-"at": 3.04
+"text": "MSGR. MARIO MARTILOTTI, Vatican diplomat",
+"x": 0.3,
+"y": 0.66,
+"w": 0.44,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 6.6
 }
 ],
-"strings": [
-{
-"a": 1,
-"b": 2,
-"dur": 0.7,
-"at": 2.12
-}
-],
-"t0": 1160.984,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1157.424,
 "t1": 1167.784,
 "beat": 69
 },
@@ -5580,38 +7462,51 @@
 "beat": 70
 },
 {
-"kind": "type",
-"lines": [
-"GEORGE MANTELLO",
-"diplomat for El Salvador, Geneva"
-],
-"size": 84,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "GEORGE MANTELLO",
-"at": 3.02
-}
-],
-"t0": 1174.411,
-"t1": 1181.571,
-"beat": 70
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/newsreader2.jpg",
+"asset": "newsreader2",
+"x": 0.3,
+"y": 0.55,
+"w": 0.32,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"SWISS NEWSPAPERS PRINT",
-"THE STORY OF AUSCHWITZ"
-],
-"size": 84,
-"marks": [
+"type": "type",
+"text": "GEORGE MANTELLO, Geneva",
+"x": 0.7,
+"y": 0.24,
+"w": 0.34,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 2.92
+},
 {
-"type": "underline",
-"words": "AUSCHWITZ",
-"at": 1.94
+"type": "stamp",
+"text": "SWISS NEWSPAPERS",
+"x": 0.7,
+"y": 0.55,
+"w": 0.34,
+"rot": -5,
+"mustard": false,
+"at": 7.14
 }
 ],
-"t0": 1181.571,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1174.411,
 "t1": 1184.691,
 "beat": 70
 },
@@ -5665,7 +7560,7 @@
 }
 ],
 "t0": 1184.691,
-"t1": 1191.111,
+"t1": 1189.751,
 "beat": 70
 },
 {
@@ -5674,96 +7569,206 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "ALLEN DULLES\nUS intelligence",
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/dulles.jpg",
+"asset": "dulles",
 "x": 0.28,
-"y": 0.35,
-"w": 0.32,
+"y": 0.5,
+"w": 0.24,
 "rot": -2,
-"pin": true,
-"size": 68,
+"pin": false,
+"enter": "left",
+"crop": [
+0.68,
+0.0,
+1.0,
+1.0
+],
 "at": 0.0
 },
 {
 "type": "type",
-"text": "ROSWELL McCLELLAND\nWar Refugee Board, Bern",
-"x": 0.72,
-"y": 0.38,
-"w": 0.38,
-"rot": 2,
-"pin": true,
-"size": 68,
+"text": "ALLEN DULLES, US intelligence",
+"x": 0.7,
+"y": 0.3,
+"w": 0.36,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
 "at": 0.0
+},
+{
+"type": "type",
+"text": "ROSWELL McCLELLAND, War Refugee Board, Bern",
+"x": 0.7,
+"y": 0.56,
+"w": 0.42,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 1.34
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/phone_op2.jpg",
+"asset": "phone_op2",
+"x": 0.7,
+"y": 0.84,
+"w": 0.2,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 2.42
 }
 ],
 "strings": [],
-"t0": 1191.111,
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1189.751,
 "t1": 1194.714,
 "beat": 70
 },
 {
-"kind": "type",
-"lines": [
-"IN PRINT.",
-"IN NEUTRAL COUNTRIES.",
-"IN MANY LANGUAGES."
-],
-"size": 86,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "MANY LANGUAGES.",
-"at": 6.21
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/newsreader.jpg",
+"asset": "newsreader",
+"x": 0.3,
+"y": 0.55,
+"w": 0.34,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "IN PRINT \u00b7 IN NEUTRAL COUNTRIES \u00b7 IN MANY LANGUAGES",
+"x": 0.66,
+"y": 0.4,
+"w": 0.46,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1193.984,
 "t1": 1201.594,
 "beat": 71
 },
 {
-"kind": "type",
-"lines": [
-"THE PRESSURE LANDS",
-"ON ONE MAN"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/horthy.jpg",
+"asset": "horthy",
+"x": 0.5,
+"y": 0.55,
+"w": 0.34,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "bottom",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "MIKL\u00d3S HORTHY, regent of Hungary",
+"x": 0.5,
+"y": 0.12,
+"w": 0.42,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 2.32
+}
 ],
-"size": 100,
-"marks": [],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1201.594,
-"t1": 1203.934,
-"beat": 71
-},
-{
-"kind": "type",
-"lines": [
-"MIKL\u00d3S HORTHY",
-"regent of Hungary"
-],
-"size": 110,
-"marks": [
-{
-"type": "circle",
-"words": "MIKL\u00d3S HORTHY",
-"at": 1.72
-}
-],
-"t0": 1203.934,
 "t1": 1207.508,
-"beat": 71
+"beat": 71,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"A YEAR EARLIER:",
-"HITLER AND HORTHY"
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "HITLER AND HORTHY",
-"at": 4.06
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/hitler42.jpg",
+"asset": "hitler42",
+"x": 0.22,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/horthy.jpg",
+"asset": "horthy",
+"x": 0.78,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 0.8
+},
+{
+"type": "stamp",
+"text": "1943",
+"x": 0.5,
+"y": 0.3,
+"w": 0.18,
+"rot": -5,
+"mustard": false,
+"at": 3.18
+},
+{
+"type": "type",
+"text": "WHAT GERMANY WANTED DONE WITH HUNGARY'S JEWS",
+"x": 0.5,
+"y": 0.88,
+"w": 0.5,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 6.16
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1206.778,
 "t1": 1216.15,
 "beat": 72
@@ -5786,79 +7791,124 @@
 "seg": "po_aud",
 "marks": [],
 "t0": 1231.35,
-"t1": 1236.89,
+"t1": 1235.15,
 "beat": 73,
 "src": "/home/user/footage/pope/src/un39130.mp4",
 "ss": 319.0,
 "desc": "Pope Pius XII receives Allied soldiers, Rome, June 1944 (United News)"
 },
 {
-"kind": "type",
-"lines": [
-"25 JUNE 1944",
-"THE POPE TO HORTHY:",
-"AN OPEN TELEGRAM"
-],
-"size": 84,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "OPEN TELEGRAM",
-"at": 0.4
-}
-],
-"t0": 1236.89,
-"t1": 1242.69,
-"beat": 73
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/pius53.jpg",
+"asset": "pius53",
+"x": 0.26,
+"y": 0.55,
+"w": 0.32,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "map",
-"view": [
--10,
-36,
-32,
-60
-],
-"spots": [
+"type": "type",
+"text": "25 JUNE 1944: AN OPEN TELEGRAM TO HORTHY",
+"x": 0.68,
+"y": 0.2,
+"w": 0.44,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 1.72
+},
 {
-"id": "752",
-"label": "SWEDEN",
-"at": 0.3
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/gustaf.jpg",
+"asset": "gustaf",
+"x": 0.72,
+"y": 0.6,
+"w": 0.24,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 7.52
+},
+{
+"type": "type",
+"text": "THE KING OF SWEDEN",
+"x": 0.72,
+"y": 0.9,
+"w": 0.26,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 7.74
 }
 ],
-"pins": [
-{
-"ll": [
-18.07,
-59.33
-],
-"label": "the King of Sweden",
-"dx": 1,
-"at": 0.08
-}
-],
-"routes": [],
-"t0": 1242.69,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1235.15,
 "t1": 1245.15,
 "beat": 73
 },
 {
-"kind": "type",
-"lines": [
-"ROOSEVELT, MARCH:",
-"THEY WILL BE PUNISHED"
-],
-"size": 90,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "PUNISHED",
-"at": 4.1
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/capitol_night.jpg",
+"asset": "capitol_night",
+"x": 0.32,
+"y": 0.5,
+"w": 0.36,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "ROOSEVELT, MARCH 1944",
+"x": 0.7,
+"y": 0.3,
+"w": 0.32,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "\"WILL BE PUNISHED\"",
+"x": 0.7,
+"y": 0.6,
+"w": 0.32,
+"rot": -5,
+"mustard": false,
+"at": 4.0
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1245.15,
 "t1": 1251.122,
-"beat": 73
+"beat": 73,
+"tr": "cut"
 },
 {
 "kind": "film",
@@ -5885,56 +7935,61 @@
 "desc": "President Roosevelt addresses Congress, 1942"
 },
 {
-"kind": "type",
-"lines": [
-"\"ONE OF THE BLACKEST",
-"CRIMES OF ALL HISTORY\""
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "highlight",
-"words": "BLACKEST",
-"at": 0.94
+"type": "type",
+"text": "\"ONE OF THE BLACKEST CRIMES OF ALL HISTORY\"",
+"x": 0.5,
+"y": 0.3,
+"w": 0.6,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/typist.jpg",
+"asset": "typist",
+"x": 0.25,
+"y": 0.68,
+"w": 0.28,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 4.72
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/horthy.jpg",
+"asset": "horthy",
+"x": 0.78,
+"y": 0.66,
+"w": 0.24,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 12.04
 }
 ],
+"strings": [
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 9.56
+}
+],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1267.042,
-"t1": 1271.782,
-"beat": 74
-},
-{
-"kind": "type",
-"lines": [
-"INTERCEPTED TELEGRAMS",
-"CITING THE AUSCHWITZ REPORT"
-],
-"size": 80,
-"marks": [
-{
-"type": "underline",
-"words": "AUSCHWITZ REPORT",
-"at": 2.84
-}
-],
-"t0": 1271.782,
-"t1": 1276.222,
-"beat": 74
-},
-{
-"kind": "type",
-"lines": [
-"\u2192 HUNGARY'S PRIME MINISTER",
-"\u2192 HORTHY"
-],
-"size": 90,
-"marks": [
-{
-"type": "circle",
-"words": "HORTHY",
-"at": 2.96
-}
-],
-"t0": 1276.222,
 "t1": 1280.951,
 "beat": 74
 },
@@ -5986,83 +8041,123 @@
 "tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"7 JULY 1944"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/horthy.jpg",
+"asset": "horthy",
+"x": 0.3,
+"y": 0.55,
+"w": 0.3,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "7 JULY 1944",
+"x": 0.7,
+"y": 0.2,
+"w": 0.22,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "STOP THE DEPORTATIONS",
+"x": 0.68,
+"y": 0.48,
+"w": 0.42,
+"rot": -5,
+"mustard": false,
+"at": 5.12
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/rails_b.jpg",
+"asset": "rails_b",
+"x": 0.7,
+"y": 0.8,
+"w": 0.34,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 7.86
+}
 ],
-"size": 150,
-"marks": [],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1292.702,
-"t1": 1296.442,
-"beat": 76
-},
-{
-"kind": "type",
-"lines": [
-"HORTHY:",
-"STOP THE DEPORTATIONS"
-],
-"size": 110,
-"marks": [
-{
-"type": "underline",
-"words": "STOP",
-"at": 1.48
-}
-],
-"t0": 1296.442,
-"t1": 1299.362,
-"beat": 76
-},
-{
-"kind": "type",
-"lines": [
-"THE TRAINS",
-"STOP RUNNING"
-],
-"size": 120,
-"marks": [
-{
-"type": "circle",
-"words": "STOP",
-"at": 2.76
-}
-],
-"t0": 1299.362,
 "t1": 1304.423,
 "beat": 76
 },
 {
-"kind": "type",
-"lines": [
-"ALMOST",
-"TOO LATE"
-],
-"size": 140,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "TOO LATE",
-"at": 1.78
+"type": "stamp",
+"text": "434,000+",
+"x": 0.32,
+"y": 0.4,
+"w": 0.34,
+"rot": -5,
+"mustard": false,
+"at": 4.24
+},
+{
+"type": "type",
+"text": "DEPORTED FROM HUNGARY IN ~8 WEEKS",
+"x": 0.32,
+"y": 0.62,
+"w": 0.4,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 6.76
+},
+{
+"type": "stamp",
+"text": "147 TRAINS",
+"x": 0.75,
+"y": 0.78,
+"w": 0.26,
+"rot": 4,
+"mustard": true,
+"at": 8.26
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/wheels.jpg",
+"asset": "wheels",
+"x": 0.75,
+"y": 0.46,
+"w": 0.34,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "right",
+"at": 9.1
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1303.693,
-"t1": 1306.493,
-"beat": 77
-},
-{
-"kind": "number",
-"text": "434,000+",
-"kicker": "JEWS DEPORTED FROM HUNGARY",
-"t0": 1306.493,
-"t1": 1311.973,
-"beat": 77
-},
-{
-"kind": "number",
-"text": "147",
-"kicker": "TRAINS",
-"t0": 1311.973,
 "t1": 1314.513,
 "beat": 77
 },
@@ -6075,68 +8170,108 @@
 "beat": 77
 },
 {
-"kind": "number",
-"text": "~200,000",
-"kicker": "JEWS STILL ALIVE IN BUDAPEST",
-"t0": 1317.793,
-"t1": 1324.453,
-"beat": 78
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/child2.jpg",
+"asset": "child2",
+"x": 0.25,
+"y": 0.55,
+"w": 0.22,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"NOT SAFELY.",
-"NOT ALL.",
-"BUT THEY SURVIVED."
-],
-"size": 96,
-"marks": [
+"type": "stamp",
+"text": "~200,000 ALIVE IN BUDAPEST",
+"x": 0.66,
+"y": 0.36,
+"w": 0.46,
+"rot": -4,
+"mustard": false,
+"at": 0.0
+},
 {
-"type": "underline",
-"words": "SURVIVED.",
-"at": 2.8
+"type": "type",
+"text": "NOT SAFELY. NOT ALL. BUT THEY SURVIVED.",
+"x": 0.66,
+"y": 0.62,
+"w": 0.46,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 6.8
 }
 ],
-"t0": 1324.453,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1317.793,
 "t1": 1328.473,
 "beat": 78
 },
 {
-"kind": "type",
-"lines": [
-"HOW MUCH WAS",
-"DUE TO THE REPORT?"
-],
-"size": 96,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "THE REPORT?",
-"at": 2.74
-}
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0032.png",
+"asset": "wrb_0032",
+"x": 0.3,
+"y": 0.5,
+"w": 0.3,
+"rot": -3,
+"pin": false,
+"enter": "left",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.6
 ],
-"t0": 1328.473,
-"t1": 1332.273,
-"beat": 78
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"LIVES SAVED:",
-"TENS OF THOUSANDS",
-"TO 100,000+"
-],
-"size": 90,
-"marks": [
+"type": "type",
+"text": "LIVES IT HELPED SAVE:",
+"x": 0.68,
+"y": 0.32,
+"w": 0.3,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 3.78
+},
 {
-"type": "underline",
-"words": "TENS OF THOUSANDS",
-"at": 2.42
+"type": "stamp",
+"text": "TENS OF THOUSANDS \u2192 100,000+",
+"x": 0.68,
+"y": 0.56,
+"w": 0.44,
+"rot": -5,
+"mustard": false,
+"at": 6.12
 }
 ],
-"t0": 1332.273,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1328.473,
 "t1": 1338.971,
-"beat": 78
+"beat": 78,
+"tr": "cut"
 },
 {
 "kind": "doc",
@@ -6175,21 +8310,52 @@
 "beat": 79
 },
 {
-"kind": "type",
-"lines": [
-"\"THE MOST SHOCKING DOCUMENT",
-"EVER ISSUED BY A UNITED STATES",
-"GOVERNMENT AGENCY\"",
-"\u2014 New York Herald Tribune"
-],
-"size": 70,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "highlight",
-"words": "MOST SHOCKING",
-"at": 1.86
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/newspaper_man.jpg",
+"asset": "newspaper_man",
+"x": 0.28,
+"y": 0.55,
+"w": 0.32,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "\"THE MOST SHOCKING DOCUMENT EVER ISSUED BY A UNITED STATES GOVERNMENT AGENCY\"",
+"x": 0.66,
+"y": 0.4,
+"w": 0.5,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 1.76
+},
+{
+"type": "type",
+"text": "\u2014 New York Herald Tribune",
+"x": 0.66,
+"y": 0.66,
+"w": 0.3,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1345.261,
 "t1": 1352.444,
 "beat": 79
@@ -6231,49 +8397,102 @@
 "beat": 80
 },
 {
-"kind": "type",
-"lines": [
-"STILL",
-"NOT NAMED."
-],
-"size": 130,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "NOT NAMED.",
-"at": 2.88
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/envelope.jpg",
+"asset": "envelope",
+"x": 0.5,
+"y": 0.45,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "pop",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "STILL NOT NAMED",
+"x": 0.5,
+"y": 0.82,
+"w": 0.36,
+"rot": -4,
+"mustard": false,
+"at": 2.78
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1361.274,
 "t1": 1366.126,
 "beat": 80
 },
 {
-"kind": "type",
-"lines": [
-"NUREMBERG, 1946"
-],
-"size": 130,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "NUREMBERG",
-"at": 1.92
-}
-],
-"t0": 1365.396,
-"t1": 1370.676,
-"beat": 81
+"type": "photo",
+"src": "/home/user/footage/vrba/assets/nur_court.jpg",
+"asset": "nur_court",
+"x": 0.34,
+"y": 0.46,
+"w": 0.5,
+"rot": -2,
+"pin": false,
+"enter": "left",
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"THE COMMANDANT",
-"OF AUSCHWITZ"
+"type": "type",
+"text": "NUREMBERG, 1946",
+"x": 0.34,
+"y": 0.86,
+"w": 0.26,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/hoess36.jpg",
+"asset": "hoess36",
+"x": 0.78,
+"y": 0.55,
+"w": 0.26,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "right",
+"at": 5.26
+},
+{
+"type": "type",
+"text": "RUDOLF H\u00d6SS, commandant of Auschwitz",
+"x": 0.76,
+"y": 0.14,
+"w": 0.4,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 5.94
+}
 ],
-"size": 110,
-"marks": [],
-"t0": 1370.676,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1365.396,
 "t1": 1373.253,
 "beat": 81
 },
@@ -6291,97 +8510,175 @@
 "tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"HIS FIGURES:",
-"TOO HIGH"
-],
-"size": 120,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "TOO HIGH",
-"at": 4.34
+"type": "stamp",
+"text": "HIS FIGURES: TOO HIGH",
+"x": 0.5,
+"y": 0.18,
+"w": 0.4,
+"rot": -4,
+"mustard": false,
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "~1,100,000",
+"x": 0.3,
+"y": 0.5,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 6.36
+},
+{
+"type": "type",
+"text": "KILLED AT AUSCHWITZ",
+"x": 0.3,
+"y": 0.7,
+"w": 0.28,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 7.28
+},
+{
+"type": "stamp",
+"text": "~1,000,000",
+"x": 0.72,
+"y": 0.5,
+"w": 0.3,
+"rot": 4,
+"mustard": true,
+"at": 9.84
+},
+{
+"type": "type",
+"text": "OF THEM JEWS",
+"x": 0.72,
+"y": 0.7,
+"w": 0.22,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 11.74
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1395.453,
-"t1": 1401.833,
-"beat": 82
-},
-{
-"kind": "type",
-"lines": [
-"~1,100,000",
-"KILLED AT AUSCHWITZ"
-],
-"size": 84,
-"marks": [],
-"t0": 1401.833,
-"t1": 1405.313,
-"beat": 82
-},
-{
-"kind": "type",
-"lines": [
-"~1,000,000",
-"OF THEM JEWS"
-],
-"size": 84,
-"marks": [],
-"t0": 1405.313,
 "t1": 1408.773,
 "beat": 82
 },
 {
-"kind": "type",
-"lines": [
-"WHAT TWO PRISONERS",
-"SAID IN APRIL 1944"
-],
-"size": 90,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "TWO PRISONERS",
-"at": 2.66
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/hoess36.jpg",
+"asset": "hoess36",
+"x": 0.25,
+"y": 0.55,
+"w": 0.24,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "CONFIRMED",
+"x": 0.7,
+"y": 0.75,
+"w": 0.28,
+"rot": -5,
+"mustard": false,
+"at": 1.76
+},
+{
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0006.png",
+"asset": "wrb_0006",
+"x": 0.7,
+"y": 0.42,
+"w": 0.36,
+"rot": 2,
+"pin": false,
+"enter": "right",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.5
+],
+"at": 3.1
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1408.773,
 "t1": 1416.189,
-"beat": 82
+"beat": 82,
+"tr": "cut"
 },
 {
-"kind": "type",
-"lines": [
-"ALFR\u00c9D WETZLER"
-],
-"size": 130,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "WETZLER",
-"at": 1.1
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/typewriters.jpg",
+"asset": "typewriters",
+"x": 0.3,
+"y": 0.6,
+"w": 0.4,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "ALFR\u00c9D WETZLER: EDITOR",
+"x": 0.7,
+"y": 0.24,
+"w": 0.34,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
+},
+{
+"type": "stamp",
+"text": "PEN NAME: JOZEF L\u00c1NIK",
+"x": 0.7,
+"y": 0.52,
+"w": 0.42,
+"rot": -5,
+"mustard": false,
+"at": 7.34
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1415.459,
-"t1": 1422.819,
-"beat": 83
-},
-{
-"kind": "type",
-"lines": [
-"PEN NAME:",
-"JOZEF L\u00c1NIK"
-],
-"size": 110,
-"marks": [
-{
-"type": "circle",
-"words": "JOZEF L\u00c1NIK",
-"at": 0.08
-}
-],
-"t0": 1422.819,
 "t1": 1425.199,
 "beat": 83
 },
@@ -6417,37 +8714,96 @@
 "beat": 83
 },
 {
-"kind": "type",
-"lines": [
-"\"ALFRED WETZLER",
-"WAS A TRUE HERO\"",
-"\u2014 Martin Gilbert"
-],
-"size": 90,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "TRUE HERO",
-"at": 3.62
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0033.png",
+"asset": "wrb_0033",
+"x": 0.3,
+"y": 0.5,
+"w": 0.3,
+"rot": -3,
+"pin": false,
+"enter": "left",
+"crop": [
+0.05,
+0.05,
+0.95,
+0.6
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "\u2014 Martin Gilbert",
+"x": 0.68,
+"y": 0.62,
+"w": 0.22,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.62
+},
+{
+"type": "type",
+"text": "\"ALFRED WETZLER WAS A TRUE HERO\"",
+"x": 0.68,
+"y": 0.4,
+"w": 0.44,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 3.52
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1428.439,
 "t1": 1434.286,
 "beat": 83
 },
 {
-"kind": "type",
-"lines": [
-"RUDOLF VRBA"
-],
-"size": 140,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "VRBA",
-"at": 1.5
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/chemistry.jpg",
+"asset": "chemistry",
+"x": 0.3,
+"y": 0.55,
+"w": 0.34,
+"rot": 0.0,
+"model": "human",
+"pin": false,
+"enter": "left",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "RUDOLF VRBA: CHEMISTRY, THEN BIOCHEMISTRY",
+"x": 0.68,
+"y": 0.36,
+"w": 0.44,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "right",
+"at": 0.0
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1433.556,
 "t1": 1440.336,
 "beat": 84
@@ -6524,96 +8880,103 @@
 "beat": 84
 },
 {
-"kind": "type",
-"lines": [
-"1963:",
-"\"I CANNOT FORGIVE\""
-],
-"size": 100,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "circle",
-"words": "I CANNOT FORGIVE",
-"at": 1.44
+"type": "type",
+"text": "1963: \"I CANNOT FORGIVE\"",
+"x": 0.5,
+"y": 0.2,
+"w": 0.4,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 0.0
+},
+{
+"type": "type",
+"text": "1985: TESTIFIES AGAINST A HOLOCAUST DENIER",
+"x": 0.5,
+"y": 0.82,
+"w": 0.5,
+"rot": 1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 6.54
+},
+{
+"type": "stamp",
+"text": "DIED 2006",
+"x": 0.84,
+"y": 0.36,
+"w": 0.2,
+"rot": -5,
+"mustard": false,
+"at": 8.38
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1446.596,
-"t1": 1450.436,
-"beat": 84
-},
-{
-"kind": "type",
-"lines": [
-"1985: TESTIFIES AGAINST",
-"A HOLOCAUST DENIER"
-],
-"size": 84,
-"marks": [
-{
-"type": "underline",
-"words": "HOLOCAUST DENIER",
-"at": 2.8
-}
-],
-"t0": 1450.436,
-"t1": 1454.996,
-"beat": 84
-},
-{
-"kind": "type",
-"lines": [
-"DIED 2006"
-],
-"size": 130,
-"marks": [],
-"t0": 1454.996,
 "t1": 1457.79,
 "beat": 84
 },
 {
-"kind": "type",
-"lines": [
-"THE SAME QUESTION"
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/loco_b.jpg",
+"asset": "loco_b",
+"x": 0.4,
+"y": 0.5,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+0.05,
+0
 ],
-"size": 120,
-"marks": [],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "IF THEY HAD KNOWN WHAT HE KNEW...",
+"x": 0.5,
+"y": 0.16,
+"w": 0.5,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "top",
+"at": 6.12
+},
+{
+"type": "stamp",
+"text": "NO ONE CAN ANSWER FOR CERTAIN",
+"x": 0.5,
+"y": 0.84,
+"w": 0.5,
+"rot": -3,
+"mustard": false,
+"at": 11.58
+}
+],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1457.06,
-"t1": 1461.22,
-"beat": 85
-},
-{
-"kind": "type",
-"lines": [
-"IF THEY HAD KNOWN",
-"WHAT HE KNEW..."
-],
-"size": 100,
-"marks": [
-{
-"type": "underline",
-"words": "WHAT HE KNEW",
-"at": 2.96
-}
-],
-"t0": 1461.22,
-"t1": 1468.66,
-"beat": 85
-},
-{
-"kind": "type",
-"lines": [
-"NO ONE CAN ANSWER",
-"FOR CERTAIN."
-],
-"size": 100,
-"marks": [
-{
-"type": "circle",
-"words": "FOR CERTAIN.",
-"at": 0.68
-}
-],
-"t0": 1468.66,
 "t1": 1471.211,
 "beat": 85
 },
@@ -6623,60 +8986,66 @@
 "h": 1350,
 "pieces": [
 {
-"type": "type",
-"text": "WHAT WE KNOW",
-"x": 0.5,
-"y": 0.12,
-"w": 0.3,
-"rot": -1,
-"size": 70,
-"enter": "top",
-"at": 0.0
-},
-{
-"type": "type",
-"text": "3 DAYS\nIN A WOODPILE",
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/planks_a.jpg",
+"asset": "planks_a",
 "x": 0.2,
-"y": 0.38,
-"w": 0.26,
-"rot": -2,
-"pin": true,
-"size": 68,
+"y": 0.42,
+"w": 0.3,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
 "at": 3.14
 },
 {
 "type": "type",
-"text": "A CAMP\nIN THEIR HEADS",
-"x": 0.5,
-"y": 0.34,
-"w": 0.26,
-"rot": 1.5,
-"pin": true,
-"size": 68,
-"at": 6.42
+"text": "3 DAYS IN A WOODPILE",
+"x": 0.2,
+"y": 0.75,
+"w": 0.28,
+"rot": -2,
+"pin": false,
+"size": 60,
+"enter": "left",
+"at": 3.8
 },
 {
 "type": "doc",
 "src": "/home/user/footage/vrba/docs/wrb_0016.png",
+"asset": "wrb_0016",
+"x": 0.5,
+"y": 0.42,
+"w": 0.24,
+"rot": 2.5,
+"pin": false,
+"enter": "top",
 "crop": [
 0.05,
 0.05,
 0.95,
 0.35
 ],
+"at": 6.42
+},
+{
+"type": "type",
+"text": "A BOOKLET STILL CARRIES IT",
 "x": 0.8,
-"y": 0.4,
-"w": 0.22,
-"rot": 2.5,
-"pin": true,
+"y": 0.42,
+"w": 0.3,
+"rot": 2,
+"pin": false,
+"size": 60,
+"enter": "right",
 "at": 8.14
 },
 {
 "type": "stamp",
 "text": "AN ANSWER ON PAPER",
 "x": 0.5,
-"y": 0.82,
-"w": 0.46,
+"y": 0.84,
+"w": 0.44,
 "rot": -5,
 "mustard": true,
 "at": 16.56
@@ -6684,7 +9053,7 @@
 ],
 "strings": [
 {
-"a": 1,
+"a": 0,
 "b": 2,
 "dur": 0.7,
 "at": 5.4
@@ -6694,71 +9063,100 @@
 "b": 3,
 "dur": 0.7,
 "at": 8.69
-},
-{
-"a": 3,
-"b": 4,
-"dur": 0.7,
-"at": 17.26
 }
 ],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1470.481,
 "t1": 1489.334,
 "beat": 86
 },
 {
-"kind": "type",
-"lines": [
-"NEXT: WHY THE ALLIES",
-"DID NOT BOMB AUSCHWITZ"
-],
-"size": 90,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "DID NOT BOMB",
-"at": 5.62
+"type": "cutout",
+"src": "/home/user/footage/vrba/assets/b17.jpg",
+"asset": "b17",
+"x": 0.5,
+"y": 0.42,
+"w": 0.5,
+"rot": 0.0,
+"model": "general",
+"pin": false,
+"enter": "left",
+"drift": [
+0.04,
+0
+],
+"at": 0.0
+},
+{
+"type": "type",
+"text": "NEXT: WHY THE ALLIES DID NOT BOMB AUSCHWITZ",
+"x": 0.5,
+"y": 0.82,
+"w": 0.6,
+"rot": -1.5,
+"pin": false,
+"size": 60,
+"enter": "bottom",
+"at": 5.52
 }
 ],
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
 "t0": 1488.604,
 "t1": 1497.784,
 "beat": 87
 },
 {
-"kind": "type",
-"lines": [
-"STORIES BUILT FROM",
-"THE ORIGINAL DOCUMENTS"
-],
-"size": 90,
-"marks": [
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
 {
-"type": "underline",
-"words": "ORIGINAL DOCUMENTS",
-"at": 1.36
-}
+"type": "doc",
+"src": "/home/user/footage/vrba/docs/wrb_0002.png",
+"asset": "wrb_0002",
+"x": 0.5,
+"y": 0.42,
+"w": 0.3,
+"rot": -2,
+"pin": false,
+"enter": "bottom",
+"crop": [
+0.0,
+0.0,
+1.0,
+0.6
 ],
-"t0": 1497.784,
-"t1": 1501.784,
-"beat": 87
+"at": 0.0
 },
 {
-"kind": "type",
-"lines": [
-"EVERY WAR SENDS A BILL.",
-"WE READ IT."
-],
-"size": 100,
-"marks": [
-{
-"type": "circle",
-"words": "WE READ IT.",
-"at": 2.32
+"type": "stamp",
+"text": "EVERY WAR SENDS A BILL. WE READ IT.",
+"x": 0.5,
+"y": 0.84,
+"w": 0.56,
+"rot": -3,
+"mustard": false,
+"at": 3.98
 }
 ],
-"t0": 1501.784,
+"strings": [],
+"scene": true,
+"fill": 1.04,
+"push": 1.08,
+"t0": 1497.784,
 "t1": 1507.087,
-"beat": 87
+"beat": 87,
+"tr": "cut"
 }
 ]
 }
