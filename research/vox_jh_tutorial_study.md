@@ -52,6 +52,13 @@ Every scene has five layers:
   The line "boils": its edge jitter changes 6 times a second.
 - Big bold place labels (RUSSIAN / FRENCH / BRITISH) slide in along the borders at an angle.
   Country fills pop in; on satellite maps, a region glows red.
+- **Maps (t3, Johnny Harris's own workflow)**:
+  - One huge high-resolution vector world map sits on a single "controller".
+  - The camera zooms into the country being discussed (anchor over the country, scale up).
+  - Every layer is parented to that controller, so fills, labels and routes ride with the move.
+  - A highlighted country is a solid colour masked to the border, and it **wipes on left to right while the camera is still moving**.
+  - The map is restyled clean: unwanted labels, roads and icons removed, muted land, a single accent colour.
+  - A small marker label appears with the city name.
 - **Motion match cuts**: the outgoing scene zooms toward a corner, and the incoming scene starts already
   moving in that same direction and scale, so the motion carries across the cut. Photos in a film strip slide left, one at a time.
 - **Finish**: posterize time to 12 fps; a camera shake layer (posterized to 6 fps, small wiggle);
