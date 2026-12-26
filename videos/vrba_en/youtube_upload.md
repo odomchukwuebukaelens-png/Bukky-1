@@ -14,7 +14,49 @@ On 8 April 1944 the Gestapo office at Auschwitz sent an urgent telegram: two Jew
 We follow the paper: the telegram, the woodpile, a map torn from a children's atlas, and the report that travelled from Žilina to Budapest, Geneva, the Vatican and Washington. Our main witness is the booklet the US War Refugee Board printed in November 1944, "German Extermination Camps: Auschwitz and Birkenau". We also correct a common mistake: the report itself never mentions Hungary's Jews.
 
 ⏱ Chapters
-CHAPTERS_PLACEHOLDER
+0:00 8 April 1944: the telegram
+0:21 The questions
+0:34 "Here I am"
+1:25 Follow the paper
+1:45 The War Refugee Board booklet
+2:21 Walter Rosenberg
+2:53 Slovakia deports its Jews
+3:31 Majdanek, then Auschwitz
+3:59 Alfréd Wetzler
+4:36 The numbers only went up
+5:20 The two chains of sentry posts
+6:16 The three-day rule
+7:23 Kanada
+7:54 Memorizing the trains
+8:28 Block recorders
+9:12 The sketch
+9:41 "Hungarian salami"
+10:13 What many retellings get wrong
+10:44 Charles Unglick
+11:01 The woodpile in "Mexico"
+11:49 7 April 1944
+12:34 Three nights
+12:56 A page from a children's atlas
+13:43 Into Slovakia
+14:28 Žilina: dictating the report
+15:00 1,765,000
+15:53 The trains from Hungary
+16:43 Two lost weeks
+16:57 Kasztner
+17:37 Jerusalem, 1961
+18:26 "Sold his soul to the devil"
+18:48 Rosin and Mordowicz
+19:17 The report breaks out
+19:53 Pressure on Horthy
+21:20 The Budapest raid
+21:32 7 July 1944: the trains stop
+21:43 434,000
+22:18 Washington prints it
+22:45 The commandant's statement
+23:35 What became of Wetzler
+23:53 What became of Vrba
+24:17 The question he kept asking
+24:48 Every war sends a bill
 
 📚 Sources
 [1] War Refugee Board, "German Extermination Camps: Auschwitz and Birkenau" (Washington, November 1944). Public domain, Internet Archive: https://archive.org/details/germanexterminat00unit
@@ -26,7 +68,7 @@ CHAPTERS_PLACEHOLDER
 
 🎬 Archive film (public domain, U.S. National Archives via Internet Archive): United News 1006 (US bombers over Hungary, June 1944); United News 39130 (Pius XII with Allied soldiers, June 1944); Universal Newsreel (the Eichmann trial, April 1961); U.S. Army Signal Corps 111-ADC-10005 and 111-ADC-5870 (Nuremberg, 1946); "Nuremberg" (US Army, 1948), reel 5, sound only; FDR Library, State of the Union 1942.
 Some shots are illustrative: the bombers are June 1944 shuttle-mission film, not the 2 July raid on Budapest; the Pope film is from his June 1944 audience, not the Horthy telegram; the Roosevelt film is from 1942.
-🎵 Music: MUSIC_LICENCE_PLACEHOLDER
+🎵 Music: "Lightless Dawn", "Dark Times", "Long Note Three" and "Ossuary 5 - Rest" by Kevin MacLeod (incompetech.com), CC BY 4.0. Check the licence line against your music library.
 
 The narration voice in this video is AI-generated. All documents, photos and archive film are real historical material.
 
