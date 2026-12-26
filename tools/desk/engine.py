@@ -29,12 +29,20 @@ def ease_strong(x):                       # speed ramp: slow, fast middle, slow 
     return float(MK.ease_io(x, 4.0))
 
 
+def ease_back(x, o=1.25):                 # overshoot then settle (pieces sliding in)
+    x = min(1.0, max(0.0, x))
+    return 1 + (o + 1) * (x - 1) ** 3 + o * (x - 1) ** 2
+
+
 def ease_glide(x):                        # flowing glide across the desk
     x = min(max(x, 0.0), 1.0)
     return 0.5 - 0.5 * math.cos(math.pi * x) if x < 1 else 1.0
 
 
 # ---------------- camera ----------------
+SHAKE = 2.2          # px; tiny posterized camera drift so held frames never sit dead still
+
+
 class Camera:
     def __init__(self, pose):
         self.moves = [(-1e9, 0.0, pose, pose, "none")]   # (t_start, dur, from, to, ease)
@@ -49,7 +57,11 @@ class Camera:
             return (a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, z), True, u
         land = ts + d
         c = min(CREEP * max(0.0, t - land), CREEP_MAX)
-        return (b[0], b[1], b[2] * (1 + c)), False, 1.0
+        z = b[2] * (1 + c)
+        q = math.floor(t * 6) / 6.0                 # handheld wiggle, posterized to 6 fps (JH "shake" layer)
+        jx = SHAKE * (math.sin(q * 7.3) + 0.6 * math.sin(q * 2.9 + 1.1)) / z
+        jy = SHAKE * (math.sin(q * 5.1 + 0.4) + 0.6 * math.sin(q * 3.7 + 2.0)) / z
+        return (b[0] + jx, b[1] + jy, z), False, 1.0
 
     def add(self, ts, dur, to, ease="strong"):
         frm, _, _ = self.raw(ts)
@@ -507,13 +519,14 @@ class Scene:
             top = min(1.0, max(0.0, (u - 0.4) / 0.42))
             bot = min(1.0, max(0.0, (u - 0.85) / 0.42))
             return 0, 0, 0, 1.06 - 0.06 * ease_strong(drop), (ease_strong(top), ease_strong(bot), drop)
-        u = min(1.0, max(0.0, (t - ent) / 0.75))
+        # slide in from a frame side (Vox style): fast travel, small overshoot, settle
+        u = min(1.0, max(0.0, (t - ent) / 0.6))
         r = np.random.default_rng(500 + it.idx)
-        ang = math.radians(r.uniform(4, 9)) * (1 if r.random() < .5 else -1)
-        dirn = r.uniform(0, 2 * math.pi)
-        dist = 1500 * (1 - (1 - (1 - u) ** 3)) if u < 1 else 0
-        k = 1 - (1 - u) ** 3
-        return math.cos(dirn) * 1500 * (1 - k), math.sin(dirn) * 1500 * (1 - k), ang * (1 - k), 1, None
+        side = s.get("from") or ("left", "right", "bottom", "right", "left", "top")[it.idx % 6]
+        vx, vy = {"left": (-1, 0), "right": (1, 0), "top": (0, -1), "bottom": (0, 1)}[side]
+        ang = math.radians(r.uniform(3, 7)) * (1 if r.random() < .5 else -1)
+        k = ease_back(u)
+        return vx * 1700 * (1 - k), vy * 1100 * (1 - k), ang * (1 - min(1.0, k)), 1, None
 
     # ---- frame ----
     def render_pose(self, tp):
@@ -524,7 +537,7 @@ class Scene:
         st = tp - self.shots[i]["t0"]
         if cur.unfold and st < self.shots[i].get("entry_at", 0.15) + 1.35:
             ent_active = True
-        elif self.shots[i].get("tr", "glide") != "cut" and st < self.shots[i].get("entry_at", 0.15) + 0.8:
+        elif self.shots[i].get("tr", "glide") != "cut" and st < self.shots[i].get("entry_at", 0.15) + 0.65:
             ent_active = True
         samples = [tp]
         if moving or ent_active:

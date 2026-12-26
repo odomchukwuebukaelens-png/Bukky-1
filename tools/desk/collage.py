@@ -1,7 +1,7 @@
 """Vox / Johnny Harris collage pieces for the desk engine.
 
 - cutout(img): real photo -> halftone paper cutout (person isolated with rembg, white scissor margin), BGRA.
-- Board: a "living poster" plate; pieces (photo/cutout/doc/type/stamp) land one by one, pins, red string.
+- Board: a "living poster" plate; pieces (photo/cutout/doc/type/stamp) slide in from the frame sides one by one, pins, red string.
 - MatchCut: one word held fixed centre-frame while the document behind it hard-cuts (text match cut).
 All content is real archive material; nothing is generated.
 """
@@ -191,6 +191,9 @@ def over(dst, src, x, y, scale=1.0, rot=0.0, alpha=1.0):
     dst[y0:y1, x0:x1] = wv[..., :3] + dst[y0:y1, x0:x1] * (1 - wv[..., 3:4])
 
 
+SLIDE = 0.5          # seconds a board piece takes to slide in from the nearest frame edge
+
+
 class Board:
     """Build-on assembly board. spec keys: w,h (layer px), title, pieces[], strings[]."""
 
@@ -255,7 +258,7 @@ class Board:
         img[y0:y1, x0:x1] = MK.multiply(img[y0:y1, x0:x1], msk, RED, 1.0)
 
     def at(self, t):
-        landed = tuple(i for i, (p, _) in enumerate(self.pieces) if t >= p["at"] + 0.3)
+        landed = tuple(i for i, (p, _) in enumerate(self.pieces) if t >= p["at"] + SLIDE)
         strs = self.s.get("strings", [])
         done = tuple(k for k, st in enumerate(strs) if t >= st["at"] + st.get("dur", 0.9))
         key = (landed, done)
@@ -273,20 +276,28 @@ class Board:
                     self._pin(img, *self.pin_xy(i))
             self.cache[key] = img
         img = self.cache[key]
-        active = [i for i, (p, _) in enumerate(self.pieces) if p["at"] <= t < p["at"] + 0.3]
+        active = [i for i, (p, _) in enumerate(self.pieces) if p["at"] <= t < p["at"] + SLIDE]
         actstr = [k for k, st in enumerate(strs) if st["at"] <= t < st["at"] + st.get("dur", 0.9)]
         if not active and not actstr:
             return img
         img = img.copy()
         for i in active:
             p, im = self.pieces[i]
-            u = (t - p["at"]) / 0.3
+            u = (t - p["at"]) / (0.3 if p["type"] == "stamp" else SLIDE)
+            if p["type"] == "stamp" and u >= 1:
+                u = 1.0
             e = 1 - (1 - u) ** 3
             if p["type"] == "stamp":
                 over(img, im, p["x"] * self.W, p["y"] * self.H, 1.6 - 0.6 * e, p.get("rot", 0), min(1, u * 2.5))
             else:
-                over(img, im, p["x"] * self.W, p["y"] * self.H - 140 * (1 - e), 1.18 - 0.18 * e,
-                     p.get("rot", 0) + 6 * (1 - e), min(1, u * 3))
+                x, y = p["x"] * self.W, p["y"] * self.H
+                side = p.get("enter") or min((("left", x), ("right", self.W - x), ("top", y), ("bottom", self.H - y)),
+                                             key=lambda q: q[1])[0]
+                vx, vy = {"left": (-1, 0), "right": (1, 0), "top": (0, -1), "bottom": (0, 1)}[side]
+                d = (max(im.shape[:2]) * 0.6 + (x if vx < 0 else self.W - x if vx > 0 else y if vy < 0 else self.H - y))
+                k = 1 + 2.2 * (u - 1) ** 3 + 1.2 * (u - 1) ** 2      # back-out: overshoot ~6 %, settle
+                over(img, im, x + vx * d * (1 - k), y + vy * d * (1 - k), 1.0,
+                     p.get("rot", 0) + 5 * vx * (1 - min(1, k)) - 3 * vy * (1 - min(1, k)), 1.0)
         for k in actstr:
             st = strs[k]
             self._string(img, st["a"], st["b"], (t - st["at"]) / st.get("dur", 0.9), k)
