@@ -40,6 +40,7 @@ def ease_glide(x):                        # flowing glide across the desk
 
 
 # ---------------- camera ----------------
+WIPE = 0.55          # s; map country fill wipes on left->right
 SHAKE = 2.2          # px; tiny posterized camera drift so held frames never sit dead still
 
 
@@ -267,49 +268,76 @@ class Item:
         return out
 
     # ---- map ----
-    def map_at(self, t):
-        s = self.shot
-        spot = None
-        for sp in s.get("spots", []):
-            if t >= sp["at"]:
-                spot = sp
+    def _spot_img(self, spot):
         key = spot["id"] if spot else None
         if key not in self.labels:
-            if key or s.get("spots"):
+            if key or self.shot.get("spots"):
                 lit = self.sheet.spotlight(key)
                 if spot is not None and not spot.get("label"):      # quiet context tint, not a red slab
                     lit = lit * 0.35 + self.sheet.spotlight(None) * 0.65
                 self.labels[key] = lit
             else:
                 self.labels[key] = self.sheet.base
-        img = self.labels[key].copy()
+        return self.labels[key]
+
+    def map_at(self, t):
+        s = self.shot
+        spot, prev = None, None
+        for sp in s.get("spots", []):
+            if t >= sp["at"]:
+                prev, spot = spot, sp
+        img = self._spot_img(spot).copy()
         sh = self.sheet
-        if spot and spot.get("label"):
+        if spot is not None and t - spot["at"] < WIPE:                # JH: fill wipes on left to right
+            old = self._spot_img(prev)
+            u = MK.ease_io((t - spot["at"]) / WIPE, 1.5)
+            xs = np.arange(sh.w, dtype=np.float32)
+            edge = u * (sh.w * 1.1) - sh.w * 0.05
+            m = np.clip((edge - xs) / (sh.w * 0.05), 0, 1)[None, :, None]
+            img = img * m + old * (1 - m)
+        if spot and spot.get("label") and t - spot["at"] > WIPE * 0.6:
             if spot.get("lab_ll"):
                 cx, cy = sh.xy(spot["lab_ll"])[0]
             else:
                 cx, cy = sh.centroid(spot["id"])
             lab = geo.serif_label(spot["label"], int(sh.w * 0.05))
             paste(img, lab, cx - lab.shape[1] / 2, cy - lab.shape[0] / 2)
+        boil = int(t * 6) % 3                                         # line edge "boils" 6x a second
         for r in s.get("routes", []):
             if t > r["at"]:
                 pts = sh.xy(r["pts"])
                 dense = densify(pts, 200)
-                prog = min(1.0, (t - r["at"]) / r.get("dur", 1.2))
-                x0, y0 = dense.min(0) - 50
-                x1, y1 = dense.max(0) + 50
+                dur = r.get("dur", 1.2)
+                prog = min(1.0, (t - r["at"]) / dur)
+                x0, y0 = dense.min(0) - 60
+                x1, y1 = dense.max(0) + 60
                 x0, y0 = int(max(0, x0)), int(max(0, y0))
                 x1, y1 = int(min(sh.w, x1)), int(min(sh.h, y1))
                 msk = MK.pencil_mask((y1 - y0, x1 - x0), dense - [x0, y0], float(MK.ease_io(prog, 1.5)),
-                                     int(sh.w * 0.004), 77)
+                                     int(sh.w * 0.0045), 77 + boil)
                 img[y0:y1, x0:x1] = MK.multiply(img[y0:y1, x0:x1], msk, MK.RED, 1.0)
+                if r.get("x", True) and t > r["at"] + dur:            # X marks the spot as the line lands
+                    ex, ey = dense[-1]
+                    a = sh.w * 0.012
+                    for k, (p0, p1) in enumerate((((-a, -a), (a, a)), ((a, -a), (-a, a)))):
+                        q = min(1.0, max(0.0, (t - r["at"] - dur - 0.12 * k) / 0.15))
+                        if q <= 0:
+                            continue
+                        seg = np.float32([[ex + p0[0], ey + p0[1]], [ex + p1[0], ey + p1[1]]])
+                        seg = densify(seg, 30)
+                        bx0, by0 = int(max(0, ex - 2 * a)), int(max(0, ey - 2 * a))
+                        bx1, by1 = int(min(sh.w, ex + 2 * a)), int(min(sh.h, ey + 2 * a))
+                        mm = MK.pencil_mask((by1 - by0, bx1 - bx0), seg - [bx0, by0], q, int(sh.w * 0.005), 90 + k + boil)
+                        img[by0:by1, bx0:bx1] = MK.multiply(img[by0:by1, bx0:bx1], mm, MK.RED, 1.0)
         for p in s.get("pins", []):
             if t > p["at"]:
                 x, y = sh.xy(p["ll"])[0]
-                rr = max(8, int(sh.w * 0.008))
+                u = min(1.0, (t - p["at"]) / 0.25)
+                pop = 1 + 0.45 * math.sin(math.pi * u) * (1 - u) + (0 if u >= 1 else 0)
+                rr = max(8, int(sh.w * 0.008 * (pop if u < 1 else 1)))
                 cv2.circle(img, (int(x), int(y)), rr, (0.12, 0.1, 0.62), -1, cv2.LINE_AA)
                 cv2.circle(img, (int(x), int(y)), rr, (0.1, 0.08, 0.08), 2, cv2.LINE_AA)
-                if p.get("label"):
+                if p.get("label") and u > 0.5:
                     lab = geo.serif_label(p["label"], int(sh.w * 0.036), font="DMSerifDisplay-Italic.ttf")
                     dx = p.get("dx", 1)
                     paste(img, lab, x + rr + 6 if dx > 0 else x - rr - 6 - lab.shape[1], y - lab.shape[0] / 2)
