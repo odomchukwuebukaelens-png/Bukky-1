@@ -1,0 +1,618 @@
+[
+ {
+  "id": 0,
+  "type": "doc",
+  "params": {
+   "d": "telegram"
+  },
+  "text": "On the eighth of April, 1944, a telegram goes out from Auschwitz to police and border posts. Two Jewish prisoners are missing. Almost no one ever escapes from Auschwitz. These two will. And they will carry out the camp's darkest secret in their heads."
+ },
+ {
+  "id": 1,
+  "type": "card",
+  "params": {},
+  "text": "So how did two men escape from the most heavily guarded camp in Europe? What exactly did they warn the world about? And why did their warning save some people, and arrive too late for so many others?"
+ },
+ {
+  "id": 2,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=10 hl=Here I am"
+  },
+  "text": "Because escapes from this camp almost never ended well. A report written that same spring explains what usually happened. If a runaway was caught alive, he was hanged in front of the whole camp. If he was found dead, his body was brought back and seated at the gate, holding a small sign. It read: \"Here I am.\""
+ },
+ {
+  "id": 3,
+  "type": "card",
+  "params": {},
+  "text": "These two men were never brought back. Seventeen days later they were sitting at a table in a Slovak town, dictating everything they had seen to a stenographer. Numbers. Dates. Train after train. A hand-drawn plan of the gas chambers."
+ },
+ {
+  "id": 4,
+  "type": "card",
+  "params": {},
+  "text": "And their timing could not have been worse, or better. Within three weeks, the largest single deportation in the history of that camp would begin. Close to half a million people, all from one country, were about to be put on trains."
+ },
+ {
+  "id": 5,
+  "type": "board",
+  "params": {
+   "b": "intro"
+  },
+  "text": "To answer that, we are going to follow the paper. A telegram. A hiding place. A map torn out of a children's atlas. A report that travelled from a Slovak town to Budapest, to Geneva, to the Vatican, and finally to the White House. Every step of it can still be checked today."
+ },
+ {
+  "id": 6,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=1"
+  },
+  "text": "Our main witness is this booklet. It was printed in Washington in November 1944 by the War Refugee Board, an office of the President of the United States. It has a plain title: The German Extermination Camps of Auschwitz and Birkenau. Two Eye-Witness Reports."
+ },
+ {
+  "id": 7,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=7 hl=whose names will not be disclosed"
+  },
+  "text": "Inside, the two escapees are not named. \"Two young Slovak Jews,\" it says, \"whose names will not be disclosed for the time being in the interest of their own safety.\" Today we know their names. Rudolf Vrba and Alfréd Wetzler. But in 1944, neither of them was called that yet."
+ },
+ {
+  "id": 8,
+  "type": "photo",
+  "params": {
+   "p": "vrba_school"
+  },
+  "text": "This is a school photograph from Slovakia, taken around 1935. In the front row sits a boy called Walter Rosenberg. He was born in 1924, in the town of Topoľčany. He liked chemistry. He wanted to study."
+ },
+ {
+  "id": 9,
+  "type": "card",
+  "params": {},
+  "text": "In 1939 Slovakia became a separate state, allied with Nazi Germany. Its government passed anti-Jewish laws of its own. Jewish children were pushed out of schools. Walter was told he could no longer attend his gymnasium."
+ },
+ {
+  "id": 10,
+  "type": "map",
+  "params": {
+   "v": "slovakia deportations 1942"
+  },
+  "text": "Then, in March 1942, Slovakia did something no other German ally had done yet. It began to deport its own Jews, and it agreed to pay Germany for taking them. Historians give the price as five hundred Reichsmarks per person. Between March and October 1942, around fifty-eight thousand Slovak Jews were sent away."
+ },
+ {
+  "id": 11,
+  "type": "card",
+  "params": {},
+  "text": "Walter, seventeen years old, tried to run. He set out for Hungary, hoping somehow to reach England. He was arrested at the border and sent to a Slovak camp called Nováky. He slipped out once. He was caught again."
+ },
+ {
+  "id": 12,
+  "type": "map",
+  "params": {
+   "v": "novaky to majdanek"
+  },
+  "text": "In June 1942 he was put on a train going north. It took him first to Majdanek, near Lublin. There, the prisoners were offered a choice: volunteer for farm work. Walter volunteered. The farm, it turned out, was a place called Auschwitz."
+ },
+ {
+  "id": 13,
+  "type": "card",
+  "params": {},
+  "text": "He arrived there at the end of June, 1942. He was tattooed with the number four, four, zero, seven, zero. He was eighteen."
+ },
+ {
+  "id": 14,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=7 hl=SERED"
+  },
+  "text": "The other man had arrived ten weeks earlier. Alfréd Wetzler was born in 1918 in Trnava. He was twenty-four. In the report he tells his own journey in a few flat sentences."
+ },
+ {
+  "id": 15,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=7 hl=There were 643 of us"
+  },
+  "text": "\"On April 13, 1942, our group, consisting of 1,000 men, was loaded into railroad cars at the assembly camp of Sereď. The doors were shut so that nothing would reveal the direction of the journey.\" When the doors opened, they were across the border. Some of the cars had been uncoupled on the way. On arrival they were counted in rows of five. \"There were 643 of us.\""
+ },
+ {
+  "id": 16,
+  "type": "number",
+  "params": {
+   "n": "28,600"
+  },
+  "text": "Each new prisoner was given a number, in strict order. Wetzler's group got numbers starting at twenty-eight thousand six hundred. And this simple fact is the key to everything that follows. Because the numbers only went up. A number was never used twice."
+ },
+ {
+  "id": 17,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=8 hl=180,000"
+  },
+  "text": "The report spells it out: \"At the time of our escape, that is to say, at the beginning of April, 1944, the number had risen up to 180,000.\" In two years, the counter had climbed by more than one hundred and fifty thousand. And these were only the people who were registered. Most people on the trains were never given a number at all."
+ },
+ {
+  "id": 18,
+  "type": "card",
+  "params": {},
+  "text": "Two young men, two years inside. To understand how they got out, you first have to understand what they were up against."
+ },
+ {
+  "id": 19,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=8"
+  },
+  "text": "The report includes a rough ground plan of the main camp, drawn from memory. It shows the barracks in rows, and around them, a line of X marks. Each X is a watchtower. The report calls this ring \"the small or inner chain of sentry posts.\""
+ },
+ {
+  "id": 20,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=7 hl=high-tension wires"
+  },
+  "text": "It describes a double row of concrete posts about three meters high, joined by \"a dense netting of high-tension wires.\" Watchtowers every hundred and fifty meters, with machine guns and searchlights. Merely touching the inner fence, it says, \"is answered by a stream of bullets from the watchtowers.\""
+ },
+ {
+  "id": 21,
+  "type": "board",
+  "params": {
+   "b": "chains"
+  },
+  "text": "But that was only the first ring. Around the whole camp, at a radius of some two kilometres, ran a second ring of towers, \"the big or outer chain.\" By day, the guards moved out to the big chain, so that the prisoners could work in the fields and workshops between the two rings. At night, everyone was marched back inside the small ring, and the current was switched on."
+ },
+ {
+  "id": 22,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=10 hl=three days and nights"
+  },
+  "text": "Now here is the rule that matters. If a prisoner was missing at evening roll call, sirens sounded and the outer chain stayed up. The guards in the big ring remained on watch \"for three days and nights.\" After that, the SS assumed the man had already broken through. \"The following night the outer guard is withdrawn.\""
+ },
+ {
+  "id": 23,
+  "type": "card",
+  "params": {},
+  "text": "Read that again, slowly. Three days. If a man could stay hidden inside the outer ring for three full days without being found, the ring would open by itself."
+ },
+ {
+  "id": 24,
+  "type": "card",
+  "params": {},
+  "text": "Almost no one managed it. The report says that in their two years, with the exception of two or three, every escapee was \"brought back dead or alive.\" And then it adds a line with real pride: of all the Jews deported from Slovakia to Auschwitz, \"we are the only two who were lucky enough to save ourselves.\""
+ },
+ {
+  "id": 25,
+  "type": "card",
+  "params": {},
+  "text": "But there is a second question. Why would these two men even try? What did they know that made the risk worth it? To answer that, we need to know what they did inside the camp."
+ },
+ {
+  "id": 26,
+  "type": "photo",
+  "params": {
+   "p": "album_rollcall"
+  },
+  "text": "Walter Rosenberg spent his first weeks in the main camp, then in August 1942 he was moved to a work squad the prisoners called \"Kanada.\" Its job was to sort the belongings that people brought with them on the trains. Prisoners gave it that name because Canada sounded like a land of plenty."
+ },
+ {
+  "id": 27,
+  "type": "card",
+  "params": {},
+  "text": "For months he worked at the old railway platform between Auschwitz and Birkenau, where the trains stopped. He saw the doors open. He saw the selections. He later said he saw at least two hundred trains arrive during that time."
+ },
+ {
+  "id": 28,
+  "type": "card",
+  "params": {},
+  "text": "And he started to count. Where did each train come from? How many people were on it? How many were given numbers, and how many were not? He had no paper he could safely keep. So he memorized."
+ },
+ {
+  "id": 29,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=13 hl=48,300"
+  },
+  "text": "That memory is in the report. Page after page, it reads like a ledger. A range of prisoner numbers, then the transport that received them. Forty-eight thousand three hundred to forty-eight thousand six hundred and twenty. \"320 Jews from Slovakia.\" About seventy girls admitted to the women's camp. The rest, it says, killed."
+ },
+ {
+  "id": 30,
+  "type": "card",
+  "params": {},
+  "text": "In 1943 Walter got a new job. He became a registrar, a clerk, for one of the barrack blocks in Birkenau. Clerks could move around more freely than ordinary prisoners. They saw lists. They heard numbers. And from his block, he said later, he could see the trucks driving towards the gas chambers."
+ },
+ {
+  "id": 31,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=20 hl=block recorders"
+  },
+  "text": "Wetzler had the same kind of job. The second part of the booklet confirms it: after their escape, it says, the Gestapo punished every Jew in a similar post, \"since the two had held posts as block recorders.\" Inside the camp, they knew they were holding something no one outside had: an exact, first-hand record of what was happening at the biggest killing site of the war."
+ },
+ {
+  "id": 32,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=12"
+  },
+  "text": "And they had seen something else. Inside Birkenau, four large new buildings had gone up in 1943. The report contains a sketch of them, drawn from memory. A furnace room, a large hall, and a long underground room which, it says, was used as a gas chamber."
+ },
+ {
+  "id": 33,
+  "type": "card",
+  "params": {},
+  "text": "We are not going to show what happened inside those rooms. The report describes it, and it is enough to know that it existed, and that two prisoners knew where every door was."
+ },
+ {
+  "id": 34,
+  "type": "card",
+  "params": {},
+  "text": "In early 1944 the camp grew busier with construction. Work began on a new railway line that would run right into Birkenau, all the way to the crematoria, so that trains no longer had to stop at the old platform outside. Something big was being prepared."
+ },
+ {
+  "id": 35,
+  "type": "card",
+  "params": {},
+  "text": "Vrba later wrote that he heard the SS men joking about what was coming. A shipment, they said, of \"Hungarian salami.\" Hungary was the last country in Nazi Europe that still had a large Jewish community, some eight hundred thousand people."
+ },
+ {
+  "id": 36,
+  "type": "card",
+  "params": {},
+  "text": "Here is something many retellings get wrong. The report the two men wrote does not actually warn about Hungary's Jews. Historians who have studied the text, including Randolph Braham and Miroslav Kárný, point out that it never mentions them. The warning about Hungary came from what the men said in person, not from the pages."
+ },
+ {
+  "id": 37,
+  "type": "card",
+  "params": {},
+  "text": "Either way, by the spring of 1944, Walter Rosenberg had decided. He would get out, or he would die trying. And he had a partner who had decided the same."
+ },
+ {
+  "id": 38,
+  "type": "card",
+  "params": {},
+  "text": "They had watched others try. According to Vrba's memoir, in January 1944 he planned to escape with a French prisoner, Charles Unglick. The plan fell apart. Unglick tried without him, and was killed. His body was put on display in the camp."
+ },
+ {
+  "id": 39,
+  "type": "map",
+  "params": {
+   "v": "birkenau mexico"
+  },
+  "text": "So this time the plan used the rule against the SS. Between the inner ring and the outer ring of Birkenau lay a huge new construction area. The prisoners called it \"Mexico.\" Timber was stacked there for new barracks. Prisoners working on the site built a hollow space inside one of the piles of planks."
+ },
+ {
+  "id": 40,
+  "type": "card",
+  "params": {},
+  "text": "The idea was simple and terrifying. Slip into the woodpile during the day, while the outer ring is still guarded. Lie inside it while the whole camp searches. And wait for the three days to run out."
+ },
+ {
+  "id": 41,
+  "type": "card",
+  "params": {},
+  "text": "The dogs were the problem. The SS used tracking dogs in every search. According to Vrba, a Soviet prisoner of war gave them the answer: Russian tobacco, soaked in petrol, spread around the hiding place. It would ruin a dog's sense of smell."
+ },
+ {
+  "id": 42,
+  "type": "date",
+  "params": {
+   "t": "7 APRIL 1944"
+  },
+  "text": "On the seventh of April, 1944, a Friday, during the working day, the two men walked to the woodpile. Two friends, whom Vrba's memoir names as Bolek and Adamek, slid the planks back into place over them. Then the friends went back to work, as if nothing had happened."
+ },
+ {
+  "id": 43,
+  "type": "card",
+  "params": {},
+  "text": "At evening roll call, two numbers were missing. The sirens started. The outer ring stayed up. Hundreds of SS men and dogs began to search the space between the rings, exactly where the two men were lying."
+ },
+ {
+  "id": 44,
+  "type": "doc",
+  "params": {
+   "d": "telegram"
+  },
+  "text": "The next day, the camp sent out the telegram we started with. Search notices went to the police. From inside the planks, the two men could hear soldiers and dogs passing close by. They did not move. They did not speak."
+ },
+ {
+  "id": 45,
+  "type": "card",
+  "params": {},
+  "text": "One night passed. Then a second. Then a third. Inside the woodpile there was almost no room to move. They lay in the dark, listening."
+ },
+ {
+  "id": 46,
+  "type": "card",
+  "params": {},
+  "text": "On the evening of the tenth of April, they heard what they had been waiting for: the guards of the outer chain being called off. At about nine o'clock at night, they pushed the planks up and climbed out."
+ },
+ {
+  "id": 47,
+  "type": "map",
+  "params": {
+   "v": "auschwitz to zilina"
+  },
+  "text": "Now they had to walk. Slovakia lay roughly a hundred and thirty kilometres to the south, across mountains and a heavily guarded border. They had no papers, no money, and only one map: a page torn from a children's atlas. They walked at night and hid during the day."
+ },
+ {
+  "id": 48,
+  "type": "card",
+  "params": {},
+  "text": "They headed south, toward the hills. On the thirteenth of April, lost near the town of Bielsko, they took a chance and knocked on a door. A Polish woman let them in, fed them and hid them for a day."
+ },
+ {
+  "id": 49,
+  "type": "card",
+  "params": {},
+  "text": "On the sixteenth, a German patrol spotted them and opened fire. They ran, and they got away. Vrba's feet were swollen so badly that he could barely put on his shoes. A Polish farmer later gave him a pair of slippers."
+ },
+ {
+  "id": 50,
+  "type": "map",
+  "params": {
+   "v": "border skalite"
+  },
+  "text": "On about the twenty-first of April they crossed the border into Slovakia near the village of Skalité. A peasant family there took them in and put them in touch with a Jewish doctor in the nearby town of Čadca, Dr. Pollack. Through him, word went to the Jewish leadership in Slovakia."
+ },
+ {
+  "id": 51,
+  "type": "card",
+  "params": {},
+  "text": "A few days later the two escapees were taken by train to Žilina, a railway town in the north of the country. There they were brought before the leaders of what remained of Slovakia's Jewish community."
+ },
+ {
+  "id": 52,
+  "type": "card",
+  "params": {},
+  "text": "Among them were Oskar Neumann, the head of the Jewish Council, and an engineer and stenographer, Oskar Krasňanský. The leaders had heard rumours about Auschwitz for two years. Now they had two men who had walked out of it."
+ },
+ {
+  "id": 53,
+  "type": "date",
+  "params": {
+   "t": "25 APRIL 1944"
+  },
+  "text": "From the twenty-fifth of April, the two men talked for three days. They were questioned closely. Dates, places, numbers. They drew sketches of the camps. Krasňanský took it all down, and translated it into German as they went."
+ },
+ {
+  "id": 54,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=12"
+  },
+  "text": "The result was a report of about thirty pages in the original. It described the geography of Auschwitz and Birkenau, the sentry chains, the numbering system, the selections. It listed transports month by month, with numbers. And it contained the sketches of the gas chambers and crematoria."
+ },
+ {
+  "id": 55,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=20 hl=1,765,000"
+  },
+  "text": "At the end, there was a table. A \"careful estimate,\" it says, of the number of Jews killed at Birkenau between April 1942 and April 1944, by country of origin. Poland. Holland. Greece. France. Belgium. Germany. The total at the bottom: \"approximately 1,765,000.\""
+ },
+ {
+  "id": 56,
+  "type": "card",
+  "params": {},
+  "text": "We now know that number is too high. Historians who later reconstructed the transports put the real number for that period much lower, in the hundreds of thousands. But the rest of the picture, the system, the buildings, the method, has held up remarkably well against everything found since."
+ },
+ {
+  "id": 57,
+  "type": "card",
+  "params": {},
+  "text": "The leaders in Žilina believed them. Copies were made. And Walter Rosenberg took a new name, the one history remembers: Rudolf Vrba."
+ },
+ {
+  "id": 58,
+  "type": "card",
+  "params": {},
+  "text": "Now the report had to reach the people who could act on it. And at this point, the clock started running very fast. Because three weeks later, on the fifteenth of May, the trains from Hungary began to roll."
+ },
+ {
+  "id": 59,
+  "type": "map",
+  "params": {
+   "v": "hungary deportations 1944"
+  },
+  "text": "Germany had occupied Hungary in March 1944. Adolf Eichmann arrived in Budapest with a small team. On the fifteenth of May, mass deportations from the Hungarian countryside began. Around twelve thousand people a day were loaded onto trains, almost all of them bound for one place."
+ },
+ {
+  "id": 60,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=21 hl=On May 15"
+  },
+  "text": "The second part of the booklet records what happened at the other end. \"On May 15 mass transports from Hungary began to arrive in BIRKENAU.\" The new railway spur, it says, \"was completed in great haste, the crews working night and day, so that the transports could be brought directly to the crematoria.\""
+ },
+ {
+  "id": 61,
+  "type": "card",
+  "params": {},
+  "text": "This is the moment Vrba never forgave. The report was finished at the end of April. The trains started in the middle of May. In between, there were roughly two weeks. Could the people in those Hungarian towns have been warned?"
+ },
+ {
+  "id": 62,
+  "type": "card",
+  "params": {},
+  "text": "A copy of the report did reach Budapest early. Krasňanský handed it to Rezső Kasztner, a leader of the Jewish rescue committee there, around the end of April. By early May, according to the historian Randolph Braham, Kasztner had it. A Hungarian translation was made, and copies went to Jewish leaders and to officials."
+ },
+ {
+  "id": 63,
+  "type": "card",
+  "params": {},
+  "text": "But the report was not spread among the Jews of the provinces, the very people who were about to be put on the trains. Kasztner was at that moment negotiating directly with Eichmann, trying to buy lives. Eichmann had dangled an offer: up to a million Jews in exchange for trucks and goods from the West."
+ },
+ {
+  "id": 64,
+  "type": "sync",
+  "params": {
+   "s": "eichmann trial"
+  },
+  "text": "Years later, the man on the other side of those talks stood trial himself, in Jerusalem."
+ },
+ {
+  "id": 65,
+  "type": "card",
+  "params": {},
+  "text": "Kasztner's negotiations did produce one result. In June 1944, a train with about sixteen hundred Jews left Budapest and, after months of delay, reached Switzerland. But Vrba argued for the rest of his life that Kasztner kept the warning quiet to protect his deal. Kasztner's defenders say he had no realistic way to stop the deportations. His real reasons are still debated."
+ },
+ {
+  "id": 66,
+  "type": "card",
+  "params": {},
+  "text": "After the war, the argument went all the way to a courtroom in Israel. In 1955 a judge ruled that Kasztner had, in his words, \"sold his soul to the devil.\" In 1957, Kasztner was shot outside his home in Tel Aviv and died of his wounds. A year later, Israel's Supreme Court overturned most of the ruling against him."
+ },
+ {
+  "id": 67,
+  "type": "date",
+  "params": {
+   "t": "27 MAY 1944"
+  },
+  "text": "Meanwhile, at Birkenau, two more prisoners escaped on the twenty-seventh of May: Arnošt Rosin and Czesław Mordowicz. They too reached Slovakia. And they brought the news Vrba had feared. The Hungarian transports were already arriving. Thousands of people every day."
+ },
+ {
+  "id": 68,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=21 hl=Never had so many"
+  },
+  "text": "Their account was added to the report. It contains one of the starkest lines in the whole booklet. \"Never had so many Jews been gassed since the establishment of BIRKENAU.\""
+ },
+ {
+  "id": 69,
+  "type": "card",
+  "params": {},
+  "text": "In June the report finally broke out. On the twentieth of June, Vrba and Mordowicz met in Slovakia with Monsignor Mario Martilotti, a Vatican diplomat. A summary of what they told him went to Rome."
+ },
+ {
+  "id": 70,
+  "type": "map",
+  "params": {
+   "v": "geneva bern"
+  },
+  "text": "A copy also reached Switzerland. In Geneva, a Transylvanian-born diplomat working for El Salvador, George Mantello, had it copied and handed out. Within days, Swiss newspapers were printing the story of Auschwitz. Allen Dulles of American intelligence sent a version to Washington. And the American War Refugee Board representative in Bern, Roswell McClelland, sent it on as well."
+ },
+ {
+  "id": 71,
+  "type": "card",
+  "params": {},
+  "text": "For the first time, what the two escapees had memorized was in print, in neutral countries, in many languages. And the pressure began to land on one man: the regent of Hungary, Miklós Horthy."
+ },
+ {
+  "id": 72,
+  "type": "sync",
+  "params": {
+   "s": "ribbentrop horthy"
+  },
+  "text": "Horthy had faced this demand before. A year earlier, at a meeting with Hitler, he had been told what Germany wanted done with Hungary's Jews."
+ },
+ {
+  "id": 73,
+  "type": "sync",
+  "params": {
+   "s": "pope 1944"
+  },
+  "text": "On the twenty-fifth of June 1944, Pope Pius the Twelfth sent Horthy an open telegram, asking him to spare people suffering because of their nationality or race. The King of Sweden sent an appeal. President Roosevelt had already warned in March that those who took part in deporting Jews would be punished."
+ },
+ {
+  "id": 74,
+  "type": "doc",
+  "params": {
+   "d": "fdr march 1944"
+  },
+  "text": "In his statement of the twenty-fourth of March, Roosevelt called the killing of Europe's Jews \"one of the blackest crimes of all history.\" Now, in June, intercepted Allied telegrams that cited the Auschwitz report landed on the desk of Hungary's prime minister, and from there went to Horthy."
+ },
+ {
+  "id": 75,
+  "type": "foot",
+  "params": {
+   "q": "us bombers over hungary"
+  },
+  "text": "On the second of July, American bombers carried out a heavy raid on Budapest. The raid was not about the Jews. But in Budapest, many took it as a sign of what could come."
+ },
+ {
+  "id": 76,
+  "type": "date",
+  "params": {
+   "t": "7 JULY 1944"
+  },
+  "text": "On the seventh of July, 1944, Horthy ordered the deportations stopped. Within days, the trains from Hungary to Auschwitz stopped running."
+ },
+ {
+  "id": 77,
+  "type": "number",
+  "params": {
+   "n": "434,000"
+  },
+  "text": "By then it was almost too late. In about eight weeks, more than four hundred and thirty-four thousand Jews had been deported from Hungary, in one hundred and forty-seven trains. Most were killed on arrival at Birkenau."
+ },
+ {
+  "id": 78,
+  "type": "card",
+  "params": {},
+  "text": "But in Budapest, about two hundred thousand Jews were still alive. Many of them survived the war. Not safely, not all of them, but they survived. Historians still argue over how much of that was due to the report. Estimates of the lives it helped save range from tens of thousands to more than a hundred thousand."
+ },
+ {
+  "id": 79,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=3"
+  },
+  "text": "In November 1944, the War Refugee Board in Washington published the full text. The New York Herald Tribune called it \"the most shocking document ever issued by a United States government agency.\""
+ },
+ {
+  "id": 80,
+  "type": "doc",
+  "params": {
+   "d": "wrb p=5 hl=It is a fact beyond denial"
+  },
+  "text": "Its foreword began: \"It is a fact beyond denial that the Germans have deliberately and systematically murdered millions of innocent civilians.\" The two young Slovaks who made it possible were still not named."
+ },
+ {
+  "id": 81,
+  "type": "sync",
+  "params": {
+   "s": "hoess nuremberg"
+  },
+  "text": "Eighteen months later, at Nuremberg, the prosecutors read out a statement from the former commandant of Auschwitz himself."
+ },
+ {
+  "id": 82,
+  "type": "card",
+  "params": {},
+  "text": "Höss's own figures were also too high. Historians today put the total number of people killed at Auschwitz at about one point one million, about one million of them Jews. But on the central point, the commandant confirmed what two of his prisoners had said in April 1944."
+ },
+ {
+  "id": 83,
+  "type": "card",
+  "params": {},
+  "text": "Alfréd Wetzler stayed in Slovakia. He worked as an editor and later lived quietly. He wrote about the escape under the pen name Jozef Lánik. He died in Bratislava in 1988. The historian Martin Gilbert wrote of him: \"Alfred Wetzler was a true hero.\""
+ },
+ {
+  "id": 84,
+  "type": "card",
+  "params": {},
+  "text": "Rudolf Vrba studied chemistry after the war, as he had wanted to as a boy. He became a biochemist, moved to England, then to Canada, and taught pharmacology in Vancouver. In 1963 he published his memoir, I Cannot Forgive. In 1985 he testified in a Canadian court against a man who denied the Holocaust. He died in 2006."
+ },
+ {
+  "id": 85,
+  "type": "card",
+  "params": {},
+  "text": "To the end, he kept asking the same question. If the people in those Hungarian towns had known what he knew, would they have boarded the trains so quietly? No one can answer that for certain."
+ },
+ {
+  "id": 86,
+  "type": "board",
+  "params": {
+   "b": "outro"
+  },
+  "text": "But we know this. Two men lay in a woodpile for three days and walked out of Auschwitz with a camp in their heads. A booklet printed by the White House still carries what they saw. And because of what they did, the question of what the world knew, and when, has an answer on paper."
+ },
+ {
+  "id": 87,
+  "type": "card",
+  "params": {},
+  "text": "If you want the other half of this story, why the Allies saw this same report and still did not bomb Auschwitz, that video is on this channel. And if you value stories built from the original documents, subscribe. Every war sends a bill. We read it."
+ }
+]
