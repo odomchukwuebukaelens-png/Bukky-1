@@ -103,7 +103,7 @@ def Bd(pieces, strings=(), on=None):
 
 
 def X(n, text, x, y, w=0.2, on=None, rot=0):
-    return dict(type="type", text=text, x=x, y=y, w=w, rot=rot, on=on, pin=True)
+    return dict(type="type", text=text, x=x, y=y, w=w, rot=rot, on=on, pin=True, size=68)
 
 
 # ---------------- places ----------------
@@ -140,10 +140,9 @@ def Q(lines, on=None, marks=(), size=70):
 # ---------------- the plan: beat id -> shots ----------------
 PLAN = {
     # ======== COLD OPEN ========
-    0: [Dc("telegram", views=((None, None),), marks=[("circle", [0.05, 0.02, 0.95, 0.2], "urgent")]),
-        M(CEU, on="Gestapo", spots=[(PL, "", None)], pins=[(AUSCH, "Auschwitz", "Auschwitz"), (BERLIN, "Berlin", "Berlin")],
-          routes=[([AUSCH, [16.5, 51.5], BERLIN], "Berlin", 1.0)]),
-        T(["2 JEWISH PRISONERS", "MISSING"], on="Two", marks=[("circle", "MISSING", "missing")], size=110),
+    0: [Dc("telegram", views=((None, None), ([0.0, 0.3, 1.0, 0.5], "Berlin"), ([0.0, 0.46, 1.0, 0.7], "Two")),
+           marks=[("underline", [0.06, 0.36, 0.62, 0.40], "Berlin"), ("underline", [0.06, 0.40, 0.98, 0.43], "police"),
+                  ("circle", [0.2, 0.515, 0.62, 0.55], "Two"), ("circle", [0.25, 0.595, 0.62, 0.63], "missing")]),
         T(["ALMOST NO ONE", "ESCAPES FROM AUSCHWITZ"], on="Almost", marks=[("underline", "NO ONE", "no")], size=90),
         T(["THESE TWO WILL."], on="These", marks=[("highlight", "WILL.", "will")], size=130),
         T(["THE CAMP'S DARKEST SECRET", "IN THEIR HEADS"], on="carry", marks=[("underline", "IN THEIR HEADS", "heads")], size=86)],
