@@ -92,7 +92,7 @@
 | 87 | 7:23 | 26 | type | AUGUST 1942 | Walter Rosenberg spent his first weeks in the main camp, the... |
 | 88 | 7:30 | 26 | type | "KANADA" | Walter Rosenberg spent his first weeks in the main camp, the... |
 | 89 | 7:33 | 26 | type | SORTING WHAT PEOPLE / BROUGHT ON THE TRAINS | Walter Rosenberg spent his first weeks in the main camp, the... |
-| 90 | 7:37 | 26 | map | map CANADA | Walter Rosenberg spent his first weeks in the main camp, the... |
+| 90 | 7:37 | 26 | type | "CANADA": / A LAND OF PLENTY | Walter Rosenberg spent his first weeks in the main camp, the... |
 | 91 | 7:40 | 27 | type | THE OLD RAILWAY PLATFORM / between Auschwitz and Birkenau | For months he worked at the old railway platform between Aus... |
 | 92 | 7:47 | 27 | type | THE DOORS OPEN. / THE SELECTIONS. | For months he worked at the old railway platform between Aus... |
 | 93 | 7:51 | 27 | number | 200+ TRAINS HE SAID HE SAW | For months he worked at the old railway platform between Aus... |

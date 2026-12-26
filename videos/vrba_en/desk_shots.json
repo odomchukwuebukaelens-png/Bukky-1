@@ -2275,22 +2275,19 @@
 "beat": 26
 },
 {
-"kind": "map",
-"view": [
--10,
-36,
-32,
-60
+"kind": "type",
+"lines": [
+"\"CANADA\":",
+"A LAND OF PLENTY"
 ],
-"spots": [
+"size": 110,
+"marks": [
 {
-"id": "124",
-"label": "CANADA",
-"at": 0.3
+"type": "underline",
+"words": "A LAND OF PLENTY",
+"at": 2.08
 }
 ],
-"pins": [],
-"routes": [],
 "t0": 457.589,
 "t1": 461.477,
 "beat": 26

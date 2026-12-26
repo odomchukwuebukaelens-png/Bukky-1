@@ -262,7 +262,7 @@ PLAN = {
     26: [T(["AUGUST 1942"], size=130),
          T(["\"KANADA\""], on="called", marks=[("circle", "\"KANADA\"", "Canada")], size=150),
          T(["SORTING WHAT PEOPLE", "BROUGHT ON THE TRAINS"], on="sort", marks=[("underline", "BROUGHT", "brought")], size=86),
-         M(EUR, spots=[(CA, "CANADA", "Canada")], on="because")],
+         T(["\"CANADA\":", "A LAND OF PLENTY"], on="because", marks=[("underline", "A LAND OF PLENTY", "plenty")], size=110)],
     27: [T(["THE OLD RAILWAY PLATFORM", "between Auschwitz and Birkenau"], marks=[("underline", "PLATFORM", "platform")], size=80),
          T(["THE DOORS OPEN.", "THE SELECTIONS."], on="saw", marks=[("underline", "SELECTIONS.", "selections")], size=96),
          N("200+", "TRAINS HE SAID HE SAW", on="least")],
