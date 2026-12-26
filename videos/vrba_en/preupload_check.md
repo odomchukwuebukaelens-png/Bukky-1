@@ -26,7 +26,8 @@ Checked against `pre-upload-checklist.md`. PASS / FAIL / UNKNOWN.
 ## 4. Audio and edit quality
 - PASS: the VO was checked by transcription, beat by beat, for missing or doubled words. All 88 beats match the script. Whisper hears "Verba" for Vrba; the spoken Orus pronunciation should be spot-checked.
 - UNKNOWN: on-screen spelling of Slovak, Hungarian and Polish names (Krasňanský, Rezső, Czesław, Topoľčany, Čadca, Skalité) should get a visual read-through in the final.
-- PASS: music is steady and ducks under the archive sound. Loudness to be measured after the full render (see the QC section).
+- PASS: music is steady and ducks under the archive sound.
+- QC on the final master (25:07): integrated loudness -17.2 LUFS (a little quiet; YouTube normalises to -14 and won't boost it, so +2 to 3 dB in a future mix would help); no black frames (blackdetect); one single 2-frame brightness blip at 22:54 inside the 1946 gallery film (a splice in the source, not a repeated flash); contact sheets every 6 s show no broken or empty shots.
 
 ## 5. Policy and copyright
 - PASS: title and thumbnail deliver: the escape and the warning are the core of the film.
