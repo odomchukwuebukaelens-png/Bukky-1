@@ -251,5 +251,20 @@
  },
  "farmhouse_c": {
   "loc": "farmhouse:13"
+ },
+ "chemistry": {
+  "loc": "chemistry:11"
+ },
+ "classroom": {
+  "loc": "classroom:3"
+ },
+ "jerrycan": {
+  "loc": "jerrycan:2"
+ },
+ "press": {
+  "loc": "press:12"
+ },
+ "bombers": {
+  "loc": "bomber:1"
  }
 }

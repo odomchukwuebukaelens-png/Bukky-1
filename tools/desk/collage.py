@@ -62,7 +62,11 @@ def cutout(src, crop=None, maxpx=1400, margin=0.018, seed=5, accent=False, model
     f = min(1.0, maxpx / max(im.shape[:2]))
     if f < 1:
         im = cv2.resize(im, None, fx=f, fy=f, interpolation=cv2.INTER_AREA)
-    key = f"{abs(hash((os.path.basename(src), tuple(crop or ()), im.shape))) % 10**12}"
+    elif max(im.shape[:2]) < 700:                           # small crops: upscale before segmenting
+        g = 900 / max(im.shape[:2])
+        im = cv2.resize(im, None, fx=g, fy=g, interpolation=cv2.INTER_CUBIC)
+    import hashlib
+    key = hashlib.md5(repr((os.path.basename(src), tuple(crop or ()), im.shape)).encode()).hexdigest()[:14]
     a = _alpha(im, key, model)
     a = (cv2.GaussianBlur(a, (0, 0), 1.2) > 0.5).astype(np.uint8)
     n, lab, st, _ = cv2.connectedComponentsWithStats(a)
@@ -90,7 +94,11 @@ def cutout(src, crop=None, maxpx=1400, margin=0.018, seed=5, accent=False, model
         cv2.fillPoly(outer, [c.astype(np.int32)], 1, cv2.LINE_AA)
     col = np.where(a[..., None] > 0, ink, PAPER * 1.01).astype(np.float32)
     al = cv2.GaussianBlur(outer.astype(np.float32), (0, 0), 0.8)
-    return np.dstack([col * al[..., None], al]).astype(np.float32)
+    out = np.dstack([col * al[..., None], al]).astype(np.float32)
+    ys, xs = np.nonzero(al > 0.02)                          # trim to the cut line, so w/h mean the object itself
+    if len(ys):
+        out = out[max(0, ys.min() - 3):ys.max() + 4, max(0, xs.min() - 3):xs.max() + 4]
+    return out
 
 
 def _premul(rgb, alpha=None):
@@ -234,8 +242,7 @@ class Board:
                 raise SystemExit("board piece type " + t)
             wpx = p["w"] * self.W
             sc = wpx / im.shape[1]
-            if p.get("h"):
-                sc = min(sc, p["h"] * self.H / im.shape[0])
+            sc = min(sc, (p.get("h") or 0.9) * self.H / im.shape[0])
             im = cv2.resize(im, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA)
             if t != "stamp":
                 im = shadowed(im)

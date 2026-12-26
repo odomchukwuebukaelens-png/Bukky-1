@@ -30,9 +30,12 @@ for key, a in spec.items():
             for u in (res[0].get("large"), res[0].get("medium"), c["thumb"].replace("_150px", "v")):
                 if not u: continue
                 try:
-                    blob = get(u); url = u; break
+                    blob = get(u)
+                    if len(blob) > 5000 and blob[:2] in (b'\xff\xd8', b'\x89P', b'GI'):
+                        url = u; break
                 except Exception:
                     pass
+            if not url: raise RuntimeError("no image bytes")
             open(dst, "wb").write(blob)
             rights[key] = {"source": c["item"], "title": c["title"][:200], "rights": d["item"].get("rights_information", "")[:300]}
         elif "film" in a:

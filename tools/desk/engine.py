@@ -500,6 +500,9 @@ class Scene:
             ent = s.get("entry_at", 0.15)
             if s["kind"] in ("doc", "photo", "film", "type") and s.get("tr", "glide") != "cut":
                 self.events.append({"t": t0 + ent, "sfx": "paper"})
+            if s.get("push"):                                  # Vox scene: slow push-in while the pieces arrive
+                px, py, pz = rest
+                self.cam.add(t0 + 0.5, max(1.0, s["t1"] - t0 - 0.6), (px, py, pz * s["push"]), "glide")
             for v in (s.get("views") or [])[1:]:
                 self.cam.add(t0 + v["at"], v.get("dur", 0.9), it.view_pose(v["box"], v.get("fill", 0.9)), "strong")
                 self.events.append({"t": t0 + v["at"] + v.get("dur", 0.9) / 2, "sfx": "woosh_soft"})
