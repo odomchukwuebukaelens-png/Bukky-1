@@ -22,7 +22,7 @@ NS = J + "36068.mp4"                                   # Why We Fight: The Nazis
 SEG = {
     "ns_town":     (NS, 1086.0, 1091.5, "German townspeople in a market square, 1938 (US Army film 'The Nazis Strike', 1943)"),
     "ns_hall":     (NS, 1422.0, 1440.0, "an audience in a German assembly hall, late 1930s"),
-    "ns_halftrack":(NS, 2272.5, 2278.4, "German half-tracks in a victory parade, Warsaw, October 1939"),
+    "ns_halftrack":(NS, 2272.5, 2278.4, "German half-tracks on parade, 1939"),
     "pw_sa3":      (PW, 864.0, 870.0, "SA men march through a German street, 1930s"),
     "pw_parade":   (PW, 1870.0, 1878.5, "German formations parade with standards, 1930s"),
     "pw_rally":    (PW, 1962.5, 1971.0, "a mass crowd at a Nazi rally, 1930s"),

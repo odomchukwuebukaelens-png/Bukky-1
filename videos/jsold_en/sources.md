@@ -75,6 +75,7 @@ All facts in the script come from the pages below, fetched for this video (Decem
 - "Young German men were called up": compulsory military service in Nazi Germany (reintroduced 1935) is standard history but not quoted from a fetched page.
 - "By 1942 the regime had begun the mass murder of Europe's Jews": standard history.
 - "British commandos": the Milch page says No. 6 Commando.
+- The Westwall construction film is labelled as an Organisation Todt site (the OT was set up in 1938 to build the Westwall; standard history, not quoted from a fetched page).
 
 ## Photographs (Wikimedia Commons; licence as stated on each file page)
 - goldberg39: File:WernerGoldberg.jpg. Berliner Tageblatt, 1939. Tagged PD-old on Commons, but Commons warns that **no US public-domain tag is present.** UNKNOWN (US status).
@@ -88,7 +89,7 @@ All facts in the script come from the pages below, fetched for this video (Decem
 
 ## Archive film (public domain, US Government films and Universal Newsreel via the National Archives)
 - "Nuremberg: Its Lesson for Today" (US Army, 1948), NARA 111-M-7596 / Internet Archive gov.archives.arc.35957, reels 2, 3, 4, 6, 8.
-- Why We Fight (US Army, Frank Capra), Internet Archive (NARA): Prelude to War (gov.archives.arc.36067), The Nazis Strike (gov.archives.arc.36068), The Battle of Russia (gov.archives.arc.36071). All marked CC0 / public domain.
+- Why We Fight (US Army, Frank Capra), Internet Archive (NARA): Prelude to War (1942, https://archive.org/details/gov.archives.arc.36067) and The Nazis Strike (1943, https://archive.org/details/gov.archives.arc.36068). Both marked public domain / CC0. Footage of German army and civilian life only; Italian and Japanese material in these films was avoided.
 - Universal Newsreel (NARA, public domain): Hitlerites Parade in Rain (1933), Nazis War on Russia (1941), Germany Gives Up (1945), Funeral Pyres of Nazidom (1945), Nuremberg War Crimes Trials Open (1945), Nazis Face War Crime Evidence (1945), 21 Nazi Chiefs Guilty (1946).
 - German forces footage inside these US films is shown as illustration of the period. It is never presented as footage of a named person's unit.
 - Content ID risk: low. US Government films are widely reuploaded, so a claim on Why We Fight footage is possible. It can be disputed as public domain.

@@ -68,7 +68,7 @@ def Dc(page, on=None, views=((None, None),), marks=(), cont=False, fill=0.9):
     """views: (box | phrase | None, word); marks: (type, phrase | box, word)"""
     def bx(b):
         return B(page, b) if isinstance(b, str) else b
-    s = dict(kind="doc", src=f"{DOC}{page}.png", page=page, on=on, fill=fill,
+    s = dict(kind="doc", src=f"{DOC}{page}" + (".png" if os.path.exists(f"{DOC}{page}.png") else ".jpg"), page=page, on=on, fill=fill,
              views=[dict(box=(V(page, b) if isinstance(b, str) else b), on=o) for b, o in views],
              marks=[dict(type=t, box=bx(b), on=o) for t, b, o in marks])
     if cont:
