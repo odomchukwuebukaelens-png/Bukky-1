@@ -211,7 +211,7 @@
 | 206 | 18:55 | 68 | type | "TO BE PICKED UP / WITHOUT DELAY" | Then, on the twenty-eighth of November 1944, the armed force... |
 | 207 | 18:58 | 69 | type | LATE 1944: / EVERY HALF-JEWISH OFFICER / DISCHARGED | That order came on top of another. Late in 1944 the army's p... |
 | 208 | 19:04 | 69 | film | German army vehicles on parade, Berlin | That order came on top of another. Late in 1944 the army's p... |
-| 209 | 19:09 | 69 | film | German half-tracks in a victory parade, Warsaw, October 1939 | That order came on top of another. Late in 1944 the army's p... |
+| 209 | 19:09 | 69 | film | German half-tracks on parade, 1939 | That order came on top of another. Late in 1944 the army's p... |
 | 210 | 19:13 | 70 | film | the ruins of Nuremberg, April 1945 | The war ended before that machine could finish its work. Ger... |
 | 211 | 19:17 | 70 | film | crowds celebrate victory in Europe, May 1945 | The war ended before that machine could finish its work. Ger... |
 | 212 | 19:23 | 70 | film | guarded streets of Nuremberg, October 1946 | The war ended before that machine could finish its work. Ger... |

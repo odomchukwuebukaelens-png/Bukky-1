@@ -356,7 +356,7 @@ PLAN = {
     74: [Bd([X(1, "LUDWIG GUMPEL\nJewish banker", 0.25, 0.3, w=0.3, rot=-2),
              X(2, "FRIEDERIKE WENZEL\nChristian waitress", 0.75, 0.3, w=0.3, rot=2),
              X(3, "SCHMIDT'S FATHER\nquietly adopted", 0.5, 0.72, w=0.32, rot=-1, on="adopted")],
-            strings=[(1, 3, "adopted"), (2, 3, "adopted")], on="Schmidt"),
+            strings=[(0, 2, "adopted"), (1, 2, "adopted")], on="Schmidt"),
          M([10, 47, 35, 62], on="Eastern", spots=[(DE, "GERMANY", None)], pins=[(LENIN, "Leningrad, 1941", "Leningrad")]),
          F("r4_snow", on="Oberleutnant")],
     75: [F("pw_hjflags"),

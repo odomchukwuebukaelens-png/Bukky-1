@@ -527,7 +527,7 @@
 },
 {
 "kind": "doc",
-"src": "/home/user/footage/jsold/photos/racial_chart.png",
+"src": "/home/user/footage/jsold/photos/racial_chart.jpg",
 "page": "racial_chart",
 "fill": 0.9,
 "views": [
@@ -587,7 +587,7 @@
 },
 {
 "kind": "doc",
-"src": "/home/user/footage/jsold/photos/racial_chart.png",
+"src": "/home/user/footage/jsold/photos/racial_chart.jpg",
 "page": "racial_chart",
 "fill": 0.9,
 "views": [
@@ -3532,7 +3532,7 @@
 "beat": 69,
 "src": "/home/user/footage/jsold/raw/36068.mp4",
 "ss": 2272.5,
-"desc": "German half-tracks in a victory parade, Warsaw, October 1939",
+"desc": "German half-tracks on parade, 1939",
 "tr": "cut"
 },
 {
@@ -3777,16 +3777,16 @@
 ],
 "strings": [
 {
-"a": 1,
-"b": 3,
+"a": 0,
+"b": 2,
 "dur": 0.7,
-"at": 7.55
+"at": 7.4
 },
 {
-"a": 2,
-"b": 3,
+"a": 1,
+"b": 2,
 "dur": 0.7,
-"at": 7.55
+"at": 7.4
 }
 ],
 "t0": 1292.246,
