@@ -78,3 +78,12 @@ Checked against `pre-upload-checklist.md`. PASS / FAIL / UNKNOWN.
 2. Turn ON the synthetic-content disclosure.
 3. Decide on the four photos without a US PD tag (keep, or accept the low risk).
 4. Spot-check the German pronunciations.
+
+## QC on the final master (25:02, 150.9 MB, HEVC)
+- Integrated loudness: -16.2 LUFS, peak -0.3 dBFS.
+- No black frames (blackdetect). The darkest plate is the dim Nuremberg-hall shot at 0:36–0:42, which is like that in the source.
+- Flicker scan: 0 events in 45,069 frames.
+- Contact sheets every 10 s (contact/sheet_01..05.jpg) show no broken or empty shots.
+- Weak spots to know about:
+  - The board scenes (German Blood Certificate, Schmidt's family, the 1943 summary) are sparse: small labels on a plain board.
+  - The "political meeting" shot at 22:40 (from "The Nazis Strike") is of uncertain nationality. It is used only as a generic image under "historians split sharply".

@@ -21,7 +21,7 @@ PW = J + "36067.mp4"                                   # Why We Fight: Prelude t
 NS = J + "36068.mp4"                                   # Why We Fight: The Nazis Strike (US Army, 1943), NARA ARC 36068
 SEG = {
     "ns_town":     (NS, 1086.0, 1091.5, "German townspeople in a market square, 1938 (US Army film 'The Nazis Strike', 1943)"),
-    "ns_hall":     (NS, 1422.0, 1440.0, "an audience in a German assembly hall, late 1930s"),
+    "ns_hall":     (NS, 1422.0, 1440.0, "an audience at a political meeting, late 1930s (nationality not identified)"),
     "ns_halftrack":(NS, 2272.5, 2278.4, "German half-tracks on parade, 1939"),
     "pw_sa3":      (PW, 864.0, 870.0, "SA men march through a German street, 1930s"),
     "pw_parade":   (PW, 1870.0, 1878.5, "German formations parade with standards, 1930s"),

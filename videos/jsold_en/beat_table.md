@@ -240,7 +240,7 @@
 | 235 | 22:31 | 77 | type | 1984: THE SECRET / CONFIRMED | He was captured by the British in April 1945. The secret abo... |
 | 236 | 22:37 | 77 | type | AFTER GISCARD D'ESTAING / TOLD JOURNALISTS | He was captured by the British in April 1945. The secret abo... |
 | 237 | 22:40 | 78 | type | IS THE NUMBER REAL? | So, is the number real? Here historians split sharply. Rigg'... |
-| 238 | 22:43 | 78 | film | an audience in a German assembly hall, late 1930s | So, is the number real? Here historians split sharply. Rigg'... |
+| 238 | 22:43 | 78 | film | an audience at a political meeting, late 1930s (nationality not identi | So, is the number real? Here historians split sharply. Rigg'... |
 | 239 | 22:45 | 78 | number | ~150,000 RIGG'S ESTIMATE | So, is the number real? Here historians split sharply. Rigg'... |
 | 240 | 22:49 | 78 | type | "FAR TOO HIGH" | So, is the number real? Here historians split sharply. Rigg'... |
 | 241 | 22:52 | 79 | type | "UNREALISTIC" / — Beate Meyer | The German historian Beate Meyer, who studied the Mischlinge... |
