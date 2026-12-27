@@ -18,7 +18,7 @@ EP = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, EP)
 from seg_catalog import SEG  # noqa: E402
 
-GAP = 1.15
+GAP = 1.4
 LEAD = 0.5
 DOC = "/home/user/footage/jsold/photos/"
 PH = "/home/user/footage/jsold/photos/"
@@ -131,10 +131,13 @@ PLAN = {
     3: [F("r2_docs"),
         T(["THE STATE", "DECIDED."], on="state", marks=[("underline", "DECIDED.", "decided")], size=140),
         F("r6_files", on="understand")],
-    4: [F("pw_street"),
-        F("pw_church", on="baptised"),
+    4: [F("pw_vets"),
+        T(["DID NOT THINK OF THEMSELVES", "AS JEWISH AT ALL"], on="think", marks=[("underline", "AS JEWISH AT ALL", "Jewish")], size=92),
+        T(["PARENTS CONVERTED,", "OR MARRIED CHRISTIANS"], on="converted", marks=[("underline", "MARRIED CHRISTIANS", "married")], size=96),
+        T(["BAPTISED.", "CHRISTIAN.", "GERMAN."], on="baptised", marks=[("underline", "GERMAN.", "church")], size=110),
         F("pw_ww1", on="fought")],
-    5: [T(["11 APRIL 1933"], marks=[("underline", "11 APRIL 1933", "eleventh")], size=140),
+    5: [F("pw_crowd"),
+         T(["11 APRIL 1933"], on="eleventh", marks=[("underline", "11 APRIL 1933", "eleventh")], size=140),
         T(["ONE JEWISH GRANDPARENT", "= \"NON-ARYAN\""], on="Anyone", marks=[("circle", "\"NON-ARYAN\"", "non")], size=100)],
     6: [M(GER, spots=[(DE, "GERMANY", "Two")], pins=[(NBG, "Nuremberg", "Nuremberg")]),
         F("r2_reich2", on="Reichstag"),
@@ -143,7 +146,8 @@ PLAN = {
         T(["MARRIAGE BETWEEN JEWS", "AND GERMANS: BANNED"], on="second", marks=[("circle", "BANNED", "banned")], size=96),
         P("rgbl1935", on="next", focus=[0.0, 0.0, 1.0, 0.3], focus_on="gazette"),
         F("p33_gate", on="Overnight")],
-    8: [T(["BUT WHO", "WAS A JEW?"], marks=[("circle", "WAS A JEW?", "who")], size=140),
+    8: [F("r2_docs"),
+         T(["BUT WHO", "WAS A JEW?"], on="exactly", marks=[("circle", "WAS A JEW?", "who")], size=140),
         T(["14 NOVEMBER 1935"], on="decree", marks=[("underline", "14 NOVEMBER 1935", "fourteenth")], size=130),
         Dc("racial_chart", on="three", views=((CH_ALL, None), (CH_TITLE, "German"), (CH_COLS, "Mischlinge")),
            marks=[("circle", [0.02, 0.1, 0.2, 0.16], "German"), ("circle", [0.24, 0.1, 0.6, 0.16], "Mischlinge")])],
@@ -157,16 +161,17 @@ PLAN = {
     11: [T(["CENSUS, MAY 1939"], marks=[("underline", "CENSUS, MAY 1939", "census")], size=120),
          N("~64,000", "\"HALF-JEWS\"", on="64"),
          N("~42,000", "\"QUARTER-JEWS\"", on="42"),
-         F("pw_family", on="men")],
-    12: [F("pw_youth"),
-         F("pw_hj", on="spoke"),
+         F("ggu_crowd", on="men")],
+    12: [F("r3_town"),
+         F("ns_soldiers", on="spoke"),
          F("ns_army", on="young")],
     13: [F("r3_march"),
          F("ns_call", on="called"),
-         M(CEU, on="Poland", spots=[(DE, "GERMANY", "Germany"), (PL, "POLAND", "Poland")],
+         M(CEU, on="Germany", spots=[(DE, "GERMANY", "Germany"), (PL, "POLAND", "Poland")],
            routes=[([BERLIN, [17.5, 52.4], WARSAW], "marched", 1.1)]),
          F("r3_poland", on="marching")],
-    14: [T(["EARLY 1939:", "SOLDIERS WITH JEWISH WIVES", "DISMISSED"], marks=[("circle", "DISMISSED", "dismissed")], size=90),
+    14: [F("ns_salute"),
+         T(["EARLY 1939:", "SOLDIERS WITH JEWISH WIVES", "DISMISSED"], on="early", marks=[("circle", "DISMISSED", "dismissed")], size=90),
          T(["A FAMILY TREE =", "A MILITARY MATTER"], on="message", marks=[("underline", "A MILITARY MATTER", "military")], size=100)],
     15: [F("r3_tanks"),
          F("r3_fields", on="Most"),
@@ -174,29 +179,32 @@ PLAN = {
     # ======== WERNER GOLDBERG ========
     16: [M(GER, spots=[(DE, "GERMANY", None)], pins=[(BERLIN, "Berlin, 3 Oct 1919", "born")]),
          T(["FATHER: BORN JEWISH,", "BAPTISED LUTHERAN"], on="father", marks=[("underline", "BAPTISED LUTHERAN", "baptised")], size=92),
-         T(["WERNER AND MARTIN:", "BAPTISED, CHRISTIAN"], on="Werner", marks=[("circle", "CHRISTIAN", "Christians")], size=92)],
+         F("ns_town", on="Werner"),
+         T(["WERNER AND HIS BROTHER:", "RAISED CHRISTIAN"], on="Christians", size=96)],
     17: [T(["FIRST-DEGREE", "MISCHLING"], marks=[("underline", "MISCHLING", "Mischling")], size=130),
-         F("pw_school", on="left")],
+         F("pw_hjflags", on="left")],
     18: [T(["1 DECEMBER 1938:", "JOINS THE ARMY"], marks=[("underline", "JOINS THE ARMY", "army")], size=100),
          F("ns_poland1", on="Nine"),
          T(["RANK: SCHÜTZE", "(PRIVATE)"], on="private", size=110)],
     19: [P("goldberg39", focus=[0.0, 0.0, 1.0, 1.0]),
          T(["BERLINER TAGEBLATT, 1939", "\"DER IDEALE", "DEUTSCHE SOLDAT\""], on="Berliner", marks=[("underline", "DEUTSCHE SOLDAT\"", "Soldat")], size=90)],
-    20: [T(["A REGIME BUILT ON", "\"JEWISH BLOOD = POISON\""], marks=[("circle", "\"JEWISH BLOOD = POISON\"", "poison")], size=92),
+    20: [F("pw_rally"),
          T(["ITS MODEL SOLDIER:", "SON OF A JEWISH-BORN FATHER"], on="chose", marks=[("underline", "JEWISH-BORN FATHER", "father")], size=88),
          T(["NOBODY CHECKED."], on="Nobody", marks=[("underline", "CHECKED.", "checked")], size=140)],
     21: [F("ns_sept"),
          F("ns_inf", on="marched"),
-         F("pw_mother", on="home")],
+         T(["AT HOME:", "A FATHER THE STATE", "CALLS A JEW"], on="home", marks=[("circle", "CALLS A JEW", "Jew")], size=96)],
     22: [F("r6_court", on=None) if False else F("ns_staff"),
-         T(["JANUARY 1940:", "LISTS OF EVERY MISCHLING", "IN THE RANKS"], on="January", marks=[("underline", "LISTS", "lists")], size=88)],
+         T(["JANUARY 1940:", "LISTS OF EVERY MISCHLING", "IN THE RANKS"], on="January", marks=[("underline", "LISTS", "lists")], size=88),
+         F("r3_poland", on="every")],
     23: [T(["8 APRIL 1940"], marks=[("underline", "8 APRIL 1940", "eighth")], size=140),
          F("r4_april", on="eve"),
          T(["HALF-JEWS: OUT", "QUARTER-JEWS: STAY"], on="dismissal", marks=[("circle", "OUT", "dismissal"), ("underline", "STAY", "stay")], size=110),
          T(["EXCEPTIONS:", "POSSIBLE"], on="Individual", marks=[("underline", "POSSIBLE", "exceptions")], size=110)],
-    24: [T(["DISCHARGED"], marks=[("circle", "DISCHARGED", "thrown")], size=150),
+    24: [F("r4_may"),
+         T(["DISCHARGED"], on="thrown", marks=[("circle", "DISCHARGED", "thrown")], size=150),
          T(["HIS ONLY CRIME:", "HIS FATHER'S BIRTH"], on="only", marks=[("underline", "HIS FATHER'S BIRTH", "father")], size=100)],
-    25: [F("pw_night"),
+    25: [F("pw_ss"),
          T(["DECEMBER 1942:", "GESTAPO TAKES HIS FATHER", "FROM HOSPITAL"], on="December", marks=[("underline", "GESTAPO", "Gestapo")], size=88),
          T(["APRIL 1943:", "SUMMONED FOR DEPORTATION"], on="April", marks=[("circle", "SUMMONED FOR DEPORTATION", "summoned")], size=92),
          T(["HE AVOIDED IT."], on="Somehow", size=130)],
@@ -220,7 +228,7 @@ PLAN = {
          T(["FATHER: ANTON MILCH", "CONVERTED FROM JUDAISM"], on="father", marks=[("circle", "CONVERTED FROM JUDAISM", "converted")], size=88)],
     31: [T(["BY THE REGIME'S RULES:", "A MISCHLING"], marks=[("underline", "A MISCHLING", "Mischling")], size=110),
          T(["NAZI PARTY: 1929"], on="joined", marks=[("underline", "1929", "1929")], size=120),
-         F("pw_goering", on="State")],
+         T(["STATE SECRETARY,", "AIR MINISTRY:", "SECOND ONLY TO GÖRING"], on="State", marks=[("underline", "SECOND ONLY TO GÖRING", "second")], size=90)],
     32: [M(GER, spots=[(DE, "GERMANY", None)], pins=[(WHV, "Wilhelmshaven, born 1892", "Milch")]),
          T(["PARTY NUMBER", "123,885"], on="membership", marks=[("circle", "123,885", "123")], size=120),
          T(["LUFTWAFFE INSPECTOR GENERAL", "FEB 1939 - JAN 1945"], on="February", marks=[("underline", "INSPECTOR GENERAL", "Inspector")], size=90),
@@ -238,15 +246,16 @@ PLAN = {
          T(["NO RELIABLE SOURCE:", "WHEN, OR IN WHAT WORDS"], on="reliable", marks=[("underline", "NO RELIABLE SOURCE:", "reliable")], size=92),
          T(["A LEGEND THAT", "TELLS THE TRUTH"], on="legend", size=110)],
     37: [P("milch_richt40", focus=[0.0, 0.05, 0.5, 0.75], focus_on="Knight"),
+         F("r4_april", on="Norway"),
          T(["KNIGHT'S CROSS", "OF THE IRON CROSS, 1940"], on="awarded", marks=[("underline", "KNIGHT'S CROSS", "Knight")], size=96),
-         F("ns_luft2", on="top")],
+         F("ns_luft2", on="stood")],
     # ======== RIGG / THE EXCEPTIONS ========
     38: [Bd([X(1, "A PRIVATE:\nA POSTER,\nTHEN THROWN OUT", 0.3, 0.42, w=0.34, rot=-2, on="private"),
              X(2, "A FIELD MARSHAL:\nA FAMILY TREE\nREWRITTEN", 0.7, 0.42, w=0.34, rot=2, on="field"),
              ST("SAME LAW", 0.5, 0.82, w=0.3, on="same")], on="step")],
     39: [T(["WHAT DECIDED IT?"], marks=[("circle", "DECIDED", "decided")], size=130),
          T(["NOT COURAGE.", "NOT LOYALTY.", "NOT EVEN ANCESTRY."], on="courage", marks=[("underline", "NOT EVEN ANCESTRY.", "ancestry")], size=96),
-         T(["THE MAN WHO COUNTED", "THE MAN WHO SIGNED"], on="counted", marks=[("underline", "THE MAN WHO SIGNED", "signed")], size=96)],
+         F("pw_army3", on="answer")],
     40: [T(["BRYAN MARK RIGG"], on="Rigg", marks=[("underline", "RIGG", "Rigg")], size=130),
          M(CEU, on="travelled", spots=[(DE, "GERMANY", "Germany"), (AT, "AUSTRIA", "Austria")])],
     41: [N("400+", "INTERVIEWS", on="interviewed"),
@@ -257,7 +266,7 @@ PLAN = {
     43: [T(["\"HITLER'S JEWISH SOLDIERS\"", "2002"], marks=[("underline", "2002", "2002")], size=100),
          N("~150,000", "OF GERMAN-JEWISH DESCENT", on="approximately"),
          T(["THE NUMBER", "IN OUR TITLE"], on="title", size=120)],
-    44: [F("pw_kids"),
+    44: [F("pw_sa2"),
          F("ns_parade", on="baptised")],
     45: [F("ns_carts"),
          F("ns_parade", on="Saying")],
@@ -268,7 +277,8 @@ PLAN = {
              X(2, "300 x 210 mm\nSIGNATURE + RED SEAL", 0.3, 0.62, w=0.34, rot=2, on="signature"),
              ST("EXEMPT FROM MOST RACIAL LAWS", 0.66, 0.82, w=0.5, on="exempted")], on="German")],
     48: [T(["DECIDED BY", "ONE MAN"], marks=[("underline", "ONE MAN", "one")], size=140),
-         F("pw_hitler_car", on="Each"),
+         F("pw_balcony", on="Each"),
+         T(["REVIEWED AND APPROVED", "BY HITLER HIMSELF"], on="approved", marks=[("underline", "BY HITLER HIMSELF", "Hitler")], size=96),
          T(["\"HOW THEY LOOKED", "AND HOW THEY ACTED\""], on="looked", marks=[("circle", "AND HOW THEY ACTED\"", "acted")], size=96)],
     49: [P("landsberg24", focus=[0.15, 0.1, 0.6, 0.95], focus_on="Maurice"),
          M(GER, on="chauffeur", spots=[(DE, "GERMANY", None)], pins=[(LANDSBERG, "Landsberg prison, 1924", "chauffeur")])],
@@ -284,21 +294,25 @@ PLAN = {
     53: [T(["\"WITHOUT QUESTION...", "NOT OF ARYAN DESCENT\"", "— Heinrich Himmler"], marks=[("underline", "NOT OF ARYAN DESCENT\"", "Aryan")], size=88),
          T(["NUREMBERG RULES:", "NOT EVEN A MISCHLING"], on="Nuremberg", marks=[("circle", "NOT EVEN A MISCHLING", "even")], size=96)],
     54: [T(["SECRET LETTER", "31 AUGUST 1935"], marks=[("underline", "31 AUGUST 1935", "thirty")], size=110),
+         F("r2_docs", on="ordered"),
          T(["\"HONORARY ARYANS\""], on="honorary", marks=[("circle", "\"HONORARY ARYANS\"", "honorary")], size=130),
-         T(["FRIENDSHIP > RACE"], on="Old", size=140)],
+         F("pw_sa3", on="Old")],
     55: [F("r3_reich"),
          M(GER, on="Munich", spots=[(DE, "GERMANY", None)], pins=[(MUNICH, "Munich", "Munich")]),
          T(["1948: FOUR YEARS", "LABOUR CAMP"], on="sentenced", marks=[("underline", "FOUR YEARS", "four")], size=104),
          T(["1951: A WATCH SHOP"], on="1951", size=120)],
-    56: [T(["NOT A SYSTEM.", "A FAVOUR."], marks=[("circle", "A FAVOUR.", "favour")], size=140)],
+    56: [F("pw_parade"),
+         T(["NOT A SYSTEM.", "A FAVOUR."], on="favour", marks=[("circle", "A FAVOUR.", "favour")], size=140)],
     57: [F("r4_snow"),
          F("r4_advance", on="war")],
-    58: [T(["1 JULY 1942"], marks=[("underline", "1 JULY 1942", "first")], size=140),
+    58: [F("ns_tanks"),
+         T(["1 JULY 1942"], on="first", marks=[("underline", "1 JULY 1942", "first")], size=140),
          T(["\"OUR PEOPLE DOES ITSELF DAMAGE", "WHEN IT ALLOWS MISCHLINGE", "TO SERVE IN THE MILITARY\""], on="our", marks=[("underline", "TO SERVE IN THE MILITARY\"", "serve")], size=78)],
     59: [F("ns_smoke"),
          F("ns_tankcity", on="Germany"),
          T(["THE EXCEPTIONS:", "\"A MISTAKE\"?"], on="exceptions", marks=[("circle", "\"A MISTAKE\"?", "mistake")], size=120)],
-    60: [T(["AUTUMN 1942:", "PETITIONS REJECTED"], marks=[("underline", "PETITIONS REJECTED", "rejecting")], size=104),
+    60: [F("r6_files"),
+         T(["AUTUMN 1942:", "PETITIONS REJECTED"], on="personnel", marks=[("underline", "PETITIONS REJECTED", "rejecting")], size=104),
          T(["12 OCTOBER 1942:", "NO MORE APPLICATIONS"], on="twelfth", marks=[("circle", "NO MORE APPLICATIONS", "banned")], size=96)],
     61: [N("30 / 1,427", "PETITIONS APPROVED, JUNE 1942 - SEPT 1943", on="only"),
          T(["THIRTY."], on="Thirty", marks=[("underline", "THIRTY.", "Thirty")], size=170)],
@@ -318,14 +332,14 @@ PLAN = {
          T(["AUTUMN 1943:", "GÖRING ORDERS", "COMPULSORY LABOUR"], on="autumn", marks=[("underline", "COMPULSORY LABOUR", "labour")], size=92)],
     66: [T(["MARCH 1944:", "FRITZ SAUCKEL"], marks=[("underline", "FRITZ SAUCKEL", "Sauckel")], size=110),
          N("10-20,000", "HALF-JEWS IN ORGANISATION TODT UNITS", on="ten"),
-         F("ns_work1", on="Organisation")],
-    67: [F("ns_work2"),
-         F("ns_work1", on="Now")],
+         T(["ORGANISATION TODT"], on="Organisation", marks=[("underline", "ORGANISATION TODT", "construction")], size=120)],
+    67: [F("ns_work2")],
     68: [T(["28 NOVEMBER 1944"], marks=[("underline", "28 NOVEMBER 1944", "twenty")], size=140),
          T(["ALL REMAINING HALF-JEWS:", "DISCHARGED"], on="discharge", marks=[("circle", "DISCHARGED", "discharge")], size=104),
          T(["\"TO BE PICKED UP", "WITHOUT DELAY\""], on="picked", marks=[("underline", "WITHOUT DELAY\"", "delay")], size=110)],
     69: [T(["LATE 1944:", "EVERY HALF-JEWISH OFFICER", "DISCHARGED"], marks=[("underline", "EVERY HALF-JEWISH OFFICER", "officer")], size=92),
-         T(["PROTECTION:", "GONE"], on="protection", marks=[("circle", "GONE", "gone")], size=140)],
+         F("ns_parade", on="directed"),
+         F("ns_halftrack", on="Whatever")],
     70: [F("fp_ruins"),
          F("ggu_crowd", on="Germany"),
          F("v_street", on="scattered")],
@@ -345,7 +359,8 @@ PLAN = {
             strings=[(1, 3, "adopted"), (2, 3, "adopted")], on="Schmidt"),
          M([10, 47, 35, 62], on="Eastern", spots=[(DE, "GERMANY", None)], pins=[(LENIN, "Leningrad, 1941", "Leningrad")]),
          F("r4_snow", on="Oberleutnant")],
-    75: [F("pw_hj2"),
+    75: [F("pw_hjflags"),
+         T(["1936: DEMOTED", "FOR ANTI-NAZI VIEWS"], on="demoted", marks=[("underline", "FOR ANTI-NAZI VIEWS", "anti")], size=96),
          T(["1942 REPORT:", "\"IMPECCABLE NATIONAL", "SOCIALIST BEHAVIOUR\""], on="Yet", marks=[("underline", "\"IMPECCABLE NATIONAL", "impeccable")], size=88),
          T(["IRON CROSS,", "SECOND CLASS"], on="Iron", marks=[("underline", "IRON CROSS,", "Iron")], size=120)],
     76: [T(["JUNE 1942: MARRIES LOKI"], marks=[("underline", "LOKI", "Loki")], size=110),
@@ -356,6 +371,7 @@ PLAN = {
          T(["AFTER GISCARD D'ESTAING", "TOLD JOURNALISTS"], on="Giscard", size=100)],
     # ======== THE NUMBER ========
     78: [T(["IS THE NUMBER REAL?"], marks=[("circle", "REAL?", "real")], size=130),
+         F("ns_hall", on="historians"),
          N("~150,000", "RIGG'S ESTIMATE", on="estimate"),
          T(["\"FAR TOO HIGH\""], on="specialists", marks=[("underline", "TOO HIGH", "high")], size=130)],
     79: [T(["\"UNREALISTIC\"", "— Beate Meyer"], marks=[("underline", "\"UNREALISTIC\"", "unrealistic")], size=120),
@@ -368,27 +384,35 @@ PLAN = {
              X(2, "PRIVATES\nTHROWN OUT, 1940", 0.5, 0.36, w=0.28, rot=1.5, on="privates"),
              X(3, "LABOUR GANGS\n1944", 0.78, 0.4, w=0.26, rot=-1.5, on="labour"),
              ST("ONE NUMBER?", 0.5, 0.8, w=0.3, on="single")], on="decorated")],
-    82: [T(["NOT IN DOUBT:"], marks=[("underline", "NOT IN DOUBT:", "doubt")], size=130),
-         T(["THOUSANDS THROWN OUT", "FOR THEIR ANCESTRY"], on="thousands", marks=[("circle", "THOUSANDS", "thousands")], size=104),
+    82: [F("pw_army2"),
+         T(["THEY DID SERVE,", "IN THEIR THOUSANDS"], on="serve", marks=[("circle", "THOUSANDS", "thousands")], size=110),
+         T(["SOME DECORATED.", "A HANDFUL AT THE TOP."], on="decorated", marks=[("underline", "A HANDFUL AT THE TOP.", "handful")], size=100),
          T(["HOW MANY?", "WHAT TO CALL THEM?"], on="argument", marks=[("underline", "WHAT TO CALL THEM?", "call")], size=110)],
     83: [F("ns_river"),
-         F("pw_youth2", on="Because"),
-         F("pw_family2", on="hoped")],
+         F("pw_army3", on="Because"),
+         F("pw_ww1", on="hoped")],
     84: [F("ns_charge"),
          F("ns_cavalry", on="threw"),
          F("ns_officers", on="sent")],
     85: [P("goldberg39", focus=[0.2, 0.15, 0.8, 0.6], focus_on="young"),
          Dc("racial_chart", on="chart", views=((CH_KEY, None),)) if False else T(["A CHART OF CIRCLES.", "ONE MAN'S SIGNATURE."], on="chart", marks=[("underline", "ONE MAN'S SIGNATURE.", "signature")], size=100)],
     86: [T(["\"BLOOD DECIDES", "EVERYTHING\""], marks=[("circle", "EVERYTHING\"", "everything")], size=120),
+         F("pw_army3", on="soldiers"),
          T(["A JEW WAS WHOEVER", "SOMEONE IN POWER", "SAID HE WAS."], on="end", marks=[("underline", "SAID HE WAS.", "said")], size=100)],
 }
 
 # ---------------- archive sound (native audio, no narration) ----------------
 AUD = "/home/user/footage/jsold/aud/"
 SYNC = {
+    5: [("r2", 96.3, 105.8, "'Nuremberg: Its Lesson for Today' (US Army, 1948): 'They said that persons of a so-called German blood were a master race, entitled to subjugate or even exterminate other races.'")],
+    12: [("pw", 1178.5, 1191.0, "'Prelude to War' (US Army, 1942): a Hitler Youth drum and fanfare corps, with the film's own sound")],
+    13: [("pw", 1286.0, 1304.0, "'Prelude to War' (US Army, 1942): German troops on parade, 1930s, with the film's own sound")],
+    18: [("ns", 1771.0, 1789.0, "'The Nazis Strike' (US Army, 1943): the German air attack on Poland, September 1939, with the film's own sound")],
+    66: [("ns", 857.0, 875.0, "'The Nazis Strike' (US Army, 1943): an Organisation Todt construction site in Germany, late 1930s, with the film's own sound")],
+    70: [("ggu", 6.0, 43.6, "Universal Newsreel, May 1945: President Truman: 'This is a solemn but glorious hour... the forces of Germany have surrendered to the United Nations. The flags of freedom fly all over Europe.'")],
     71: [("en", 61.8, 100.8, "Universal Newsreel, November 1945: Robert Jackson opens the Nuremberg trial: 'The wrongs which we seek to condemn and punish have been so calculated, so malignant and so devastating...'")],
 }
-SYNC_SRC = {"en": EN}
+SYNC_SRC = {"pw": "/home/user/footage/jsold/raw/36067.mp4", "r2": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg", "ns": "/home/user/footage/jsold/raw/36068.mp4", "ggu": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg", "en": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg"}
 SKIP = set()
 
 
@@ -515,6 +539,14 @@ def main():
             shots.append(s)
     if PROBLEMS:
         raise SystemExit("\n".join(PROBLEMS))
+    if HOOK >= 86:                                  # closing card: where the archive film comes from
+        import copy
+        tpl = copy.deepcopy(next(x for x in shots if x["kind"] == "type"))
+        tpl.update(lines=["ARCHIVE FILM:", "U.S. NATIONAL ARCHIVES", "U.S. ARMY SIGNAL CORPS", "UNIVERSAL NEWSREEL"],
+                   marks=[], size=84, t0=round(total - 0.6, 3), t1=round(total + 11.0, 3), beat="end", tr="glide")
+        shots[-1]["t1"] = tpl["t0"]
+        shots.append(tpl)
+        total += 11.0
     # no overlapping film ranges across the whole video
     rng = {}
     for s in shots:
@@ -554,7 +586,7 @@ def main():
     print({k: f"{v / total * 100:.0f}%" for k, v in kinds.items()})
     rows = ["| # | time | beat | kind | visual | line |", "|---|---|---|---|---|---|"]
     for n, s in enumerate(shots):
-        bi = next(b for b in info if b["id"] == s["beat"])
+        bi = next((b for b in info if b["id"] == s["beat"]), {"text": "(closing card, music)"})
         vis = {"film": lambda: s.get("desc", ""), "photo": lambda: s["photo"], "doc": lambda: "document: " + s["page"],
                "map": lambda: "map " + ", ".join(x["label"] for x in s["spots"] + s["pins"] if x["label"]),
                "type": lambda: " / ".join(l for l in s["lines"] if l), "board": lambda: "board: " + " | ".join((p.get("text") or p.get("type")).replace(chr(10), " ") for p in s["pieces"]), "number": lambda: s["text"] + " " + s["kicker"], "match": lambda: "text match cut: the word Fuehrer across 4 NCA pages"}[s["kind"]]()

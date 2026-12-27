@@ -1,0 +1,4435 @@
+{
+"duration": 1502.35,
+"shots": [
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/goldberg39.jpg",
+"photo": "goldberg39",
+"focus": {
+"box": [
+0.1,
+0.05,
+0.95,
+0.75
+],
+"at": 5.028
+},
+"t0": 0.0,
+"t1": 8.86,
+"beat": 0
+},
+{
+"kind": "type",
+"lines": [
+"\"THE IDEAL",
+"GERMAN SOLDIER\""
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "GERMAN SOLDIER",
+"at": 2.05
+}
+],
+"t0": 8.86,
+"t1": 11.487,
+"beat": 0
+},
+{
+"kind": "type",
+"lines": [
+"WERNER GOLDBERG"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "GOLDBERG",
+"at": 1.065
+}
+],
+"t0": 11.487,
+"t1": 13.457,
+"beat": 0
+},
+{
+"kind": "type",
+"lines": [
+"HIS FATHER:",
+"BORN A JEW"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "BORN A JEW",
+"at": 1.722
+}
+],
+"t0": 13.457,
+"t1": 16.897,
+"beat": 0
+},
+{
+"kind": "film",
+"seg": "ns_march",
+"marks": [],
+"t0": 16.107,
+"t1": 21.135,
+"beat": 1,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 716.0,
+"desc": "German soldiers on parade, 1930s"
+},
+{
+"kind": "number",
+"text": "150,000",
+"kicker": "MEN OF JEWISH DESCENT?",
+"t0": 21.135,
+"t1": 25.076,
+"beat": 1
+},
+{
+"kind": "film",
+"seg": "r3_column",
+"marks": [],
+"t0": 25.076,
+"t1": 26.717,
+"beat": 1,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 567.0,
+"desc": "German troops march through a city, 1940"
+},
+{
+"kind": "type",
+"lines": [
+"ONE BECAME A",
+"FIELD MARSHAL"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "FIELD MARSHAL",
+"at": 1.065
+}
+],
+"t0": 26.717,
+"t1": 29.817,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"WHY DID 150,000 MEN",
+"OF JEWISH DESCENT",
+"FIGHT FOR HITLER?"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "FIGHT FOR HITLER?",
+"at": 3.467
+}
+],
+"t0": 29.027,
+"t1": 34.055,
+"beat": 2
+},
+{
+"kind": "type",
+"lines": [
+"IS THAT NUMBER",
+"EVEN REAL?"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "EVEN REAL?",
+"at": 0.737
+}
+],
+"t0": 34.055,
+"t1": 36.354,
+"beat": 2
+},
+{
+"kind": "film",
+"seg": "r2_nbg",
+"marks": [],
+"t0": 36.354,
+"t1": 42.592,
+"beat": 2,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 398.0,
+"desc": "Nazi party parades at Nuremberg, 1930s"
+},
+{
+"kind": "film",
+"seg": "ns_soldiers",
+"marks": [],
+"t0": 42.592,
+"t1": 44.382,
+"beat": 2,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 700.0,
+"desc": "German soldiers in steel helmets, 1930s (US Army film 'The Nazis Strike', 1943)",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r2_docs",
+"marks": [],
+"t0": 43.592,
+"t1": 52.889,
+"beat": 3,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 480.0,
+"desc": "captured Nazi documents (US Army film 'Nuremberg', 1948)"
+},
+{
+"kind": "type",
+"lines": [
+"THE STATE",
+"DECIDED."
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "DECIDED.",
+"at": 0.408
+}
+],
+"t0": 52.889,
+"t1": 54.202,
+"beat": 3
+},
+{
+"kind": "film",
+"seg": "r6_files",
+"marks": [],
+"t0": 54.202,
+"t1": 59.601,
+"beat": 3,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 327.0,
+"desc": "captured German files piled up for the prosecution"
+},
+{
+"kind": "film",
+"seg": "pw_vets",
+"marks": [],
+"t0": 58.811,
+"t1": 65.608,
+"beat": 4,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 518.0,
+"desc": "German veterans' associations parade with flags, Weimar years"
+},
+{
+"kind": "type",
+"lines": [
+"DID NOT THINK OF THEMSELVES",
+"AS JEWISH AT ALL"
+],
+"size": 92,
+"marks": [
+{
+"type": "underline",
+"words": "AS JEWISH AT ALL",
+"at": 0.9
+}
+],
+"t0": 65.608,
+"t1": 69.096,
+"beat": 4
+},
+{
+"kind": "type",
+"lines": [
+"PARENTS CONVERTED,",
+"OR MARRIED CHRISTIANS"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "MARRIED CHRISTIANS",
+"at": 0.763
+}
+],
+"t0": 69.096,
+"t1": 71.486,
+"beat": 4
+},
+{
+"kind": "type",
+"lines": [
+"BAPTISED.",
+"CHRISTIAN.",
+"GERMAN."
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "GERMAN.",
+"at": 2.129
+}
+],
+"t0": 71.486,
+"t1": 74.559,
+"beat": 4
+},
+{
+"kind": "film",
+"seg": "pw_ww1",
+"marks": [],
+"t0": 74.559,
+"t1": 78.425,
+"beat": 4,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 533.0,
+"desc": "German veterans of the First World War on parade"
+},
+{
+"kind": "film",
+"seg": "pw_crowd",
+"marks": [],
+"t0": 77.635,
+"t1": 81.468,
+"beat": 5,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 497.0,
+"desc": "a German crowd with swastika flags, early 1930s (US Army film 'Prelude to War', 1942)"
+},
+{
+"kind": "type",
+"lines": [
+"11 APRIL 1933"
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "11 APRIL 1933",
+"at": 0.08
+}
+],
+"t0": 81.468,
+"t1": 88.254,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"ONE JEWISH GRANDPARENT",
+"= \"NON-ARYAN\""
+],
+"size": 100,
+"marks": [
+{
+"type": "circle",
+"words": "\"NON-ARYAN\"",
+"at": 5.02
+}
+],
+"t0": 88.254,
+"t1": 95.37,
+"beat": 5
+},
+{
+"kind": "film",
+"seg": "sync_r2_96.3",
+"t0": 95.37,
+"t1": 105.07,
+"beat": "5s0",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 96.2,
+"desc": "'Nuremberg: Its Lesson for Today' (US Army, 1948): 'They said that persons of a so-called German blood were a master race, entitled to subjugate or even exterminate other races.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 1.3
+}
+],
+"pins": [
+{
+"ll": [
+11.08,
+49.45
+],
+"label": "Nuremberg",
+"dx": 1,
+"at": 7.16
+}
+],
+"routes": [],
+"t0": 105.07,
+"t1": 113.11,
+"beat": 6
+},
+{
+"kind": "film",
+"seg": "r2_reich2",
+"marks": [],
+"t0": 113.11,
+"t1": 115.67,
+"beat": 6,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 321.0,
+"desc": "Reichstag session, Kroll Opera House, Berlin"
+},
+{
+"kind": "type",
+"lines": [
+"15 SEPTEMBER 1935",
+"THE NUREMBERG LAWS"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "THE NUREMBERG LAWS",
+"at": 1.54
+}
+],
+"t0": 115.67,
+"t1": 119.579,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"CITIZENS ONLY OF",
+"\"GERMAN OR RELATED BLOOD\""
+],
+"size": 90,
+"marks": [
+{
+"type": "highlight",
+"words": "\"GERMAN OR RELATED BLOOD\"",
+"at": 3.69
+}
+],
+"t0": 118.789,
+"t1": 126.159,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"MARRIAGE BETWEEN JEWS",
+"AND GERMANS: BANNED"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "BANNED",
+"at": 0.52
+}
+],
+"t0": 126.159,
+"t1": 130.659,
+"beat": 7
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/rgbl1935.jpg",
+"photo": "rgbl1935",
+"focus": {
+"box": [
+0.0,
+0.0,
+1.0,
+0.3
+],
+"at": 2.0
+},
+"t0": 130.659,
+"t1": 135.619,
+"beat": 7
+},
+{
+"kind": "film",
+"seg": "p33_gate",
+"marks": [],
+"t0": 135.619,
+"t1": 140.284,
+"beat": 7,
+"src": "/home/user/footage/hitler/raw/1933-03-16_Hitlerites_Parade_In_Rain.mpeg",
+"ss": 8.3,
+"desc": "Nazi columns march through the Brandenburg Gate in the rain, 1933"
+},
+{
+"kind": "film",
+"seg": "r2_docs",
+"marks": [],
+"t0": 139.494,
+"t1": 142.564,
+"beat": 8,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 489.6,
+"desc": "captured Nazi documents (US Army film 'Nuremberg', 1948)"
+},
+{
+"kind": "type",
+"lines": [
+"BUT WHO",
+"WAS A JEW?"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "WAS A JEW?",
+"at": 0.68
+}
+],
+"t0": 142.564,
+"t1": 146.484,
+"beat": 8
+},
+{
+"kind": "type",
+"lines": [
+"14 NOVEMBER 1935"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "14 NOVEMBER 1935",
+"at": 0.76
+}
+],
+"t0": 146.484,
+"t1": 150.484,
+"beat": 8
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/jsold/photos/racial_chart.png",
+"page": "racial_chart",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"at": 0
+},
+{
+"box": [
+0.25,
+0.0,
+0.75,
+0.13
+],
+"at": 1.24
+},
+{
+"box": [
+0.0,
+0.1,
+1.0,
+0.68
+],
+"at": 5.47
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.02,
+0.1,
+0.2,
+0.16
+],
+"at": 1.54
+},
+{
+"type": "circle",
+"box": [
+0.24,
+0.1,
+0.6,
+0.16
+],
+"at": 5.77
+}
+],
+"t0": 150.484,
+"t1": 158.977,
+"beat": 8
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/jsold/photos/racial_chart.png",
+"page": "racial_chart",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.6,
+0.1,
+1.0,
+0.68
+],
+"at": 0
+},
+{
+"box": [
+0.2,
+0.1,
+0.44,
+0.68
+],
+"at": 6.19
+},
+{
+"box": [
+0.39,
+0.1,
+0.63,
+0.68
+],
+"at": 9.81
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.64,
+0.1,
+0.98,
+0.16
+],
+"at": 2.95
+},
+{
+"type": "circle",
+"box": [
+0.22,
+0.1,
+0.42,
+0.16
+],
+"at": 8.95
+},
+{
+"type": "circle",
+"box": [
+0.41,
+0.1,
+0.61,
+0.16
+],
+"at": 17.49
+}
+],
+"cont": true,
+"t0": 158.187,
+"t1": 169.897,
+"beat": 9,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"2 JEWISH GRANDPARENTS",
+"+ NO SYNAGOGUE",
+"= \"HALF-JEW\""
+],
+"size": 90,
+"marks": [
+{
+"type": "circle",
+"words": "= \"HALF-JEW\"",
+"at": 7.66
+}
+],
+"t0": 169.897,
+"t1": 179.577,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"JUDGED BY RELIGION,",
+"NOT BIOLOGY"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "RELIGION,",
+"at": 3.98
+}
+],
+"t0": 178.787,
+"t1": 186.827,
+"beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"GRANDFATHER IN A SYNAGOGUE",
+"= \"JEWISH BLOOD\""
+],
+"size": 90,
+"marks": [
+{
+"type": "highlight",
+"words": "= \"JEWISH BLOOD\"",
+"at": 2.88
+}
+],
+"t0": 186.827,
+"t1": 191.667,
+"beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"A STATE CHART",
+"OF BLACK AND WHITE CIRCLES"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "BLACK AND WHITE CIRCLES",
+"at": 2.38
+}
+],
+"t0": 191.667,
+"t1": 197.774,
+"beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"CENSUS, MAY 1939"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "CENSUS, MAY 1939",
+"at": 1.77
+}
+],
+"t0": 196.984,
+"t1": 202.014,
+"beat": 11
+},
+{
+"kind": "number",
+"text": "~64,000",
+"kicker": "\"HALF-JEWS\"",
+"t0": 202.014,
+"t1": 204.394,
+"beat": 11
+},
+{
+"kind": "number",
+"text": "~42,000",
+"kicker": "\"QUARTER-JEWS\"",
+"t0": 204.394,
+"t1": 208.214,
+"beat": 11
+},
+{
+"kind": "film",
+"seg": "ggu_crowd",
+"marks": [],
+"t0": 208.214,
+"t1": 213.881,
+"beat": 11,
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 44.0,
+"desc": "crowds celebrate victory in Europe, May 1945"
+},
+{
+"kind": "film",
+"seg": "r3_town",
+"marks": [],
+"t0": 213.091,
+"t1": 217.841,
+"beat": 12,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 363.0,
+"desc": "troops parading through a German town"
+},
+{
+"kind": "film",
+"seg": "ns_soldiers",
+"marks": [],
+"t0": 217.841,
+"t1": 221.561,
+"beat": 12,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 702.09,
+"desc": "German soldiers in steel helmets, 1930s (US Army film 'The Nazis Strike', 1943)",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_army",
+"marks": [],
+"t0": 221.561,
+"t1": 226.646,
+"beat": 12,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 763.0,
+"desc": "German soldiers and aircraft on an airfield, 1930s",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_pw_1178.5",
+"t0": 226.646,
+"t1": 239.346,
+"beat": "12s0",
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1178.4,
+"desc": "'Prelude to War' (US Army, 1942): a Hitler Youth drum and fanfare corps, with the film's own sound",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r3_march",
+"marks": [],
+"t0": 239.346,
+"t1": 244.156,
+"beat": 13,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 252.0,
+"desc": "German troops parade through a city street, late 1930s"
+},
+{
+"kind": "film",
+"seg": "ns_call",
+"marks": [],
+"t0": 244.156,
+"t1": 246.696,
+"beat": 13,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 727.5,
+"desc": "1935: young German men report for military service",
+"tr": "cut"
+},
+{
+"kind": "map",
+"view": [
+2,
+45,
+26,
+57
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.08
+},
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.88
+}
+],
+"pins": [],
+"routes": [
+{
+"pts": [
+[
+13.4,
+52.52
+],
+[
+17.5,
+52.4
+],
+[
+21.01,
+52.23
+]
+],
+"dur": 1.1,
+"at": 0.3
+}
+],
+"t0": 246.696,
+"t1": 251.076,
+"beat": 13
+},
+{
+"kind": "film",
+"seg": "r3_poland",
+"marks": [],
+"t0": 251.076,
+"t1": 253.414,
+"beat": 13,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 447.0,
+"desc": "the invasion of Poland, September 1939: guns, tanks, motorcyclists, dive bombers"
+},
+{
+"kind": "film",
+"seg": "sync_pw_1286.0",
+"t0": 253.414,
+"t1": 271.614,
+"beat": "13s0",
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1285.9,
+"desc": "'Prelude to War' (US Army, 1942): German troops on parade, 1930s, with the film's own sound",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_salute",
+"marks": [],
+"t0": 271.614,
+"t1": 275.524,
+"beat": 14,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 2278.5,
+"desc": "German officers salute, 1939"
+},
+{
+"kind": "type",
+"lines": [
+"EARLY 1939:",
+"SOLDIERS WITH JEWISH WIVES",
+"DISMISSED"
+],
+"size": 90,
+"marks": [
+{
+"type": "circle",
+"words": "DISMISSED",
+"at": 3.46
+}
+],
+"t0": 275.524,
+"t1": 280.704,
+"beat": 14
+},
+{
+"kind": "type",
+"lines": [
+"A FAMILY TREE =",
+"A MILITARY MATTER"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "A MILITARY MATTER",
+"at": 3.12
+}
+],
+"t0": 280.704,
+"t1": 286.228,
+"beat": 14
+},
+{
+"kind": "film",
+"seg": "r3_tanks",
+"marks": [],
+"t0": 285.438,
+"t1": 292.888,
+"beat": 15,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 385.5,
+"desc": "German armoured columns on the move, 1939"
+},
+{
+"kind": "film",
+"seg": "r3_fields",
+"marks": [],
+"t0": 292.888,
+"t1": 298.088,
+"beat": 15,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 513.0,
+"desc": "German infantry advance across open country, 1939",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_moto",
+"marks": [],
+"t0": 298.088,
+"t1": 302.988,
+"beat": 15,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1730.0,
+"desc": "German motorcyclists, Poland 1939",
+"tr": "cut"
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin, 3 Oct 1919",
+"dx": 1,
+"at": 2.85
+}
+],
+"routes": [],
+"t0": 302.198,
+"t1": 308.168,
+"beat": 16
+},
+{
+"kind": "type",
+"lines": [
+"FATHER: BORN JEWISH,",
+"BAPTISED LUTHERAN"
+],
+"size": 92,
+"marks": [
+{
+"type": "underline",
+"words": "BAPTISED LUTHERAN",
+"at": 1.96
+}
+],
+"t0": 308.168,
+"t1": 311.548,
+"beat": 16
+},
+{
+"kind": "film",
+"seg": "ns_town",
+"marks": [],
+"t0": 311.548,
+"t1": 316.428,
+"beat": 16,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1086.0,
+"desc": "German townspeople in a market square, 1938 (US Army film 'The Nazis Strike', 1943)"
+},
+{
+"kind": "type",
+"lines": [
+"WERNER AND HIS BROTHER:",
+"RAISED CHRISTIAN"
+],
+"size": 96,
+"marks": [],
+"t0": 316.428,
+"t1": 318.468,
+"beat": 16
+},
+{
+"kind": "type",
+"lines": [
+"FIRST-DEGREE",
+"MISCHLING"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "MISCHLING",
+"at": 5.743
+}
+],
+"t0": 317.678,
+"t1": 324.728,
+"beat": 17
+},
+{
+"kind": "film",
+"seg": "pw_hjflags",
+"marks": [],
+"t0": 324.728,
+"t1": 329.115,
+"beat": 17,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1244.0,
+"desc": "Hitler Youth boys with flags and fanfares"
+},
+{
+"kind": "type",
+"lines": [
+"1 DECEMBER 1938:",
+"JOINS THE ARMY"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "JOINS THE ARMY",
+"at": 3.79
+}
+],
+"t0": 328.325,
+"t1": 333.055,
+"beat": 18
+},
+{
+"kind": "film",
+"seg": "ns_poland1",
+"marks": [],
+"t0": 333.055,
+"t1": 339.435,
+"beat": 18,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1648.0,
+"desc": "German armoured columns roll into Poland, September 1939"
+},
+{
+"kind": "type",
+"lines": [
+"RANK: SCH\u00dcTZE",
+"(PRIVATE)"
+],
+"size": 110,
+"marks": [],
+"t0": 339.435,
+"t1": 343.056,
+"beat": 18
+},
+{
+"kind": "film",
+"seg": "sync_ns_1771.0",
+"t0": 343.056,
+"t1": 361.256,
+"beat": "18s0",
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1770.9,
+"desc": "'The Nazis Strike' (US Army, 1943): the German air attack on Poland, September 1939, with the film's own sound",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/goldberg39.jpg",
+"photo": "goldberg39",
+"focus": {
+"box": [
+0.0,
+0.0,
+1.0,
+1.0
+],
+"on": null,
+"at": 0.6
+},
+"t0": 361.256,
+"t1": 367.476,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"BERLINER TAGEBLATT, 1939",
+"\"DER IDEALE",
+"DEUTSCHE SOLDAT\""
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "DEUTSCHE SOLDAT\"",
+"at": 5.0
+}
+],
+"t0": 367.476,
+"t1": 376.889,
+"beat": 19
+},
+{
+"kind": "film",
+"seg": "pw_rally",
+"marks": [],
+"t0": 376.099,
+"t1": 382.949,
+"beat": 20,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1962.5,
+"desc": "a mass crowd at a Nazi rally, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"ITS MODEL SOLDIER:",
+"SON OF A JEWISH-BORN FATHER"
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "JEWISH-BORN FATHER",
+"at": 3.62
+}
+],
+"t0": 382.949,
+"t1": 387.469,
+"beat": 20
+},
+{
+"kind": "type",
+"lines": [
+"NOBODY CHECKED."
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "CHECKED.",
+"at": 2.18
+}
+],
+"t0": 387.469,
+"t1": 391.664,
+"beat": 20
+},
+{
+"kind": "film",
+"seg": "ns_sept",
+"marks": [],
+"t0": 390.874,
+"t1": 395.444,
+"beat": 21,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1718.0,
+"desc": "guns and a tank: 'September 1st, 1939'"
+},
+{
+"kind": "film",
+"seg": "ns_inf",
+"marks": [],
+"t0": 395.444,
+"t1": 401.304,
+"beat": 21,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1691.0,
+"desc": "German crews and infantry on the march, 1939",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"AT HOME:",
+"A FATHER THE STATE",
+"CALLS A JEW"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "CALLS A JEW",
+"at": 2.58
+}
+],
+"t0": 401.304,
+"t1": 405.577,
+"beat": 21
+},
+{
+"kind": "film",
+"seg": "ns_staff",
+"marks": [],
+"t0": 404.787,
+"t1": 407.707,
+"beat": 22,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 709.5,
+"desc": "German officers in greatcoats, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"JANUARY 1940:",
+"LISTS OF EVERY MISCHLING",
+"IN THE RANKS"
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "LISTS",
+"at": 3.08
+}
+],
+"t0": 407.707,
+"t1": 411.147,
+"beat": 22
+},
+{
+"kind": "film",
+"seg": "r3_poland",
+"marks": [],
+"t0": 411.147,
+"t1": 415.806,
+"beat": 22,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 449.64,
+"desc": "the invasion of Poland, September 1939: guns, tanks, motorcyclists, dive bombers"
+},
+{
+"kind": "type",
+"lines": [
+"8 APRIL 1940"
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "8 APRIL 1940",
+"at": 1.57
+}
+],
+"t0": 415.016,
+"t1": 418.246,
+"beat": 23
+},
+{
+"kind": "film",
+"seg": "r4_april",
+"marks": [],
+"t0": 418.246,
+"t1": 422.006,
+"beat": 23,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r4.usa.mpeg",
+"ss": 27.0,
+"desc": "'9 April 1940': German aircraft and paratroops over Norway"
+},
+{
+"kind": "type",
+"lines": [
+"HALF-JEWS: OUT",
+"QUARTER-JEWS: STAY"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "OUT",
+"at": 0.08
+},
+{
+"type": "underline",
+"words": "STAY",
+"at": 4.28
+}
+],
+"t0": 422.006,
+"t1": 427.046,
+"beat": 23
+},
+{
+"kind": "type",
+"lines": [
+"EXCEPTIONS:",
+"POSSIBLE"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "POSSIBLE",
+"at": 0.48
+}
+],
+"t0": 427.046,
+"t1": 432.801,
+"beat": 23
+},
+{
+"kind": "film",
+"seg": "r4_may",
+"marks": [],
+"t0": 432.011,
+"t1": 433.781,
+"beat": 24,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r4.usa.mpeg",
+"ss": 85.5,
+"desc": "'10 May 1940': the attack in the West"
+},
+{
+"kind": "type",
+"lines": [
+"DISCHARGED"
+],
+"size": 150,
+"marks": [
+{
+"type": "circle",
+"words": "DISCHARGED",
+"at": 0.08
+}
+],
+"t0": 433.781,
+"t1": 438.141,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"HIS ONLY CRIME:",
+"HIS FATHER'S BIRTH"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "HIS FATHER'S BIRTH",
+"at": 0.88
+}
+],
+"t0": 438.141,
+"t1": 441.724,
+"beat": 24
+},
+{
+"kind": "film",
+"seg": "pw_ss",
+"marks": [],
+"t0": 440.934,
+"t1": 443.644,
+"beat": 25,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1319.0,
+"desc": "black-uniformed formations parade with drums, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"DECEMBER 1942:",
+"GESTAPO TAKES HIS FATHER",
+"FROM HOSPITAL"
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "GESTAPO",
+"at": 1.4
+}
+],
+"t0": 443.644,
+"t1": 449.844,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"APRIL 1943:",
+"SUMMONED FOR DEPORTATION"
+],
+"size": 92,
+"marks": [
+{
+"type": "circle",
+"words": "SUMMONED FOR DEPORTATION",
+"at": 1.86
+}
+],
+"t0": 449.844,
+"t1": 453.404,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"HE AVOIDED IT."
+],
+"size": 130,
+"marks": [],
+"t0": 453.404,
+"t1": 456.29,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"FATHER AND SON:",
+"THE ONLY SURVIVORS"
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "THE ONLY SURVIVORS",
+"at": 1.95
+}
+],
+"t0": 455.5,
+"t1": 460.59,
+"beat": 26
+},
+{
+"kind": "film",
+"seg": "ggu_ruins",
+"marks": [],
+"t0": 460.59,
+"t1": 464.01,
+"beat": 26,
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 68.5,
+"desc": "a ruined German city, 1945"
+},
+{
+"kind": "type",
+"lines": [
+"BERLIN PARLIAMENT",
+"1959-1979"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "1959-1979",
+"at": 0.08
+}
+],
+"t0": 464.01,
+"t1": 468.55,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"DIED 2004"
+],
+"size": 140,
+"marks": [],
+"t0": 468.55,
+"t1": 472.789,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"\"SOLDIERS WITH",
+"HALF A STAR\" (2004)"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "HALF A STAR\"",
+"at": 5.31
+}
+],
+"t0": 471.999,
+"t1": 479.529,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"\"HITLER'S JEWISH",
+"SOLDIERS\" (2006)"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "SOLDIERS\" (2006)",
+"at": 0.68
+}
+],
+"t0": 479.529,
+"t1": 487.825,
+"beat": 27
+},
+{
+"kind": "map",
+"view": [
+20,
+45,
+80,
+65
+],
+"spots": [
+{
+"id": "643",
+"label": "RUSSIA",
+"at": 5.05
+}
+],
+"pins": [
+{
+"ll": [
+68.25,
+58.2
+],
+"label": "Tobolsk",
+"dx": 1,
+"at": 5.69
+}
+],
+"routes": [],
+"t0": 487.035,
+"t1": 494.705,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"2015: HIS FACE ON A",
+"WAR MEMORIAL"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "WAR MEMORIAL",
+"at": 0.94
+}
+],
+"t0": 494.705,
+"t1": 497.845,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"AS A SOLDIER OF",
+"THE RED ARMY"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "THE RED ARMY",
+"at": 0.78
+}
+],
+"t0": 497.845,
+"t1": 504.715,
+"beat": 28
+},
+{
+"kind": "film",
+"seg": "ns_staff2",
+"marks": [],
+"t0": 503.925,
+"t1": 511.715,
+"beat": 29,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 810.5,
+"desc": "German generals over a map"
+},
+{
+"kind": "type",
+"lines": [
+"150,000?"
+],
+"size": 170,
+"marks": [
+{
+"type": "circle",
+"words": "150,000?",
+"at": 1.63
+}
+],
+"t0": 511.715,
+"t1": 516.415,
+"beat": 29
+},
+{
+"kind": "type",
+"lines": [
+"THE ORDER HAD HOLES"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "HOLES",
+"at": 1.02
+}
+],
+"t0": 516.415,
+"t1": 518.495,
+"beat": 29
+},
+{
+"kind": "film",
+"seg": "ns_luft",
+"marks": [],
+"t0": 518.495,
+"t1": 521.528,
+"beat": 29,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1736.0,
+"desc": "German dive bombers over a Polish airfield, 1939"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/milch42.jpg",
+"photo": "milch42",
+"focus": {
+"box": [
+0.15,
+0.05,
+0.85,
+0.55
+],
+"at": 1.82
+},
+"t0": 520.738,
+"t1": 523.918,
+"beat": 30
+},
+{
+"kind": "type",
+"lines": [
+"GENERALFELDMARSCHALL",
+"1940"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "GENERALFELDMARSCHALL",
+"at": 2.52
+}
+],
+"t0": 523.918,
+"t1": 532.558,
+"beat": 30
+},
+{
+"kind": "film",
+"seg": "ns_bombers",
+"marks": [],
+"t0": 532.558,
+"t1": 533.858,
+"beat": 30,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1817.0,
+"desc": "Luftwaffe bombers, 1939"
+},
+{
+"kind": "type",
+"lines": [
+"FATHER: ANTON MILCH",
+"CONVERTED FROM JUDAISM"
+],
+"size": 88,
+"marks": [
+{
+"type": "circle",
+"words": "CONVERTED FROM JUDAISM",
+"at": 4.7
+}
+],
+"t0": 533.858,
+"t1": 541.187,
+"beat": 30
+},
+{
+"kind": "type",
+"lines": [
+"BY THE REGIME'S RULES:",
+"A MISCHLING"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "A MISCHLING",
+"at": 4.13
+}
+],
+"t0": 540.397,
+"t1": 545.367,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"NAZI PARTY: 1929"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "1929",
+"at": 1.1
+}
+],
+"t0": 545.367,
+"t1": 549.967,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"STATE SECRETARY,",
+"AIR MINISTRY:",
+"SECOND ONLY TO G\u00d6RING"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "SECOND ONLY TO G\u00d6RING",
+"at": 2.62
+}
+],
+"t0": 549.967,
+"t1": 555.648,
+"beat": 31
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+8.12,
+53.53
+],
+"label": "Wilhelmshaven, born 1892",
+"dx": 1,
+"at": 0.99
+}
+],
+"routes": [],
+"t0": 554.858,
+"t1": 558.26,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"PARTY NUMBER",
+"123,885"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "123,885",
+"at": 2.218
+}
+],
+"t0": 558.26,
+"t1": 561.708,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"LUFTWAFFE INSPECTOR GENERAL",
+"FEB 1939 - JAN 1945"
+],
+"size": 90,
+"marks": [
+{
+"type": "underline",
+"words": "INSPECTOR GENERAL",
+"at": 3.22
+}
+],
+"t0": 561.708,
+"t1": 569.548,
+"beat": 32
+},
+{
+"kind": "film",
+"seg": "ns_planes",
+"marks": [],
+"t0": 569.548,
+"t1": 574.159,
+"beat": 32,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 742.0,
+"desc": "German aircraft in flight, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"1935: THE GESTAPO",
+"INVESTIGATES"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "INVESTIGATES",
+"at": 6.05
+}
+],
+"t0": 573.369,
+"t1": 582.139,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"G\u00d6RING",
+"SHUTS IT DOWN"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "SHUTS IT DOWN",
+"at": 0.48
+}
+],
+"t0": 582.139,
+"t1": 584.884,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"HIS MOTHER'S",
+"STATEMENT"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "STATEMENT",
+"at": 4.43
+}
+],
+"t0": 584.094,
+"t1": 590.944,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"\"HIS REAL FATHER:",
+"MY UNCLE, KARL BRAUER\""
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "KARL BRAUER\"",
+"at": 4.7
+}
+],
+"t0": 590.944,
+"t1": 601.924,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"ON PAPER:",
+"NO JEWISH BLOOD"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "NO JEWISH BLOOD",
+"at": 0.68
+}
+],
+"t0": 601.924,
+"t1": 604.831,
+"beat": 34
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "GERMAN BLOOD\nCERTIFICATE",
+"x": 0.32,
+"y": 0.4,
+"w": 0.36,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "LEGAL FATHER:\nNEVER CHANGED",
+"x": 0.7,
+"y": 0.42,
+"w": 0.32,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 9.81
+},
+{
+"type": "stamp",
+"text": "ACCOUNTS STILL DIFFER",
+"x": 0.5,
+"y": 0.8,
+"w": 0.42,
+"rot": -5,
+"mustard": false,
+"at": 15.35
+}
+],
+"strings": [],
+"t0": 604.041,
+"t1": 621.408,
+"beat": 35
+},
+{
+"kind": "type",
+"lines": [
+"\"I DECIDE",
+"WHO IS A JEW\""
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "WHO IS A JEW\"",
+"at": 6.41
+}
+],
+"t0": 620.618,
+"t1": 630.308,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"NO RELIABLE SOURCE:",
+"WHEN, OR IN WHAT WORDS"
+],
+"size": 92,
+"marks": [
+{
+"type": "underline",
+"words": "NO RELIABLE SOURCE:",
+"at": 0.08
+}
+],
+"t0": 630.308,
+"t1": 636.108,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"A LEGEND THAT",
+"TELLS THE TRUTH"
+],
+"size": 110,
+"marks": [],
+"t0": 636.108,
+"t1": 640.337,
+"beat": 36
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/milch_richt40.jpg",
+"photo": "milch_richt40",
+"focus": {
+"box": [
+0.0,
+0.05,
+0.5,
+0.75
+],
+"at": 7.27
+},
+"t0": 639.547,
+"t1": 645.097,
+"beat": 37
+},
+{
+"kind": "film",
+"seg": "r4_april",
+"marks": [],
+"t0": 645.097,
+"t1": 646.457,
+"beat": 37,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r4.usa.mpeg",
+"ss": 31.06,
+"desc": "'9 April 1940': German aircraft and paratroops over Norway"
+},
+{
+"kind": "type",
+"lines": [
+"KNIGHT'S CROSS",
+"OF THE IRON CROSS, 1940"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "KNIGHT'S CROSS",
+"at": 0.66
+}
+],
+"t0": 646.457,
+"t1": 655.517,
+"beat": 37
+},
+{
+"kind": "film",
+"seg": "ns_luft2",
+"marks": [],
+"t0": 655.517,
+"t1": 658.768,
+"beat": 37,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1762.0,
+"desc": "German bombers hit a Polish airfield, 1939"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "A PRIVATE:\nA POSTER,\nTHEN THROWN OUT",
+"x": 0.3,
+"y": 0.42,
+"w": 0.34,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 3.57
+},
+{
+"type": "type",
+"text": "A FIELD MARSHAL:\nA FAMILY TREE\nREWRITTEN",
+"x": 0.7,
+"y": 0.42,
+"w": 0.34,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 7.35
+},
+{
+"type": "stamp",
+"text": "SAME LAW",
+"x": 0.5,
+"y": 0.82,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 13.77
+}
+],
+"strings": [],
+"t0": 657.978,
+"t1": 673.961,
+"beat": 38
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DECIDED IT?"
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "DECIDED",
+"at": 1.15
+}
+],
+"t0": 673.171,
+"t1": 676.221,
+"beat": 39
+},
+{
+"kind": "type",
+"lines": [
+"NOT COURAGE.",
+"NOT LOYALTY.",
+"NOT EVEN ANCESTRY."
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "NOT EVEN ANCESTRY.",
+"at": 2.6
+}
+],
+"t0": 676.221,
+"t1": 680.841,
+"beat": 39
+},
+{
+"kind": "film",
+"seg": "pw_army3",
+"marks": [],
+"t0": 680.841,
+"t1": 687.012,
+"beat": 39,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1364.0,
+"desc": "German soldiers in steel helmets march, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"BRYAN MARK RIGG"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "RIGG",
+"at": 4.11
+}
+],
+"t0": 686.222,
+"t1": 694.199,
+"beat": 40
+},
+{
+"kind": "map",
+"view": [
+2,
+45,
+26,
+57
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.653
+},
+{
+"id": "040",
+"label": "AUSTRIA",
+"at": 1.173
+}
+],
+"pins": [],
+"routes": [],
+"t0": 694.199,
+"t1": 699.618,
+"beat": 40
+},
+{
+"kind": "number",
+"text": "400+",
+"kicker": "INTERVIEWS",
+"t0": 698.828,
+"t1": 706.558,
+"beat": 41
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+7.85,
+47.99
+],
+"label": "Freiburg: military archive",
+"dx": 1,
+"at": 2.36
+}
+],
+"routes": [],
+"t0": 706.558,
+"t1": 710.945,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"A PRIZE IN 2003"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "PRIZE",
+"at": 5.45
+}
+],
+"t0": 710.155,
+"t1": 718.225,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"\"NOT REALLY AN INTELLECTUAL",
+"OR A HISTORIAN\"",
+"\u2014 Henry Turner, Yale"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "OR A HISTORIAN\"",
+"at": 2.98
+}
+],
+"t0": 718.225,
+"t1": 722.105,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"...AND THE \"BASIC BOOK",
+"ON THE SUBJECT\""
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "\"BASIC BOOK",
+"at": 1.14
+}
+],
+"t0": 722.105,
+"t1": 726.033,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"\"HITLER'S JEWISH SOLDIERS\"",
+"2002"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "2002",
+"at": 1.11
+}
+],
+"t0": 725.243,
+"t1": 733.653,
+"beat": 43
+},
+{
+"kind": "number",
+"text": "~150,000",
+"kicker": "OF GERMAN-JEWISH DESCENT",
+"t0": 733.653,
+"t1": 740.473,
+"beat": 43
+},
+{
+"kind": "type",
+"lines": [
+"THE NUMBER",
+"IN OUR TITLE"
+],
+"size": 120,
+"marks": [],
+"t0": 740.473,
+"t1": 742.741,
+"beat": 43
+},
+{
+"kind": "film",
+"seg": "pw_sa2",
+"marks": [],
+"t0": 741.951,
+"t1": 750.334,
+"beat": 44,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 680.0,
+"desc": "SA ranks and swastika banners, 1930s"
+},
+{
+"kind": "film",
+"seg": "ns_parade",
+"marks": [],
+"t0": 750.334,
+"t1": 757.071,
+"beat": 44,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 914.0,
+"desc": "German army vehicles on parade, Berlin",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_carts",
+"marks": [],
+"t0": 756.281,
+"t1": 764.751,
+"beat": 45,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1661.0,
+"desc": "German soldiers with horse-drawn carts, Poland 1939"
+},
+{
+"kind": "film",
+"seg": "ns_parade",
+"marks": [],
+"t0": 764.751,
+"t1": 772.943,
+"beat": 45,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 921.04,
+"desc": "German army vehicles on parade, Berlin",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_assault",
+"marks": [],
+"t0": 772.153,
+"t1": 778.483,
+"beat": 46,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 2062.0,
+"desc": "German soldiers in combat, Poland 1939"
+},
+{
+"kind": "type",
+"lines": [
+"A UNIFORM",
+"AS PROTECTION?"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "PROTECTION?",
+"at": 1.164
+}
+],
+"t0": 778.483,
+"t1": 784.625,
+"beat": 46
+},
+{
+"kind": "film",
+"seg": "r3_ships",
+"marks": [],
+"t0": 784.625,
+"t1": 791.506,
+"beat": 46,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 549.0,
+"desc": "German troops and transport ships, spring 1940"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "DEUTSCHBL\u00dcTIGKEITS-\nERKL\u00c4RUNG",
+"x": 0.5,
+"y": 0.3,
+"w": 0.5,
+"rot": -1.5,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "300 x 210 mm\nSIGNATURE + RED SEAL",
+"x": 0.3,
+"y": 0.62,
+"w": 0.34,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 6.521
+},
+{
+"type": "stamp",
+"text": "EXEMPT FROM MOST RACIAL LAWS",
+"x": 0.66,
+"y": 0.82,
+"w": 0.5,
+"rot": -5,
+"mustard": false,
+"at": 11.457
+}
+],
+"strings": [],
+"t0": 790.716,
+"t1": 806.332,
+"beat": 47
+},
+{
+"kind": "type",
+"lines": [
+"DECIDED BY",
+"ONE MAN"
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "ONE MAN",
+"at": 3.19
+}
+],
+"t0": 805.542,
+"t1": 810.392,
+"beat": 48
+},
+{
+"kind": "film",
+"seg": "pw_balcony",
+"marks": [],
+"t0": 810.392,
+"t1": 812.052,
+"beat": 48,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 556.5,
+"desc": "Hitler at a window, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"REVIEWED AND APPROVED",
+"BY HITLER HIMSELF"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "BY HITLER HIMSELF",
+"at": 1.34
+}
+],
+"t0": 812.052,
+"t1": 818.572,
+"beat": 48
+},
+{
+"kind": "type",
+"lines": [
+"\"HOW THEY LOOKED",
+"AND HOW THEY ACTED\""
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "AND HOW THEY ACTED\"",
+"at": 1.18
+}
+],
+"t0": 818.572,
+"t1": 821.682,
+"beat": 48
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/landsberg24.jpg",
+"photo": "landsberg24",
+"focus": {
+"box": [
+0.15,
+0.1,
+0.6,
+0.95
+],
+"at": 8.61
+},
+"t0": 820.892,
+"t1": 830.842,
+"beat": 49
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+10.87,
+48.05
+],
+"label": "Landsberg prison, 1924",
+"dx": 1,
+"at": 0.08
+}
+],
+"routes": [],
+"t0": 830.842,
+"t1": 837.501,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"HITLER'S DRIVER",
+"FROM JULY 1921"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "HITLER'S DRIVER",
+"at": 1.93
+}
+],
+"t0": 836.711,
+"t1": 842.061,
+"beat": 50
+},
+{
+"kind": "film",
+"seg": "r2_sa",
+"marks": [],
+"t0": 842.061,
+"t1": 845.861,
+"beat": 50,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 120.0,
+"desc": "SA men in Germany, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"NAMED IN",
+"\"MEIN KAMPF\""
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "\"MEIN KAMPF\"",
+"at": 0.26
+}
+],
+"t0": 845.861,
+"t1": 854.732,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"1928: DISMISSED",
+"AS CHAUFFEUR"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "DISMISSED",
+"at": 3.81
+}
+],
+"t0": 853.942,
+"t1": 860.452,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"THE AFFAIR WITH",
+"GELI RAUBAL"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "GELI RAUBAL",
+"at": 1.12
+}
+],
+"t0": 860.452,
+"t1": 864.312,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"BUT HE STAYS",
+"IN THE SS"
+],
+"size": 120,
+"marks": [],
+"t0": 864.312,
+"t1": 870.839,
+"beat": 51
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/stabswache25.jpg",
+"photo": "stabswache25",
+"focus": {
+"box": [
+0.0,
+0.05,
+1.0,
+0.95
+],
+"at": 1.33
+},
+"t0": 870.049,
+"t1": 873.799,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"SS MEMBER",
+"No. 2"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "No. 2",
+"at": 1.16
+}
+],
+"t0": 873.799,
+"t1": 880.539,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"GREAT-GRANDFATHER:",
+"CH\u00c9RI MAURICE, 1805-1896",
+"THALIA THEATRE, HAMBURG"
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "CH\u00c9RI MAURICE, 1805-1896",
+"at": 0.72
+}
+],
+"t0": 880.539,
+"t1": 886.867,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"\"WITHOUT QUESTION...",
+"NOT OF ARYAN DESCENT\"",
+"\u2014 Heinrich Himmler"
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "NOT OF ARYAN DESCENT\"",
+"at": 6.73
+}
+],
+"t0": 886.077,
+"t1": 894.887,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"NUREMBERG RULES:",
+"NOT EVEN A MISCHLING"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "NOT EVEN A MISCHLING",
+"at": 3.34
+}
+],
+"t0": 894.887,
+"t1": 904.411,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"SECRET LETTER",
+"31 AUGUST 1935"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "31 AUGUST 1935",
+"at": 4.69
+}
+],
+"t0": 903.621,
+"t1": 910.531,
+"beat": 54
+},
+{
+"kind": "film",
+"seg": "r2_docs",
+"marks": [],
+"t0": 910.531,
+"t1": 914.751,
+"beat": 54,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r2.usa.mpeg",
+"ss": 492.97,
+"desc": "captured Nazi documents (US Army film 'Nuremberg', 1948)"
+},
+{
+"kind": "type",
+"lines": [
+"\"HONORARY ARYANS\""
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "\"HONORARY ARYANS\"",
+"at": 0.08
+}
+],
+"t0": 914.751,
+"t1": 916.991,
+"beat": 54
+},
+{
+"kind": "film",
+"seg": "pw_sa3",
+"marks": [],
+"t0": 916.991,
+"t1": 920.936,
+"beat": 54,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 864.0,
+"desc": "SA men march through a German street, 1930s"
+},
+{
+"kind": "film",
+"seg": "r3_reich",
+"marks": [],
+"t0": 920.146,
+"t1": 923.596,
+"beat": 55,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 6.0,
+"desc": "Reichstag session, Berlin, 1930s (US Army film 'Nuremberg', 1948)"
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+11.58,
+48.14
+],
+"label": "Munich",
+"dx": 1,
+"at": 0.08
+}
+],
+"routes": [],
+"t0": 923.596,
+"t1": 930.056,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"1948: FOUR YEARS",
+"LABOUR CAMP"
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "FOUR YEARS",
+"at": 0.8
+}
+],
+"t0": 930.056,
+"t1": 932.976,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"1951: A WATCH SHOP"
+],
+"size": 120,
+"marks": [],
+"t0": 932.976,
+"t1": 937.487,
+"beat": 55
+},
+{
+"kind": "film",
+"seg": "pw_parade",
+"marks": [],
+"t0": 936.697,
+"t1": 940.617,
+"beat": 56,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1870.0,
+"desc": "German formations parade with standards, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"NOT A SYSTEM.",
+"A FAVOUR."
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "A FAVOUR.",
+"at": 0.08
+}
+],
+"t0": 940.617,
+"t1": 947.977,
+"beat": 56
+},
+{
+"kind": "film",
+"seg": "r4_snow",
+"marks": [],
+"t0": 947.187,
+"t1": 950.437,
+"beat": 57,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r4.usa.mpeg",
+"ss": 471.0,
+"desc": "German soldiers on the Eastern Front in winter"
+},
+{
+"kind": "film",
+"seg": "r4_advance",
+"marks": [],
+"t0": 950.437,
+"t1": 955.96,
+"beat": 57,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r4.usa.mpeg",
+"ss": 159.0,
+"desc": "German soldiers advance under fire, 1940",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_tanks",
+"marks": [],
+"t0": 955.17,
+"t1": 956.44,
+"beat": 58,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 779.0,
+"desc": "German cyclists and armoured vehicles on manoeuvres"
+},
+{
+"kind": "type",
+"lines": [
+"1 JULY 1942"
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "1 JULY 1942",
+"at": 0.08
+}
+],
+"t0": 956.44,
+"t1": 959.1,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"\"OUR PEOPLE DOES ITSELF DAMAGE",
+"WHEN IT ALLOWS MISCHLINGE",
+"TO SERVE IN THE MILITARY\""
+],
+"size": 78,
+"marks": [
+{
+"type": "underline",
+"words": "TO SERVE IN THE MILITARY\"",
+"at": 3.38
+}
+],
+"t0": 959.1,
+"t1": 966.712,
+"beat": 58
+},
+{
+"kind": "film",
+"seg": "ns_smoke",
+"marks": [],
+"t0": 965.922,
+"t1": 972.832,
+"beat": 59,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 2087.3,
+"desc": "smoke over Warsaw, September 1939"
+},
+{
+"kind": "film",
+"seg": "ns_tankcity",
+"marks": [],
+"t0": 972.832,
+"t1": 979.252,
+"beat": 59,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 2121.5,
+"desc": "a German tank in a burning street, 1939",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"THE EXCEPTIONS:",
+"\"A MISTAKE\"?"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "\"A MISTAKE\"?",
+"at": 4.06
+}
+],
+"t0": 979.252,
+"t1": 985.248,
+"beat": 59
+},
+{
+"kind": "film",
+"seg": "r6_files",
+"marks": [],
+"t0": 984.458,
+"t1": 986.808,
+"beat": 60,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r6.usa.mpeg",
+"ss": 332.7,
+"desc": "captured German files piled up for the prosecution"
+},
+{
+"kind": "type",
+"lines": [
+"AUTUMN 1942:",
+"PETITIONS REJECTED"
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "PETITIONS REJECTED",
+"at": 1.18
+}
+],
+"t0": 986.808,
+"t1": 990.888,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"12 OCTOBER 1942:",
+"NO MORE APPLICATIONS"
+],
+"size": 96,
+"marks": [
+{
+"type": "circle",
+"words": "NO MORE APPLICATIONS",
+"at": 2.06
+}
+],
+"t0": 990.888,
+"t1": 996.34,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"30 / 1,427",
+"PETITIONS APPROVED, JUNE 1942 - SEPT 1943"
+],
+"size": 84,
+"marks": [],
+"t0": 995.55,
+"t1": 1007.205,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"THIRTY."
+],
+"size": 170,
+"marks": [
+{
+"type": "underline",
+"words": "THIRTY.",
+"at": 0.08
+}
+],
+"t0": 1007.205,
+"t1": 1011.741,
+"beat": 61
+},
+{
+"kind": "number",
+"text": "8,330",
+"kicker": "DISCHARGED BY EARLY 1943",
+"t0": 1010.951,
+"t1": 1021.551,
+"beat": 62
+},
+{
+"kind": "film",
+"seg": "r4_snow",
+"marks": [],
+"t0": 1021.551,
+"t1": 1026.331,
+"beat": 62,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r4.usa.mpeg",
+"ss": 474.55,
+"desc": "German soldiers on the Eastern Front in winter"
+},
+{
+"kind": "film",
+"seg": "ru_ranks",
+"marks": [],
+"t0": 1026.331,
+"t1": 1029.52,
+"beat": 62,
+"src": "/home/user/footage/hitler/raw/1941-06-23_Nazis_War_On_Russia.mpeg",
+"ss": 4.2,
+"desc": "German troops, tanks and planes, June 1941 (Universal Newsreel)",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"LUDWIG BECKER"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "BECKER",
+"at": 5.31
+}
+],
+"t0": 1028.73,
+"t1": 1038.88,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"DISCHARGED:",
+"8 JANUARY 1943"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "8 JANUARY 1943",
+"at": 1.02
+}
+],
+"t0": 1038.88,
+"t1": 1045.0,
+"beat": 63
+},
+{
+"kind": "map",
+"view": [
+2,
+45,
+26,
+57
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz, 8 March 1943",
+"dx": 1,
+"at": 0.68
+}
+],
+"routes": [],
+"t0": 1045.0,
+"t1": 1047.795,
+"beat": 63
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "OUT OF\nTHE ARMY",
+"x": 0.22,
+"y": 0.4,
+"w": 0.26,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 4.93
+},
+{
+"type": "type",
+"text": "PETITIONS\nREFUSED",
+"x": 0.5,
+"y": 0.36,
+"w": 0.26,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 6.37
+},
+{
+"type": "type",
+"text": "DISCHARGE \u2192\nDEPORTATION",
+"x": 0.78,
+"y": 0.4,
+"w": 0.28,
+"rot": -1.5,
+"pin": true,
+"size": 68,
+"at": 9.87
+},
+{
+"type": "stamp",
+"text": "NOT FINISHED YET",
+"x": 0.5,
+"y": 0.8,
+"w": 0.4,
+"rot": -5,
+"mustard": false,
+"at": 12.19
+}
+],
+"strings": [
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 6.77
+},
+{
+"a": 2,
+"b": 3,
+"dur": 0.7,
+"at": 10.42
+}
+],
+"t0": 1047.005,
+"t1": 1062.152,
+"beat": 64
+},
+{
+"kind": "film",
+"seg": "fp_ruins",
+"marks": [],
+"t0": 1061.362,
+"t1": 1068.711,
+"beat": 65,
+"src": "/home/user/footage/hitler/raw/1945-05-10_Funeral_Pyres_of_Nazidom.mpeg",
+"ss": 4.5,
+"desc": "the ruins of Nuremberg, April 1945"
+},
+{
+"kind": "type",
+"lines": [
+"AUTUMN 1943:",
+"G\u00d6RING ORDERS",
+"COMPULSORY LABOUR"
+],
+"size": 92,
+"marks": [
+{
+"type": "underline",
+"words": "COMPULSORY LABOUR",
+"at": 6.911
+}
+],
+"t0": 1068.711,
+"t1": 1077.371,
+"beat": 65
+},
+{
+"kind": "type",
+"lines": [
+"MARCH 1944:",
+"FRITZ SAUCKEL"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "FRITZ SAUCKEL",
+"at": 2.89
+}
+],
+"t0": 1076.581,
+"t1": 1085.891,
+"beat": 66
+},
+{
+"kind": "number",
+"text": "10-20,000",
+"kicker": "HALF-JEWS IN ORGANISATION TODT UNITS",
+"t0": 1085.891,
+"t1": 1090.194,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"ORGANISATION TODT"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "ORGANISATION TODT",
+"at": 1.987
+}
+],
+"t0": 1090.194,
+"t1": 1094.838,
+"beat": 66
+},
+{
+"kind": "film",
+"seg": "sync_ns_857.0",
+"t0": 1094.838,
+"t1": 1113.038,
+"beat": "66s0",
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 856.9,
+"desc": "'The Nazis Strike' (US Army, 1943): an Organisation Todt construction site in Germany, late 1930s, with the film's own sound",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_work2",
+"marks": [],
+"t0": 1113.038,
+"t1": 1124.048,
+"beat": 67,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 825.3,
+"desc": "earthworks and lorries: fortification building in Germany, late 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"28 NOVEMBER 1944"
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "28 NOVEMBER 1944",
+"at": 2.47
+}
+],
+"t0": 1123.258,
+"t1": 1129.338,
+"beat": 68
+},
+{
+"kind": "type",
+"lines": [
+"ALL REMAINING HALF-JEWS:",
+"DISCHARGED"
+],
+"size": 104,
+"marks": [
+{
+"type": "circle",
+"words": "DISCHARGED",
+"at": 0.08
+}
+],
+"t0": 1129.338,
+"t1": 1135.638,
+"beat": 68
+},
+{
+"kind": "type",
+"lines": [
+"\"TO BE PICKED UP",
+"WITHOUT DELAY\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "WITHOUT DELAY\"",
+"at": 0.78
+}
+],
+"t0": 1135.638,
+"t1": 1139.606,
+"beat": 68
+},
+{
+"kind": "type",
+"lines": [
+"LATE 1944:",
+"EVERY HALF-JEWISH OFFICER",
+"DISCHARGED"
+],
+"size": 92,
+"marks": [
+{
+"type": "underline",
+"words": "EVERY HALF-JEWISH OFFICER",
+"at": 7.63
+}
+],
+"t0": 1138.816,
+"t1": 1144.766,
+"beat": 69
+},
+{
+"kind": "film",
+"seg": "ns_parade",
+"marks": [],
+"t0": 1144.766,
+"t1": 1149.346,
+"beat": 69,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 929.53,
+"desc": "German army vehicles on parade, Berlin"
+},
+{
+"kind": "film",
+"seg": "ns_halftrack",
+"marks": [],
+"t0": 1149.346,
+"t1": 1153.963,
+"beat": 69,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 2272.5,
+"desc": "German half-tracks in a victory parade, Warsaw, October 1939",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "fp_ruins",
+"marks": [],
+"t0": 1153.173,
+"t1": 1157.893,
+"beat": 70,
+"src": "/home/user/footage/hitler/raw/1945-05-10_Funeral_Pyres_of_Nazidom.mpeg",
+"ss": 12.15,
+"desc": "the ruins of Nuremberg, April 1945"
+},
+{
+"kind": "film",
+"seg": "ggu_crowd",
+"marks": [],
+"t0": 1157.893,
+"t1": 1163.073,
+"beat": 70,
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 49.97,
+"desc": "crowds celebrate victory in Europe, May 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "v_street",
+"marks": [],
+"t0": 1163.073,
+"t1": 1169.236,
+"beat": 70,
+"src": "/home/user/footage/hitler/raw/1946-10-08_21_Nazi_Chiefs_Guilty.mpeg",
+"ss": 4.3,
+"desc": "guarded streets of Nuremberg, October 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_ggu_6.0",
+"t0": 1169.236,
+"t1": 1207.036,
+"beat": "70s0",
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 5.9,
+"desc": "Universal Newsreel, May 1945: President Truman: 'This is a solemn but glorious hour... the forces of Germany have surrendered to the United Nations. The flags of freedom fly all over Europe.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/milch_nur.jpg",
+"photo": "milch_nur",
+"focus": {
+"box": [
+0.0,
+0.0,
+0.65,
+0.9
+],
+"at": 6.37
+},
+"t0": 1207.036,
+"t1": 1209.446,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"CAPTURED",
+"4 MAY 1945"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "4 MAY 1945",
+"at": 2.09
+}
+],
+"t0": 1209.446,
+"t1": 1216.686,
+"beat": 71
+},
+{
+"kind": "film",
+"seg": "en_court",
+"marks": [],
+"t0": 1216.686,
+"t1": 1222.384,
+"beat": 71,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 15.3,
+"desc": "a tribunal pass and the Nuremberg courtroom, November 1945"
+},
+{
+"kind": "film",
+"seg": "sync_en_61.8",
+"t0": 1222.384,
+"t1": 1261.584,
+"beat": "71s0",
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 61.7,
+"desc": "Universal Newsreel, November 1945: Robert Jackson opens the Nuremberg trial: 'The wrongs which we seek to condemn and punish have been so calculated, so malignant and so devastating...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r8_court",
+"marks": [],
+"t0": 1261.584,
+"t1": 1269.804,
+"beat": 72,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 9.0,
+"desc": "the Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"1947: LIFE SENTENCE",
+"(FORCED LABOUR)"
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "LIFE SENTENCE",
+"at": 0.62
+}
+],
+"t0": 1269.804,
+"t1": 1271.964,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"CUT TO 15 YEARS",
+"PAROLED 1954",
+"DIED 1972"
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "PAROLED 1954",
+"at": 1.88
+}
+],
+"t0": 1271.964,
+"t1": 1278.523,
+"beat": 72
+},
+{
+"kind": "film",
+"seg": "ns_stuka",
+"marks": [],
+"t0": 1277.733,
+"t1": 1286.303,
+"beat": 73,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1835.0,
+"desc": "a Stuka dive bomber over Poland, 1939"
+},
+{
+"kind": "type",
+"lines": [
+"CHANCELLOR OF",
+"WEST GERMANY, 1974-1982"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "1974-1982",
+"at": 1.76
+}
+],
+"t0": 1286.303,
+"t1": 1290.943,
+"beat": 73
+},
+{
+"kind": "type",
+"lines": [
+"HELMUT SCHMIDT"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "SCHMIDT",
+"at": 0.34
+}
+],
+"t0": 1290.943,
+"t1": 1293.036,
+"beat": 73
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "LUDWIG GUMPEL\nJewish banker",
+"x": 0.25,
+"y": 0.3,
+"w": 0.3,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "FRIEDERIKE WENZEL\nChristian waitress",
+"x": 0.75,
+"y": 0.3,
+"w": 0.3,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "SCHMIDT'S FATHER\nquietly adopted",
+"x": 0.5,
+"y": 0.72,
+"w": 0.32,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 7.0
+}
+],
+"strings": [
+{
+"a": 1,
+"b": 3,
+"dur": 0.7,
+"at": 7.55
+},
+{
+"a": 2,
+"b": 3,
+"dur": 0.7,
+"at": 7.55
+}
+],
+"t0": 1292.246,
+"t1": 1303.086,
+"beat": 74
+},
+{
+"kind": "map",
+"view": [
+10,
+47,
+35,
+62
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+30.31,
+59.94
+],
+"label": "Leningrad, 1941",
+"dx": 1,
+"at": 1.88
+}
+],
+"routes": [],
+"t0": 1303.086,
+"t1": 1307.106,
+"beat": 74
+},
+{
+"kind": "film",
+"seg": "r4_snow",
+"marks": [],
+"t0": 1307.106,
+"t1": 1310.449,
+"beat": 74,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r4.usa.mpeg",
+"ss": 479.63,
+"desc": "German soldiers on the Eastern Front in winter"
+},
+{
+"kind": "film",
+"seg": "pw_hjflags",
+"marks": [],
+"t0": 1309.659,
+"t1": 1315.969,
+"beat": 75,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1248.69,
+"desc": "Hitler Youth boys with flags and fanfares"
+},
+{
+"kind": "type",
+"lines": [
+"1936: DEMOTED",
+"FOR ANTI-NAZI VIEWS"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "FOR ANTI-NAZI VIEWS",
+"at": 1.94
+}
+],
+"t0": 1315.969,
+"t1": 1318.629,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"1942 REPORT:",
+"\"IMPECCABLE NATIONAL",
+"SOCIALIST BEHAVIOUR\""
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "\"IMPECCABLE NATIONAL",
+"at": 3.22
+}
+],
+"t0": 1318.629,
+"t1": 1327.089,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"IRON CROSS,",
+"SECOND CLASS"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "IRON CROSS,",
+"at": 0.08
+}
+],
+"t0": 1327.089,
+"t1": 1330.109,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"JUNE 1942: MARRIES LOKI"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "LOKI",
+"at": 2.83
+}
+],
+"t0": 1329.319,
+"t1": 1333.229,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"SON: JUNE 1944 -",
+"FEBRUARY 1945"
+],
+"size": 110,
+"marks": [],
+"t0": 1333.229,
+"t1": 1339.089,
+"beat": 76
+},
+{
+"kind": "film",
+"seg": "ggu_ruins",
+"marks": [],
+"t0": 1339.089,
+"t1": 1345.85,
+"beat": 76,
+"src": "/home/user/footage/hitler/raw/1945-05-08_Germany_Gives_Up.mpeg",
+"ss": 72.22,
+"desc": "a ruined German city, 1945"
+},
+{
+"kind": "type",
+"lines": [
+"CAPTURED",
+"APRIL 1945"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "APRIL 1945",
+"at": 2.29
+}
+],
+"t0": 1345.06,
+"t1": 1351.43,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"1984: THE SECRET",
+"CONFIRMED"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "CONFIRMED",
+"at": 2.92
+}
+],
+"t0": 1351.43,
+"t1": 1357.29,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"AFTER GISCARD D'ESTAING",
+"TOLD JOURNALISTS"
+],
+"size": 100,
+"marks": [],
+"t0": 1357.29,
+"t1": 1360.938,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"IS THE NUMBER REAL?"
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "REAL?",
+"at": 1.83
+}
+],
+"t0": 1360.148,
+"t1": 1363.198,
+"beat": 78
+},
+{
+"kind": "film",
+"seg": "ns_hall",
+"marks": [],
+"t0": 1363.198,
+"t1": 1365.618,
+"beat": 78,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1422.0,
+"desc": "an audience in a German assembly hall, late 1930s"
+},
+{
+"kind": "number",
+"text": "~150,000",
+"kicker": "RIGG'S ESTIMATE",
+"t0": 1365.618,
+"t1": 1369.578,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"\"FAR TOO HIGH\""
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "TOO HIGH",
+"at": 1.28
+}
+],
+"t0": 1369.578,
+"t1": 1372.839,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"\"UNREALISTIC\"",
+"\u2014 Beate Meyer"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "\"UNREALISTIC\"",
+"at": 5.33
+}
+],
+"t0": 1372.049,
+"t1": 1380.319,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"MORE THAN 100,000:",
+"\"PREPOSTEROUS\"",
+"\u2014 Raul Hilberg"
+],
+"size": 100,
+"marks": [
+{
+"type": "circle",
+"words": "\"PREPOSTEROUS\"",
+"at": 2.94
+}
+],
+"t0": 1380.319,
+"t1": 1385.786,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"\"JEWISH\" SOLDIERS?"
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "\"JEWISH\"",
+"at": 2.23
+}
+],
+"t0": 1384.996,
+"t1": 1390.026,
+"beat": 80
+},
+{
+"kind": "type",
+"lines": [
+"Omer Bartov",
+"Richard Evans:",
+"\"MISLEADING\""
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "\"MISLEADING\"",
+"at": 3.92
+}
+],
+"t0": 1390.026,
+"t1": 1398.306,
+"beat": 80
+},
+{
+"kind": "type",
+"lines": [
+"ONLY THE NAZIS",
+"CALLED THEM THAT"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "ONLY THE NAZIS",
+"at": 0.08
+}
+],
+"t0": 1398.306,
+"t1": 1401.422,
+"beat": 80
+},
+{
+"kind": "film",
+"seg": "r3_town",
+"marks": [],
+"t0": 1400.632,
+"t1": 1405.102,
+"beat": 81,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 368.05,
+"desc": "troops parading through a German town"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "DECORATED\nOFFICERS",
+"x": 0.22,
+"y": 0.4,
+"w": 0.26,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "PRIVATES\nTHROWN OUT, 1940",
+"x": 0.5,
+"y": 0.36,
+"w": 0.28,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 1.74
+},
+{
+"type": "type",
+"text": "LABOUR GANGS\n1944",
+"x": 0.78,
+"y": 0.4,
+"w": 0.26,
+"rot": -1.5,
+"pin": true,
+"size": 68,
+"at": 5.08
+},
+{
+"type": "stamp",
+"text": "ONE NUMBER?",
+"x": 0.5,
+"y": 0.8,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 7.36
+}
+],
+"strings": [],
+"t0": 1405.102,
+"t1": 1415.883,
+"beat": 81
+},
+{
+"kind": "film",
+"seg": "pw_army2",
+"marks": [],
+"t0": 1415.093,
+"t1": 1418.693,
+"beat": 82,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1304.5,
+"desc": "German troops march past, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"THEY DID SERVE,",
+"IN THEIR THOUSANDS"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "THOUSANDS",
+"at": 1.04
+}
+],
+"t0": 1418.693,
+"t1": 1421.153,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"SOME DECORATED.",
+"A HANDFUL AT THE TOP."
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "A HANDFUL AT THE TOP.",
+"at": 1.08
+}
+],
+"t0": 1421.153,
+"t1": 1424.113,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"HOW MANY?",
+"WHAT TO CALL THEM?"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "WHAT TO CALL THEM?",
+"at": 2.14
+}
+],
+"t0": 1424.113,
+"t1": 1428.307,
+"beat": 82
+},
+{
+"kind": "film",
+"seg": "ns_river",
+"marks": [],
+"t0": 1427.517,
+"t1": 1430.327,
+"beat": 83,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1892.0,
+"desc": "German lorries and tanks cross a river, Poland 1939"
+},
+{
+"kind": "film",
+"seg": "pw_army3",
+"marks": [],
+"t0": 1430.327,
+"t1": 1440.887,
+"beat": 83,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1370.47,
+"desc": "German soldiers in steel helmets march, 1930s",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "pw_ww1",
+"marks": [],
+"t0": 1440.887,
+"t1": 1445.198,
+"beat": 83,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 537.17,
+"desc": "German veterans of the First World War on parade",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_charge",
+"marks": [],
+"t0": 1444.408,
+"t1": 1450.158,
+"beat": 84,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 1885.0,
+"desc": "German infantry advance across a field, 1939"
+},
+{
+"kind": "film",
+"seg": "ns_cavalry",
+"marks": [],
+"t0": 1450.158,
+"t1": 1455.458,
+"beat": 84,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 2129.0,
+"desc": "German soldiers and cavalry in a captured city, 1939",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "ns_officers",
+"marks": [],
+"t0": 1455.458,
+"t1": 1459.868,
+"beat": 84,
+"src": "/home/user/footage/jsold/raw/36068.mp4",
+"ss": 2082.4,
+"desc": "German officers with binoculars, 1939",
+"tr": "cut"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/jsold/photos/goldberg39.jpg",
+"photo": "goldberg39",
+"focus": {
+"box": [
+0.2,
+0.15,
+0.8,
+0.6
+],
+"at": 9.13
+},
+"t0": 1459.078,
+"t1": 1471.648,
+"beat": 85
+},
+{
+"kind": "type",
+"lines": [
+"A CHART OF CIRCLES.",
+"ONE MAN'S SIGNATURE."
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "ONE MAN'S SIGNATURE.",
+"at": 2.64
+}
+],
+"t0": 1471.648,
+"t1": 1477.412,
+"beat": 85
+},
+{
+"kind": "type",
+"lines": [
+"\"BLOOD DECIDES",
+"EVERYTHING\""
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "EVERYTHING\"",
+"at": 2.81
+}
+],
+"t0": 1476.622,
+"t1": 1481.052,
+"beat": 86
+},
+{
+"kind": "film",
+"seg": "pw_army3",
+"marks": [],
+"t0": 1481.052,
+"t1": 1483.732,
+"beat": 86,
+"src": "/home/user/footage/jsold/raw/36067.mp4",
+"ss": 1381.33,
+"desc": "German soldiers in steel helmets march, 1930s"
+},
+{
+"kind": "type",
+"lines": [
+"A JEW WAS WHOEVER",
+"SOMEONE IN POWER",
+"SAID HE WAS."
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "SAID HE WAS.",
+"at": 4.18
+}
+],
+"t0": 1483.732,
+"t1": 1490.747,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"ARCHIVE FILM:",
+"U.S. NATIONAL ARCHIVES",
+"U.S. ARMY SIGNAL CORPS",
+"UNIVERSAL NEWSREEL"
+],
+"size": 84,
+"marks": [],
+"t0": 1490.747,
+"t1": 1502.347,
+"beat": "end",
+"tr": "glide"
+}
+]
+}
