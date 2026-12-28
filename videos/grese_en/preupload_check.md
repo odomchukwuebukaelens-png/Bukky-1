@@ -38,7 +38,7 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 ## 3. AI use and disclosure
 - PASS (your action): **turn ON "Altered or synthetic content"** when uploading. The narration voice is synthetic and could pass as a real person. This is in youtube_upload.md, and the description says the narration is AI-generated.
 - PASS. Nothing is hidden. No images or film were AI-generated. The subscribe button, bell and pointer are drawn graphics, plainly not archive material.
-- FLAG: same narrator voice (Orus) as recent videos. Beats 17, 81 and 83 were recorded on a sister Gemini TTS model because the daily quota ran out. Their pitch is slightly higher (134–144 Hz vs 122–131 Hz around them). Listen once at those points; the timings are in the QC section.
+- FLAG: same narrator voice (Orus) as recent videos. Beats 17, 81 and 83 were recorded on a sister Gemini TTS model because the daily quota ran out. Their pitch is slightly higher (134–144 Hz vs 122–131 Hz around them). Listen once at those points; the timings are 5:14, 28:51 and 29:28.
 - FLAG: the first line was trimmed by audio edit ("northern Germany. Thursday," cut) to bring the title question forward to 0:40. Listen once at 0:00–0:05 for a clean join.
 
 ## 4. Audio and edit quality
@@ -68,4 +68,11 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - PASS. Project files (scripts, beats, plans, sources) are committed to the repository.
 
 ## QC (final file)
-(filled in after the encode)
+- File: Why_Was_Irma_Grese_Hanged_at_Just_22.mp4. HEVC 1920x1080, AAC 160k, 31:00, 181 MB (two-pass).
+- PASS. Duration 31:00. That is 3.4 min longer than Höss (27:35) and inside your 27–32 min range.
+- PASS. Loudness −15.8 LUFS integrated, LRA 6.7 LU. FLAG: true peak −0.8 dBFS, slightly above the −1.2 target. YouTube turns it down to −14 LUFS anyway, so no audible effect.
+- PASS. No black gaps (blackdetect d=0.3, pix_th=0.08).
+- PASS. Contact sheets (contact/, every 9.2 s) show no slates, logos, watermarks or stray text.
+- PASS. Subscribe call 1 runs 1:25–1:32, right after the hook. Call 2 runs 27:54–28:00, 3:06 before the end. In both, the pointer clicks subscribe and then the bell, which rings.
+- PASS. Hook: the paradox (a hanged young woman who had just turned 22) is in the first 20 s; the title question is at 0:40. Re-hooks: "the record splits in two" (3:18), "remember this admission" (~9:50), the defence (18:33), "her own words" (20:56), the law (22:59), the verdict (24:35).
+- PASS. Subtitles appear only on the two Belsen sound passages (23 lines).
