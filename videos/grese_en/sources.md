@@ -14,6 +14,17 @@
 - NARA 111-ADC-4427, "Retreat Parade, Hameln, Germany; Surrender of Lorient Pocket, France" (US Army Signal Corps, 1945): https://catalog.archives.gov/id/18228 · https://archive.org/details/111-adc-4427. Only the Hameln street shot is used.
 - Universal Newsreel, 29 November 1945, "Nuremberg War Crimes Trial Opens": https://archive.org/details/1945-11-29_Nuremberg_War_Crimes_Trials_Open (licence on the item: http://creativecommons.org/licenses/publicdomain/). Also used in the Göring, Hitler-order and Jewish-soldiers videos; this video uses only ranges those did not (22–38 s and 100–129 s).
 
+### Period and context film (re-edit, footage-first version)
+Where no film of Irma Grese herself exists, the video shows period film of the same kind of place or event. Every such shot carries an on-screen label saying what the film really shows (place and year); none of these shots is labelled with her name. All are US Government works (public domain, 17 U.S.C. § 105) unless noted.
+- NARA 111-ADC-8556, Auschwitz exhibit shown at the Nuremberg trial (Soviet film of the camp at its liberation, January 1945, in a US Government Nuremberg exhibit): https://catalog.archives.gov/id/22321. Labelled "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)" and similar. Only non-graphic shots (fences, barracks, prisoners standing or walking, Buna-Monowitz, the gate, the aerial view of the barracks).
+- NARA 111-ADC-1758, "Welt im Film" newsreel stories, 1947: the verdict in the Ravensbrück trial (British military court, Hamburg), the Hadamar trial (a German court) and a denazification tribunal at Nuremberg: https://catalog.archives.gov/id/15565. Used only as generic courtroom film, always labelled with the real court and year, never with the name of anyone in the Belsen trial.
+- Universal Newsreel, 22 October 1945, "Nazi War Criminal Sentenced" (the Dachau trial of Strasser, a US military court): https://archive.org/details/1945-10-22_Nazi_War_Criminal_Sentenced (licence on the item: http://creativecommons.org/licenses/publicdomain/). Labelled "A US MILITARY COURT · DACHAU, 1945".
+- "Death Mills" (111-OF-19, US War Department, 1945): NARA https://catalog.archives.gov/id/36082 · https://archive.org/details/111-of-19. Only non-graphic shots: camp fences and gates at liberation, liberated prisoners, the SS staff of Belsen under British guard, Allied interrogations.
+- "Your Job in Germany" (111-OF-8, US Army, 1945): NARA https://catalog.archives.gov/id/4529712 · https://archive.org/details/111-OF-8. German villages, farms, towns, schoolgirls, Hitler Youth, SS parades (1930s German film used in the US film).
+- "Here Is Germany" (111-OF-11, US War Department, 1945): NARA https://catalog.archives.gov/id/36077. Farm villages, country people, towns, a railway.
+- "Prelude to War" (111-OF-1, Why We Fight No. 1, US War Department, 1942): NARA https://catalog.archives.gov/id/36067 · https://archive.org/details/111-of-1-r6_5Mbps (licence on the Internet Archive item: CC0). A German school class (bottom cropped to remove the English subtitles burned in by the US film), Hitler Youth, SA flags.
+- "The Nazis Strike" (111-OF-2, Why We Fight No. 2, US War Department, 1943): NARA https://catalog.archives.gov/id/36068. A 1930s concentration camp, Heinrich Himmler, a party rally, a German classroom, a freight train.
+
 ## Photographs
 | on screen | source | rights |
 |---|---|---|
