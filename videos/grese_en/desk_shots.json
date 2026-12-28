@@ -1,0 +1,4799 @@
+{
+"duration": 1864.05,
+"shots": [
+{
+"kind": "type",
+"lines": [
+"HAMELIN PRISON",
+"13 DECEMBER 1945"
+],
+"size": 120,
+"marks": [],
+"t0": 0.0,
+"t1": 7.1,
+"beat": 0
+},
+{
+"kind": "number",
+"text": "10:03",
+"kicker": "A.M.",
+"t0": 7.1,
+"t1": 11.44,
+"beat": 0
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/grese_mug.jpg",
+"photo": "grese_mug",
+"focus": {
+"box": [
+0.28,
+0.1,
+0.72,
+0.6
+],
+"at": 3.0
+},
+"t0": 11.44,
+"t1": 19.53,
+"beat": 0
+},
+{
+"kind": "number",
+"text": "22",
+"kicker": "YEARS OLD",
+"t0": 19.53,
+"t1": 21.855,
+"beat": 0
+},
+{
+"kind": "film",
+"seg": "u_grese",
+"marks": [],
+"t0": 21.005,
+"t1": 23.845,
+"beat": 1,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 426.0,
+"desc": "Irma Grese (No. 9) and Ilse Lothe (No. 10) in the dock, L\u00fcneburg, 1945"
+},
+{
+"kind": "type",
+"lines": [
+"A BRITISH",
+"MILITARY COURT"
+],
+"size": 130,
+"marks": [],
+"t0": 23.845,
+"t1": 26.865,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"\"THE WORST OF",
+"THE WOMEN GUARDS\"?"
+],
+"size": 110,
+"marks": [],
+"t0": 26.865,
+"t1": 32.665,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"ONE NAME",
+"STRUCK OUT"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "STRUCK OUT",
+"at": 5.46
+}
+],
+"t0": 32.665,
+"t1": 39.525,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"STILL GUILTY",
+"ON BOTH CHARGES"
+],
+"size": 120,
+"marks": [],
+"t0": 39.525,
+"t1": 43.914,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"WHY WAS IRMA GRESE",
+"HANGED AT JUST 22?"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "22?",
+"at": 3.63
+}
+],
+"t0": 43.064,
+"t1": 50.014,
+"beat": 2
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DID",
+"SHE ADMIT?"
+],
+"size": 130,
+"marks": [],
+"t0": 50.014,
+"t1": 56.934,
+"beat": 2
+},
+{
+"kind": "type",
+"lines": [
+"HOW YOUNG",
+"SHE HAD BEEN"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "SHE HAD BEEN",
+"at": 1.5
+}
+],
+"t0": 56.934,
+"t1": 60.486,
+"beat": 2
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr003.png",
+"page": "lr003",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.12,
+0.1,
+0.88,
+0.66
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.3958,
+0.5176,
+0.6069,
+0.5445
+],
+"at": 3.59
+}
+],
+"t0": 59.636,
+"t1": 67.886,
+"beat": 3
+},
+{
+"kind": "film",
+"seg": "b_ssman",
+"marks": [],
+"t0": 67.886,
+"t1": 72.686,
+"beat": 3,
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 300.2,
+"desc": "an SS man of the Belsen staff, April 1945"
+},
+{
+"kind": "map",
+"view": [
+5.0,
+46.5,
+24.5,
+56.0
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+},
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+13.4,
+53.38
+],
+"label": "Wrechen",
+"dx": 1,
+"at": 2.12
+},
+{
+"ll": [
+19.18,
+50.03
+],
+"label": "Auschwitz",
+"dx": 1,
+"at": 2.72
+},
+{
+"ll": [
+9.91,
+52.76
+],
+"label": "Belsen",
+"dx": 1,
+"at": 4.0
+},
+{
+"ll": [
+10.41,
+53.25
+],
+"label": "L\u00fcneburg",
+"dx": 1,
+"at": 5.18
+},
+{
+"ll": [
+9.36,
+52.1
+],
+"label": "Hamelin",
+"dx": 1,
+"at": 7.4
+}
+],
+"routes": [],
+"t0": 72.686,
+"t1": 82.153,
+"beat": 3
+},
+{
+"kind": "type",
+"lines": [
+"THE DEBT OF WAR"
+],
+"size": 130,
+"marks": [],
+"t0": 81.303,
+"t1": 86.693,
+"beat": 4
+},
+{
+"kind": "type",
+"lines": [
+"WHAT THEY SAID AND DID",
+"ONCE THE WAR WAS LOST"
+],
+"size": 100,
+"marks": [],
+"t0": 86.693,
+"t1": 97.08,
+"beat": 4
+},
+{
+"kind": "map",
+"view": [
+11.6,
+52.2,
+14.8,
+54.0
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+13.4,
+53.38
+],
+"label": "Wrechen",
+"dx": 1,
+"at": 1.05
+},
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 4.98
+}
+],
+"routes": [],
+"t0": 96.23,
+"t1": 103.96,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"BORN",
+"7 OCTOBER 1923"
+],
+"size": 120,
+"marks": [],
+"t0": 103.96,
+"t1": 106.27,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"THIRD OF",
+"FIVE CHILDREN"
+],
+"size": 120,
+"marks": [],
+"t0": 106.27,
+"t1": 108.25,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"HER FATHER, ALFRED:",
+"A MILKER"
+],
+"size": 110,
+"marks": [],
+"t0": 108.25,
+"t1": 115.115,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"HER MOTHER, BERTA"
+],
+"size": 120,
+"marks": [],
+"t0": 114.265,
+"t1": 122.255,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"BROWN:",
+"JANUARY 1936, AGE 12"
+],
+"size": 110,
+"marks": [],
+"t0": 122.255,
+"t1": 128.995,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"AT THE TRIAL:",
+"AGE 14"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "AGE 14",
+"at": 2.49
+}
+],
+"t0": 128.995,
+"t1": 136.259,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"HER SISTER,",
+"HELENE"
+],
+"size": 120,
+"marks": [],
+"t0": 135.409,
+"t1": 144.239,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"\"SHE NEVER HAD",
+"THE COURAGE",
+"TO FIGHT\""
+],
+"size": 110,
+"marks": [],
+"t0": 144.239,
+"t1": 145.819,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"HOLD ON TO",
+"THAT SENTENCE"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "THAT SENTENCE",
+"at": 1.94
+}
+],
+"t0": 145.819,
+"t1": 152.179,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"1937-38:",
+"LEAGUE OF GERMAN GIRLS"
+],
+"size": 104,
+"marks": [],
+"t0": 151.329,
+"t1": 160.599,
+"beat": 8
+},
+{
+"kind": "type",
+"lines": [
+"HER FATHER",
+"DID NOT WANT IT"
+],
+"size": 120,
+"marks": [],
+"t0": 160.599,
+"t1": 163.919,
+"beat": 8
+},
+{
+"kind": "type",
+"lines": [
+"LEFT SCHOOL",
+"AT 14"
+],
+"size": 130,
+"marks": [],
+"t0": 163.919,
+"t1": 166.897,
+"beat": 8
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "6 MONTHS\nA DAIRY\nF\u00dcRSTENBERG",
+"x": 0.24,
+"y": 0.42,
+"w": 0.26,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "6 MONTHS\nA SHOP\nLYCHEN",
+"x": 0.52,
+"y": 0.36,
+"w": 0.24,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 6.15
+},
+{
+"type": "type",
+"text": "1939\nHOHENLYCHEN\nSANATORIUM",
+"x": 0.8,
+"y": 0.48,
+"w": 0.26,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 8.65
+}
+],
+"strings": [
+{
+"a": 0,
+"b": 1,
+"dur": 0.7,
+"at": 6.4
+},
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 10.51
+}
+],
+"t0": 166.047,
+"t1": 179.117,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"A CLINIC FOR",
+"MEMBERS OF THE SS"
+],
+"size": 110,
+"marks": [],
+"t0": 179.117,
+"t1": 182.738,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"DR KARL GEBHARDT",
+"SS DOCTOR"
+],
+"size": 120,
+"marks": [],
+"t0": 181.888,
+"t1": 191.128,
+"beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"A CONTACT AT",
+"A CAMP FOR WOMEN"
+],
+"size": 110,
+"marks": [],
+"t0": 191.128,
+"t1": 196.878,
+"beat": 10
+},
+{
+"kind": "map",
+"view": [
+11.6,
+52.2,
+14.8,
+54.0
+],
+"spots": [
+{
+"id": "276",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+13.31,
+53.21
+],
+"label": "Hohenlychen",
+"dx": 1,
+"at": 0.0
+},
+{
+"ll": [
+13.17,
+53.19
+],
+"label": "Ravensbr\u00fcck",
+"dx": 1,
+"at": 0.08
+}
+],
+"routes": [],
+"t0": 196.878,
+"t1": 199.154,
+"beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"THE RECORD",
+"SPLITS IN TWO"
+],
+"size": 130,
+"marks": [],
+"t0": 198.304,
+"t1": 202.464,
+"beat": 11
+},
+{
+"kind": "type",
+"lines": [
+"HER LAWYER:",
+"CONSCRIPTED AT 18"
+],
+"size": 110,
+"marks": [],
+"t0": 202.464,
+"t1": 207.944,
+"beat": 11
+},
+{
+"kind": "type",
+"lines": [
+"BROWN:",
+"SHE APPLIED HERSELF"
+],
+"size": 110,
+"marks": [],
+"t0": 207.944,
+"t1": 217.784,
+"beat": 11
+},
+{
+"kind": "type",
+"lines": [
+"SENT?",
+"OR DID SHE ASK?"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "OR DID SHE ASK?",
+"at": 1.2
+}
+],
+"t0": 217.784,
+"t1": 225.366,
+"beat": 11
+},
+{
+"kind": "type",
+"lines": [
+"JULY 1942",
+"RAVENSBR\u00dcCK"
+],
+"size": 130,
+"marks": [],
+"t0": 224.516,
+"t1": 232.706,
+"beat": 12
+},
+{
+"kind": "type",
+"lines": [
+"AUFSEHERIN",
+"= OVERSEER"
+],
+"size": 120,
+"marks": [],
+"t0": 232.706,
+"t1": 235.046,
+"beat": 12
+},
+{
+"kind": "type",
+"lines": [
+"PRISONERS FROM ALL",
+"OVER OCCUPIED EUROPE"
+],
+"size": 100,
+"marks": [],
+"t0": 235.046,
+"t1": 239.246,
+"beat": 12
+},
+{
+"kind": "type",
+"lines": [
+"TRAINED IN",
+"A FEW WEEKS"
+],
+"size": 120,
+"marks": [],
+"t0": 239.246,
+"t1": 242.357,
+"beat": 12
+},
+{
+"kind": "type",
+"lines": [
+"1943: HOME ON LEAVE,",
+"IN UNIFORM"
+],
+"size": 104,
+"marks": [],
+"t0": 241.507,
+"t1": 248.857,
+"beat": 13
+},
+{
+"kind": "type",
+"lines": [
+"BROWN: HER FATHER",
+"STRUCK HER"
+],
+"size": 110,
+"marks": [],
+"t0": 248.857,
+"t1": 250.897,
+"beat": 13
+},
+{
+"kind": "type",
+"lines": [
+"HELENE: NEVER SAW IT,",
+"HEARD THEM ARGUE"
+],
+"size": 100,
+"marks": [],
+"t0": 250.897,
+"t1": 257.597,
+"beat": 13
+},
+{
+"kind": "type",
+"lines": [
+"THE MOMENT SHE",
+"CRIED IN COURT"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "CRIED IN COURT",
+"at": 4.0
+}
+],
+"t0": 257.597,
+"t1": 263.683,
+"beat": 13
+},
+{
+"kind": "type",
+"lines": [
+"BACK TO",
+"RAVENSBR\u00dcCK"
+],
+"size": 130,
+"marks": [],
+"t0": 262.833,
+"t1": 268.983,
+"beat": 14
+},
+{
+"kind": "type",
+"lines": [
+"THE LAST TIME",
+"SHE WENT HOME"
+],
+"size": 120,
+"marks": [],
+"t0": 268.983,
+"t1": 271.483,
+"beat": 14
+},
+{
+"kind": "map",
+"view": [
+5.0,
+46.5,
+24.5,
+56.0
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+},
+{
+"id": "616",
+"label": "POLAND",
+"at": 3.96
+}
+],
+"pins": [
+{
+"ll": [
+13.17,
+53.19
+],
+"label": "Ravensbr\u00fcck",
+"dx": 1,
+"at": 0.0
+},
+{
+"ll": [
+19.18,
+50.03
+],
+"label": "Auschwitz",
+"dx": 1,
+"at": 5.26
+}
+],
+"routes": [
+{
+"pts": [
+[
+13.17,
+53.19
+],
+[
+19.18,
+50.03
+]
+],
+"dur": 1.6,
+"at": 2.5
+}
+],
+"t0": 271.483,
+"t1": 280.413,
+"beat": 14
+},
+{
+"kind": "type",
+"lines": [
+"AUSCHWITZ-BIRKENAU",
+"MARCH 1943"
+],
+"size": 120,
+"marks": [],
+"t0": 279.563,
+"t1": 286.083,
+"beat": 15
+},
+{
+"kind": "number",
+"text": "19",
+"kicker": "YEARS OLD",
+"t0": 286.083,
+"t1": 287.873,
+"beat": 15
+},
+{
+"kind": "type",
+"lines": [
+"UNTIL",
+"18 JANUARY 1945"
+],
+"size": 130,
+"marks": [],
+"t0": 287.873,
+"t1": 295.706,
+"beat": 15
+},
+{
+"kind": "type",
+"lines": [
+"HER OWN ACCOUNT"
+],
+"size": 130,
+"marks": [],
+"t0": 294.856,
+"t1": 302.186,
+"beat": 16
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "TELEPHONE\nDUTY",
+"x": 0.16,
+"y": 0.36,
+"w": 0.2,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "PUNISHMENT\nPARTY\n(2 DAYS)",
+"x": 0.36,
+"y": 0.55,
+"w": 0.2,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 4.4
+},
+{
+"type": "type",
+"text": "WORK\nDETAIL",
+"x": 0.54,
+"y": 0.34,
+"w": 0.18,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 6.06
+},
+{
+"type": "type",
+"text": "CENSORING\nMAIL",
+"x": 0.7,
+"y": 0.56,
+"w": 0.2,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 8.0
+},
+{
+"type": "type",
+"text": "OVERSEER\nLAGER C",
+"x": 0.86,
+"y": 0.36,
+"w": 0.2,
+"rot": -1.5,
+"pin": true,
+"size": 68,
+"at": 11.08
+}
+],
+"strings": [
+{
+"a": 0,
+"b": 1,
+"dur": 0.7,
+"at": 4.65
+},
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 6.46
+},
+{
+"a": 2,
+"b": 3,
+"dur": 0.7,
+"at": 8.55
+},
+{
+"a": 3,
+"b": 4,
+"dur": 0.7,
+"at": 11.78
+}
+],
+"t0": 302.186,
+"t1": 318.103,
+"beat": 16
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/aer_305906.jpg",
+"photo": "aer_305906",
+"focus": {
+"box": [
+0.24,
+0.24,
+0.72,
+0.72
+],
+"at": 5.58
+},
+"t0": 317.253,
+"t1": 327.32,
+"beat": 17
+},
+{
+"kind": "number",
+"text": "30,000",
+"kicker": "WOMEN, ACCORDING TO BROWN",
+"t0": 327.32,
+"t1": 336.373,
+"beat": 17
+},
+{
+"kind": "type",
+"lines": [
+"SUMMER 1944:",
+"SHE WAS 20"
+],
+"size": 120,
+"marks": [],
+"t0": 336.373,
+"t1": 341.546,
+"beat": 17
+},
+{
+"kind": "type",
+"lines": [
+"ILONA STEIN",
+"DEPORTED FROM HUNGARY"
+],
+"size": 110,
+"marks": [],
+"t0": 340.696,
+"t1": 350.196,
+"beat": 18
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/aer_305900.jpg",
+"photo": "aer_305900",
+"focus": {
+"box": [
+0.3,
+0.55,
+0.98,
+0.98
+],
+"at": 5.34
+},
+"t0": 350.196,
+"t1": 360.116,
+"beat": 18
+},
+{
+"kind": "type",
+"lines": [
+"A RIDING WHIP"
+],
+"size": 130,
+"marks": [],
+"t0": 360.116,
+"t1": 362.246,
+"beat": 18
+},
+{
+"kind": "type",
+"lines": [
+"A MOTHER AND",
+"HER DAUGHTER"
+],
+"size": 120,
+"marks": [],
+"t0": 361.396,
+"t1": 365.926,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"TWO COMPOUNDS"
+],
+"size": 130,
+"marks": [],
+"t0": 365.926,
+"t1": 372.326,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"ON A BICYCLE"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "ON A BICYCLE",
+"at": 3.4
+}
+],
+"t0": 372.326,
+"t1": 378.323,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"ABRAHAM",
+"GLINOWIESKI"
+],
+"size": 130,
+"marks": [],
+"t0": 377.473,
+"t1": 384.453,
+"beat": 20
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/aer_305905.jpg",
+"photo": "aer_305905",
+"focus": {
+"box": [
+0.0,
+0.2,
+0.45,
+0.85
+],
+"at": 1.86
+},
+"t0": 384.453,
+"t1": 391.673,
+"beat": 20
+},
+{
+"kind": "type",
+"lines": [
+"A STICK",
+"AND A PISTOL"
+],
+"size": 130,
+"marks": [],
+"t0": 391.673,
+"t1": 394.895,
+"beat": 20
+},
+{
+"kind": "type",
+"lines": [
+"ACCUSATIONS"
+],
+"size": 140,
+"marks": [],
+"t0": 394.045,
+"t1": 401.635,
+"beat": 21
+},
+{
+"kind": "type",
+"lines": [
+"TO BE TESTED"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "TO BE TESTED",
+"at": 0.08
+}
+],
+"t0": 401.635,
+"t1": 403.235,
+"beat": 21
+},
+{
+"kind": "type",
+"lines": [
+"SEPTEMBER 1945"
+],
+"size": 140,
+"marks": [],
+"t0": 403.235,
+"t1": 408.475,
+"beat": 21
+},
+{
+"kind": "film",
+"seg": "u_door",
+"marks": [],
+"t0": 408.475,
+"t1": 410.955,
+"beat": 21,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 371.2,
+"desc": "British guards at the courtroom door, Belsen trial, L\u00fcneburg, 1945 (United News)"
+},
+{
+"kind": "type",
+"lines": [
+"HOW DID SHE",
+"GET THERE?"
+],
+"size": 130,
+"marks": [],
+"t0": 410.955,
+"t1": 415.21,
+"beat": 21
+},
+{
+"kind": "type",
+"lines": [
+"WHERE THE BRITISH",
+"FOUND HER"
+],
+"size": 120,
+"marks": [],
+"t0": 415.21,
+"t1": 418.861,
+"beat": 21
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/aer_305911.jpg",
+"photo": "aer_305911",
+"focus": {
+"box": [
+0.15,
+0.2,
+0.85,
+0.85
+],
+"at": 4.64
+},
+"t0": 418.011,
+"t1": 425.311,
+"beat": 22
+},
+{
+"kind": "map",
+"view": [
+5.0,
+46.5,
+24.5,
+56.0
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+},
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.18,
+50.03
+],
+"label": "Auschwitz",
+"dx": 1,
+"at": 0.0
+},
+{
+"ll": [
+13.17,
+53.19
+],
+"label": "Ravensbr\u00fcck",
+"dx": 1,
+"at": 1.68
+},
+{
+"ll": [
+9.91,
+52.76
+],
+"label": "Bergen-Belsen",
+"dx": 1,
+"at": 3.87
+}
+],
+"routes": [
+{
+"pts": [
+[
+19.18,
+50.03
+],
+[
+13.17,
+53.19
+]
+],
+"dur": 1.6,
+"at": 0.78
+},
+{
+"pts": [
+[
+13.17,
+53.19
+],
+[
+9.91,
+52.76
+]
+],
+"dur": 1.6,
+"at": 2.82
+}
+],
+"t0": 425.311,
+"t1": 434.431,
+"beat": 22
+},
+{
+"kind": "type",
+"lines": [
+"NOW 21"
+],
+"size": 150,
+"marks": [],
+"t0": 434.431,
+"t1": 436.609,
+"beat": 22
+},
+{
+"kind": "type",
+"lines": [
+"BELSEN",
+"WAS COLLAPSING"
+],
+"size": 130,
+"marks": [],
+"t0": 435.759,
+"t1": 439.619,
+"beat": 23
+},
+{
+"kind": "film",
+"seg": "b_kramer",
+"marks": [],
+"t0": 439.619,
+"t1": 445.192,
+"beat": 23,
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 272.2,
+"desc": "Josef Kramer under British guard, Belsen, April 1945"
+},
+{
+"kind": "number",
+"text": "28,000",
+"kicker": "ARRIVED, 4-13 APRIL",
+"t0": 445.192,
+"t1": 453.639,
+"beat": 23
+},
+{
+"kind": "type",
+"lines": [
+"NOT ENOUGH FOOD.",
+"TYPHUS."
+],
+"size": 120,
+"marks": [],
+"t0": 453.639,
+"t1": 457.492,
+"beat": 23
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/bel_womenhut.jpg",
+"photo": "bel_womenhut",
+"focus": {
+"box": [
+0.2,
+0.0,
+0.95,
+0.9
+],
+"at": 5.38
+},
+"t0": 456.642,
+"t1": 465.422,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"ARBEITSDIENSTF\u00dcHRERIN",
+"IN CHARGE OF LABOUR"
+],
+"size": 96,
+"marks": [],
+"t0": 465.422,
+"t1": 470.942,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"WORK PARTIES",
+"IN THE WOODS"
+],
+"size": 120,
+"marks": [],
+"t0": 470.942,
+"t1": 472.993,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"LIDIA SUNSCHEIN"
+],
+"size": 130,
+"marks": [],
+"t0": 472.143,
+"t1": 478.793,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"A LOST RAG"
+],
+"size": 140,
+"marks": [],
+"t0": 478.793,
+"t1": 481.513,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"RUN. KNEEL. RISE.",
+"HALF AN HOUR."
+],
+"size": 110,
+"marks": [],
+"t0": 481.513,
+"t1": 487.213,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"\"MAKING SPORT\""
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "\"MAKING SPORT\"",
+"at": 1.9
+}
+],
+"t0": 487.213,
+"t1": 491.316,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"SHE DID NOT",
+"DENY IT"
+],
+"size": 130,
+"marks": [],
+"t0": 490.466,
+"t1": 498.476,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"TWO PARCELS",
+"OF MEAT"
+],
+"size": 130,
+"marks": [],
+"t0": 498.476,
+"t1": 506.976,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"SPORT, UNTIL",
+"SOMEONE OWNED UP"
+],
+"size": 110,
+"marks": [],
+"t0": 506.976,
+"t1": 511.596,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"NOT REPORTED:",
+"\"PUNISHED ENOUGH\""
+],
+"size": 110,
+"marks": [],
+"t0": 511.596,
+"t1": 516.405,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"REMEMBER",
+"THIS ADMISSION"
+],
+"size": 120,
+"marks": [],
+"t0": 515.555,
+"t1": 528.625,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"HER DEFENCE:",
+"ONLY HER HAND"
+],
+"size": 120,
+"marks": [],
+"t0": 528.625,
+"t1": 529.985,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"A HAND,",
+"OR A STICK?"
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "OR A STICK?",
+"at": 4.24
+}
+],
+"t0": 529.985,
+"t1": 536.399,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"15 APRIL 1945"
+],
+"size": 150,
+"marks": [],
+"t0": 535.549,
+"t1": 539.599,
+"beat": 28
+},
+{
+"kind": "film",
+"seg": "b_road",
+"marks": [],
+"t0": 539.599,
+"t1": 543.319,
+"beat": 28,
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 266.2,
+"desc": "the camp road and a watchtower, Belsen, April 1945"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/bel_shoes.jpg",
+"photo": "bel_shoes",
+"focus": {
+"box": [
+0.1,
+0.05,
+0.95,
+0.9
+],
+"at": 1.44
+},
+"t0": 543.319,
+"t1": 547.019,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"SOME SS FLED.",
+"SOME STAYED."
+],
+"size": 120,
+"marks": [],
+"t0": 547.019,
+"t1": 551.959,
+"beat": 28
+},
+{
+"kind": "film",
+"seg": "b_kramer2",
+"marks": [],
+"t0": 551.959,
+"t1": 553.739,
+"beat": 28,
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 280.3,
+"desc": "Kramer is led out by British soldiers, Belsen, April 1945"
+},
+{
+"kind": "type",
+"lines": [
+"AND SO DID",
+"IRMA GRESE"
+],
+"size": 130,
+"marks": [],
+"t0": 553.739,
+"t1": 556.603,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"BRITISH ARMY",
+"CAMERAMEN"
+],
+"size": 130,
+"marks": [],
+"t0": 555.753,
+"t1": 562.813,
+"beat": 29
+},
+{
+"kind": "type",
+"lines": [
+"LATER SHOWN",
+"AT NUREMBERG"
+],
+"size": 120,
+"marks": [],
+"t0": 562.813,
+"t1": 564.773,
+"beat": 29
+},
+{
+"kind": "type",
+"lines": [
+"THE COMMANDER",
+"OF THE GUARD REGIMENT"
+],
+"size": 104,
+"marks": [],
+"t0": 564.773,
+"t1": 573.753,
+"beat": 29
+},
+{
+"kind": "film",
+"seg": "sync_b10a_14.0",
+"t0": 573.753,
+"t1": 642.553,
+"beat": "29s0",
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 13.9,
+"desc": "the officer commanding the Royal Artillery regiment guarding Belsen, April 1945: 'Our most unpleasant task has been making the SS... bury the dead...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "b_sswomen",
+"marks": [],
+"t0": 642.553,
+"t1": 648.793,
+"beat": 30,
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 494.2,
+"desc": "SS women of the Belsen staff at a hut door, under British guard, April 1945"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/bel_washing.jpg",
+"photo": "bel_washing",
+"focus": {
+"box": [
+0.1,
+0.25,
+0.95,
+0.95
+],
+"at": 3.02
+},
+"t0": 648.793,
+"t1": 658.44,
+"beat": 30
+},
+{
+"kind": "film",
+"seg": "sync_b10b_99.0",
+"t0": 658.44,
+"t1": 703.24,
+"beat": "30s0",
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 98.9,
+"desc": "the prisoner doctor of the women's section, Belsen, 24 April 1945 (interpreter): no beds, one-twelfth of a loaf, typhus",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_b10c_174.3",
+"t0": 704.54,
+"t1": 735.84,
+"beat": "30s1",
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 174.2,
+"desc": "the prisoner doctor (interpreter): no medicines; the Red Cross chocolate kept by the commandant",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "b_ss",
+"marks": [],
+"t0": 735.84,
+"t1": 742.05,
+"beat": 31,
+"src": "/home/user/footage/grese/raw/B10263.mp4",
+"ss": 292.3,
+"desc": "SS men of the Belsen staff lined up under British guard, April 1945"
+},
+{
+"kind": "type",
+"lines": [
+"RUN BY THOSE",
+"WHO STAYED BEHIND"
+],
+"size": 110,
+"marks": [],
+"t0": 742.05,
+"t1": 744.49,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"NOW PRISONERS",
+"THEMSELVES"
+],
+"size": 120,
+"marks": [],
+"t0": 744.49,
+"t1": 750.65,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"WHO WAS",
+"RESPONSIBLE?"
+],
+"size": 130,
+"marks": [],
+"t0": 750.65,
+"t1": 752.47,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"UNDER",
+"WHAT LAW?"
+],
+"size": 130,
+"marks": [],
+"t0": 752.47,
+"t1": 755.434,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"FIVE MONTHS IN",
+"BRITISH CUSTODY"
+],
+"size": 110,
+"marks": [],
+"t0": 754.584,
+"t1": 758.624,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"8 AUGUST 1945",
+"CELLE"
+],
+"size": 130,
+"marks": [],
+"t0": 758.624,
+"t1": 763.874,
+"beat": 32
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/grese_mug.jpg",
+"photo": "grese_mug",
+"focus": {
+"box": [
+0.12,
+0.05,
+0.88,
+0.92
+],
+"at": 3.58
+},
+"t0": 763.874,
+"t1": 774.071,
+"beat": 32
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/grese_kramer.jpg",
+"photo": "grese_kramer",
+"focus": {
+"box": [
+0.33,
+0.2,
+0.8,
+0.88
+],
+"at": 4.93
+},
+"t0": 773.221,
+"t1": 785.071,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"SIX WEEKS LATER:",
+"THE DOCK"
+],
+"size": 120,
+"marks": [],
+"t0": 785.071,
+"t1": 789.154,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"MONDAY",
+"17 SEPTEMBER 1945"
+],
+"size": 120,
+"marks": [],
+"t0": 788.304,
+"t1": 793.214,
+"beat": 34
+},
+{
+"kind": "film",
+"seg": "u_truck",
+"marks": [],
+"t0": 793.214,
+"t1": 796.794,
+"beat": 34,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 374.2,
+"desc": "the accused arrive by lorry at the court, L\u00fcneburg, 1945"
+},
+{
+"kind": "film",
+"seg": "u_dock",
+"marks": [],
+"t0": 796.794,
+"t1": 799.894,
+"beat": 34,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 403.2,
+"desc": "the converted gymnasium: the dock and the court, L\u00fcneburg, 1945",
+"tr": "cut"
+},
+{
+"kind": "number",
+"text": "100+",
+"kicker": "JOURNALISTS",
+"t0": 799.894,
+"t1": 802.814,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"\"THE FIRST CASE",
+"OF ITS KIND\""
+],
+"size": 120,
+"marks": [],
+"t0": 802.814,
+"t1": 806.302,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"A BRITISH",
+"MILITARY COURT"
+],
+"size": 130,
+"marks": [],
+"t0": 805.452,
+"t1": 808.982,
+"beat": 35
+},
+{
+"kind": "film",
+"seg": "u_bench",
+"marks": [],
+"t0": 808.982,
+"t1": 811.382,
+"beat": 35,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 418.2,
+"desc": "the British military court at its bench, L\u00fcneburg, 1945"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "PRESIDENT\nMAJ-GEN\nBERNEY-FICKLIN",
+"x": 0.2,
+"y": 0.4,
+"w": 0.24,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "+ 4 OFFICERS",
+"x": 0.42,
+"y": 0.62,
+"w": 0.2,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 1.36
+},
+{
+"type": "type",
+"text": "JUDGE ADVOCATE\nC. L. STIRLING",
+"x": 0.6,
+"y": 0.36,
+"w": 0.24,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 3.84
+},
+{
+"type": "type",
+"text": "PROSECUTOR\nCOL. T. M.\nBACKHOUSE",
+"x": 0.82,
+"y": 0.56,
+"w": 0.22,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 7.32
+},
+{
+"type": "type",
+"text": "DEFENCE:\nBRITISH OFFICERS\n+ A POLISH OFFICER",
+"x": 0.36,
+"y": 0.84,
+"w": 0.3,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 10.32
+}
+],
+"strings": [],
+"t0": 811.382,
+"t1": 827.89,
+"beat": 35
+},
+{
+"kind": "type",
+"lines": [
+"DEFENDING GRESE:",
+"MAJOR L. S. W. CRANFIELD"
+],
+"size": 96,
+"marks": [],
+"t0": 827.04,
+"t1": 834.643,
+"beat": 36
+},
+{
+"kind": "film",
+"seg": "u_dock3",
+"marks": [],
+"t0": 834.643,
+"t1": 836.433,
+"beat": 36,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 412.2,
+"desc": "the 45 accused in the dock, L\u00fcneburg, 1945"
+},
+{
+"kind": "film",
+"seg": "u_kramer",
+"marks": [],
+"t0": 836.433,
+"t1": 838.003,
+"beat": 36,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 421.2,
+"desc": "Josef Kramer (No. 1) in the dock, L\u00fcneburg, 1945",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"DR FRITZ KLEIN"
+],
+"size": 130,
+"marks": [],
+"t0": 838.003,
+"t1": 839.343,
+"beat": 36
+},
+{
+"kind": "film",
+"seg": "u_unload",
+"marks": [],
+"t0": 839.343,
+"t1": 841.563,
+"beat": 36,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 383.2,
+"desc": "male accused climb down under British guard, L\u00fcneburg, 1945"
+},
+{
+"kind": "film",
+"seg": "u_women",
+"marks": [],
+"t0": 841.563,
+"t1": 843.983,
+"beat": 36,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 389.2,
+"desc": "the women accused climb down from the lorry, L\u00fcneburg, 1945",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"12 PRISONER",
+"FUNCTIONARIES"
+],
+"size": 120,
+"marks": [],
+"t0": 843.983,
+"t1": 850.288,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"CHARGE 1: BELSEN",
+"CHARGE 2: AUSCHWITZ"
+],
+"size": 110,
+"marks": [],
+"t0": 849.438,
+"t1": 855.078,
+"beat": 37
+},
+{
+"kind": "type",
+"lines": [
+"GRESE:",
+"BOTH CHARGES"
+],
+"size": 130,
+"marks": [],
+"t0": 855.078,
+"t1": 857.248,
+"beat": 37
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr018.png",
+"page": "lr018",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.15,
+0.4,
+0.85,
+0.6
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2948,
+0.455,
+0.5135,
+0.4647
+],
+"at": 6.58
+},
+{
+"type": "highlight",
+"box": [
+0.2408,
+0.4664,
+0.7709,
+0.4849
+],
+"at": 9.56
+}
+],
+"t0": 857.248,
+"t1": 871.249,
+"beat": 37
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr018.png",
+"page": "lr018",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.2008,
+0.4064,
+0.8109,
+0.5449
+],
+"at": 0
+}
+],
+"marks": [],
+"cont": true,
+"t0": 870.399,
+"t1": 873.679,
+"beat": 38,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"NOT ONE PERSON,",
+"NOT ONE DAY"
+],
+"size": 120,
+"marks": [],
+"t0": 873.679,
+"t1": 879.299,
+"beat": 38
+},
+{
+"kind": "type",
+"lines": [
+"\"TOGETHER\""
+],
+"size": 150,
+"marks": [],
+"t0": 879.299,
+"t1": 888.739,
+"beat": 38
+},
+{
+"kind": "type",
+"lines": [
+"+ \"ALLIED NATIONALS",
+"WHOSE NAMES",
+"ARE UNKNOWN\""
+],
+"size": 100,
+"marks": [],
+"t0": 888.739,
+"t1": 892.654,
+"beat": 38
+},
+{
+"kind": "type",
+"lines": [
+"WHY \"ALLIED",
+"NATIONALS\"?"
+],
+"size": 130,
+"marks": [],
+"t0": 891.804,
+"t1": 898.794,
+"beat": 39
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr022.png",
+"page": "lr022",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.054,
+0.2402,
+0.7812,
+0.4103
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.274,
+0.3202,
+0.5612,
+0.3303
+],
+"at": 3.88
+}
+],
+"t0": 898.794,
+"t1": 907.214,
+"beat": 39
+},
+{
+"kind": "type",
+"lines": [
+"VICTIMS FROM",
+"COUNTRIES AT WAR",
+"WITH GERMANY"
+],
+"size": 110,
+"marks": [],
+"t0": 907.214,
+"t1": 909.634,
+"beat": 39
+},
+{
+"kind": "type",
+"lines": [
+"REMEMBER",
+"THAT DETAIL"
+],
+"size": 130,
+"marks": [],
+"t0": 909.634,
+"t1": 914.19,
+"beat": 39
+},
+{
+"kind": "type",
+"lines": [
+"THE PROSECUTION'S",
+"CASE"
+],
+"size": 130,
+"marks": [],
+"t0": 913.34,
+"t1": 919.0,
+"beat": 40
+},
+{
+"kind": "type",
+"lines": [
+"\"THOUSANDS,",
+"PROBABLY MILLIONS\""
+],
+"size": 120,
+"marks": [],
+"t0": 919.0,
+"t1": 924.52,
+"beat": 40
+},
+{
+"kind": "type",
+"lines": [
+"\"A SHARE IN THAT",
+"JOINT ENDEAVOUR\""
+],
+"size": 110,
+"marks": [],
+"t0": 924.52,
+"t1": 933.32,
+"beat": 40
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr023.png",
+"page": "lr023",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.1581,
+0.3242,
+0.8543,
+0.4934
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.4581,
+0.4042,
+0.5543,
+0.4134
+],
+"at": 0.52
+}
+],
+"t0": 933.32,
+"t1": 937.111,
+"beat": 40
+},
+{
+"kind": "type",
+"lines": [
+"\"THE SLIGHTEST",
+"SHADOW OF DOUBT\""
+],
+"size": 120,
+"marks": [],
+"t0": 936.261,
+"t1": 947.431,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"\"PERSONAL ACTS OF",
+"DELIBERATE CRUELTY\""
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "DELIBERATE CRUELTY\"",
+"at": 1.42
+}
+],
+"t0": 947.431,
+"t1": 950.831,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"A PROMISE,",
+"FOR ALL 45"
+],
+"size": 120,
+"marks": [],
+"t0": 950.831,
+"t1": 955.331,
+"beat": 41
+},
+{
+"kind": "film",
+"seg": "u_women2",
+"marks": [],
+"t0": 955.331,
+"t1": 957.411,
+"beat": 41,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 397.2,
+"desc": "women accused walk into the court under British guard, L\u00fcneburg, 1945"
+},
+{
+"kind": "type",
+"lines": [
+"INCLUDING A GIRL",
+"FROM WRECHEN"
+],
+"size": 110,
+"marks": [],
+"t0": 957.411,
+"t1": 961.546,
+"beat": 41
+},
+{
+"kind": "film",
+"seg": "u_dock2",
+"marks": [],
+"t0": 960.696,
+"t1": 962.936,
+"beat": 42,
+"src": "/home/user/footage/grese/raw/UN176.mpeg",
+"ss": 409.2,
+"desc": "the accused in the dock, L\u00fcneburg, 1945"
+},
+{
+"kind": "type",
+"lines": [
+"THE DEFENCE:",
+"TWO TRIALS?"
+],
+"size": 130,
+"marks": [],
+"t0": 962.936,
+"t1": 971.056,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"REFUSED"
+],
+"size": 170,
+"marks": [],
+"t0": 971.056,
+"t1": 976.356,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"TWO CAMPS.",
+"TWO YEARS.",
+"ONE COURT."
+],
+"size": 110,
+"marks": [],
+"t0": 976.356,
+"t1": 982.246,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"FIRST WITNESS:",
+"BRIG. HUGH GLYN HUGHES"
+],
+"size": 100,
+"marks": [],
+"t0": 981.396,
+"t1": 989.766,
+"beat": 43
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/grese/photos/bel_bunks.jpg",
+"photo": "bel_bunks",
+"focus": {
+"box": [
+0.05,
+0.05,
+0.95,
+0.95
+],
+"at": 1.74
+},
+"t0": 989.766,
+"t1": 992.746,
+"beat": 43
+},
+{
+"kind": "type",
+"lines": [
+"600 TO 1,000",
+"IN HUTS BUILT FOR 100"
+],
+"size": 104,
+"marks": [],
+"t0": 992.746,
+"t1": 1001.386,
+"beat": 43
+},
+{
+"kind": "type",
+"lines": [
+"\"CALLOUS AND",
+"INDIFFERENT\""
+],
+"size": 130,
+"marks": [],
+"t0": 1001.386,
+"t1": 1004.357,
+"beat": 43
+},
+{
+"kind": "type",
+"lines": [
+"THE SURVIVORS"
+],
+"size": 140,
+"marks": [],
+"t0": 1003.507,
+"t1": 1009.397,
+"beat": 44
+},
+{
+"kind": "type",
+"lines": [
+"SWORN STATEMENTS:",
+"AFFIDAVITS"
+],
+"size": 110,
+"marks": [],
+"t0": 1009.397,
+"t1": 1018.924,
+"beat": 44
+},
+{
+"kind": "number",
+"text": "11",
+"kicker": "PICKED HER OUT",
+"t0": 1018.924,
+"t1": 1022.575,
+"beat": 44
+},
+{
+"kind": "type",
+"lines": [
+"DORA SZAFRAN",
+"POLAND"
+],
+"size": 130,
+"marks": [],
+"t0": 1021.725,
+"t1": 1031.415,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"ONE OF THE FEW",
+"ALLOWED A GUN"
+],
+"size": 110,
+"marks": [],
+"t0": 1031.415,
+"t1": 1038.315,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"TWO GIRLS.",
+"A WINDOW."
+],
+"size": 130,
+"marks": [],
+"t0": 1038.315,
+"t1": 1042.648,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"HANKA ROZENWAYG",
+"POLAND"
+],
+"size": 120,
+"marks": [],
+"t0": 1041.798,
+"t1": 1048.248,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"KAPO:",
+"ILSE LOTHE"
+],
+"size": 130,
+"marks": [],
+"t0": 1048.248,
+"t1": 1053.568,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"THE CLAIM:",
+"A DOG"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "A DOG",
+"at": 1.56
+}
+],
+"t0": 1053.568,
+"t1": 1056.388,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"MARKS STILL",
+"VISIBLE IN 1945"
+],
+"size": 110,
+"marks": [],
+"t0": 1056.388,
+"t1": 1062.774,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"SWORN",
+"STATEMENTS"
+],
+"size": 140,
+"marks": [],
+"t0": 1061.924,
+"t1": 1065.114,
+"beat": 47
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "EDITH TRIEGER\nAUGUST 1944:\nA SHOOTING",
+"x": 0.22,
+"y": 0.42,
+"w": 0.28,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "KLARA LOBOWITZ\nSTONES HELD\nOVERHEAD",
+"x": 0.52,
+"y": 0.56,
+"w": 0.28,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 8.607
+},
+{
+"type": "type",
+"text": "KATHERINE NEIGER\nGLOVES ON\nBEFORE BEATINGS",
+"x": 0.8,
+"y": 0.4,
+"w": 0.28,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 15.84
+}
+],
+"strings": [],
+"t0": 1065.114,
+"t1": 1088.385,
+"beat": 47
+},
+{
+"kind": "type",
+"lines": [
+"HELENA KOPPER",
+"PRISONER FUNCTIONARY"
+],
+"size": 110,
+"marks": [],
+"t0": 1087.535,
+"t1": 1098.185,
+"beat": 48
+},
+{
+"kind": "type",
+"lines": [
+"SENT ACROSS",
+"THE WIRE"
+],
+"size": 130,
+"marks": [],
+"t0": 1098.185,
+"t1": 1110.945,
+"beat": 48
+},
+{
+"kind": "number",
+"text": "30",
+"kicker": "A DAY, KOPPER CLAIMED",
+"t0": 1110.945,
+"t1": 1113.891,
+"beat": 48
+},
+{
+"kind": "type",
+"lines": [
+"IF ALL OF THIS",
+"WAS TRUE..."
+],
+"size": 120,
+"marks": [],
+"t0": 1113.041,
+"t1": 1117.791,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"MAJOR",
+"CRANFIELD"
+],
+"size": 140,
+"marks": [],
+"t0": 1117.791,
+"t1": 1122.131,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"ONE STORY",
+"AT A TIME"
+],
+"size": 130,
+"marks": [],
+"t0": 1122.131,
+"t1": 1128.348,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"KOPPER'S STATEMENT:",
+"1942 TO 1944"
+],
+"size": 110,
+"marks": [],
+"t0": 1127.498,
+"t1": 1137.155,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"IN THE WITNESS BOX:",
+"SEVEN MONTHS"
+],
+"size": 110,
+"marks": [],
+"t0": 1137.155,
+"t1": 1142.015,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"GRESE ARRIVED:",
+"MARCH 1943"
+],
+"size": 120,
+"marks": [],
+"t0": 1142.015,
+"t1": 1144.635,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"30 A DAY, AND",
+"NO ONE ELSE SAW?"
+],
+"size": 110,
+"marks": [],
+"t0": 1144.635,
+"t1": 1153.881,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"THE WINDOW",
+"STORY"
+],
+"size": 140,
+"marks": [],
+"t0": 1153.031,
+"t1": 1158.241,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"NOT IN HER",
+"WRITTEN STATEMENT"
+],
+"size": 110,
+"marks": [],
+"t0": 1158.241,
+"t1": 1167.421,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"FRANZ H\u00d6SSLER:",
+"THE WINDOWS",
+"COULD NOT OPEN"
+],
+"size": 110,
+"marks": [],
+"t0": 1167.421,
+"t1": 1173.745,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"THE DOG"
+],
+"size": 150,
+"marks": [],
+"t0": 1172.895,
+"t1": 1175.765,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"\"NEVER SEEN",
+"WITH A DOG\"?"
+],
+"size": 120,
+"marks": [],
+"t0": 1175.765,
+"t1": 1180.685,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"ELISABETH",
+"VOLKENRATH: NO DOG"
+],
+"size": 110,
+"marks": [],
+"t0": 1180.685,
+"t1": 1184.665,
+"beat": 52
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr055.png",
+"page": "lr055",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0,
+0.1469,
+0.6646,
+0.3161
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.2464,
+0.2269,
+0.3446,
+0.2361
+],
+"at": 9.26
+}
+],
+"t0": 1184.665,
+"t1": 1197.344,
+"beat": 52
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr055.png",
+"page": "lr055",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.1064,
+0.1869,
+0.4846,
+0.2761
+],
+"at": 0
+}
+],
+"marks": [],
+"cont": true,
+"t0": 1196.494,
+"t1": 1200.524,
+"beat": 53,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"MEANT AS",
+"A DEFENCE"
+],
+"size": 130,
+"marks": [],
+"t0": 1200.524,
+"t1": 1207.384,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"DID IT",
+"HELP HER?"
+],
+"size": 140,
+"marks": [],
+"t0": 1207.384,
+"t1": 1212.036,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"THE MOST",
+"SURPRISING ARGUMENT"
+],
+"size": 110,
+"marks": [],
+"t0": 1211.186,
+"t1": 1222.456,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"THE VICTIM:",
+"A HUNGARIAN"
+],
+"size": 120,
+"marks": [],
+"t0": 1222.456,
+"t1": 1224.756,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"HUNGARY FOUGHT",
+"ON GERMANY'S SIDE"
+],
+"size": 110,
+"marks": [],
+"t0": 1224.756,
+"t1": 1229.836,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"NOT AN",
+"ALLIED NATIONAL"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "ALLIED NATIONAL",
+"at": 2.7
+}
+],
+"t0": 1229.836,
+"t1": 1235.427,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"IT SOUNDS",
+"COLD"
+],
+"size": 150,
+"marks": [],
+"t0": 1234.577,
+"t1": 1239.167,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"THE CHARGE,",
+"AS WRITTEN"
+],
+"size": 120,
+"marks": [],
+"t0": 1239.167,
+"t1": 1247.087,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"7 OCTOBER 1945:",
+"SHE TURNS 22, IN A CELL"
+],
+"size": 100,
+"marks": [],
+"t0": 1247.087,
+"t1": 1253.147,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"8 OCTOBER:",
+"THE DEFENCE OPENS"
+],
+"size": 110,
+"marks": [],
+"t0": 1253.147,
+"t1": 1257.093,
+"beat": 55
+},
+{
+"kind": "type",
+"lines": [
+"THE ACCUSED",
+"TAKES THE OATH"
+],
+"size": 120,
+"marks": [],
+"t0": 1256.243,
+"t1": 1260.333,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"IRMA GRESE,",
+"IN HER OWN DEFENCE"
+],
+"size": 110,
+"marks": [],
+"t0": 1260.333,
+"t1": 1266.833,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"MORE THAN",
+"A DENIAL"
+],
+"size": 140,
+"marks": [],
+"t0": 1266.833,
+"t1": 1270.087,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"SHE DENIED"
+],
+"size": 150,
+"marks": [],
+"t0": 1269.237,
+"t1": 1275.547,
+"beat": 57
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "NEVER MADE\nANYONE BLEED",
+"x": 0.18,
+"y": 0.4,
+"w": 0.22,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "NEVER KICKED",
+"x": 0.4,
+"y": 0.6,
+"w": 0.2,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 2.34
+},
+{
+"type": "type",
+"text": "NEVER SHOT",
+"x": 0.58,
+"y": 0.36,
+"w": 0.18,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 4.66
+},
+{
+"type": "type",
+"text": "NO\nSELECTIONS",
+"x": 0.74,
+"y": 0.6,
+"w": 0.18,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 7.18
+},
+{
+"type": "type",
+"text": "NO DOG",
+"x": 0.88,
+"y": 0.38,
+"w": 0.16,
+"rot": -1.5,
+"pin": true,
+"size": 68,
+"at": 9.62
+},
+{
+"type": "stamp",
+"text": "\"ALL UNTRUE\"",
+"x": 0.5,
+"y": 0.84,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 15.82
+}
+],
+"strings": [],
+"t0": 1275.547,
+"t1": 1294.105,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"THEN SHE",
+"ADMITTED THINGS"
+],
+"size": 130,
+"marks": [],
+"t0": 1293.255,
+"t1": 1297.045,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"SELECTIONS",
+"WERE MADE"
+],
+"size": 130,
+"marks": [],
+"t0": 1297.045,
+"t1": 1304.845,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"HER DUTY:",
+"KEEPING ORDER"
+],
+"size": 130,
+"marks": [],
+"t0": 1304.845,
+"t1": 1307.025,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"SHE BEAT THOSE",
+"WHO RAN AWAY"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "WHO RAN AWAY",
+"at": 1.82
+}
+],
+"t0": 1307.025,
+"t1": 1311.043,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"\"DID NOT KNOW\"",
+"WHAT THEY WERE FOR"
+],
+"size": 110,
+"marks": [],
+"t0": 1310.193,
+"t1": 1317.623,
+"beat": 59
+},
+{
+"kind": "type",
+"lines": [
+"A CELLOPHANE WHIP.",
+"A STICK."
+],
+"size": 110,
+"marks": [],
+"t0": 1317.623,
+"t1": 1322.863,
+"beat": 59
+},
+{
+"kind": "type",
+"lines": [
+"AGAINST",
+"KRAMER'S ORDERS"
+],
+"size": 120,
+"marks": [],
+"t0": 1322.863,
+"t1": 1325.683,
+"beat": 59
+},
+{
+"kind": "type",
+"lines": [
+"SHE ORDERED",
+"OTHERS TO BEAT"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "OTHERS TO BEAT",
+"at": 6.06
+}
+],
+"t0": 1325.683,
+"t1": 1334.355,
+"beat": 59
+},
+{
+"kind": "type",
+"lines": [
+"WHAT THAT MEANS",
+"IN THIS COURTROOM"
+],
+"size": 110,
+"marks": [],
+"t0": 1333.505,
+"t1": 1339.565,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"REASONABLE FORCE:",
+"NOT A WAR CRIME"
+],
+"size": 110,
+"marks": [],
+"t0": 1339.565,
+"t1": 1348.225,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"\"A SYSTEM",
+"OF CRUELTY\""
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "OF CRUELTY\"",
+"at": 0.68
+}
+],
+"t0": 1348.225,
+"t1": 1351.585,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"THE ACCUSED HERSELF:",
+"THE STICK. THE WHIP."
+],
+"size": 100,
+"marks": [],
+"t0": 1351.585,
+"t1": 1361.037,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"WHY SAY IT?"
+],
+"size": 150,
+"marks": [],
+"t0": 1360.187,
+"t1": 1363.797,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"TRUE, AND",
+"NOT A CRIME?"
+],
+"size": 130,
+"marks": [],
+"t0": 1363.797,
+"t1": 1367.957,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"SMALL ADMISSIONS,",
+"BIGGER DENIALS?"
+],
+"size": 110,
+"marks": [],
+"t0": 1367.957,
+"t1": 1375.217,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"THE RECORD:",
+"ONLY WHAT SHE SAID"
+],
+"size": 110,
+"marks": [],
+"t0": 1375.217,
+"t1": 1380.797,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"MID-NOVEMBER 1945"
+],
+"size": 130,
+"marks": [],
+"t0": 1379.947,
+"t1": 1385.157,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"THE JUDGE ADVOCATE",
+"SUMS UP"
+],
+"size": 110,
+"marks": [],
+"t0": 1385.157,
+"t1": 1390.837,
+"beat": 62
+},
+{
+"kind": "number",
+"text": "3",
+"kicker": "THINGS THAT DECIDED IT",
+"t0": 1390.837,
+"t1": 1395.698,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"1. THE",
+"AFFIDAVITS"
+],
+"size": 140,
+"marks": [],
+"t0": 1394.848,
+"t1": 1400.438,
+"beat": 63
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr133.png",
+"page": "lr133",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.0917,
+0.4629,
+0.8322,
+0.6321
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.3917,
+0.5429,
+0.5322,
+0.5521
+],
+"at": 0.74
+}
+],
+"t0": 1400.438,
+"t1": 1402.578,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"NEVER",
+"CROSS-EXAMINED"
+],
+"size": 130,
+"marks": [],
+"t0": 1402.578,
+"t1": 1408.278,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"ONE OR TWO",
+"WITNESSES ALONE?"
+],
+"size": 120,
+"marks": [],
+"t0": 1408.278,
+"t1": 1413.289,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"2. ORDERS"
+],
+"size": 150,
+"marks": [],
+"t0": 1412.439,
+"t1": 1415.669,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"\"WE DID WHAT",
+"WE WERE TOLD\"?"
+],
+"size": 120,
+"marks": [],
+"t0": 1415.669,
+"t1": 1421.729,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"A TEXTBOOK OF",
+"INTERNATIONAL LAW"
+],
+"size": 110,
+"marks": [],
+"t0": 1421.729,
+"t1": 1429.569,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"LAWFUL",
+"ORDERS ONLY"
+],
+"size": 140,
+"marks": [
+{
+"type": "underline",
+"words": "LAWFUL",
+"at": 0.92
+}
+],
+"t0": 1429.569,
+"t1": 1432.579,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"3. THE MOST",
+"IMPORTANT"
+],
+"size": 140,
+"marks": [],
+"t0": 1431.729,
+"t1": 1439.919,
+"beat": 65
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr134.png",
+"page": "lr134",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.1939,
+0.142,
+0.8061,
+0.3605
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.5502,
+0.2424,
+0.6484,
+0.2496
+],
+"at": 0.46
+},
+{
+"type": "highlight",
+"box": [
+0.2339,
+0.242,
+0.7661,
+0.2605
+],
+"at": 3.56
+}
+],
+"t0": 1439.919,
+"t1": 1448.819,
+"beat": 65
+},
+{
+"kind": "type",
+"lines": [
+"\"IDENTIFYING THEMSELVES",
+"WITH THE SYSTEM\""
+],
+"size": 100,
+"marks": [],
+"t0": 1448.819,
+"t1": 1453.409,
+"beat": 65
+},
+{
+"kind": "type",
+"lines": [
+"THE QUESTION"
+],
+"size": 150,
+"marks": [],
+"t0": 1452.559,
+"t1": 1455.929,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"NOT:",
+"WAS SHE THERE?"
+],
+"size": 130,
+"marks": [],
+"t0": 1455.929,
+"t1": 1459.809,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"BUT: WAS SHE PART",
+"OF THE SYSTEM?"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "OF THE SYSTEM?",
+"at": 2.56
+}
+],
+"t0": 1459.809,
+"t1": 1470.089,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"THE STICK. THE WHIP.",
+"THE PARADES."
+],
+"size": 110,
+"marks": [],
+"t0": 1470.089,
+"t1": 1476.251,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"SATURDAY",
+"17 NOVEMBER 1945"
+],
+"size": 120,
+"marks": [],
+"t0": 1475.401,
+"t1": 1484.111,
+"beat": 67
+},
+{
+"kind": "number",
+"text": "30",
+"kicker": "GUILTY",
+"t0": 1484.111,
+"t1": 1486.961,
+"beat": 67
+},
+{
+"kind": "number",
+"text": "14",
+"kicker": "ACQUITTED",
+"t0": 1486.961,
+"t1": 1488.791,
+"beat": 67
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr135.png",
+"page": "lr135",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.16,
+0.585,
+0.84,
+0.775
+],
+"at": 0
+}
+],
+"marks": [],
+"t0": 1488.791,
+"t1": 1493.242,
+"beat": 67
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr135.png",
+"page": "lr135",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.2071,
+0.5873,
+0.9015,
+0.6665
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.4671,
+0.6223,
+0.6415,
+0.6315
+],
+"at": 2.49
+},
+{
+"type": "underline",
+"box": [
+0.3647,
+0.6332,
+0.5896,
+0.642
+],
+"at": 18.51
+}
+],
+"cont": true,
+"t0": 1492.392,
+"t1": 1512.845,
+"beat": 68,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"VERY PRECISELY\""
+],
+"size": 140,
+"marks": [],
+"t0": 1511.995,
+"t1": 1519.915,
+"beat": 69
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr136.png",
+"page": "lr136",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.1442,
+0.2198,
+0.9285,
+0.3491
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.4042,
+0.2798,
+0.6685,
+0.2891
+],
+"at": 3.113
+}
+],
+"t0": 1519.915,
+"t1": 1526.895,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"HANKA ROZENWAYG:",
+"THE DOG"
+],
+"size": 120,
+"marks": [],
+"t0": 1526.895,
+"t1": 1533.615,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"ILSE LOTHE:",
+"ACQUITTED"
+],
+"size": 130,
+"marks": [],
+"t0": 1533.615,
+"t1": 1535.687,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"THE BELSEN CHARGE:",
+"MORE NAMES STRUCK OUT"
+],
+"size": 104,
+"marks": [],
+"t0": 1534.837,
+"t1": 1540.81,
+"beat": 70
+},
+{
+"kind": "type",
+"lines": [
+"ANNA KIS, SARA KOHN",
+"HUNGARIANS"
+],
+"size": 110,
+"marks": [],
+"t0": 1540.81,
+"t1": 1543.537,
+"beat": 70
+},
+{
+"kind": "type",
+"lines": [
+"CRANFIELD'S",
+"ARGUMENT"
+],
+"size": 130,
+"marks": [],
+"t0": 1543.537,
+"t1": 1548.837,
+"beat": 70
+},
+{
+"kind": "type",
+"lines": [
+"REASONS?",
+"NOT RECORDED"
+],
+"size": 130,
+"marks": [],
+"t0": 1548.837,
+"t1": 1555.708,
+"beat": 70
+},
+{
+"kind": "type",
+"lines": [
+"NOT FOR",
+"THE DOG"
+],
+"size": 150,
+"marks": [],
+"t0": 1554.858,
+"t1": 1560.108,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"NOT FOR ONE",
+"NAMED KILLING"
+],
+"size": 120,
+"marks": [],
+"t0": 1560.108,
+"t1": 1565.848,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"\"TOGETHER CONCERNED",
+"AS PARTIES\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "AS PARTIES\"",
+"at": 1.66
+}
+],
+"t0": 1565.848,
+"t1": 1574.605,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"MITIGATION"
+],
+"size": 150,
+"marks": [],
+"t0": 1573.755,
+"t1": 1578.705,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"MAJOR CRANFIELD,",
+"ONE LAST TIME"
+],
+"size": 110,
+"marks": [],
+"t0": 1578.705,
+"t1": 1581.985,
+"beat": 72
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr137.png",
+"page": "lr137",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.1201,
+0.2904,
+1,
+0.4201
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.4201,
+0.3504,
+0.7661,
+0.3601
+],
+"at": 6.4
+}
+],
+"t0": 1581.985,
+"t1": 1592.536,
+"beat": 72
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr137.png",
+"page": "lr137",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.1753,
+0.3213,
+0.8275,
+0.4203
+],
+"at": 0
+},
+{
+"box": [
+0.2799,
+0.3336,
+1,
+0.4429
+],
+"at": 9.2
+}
+],
+"marks": [
+{
+"type": "highlight",
+"box": [
+0.308,
+0.3597,
+0.4616,
+0.3727
+],
+"at": 2.77
+},
+{
+"type": "highlight",
+"box": [
+0.2353,
+0.3613,
+0.7675,
+0.3803
+],
+"at": 6.18
+},
+{
+"type": "underline",
+"box": [
+0.5799,
+0.3836,
+0.7661,
+0.3929
+],
+"at": 15.06
+}
+],
+"cont": true,
+"t0": 1591.686,
+"t1": 1609.579,
+"beat": 73,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"MAJOR WINWOOD,",
+"FOR KRAMER"
+],
+"size": 120,
+"marks": [],
+"t0": 1608.729,
+"t1": 1614.989,
+"beat": 74
+},
+{
+"kind": "type",
+"lines": [
+"THE SMALL",
+"FIGURES?"
+],
+"size": 140,
+"marks": [],
+"t0": 1614.989,
+"t1": 1619.289,
+"beat": 74
+},
+{
+"kind": "film",
+"seg": "e_bench",
+"marks": [],
+"t0": 1619.289,
+"t1": 1623.669,
+"beat": 74,
+"src": "/home/user/footage/grese/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 32.0,
+"desc": "the bench of the International Military Tribunal, Nuremberg, November 1945"
+},
+{
+"kind": "type",
+"lines": [
+"\"...NOT BE EXCEEDED",
+"AT NUREMBERG?\""
+],
+"size": 110,
+"marks": [],
+"t0": 1623.669,
+"t1": 1625.864,
+"beat": 74
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr139.png",
+"page": "lr139",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.217,
+0.2556,
+1,
+0.4053
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "underline",
+"box": [
+0.537,
+0.3256,
+0.7536,
+0.3353
+],
+"at": 3.49
+},
+{
+"type": "highlight",
+"box": [
+0.3398,
+0.3256,
+0.4948,
+0.3332
+],
+"at": 21.157
+}
+],
+"t0": 1625.014,
+"t1": 1648.079,
+"beat": 75
+},
+{
+"kind": "doc",
+"src": "/home/user/footage/grese/docs/lr139.png",
+"page": "lr139",
+"fill": 0.9,
+"views": [
+{
+"box": [
+0.1803,
+0.3092,
+0.9215,
+0.4189
+],
+"at": 0
+}
+],
+"marks": [
+{
+"type": "circle",
+"box": [
+0.245,
+0.387,
+0.382,
+0.3962
+],
+"at": 1.327
+},
+{
+"type": "underline",
+"box": [
+0.4803,
+0.3592,
+0.6215,
+0.3689
+],
+"at": 10.957
+}
+],
+"cont": true,
+"t0": 1647.229,
+"t1": 1667.396,
+"beat": 76,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"EVERY SS WOMAN",
+"GUILTY AT AUSCHWITZ:",
+"SENTENCED TO HANG"
+],
+"size": 100,
+"marks": [],
+"t0": 1667.396,
+"t1": 1673.638,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"IF YOU HAVE",
+"WATCHED THIS FAR"
+],
+"size": 120,
+"marks": [],
+"t0": 1672.788,
+"t1": 1682.078,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"NEXT IN",
+"THIS SERIES"
+],
+"size": 130,
+"marks": [],
+"t0": 1682.078,
+"t1": 1684.858,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"ISRAEL, 1960:",
+"ADOLF EICHMANN"
+],
+"size": 120,
+"marks": [],
+"t0": 1684.858,
+"t1": 1689.662,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"THREE DAYS LATER:",
+"20 NOVEMBER 1945"
+],
+"size": 110,
+"marks": [],
+"t0": 1688.812,
+"t1": 1694.102,
+"beat": 78
+},
+{
+"kind": "film",
+"seg": "e_mp",
+"marks": [],
+"t0": 1694.102,
+"t1": 1695.912,
+"beat": 78,
+"src": "/home/user/footage/grese/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 22.3,
+"desc": "defendants and US military police, Nuremberg, November 1945 (Universal Newsreel)"
+},
+{
+"kind": "film",
+"seg": "e_dockw",
+"marks": [],
+"t0": 1695.912,
+"t1": 1700.342,
+"beat": 78,
+"src": "/home/user/footage/grese/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 117.5,
+"desc": "the defendants' dock at Nuremberg, November 1945",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"IRMA GRESE:",
+"ALREADY SENTENCED"
+],
+"size": 120,
+"marks": [],
+"t0": 1700.342,
+"t1": 1706.47,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"NO REACTION.",
+"THEN TEARS."
+],
+"size": 130,
+"marks": [],
+"t0": 1705.62,
+"t1": 1714.79,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"SENT UP FOR",
+"CONFIRMATION"
+],
+"size": 120,
+"marks": [],
+"t0": 1714.79,
+"t1": 1717.45,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"\"CONFIRMED BY SUPERIOR",
+"MILITARY AUTHORITY\""
+],
+"size": 100,
+"marks": [],
+"t0": 1717.45,
+"t1": 1721.031,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"8 DECEMBER 1945"
+],
+"size": 140,
+"marks": [],
+"t0": 1720.181,
+"t1": 1723.341,
+"beat": 80
+},
+{
+"kind": "map",
+"view": [
+8.0,
+51.6,
+11.8,
+54.0
+],
+"spots": [
+{
+"id": "276",
+"label": "",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+10.41,
+53.25
+],
+"label": "L\u00fcneburg",
+"dx": 1,
+"at": 0.48
+},
+{
+"ll": [
+9.36,
+52.1
+],
+"label": "Hamelin",
+"dx": 1,
+"at": 1.72
+}
+],
+"routes": [
+{
+"pts": [
+[
+10.41,
+53.25
+],
+[
+9.36,
+52.1
+]
+],
+"dur": 1.5,
+"at": 1.72
+}
+],
+"t0": 1723.341,
+"t1": 1726.551,
+"beat": 80
+},
+{
+"kind": "film",
+"seg": "h_road",
+"marks": [],
+"t0": 1726.551,
+"t1": 1730.301,
+"beat": 80,
+"src": "/home/user/footage/grese/raw/H18228.mp4",
+"ss": 10.4,
+"desc": "a road in Hameln, 1945 (US Army Signal Corps)"
+},
+{
+"kind": "type",
+"lines": [
+"THE HANGMAN:",
+"ALBERT PIERREPOINT"
+],
+"size": 110,
+"marks": [],
+"t0": 1730.301,
+"t1": 1735.201,
+"beat": 80
+},
+{
+"kind": "type",
+"lines": [
+"THURSDAY",
+"13 DECEMBER 1945"
+],
+"size": 120,
+"marks": [],
+"t0": 1734.351,
+"t1": 1739.741,
+"beat": 81
+},
+{
+"kind": "type",
+"lines": [
+"THE SIGNED",
+"DEATH WARRANTS"
+],
+"size": 120,
+"marks": [],
+"t0": 1739.741,
+"t1": 1744.518,
+"beat": 81
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "09:34\nVOLKENRATH",
+"x": 0.22,
+"y": 0.44,
+"w": 0.24,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "10:03\nGRESE",
+"x": 0.5,
+"y": 0.52,
+"w": 0.22,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 3.203
+},
+{
+"type": "type",
+"text": "10:38\nBORMANN",
+"x": 0.78,
+"y": 0.42,
+"w": 0.24,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 5.833
+}
+],
+"strings": [
+{
+"a": 0,
+"b": 1,
+"dur": 0.7,
+"at": 3.453
+},
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 6.233
+}
+],
+"t0": 1744.518,
+"t1": 1753.091,
+"beat": 81
+},
+{
+"kind": "type",
+"lines": [
+"EIGHT MEN,",
+"THE SAME DAY"
+],
+"size": 120,
+"marks": [],
+"t0": 1753.091,
+"t1": 1756.24,
+"beat": 81
+},
+{
+"kind": "type",
+"lines": [
+"THE LAST",
+"MOMENTS"
+],
+"size": 150,
+"marks": [],
+"t0": 1755.39,
+"t1": 1762.5,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"NO RELIABLE",
+"SOURCE"
+],
+"size": 140,
+"marks": [],
+"t0": 1762.5,
+"t1": 1766.16,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"A TIME.",
+"A NAME."
+],
+"size": 150,
+"marks": [],
+"t0": 1766.16,
+"t1": 1769.17,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"22 YEARS,",
+"2 MONTHS"
+],
+"size": 150,
+"marks": [],
+"t0": 1769.17,
+"t1": 1772.369,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"NOT RETURNED",
+"TO THEIR FAMILIES"
+],
+"size": 110,
+"marks": [],
+"t0": 1771.519,
+"t1": 1776.909,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"BURIED INSIDE",
+"THE PRISON WALLS"
+],
+"size": 120,
+"marks": [],
+"t0": 1776.909,
+"t1": 1780.489,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"1954:",
+"AM WEHL CEMETERY"
+],
+"size": 120,
+"marks": [],
+"t0": 1780.489,
+"t1": 1789.489,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"1986:",
+"THE GRAVE LEVELLED"
+],
+"size": 120,
+"marks": [],
+"t0": 1789.489,
+"t1": 1794.27,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"WHY WAS SHE HANGED",
+"AT JUST 22?"
+],
+"size": 110,
+"marks": [],
+"t0": 1793.42,
+"t1": 1797.35,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"NOT HER AGE.",
+"NOT ONE CRIME."
+],
+"size": 120,
+"marks": [],
+"t0": 1797.35,
+"t1": 1804.21,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"PART OF",
+"THE SYSTEM?"
+],
+"size": 140,
+"marks": [],
+"t0": 1804.21,
+"t1": 1805.69,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"WITNESS AFTER",
+"WITNESS"
+],
+"size": 130,
+"marks": [],
+"t0": 1805.69,
+"t1": 1808.77,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"DENIED: THE SHOOTINGS, THE DOG",
+"ADMITTED: THE STICK, THE WHIP"
+],
+"size": 84,
+"marks": [],
+"t0": 1808.77,
+"t1": 1815.963,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"CONSCRIPTED?",
+"OR DID SHE ASK?"
+],
+"size": 120,
+"marks": [],
+"t0": 1815.113,
+"t1": 1823.713,
+"beat": 85
+},
+{
+"kind": "type",
+"lines": [
+"THE COURT DID NOT",
+"NEED TO DECIDE"
+],
+"size": 110,
+"marks": [],
+"t0": 1823.713,
+"t1": 1826.483,
+"beat": 85
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "18\nRAVENSBR\u00dcCK",
+"x": 0.22,
+"y": 0.44,
+"w": 0.24,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "19-20\nAUSCHWITZ",
+"x": 0.5,
+"y": 0.56,
+"w": 0.24,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 2.65
+},
+{
+"type": "type",
+"text": "21\nBELSEN",
+"x": 0.78,
+"y": 0.42,
+"w": 0.22,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 5.73
+}
+],
+"strings": [
+{
+"a": 0,
+"b": 1,
+"dur": 0.7,
+"at": 2.9
+},
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 6.13
+}
+],
+"t0": 1826.483,
+"t1": 1835.252,
+"beat": 85
+},
+{
+"kind": "type",
+"lines": [
+"HER SISTER'S WORDS"
+],
+"size": 130,
+"marks": [],
+"t0": 1834.402,
+"t1": 1838.362,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"HER COMMANDANT'S",
+"WORDS"
+],
+"size": 130,
+"marks": [],
+"t0": 1838.362,
+"t1": 1843.522,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"BOTH TRYING",
+"TO SAVE HER"
+],
+"size": 130,
+"marks": [],
+"t0": 1843.522,
+"t1": 1847.622,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"THE SECOND",
+"SENTENCE"
+],
+"size": 150,
+"marks": [
+{
+"type": "underline",
+"words": "SENTENCE",
+"at": 2.22
+}
+],
+"t0": 1847.622,
+"t1": 1852.449,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"ARCHIVE FILM: U.S. NATIONAL ARCHIVES,",
+"U.S. ARMY SIGNAL CORPS, UNIVERSAL NEWSREEL",
+"PHOTOGRAPHS: BRITISH ARMY (IWM), U.S. ARMY",
+"RECORD: UNWCC LAW REPORTS, VOL. II, 1947"
+],
+"size": 84,
+"marks": [],
+"t0": 1852.449,
+"t1": 1864.049,
+"beat": "end",
+"tr": "glide"
+}
+]
+}
