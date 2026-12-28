@@ -19,7 +19,7 @@ def main():
         ws = json.load(open(a[:-4] + ".json"))[0]["words"]
         words = [(norm(w["text"]), t + w["start"]) for w in ws if w.get("type", "word") == "word" and norm(w["text"])]
         info.append(dict(id=b["id"], text=b["text"], start=t, dur=d, audio=a, words=words))
-        t += d + GAP
+        t += d + {0: 0.6, 1: 0.6}.get(b["id"], GAP)   # tighter cold open
         for n, (reel, i0, i1, what, *vis) in enumerate(SYNC.get(b["id"], [])):
             info.append(dict(id=f"{b['id']}s{n}", text="[archive sound] " + what, start=t, dur=i1 - i0, words=[],
                              audio=f"{AUD}{reel}.wav", sync=(reel, i0, i1, what), vis=vis))
