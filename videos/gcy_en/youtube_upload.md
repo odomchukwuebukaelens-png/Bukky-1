@@ -38,6 +38,8 @@ Sources
 
 Music: "Lightless Dawn", "Dark Times", "Long Note Three" and "Ossuary 5 - Rest" by Kevin MacLeod (incompetech.com), CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
 
+#HermannGoering #NurembergTrials #WW2History
+
 ## Tags
 Hermann Göring, Goering, Nuremberg trials, Göring suicide, Göring cyanide, Burton Andrus, Herbert Lee Stivers, Jack Wheelis, Nuremberg executions, 1946, Nazi Germany history, WW2 documentary, Nuremberg prison
 
