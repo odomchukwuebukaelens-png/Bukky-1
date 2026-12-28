@@ -1,3379 +1,2919 @@
 {
- "total": 1764.19,
+ "total": 1860.055,
  "vo": "audio/vo.mp3",
  "scenes": [
   {
-   "id": 0,
+   "id": "0a",
+   "start": 0.0,
+   "dur": 4.703,
    "type": "foot",
-   "params": {},
-   "start": 0.6,
-   "dur": 4.903,
-   "media": "media/clips/doctors_en_clip_000_mayday58mp4_3540_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "HAMELIN · 1945"
+   },
+   "media": "media/clips/gr_000a_HAM_104.mp4",
+   "aspect": 1.495
   },
   {
    "id": "0b",
-   "type": "foot",
-   "params": {},
-   "start": 5.503,
-   "dur": 4.903,
-   "media": "media/clips/doctors_en_clip_000b_mayday58mp4_6460_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "0c",
-   "type": "foot",
-   "params": {},
-   "start": 10.406,
-   "dur": 4.904,
-   "media": "media/clips/doctors_en_clip_000c_mayday58mp4_3600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 1,
-   "type": "card",
-   "params": {
-    "title": "Pravda",
-    "sub": "13 January 1953, page one"
-   },
-   "start": 15.31,
-   "dur": 4.647,
-   "aspect": 1.5
-  },
-  {
-   "id": "1b",
-   "type": "foot",
-   "params": {},
-   "start": 19.957,
-   "dur": 4.647,
-   "media": "media/clips/doctors_en_clip_001b_mayday58mp4_860_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "1c",
-   "type": "foot",
-   "params": {},
-   "start": 24.604,
-   "dur": 4.646,
-   "media": "media/clips/doctors_en_clip_001c_mayday58mp4_3000_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 2,
-   "type": "card",
-   "params": {
-    "title": "Arrest of a group of saboteur doctors",
-    "sub": "Government announcement, 13 January 1953"
-   },
-   "start": 29.25,
-   "dur": 5.54,
-   "aspect": 1.5
-  },
-  {
-   "id": "2b",
-   "type": "foot",
-   "params": {},
-   "start": 34.79,
-   "dur": 5.54,
-   "media": "media/clips/doctors_en_clip_002b_pharm46mp4_4620_0_56669.mp4",
-   "aspect": 1.336
-  },
-  {
-   "id": 3,
-   "type": "card",
-   "params": {
-    "title": "Nine doctors",
-    "sub": "Most of them Jewish"
-   },
-   "start": 40.33,
-   "dur": 5.29,
-   "aspect": 1.5
-  },
-  {
-   "id": "3b",
-   "type": "foot",
-   "params": {},
-   "start": 45.62,
-   "dur": 5.29,
-   "media": "media/clips/doctors_en_clip_003b_mayday58mp4_3060_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 4,
-   "type": "card",
-   "params": {
-    "title": "“Vicious spies and murderers",
-    "sub": "under the mask of academic physicians”"
-   },
-   "start": 50.91,
-   "dur": 5.38,
-   "aspect": 1.5
-  },
-  {
-   "id": 5,
-   "type": "foot",
-   "params": {},
-   "start": 56.29,
-   "dur": 3.63,
-   "media": "media/clips/doctors_en_clip_005_pharm46mp4_3895_0_56669.mp4",
-   "aspect": 1.336
-  },
-  {
-   "id": "5b",
-   "type": "foot",
-   "params": {},
-   "start": 59.92,
-   "dur": 3.63,
-   "media": "media/clips/doctors_en_clip_005b_pharm46mp4_540_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 6,
-   "type": "card",
-   "params": {
-    "title": "Miron Vovsi",
-    "sub": "chief therapist of the Red Army, 1941–45"
-   },
-   "start": 63.55,
-   "dur": 7.76,
-   "aspect": 1.5
-  },
-  {
-   "id": 7,
-   "type": "card",
-   "params": {
-    "title": "Vladimir Vinogradov",
-    "sub": "physician, Academy of Medical Sciences"
-   },
-   "start": 71.31,
-   "dur": 6.58,
-   "aspect": 1.5
-  },
-  {
-   "id": 8,
-   "type": "card",
-   "params": {
-    "title": "Boris Kogan · Mikhail Kogan",
-    "sub": "professors of medicine"
-   },
-   "start": 77.89,
-   "dur": 5.78,
-   "aspect": 1.5
-  },
-  {
-   "id": "8b",
-   "type": "foot",
-   "params": {},
-   "start": 83.67,
-   "dur": 5.78,
-   "media": "media/clips/doctors_en_clip_008b_pharm46mp4_600_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 9,
-   "type": "card",
-   "params": {
-    "title": "Pyotr Yegorov",
-    "sub": "head of the Kremlin medical service"
-   },
-   "start": 89.45,
-   "dur": 5.65,
-   "aspect": 1.5
-  },
-  {
-   "id": "9b",
-   "type": "foot",
-   "params": {},
-   "start": 95.1,
-   "dur": 5.65,
-   "media": "media/clips/doctors_en_clip_009b_pharm46mp4_660_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 10,
-   "type": "card",
-   "params": {
-    "title": "Six of the nine",
-    "sub": "were Jewish"
-   },
-   "start": 100.75,
-   "dur": 5.857,
-   "aspect": 1.5
-  },
-  {
-   "id": "10b",
-   "type": "foot",
-   "params": {},
-   "start": 106.607,
-   "dur": 5.857,
-   "media": "media/clips/doctors_en_clip_010b_pharm46mp4_1200_0_56669.mp4",
-   "aspect": 1.336
-  },
-  {
-   "id": "10c",
-   "type": "photo",
-   "params": {},
-   "start": 112.464,
-   "dur": 5.856,
-   "media": "media/photos/010c_cm_mikhoels38.jpg",
-   "aspect": 0.665
-  },
-  {
-   "id": 11,
-   "type": "foot",
-   "params": {},
-   "start": 118.32,
-   "dur": 7.065,
-   "media": "media/clips/doctors_en_clip_011_maymoscow45m_718_0_58412.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "11b",
-   "type": "photo",
-   "params": {},
-   "start": 125.385,
-   "dur": 7.065,
-   "media": "media/photos/011b_cm_stalin_potsdam45.jpg",
-   "aspect": 1.282
-  },
-  {
-   "id": 12,
-   "type": "foot",
-   "params": {},
-   "start": 132.45,
-   "dur": 5.067,
-   "media": "media/clips/doctors_en_clip_012_mayday58mp4_6520_0_95187.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "12b",
-   "type": "foot",
-   "params": {},
-   "start": 137.517,
-   "dur": 5.067,
-   "media": "media/clips/doctors_en_clip_012b_mayday58mp4_3120_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "12c",
-   "type": "foot",
-   "params": {},
-   "start": 142.584,
-   "dur": 5.066,
-   "media": "media/clips/doctors_en_clip_012c_mayday58mp4_6580_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 13,
-   "type": "foot",
-   "params": {},
-   "start": 147.65,
-   "dur": 4.61,
-   "media": "media/clips/doctors_en_clip_013_mayday58mp4_9560_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "13b",
-   "type": "foot",
-   "params": {},
-   "start": 152.26,
-   "dur": 4.61,
-   "media": "media/clips/doctors_en_clip_013b_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "13c",
-   "type": "foot",
-   "params": {},
-   "start": 156.87,
-   "dur": 4.61,
-   "media": "media/clips/doctors_en_clip_013c_mayday58mp4_6640_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "13d",
-   "type": "foot",
-   "params": {},
-   "start": 161.48,
-   "dur": 4.61,
-   "media": "media/clips/doctors_en_clip_013d_mayday58mp4_3540_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 14,
-   "type": "card",
-   "params": {
-    "title": "51 days left",
-    "sub": "13 January 1953"
-   },
-   "start": 166.09,
-   "dur": 2.78,
-   "aspect": 1.5
-  },
-  {
-   "id": 15,
-   "type": "card",
-   "params": {
-    "title": "Names, titles, crimes",
-    "sub": ""
-   },
-   "start": 168.87,
-   "dur": 5.92,
-   "aspect": 1.5
-  },
-  {
-   "id": "15b",
-   "type": "foot",
-   "params": {},
-   "start": 174.79,
-   "dur": 5.92,
-   "media": "media/clips/doctors_en_clip_015b_mayday58mp4_3180_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 16,
-   "type": "card",
-   "params": {
-    "title": "Andrei Zhdanov",
-    "sub": "died 31 August 1948"
-   },
-   "start": 180.71,
-   "dur": 7.38,
-   "aspect": 1.5
-  },
-  {
-   "id": 17,
-   "type": "card",
-   "params": {
-    "title": "Andrei Zhdanov",
-    "sub": "party boss of Leningrad during the siege"
-   },
-   "start": 188.09,
-   "dur": 5.013,
-   "aspect": 1.5
-  },
-  {
-   "id": "17b",
-   "type": "foot",
-   "params": {},
-   "start": 193.103,
-   "dur": 5.013,
-   "media": "media/clips/doctors_en_clip_017b_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "17c",
-   "type": "foot",
-   "params": {},
-   "start": 198.116,
-   "dur": 5.014,
-   "media": "media/clips/doctors_en_clip_017c_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 18,
-   "type": "card",
-   "params": {
-    "title": "Alexander Shcherbakov",
-    "sub": "died 10 May 1945"
-   },
-   "start": 203.13,
-   "dur": 9.32,
-   "aspect": 1.5
-  },
-  {
-   "id": 19,
-   "type": "card",
-   "params": {
-    "title": "Alexander Shcherbakov",
-    "sub": "head of the army's political department"
-   },
-   "start": 212.45,
-   "dur": 5.633,
-   "aspect": 1.5
-  },
-  {
-   "id": "19b",
-   "type": "foot",
-   "params": {},
-   "start": 218.083,
-   "dur": 5.633,
-   "media": "media/clips/doctors_en_clip_019b_maymoscow45m_928_0_58412.mp4",
-   "aspect": 1.488
-  },
-  {
-   "id": "19c",
-   "type": "foot",
-   "params": {},
-   "start": 223.716,
-   "dur": 5.634,
-   "media": "media/clips/doctors_en_clip_019c_maymoscow45m_1085_0_58412.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": 20,
-   "type": "foot",
-   "params": {},
-   "start": 229.35,
-   "dur": 3.07,
-   "media": "media/clips/doctors_en_clip_020_mayday58mp4_4800_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "20b",
-   "type": "foot",
-   "params": {},
-   "start": 232.42,
-   "dur": 3.07,
-   "media": "media/clips/doctors_en_clip_020b_mayday58mp4_6700_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 21,
-   "type": "card",
-   "params": {
-    "title": "“Agents of British intelligence”",
-    "sub": "the accusation"
-   },
-   "start": 235.49,
-   "dur": 7.72,
-   "aspect": 1.5
-  },
-  {
-   "id": 22,
-   "type": "card",
-   "params": {
-    "title": "The Joint",
-    "sub": "American Jewish relief organisation"
-   },
-   "start": 243.21,
-   "dur": 4.707,
-   "aspect": 1.5
-  },
-  {
-   "id": "22b",
-   "type": "foot",
-   "params": {},
-   "start": 247.917,
-   "dur": 4.707,
-   "media": "media/clips/doctors_en_clip_022b_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "22c",
-   "type": "foot",
-   "params": {},
-   "start": 252.624,
-   "dur": 4.706,
-   "media": "media/clips/doctors_en_clip_022c_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": 23,
-   "type": "spot",
-   "params": {
-    "name": "Solomon Mikhoels"
-   },
-   "start": 257.33,
-   "dur": 5.685,
-   "media": "media/photos/023_cm_mikhoels38.jpg",
-   "aspect": 0.665
-  },
-  {
-   "id": "23b",
+   "start": 4.703,
+   "dur": 4.703,
    "type": "photo",
    "params": {
     "closeup": "1"
    },
-   "start": 263.015,
-   "dur": 5.685,
-   "media": "media/photos/023_cm_mikhoels38.jpg",
-   "aspect": 0.665
+   "media": "media/photos/gr_mug.jpg",
+   "aspect": 0.979
   },
   {
-   "id": 24,
-   "type": "map",
+   "id": "0c",
+   "start": 9.405,
+   "dur": 4.703,
+   "type": "foot",
    "params": {
-    "v": "minsk_moscow"
+    "tag": "LÜNEBURG · AUTUMN 1945"
    },
-   "start": 268.7,
-   "dur": 9.816
+   "media": "media/clips/gr_000c_UN_4122.mp4",
+   "aspect": 1.485
   },
   {
-   "id": "24b",
+   "id": "0d",
+   "start": 14.108,
+   "dur": 4.703,
+   "type": "num",
+   "params": {
+    "n": "22",
+    "s": "YEARS OLD"
+   }
+  },
+  {
+   "id": "1a",
+   "start": 18.811,
+   "dur": 3.444,
+   "type": "foot",
+   "params": {
+    "tag": "IRMA GRESE (No. 9) · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_001a_UN_4260.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "1b",
+   "start": 22.255,
+   "dur": 4.92,
+   "type": "foot",
+   "params": {
+    "tag": "THE WOMEN ACCUSED · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_001b_UN_3972.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "1c",
+   "start": 27.176,
+   "dur": 4.92,
    "type": "photo",
-   "params": {},
-   "start": 278.516,
-   "dur": 9.815,
-   "media": "media/photos/024b_cm_mikhoels43_c.jpg",
-   "aspect": 0.622
-  },
-  {
-   "id": 25,
-   "type": "foot",
-   "params": {},
-   "start": 288.331,
-   "dur": 6.24,
-   "media": "media/clips/doctors_en_clip_025_mayday58mp4_4860_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "25b",
-   "type": "foot",
-   "params": {},
-   "start": 294.571,
-   "dur": 6.24,
-   "media": "media/clips/doctors_en_clip_025b_mayday58mp4_6760_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 26,
-   "type": "card",
    "params": {
-    "title": "An old accusation",
-    "sub": "Jews as poisoners"
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
    },
-   "start": 300.811,
-   "dur": 4.625,
-   "aspect": 1.5
+   "media": "media/photos/gr_lr136.png",
+   "aspect": 0.607
   },
   {
-   "id": "26b",
+   "id": "1d",
+   "start": 32.096,
+   "dur": 2.952,
    "type": "foot",
-   "params": {},
-   "start": 305.436,
-   "dur": 4.625,
-   "media": "media/clips/doctors_en_clip_026b_pharm46mp4_480_0_56669.mp4",
+   "params": {
+    "tag": "THE BRITISH MILITARY COURT · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_001d_UN_4182.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "1e",
+   "start": 35.049,
+   "dur": 4.92,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
+   },
+   "media": "media/clips/gr_001e_A_950.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "2a",
+   "start": 39.969,
+   "dur": 6.374,
+   "type": "title",
+   "params": {
+    "a": "WHY WAS IRMA GRESE",
+    "b": "HANGED AT JUST 22?"
+   }
+  },
+  {
+   "id": "2b",
+   "start": 46.343,
+   "dur": 3.825,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_002b_UN_4092.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "2c",
+   "start": 50.168,
+   "dur": 6.374,
+   "type": "foot",
+   "params": {
+    "tag": "A FARM VILLAGE IN GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_002c_HIG3_320.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "3a",
+   "start": 56.542,
+   "dur": 5.417,
+   "type": "photo",
+   "params": {
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
+   },
+   "media": "media/photos/gr_lr003.png",
+   "aspect": 0.607
+  },
+  {
+   "id": "3b",
+   "start": 61.959,
+   "dur": 5.417,
+   "type": "foot",
+   "params": {
+    "tag": "BERGEN-BELSEN · APRIL 1945"
+   },
+   "media": "media/clips/gr_003b_B10_2662.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "3c",
+   "start": 67.376,
+   "dur": 5.417,
+   "type": "foot",
+   "params": {
+    "tag": "SS MEN OF THE BELSEN STAFF · APRIL 1945"
+   },
+   "media": "media/clips/gr_003c_B10_2923.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "3d",
+   "start": 72.792,
+   "dur": 5.417,
+   "type": "foot",
+   "params": {
+    "tag": "A FARM VILLAGE IN GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_003d_HIG3_385.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "4a",
+   "start": 78.209,
+   "dur": 7.463,
+   "type": "foot",
+   "params": {
+    "tag": "FARM WORK IN GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_004a_YJ_2060.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "4b",
+   "start": 85.672,
+   "dur": 7.463,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN COUNTRY PEOPLE · 1930s"
+   },
+   "media": "media/clips/gr_004b_HIG3_560.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "5a",
+   "start": 93.136,
+   "dur": 6.012,
+   "type": "foot",
+   "params": {
+    "tag": "A VILLAGE IN GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_005a_YJ_1360.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "5b",
+   "start": 99.148,
+   "dur": 6.012,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN COUNTRY PEOPLE · 1930s"
+   },
+   "media": "media/clips/gr_005b_HIG3_636.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "5c",
+   "start": 105.159,
+   "dur": 6.012,
+   "type": "foot",
+   "params": {
+    "tag": "FARM WORK IN GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_005c_YJ_2136.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "6a",
+   "start": 111.171,
+   "dur": 7.048,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN COUNTRY TOWN · 1930s"
+   },
+   "media": "media/clips/gr_006a_HIG1_700.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "6b",
+   "start": 118.219,
+   "dur": 7.048,
+   "type": "foot",
+   "params": {
+    "tag": "GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_006b_HIG1_1280.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "6c",
+   "start": 125.267,
+   "dur": 7.048,
+   "type": "foot",
+   "params": {
+    "tag": "GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_006c_HIG1_2240.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "7a",
+   "start": 132.315,
+   "dur": 7.96,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN SCHOOL CLASS · 1930s"
+   },
+   "media": "media/clips/gr_007a_PR3_100.mp4",
+   "aspect": 1.905
+  },
+  {
+   "id": "7b",
+   "start": 140.275,
+   "dur": 7.96,
+   "type": "quote",
+   "params": {
+    "text": "She never had the courage to fight.",
+    "who": "Helene Grese, her sister, as the court record gives her evidence"
+   }
+  },
+  {
+   "id": "8a",
+   "start": 148.235,
+   "dur": 7.359,
+   "type": "foot",
+   "params": {
+    "tag": "GIRLS IN A NAZI SCHOOL · 1930s"
+   },
+   "media": "media/clips/gr_008a_PR3_280.mp4",
+   "aspect": 1.905
+  },
+  {
+   "id": "8b",
+   "start": 155.594,
+   "dur": 7.359,
+   "type": "foot",
+   "params": {
+    "tag": "HITLER YOUTH · 1930s"
+   },
+   "media": "media/clips/gr_008b_PR3_610.mp4",
    "aspect": 1.333
   },
   {
-   "id": "26c",
+   "id": "9a",
+   "start": 162.953,
+   "dur": 5.28,
    "type": "foot",
-   "params": {},
-   "start": 310.061,
-   "dur": 4.625,
-   "media": "media/clips/doctors_en_clip_026c_pharm46mp4_1980_0_56669.mp4",
+   "params": {
+    "tag": "FARM WORK IN GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_009a_HIG1_1000.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "9b",
+   "start": 168.233,
+   "dur": 5.28,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN MARKET TOWN · 1930s"
+   },
+   "media": "media/clips/gr_009b_YJ_6482.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "9c",
+   "start": 173.514,
+   "dur": 5.28,
+   "type": "foot",
+   "params": {
+    "tag": "AN OLD GERMAN TOWN · 1930s"
+   },
+   "media": "media/clips/gr_009c_YJ_1440.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "10a",
+   "start": 178.794,
+   "dur": 5.472,
+   "type": "foot",
+   "params": {
+    "tag": "THE SS · 1930s"
+   },
+   "media": "media/clips/gr_010a_YJ_4880.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "10b",
+   "start": 184.266,
+   "dur": 5.472,
+   "type": "foot",
+   "params": {
+    "tag": "NAZI PARTY RALLY · 1930s"
+   },
+   "media": "media/clips/gr_010b_NS1_1440.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "10c",
+   "start": 189.738,
+   "dur": 5.472,
+   "type": "foot",
+   "params": {
+    "tag": "A NAZI CONCENTRATION CAMP · 1930s"
+   },
+   "media": "media/clips/gr_010c_NS2_860.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "11a",
+   "start": 195.21,
+   "dur": 6.553,
+   "type": "say",
+   "params": {
+    "t": "HER LAWYER: CONSCRIPTED"
+   }
+  },
+  {
+   "id": "11b",
+   "start": 201.763,
+   "dur": 6.553,
+   "type": "foot",
+   "params": {
+    "tag": "GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_011b_HIG1_1520.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "11c",
+   "start": 208.316,
+   "dur": 6.553,
+   "type": "say",
+   "params": {
+    "t": "HER BIOGRAPHER: SHE WENT HERSELF"
+   }
+  },
+  {
+   "id": "11d",
+   "start": 214.869,
+   "dur": 6.553,
+   "type": "foot",
+   "params": {
+    "tag": "AN OLD GERMAN TOWN · 1930s"
+   },
+   "media": "media/clips/gr_011d_YJ_2850.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "12a",
+   "start": 221.422,
+   "dur": 5.663,
+   "type": "foot",
+   "params": {
+    "tag": "HEINRICH HIMMLER, HEAD OF THE SS"
+   },
+   "media": "media/clips/gr_012a_NS2_940.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "12b",
+   "start": 227.085,
+   "dur": 5.663,
+   "type": "foot",
+   "params": {
+    "tag": "SS MEN OF THE BELSEN STAFF · APRIL 1945"
+   },
+   "media": "media/clips/gr_012b_B10_2978.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "12c",
+   "start": 232.749,
+   "dur": 5.663,
+   "type": "foot",
+   "params": {
+    "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
+   },
+   "media": "media/clips/gr_012c_DM_880.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "13a",
+   "start": 238.412,
+   "dur": 7.109,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN COUNTRY TOWN · 1930s"
+   },
+   "media": "media/clips/gr_013a_HIG1_771.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "13b",
+   "start": 245.521,
+   "dur": 7.109,
+   "type": "foot",
+   "params": {
+    "tag": "GERMANY · 1930s"
+   },
+   "media": "media/clips/gr_013b_HIG1_2311.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "13c",
+   "start": 252.63,
+   "dur": 7.109,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN COUNTRY PEOPLE · 1930s"
+   },
+   "media": "media/clips/gr_013c_HIG3_697.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "14a",
+   "start": 259.739,
+   "dur": 5.577,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN RAILWAYS · 1930s"
+   },
+   "media": "media/clips/gr_014a_HIG1_1120.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "14b",
+   "start": 265.316,
+   "dur": 5.577,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN FREIGHT TRAIN · 1940"
+   },
+   "media": "media/clips/gr_014b_NS2_2320.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "14c",
+   "start": 270.892,
+   "dur": 5.577,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_014c_A_440.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "15a",
+   "start": 276.469,
+   "dur": 5.097,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_015a_A_1920.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "15b",
+   "start": 281.566,
+   "dur": 5.097,
+   "type": "photo",
+   "params": {
+    "cap": "AUSCHWITZ-BIRKENAU FROM THE AIR",
+    "orig": "Allied reconnaissance photograph, 1944",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/gr_aer906.jpg",
+   "aspect": 1.217
+  },
+  {
+   "id": "15c",
+   "start": 286.664,
+   "dur": 5.097,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_015c_A_1120.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "16a",
+   "start": 291.761,
+   "dur": 5.599,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_016a_A_497.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "16b",
+   "start": 297.361,
+   "dur": 5.599,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
+   },
+   "media": "media/clips/gr_016b_A_1000.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "16c",
+   "start": 302.96,
+   "dur": 5.599,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_016c_A_554.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "16d",
+   "start": 308.559,
+   "dur": 5.599,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_016d_A_2320.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "17a",
+   "start": 314.159,
+   "dur": 5.861,
+   "type": "photo",
+   "params": {
+    "cap": "BIRKENAU FROM THE AIR",
+    "orig": "Allied reconnaissance photograph, 1944",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/gr_aer900.jpg",
+   "aspect": 1.208
+  },
+  {
+   "id": "17b",
+   "start": 320.02,
+   "dur": 5.861,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_017b_A_2377.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "17c",
+   "start": 325.88,
+   "dur": 5.861,
+   "type": "foot",
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_017c_A_2880.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "17d",
+   "start": 331.741,
+   "dur": 5.861,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_017d_A_2437.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "18a",
+   "start": 337.602,
+   "dur": 6.9,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_018a_A_2497.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "18b",
+   "start": 344.502,
+   "dur": 6.9,
+   "type": "foot",
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_018b_A_2940.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "18c",
+   "start": 351.402,
+   "dur": 6.9,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_018c_A_3760.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "19a",
+   "start": 358.302,
+   "dur": 5.359,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_019a_A_800.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "19b",
+   "start": 363.661,
+   "dur": 5.359,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_019b_A_855.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "19c",
+   "start": 369.019,
+   "dur": 5.359,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_019c_A_3830.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "20a",
+   "start": 374.378,
+   "dur": 5.524,
+   "type": "photo",
+   "params": {
+    "cap": "BIRKENAU: THE RAILWAY RAMP",
+    "orig": "Allied reconnaissance photograph, 1944",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/gr_aer905.jpg",
+   "aspect": 1.215
+  },
+  {
+   "id": "20b",
+   "start": 379.902,
+   "dur": 5.524,
+   "type": "foot",
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_020b_A_3010.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "20c",
+   "start": 385.427,
+   "dur": 5.524,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_020c_A_1172.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "21a",
+   "start": 390.951,
+   "dur": 6.751,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN TOWN · 1945"
+   },
+   "media": "media/clips/gr_021a_YJ_4720.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "21b",
+   "start": 397.702,
+   "dur": 6.751,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
+   },
+   "media": "media/clips/gr_021b_RV_720.mp4",
+   "aspect": 1.546
+  },
+  {
+   "id": "21c",
+   "start": 404.452,
+   "dur": 3.713,
+   "type": "foot",
+   "params": {
+    "tag": "THE BELSEN TRIAL · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_021c_UN_3712.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "21d",
+   "start": 408.165,
+   "dur": 6.751,
+   "type": "foot",
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_021d_RV_3480.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "22a",
+   "start": 414.916,
+   "dur": 5.916,
+   "type": "photo",
+   "params": {
+    "cap": "AUSCHWITZ FROM THE AIR",
+    "orig": "Allied reconnaissance photograph, 1944",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/gr_aer911.jpg",
+   "aspect": 1.21
+  },
+  {
+   "id": "22b",
+   "start": 420.832,
+   "dur": 5.916,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_022b_A_1560.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "22c",
+   "start": 426.748,
+   "dur": 5.916,
+   "type": "foot",
+   "params": {
+    "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
+   },
+   "media": "media/clips/gr_022c_DM_1040.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "23a",
+   "start": 432.664,
+   "dur": 6.961,
+   "type": "foot",
+   "params": {
+    "tag": "JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_023a_B10_2722.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "23b",
+   "start": 439.625,
+   "dur": 6.961,
+   "type": "num",
+   "params": {
+    "n": "28,000",
+    "s": "MORE PRISONERS, KRAMER SAID"
+   }
+  },
+  {
+   "id": "23c",
+   "start": 446.586,
+   "dur": 6.961,
+   "type": "foot",
+   "params": {
+    "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
+   },
+   "media": "media/clips/gr_023c_DM_1100.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "24a",
+   "start": 453.547,
+   "dur": 5.167,
+   "type": "photo",
+   "params": {
+    "cap": "BERGEN-BELSEN",
+    "orig": "April 1945",
+    "sub": "Harry S. Truman Library"
+   },
+   "media": "media/photos/gr_whut.jpg",
+   "aspect": 1.434
+  },
+  {
+   "id": "24b",
+   "start": 458.714,
+   "dur": 5.167,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_024b_B10_846.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "24c",
+   "start": 463.882,
+   "dur": 5.167,
+   "type": "foot",
+   "params": {
+    "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
+   },
+   "media": "media/clips/gr_024c_DM_6280.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "25a",
+   "start": 469.049,
+   "dur": 6.108,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_025a_B10_899.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "25b",
+   "start": 475.157,
+   "dur": 6.108,
+   "type": "photo",
+   "params": {
+    "cap": "BERGEN-BELSEN",
+    "orig": "April 1945",
+    "sub": "Harry S. Truman Library"
+   },
+   "media": "media/photos/gr_wash.jpg",
+   "aspect": 1.449
+  },
+  {
+   "id": "25c",
+   "start": 481.264,
+   "dur": 6.108,
+   "type": "foot",
+   "params": {
+    "tag": "LIBERATED PRISONERS · 1945"
+   },
+   "media": "media/clips/gr_025c_DM_1360.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "26a",
+   "start": 487.372,
+   "dur": 6.272,
+   "type": "say",
+   "params": {
+    "t": "IN HER OWN WORDS"
+   }
+  },
+  {
+   "id": "26b",
+   "start": 493.644,
+   "dur": 6.272,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_026b_B10_1456.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "26c",
+   "start": 499.916,
+   "dur": 6.272,
+   "type": "foot",
+   "params": {
+    "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
+   },
+   "media": "media/clips/gr_026c_DM_6333.mp4",
    "aspect": 1.333
   },
   {
    "id": "26d",
+   "start": 506.188,
+   "dur": 6.272,
    "type": "foot",
-   "params": {},
-   "start": 314.686,
-   "dur": 4.625,
-   "media": "media/clips/doctors_en_clip_026d_pharm46mp4_480_0_56669.mp4",
+   "params": {
+    "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
+   },
+   "media": "media/clips/gr_026d_B10_4942.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "27a",
+   "start": 512.46,
+   "dur": 6.665,
+   "type": "foot",
+   "params": {
+    "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
+   },
+   "media": "media/clips/gr_027a_B10_5006.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "27b",
+   "start": 519.125,
+   "dur": 6.665,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_027b_B10_1520.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "27c",
+   "start": 525.79,
+   "dur": 6.665,
+   "type": "foot",
+   "params": {
+    "tag": "LIBERATION · 1945"
+   },
+   "media": "media/clips/gr_027c_DM_1200.mp4",
    "aspect": 1.333
   },
   {
-   "id": 27,
-   "type": "card",
-   "params": {
-    "title": "50 days left",
-    "sub": "14 January 1953"
-   },
-   "start": 319.311,
-   "dur": 2.47,
-   "aspect": 1.5
-  },
-  {
-   "id": 28,
+   "id": "28a",
+   "start": 532.455,
+   "dur": 5.051,
    "type": "foot",
-   "params": {},
-   "start": 321.781,
-   "dur": 5.167,
-   "media": "media/clips/doctors_en_clip_028_pharm46mp4_5580_0_56669.mp4",
+   "params": {
+    "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
+   },
+   "media": "media/clips/gr_028a_DM_6120.mp4",
    "aspect": 1.333
   },
   {
    "id": "28b",
+   "start": 537.506,
+   "dur": 5.051,
    "type": "foot",
-   "params": {},
-   "start": 326.948,
-   "dur": 5.167,
-   "media": "media/clips/doctors_en_clip_028b_pharm46mp4_1260_0_56669.mp4",
-   "aspect": 1.331
+   "params": {
+    "tag": "JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_028b_B10_2793.mp4",
+   "aspect": 1.499
   },
   {
    "id": "28c",
+   "start": 542.557,
+   "dur": 5.051,
    "type": "foot",
-   "params": {},
-   "start": 332.115,
-   "dur": 5.166,
-   "media": "media/clips/doctors_en_clip_028c_pharm46mp4_720_0_56669.mp4",
+   "params": {
+    "tag": "ALLIED OFFICERS IN A LIBERATED CAMP · 1945"
+   },
+   "media": "media/clips/gr_028c_DM_2720.mp4",
    "aspect": 1.333
   },
   {
-   "id": 29,
+   "id": "28d",
+   "start": 547.608,
+   "dur": 5.051,
    "type": "foot",
-   "params": {},
-   "start": 337.281,
-   "dur": 4.23,
-   "media": "media/clips/doctors_en_clip_029_mayday58mp4_6820_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "LIBERATED PRISONERS · 1945"
+   },
+   "media": "media/clips/gr_028d_DM_1600.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "29a",
+   "start": 552.659,
+   "dur": 5.733,
+   "type": "foot",
+   "params": {
+    "tag": "THE BELSEN STAFF UNDER BRITISH GUARD · 1945"
+   },
+   "media": "media/clips/gr_029a_DM_6400.mp4",
+   "aspect": 1.333
   },
   {
    "id": "29b",
-   "type": "foot",
-   "params": {},
-   "start": 341.511,
-   "dur": 4.23,
-   "media": "media/clips/doctors_en_clip_029b_mayday58mp4_6880_0_95187.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": 30,
-   "type": "card",
+   "start": 558.392,
+   "dur": 5.733,
+   "type": "photo",
    "params": {
-    "title": "Quietly let go",
-    "sub": "no written order needed"
+    "cap": "BERGEN-BELSEN",
+    "orig": "April 1945",
+    "sub": "Harry S. Truman Library"
    },
-   "start": 345.741,
-   "dur": 6.74,
-   "aspect": 1.5
+   "media": "media/photos/gr_bunks.jpg",
+   "aspect": 1.457
   },
   {
-   "id": 31,
+   "id": "29c",
+   "start": 564.125,
+   "dur": 5.733,
    "type": "foot",
-   "params": {},
-   "start": 352.481,
-   "dur": 4.453,
-   "media": "media/clips/doctors_en_clip_031_pharm46mp4_1555_0_56669.mp4",
+   "params": {
+    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_029c_B10_1588.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "29s0",
+   "type": "foot",
+   "params": {
+    "tag": "THE OFFICER COMMANDING THE BRITISH GUARD · BELSEN, APRIL 1945"
+   },
+   "start": 569.858,
+   "dur": 70.1,
+   "media": "media/clips/gr_29s0.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "30a",
+   "start": 639.958,
+   "dur": 7.294,
+   "type": "foot",
+   "params": {
+    "tag": "JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_030a_B10_2845.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "30b",
+   "start": 647.252,
+   "dur": 7.294,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+   },
+   "media": "media/clips/gr_030b_B10_1647.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "30s0",
+   "type": "foot",
+   "params": {
+    "tag": "THE PRISONER DOCTOR OF THE WOMEN'S SECTION · BELSEN, 24 APRIL 1945"
+   },
+   "start": 654.546,
+   "dur": 46.1,
+   "media": "media/clips/gr_30s0.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "30s1",
+   "type": "foot",
+   "params": {
+    "tag": "THE PRISONER DOCTOR OF THE WOMEN'S SECTION · BELSEN, 24 APRIL 1945"
+   },
+   "start": 700.646,
+   "dur": 32.6,
+   "media": "media/clips/gr_30s1.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "31a",
+   "start": 733.246,
+   "dur": 6.081,
+   "type": "foot",
+   "params": {
+    "tag": "ALLIED INTERROGATIONS · 1945"
+   },
+   "media": "media/clips/gr_031a_DM_6480.mp4",
    "aspect": 1.333
   },
   {
    "id": "31b",
+   "start": 739.327,
+   "dur": 6.081,
    "type": "foot",
-   "params": {},
-   "start": 356.934,
-   "dur": 4.453,
-   "media": "media/clips/doctors_en_clip_031b_pharm46mp4_3390_0_56669.mp4",
+   "params": {
+    "tag": "ALLIED OFFICERS IN A LIBERATED CAMP · 1945"
+   },
+   "media": "media/clips/gr_031b_DM_2772.mp4",
    "aspect": 1.333
   },
   {
    "id": "31c",
+   "start": 745.409,
+   "dur": 6.081,
    "type": "foot",
-   "params": {},
-   "start": 361.387,
-   "dur": 4.454,
-   "media": "media/clips/doctors_en_clip_031c_pharm46mp4_1555_0_56669.mp4",
+   "params": {
+    "tag": "ALLIED INTERROGATIONS · 1945"
+   },
+   "media": "media/clips/gr_031c_DM_6542.mp4",
    "aspect": 1.333
   },
   {
-   "id": 32,
-   "type": "card",
+   "id": "32a",
+   "start": 751.49,
+   "dur": 9.318,
+   "type": "photo",
    "params": {
-    "title": "Lydia Timashuk",
-    "sub": "cardiologist, Kremlin hospital"
+    "cap": "IRMA GRESE",
+    "orig": "Celle, 8 August 1945",
+    "sub": "Sgt J. Silverside, No 5 AFPU · IWM BU 9700 (PD-UKGov)"
    },
-   "start": 365.841,
-   "dur": 8.22,
-   "aspect": 1.5
+   "media": "media/photos/gr_mug.jpg",
+   "aspect": 0.979
   },
   {
-   "id": 33,
-   "type": "map",
+   "id": "32b",
+   "start": 760.808,
+   "dur": 9.318,
+   "type": "foot",
    "params": {
-    "v": "valdai_1948"
+    "tag": "ALLIED INTERROGATIONS · 1945"
    },
-   "start": 374.061,
-   "dur": 8.3
+   "media": "media/clips/gr_032b_DM_6680.mp4",
+   "aspect": 1.333
   },
   {
-   "id": 34,
-   "type": "card",
+   "id": "33a",
+   "start": 770.127,
+   "dur": 7.542,
+   "type": "photo",
    "params": {
-    "title": "Andrei Zhdanov",
-    "sub": "52 years old"
+    "cap": "IRMA GRESE AND JOSEF KRAMER",
+    "orig": "Celle, 8 August 1945",
+    "sub": "Sgt J. Silverside, No 5 AFPU · IWM BU 9745 (PD-UKGov)"
    },
-   "start": 382.361,
-   "dur": 10.3,
-   "aspect": 1.5
+   "media": "media/photos/gr_gk.jpg",
+   "aspect": 0.976
   },
   {
-   "id": 35,
-   "type": "card",
+   "id": "33b",
+   "start": 777.668,
+   "dur": 7.542,
+   "type": "photo",
    "params": {
-    "title": "The electrocardiogram",
-    "sub": "Timashuk's reading: a heart attack"
+    "closeup": "1"
    },
-   "start": 392.661,
-   "dur": 4.26,
-   "aspect": 1.5
+   "media": "media/photos/gr_gk.jpg",
+   "aspect": 0.976
+  },
+  {
+   "id": "34a",
+   "start": 785.21,
+   "dur": 6.124,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN TOWN · 1945"
+   },
+   "media": "media/clips/gr_034a_YJ_4789.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "34b",
+   "start": 791.334,
+   "dur": 4.899,
+   "type": "foot",
+   "params": {
+    "tag": "THE ACCUSED ARRIVE · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_034b_UN_3742.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "34c",
+   "start": 796.234,
+   "dur": 6.124,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_034c_UN_4032.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "35a",
+   "start": 802.358,
+   "dur": 5.397,
+   "type": "foot",
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_035a_RV_3549.mp4",
+   "aspect": 1.499
   },
   {
    "id": "35b",
+   "start": 807.755,
+   "dur": 5.397,
    "type": "foot",
-   "params": {},
-   "start": 396.921,
-   "dur": 4.26,
-   "media": "media/clips/doctors_en_clip_035b_pharm46mp4_780_0_56669.mp4",
-   "aspect": 1.333
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_035b_RV_3320.mp4",
+   "aspect": 1.499
   },
   {
    "id": "35c",
+   "start": 813.152,
+   "dur": 5.397,
    "type": "foot",
-   "params": {},
-   "start": 401.181,
-   "dur": 4.26,
-   "media": "media/clips/doctors_en_clip_035c_pharm46mp4_2970_0_56669.mp4",
-   "aspect": 1.333
+   "params": {
+    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
+   },
+   "media": "media/clips/gr_035c_RV_789.mp4",
+   "aspect": 1.531
   },
   {
-   "id": 36,
+   "id": "35d",
+   "start": 818.549,
+   "dur": 5.397,
    "type": "foot",
-   "params": {},
-   "start": 405.441,
-   "dur": 3.073,
-   "media": "media/clips/doctors_en_clip_036_pharm46mp4_3895_0_56669.mp4",
-   "aspect": 1.336
+   "params": {
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
+   },
+   "media": "media/clips/gr_035d_CRT_300.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "36a",
+   "start": 823.946,
+   "dur": 4.869,
+   "type": "num",
+   "params": {
+    "n": "45",
+    "s": "ACCUSED IN THE DOCK"
+   }
   },
   {
    "id": "36b",
+   "start": 828.815,
+   "dur": 3.895,
    "type": "foot",
-   "params": {},
-   "start": 408.514,
-   "dur": 3.073,
-   "media": "media/clips/doctors_en_clip_036b_pharm46mp4_3030_0_56669.mp4",
-   "aspect": 1.333
+   "params": {
+    "tag": "JOSEF KRAMER (No. 1) · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_036b_UN_4212.mp4",
+   "aspect": 1.485
   },
   {
    "id": "36c",
+   "start": 832.71,
+   "dur": 3.895,
    "type": "foot",
-   "params": {},
-   "start": 411.587,
-   "dur": 3.074,
-   "media": "media/clips/doctors_en_clip_036c_pharm46mp4_3895_0_56669.mp4",
-   "aspect": 1.336
+   "params": {
+    "tag": "THE ACCUSED · LÜNEBURG, 1945"
+   },
+   "media": "media/clips/gr_036c_UN_3832.mp4",
+   "aspect": 1.485
   },
   {
-   "id": 37,
-   "type": "card",
+   "id": "36d",
+   "start": 836.606,
+   "dur": 4.869,
+   "type": "foot",
    "params": {
-    "title": "The letter",
-    "sub": "to General Nikolai Vlasik, head of Stalin's bodyguard"
+    "tag": "THE WOMEN ACCUSED · LÜNEBURG, 1945"
    },
-   "start": 414.661,
-   "dur": 4.867,
-   "aspect": 1.5
+   "media": "media/clips/gr_036d_UN_3892.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "36e",
+   "start": 841.475,
+   "dur": 4.869,
+   "type": "foot",
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_036e_RV_3600.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "37a",
+   "start": 846.344,
+   "dur": 6.987,
+   "type": "photo",
+   "params": {
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
+   },
+   "media": "media/photos/gr_lr018.png",
+   "aspect": 0.607
   },
   {
    "id": "37b",
+   "start": 853.331,
+   "dur": 6.987,
    "type": "foot",
-   "params": {},
-   "start": 419.528,
-   "dur": 4.867,
-   "media": "media/clips/doctors_en_clip_037b_pharm46mp4_3420_0_56669.mp4",
-   "aspect": 1.333
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_037b_RV_3650.mp4",
+   "aspect": 1.499
   },
   {
    "id": "37c",
+   "start": 860.318,
+   "dur": 6.987,
    "type": "foot",
-   "params": {},
-   "start": 424.395,
-   "dur": 4.866,
-   "media": "media/clips/doctors_en_clip_037c_pharm46mp4_3390_0_56669.mp4",
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_037c_RV_1760.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "38a",
+   "start": 867.305,
+   "dur": 7.135,
+   "type": "quote",
+   "params": {
+    "text": "...were together concerned as parties to the ill-treatment...",
+    "who": "The charge, Belsen trial, 1945"
+   }
+  },
+  {
+   "id": "38b",
+   "start": 874.44,
+   "dur": 7.135,
+   "type": "foot",
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_038b_RV_3960.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "38c",
+   "start": 881.575,
+   "dur": 7.135,
+   "type": "foot",
+   "params": {
+    "tag": "LIBERATED PRISONERS · 1945"
+   },
+   "media": "media/clips/gr_038c_DM_1652.mp4",
    "aspect": 1.333
   },
   {
-   "id": 38,
-   "type": "card",
+   "id": "39a",
+   "start": 888.71,
+   "dur": 7.179,
+   "type": "quote",
    "params": {
-    "title": "31 August 1948",
-    "sub": "Zhdanov dies"
-   },
-   "start": 429.261,
-   "dur": 5.57,
-   "aspect": 1.5
-  },
-  {
-   "id": 39,
-   "type": "card",
-   "params": {
-    "title": "Forwarded",
-    "sub": "to Pyotr Yegorov"
-   },
-   "start": 434.831,
-   "dur": 4.477,
-   "aspect": 1.5
+    "text": "We are not, of course, concerned in this trial with atrocities by Germans against Germans.",
+    "who": "The prosecutor, Col. T. M. Backhouse"
+   }
   },
   {
    "id": "39b",
+   "start": 895.889,
+   "dur": 7.179,
    "type": "foot",
-   "params": {},
-   "start": 439.308,
-   "dur": 4.477,
-   "media": "media/clips/doctors_en_clip_039b_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_039b_RV_1831.mp4",
+   "aspect": 1.499
   },
   {
    "id": "39c",
-   "type": "foot",
-   "params": {},
-   "start": 443.785,
-   "dur": 4.476,
-   "media": "media/clips/doctors_en_clip_039c_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 40,
-   "type": "card",
+   "start": 903.067,
+   "dur": 7.179,
+   "type": "photo",
    "params": {
-    "title": "Remember that letter",
-    "sub": ""
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
    },
-   "start": 448.261,
-   "dur": 8.66,
-   "aspect": 1.5
+   "media": "media/photos/gr_lr022.png",
+   "aspect": 0.607
   },
   {
-   "id": 41,
-   "type": "card",
-   "params": {
-    "title": "49 days left",
-    "sub": "15 January 1953"
-   },
-   "start": 456.921,
-   "dur": 2.75,
-   "aspect": 1.5
-  },
-  {
-   "id": 42,
+   "id": "40a",
+   "start": 910.246,
+   "dur": 5.73,
    "type": "foot",
-   "params": {},
-   "start": 459.671,
-   "dur": 4.78,
-   "media": "media/clips/doctors_en_clip_042_mayday58mp4_6940_0_95187.mp4",
-   "aspect": 1.475
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_040a_A_3067.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "40b",
+   "start": 915.976,
+   "dur": 5.73,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_040b_A_1620.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "40c",
+   "start": 921.707,
+   "dur": 5.73,
+   "type": "photo",
+   "params": {
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
+   },
+   "media": "media/photos/gr_lr023.png",
+   "aspect": 0.607
+  },
+  {
+   "id": "40d",
+   "start": 927.437,
+   "dur": 5.73,
+   "type": "foot",
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_040d_A_630.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "41a",
+   "start": 933.167,
+   "dur": 6.109,
+   "type": "foot",
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_041a_RV_4032.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "41b",
+   "start": 939.276,
+   "dur": 6.109,
+   "type": "foot",
+   "params": {
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
+   },
+   "media": "media/clips/gr_041b_CRT_510.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "41c",
+   "start": 945.385,
+   "dur": 6.109,
+   "type": "foot",
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_041c_RV_1904.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "41d",
+   "start": 951.493,
+   "dur": 6.109,
+   "type": "foot",
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_041d_RV_3400.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "42a",
+   "start": 957.602,
+   "dur": 6.9,
+   "type": "foot",
+   "params": {
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
+   },
+   "media": "media/clips/gr_042a_CRT_30.mp4",
+   "aspect": 1.468
   },
   {
    "id": "42b",
+   "start": 964.502,
+   "dur": 6.9,
    "type": "foot",
-   "params": {},
-   "start": 464.451,
-   "dur": 4.78,
-   "media": "media/clips/doctors_en_clip_042b_mayday58mp4_4920_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
+   },
+   "media": "media/clips/gr_042b_RV_1000.mp4",
+   "aspect": 1.499
   },
   {
    "id": "42c",
+   "start": 971.402,
+   "dur": 6.9,
    "type": "foot",
-   "params": {},
-   "start": 469.231,
-   "dur": 4.78,
-   "media": "media/clips/doctors_en_clip_042c_mayday58mp4_7000_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
+   },
+   "media": "media/clips/gr_042c_RV_3840.mp4",
+   "aspect": 1.499
   },
   {
-   "id": 43,
-   "type": "card",
+   "id": "43a",
+   "start": 978.302,
+   "dur": 7.37,
+   "type": "photo",
    "params": {
-    "title": "Built by interrogators",
-    "sub": "over more than two years"
+    "closeup": "1"
    },
-   "start": 474.011,
-   "dur": 5.34,
-   "aspect": 1.5
+   "media": "media/photos/gr_bunks.jpg",
+   "aspect": 1.457
   },
   {
    "id": "43b",
+   "start": 985.672,
+   "dur": 7.37,
    "type": "foot",
-   "params": {},
-   "start": 479.351,
-   "dur": 5.34,
-   "media": "media/clips/doctors_en_clip_043b_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "LIBERATED PRISONERS RECEIVE MEDICAL CARE · 1945"
+   },
+   "media": "media/clips/gr_043b_DM_2400.mp4",
+   "aspect": 1.333
   },
   {
-   "id": 44,
-   "type": "card",
+   "id": "43c",
+   "start": 993.043,
+   "dur": 7.37,
+   "type": "foot",
    "params": {
-    "title": "November 1950",
-    "sub": "Yakov Etinger arrested"
+    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "start": 484.691,
-   "dur": 8.695,
-   "aspect": 1.5
+   "media": "media/clips/gr_043c_DM_3040.mp4",
+   "aspect": 1.333
   },
   {
-   "id": 45,
-   "type": "card",
+   "id": "44a",
+   "start": 1000.413,
+   "dur": 9.109,
+   "type": "foot",
    "params": {
-    "title": "Yakov Etinger",
-    "sub": "heart specialist, Moscow"
+    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "start": 493.386,
-   "dur": 5.182,
-   "aspect": 1.5
+   "media": "media/clips/gr_044a_DM_3115.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "44b",
+   "start": 1009.522,
+   "dur": 9.109,
+   "type": "photo",
+   "params": {
+    "cap": "BERGEN-BELSEN",
+    "orig": "April 1945",
+    "sub": "Harry S. Truman Library"
+   },
+   "media": "media/photos/gr_shoes.jpg",
+   "aspect": 1.455
+  },
+  {
+   "id": "45a",
+   "start": 1018.631,
+   "dur": 6.691,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_045a_A_3885.mp4",
+   "aspect": 1.506
   },
   {
    "id": "45b",
-   "type": "foot",
-   "params": {},
-   "start": 498.568,
-   "dur": 5.182,
-   "media": "media/clips/doctors_en_clip_045b_pharm46mp4_3090_0_56669.mp4",
-   "aspect": 1.333
+   "start": 1025.322,
+   "dur": 6.691,
+   "type": "say",
+   "params": {
+    "t": "DORA SZAFRAN · WITNESS"
+   }
   },
   {
    "id": "45c",
+   "start": 1032.013,
+   "dur": 6.691,
    "type": "foot",
-   "params": {},
-   "start": 503.75,
-   "dur": 5.181,
-   "media": "media/clips/doctors_en_clip_045c_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_045c_A_688.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 46,
-   "type": "card",
+   "id": "46a",
+   "start": 1038.704,
+   "dur": 6.708,
+   "type": "foot",
    "params": {
-    "title": "Mikhail Ryumin",
-    "sub": "MGB interrogator"
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "start": 508.931,
-   "dur": 6.088,
-   "aspect": 1.5
+   "media": "media/clips/gr_046a_A_1679.mp4",
+   "aspect": 1.506
   },
   {
    "id": "46b",
-   "type": "foot",
-   "params": {},
-   "start": 515.019,
-   "dur": 6.088,
-   "media": "media/clips/doctors_en_clip_046b_mayday58mp4_3600_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1045.412,
+   "dur": 6.708,
+   "type": "say",
+   "params": {
+    "t": "HANKA ROZENWAYG · WITNESS"
+   }
   },
   {
    "id": "46c",
+   "start": 1052.121,
+   "dur": 6.708,
    "type": "foot",
-   "params": {},
-   "start": 521.107,
-   "dur": 6.087,
-   "media": "media/clips/doctors_en_clip_046c_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
+   "params": {
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_046c_A_3953.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 47,
-   "type": "card",
+   "id": "47a",
+   "start": 1058.829,
+   "dur": 6.403,
+   "type": "foot",
    "params": {
-    "title": "Dozens of interrogations",
-    "sub": "many of them at night"
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "start": 527.194,
-   "dur": 4.357,
-   "aspect": 1.5
+   "media": "media/clips/gr_047a_A_2000.mp4",
+   "aspect": 1.506
   },
   {
    "id": "47b",
-   "type": "foot",
-   "params": {},
-   "start": 531.551,
-   "dur": 4.357,
-   "media": "media/clips/doctors_en_clip_047b_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1065.232,
+   "dur": 6.403,
+   "type": "say",
+   "params": {
+    "t": "EDITH TRIEGER · SWORN STATEMENT"
+   }
   },
   {
    "id": "47c",
+   "start": 1071.634,
+   "dur": 6.403,
    "type": "foot",
-   "params": {},
-   "start": 535.908,
-   "dur": 4.356,
-   "media": "media/clips/doctors_en_clip_047c_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_047c_A_4200.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 48,
-   "type": "card",
+   "id": "47d",
+   "start": 1078.037,
+   "dur": 6.403,
+   "type": "foot",
    "params": {
-    "title": "2 March 1951",
-    "sub": "Etinger dies in his cell"
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "start": 540.264,
-   "dur": 6.92,
-   "aspect": 1.5
+   "media": "media/clips/gr_047d_A_4022.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 49,
-   "type": "card",
+   "id": "48a",
+   "start": 1084.44,
+   "dur": 6.377,
+   "type": "foot",
    "params": {
-    "title": "A dead man",
-    "sub": "cannot sign anything"
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "start": 547.184,
-   "dur": 6.26,
-   "aspect": 1.5
+   "media": "media/clips/gr_048a_A_2065.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "48b",
+   "start": 1090.817,
+   "dur": 6.377,
+   "type": "say",
+   "params": {
+    "t": "HELENA KOPPER · HERSELF IN THE DOCK"
+   }
+  },
+  {
+   "id": "48c",
+   "start": 1097.193,
+   "dur": 6.377,
+   "type": "foot",
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_048c_A_4265.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "48d",
+   "start": 1103.57,
+   "dur": 6.377,
+   "type": "foot",
+   "params": {
+    "tag": "WOMEN PRISONERS AT LIBERATION · 1945"
+   },
+   "media": "media/clips/gr_048d_DM_1520.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "49a",
+   "start": 1109.947,
+   "dur": 7.229,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
+   },
+   "media": "media/clips/gr_049a_RV_1070.mp4",
+   "aspect": 1.499
   },
   {
    "id": "49b",
+   "start": 1117.175,
+   "dur": 7.229,
    "type": "foot",
-   "params": {},
-   "start": 553.444,
-   "dur": 6.26,
-   "media": "media/clips/doctors_en_clip_049b_mayday58mp4_9560_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
+   },
+   "media": "media/clips/gr_049b_CRT_120.mp4",
+   "aspect": 1.468
   },
   {
-   "id": 50,
-   "type": "card",
+   "id": "50a",
+   "start": 1124.404,
+   "dur": 6.383,
+   "type": "say",
    "params": {
-    "title": "48 days left",
-    "sub": "16 January 1953"
-   },
-   "start": 559.704,
-   "dur": 2.73,
-   "aspect": 1.5
+    "t": "WRITTEN STATEMENT: 1942 TO 1944"
+   }
   },
   {
-   "id": 51,
-   "type": "card",
+   "id": "50b",
+   "start": 1130.787,
+   "dur": 6.383,
+   "type": "foot",
    "params": {
-    "title": "2 July 1951",
-    "sub": "Ryumin writes to Stalin"
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "start": 562.434,
-   "dur": 5.41,
-   "aspect": 1.5
+   "media": "media/clips/gr_050b_CRT_193.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "50c",
+   "start": 1137.17,
+   "dur": 6.383,
+   "type": "say",
+   "params": {
+    "t": "IN THE WITNESS BOX: SEVEN MONTHS"
+   }
+  },
+  {
+   "id": "50d",
+   "start": 1143.553,
+   "dur": 6.383,
+   "type": "foot",
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_050d_A_4330.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "51a",
+   "start": 1149.936,
+   "dur": 6.621,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_051a_A_2230.mp4",
+   "aspect": 1.506
   },
   {
    "id": "51b",
+   "start": 1156.557,
+   "dur": 6.621,
    "type": "foot",
-   "params": {},
-   "start": 567.844,
-   "dur": 5.41,
-   "media": "media/clips/doctors_en_clip_051b_pharm46mp4_1555_0_56669.mp4",
-   "aspect": 1.333
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_051b_RV_2160.mp4",
+   "aspect": 1.499
   },
   {
-   "id": 52,
-   "type": "card",
+   "id": "51c",
+   "start": 1163.179,
+   "dur": 6.621,
+   "type": "foot",
    "params": {
-    "title": "Viktor Abakumov",
-    "sub": "Minister of State Security"
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "start": 573.254,
-   "dur": 5.247,
-   "aspect": 1.5
+   "media": "media/clips/gr_051c_A_4396.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "52a",
+   "start": 1169.8,
+   "dur": 7.867,
+   "type": "foot",
+   "params": {
+    "tag": "ALLIED INTERROGATIONS · 1945"
+   },
+   "media": "media/clips/gr_052a_DM_6774.mp4",
+   "aspect": 1.333
   },
   {
    "id": "52b",
-   "type": "foot",
-   "params": {},
-   "start": 578.501,
-   "dur": 5.247,
-   "media": "media/clips/doctors_en_clip_052b_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1177.667,
+   "dur": 7.867,
+   "type": "say",
+   "params": {
+    "t": "VOLKENRATH: SHE NEVER SAW HER WITH A DOG"
+   }
   },
   {
    "id": "52c",
-   "type": "foot",
-   "params": {},
-   "start": 583.748,
-   "dur": 5.246,
-   "media": "media/clips/doctors_en_clip_052c_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1185.533,
+   "dur": 7.867,
+   "type": "photo",
+   "params": {
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
+   },
+   "media": "media/photos/gr_lr055.png",
+   "aspect": 0.607
   },
   {
-   "id": 53,
-   "type": "card",
+   "id": "53a",
+   "start": 1193.4,
+   "dur": 7.346,
+   "type": "quote",
    "params": {
-    "title": "A junior officer",
-    "sub": "against the head of the secret police"
-   },
-   "start": 588.994,
-   "dur": 4.767,
-   "aspect": 1.5
+    "text": "She discharged her duties very seriously and very well.",
+    "who": "Josef Kramer, in evidence, as the court record gives it"
+   }
   },
   {
    "id": "53b",
+   "start": 1200.746,
+   "dur": 7.346,
    "type": "foot",
-   "params": {},
-   "start": 593.761,
-   "dur": 4.767,
-   "media": "media/clips/doctors_en_clip_053b_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "53c",
-   "type": "foot",
-   "params": {},
-   "start": 598.528,
-   "dur": 4.766,
-   "media": "media/clips/doctors_en_clip_053c_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 54,
-   "type": "card",
    "params": {
-    "title": "Abakumov arrested",
-    "sub": "July 1951"
+    "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "start": 603.294,
-   "dur": 5.36,
-   "aspect": 1.5
+   "media": "media/clips/gr_053b_RV_3910.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "54a",
+   "start": 1208.092,
+   "dur": 5.847,
+   "type": "foot",
+   "params": {
+    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_054a_A_5120.mp4",
+   "aspect": 1.506
   },
   {
    "id": "54b",
+   "start": 1213.939,
+   "dur": 5.847,
    "type": "foot",
-   "params": {},
-   "start": 608.654,
-   "dur": 5.36,
-   "media": "media/clips/doctors_en_clip_054b_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_054b_A_1229.mp4",
+   "aspect": 1.506
   },
   {
    "id": "54c",
+   "start": 1219.787,
+   "dur": 5.847,
    "type": "foot",
-   "params": {},
-   "start": 614.014,
-   "dur": 5.36,
-   "media": "media/clips/doctors_en_clip_054c_mayday58mp4_3540_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_054c_A_5179.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 55,
-   "type": "card",
+   "id": "54d",
+   "start": 1225.634,
+   "dur": 5.847,
+   "type": "foot",
    "params": {
-    "title": "Semyon Ignatiev",
-    "sub": "new Minister of State Security, August 1951"
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "start": 619.374,
-   "dur": 4.205,
-   "aspect": 1.5
+   "media": "media/clips/gr_054d_A_4480.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "55a",
+   "start": 1231.482,
+   "dur": 7.222,
+   "type": "foot",
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_055a_RV_2227.mp4",
+   "aspect": 1.499
   },
   {
    "id": "55b",
-   "type": "foot",
-   "params": {},
-   "start": 623.579,
-   "dur": 4.205,
-   "media": "media/clips/doctors_en_clip_055b_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1238.704,
+   "dur": 7.222,
+   "type": "say",
+   "params": {
+    "t": "7 OCTOBER 1945: SHE TURNS 22"
+   }
   },
   {
    "id": "55c",
+   "start": 1245.927,
+   "dur": 7.222,
    "type": "foot",
-   "params": {},
-   "start": 627.784,
-   "dur": 4.205,
-   "media": "media/clips/doctors_en_clip_055c_mayday58mp4_7200_0_95187.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "55d",
-   "type": "foot",
-   "params": {},
-   "start": 631.989,
-   "dur": 4.205,
-   "media": "media/clips/doctors_en_clip_055d_mayday58mp4_7250_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 56,
-   "type": "card",
    "params": {
-    "title": "The protectors",
-    "sub": "could not be trusted"
+    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "start": 636.194,
-   "dur": 5.08,
-   "aspect": 1.5
+   "media": "media/clips/gr_055c_RV_1400.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "56a",
+   "start": 1253.149,
+   "dur": 6.497,
+   "type": "photo",
+   "params": {
+    "closeup": "1"
+   },
+   "media": "media/photos/gr_gk.jpg",
+   "aspect": 0.976
   },
   {
    "id": "56b",
-   "type": "photo",
-   "params": {},
-   "start": 641.274,
-   "dur": 5.08,
-   "media": "media/photos/056b_cm_stalin_potsdam45.jpg",
-   "aspect": 1.282
-  },
-  {
-   "id": "56c",
+   "start": 1259.646,
+   "dur": 6.497,
    "type": "foot",
-   "params": {},
-   "start": 646.354,
-   "dur": 5.08,
-   "media": "media/clips/doctors_en_clip_056c_maymoscow45m_642_0_58412.mp4",
-   "aspect": 1.485
+   "params": {
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
+   },
+   "media": "media/clips/gr_056b_CRT_259.mp4",
+   "aspect": 1.468
   },
   {
-   "id": 57,
-   "type": "card",
+   "id": "57a",
+   "start": 1266.143,
+   "dur": 6.004,
+   "type": "say",
    "params": {
-    "title": "Stalin, 1952",
-    "sub": "high blood pressure, signs of small strokes"
-   },
-   "start": 651.434,
-   "dur": 4.613,
-   "aspect": 1.5
+    "t": "SHE DENIED ALMOST EVERY STORY"
+   }
   },
   {
    "id": "57b",
+   "start": 1272.147,
+   "dur": 6.004,
    "type": "foot",
-   "params": {},
-   "start": 656.047,
-   "dur": 4.613,
-   "media": "media/clips/doctors_en_clip_057b_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_057b_A_5239.mp4",
+   "aspect": 1.506
   },
   {
    "id": "57c",
+   "start": 1278.151,
+   "dur": 6.004,
    "type": "foot",
-   "params": {},
-   "start": 660.66,
-   "dur": 4.614,
-   "media": "media/clips/doctors_en_clip_057c_maymoscow45m_642_0_58412.mp4",
-   "aspect": 1.485
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_057c_A_5000.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 58,
-   "type": "card",
+   "id": "57d",
+   "start": 1284.156,
+   "dur": 6.004,
+   "type": "foot",
    "params": {
-    "title": "General Nikolai Vlasik",
-    "sub": "dismissed spring 1952, arrested December 1952"
+    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
    },
-   "start": 665.274,
-   "dur": 4.553,
-   "aspect": 1.5
+   "media": "media/clips/gr_057d_A_5301.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "58a",
+   "start": 1290.16,
+   "dur": 5.646,
+   "type": "say",
+   "params": {
+    "t": "BUT SHE ADMITTED THINGS"
+   }
   },
   {
    "id": "58b",
+   "start": 1295.806,
+   "dur": 5.646,
    "type": "foot",
-   "params": {},
-   "start": 669.827,
-   "dur": 4.553,
-   "media": "media/clips/doctors_en_clip_058b_mayday58mp4_4980_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_058b_A_5363.mp4",
+   "aspect": 1.506
   },
   {
    "id": "58c",
+   "start": 1301.453,
+   "dur": 5.646,
    "type": "foot",
-   "params": {},
-   "start": 674.38,
-   "dur": 4.554,
-   "media": "media/clips/doctors_en_clip_058c_mayday58mp4_5040_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_058c_A_5061.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 59,
-   "type": "card",
+   "id": "59a",
+   "start": 1307.099,
+   "dur": 5.828,
+   "type": "foot",
    "params": {
-    "title": "October 1952",
-    "sub": "the 19th Party Congress"
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "start": 678.934,
-   "dur": 5.325,
-   "aspect": 1.5
+   "media": "media/clips/gr_059a_A_902.mp4",
+   "aspect": 1.506
   },
   {
    "id": "59b",
-   "type": "photo",
-   "params": {},
-   "start": 684.259,
-   "dur": 5.325,
-   "media": "media/photos/059b_cm_polina36.jpg",
-   "aspect": 0.705
+   "start": 1312.927,
+   "dur": 5.828,
+   "type": "say",
+   "params": {
+    "t": "A WHIP. A STICK."
+   }
   },
   {
    "id": "59c",
+   "start": 1318.755,
+   "dur": 5.828,
    "type": "foot",
-   "params": {},
-   "start": 689.584,
-   "dur": 5.325,
-   "media": "media/clips/doctors_en_clip_059c_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_059c_A_3460.mp4",
+   "aspect": 1.506
   },
   {
    "id": "59d",
+   "start": 1324.583,
+   "dur": 5.828,
    "type": "foot",
-   "params": {},
-   "start": 694.909,
-   "dur": 5.325,
-   "media": "media/clips/doctors_en_clip_059d_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_059d_A_3560.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 60,
-   "type": "card",
+   "id": "60a",
+   "start": 1330.411,
+   "dur": 6.671,
+   "type": "foot",
    "params": {
-    "title": "46 days left",
-    "sub": "18 January 1953"
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "start": 700.234,
-   "dur": 2.74,
-   "aspect": 1.5
+   "media": "media/clips/gr_060a_CRT_390.mp4",
+   "aspect": 1.468
   },
   {
-   "id": 61,
-   "type": "card",
+   "id": "60b",
+   "start": 1337.082,
+   "dur": 6.671,
+   "type": "say",
    "params": {
-    "title": "1952",
-    "sub": "Timashuk's letter comes back out of the files"
+    "t": "REASONABLE FORCE, OR PART OF A SYSTEM?"
+   }
+  },
+  {
+   "id": "60c",
+   "start": 1343.752,
+   "dur": 6.671,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "start": 702.974,
-   "dur": 5.86,
-   "aspect": 1.5
+   "media": "media/clips/gr_060c_RV_1473.mp4",
+   "aspect": 1.499
+  },
+  {
+   "id": "60d",
+   "start": 1350.422,
+   "dur": 6.671,
+   "type": "foot",
+   "params": {
+    "tag": "THE SS · 1930s"
+   },
+   "media": "media/clips/gr_060d_YJ_4936.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "61a",
+   "start": 1357.093,
+   "dur": 9.88,
+   "type": "photo",
+   "params": {
+    "closeup": "1"
+   },
+   "media": "media/photos/gr_mug.jpg",
+   "aspect": 0.979
   },
   {
    "id": "61b",
-   "type": "foot",
-   "params": {},
-   "start": 708.834,
-   "dur": 5.86,
-   "media": "media/clips/doctors_en_clip_061b_pharm46mp4_3420_0_56669.mp4",
-   "aspect": 1.333
+   "start": 1366.973,
+   "dur": 9.88,
+   "type": "say",
+   "params": {
+    "t": "THE RECORD DOES NOT SAY"
+   }
   },
   {
-   "id": 62,
-   "type": "card",
+   "id": "62a",
+   "start": 1376.853,
+   "dur": 7.45,
+   "type": "foot",
    "params": {
-    "title": "Proof",
-    "sub": "a missed heart attack"
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "start": 714.694,
-   "dur": 5.185,
-   "aspect": 1.5
+   "media": "media/clips/gr_062a_RV_2360.mp4",
+   "aspect": 1.499
   },
   {
    "id": "62b",
+   "start": 1384.303,
+   "dur": 7.45,
    "type": "foot",
-   "params": {},
-   "start": 719.879,
-   "dur": 5.185,
-   "media": "media/clips/doctors_en_clip_062b_pharm46mp4_3150_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "62c",
-   "type": "foot",
-   "params": {},
-   "start": 725.064,
-   "dur": 5.186,
-   "media": "media/clips/doctors_en_clip_062c_pharm46mp4_2890_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 63,
-   "type": "card",
    "params": {
-    "title": "1952",
-    "sub": "Zhdanov's doctors arrested"
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "start": 730.25,
-   "dur": 6.075,
-   "aspect": 1.5
+   "media": "media/clips/gr_062b_CRT_458.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "63a",
+   "start": 1391.753,
+   "dur": 8.796,
+   "type": "photo",
+   "params": {
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
+   },
+   "media": "media/photos/gr_lr133.png",
+   "aspect": 0.607
   },
   {
    "id": "63b",
+   "start": 1400.549,
+   "dur": 8.796,
+   "type": "quote",
+   "params": {
+    "text": "dangerous material",
+    "who": "The Judge Advocate, on the sworn statements"
+   }
+  },
+  {
+   "id": "64a",
+   "start": 1409.345,
+   "dur": 6.43,
    "type": "foot",
-   "params": {},
-   "start": 736.325,
-   "dur": 6.075,
-   "media": "media/clips/doctors_en_clip_063b_pharm46mp4_3510_0_56669.mp4",
+   "params": {
+    "tag": "NAZI PARTY RALLY · 1930s"
+   },
+   "media": "media/clips/gr_064a_YJ_5760.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "64b",
+   "start": 1415.775,
+   "dur": 6.43,
+   "type": "foot",
+   "params": {
+    "tag": "NAZI PARTY RALLY · 1930s"
+   },
+   "media": "media/clips/gr_064b_NS1_1496.mp4",
    "aspect": 1.333
   },
   {
-   "id": 64,
-   "type": "card",
+   "id": "64c",
+   "start": 1422.204,
+   "dur": 6.43,
+   "type": "foot",
    "params": {
-    "title": "Autumn 1952",
-    "sub": "Professor Vladimir Vinogradov arrested"
+    "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "start": 742.4,
-   "dur": 9.16,
-   "aspect": 1.5
+   "media": "media/clips/gr_064c_YJ_5825.mp4",
+   "aspect": 1.778
   },
   {
-   "id": 65,
-   "type": "card",
+   "id": "65a",
+   "start": 1428.634,
+   "dur": 6.944,
+   "type": "photo",
    "params": {
-    "title": "Vladimir Vinogradov",
-    "sub": "one of Stalin's own doctors"
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
    },
-   "start": 751.56,
-   "dur": 6.18,
-   "aspect": 1.5
+   "media": "media/photos/gr_lr134.png",
+   "aspect": 0.607
   },
   {
-   "id": 66,
-   "type": "card",
+   "id": "65b",
+   "start": 1435.578,
+   "dur": 6.944,
+   "type": "quote",
    "params": {
-    "title": "Work less?",
-    "sub": "a story we cannot confirm"
+    "text": "...mere presence on the staff... was not of itself enough.",
+    "who": "The Judge Advocate, summing up"
+   }
+  },
+  {
+   "id": "65c",
+   "start": 1442.521,
+   "dur": 6.944,
+   "type": "foot",
+   "params": {
+    "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "start": 757.74,
-   "dur": 5.65,
-   "aspect": 1.5
+   "media": "media/clips/gr_065c_NS1_1562.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "66a",
+   "start": 1449.465,
+   "dur": 5.711,
+   "type": "foot",
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_066a_RV_2435.mp4",
+   "aspect": 1.499
   },
   {
    "id": "66b",
+   "start": 1455.175,
+   "dur": 5.711,
    "type": "foot",
-   "params": {},
-   "start": 763.39,
-   "dur": 5.65,
-   "media": "media/clips/doctors_en_clip_066b_maymoscow45m_718_0_58412.mp4",
-   "aspect": 1.485
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_066b_A_3660.mp4",
+   "aspect": 1.506
   },
   {
    "id": "66c",
+   "start": 1460.886,
+   "dur": 5.711,
    "type": "foot",
-   "params": {},
-   "start": 769.04,
-   "dur": 5.65,
-   "media": "media/clips/doctors_en_clip_066c_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_066c_RV_1640.mp4",
+   "aspect": 1.499
   },
   {
    "id": "66d",
+   "start": 1466.597,
+   "dur": 5.711,
    "type": "foot",
-   "params": {},
-   "start": 774.69,
-   "dur": 5.65,
-   "media": "media/clips/doctors_en_clip_066d_mayday58mp4_3600_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+   },
+   "media": "media/clips/gr_066d_A_3718.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 67,
-   "type": "card",
+   "id": "67a",
+   "start": 1472.307,
+   "dur": 5.664,
+   "type": "num",
    "params": {
-    "title": "“Beat, beat, and beat again”",
-    "sub": "Khrushchev, secret speech, 1956"
-   },
-   "start": 780.34,
-   "dur": 5.092,
-   "aspect": 1.5
+    "n": "30",
+    "s": "GUILTY"
+   }
   },
   {
    "id": "67b",
-   "type": "foot",
-   "params": {},
-   "start": 785.432,
-   "dur": 5.092,
-   "media": "media/clips/doctors_en_clip_067b_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1477.971,
+   "dur": 5.664,
+   "type": "num",
+   "params": {
+    "n": "14",
+    "s": "ACQUITTED"
+   }
   },
   {
    "id": "67c",
+   "start": 1483.634,
+   "dur": 5.664,
    "type": "foot",
-   "params": {},
-   "start": 790.524,
-   "dur": 5.092,
-   "media": "media/clips/doctors_en_clip_067c_mayday58mp4_7300_0_95187.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "67d",
-   "type": "foot",
-   "params": {},
-   "start": 795.616,
-   "dur": 5.092,
-   "media": "media/clips/doctors_en_clip_067d_mayday58mp4_9560_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "67e",
-   "type": "foot",
-   "params": {},
-   "start": 800.708,
-   "dur": 5.092,
-   "media": "media/clips/doctors_en_clip_067e_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 68,
-   "type": "card",
    "params": {
-    "title": "Confessions",
-    "sub": "by the end of 1952"
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "start": 805.8,
-   "dur": 5.22,
-   "aspect": 1.5
+   "media": "media/clips/gr_067c_CRT_570.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "68a",
+   "start": 1489.298,
+   "dur": 6.534,
+   "type": "photo",
+   "params": {
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
+   },
+   "media": "media/photos/gr_lr135.png",
+   "aspect": 0.607
   },
   {
    "id": "68b",
+   "start": 1495.832,
+   "dur": 6.534,
    "type": "foot",
-   "params": {},
-   "start": 811.02,
-   "dur": 5.22,
-   "media": "media/clips/doctors_en_clip_068b_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_068b_RV_1698.mp4",
+   "aspect": 1.499
   },
   {
    "id": "68c",
+   "start": 1502.366,
+   "dur": 6.534,
    "type": "foot",
-   "params": {},
-   "start": 816.24,
-   "dur": 5.22,
-   "media": "media/clips/doctors_en_clip_068c_mayday58mp4_3540_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+   },
+   "media": "media/clips/gr_068c_RV_2300.mp4",
+   "aspect": 1.499
   },
   {
-   "id": 69,
-   "type": "card",
+   "id": "69a",
+   "start": 1508.9,
+   "dur": 7.614,
+   "type": "photo",
    "params": {
-    "title": "12 August 1952",
-    "sub": "13 members of the Jewish Anti-Fascist Committee shot"
+    "tag": "THE FINDINGS · LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
    },
-   "start": 821.46,
-   "dur": 8.693,
-   "aspect": 1.5
+   "media": "media/photos/gr_lr136.png",
+   "aspect": 0.607
   },
   {
    "id": "69b",
-   "type": "photo",
-   "params": {},
-   "start": 830.153,
-   "dur": 8.693,
-   "media": "media/photos/069b_cm_markish49.jpg",
-   "aspect": 1.449
+   "start": 1516.514,
+   "dur": 7.614,
+   "type": "say",
+   "params": {
+    "t": "STRUCK OUT: HANKA ROZENWAYG"
+   }
   },
   {
    "id": "69c",
-   "type": "photo",
-   "params": {},
-   "start": 838.846,
-   "dur": 8.694,
-   "media": "media/photos/069c_cm_feffer_c.jpg",
-   "aspect": 0.652
-  },
-  {
-   "id": 70,
-   "type": "card",
-   "params": {
-    "title": "44 days left",
-    "sub": "20 January 1953"
-   },
-   "start": 847.54,
-   "dur": 2.77,
-   "aspect": 1.5
-  },
-  {
-   "id": 71,
+   "start": 1524.128,
+   "dur": 7.614,
    "type": "foot",
-   "params": {},
-   "start": 850.31,
-   "dur": 4.455,
-   "media": "media/clips/doctors_en_clip_071_mayday58mp4_7060_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_069c_A_3200.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "70a",
+   "start": 1531.742,
+   "dur": 6.674,
+   "type": "say",
+   "params": {
+    "t": "STRUCK OUT: ANNA KIS, SARA KOHN"
+   }
+  },
+  {
+   "id": "70b",
+   "start": 1538.416,
+   "dur": 6.674,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_070b_A_4640.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "70c",
+   "start": 1545.089,
+   "dur": 6.674,
+   "type": "foot",
+   "params": {
+    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
+   },
+   "media": "media/clips/gr_070c_A_1058.mp4",
+   "aspect": 1.506
+  },
+  {
+   "id": "71a",
+   "start": 1551.763,
+   "dur": 9.449,
+   "type": "say",
+   "params": {
+    "t": "NOT THE DOG. NOT ONE NAMED KILLING."
+   }
   },
   {
    "id": "71b",
+   "start": 1561.212,
+   "dur": 9.449,
    "type": "foot",
-   "params": {},
-   "start": 854.765,
-   "dur": 4.455,
-   "media": "media/clips/doctors_en_clip_071b_mayday58mp4_7120_0_95187.mp4",
-   "aspect": 1.475
+   "params": {
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+   },
+   "media": "media/clips/gr_071b_A_4708.mp4",
+   "aspect": 1.506
   },
   {
-   "id": 72,
-   "type": "card",
+   "id": "72a",
+   "start": 1570.661,
+   "dur": 5.977,
+   "type": "photo",
    "params": {
-    "title": "The Order of Lenin",
-    "sub": "for Lydia Timashuk, 20 January 1953"
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
    },
-   "start": 859.22,
-   "dur": 5.225,
-   "aspect": 1.5
+   "media": "media/photos/gr_lr137.png",
+   "aspect": 0.607
   },
   {
    "id": "72b",
+   "start": 1576.638,
+   "dur": 5.977,
    "type": "foot",
-   "params": {},
-   "start": 864.445,
-   "dur": 5.225,
-   "media": "media/clips/doctors_en_clip_072b_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
+   },
+   "media": "media/clips/gr_072b_CRT_628.mp4",
+   "aspect": 1.468
   },
   {
-   "id": 73,
-   "type": "card",
+   "id": "72c",
+   "start": 1582.615,
+   "dur": 5.977,
+   "type": "foot",
    "params": {
-    "title": "A national heroine",
-    "sub": "her name in every newspaper"
+    "tag": "A GERMAN CITY · 1930s"
    },
-   "start": 869.67,
-   "dur": 4.537,
-   "aspect": 1.5
+   "media": "media/clips/gr_072c_HIG1_4320.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "73a",
+   "start": 1588.592,
+   "dur": 8.521,
+   "type": "quote",
+   "params": {
+    "text": "Grese was a girl of only nineteen when she came to the appalling atmosphere of Auschwitz.",
+    "who": "Major L. S. W. Cranfield, her defence officer"
+   }
   },
   {
    "id": "73b",
-   "type": "foot",
-   "params": {},
-   "start": 874.207,
-   "dur": 4.537,
-   "media": "media/clips/doctors_en_clip_073b_pharm46mp4_4620_0_56669.mp4",
-   "aspect": 1.336
+   "start": 1597.113,
+   "dur": 8.521,
+   "type": "photo",
+   "params": {
+    "closeup": "1"
+   },
+   "media": "media/photos/gr_gk.jpg",
+   "aspect": 0.976
   },
   {
-   "id": "73c",
+   "id": "74a",
+   "start": 1605.635,
+   "dur": 8.143,
    "type": "foot",
-   "params": {},
-   "start": 878.744,
-   "dur": 4.536,
-   "media": "media/clips/doctors_en_clip_073c_pharm46mp4_5580_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 74,
-   "type": "foot",
-   "params": {},
-   "start": 883.28,
-   "dur": 4.247,
-   "media": "media/clips/doctors_en_clip_074_pharm46mp4_1200_0_56669.mp4",
-   "aspect": 1.336
+   "params": {
+    "tag": "NUREMBERG · NOVEMBER 1945"
+   },
+   "media": "media/clips/gr_074a_EN_1002.mp4",
+   "aspect": 1.441
   },
   {
    "id": "74b",
+   "start": 1613.778,
+   "dur": 8.143,
    "type": "foot",
-   "params": {},
-   "start": 887.527,
-   "dur": 4.247,
-   "media": "media/clips/doctors_en_clip_074b_pharm46mp4_3570_0_56669.mp4",
-   "aspect": 1.336
+   "params": {
+    "tag": "NAZI PARTY RALLY · 1930s"
+   },
+   "media": "media/clips/gr_074b_NS1_1632.mp4",
+   "aspect": 1.333
   },
   {
-   "id": "74c",
-   "type": "foot",
-   "params": {},
-   "start": 891.774,
-   "dur": 4.246,
-   "media": "media/clips/doctors_en_clip_074c_pharm46mp4_1260_0_56669.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": 75,
-   "type": "foot",
-   "params": {},
-   "start": 896.02,
-   "dur": 4.637,
-   "media": "media/clips/doctors_en_clip_075_mayday58mp4_5100_0_95187.mp4",
-   "aspect": 1.478
+   "id": "75a",
+   "start": 1621.92,
+   "dur": 7.405,
+   "type": "num",
+   "params": {
+    "n": "11",
+    "s": "SENTENCED TO DEATH"
+   }
   },
   {
    "id": "75b",
+   "start": 1629.325,
+   "dur": 7.405,
    "type": "foot",
-   "params": {},
-   "start": 900.657,
-   "dur": 4.637,
-   "media": "media/clips/doctors_en_clip_075b_mayday58mp4_3600_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A US MILITARY COURT · DACHAU, 1945"
+   },
+   "media": "media/clips/gr_075b_CRT_689.mp4",
+   "aspect": 1.468
   },
   {
    "id": "75c",
-   "type": "foot",
-   "params": {},
-   "start": 905.294,
-   "dur": 4.636,
-   "media": "media/clips/doctors_en_clip_075c_mayday58mp4_5160_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1636.73,
+   "dur": 7.405,
+   "type": "say",
+   "params": {
+    "t": "THREE WOMEN AMONG THEM"
+   }
   },
   {
-   "id": 76,
-   "type": "map",
+   "id": "76a",
+   "start": 1644.135,
+   "dur": 8.52,
+   "type": "say",
    "params": {
-    "v": "prague_moscow"
-   },
-   "start": 909.93,
-   "dur": 5.8
+    "t": "HILDE LOBAUER: 10 YEARS"
+   }
   },
   {
    "id": "76b",
-   "type": "foot",
-   "params": {},
-   "start": 915.73,
-   "dur": 5.8,
-   "media": "media/clips/doctors_en_clip_076b_prague45mp4_330_0_58636.mp4",
-   "aspect": 1.475
+   "start": 1652.655,
+   "dur": 8.52,
+   "type": "photo",
+   "params": {
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
+   },
+   "media": "media/photos/gr_lr139.png",
+   "aspect": 0.607
   },
   {
-   "id": 77,
-   "type": "card",
+   "id": "76c",
+   "start": 1661.174,
+   "dur": 8.52,
+   "type": "say",
    "params": {
-    "title": "Rudolf Slánský",
-    "sub": "former general secretary, Czechoslovak Communist Party"
+    "t": "HERTA EHLERT: 15 YEARS"
+   }
+  },
+  {
+   "id": "77a",
+   "start": 1669.694,
+   "dur": 8.012,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · 20 NOVEMBER 1945"
    },
-   "start": 921.53,
-   "dur": 4.22,
-   "aspect": 1.5
+   "media": "media/clips/gr_077a_EN_1175.mp4",
+   "aspect": 1.441
   },
   {
    "id": "77b",
+   "start": 1677.706,
+   "dur": 8.012,
    "type": "foot",
-   "params": {},
-   "start": 925.75,
-   "dur": 4.22,
-   "media": "media/clips/doctors_en_clip_077b_mayday58mp4_5220_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A GERMAN CITY · 1930s"
+   },
+   "media": "media/clips/gr_077b_HIG1_4381.mp4",
+   "aspect": 1.778
   },
   {
-   "id": "77c",
+   "id": "78a",
+   "start": 1685.718,
+   "dur": 5.603,
    "type": "foot",
-   "params": {},
-   "start": 929.97,
-   "dur": 4.22,
-   "media": "media/clips/doctors_en_clip_077c_mayday58mp4_5280_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "NUREMBERG · NOVEMBER 1945"
+   },
+   "media": "media/clips/gr_078a_EN_223.mp4",
+   "aspect": 1.441
   },
   {
-   "id": 78,
-   "type": "card",
+   "id": "78b",
+   "start": 1691.321,
+   "dur": 5.603,
+   "type": "foot",
    "params": {
-    "title": "14 defendants",
-    "sub": "11 of them Jewish"
+    "tag": "NUREMBERG · NOVEMBER 1945"
    },
-   "start": 934.19,
-   "dur": 11.22,
-   "aspect": 1.5
+   "media": "media/clips/gr_078b_EN_320.mp4",
+   "aspect": 1.441
   },
   {
-   "id": 79,
-   "type": "card",
+   "id": "78c",
+   "start": 1696.923,
+   "dur": 5.603,
+   "type": "foot",
    "params": {
-    "title": "Zionists and Western intelligence",
-    "sub": "the charge"
+    "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "start": 945.41,
-   "dur": 5.42,
-   "aspect": 1.5
+   "media": "media/clips/gr_078c_PR2_1040.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "79a",
+   "start": 1702.526,
+   "dur": 7.28,
+   "type": "foot",
+   "params": {
+    "tag": "GERMANY · 1940"
+   },
+   "media": "media/clips/gr_079a_NS2_1200.mp4",
+   "aspect": 1.333
   },
   {
    "id": "79b",
+   "start": 1709.807,
+   "dur": 7.28,
+   "type": "say",
+   "params": {
+    "t": "SENTENCES CONFIRMED"
+   }
+  },
+  {
+   "id": "80a",
+   "start": 1717.087,
+   "dur": 4.723,
    "type": "foot",
-   "params": {},
-   "start": 950.83,
-   "dur": 5.42,
-   "media": "media/clips/doctors_en_clip_079b_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A GERMAN CITY · 1930s"
+   },
+   "media": "media/clips/gr_080a_HIG1_4462.mp4",
+   "aspect": 1.778
   },
   {
-   "id": 80,
-   "type": "card",
+   "id": "80b",
+   "start": 1721.81,
+   "dur": 4.723,
+   "type": "foot",
    "params": {
-    "title": "3 December 1952",
-    "sub": "eleven men hanged in Prague"
+    "tag": "A GERMAN CITY · 1930s"
    },
-   "start": 956.25,
-   "dur": 5.18,
-   "aspect": 1.5
+   "media": "media/clips/gr_080b_HIG1_4511.mp4",
+   "aspect": 1.778
   },
   {
-   "id": 81,
-   "type": "card",
+   "id": "80c",
+   "start": 1726.533,
+   "dur": 4.723,
+   "type": "say",
    "params": {
-    "title": "Soviet advisers",
-    "sub": "helped prepare the trial"
-   },
-   "start": 961.43,
-   "dur": 5.427,
-   "aspect": 1.5
+    "t": "THE HANGMAN: ALBERT PIERREPOINT"
+   }
+  },
+  {
+   "id": "81a",
+   "start": 1731.256,
+   "dur": 5.26,
+   "type": "say",
+   "params": {
+    "t": "THURSDAY, 13 DECEMBER 1945"
+   }
   },
   {
    "id": "81b",
-   "type": "foot",
-   "params": {},
-   "start": 966.857,
-   "dur": 5.427,
-   "media": "media/clips/doctors_en_clip_081b_prague45mp4_330_0_58636.mp4",
-   "aspect": 1.475
+   "start": 1736.516,
+   "dur": 5.26,
+   "type": "say",
+   "params": {
+    "t": "09:34 · ELISABETH VOLKENRATH"
+   }
   },
   {
    "id": "81c",
-   "type": "foot",
-   "params": {},
-   "start": 972.284,
-   "dur": 5.426,
-   "media": "media/clips/doctors_en_clip_081c_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1741.776,
+   "dur": 5.26,
+   "type": "say",
+   "params": {
+    "t": "10:03 · IRMA GRESE"
+   }
   },
   {
-   "id": 82,
+   "id": "81d",
+   "start": 1747.036,
+   "dur": 5.26,
+   "type": "say",
+   "params": {
+    "t": "10:38 · JUANA BORMANN"
+   }
+  },
+  {
+   "id": "82a",
+   "start": 1752.296,
+   "dur": 8.064,
    "type": "foot",
-   "params": {},
-   "start": 977.71,
-   "dur": 5.24,
-   "media": "media/clips/doctors_en_clip_082_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
+   "params": {
+    "tag": "A GERMAN TOWN · 1930s"
+   },
+   "media": "media/clips/gr_082a_YJ_1760.mp4",
+   "aspect": 1.778
   },
   {
    "id": "82b",
-   "type": "foot",
-   "params": {},
-   "start": 982.95,
-   "dur": 5.24,
-   "media": "media/clips/doctors_en_clip_082b_maymoscow45m_718_0_58412.mp4",
-   "aspect": 1.485
+   "start": 1760.36,
+   "dur": 8.064,
+   "type": "say",
+   "params": {
+    "t": "A TIME. A NAME."
+   }
   },
   {
-   "id": 83,
-   "type": "card",
+   "id": "83a",
+   "start": 1768.424,
+   "dur": 7.301,
+   "type": "foot",
    "params": {
-    "title": "1 December 1952",
-    "sub": "Presidium meeting, Moscow"
+    "tag": "GERMANY · 1930s"
    },
-   "start": 988.19,
-   "dur": 5.01,
-   "aspect": 1.5
+   "media": "media/clips/gr_083a_YJ_4320.mp4",
+   "aspect": 1.778
   },
   {
    "id": "83b",
-   "type": "foot",
-   "params": {},
-   "start": 993.2,
-   "dur": 5.01,
-   "media": "media/clips/doctors_en_clip_083b_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
+   "start": 1775.725,
+   "dur": 7.301,
+   "type": "say",
+   "params": {
+    "t": "1954: AM WEHL CEMETERY, HAMELIN"
+   }
   },
   {
-   "id": 84,
-   "type": "card",
+   "id": "83c",
+   "start": 1783.025,
+   "dur": 7.301,
+   "type": "foot",
    "params": {
-    "title": "“Every Jewish nationalist is an agent",
-    "sub": "of American intelligence”"
+    "tag": "GERMANY · 1930s"
    },
-   "start": 998.21,
-   "dur": 5.76,
-   "aspect": 1.5
+   "media": "media/clips/gr_083c_YJ_4394.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "84a",
+   "start": 1790.326,
+   "dur": 5.423,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN TOWN · 1930s"
+   },
+   "media": "media/clips/gr_084a_YJ_5040.mp4",
+   "aspect": 1.778
   },
   {
    "id": "84b",
-   "type": "photo",
-   "params": {},
-   "start": 1003.97,
-   "dur": 5.76,
-   "media": "media/photos/084b_cm_stalin_potsdam45.jpg",
-   "aspect": 1.282
+   "start": 1795.749,
+   "dur": 5.423,
+   "type": "foot",
+   "params": {
+    "tag": "HITLER YOUTH · 1930s"
+   },
+   "media": "media/clips/gr_084b_PR3_1280.mp4",
+   "aspect": 1.333
   },
   {
-   "id": 85,
-   "type": "card",
+   "id": "84c",
+   "start": 1801.173,
+   "dur": 5.423,
+   "type": "foot",
    "params": {
-    "title": "40 days left",
-    "sub": "24 January 1953"
+    "tag": "GERMANY · 1940"
    },
-   "start": 1009.73,
-   "dur": 2.81,
-   "aspect": 1.5
+   "media": "media/clips/gr_084c_NS2_1274.mp4",
+   "aspect": 1.333
   },
   {
-   "id": 86,
-   "type": "card",
+   "id": "84d",
+   "start": 1806.596,
+   "dur": 5.423,
+   "type": "foot",
    "params": {
-    "title": "Afraid",
-    "sub": "to go to the doctor"
+    "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "start": 1012.54,
-   "dur": 4.367,
-   "aspect": 1.5
+   "media": "media/clips/gr_084d_YJ_5891.mp4",
+   "aspect": 1.778
+  },
+  {
+   "id": "85a",
+   "start": 1812.019,
+   "dur": 6.43,
+   "type": "foot",
+   "params": {
+    "tag": "HITLER YOUTH · 1930s"
+   },
+   "media": "media/clips/gr_085a_PR3_1335.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "85b",
+   "start": 1818.449,
+   "dur": 6.43,
+   "type": "foot",
+   "params": {
+    "tag": "A GERMAN CLASSROOM · 1930s"
+   },
+   "media": "media/clips/gr_085b_NS1_2960.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "85c",
+   "start": 1824.878,
+   "dur": 6.43,
+   "type": "foot",
+   "params": {
+    "tag": "NAZI PARTY RALLY · 1930s"
+   },
+   "media": "media/clips/gr_085c_PR2_1097.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "86a",
+   "start": 1831.308,
+   "dur": 9.582,
+   "type": "say",
+   "params": {
+    "t": "\"NEVER HAD THE COURAGE TO FIGHT\""
+   }
   },
   {
    "id": "86b",
-   "type": "foot",
-   "params": {},
-   "start": 1016.907,
-   "dur": 4.367,
-   "media": "media/clips/doctors_en_clip_086b_mayday58mp4_5340_0_95187.mp4",
-   "aspect": 1.478
+   "start": 1840.89,
+   "dur": 9.582,
+   "type": "say",
+   "params": {
+    "t": "\"VERY SERIOUSLY AND VERY WELL\""
+   }
   },
   {
    "id": "86c",
-   "type": "foot",
-   "params": {},
-   "start": 1021.274,
-   "dur": 4.366,
-   "media": "media/clips/doctors_en_clip_086c_pharm46mp4_4620_0_56669.mp4",
-   "aspect": 1.336
-  },
-  {
-   "id": 87,
-   "type": "card",
-   "params": {
-    "title": "A rumour",
-    "sub": "trains for the Jews"
-   },
-   "start": 1025.64,
-   "dur": 3.108,
-   "aspect": 1.5
-  },
-  {
-   "id": "87b",
-   "type": "foot",
-   "params": {},
-   "start": 1028.748,
-   "dur": 3.108,
-   "media": "media/clips/doctors_en_clip_087b_tito56mp4_270_0_56407.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "87c",
-   "type": "foot",
-   "params": {},
-   "start": 1031.856,
-   "dur": 3.108,
-   "media": "media/clips/doctors_en_clip_087c_tito56mp4_450_0_56407.mp4",
-   "aspect": 1.492
-  },
-  {
-   "id": "87d",
-   "type": "foot",
-   "params": {},
-   "start": 1034.964,
-   "dur": 3.108,
-   "media": "media/clips/doctors_en_clip_087d_mayday58mp4_5400_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "87e",
-   "type": "foot",
-   "params": {},
-   "start": 1038.072,
-   "dur": 3.108,
-   "media": "media/clips/doctors_en_clip_087e_nixussr59mp4_210_0_56849.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": 88,
-   "type": "map",
-   "params": {
-    "v": "moscow_birobidzhan"
-   },
-   "start": 1041.18,
-   "dur": 15.8
-  },
-  {
-   "id": 89,
-   "type": "card",
-   "params": {
-    "title": "Deportation?",
-    "sub": "the biggest question"
-   },
-   "start": 1056.98,
-   "dur": 4.587,
-   "aspect": 1.5
-  },
-  {
-   "id": "89b",
-   "type": "foot",
-   "params": {},
-   "start": 1061.567,
-   "dur": 4.587,
-   "media": "media/clips/doctors_en_clip_089b_mayday58mp4_6460_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "89c",
-   "type": "foot",
-   "params": {},
-   "start": 1066.154,
-   "dur": 4.586,
-   "media": "media/clips/doctors_en_clip_089c_mayday58mp4_5460_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 90,
-   "type": "card",
-   "params": {
-    "title": "31 days left",
-    "sub": "2 February 1953"
-   },
-   "start": 1070.74,
-   "dur": 2.64,
-   "aspect": 1.5
-  },
-  {
-   "id": 91,
-   "type": "card",
-   "params": {
-    "title": "37 arrested",
-    "sub": "17 of them Jewish (first wave)"
-   },
-   "start": 1073.38,
-   "dur": 4.515,
-   "aspect": 1.5
-  },
-  {
-   "id": "91b",
-   "type": "foot",
-   "params": {},
-   "start": 1077.895,
-   "dur": 4.515,
-   "media": "media/clips/doctors_en_clip_091b_mayday58mp4_9560_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "91c",
-   "type": "foot",
-   "params": {},
-   "start": 1082.41,
-   "dur": 4.515,
-   "media": "media/clips/doctors_en_clip_091c_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "91d",
-   "type": "foot",
-   "params": {},
-   "start": 1086.925,
-   "dur": 4.515,
-   "media": "media/clips/doctors_en_clip_091d_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 92,
-   "type": "card",
-   "params": {
-    "title": "Yakov Rapoport",
-    "sub": "pathologist, arrested February 1953"
-   },
-   "start": 1091.44,
-   "dur": 5.78,
-   "aspect": 1.5
-  },
-  {
-   "id": "92b",
-   "type": "foot",
-   "params": {},
-   "start": 1097.22,
-   "dur": 5.78,
-   "media": "media/clips/doctors_en_clip_092b_pharm46mp4_3630_0_56669.mp4",
-   "aspect": 1.336
-  },
-  {
-   "id": "92c",
-   "type": "foot",
-   "params": {},
-   "start": 1103.0,
-   "dur": 5.78,
-   "media": "media/clips/doctors_en_clip_092c_pharm46mp4_1980_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 93,
-   "type": "foot",
-   "params": {},
-   "start": 1108.78,
-   "dur": 3.02,
-   "media": "media/clips/doctors_en_clip_093_pharm46mp4_1555_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "93b",
-   "type": "foot",
-   "params": {},
-   "start": 1111.8,
-   "dur": 3.02,
-   "media": "media/clips/doctors_en_clip_093b_pharm46mp4_3390_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 94,
-   "type": "card",
-   "params": {
-    "title": "To be signed",
-    "sub": "by the most famous Soviet Jews"
-   },
-   "start": 1114.82,
-   "dur": 5.053,
-   "aspect": 1.5
-  },
-  {
-   "id": "94b",
-   "type": "foot",
-   "params": {},
-   "start": 1119.873,
-   "dur": 5.053,
-   "media": "media/clips/doctors_en_clip_094b_pharm46mp4_3420_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "94c",
-   "type": "foot",
-   "params": {},
-   "start": 1124.926,
-   "dur": 5.054,
-   "media": "media/clips/doctors_en_clip_094c_pharm46mp4_3390_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 95,
-   "type": "card",
-   "params": {
-    "title": "Several drafts",
-    "sub": "found in the archives"
-   },
-   "start": 1129.98,
-   "dur": 5.28,
-   "aspect": 1.5
-  },
-  {
-   "id": "95b",
-   "type": "foot",
-   "params": {},
-   "start": 1135.26,
-   "dur": 5.28,
-   "media": "media/clips/doctors_en_clip_095b_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "95c",
-   "type": "foot",
-   "params": {},
-   "start": 1140.54,
-   "dur": 5.28,
-   "media": "media/clips/doctors_en_clip_095c_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 96,
-   "type": "spot",
-   "params": {
-    "name": "Ilya Ehrenburg"
-   },
-   "start": 1145.82,
-   "dur": 7.23,
-   "media": "media/photos/096_cm_ehrenburg46.jpg",
-   "aspect": 0.675
-  },
-  {
-   "id": "96b",
-   "type": "photo",
-   "params": {
-    "closeup": "1"
-   },
-   "start": 1153.05,
-   "dur": 7.23,
-   "media": "media/photos/096_cm_ehrenburg46.jpg",
-   "aspect": 0.675
-  },
-  {
-   "id": 97,
-   "type": "card",
-   "params": {
-    "title": "Never published",
-    "sub": ""
-   },
-   "start": 1160.28,
-   "dur": 4.4,
-   "aspect": 1.5
-  },
-  {
-   "id": "97b",
-   "type": "foot",
-   "params": {},
-   "start": 1164.68,
-   "dur": 4.4,
-   "media": "media/clips/doctors_en_clip_097b_mayday58mp4_3540_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 98,
-   "type": "card",
-   "params": {
-    "title": "24 days left",
-    "sub": "9 February 1953"
-   },
-   "start": 1169.08,
-   "dur": 2.76,
-   "aspect": 1.5
-  },
-  {
-   "id": 99,
-   "type": "card",
-   "params": {
-    "title": "9 February 1953",
-    "sub": "bomb at the Soviet legation, Tel Aviv"
-   },
-   "start": 1171.84,
-   "dur": 11.5,
-   "aspect": 1.5
-  },
-  {
-   "id": 100,
-   "type": "map",
-   "params": {
-    "v": "telaviv_1953"
-   },
-   "start": 1183.34,
-   "dur": 11.36
-  },
-  {
-   "id": 101,
-   "type": "card",
-   "params": {
-    "title": "20 days left",
-    "sub": "13 February 1953"
-   },
-   "start": 1194.7,
-   "dur": 2.49,
-   "aspect": 1.5
-  },
-  {
-   "id": 102,
-   "type": "card",
-   "params": {
-    "title": "Was Stalin about to deport the Jews?",
-    "sub": ""
-   },
-   "start": 1197.19,
-   "dur": 8.26,
-   "aspect": 1.5
-  },
-  {
-   "id": 103,
-   "type": "card",
-   "params": {
-    "title": "What the memoirs claim",
-    "sub": "lists, barracks, railway carriages"
-   },
-   "start": 1205.45,
-   "dur": 3.177,
-   "aspect": 1.5
-  },
-  {
-   "id": "103b",
-   "type": "foot",
-   "params": {},
-   "start": 1208.627,
-   "dur": 3.177,
-   "media": "media/clips/doctors_en_clip_103b_tito56mp4_270_0_56407.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "103c",
-   "type": "foot",
-   "params": {},
-   "start": 1211.804,
-   "dur": 3.177,
-   "media": "media/clips/doctors_en_clip_103c_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "103d",
-   "type": "foot",
-   "params": {},
-   "start": 1214.981,
-   "dur": 3.177,
-   "media": "media/clips/doctors_en_clip_103d_mayday58mp4_5520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "103e",
-   "type": "foot",
-   "params": {},
-   "start": 1218.158,
-   "dur": 3.177,
-   "media": "media/clips/doctors_en_clip_103e_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "103f",
-   "type": "foot",
-   "params": {},
-   "start": 1221.335,
-   "dur": 3.175,
-   "media": "media/clips/doctors_en_clip_103f_mayday58mp4_5580_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 104,
-   "type": "card",
-   "params": {
-    "title": "No written order found",
-    "sub": "since the archives opened"
-   },
-   "start": 1224.51,
-   "dur": 4.313,
-   "aspect": 1.5
-  },
-  {
-   "id": "104b",
-   "type": "foot",
-   "params": {},
-   "start": 1228.823,
-   "dur": 4.313,
-   "media": "media/clips/doctors_en_clip_104b_pharm46mp4_3420_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "104c",
-   "type": "foot",
-   "params": {},
-   "start": 1233.136,
-   "dur": 4.314,
-   "media": "media/clips/doctors_en_clip_104c_pharm46mp4_3390_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 105,
-   "type": "card",
-   "params": {
-    "title": "Gennady Kostyrchenko · Zhores Medvedev",
-    "sub": "no plan"
-   },
-   "start": 1237.45,
-   "dur": 5.36,
-   "aspect": 1.5
-  },
-  {
-   "id": "105b",
-   "type": "foot",
-   "params": {},
-   "start": 1242.81,
-   "dur": 5.36,
-   "media": "media/clips/doctors_en_clip_105b_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "105c",
-   "type": "foot",
-   "params": {},
-   "start": 1248.17,
-   "dur": 5.36,
-   "media": "media/clips/doctors_en_clip_105c_mayday58mp4_3600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "105d",
-   "type": "foot",
-   "params": {},
-   "start": 1253.53,
-   "dur": 5.36,
-   "media": "media/clips/doctors_en_clip_105d_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 106,
-   "type": "card",
-   "params": {
-    "title": "Certain",
-    "sub": "the campaign, the arrests, the letter, the fear"
-   },
-   "start": 1258.89,
-   "dur": 6.153,
-   "aspect": 1.5
-  },
-  {
-   "id": "106b",
-   "type": "foot",
-   "params": {},
-   "start": 1265.043,
-   "dur": 6.153,
-   "media": "media/clips/doctors_en_clip_106b_mayday58mp4_5640_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "106c",
-   "type": "foot",
-   "params": {},
-   "start": 1271.196,
-   "dur": 6.154,
-   "media": "media/clips/doctors_en_clip_106c_mayday58mp4_6520_0_95187.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": 107,
-   "type": "card",
-   "params": {
-    "title": "The clock ran out",
-    "sub": ""
-   },
-   "start": 1277.35,
-   "dur": 8.36,
-   "aspect": 1.5
-  },
-  {
-   "id": 108,
-   "type": "card",
-   "params": {
-    "title": "5 days left",
-    "sub": "28 February 1953"
-   },
-   "start": 1285.71,
-   "dur": 2.08,
-   "aspect": 1.5
-  },
-  {
-   "id": 109,
-   "type": "card",
-   "params": {
-    "title": "Everything in place",
-    "sub": "end of February 1953"
-   },
-   "start": 1287.79,
-   "dur": 4.065,
-   "aspect": 1.5
-  },
-  {
-   "id": "109b",
-   "type": "foot",
-   "params": {},
-   "start": 1291.855,
-   "dur": 4.065,
-   "media": "media/clips/doctors_en_clip_109b_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "109c",
-   "type": "foot",
-   "params": {},
-   "start": 1295.92,
-   "dur": 4.065,
-   "media": "media/clips/doctors_en_clip_109c_mayday58mp4_9560_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "109d",
-   "type": "foot",
-   "params": {},
-   "start": 1299.985,
-   "dur": 4.065,
-   "media": "media/clips/doctors_en_clip_109d_mayday58mp4_3540_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 110,
-   "type": "card",
-   "params": {
-    "title": "28 February 1953",
-    "sub": "a film in the Kremlin"
-   },
-   "start": 1304.05,
-   "dur": 4.397,
-   "aspect": 1.5
-  },
-  {
-   "id": "110b",
+   "start": 1850.472,
+   "dur": 9.582,
    "type": "photo",
    "params": {},
-   "start": 1308.447,
-   "dur": 4.397,
-   "media": "media/photos/110b_cm_beria.jpg",
-   "aspect": 0.781
-  },
-  {
-   "id": "110c",
-   "type": "foot",
-   "params": {},
-   "start": 1312.844,
-   "dur": 4.396,
-   "media": "media/clips/doctors_en_clip_110c_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": 111,
-   "type": "card",
-   "params": {
-    "title": "Kuntsevo",
-    "sub": "Stalin's dacha outside Moscow"
-   },
-   "start": 1317.24,
-   "dur": 4.55,
-   "aspect": 1.5
-  },
-  {
-   "id": "111b",
-   "type": "foot",
-   "params": {},
-   "start": 1321.79,
-   "dur": 4.55,
-   "media": "media/clips/doctors_en_clip_111b_mayday58mp4_7350_0_95187.mp4",
-   "aspect": 1.475
-  },
-  {
-   "id": "111c",
-   "type": "foot",
-   "params": {},
-   "start": 1326.34,
-   "dur": 4.55,
-   "media": "media/clips/doctors_en_clip_111c_mayday58mp4_7400_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 112,
-   "type": "card",
-   "params": {
-    "title": "1 March 1953",
-    "sub": "early morning"
-   },
-   "start": 1330.89,
-   "dur": 7.96,
-   "aspect": 1.5
-  },
-  {
-   "id": 113,
-   "type": "card",
-   "params": {
-    "title": "4 days left",
-    "sub": "1 March 1953"
-   },
-   "start": 1338.85,
-   "dur": 2.34,
-   "aspect": 1.5
-  },
-  {
-   "id": 114,
-   "type": "card",
-   "params": {
-    "title": "Nobody goes in",
-    "sub": "unless he calls"
-   },
-   "start": 1341.19,
-   "dur": 5.51,
-   "aspect": 1.5
-  },
-  {
-   "id": "114b",
-   "type": "foot",
-   "params": {},
-   "start": 1346.7,
-   "dur": 5.51,
-   "media": "media/clips/doctors_en_clip_114b_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 115,
-   "type": "card",
-   "params": {
-    "title": "Late evening",
-    "sub": "someone finally goes in"
-   },
-   "start": 1352.21,
-   "dur": 3.967,
-   "aspect": 1.5
-  },
-  {
-   "id": "115b",
-   "type": "foot",
-   "params": {},
-   "start": 1356.177,
-   "dur": 3.967,
-   "media": "media/clips/doctors_en_clip_115b_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "115c",
-   "type": "foot",
-   "params": {},
-   "start": 1360.144,
-   "dur": 3.966,
-   "media": "media/clips/doctors_en_clip_115c_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 116,
-   "type": "card",
-   "params": {
-    "title": "A massive stroke",
-    "sub": ""
-   },
-   "start": 1364.11,
-   "dur": 6.94,
-   "aspect": 1.5
-  },
-  {
-   "id": 117,
-   "type": "card",
-   "params": {
-    "title": "The doctors",
-    "sub": "were not called straight away"
-   },
-   "start": 1371.05,
-   "dur": 5.127,
-   "aspect": 1.5
-  },
-  {
-   "id": "117b",
-   "type": "photo",
-   "params": {},
-   "start": 1376.177,
-   "dur": 5.127,
-   "media": "media/photos/117b_cm_beria.jpg",
-   "aspect": 0.781
-  },
-  {
-   "id": "117c",
-   "type": "foot",
-   "params": {},
-   "start": 1381.304,
-   "dur": 5.126,
-   "media": "media/clips/doctors_en_clip_117c_mayday58mp4_7450_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 118,
-   "type": "card",
-   "params": {
-    "title": "2 March 1953",
-    "sub": "the doctors arrive"
-   },
-   "start": 1386.43,
-   "dur": 6.22,
-   "aspect": 1.5
-  },
-  {
-   "id": "118b",
-   "type": "photo",
-   "params": {},
-   "start": 1392.65,
-   "dur": 6.22,
-   "media": "media/photos/118b_cm_beria.jpg",
-   "aspect": 0.781
-  },
-  {
-   "id": 119,
-   "type": "card",
-   "params": {
-    "title": "Vladimir Vinogradov",
-    "sub": "Stalin's doctor, in a prison cell"
-   },
-   "start": 1398.87,
-   "dur": 4.56,
-   "aspect": 1.5
-  },
-  {
-   "id": "119b",
-   "type": "foot",
-   "params": {},
-   "start": 1403.43,
-   "dur": 4.56,
-   "media": "media/clips/doctors_en_clip_119b_pharm46mp4_5580_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "119c",
-   "type": "foot",
-   "params": {},
-   "start": 1407.99,
-   "dur": 4.56,
-   "media": "media/clips/doctors_en_clip_119c_pharm46mp4_4680_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "119d",
-   "type": "foot",
-   "params": {},
-   "start": 1412.55,
-   "dur": 4.56,
-   "media": "media/clips/doctors_en_clip_119d_pharm46mp4_5110_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 120,
-   "type": "card",
-   "params": {
-    "title": "Yakov Rapoport",
-    "sub": "questioned about a dying man's breathing"
-   },
-   "start": 1417.11,
-   "dur": 5.04,
-   "aspect": 1.5
-  },
-  {
-   "id": "120b",
-   "type": "foot",
-   "params": {},
-   "start": 1422.15,
-   "dur": 5.04,
-   "media": "media/clips/doctors_en_clip_120b_pharm46mp4_5360_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "120c",
-   "type": "foot",
-   "params": {},
-   "start": 1427.19,
-   "dur": 5.04,
-   "media": "media/clips/doctors_en_clip_120c_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "120d",
-   "type": "foot",
-   "params": {},
-   "start": 1432.23,
-   "dur": 5.04,
-   "media": "media/clips/doctors_en_clip_120d_mayday58mp4_3600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "120e",
-   "type": "foot",
-   "params": {},
-   "start": 1437.27,
-   "dur": 5.04,
-   "media": "media/clips/doctors_en_clip_120e_pharm46mp4_540_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 121,
-   "type": "card",
-   "params": {
-    "title": "3 days left",
-    "sub": "2 March 1953"
-   },
-   "start": 1442.31,
-   "dur": 5.32,
-   "aspect": 1.5
-  },
-  {
-   "id": 122,
-   "type": "card",
-   "params": {
-    "title": "Leeches, injections, oxygen",
-    "sub": ""
-   },
-   "start": 1447.63,
-   "dur": 4.467,
-   "aspect": 1.5
-  },
-  {
-   "id": "122b",
-   "type": "foot",
-   "params": {},
-   "start": 1452.097,
-   "dur": 4.467,
-   "media": "media/clips/doctors_en_clip_122b_pharm46mp4_4620_0_56669.mp4",
-   "aspect": 1.336
-  },
-  {
-   "id": "122c",
-   "type": "foot",
-   "params": {},
-   "start": 1456.564,
-   "dur": 4.466,
-   "media": "media/clips/doctors_en_clip_122c_pharm46mp4_480_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 123,
-   "type": "card",
-   "params": {
-    "title": "Svetlana Alliluyeva",
-    "sub": "Stalin's daughter, at his bedside"
-   },
-   "start": 1461.03,
-   "dur": 6.17,
-   "aspect": 1.5
-  },
-  {
-   "id": "123b",
-   "type": "photo",
-   "params": {},
-   "start": 1467.2,
-   "dur": 6.17,
-   "media": "media/photos/123b_cm_stalin_svetlana35.jpg",
-   "aspect": 1.281
-  },
-  {
-   "id": 124,
-   "type": "spot",
-   "params": {
-    "name": "Lavrentiy Beria"
-   },
-   "start": 1473.37,
-   "dur": 5.6,
-   "media": "media/photos/124_cm_beria.jpg",
-   "aspect": 0.781
-  },
-  {
-   "id": "124b",
-   "type": "photo",
-   "params": {
-    "closeup": "1"
-   },
-   "start": 1478.97,
-   "dur": 5.6,
-   "media": "media/photos/124_cm_beria.jpg",
-   "aspect": 0.781
-  },
-  {
-   "id": 125,
-   "type": "card",
-   "params": {
-    "title": "5 March 1953, 21:50",
-    "sub": "Joseph Stalin dies"
-   },
-   "start": 1484.57,
-   "dur": 2.66,
-   "aspect": 1.5
-  },
-  {
-   "id": "125b",
-   "type": "foot",
-   "params": {},
-   "start": 1487.23,
-   "dur": 2.66,
-   "media": "media/clips/doctors_en_clip_125b_maymoscow45m_802_0_58412.mp4",
-   "aspect": 1.488
-  },
-  {
-   "id": "125c",
-   "type": "foot",
-   "params": {},
-   "start": 1489.89,
-   "dur": 2.66,
-   "media": "media/clips/doctors_en_clip_125c_mayday58mp4_9560_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "125d",
-   "type": "foot",
-   "params": {},
-   "start": 1492.55,
-   "dur": 2.66,
-   "media": "media/clips/doctors_en_clip_125d_mayday58mp4_3540_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 126,
-   "type": "card",
-   "params": {
-    "title": "6 March 1953",
-    "sub": "the country is told"
-   },
-   "start": 1495.21,
-   "dur": 4.467,
-   "aspect": 1.5
-  },
-  {
-   "id": "126b",
-   "type": "foot",
-   "params": {},
-   "start": 1499.677,
-   "dur": 4.467,
-   "media": "media/clips/doctors_en_clip_126b_mayday58mp4_3600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "126c",
-   "type": "foot",
-   "params": {},
-   "start": 1504.144,
-   "dur": 4.466,
-   "media": "media/clips/doctors_en_clip_126c_mayday58mp4_5700_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 127,
-   "type": "card",
-   "params": {
-    "title": "9 March 1953",
-    "sub": "the funeral on Red Square"
-   },
-   "start": 1508.61,
-   "dur": 2.543,
-   "aspect": 1.5
-  },
-  {
-   "id": "127b",
-   "type": "foot",
-   "params": {},
-   "start": 1511.153,
-   "dur": 2.543,
-   "media": "media/clips/doctors_en_clip_127b_maymoscow45m_802_0_58412.mp4",
-   "aspect": 1.488
-  },
-  {
-   "id": "127c",
-   "type": "foot",
-   "params": {},
-   "start": 1513.696,
-   "dur": 2.543,
-   "media": "media/clips/doctors_en_clip_127c_mayday58mp4_9560_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "127d",
-   "type": "foot",
-   "params": {},
-   "start": 1516.239,
-   "dur": 2.543,
-   "media": "media/clips/doctors_en_clip_127d_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "127e",
-   "type": "foot",
-   "params": {},
-   "start": 1518.782,
-   "dur": 2.543,
-   "media": "media/clips/doctors_en_clip_127e_mayday58mp4_3540_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "127f",
-   "type": "foot",
-   "params": {},
-   "start": 1521.325,
-   "dur": 2.545,
-   "media": "media/clips/doctors_en_clip_127f_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 128,
-   "type": "card",
-   "params": {
-    "title": "To weep",
-    "sub": "or to breathe again"
-   },
-   "start": 1523.87,
-   "dur": 5.95,
-   "aspect": 1.5
-  },
-  {
-   "id": "128b",
-   "type": "foot",
-   "params": {},
-   "start": 1529.82,
-   "dur": 5.95,
-   "media": "media/clips/doctors_en_clip_128b_mayday58mp4_5760_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 129,
-   "type": "card",
-   "params": {
-    "title": "The clock had stopped",
-    "sub": ""
-   },
-   "start": 1535.77,
-   "dur": 6.72,
-   "aspect": 1.5
-  },
-  {
-   "id": 130,
-   "type": "card",
-   "params": {
-    "title": "No plot",
-    "sub": "the review's finding"
-   },
-   "start": 1542.49,
-   "dur": 4.72,
-   "aspect": 1.5
-  },
-  {
-   "id": "130b",
-   "type": "photo",
-   "params": {},
-   "start": 1547.21,
-   "dur": 4.72,
-   "media": "media/photos/130b_cm_beria.jpg",
-   "aspect": 0.781
-  },
-  {
-   "id": "130c",
-   "type": "foot",
-   "params": {},
-   "start": 1551.93,
-   "dur": 4.72,
-   "media": "media/clips/doctors_en_clip_130c_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 131,
-   "type": "card",
-   "params": {
-    "title": "3 April 1953",
-    "sub": "the doctors released"
-   },
-   "start": 1556.65,
-   "dur": 5.61,
-   "aspect": 1.5
-  },
-  {
-   "id": "131b",
-   "type": "foot",
-   "params": {},
-   "start": 1562.26,
-   "dur": 5.61,
-   "media": "media/clips/doctors_en_clip_131b_mayday58mp4_6580_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 132,
-   "type": "card",
-   "params": {
-    "title": "“Without any lawful basis”",
-    "sub": ""
-   },
-   "start": 1567.87,
-   "dur": 5.54,
-   "aspect": 1.5
-  },
-  {
-   "id": "132b",
-   "type": "foot",
-   "params": {},
-   "start": 1573.41,
-   "dur": 5.54,
-   "media": "media/clips/doctors_en_clip_132b_pharm46mp4_1555_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 133,
-   "type": "card",
-   "params": {
-    "title": "Murderers in January",
-    "sub": "innocent in April"
-   },
-   "start": 1578.95,
-   "dur": 4.86,
-   "aspect": 1.5
-  },
-  {
-   "id": "133b",
-   "type": "foot",
-   "params": {},
-   "start": 1583.81,
-   "dur": 4.86,
-   "media": "media/clips/doctors_en_clip_133b_mayday58mp4_5820_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "133c",
-   "type": "foot",
-   "params": {},
-   "start": 1588.67,
-   "dur": 4.86,
-   "media": "media/clips/doctors_en_clip_133c_mayday58mp4_6640_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 134,
-   "type": "card",
-   "params": {
-    "title": "6 April 1953",
-    "sub": "Pravda names Ryumin"
-   },
-   "start": 1593.53,
-   "dur": 4.985,
-   "aspect": 1.5
-  },
-  {
-   "id": "134b",
-   "type": "foot",
-   "params": {},
-   "start": 1598.515,
-   "dur": 4.985,
-   "media": "media/clips/doctors_en_clip_134b_pharm46mp4_1555_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "134c",
-   "type": "foot",
-   "params": {},
-   "start": 1603.5,
-   "dur": 4.985,
-   "media": "media/clips/doctors_en_clip_134c_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "134d",
-   "type": "foot",
-   "params": {},
-   "start": 1608.485,
-   "dur": 4.985,
-   "media": "media/clips/doctors_en_clip_134d_pharm46mp4_1555_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 135,
-   "type": "card",
-   "params": {
-    "title": "Order of Lenin",
-    "sub": "cancelled"
-   },
-   "start": 1613.47,
-   "dur": 8.36,
-   "aspect": 1.5
-  },
-  {
-   "id": 136,
-   "type": "card",
-   "params": {
-    "title": "Lydia Timashuk",
-    "sub": "said she had only reported the heart test"
-   },
-   "start": 1621.83,
-   "dur": 4.147,
-   "aspect": 1.5
-  },
-  {
-   "id": "136b",
-   "type": "foot",
-   "params": {},
-   "start": 1625.977,
-   "dur": 4.147,
-   "media": "media/clips/doctors_en_clip_136b_pharm46mp4_5580_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "136c",
-   "type": "foot",
-   "params": {},
-   "start": 1630.124,
-   "dur": 4.147,
-   "media": "media/clips/doctors_en_clip_136c_pharm46mp4_600_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "136d",
-   "type": "foot",
-   "params": {},
-   "start": 1634.271,
-   "dur": 4.149,
-   "media": "media/clips/doctors_en_clip_136d_pharm46mp4_660_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 137,
-   "type": "card",
-   "params": {
-    "title": "Mikhail Ryumin",
-    "sub": "shot, July 1954"
-   },
-   "start": 1638.42,
-   "dur": 4.927,
-   "aspect": 1.5
-  },
-  {
-   "id": "137b",
-   "type": "foot",
-   "params": {},
-   "start": 1643.347,
-   "dur": 4.927,
-   "media": "media/clips/doctors_en_clip_137b_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "137c",
-   "type": "foot",
-   "params": {},
-   "start": 1648.274,
-   "dur": 4.926,
-   "media": "media/clips/doctors_en_clip_137c_maymoscow45m_832_0_58412.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": 138,
-   "type": "card",
-   "params": {
-    "title": "Viktor Abakumov",
-    "sub": "shot, December 1954"
-   },
-   "start": 1653.2,
-   "dur": 5.537,
-   "aspect": 1.5
-  },
-  {
-   "id": "138b",
-   "type": "photo",
-   "params": {},
-   "start": 1658.737,
-   "dur": 5.537,
-   "media": "media/photos/138b_cm_beria.jpg",
-   "aspect": 0.781
-  },
-  {
-   "id": "138c",
-   "type": "foot",
-   "params": {},
-   "start": 1664.274,
-   "dur": 5.536,
-   "media": "media/clips/doctors_en_clip_138c_mayday58mp4_960_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 139,
-   "type": "card",
-   "params": {
-    "title": "Vinogradov · Vovsi",
-    "sub": "back at work"
-   },
-   "start": 1669.81,
-   "dur": 4.34,
-   "aspect": 1.5
-  },
-  {
-   "id": "139b",
-   "type": "foot",
-   "params": {},
-   "start": 1674.15,
-   "dur": 4.34,
-   "media": "media/clips/doctors_en_clip_139b_pharm46mp4_720_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "139c",
-   "type": "foot",
-   "params": {},
-   "start": 1678.49,
-   "dur": 4.34,
-   "media": "media/clips/doctors_en_clip_139c_pharm46mp4_780_0_56669.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": 140,
-   "type": "card",
-   "params": {
-    "title": "Yakov Etinger",
-    "sub": "died in his cell, 2 March 1951"
-   },
-   "start": 1682.83,
-   "dur": 7.34,
-   "aspect": 1.5
-  },
-  {
-   "id": 141,
-   "type": "card",
-   "params": {
-    "title": "February 1956",
-    "sub": "Khrushchev's secret speech"
-   },
-   "start": 1690.17,
-   "dur": 5.307,
-   "aspect": 1.5
-  },
-  {
-   "id": "141b",
-   "type": "foot",
-   "params": {},
-   "start": 1695.477,
-   "dur": 5.307,
-   "media": "media/clips/doctors_en_clip_141b_nixussr59mp4_420_0_56849.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": "141c",
-   "type": "foot",
-   "params": {},
-   "start": 1700.784,
-   "dur": 5.306,
-   "media": "media/clips/doctors_en_clip_141c_nixussr59mp4_480_0_56849.mp4",
-   "aspect": 1.499
-  },
-  {
-   "id": 142,
-   "type": "card",
-   "params": {
-    "title": "What was Stalin doing",
-    "sub": "in those 51 days?"
-   },
-   "start": 1706.09,
-   "dur": 6.38,
-   "aspect": 1.5
-  },
-  {
-   "id": 143,
-   "type": "card",
-   "params": {
-    "title": "Every Jewish nationalist an American agent",
-    "sub": "what Stalin told his leadership"
-   },
-   "start": 1712.47,
-   "dur": 4.772,
-   "aspect": 1.5
-  },
-  {
-   "id": "143b",
-   "type": "photo",
-   "params": {},
-   "start": 1717.242,
-   "dur": 4.772,
-   "media": "media/photos/143b_cm_stalin_potsdam45.jpg",
-   "aspect": 1.282
-  },
-  {
-   "id": "143c",
-   "type": "foot",
-   "params": {},
-   "start": 1722.014,
-   "dur": 4.772,
-   "media": "media/clips/doctors_en_clip_143c_mayday58mp4_4600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "143d",
-   "type": "foot",
-   "params": {},
-   "start": 1726.786,
-   "dur": 4.774,
-   "media": "media/clips/doctors_en_clip_143d_mayday58mp4_10800_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 144,
-   "type": "card",
-   "params": {
-    "title": "Two million people",
-    "sub": "understood where it led"
-   },
-   "start": 1731.56,
-   "dur": 4.183,
-   "aspect": 1.5
-  },
-  {
-   "id": "144b",
-   "type": "foot",
-   "params": {},
-   "start": 1735.743,
-   "dur": 4.183,
-   "media": "media/clips/doctors_en_clip_144b_mayday58mp4_5880_0_95187.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "144c",
-   "type": "foot",
-   "params": {},
-   "start": 1739.926,
-   "dur": 4.184,
-   "media": "media/clips/doctors_en_clip_144c_mayday58mp4_6700_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": 145,
-   "type": "card",
-   "params": {
-    "title": "51 days",
-    "sub": ""
-   },
-   "start": 1744.11,
-   "dur": 5.02,
-   "aspect": 1.5
-  },
-  {
-   "id": "145b",
-   "type": "foot",
-   "params": {},
-   "start": 1749.13,
-   "dur": 5.02,
-   "media": "media/clips/doctors_en_clip_145b_mayday58mp4_10520_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "145c",
-   "type": "foot",
-   "params": {},
-   "start": 1754.15,
-   "dur": 5.02,
-   "media": "media/clips/doctors_en_clip_145c_mayday58mp4_3600_0_95187.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "145d",
-   "type": "foot",
-   "params": {},
-   "start": 1759.17,
-   "dur": 5.02,
-   "media": "media/clips/doctors_en_clip_145d_mayday58mp4_9560_0_95187.mp4",
-   "aspect": 1.478
+   "media": "media/photos/gr_mug.jpg",
+   "aspect": 0.979
   }
  ],
  "fullscreen": true,
  "lang": "en",
- "world": true,
- "music": "audio/music.mp3",
- "musicVolume": 1.0
+ "world": false
 }
