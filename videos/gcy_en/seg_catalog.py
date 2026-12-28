@@ -33,7 +33,7 @@ SEG = {
     "g_car2":   (CAP, 170.5, 186.0, "American soldiers at Göring's car, May 1945"),
     "g_car3":   (CAP, 186.0, 199.5, "American soldiers search Göring's car, May 1945"),
     "g_walk":   (CAP, 199.8, 207.0, "Göring is led away by American soldiers, May 1945"),
-    "g_room":   (CAP, 207.2, 221.0, "Göring seated indoors under guard, May 1945"),
+    "g_room":   (CAP, 207.2, 221.0, "Göring seated indoors, May 1945"),
     "g_walk2":  (CAP, 221.5, 237.0, "Göring walks between American soldiers, May 1945"),
     "g_door":   (CAP, 237.5, 253.5, "an American soldier carries items into Göring's quarters, May 1945 (not Göring)"),
     "g_guard":  (CAP, 254.0, 273.5, "an American sentry posted outside Göring's quarters, May 1945"),

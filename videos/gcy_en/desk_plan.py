@@ -319,14 +319,14 @@ PLAN = {
              X(2, "A PEN", 0.5, 0.34, w=0.2, rot=1.5, on="pen"),
              X(3, "A FRIENDLY\nWORD", 0.75, 0.4, w=0.26, rot=-1, on="friendly")], on="Somewhere"),
          T(["ONE SMALL", "GLASS CAPSULE"], on="capsule", marks=[("underline", "GLASS CAPSULE", "capsule")], size=130)],
-    17: [F("g_room"), F("g_door2", on="sentry"), T(["DECIDED BY", "HIS JAILERS"], on="jailers", size=130)],
+    17: [F("g_room"), F("g_door2", on="sentries"), T(["DECIDED BY", "HIS JAILERS"], on="jailers", size=130)],
     34: [F("s_jeep"), F("s_tank3", on="Armoured"), F("s_pass", on="Military"), F("s_halt", on="Traffic")],
     35: [F("d16_dock"), F("d21_g2", on="pale"), F("d19_bench", on="judges")],
     39: [F("d07_dock"), T(["RUDOLF HESS:", "LIFE IMPRISONMENT"], on="Hess", size=110),
          T(["JOACHIM VON RIBBENTROP", "FOREIGN MINISTER"], on="Joachim", size=100)],
     40: [N("12", "SENTENCED TO DEATH"), N("7", "SENT TO PRISON", on="Seven"), N("3", "ACQUITTED", on="Three"),
          F("d07_rise", on="condemned")],
-    74: [F("p_mp"), F("p_sentry2", on="Men")],
+    74: [F("p_mp"), F("d07_dock", on="courtroom")],
 }
 
 # ---------------- archive sound (native audio, no narration) ----------------

@@ -13,6 +13,8 @@ All facts in the script come from the pages below, fetched for this video (Decem
   - Cremated in Munich, ashes scattered.
 - Nuremberg executions (Wikipedia): https://en.wikipedia.org/wiki/Nuremberg_executions
   - Night of 15–16 October 1946, the prison gymnasium, three gallows, hangman John C. Woods; Ribbentrop first, at about 1:30 am; Göring's body shown to the witnesses; the ten bodies plus Göring's cremated; Kingsbury Smith (International News Service) as pool reporter.
+- Nuremberg trials (Wikipedia): https://en.wikipedia.org/wiki/Nuremberg_trials
+  - The trial ran from 20 November 1945 to 1 October 1946. Twelve death sentences, including Martin Bormann in absentia; seven prison terms (Hess for life); three acquittals.
 - Burton C. Andrus (Wikipedia): https://en.wikipedia.org/wiki/Burton_C._Andrus
   - Commandant of Camp Ashcan and the Nuremberg prison. Suicide fears and the guard regime. Left Nuremberg after the executions. Wrote a book about the prison. "It is said he always felt Göring had cheated him."
 - Camp Ashcan (Wikipedia): https://en.wikipedia.org/wiki/Camp_Ashcan
