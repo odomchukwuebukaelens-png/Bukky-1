@@ -1,0 +1,4075 @@
+{
+"duration": 1500.28,
+"shots": [
+{
+"kind": "film",
+"seg": "r8_wall",
+"marks": [],
+"t0": 0.0,
+"t1": 8.28,
+"beat": 0,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 628.0,
+"desc": "the wall of the Nuremberg prison"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/gcy/photos/cells.jpg",
+"photo": "cells",
+"focus": {
+"box": [
+0.55,
+0.15,
+1.0,
+0.9
+],
+"at": 0.72
+},
+"t0": 8.28,
+"t1": 14.5,
+"beat": 0
+},
+{
+"kind": "type",
+"lines": [
+"15 OCTOBER 1946",
+"HOURS BEFORE THE GALLOWS"
+],
+"size": 96,
+"marks": [],
+"t0": 14.5,
+"t1": 17.597,
+"beat": 0
+},
+{
+"kind": "film",
+"seg": "p_sentry2",
+"marks": [],
+"t0": 16.747,
+"t1": 21.317,
+"beat": 1,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 34.0,
+"desc": "a white-helmeted sentry at the Palace of Justice gate, April 1946"
+},
+{
+"kind": "film",
+"seg": "d21_g1",
+"marks": [],
+"t0": 21.317,
+"t1": 25.377,
+"beat": 1,
+"src": "/home/user/footage/gcy/raw/A10021.mp4",
+"ss": 17.0,
+"desc": "G\u00f6ring in the dock, headphones on, during the reading of the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"CYANIDE."
+],
+"size": 150,
+"marks": [
+{
+"type": "circle",
+"words": "CYANIDE.",
+"at": 4.02
+}
+],
+"t0": 25.377,
+"t1": 32.237,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"WHO GAVE",
+"HERMANN G\u00d6RING",
+"THE CYANIDE?"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "THE CYANIDE?",
+"at": 2.75
+}
+],
+"t0": 31.387,
+"t1": 35.617,
+"beat": 2
+},
+{
+"kind": "film",
+"seg": "d16_dock",
+"marks": [],
+"t0": 35.617,
+"t1": 43.337,
+"beat": 2,
+"src": "/home/user/footage/gcy/raw/A10016.mp4",
+"ss": 10.0,
+"desc": "the defendants in the dock, G\u00f6ring at the front left, during the judgment, 1946"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "AN AMERICAN\nOFFICER?",
+"x": 0.25,
+"y": 0.42,
+"w": 0.3,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "A 19-YEAR-OLD\nGUARD?",
+"x": 0.55,
+"y": 0.36,
+"w": 0.3,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 1.54
+},
+{
+"type": "type",
+"text": "A WOMAN\nNOBODY\nHAS FOUND?",
+"x": 0.78,
+"y": 0.5,
+"w": 0.28,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 3.06
+}
+],
+"strings": [],
+"t0": 43.337,
+"t1": 49.541,
+"beat": 2
+},
+{
+"kind": "film",
+"seg": "s_mps",
+"marks": [],
+"t0": 48.691,
+"t1": 53.521,
+"beat": 3,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 200.0,
+"desc": "military policemen on an armoured car, October 1946"
+},
+{
+"kind": "type",
+"lines": [
+"60 YEARS LATER:",
+"A CONFESSION"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "A CONFESSION",
+"at": 6.68
+}
+],
+"t0": 53.521,
+"t1": 61.201,
+"beat": 3
+},
+{
+"kind": "film",
+"seg": "g_balc1",
+"marks": [],
+"t0": 61.201,
+"t1": 67.994,
+"beat": 3,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 17.0,
+"desc": "G\u00f6ring with American officers on a balcony, Kitzb\u00fchel, May 1945 (US Army Signal Corps)"
+},
+{
+"kind": "film",
+"seg": "p_sentry",
+"marks": [],
+"t0": 67.144,
+"t1": 74.864,
+"beat": 4,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 18.0,
+"desc": "the guard post at the Palace of Justice, Nuremberg, April 1946 (US Army Signal Corps)"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/gcy/photos/andrus.jpg",
+"photo": "andrus",
+"t0": 74.864,
+"t1": 79.674,
+"beat": 4
+},
+{
+"kind": "film",
+"seg": "en_dock",
+"marks": [],
+"t0": 79.674,
+"t1": 83.94,
+"beat": 4,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 40.0,
+"desc": "the defendants in the dock, G\u00f6ring at the front, November 1945"
+},
+{
+"kind": "type",
+"lines": [
+"NOT ESCAPE.",
+"SUICIDE."
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "SUICIDE.",
+"at": 5.28
+}
+],
+"t0": 83.09,
+"t1": 91.59,
+"beat": 5
+},
+{
+"kind": "film",
+"seg": "d14_bench",
+"marks": [],
+"t0": 91.59,
+"t1": 96.47,
+"beat": 5,
+"src": "/home/user/footage/gcy/raw/A10014.mp4",
+"ss": 78.0,
+"desc": "the judges of the tribunal at the bench, 1946"
+},
+{
+"kind": "film",
+"seg": "p_sentry2",
+"marks": [],
+"t0": 96.47,
+"t1": 100.043,
+"beat": 5,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 38.87,
+"desc": "a white-helmeted sentry at the Palace of Justice gate, April 1946",
+"tr": "cut"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/gcy/photos/cells.jpg",
+"photo": "cells",
+"focus": {
+"box": [
+0.6,
+0.2,
+1.0,
+0.85
+],
+"at": 6.01
+},
+"t0": 99.193,
+"t1": 109.623,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"ONE GUARD.",
+"ONE MAN.",
+"AROUND THE CLOCK."
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "ONE MAN.",
+"at": 1.84
+}
+],
+"t0": 109.623,
+"t1": 113.794,
+"beat": 6
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/gcy/photos/hessdoor.jpg",
+"photo": "hessdoor",
+"focus": {
+"box": [
+0.2,
+0.1,
+0.8,
+0.95
+],
+"at": 6.95
+},
+"t0": 112.944,
+"t1": 122.274,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"\"IS GUARDED CONSTANTLY,",
+"PRIMARILY TO THWART",
+"ANY ATTEMPT AT SUICIDE.\""
+],
+"size": 86,
+"marks": [
+{
+"type": "underline",
+"words": "ANY ATTEMPT AT SUICIDE.\"",
+"at": 3.32
+}
+],
+"t0": 122.274,
+"t1": 127.781,
+"beat": 7
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "HANDS OUTSIDE\nTHE BLANKET",
+"x": 0.26,
+"y": 0.38,
+"w": 0.32,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "TABLES BUILT\nTO COLLAPSE",
+"x": 0.68,
+"y": 0.34,
+"w": 0.3,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 5.41
+},
+{
+"type": "type",
+"text": "BELTS, TIES,\nRAZOR BLADES",
+"x": 0.42,
+"y": 0.66,
+"w": 0.32,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 10.41
+},
+{
+"type": "stamp",
+"text": "TAKEN AWAY",
+"x": 0.74,
+"y": 0.76,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 13.57
+}
+],
+"strings": [],
+"t0": 126.931,
+"t1": 142.89,
+"beat": 8
+},
+{
+"kind": "film",
+"seg": "p_sentry3",
+"marks": [],
+"t0": 142.04,
+"t1": 148.73,
+"beat": 9,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 68.0,
+"desc": "visitors pass the sentry box at the Palace of Justice, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"ROBERT LEY",
+"SUICIDE IN HIS CELL, OCTOBER 1945"
+],
+"size": 92,
+"marks": [],
+"t0": 148.73,
+"t1": 154.61,
+"beat": 9
+},
+{
+"kind": "film",
+"seg": "p_mp",
+"marks": [],
+"t0": 154.61,
+"t1": 156.772,
+"beat": 9,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 418.0,
+"desc": "white-helmeted American guards in formation outside the Palace of Justice, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"THE PRISONER ANDRUS",
+"MOST WANTED TO HANG"
+],
+"size": 100,
+"marks": [],
+"t0": 155.922,
+"t1": 162.512,
+"beat": 10
+},
+{
+"kind": "film",
+"seg": "d17_dock",
+"marks": [],
+"t0": 162.512,
+"t1": 168.182,
+"beat": 10,
+"src": "/home/user/footage/gcy/raw/A10017.mp4",
+"ss": 70.0,
+"desc": "G\u00f6ring and the defendants in the dock, 1946"
+},
+{
+"kind": "film",
+"seg": "g_close",
+"marks": [],
+"t0": 168.182,
+"t1": 171.726,
+"beat": 10,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 31.5,
+"desc": "G\u00f6ring, smiling, wearing his Knight's Cross, May 1945",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"17 MONTHS EARLIER"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "17 MONTHS EARLIER",
+"at": 4.48
+}
+],
+"t0": 170.876,
+"t1": 176.986,
+"beat": 11
+},
+{
+"kind": "film",
+"seg": "g_walk2",
+"marks": [],
+"t0": 176.986,
+"t1": 180.086,
+"beat": 11,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 221.5,
+"desc": "G\u00f6ring walks between American soldiers, May 1945"
+},
+{
+"kind": "film",
+"seg": "g_car",
+"marks": [],
+"t0": 180.086,
+"t1": 186.156,
+"beat": 11,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 106.0,
+"desc": "G\u00f6ring beside his car at Seventh Army headquarters, May 1945",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"MAY 1945"
+],
+"size": 150,
+"marks": [],
+"t0": 185.306,
+"t1": 189.056,
+"beat": 12
+},
+{
+"kind": "map",
+"view": [
+4,
+45,
+24,
+56
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+},
+{
+"id": "040",
+"label": "AUSTRIA",
+"at": 8.92
+}
+],
+"pins": [
+{
+"ll": [
+13.4,
+52.52
+],
+"label": "Berlin",
+"dx": 1,
+"at": 0.08
+}
+],
+"routes": [],
+"t0": 189.056,
+"t1": 203.565,
+"beat": 12
+},
+{
+"kind": "map",
+"view": [
+8.5,
+45.8,
+17.5,
+49.6
+],
+"spots": [
+{
+"id": "040",
+"label": "AUSTRIA",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+13.46,
+47.38
+],
+"label": "Radstadt, 9 May 1945",
+"dx": 1,
+"at": 2.58
+}
+],
+"routes": [],
+"t0": 202.715,
+"t1": 212.305,
+"beat": 13
+},
+{
+"kind": "film",
+"seg": "g_balc1",
+"marks": [],
+"t0": 212.305,
+"t1": 218.152,
+"beat": 13,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 24.09,
+"desc": "G\u00f6ring with American officers on a balcony, Kitzb\u00fchel, May 1945 (US Army Signal Corps)"
+},
+{
+"kind": "film",
+"seg": "g_close",
+"marks": [],
+"t0": 217.302,
+"t1": 220.932,
+"beat": 14,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 35.34,
+"desc": "G\u00f6ring, smiling, wearing his Knight's Cross, May 1945"
+},
+{
+"kind": "film",
+"seg": "g_balc2",
+"marks": [],
+"t0": 220.932,
+"t1": 227.972,
+"beat": 14,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 52.5,
+"desc": "G\u00f6ring and US officers on the balcony, May 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "g_point",
+"marks": [],
+"t0": 227.972,
+"t1": 230.206,
+"beat": 14,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 68.6,
+"desc": "a US officer shows G\u00f6ring inside, May 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "g_luft",
+"marks": [],
+"t0": 229.356,
+"t1": 233.146,
+"beat": 15,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 116.0,
+"desc": "G\u00f6ring with a Luftwaffe officer and Americans, May 1945"
+},
+{
+"kind": "type",
+"lines": [
+"THE GREATEST THIEF",
+"OF THE NAZI REGIME"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "THE GREATEST THIEF",
+"at": 0.08
+}
+],
+"t0": 233.146,
+"t1": 237.056,
+"beat": 15
+},
+{
+"kind": "film",
+"seg": "loot",
+"marks": [],
+"t0": 237.056,
+"t1": 246.674,
+"beat": 15,
+"src": "/home/user/footage/hitler/raw/1945-06-04_Allies_Sieze_German_Loot_and_Criminals.mpeg",
+"ss": 69.0,
+"desc": "paintings and sculpture from G\u00f6ring's looted collection, found by US troops, 1945 (Universal Newsreel)"
+},
+{
+"kind": "film",
+"seg": "g_hq",
+"marks": [],
+"t0": 245.824,
+"t1": 251.714,
+"beat": 16,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 87.0,
+"desc": "a street at US Seventh Army headquarters, May 1945; G\u00f6ring's car arrives"
+},
+{
+"kind": "film",
+"seg": "g_car3",
+"marks": [],
+"t0": 251.714,
+"t1": 253.754,
+"beat": 16,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 186.0,
+"desc": "American soldiers search G\u00f6ring's car, May 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "g_walk",
+"marks": [],
+"t0": 253.754,
+"t1": 256.754,
+"beat": 16,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 199.8,
+"desc": "G\u00f6ring is led away by American soldiers, May 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "g_guard",
+"marks": [],
+"t0": 256.754,
+"t1": 264.084,
+"beat": 16,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 254.0,
+"desc": "an American sentry posted outside G\u00f6ring's quarters, May 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_loot_160.7",
+"t0": 264.084,
+"t1": 278.184,
+"beat": "16s0",
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 146.0,
+"desc": "G\u00f6ring beside his car at Seventh Army headquarters, May 1945 (US Army Signal Corps) | sound: Universal Newsreel, June 1945: 'The number two Nazi has the blood of thousands on his hands, and for that he will have to answer. He wears few of his prized medals, as he's taken to headquarters for preliminary questioning by Seventh Army officers, and to surrender his arms.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "g_room",
+"marks": [],
+"t0": 278.184,
+"t1": 285.324,
+"beat": 17,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 207.2,
+"desc": "G\u00f6ring seated indoors under guard, May 1945"
+},
+{
+"kind": "film",
+"seg": "g_door2",
+"marks": [],
+"t0": 285.324,
+"t1": 290.284,
+"beat": 17,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 274.0,
+"desc": "an American guard at the door of G\u00f6ring's quarters, May 1945",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"DECIDED BY",
+"HIS JAILERS"
+],
+"size": 130,
+"marks": [],
+"t0": 290.284,
+"t1": 292.581,
+"beat": 17
+},
+{
+"kind": "film",
+"seg": "e_table",
+"marks": [],
+"t0": 291.731,
+"t1": 295.301,
+"beat": 18,
+"src": "/home/user/footage/gcy/raw/A9771.mp4",
+"ss": 20.0,
+"desc": "Emmy G\u00f6ring and her daughter Edda, filmed by the US Army, 1945"
+},
+{
+"kind": "film",
+"seg": "e_emmy",
+"marks": [],
+"t0": 295.301,
+"t1": 299.501,
+"beat": 18,
+"src": "/home/user/footage/gcy/raw/A9771.mp4",
+"ss": 28.5,
+"desc": "Emmy G\u00f6ring, 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "e_stairs",
+"marks": [],
+"t0": 299.501,
+"t1": 304.901,
+"beat": 18,
+"src": "/home/user/footage/gcy/raw/A9771.mp4",
+"ss": 40.5,
+"desc": "Emmy and Edda G\u00f6ring with American soldiers, 1945",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"DOUGLAS KELLEY",
+"ARMY PSYCHIATRIST"
+],
+"size": 100,
+"marks": [],
+"t0": 304.901,
+"t1": 307.741,
+"beat": 18
+},
+{
+"kind": "film",
+"seg": "e_edda",
+"marks": [],
+"t0": 307.741,
+"t1": 309.501,
+"beat": 18,
+"src": "/home/user/footage/gcy/raw/A9771.mp4",
+"ss": 34.5,
+"desc": "Edda G\u00f6ring, 1945"
+},
+{
+"kind": "film",
+"seg": "e_garden",
+"marks": [],
+"t0": 309.501,
+"t1": 313.777,
+"beat": 18,
+"src": "/home/user/footage/gcy/raw/A9771.mp4",
+"ss": 51.0,
+"desc": "Emmy and Edda G\u00f6ring at a garden table, 1945",
+"tr": "cut"
+},
+{
+"kind": "map",
+"view": [
+3.5,
+48.6,
+9.0,
+51.0
+],
+"spots": [
+{
+"id": "442",
+"label": "LUXEMBOURG",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+6.28,
+49.5
+],
+"label": "Mondorf-les-Bains: 'Ashcan'",
+"dx": 1,
+"at": 4.99
+}
+],
+"routes": [],
+"t0": 312.927,
+"t1": 319.137,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"PALACE HOTEL",
+"ELECTRIFIED FENCE",
+"GUARD TOWERS"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "ELECTRIFIED FENCE",
+"at": 4.5
+}
+],
+"t0": 319.137,
+"t1": 326.257,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"COMMANDANT:",
+"COL. BURTON ANDRUS"
+],
+"size": 100,
+"marks": [],
+"t0": 326.257,
+"t1": 331.368,
+"beat": 19
+},
+{
+"kind": "number",
+"text": "86",
+"kicker": "NAZI LEADERS",
+"t0": 330.518,
+"t1": 337.125,
+"beat": 20
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "RAZOR BLADES",
+"x": 0.25,
+"y": 0.35,
+"w": 0.28,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "NECKTIES",
+"x": 0.6,
+"y": 0.3,
+"w": 0.24,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 1.0
+},
+{
+"type": "type",
+"text": "SUSPENDERS",
+"x": 0.4,
+"y": 0.6,
+"w": 0.26,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 1.8
+},
+{
+"type": "stamp",
+"text": "CONFISCATED",
+"x": 0.72,
+"y": 0.72,
+"w": 0.32,
+"rot": -5,
+"mustard": false,
+"at": 3.38
+}
+],
+"strings": [],
+"t0": 337.125,
+"t1": 344.165,
+"beat": 20
+},
+{
+"kind": "number",
+"text": "270 LB",
+"kicker": "ON ARRIVAL",
+"t0": 344.165,
+"t1": 348.985,
+"beat": 20
+},
+{
+"kind": "number",
+"text": "-60 LB",
+"kicker": "ON THE CAMP DIET",
+"t0": 348.985,
+"t1": 351.076,
+"beat": 20
+},
+{
+"kind": "type",
+"lines": [
+"ADDICTED TO",
+"PAINKILLERS"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "PAINKILLERS",
+"at": 2.06
+}
+],
+"t0": 350.226,
+"t1": 357.146,
+"beat": 21
+},
+{
+"kind": "film",
+"seg": "g_car2",
+"marks": [],
+"t0": 357.146,
+"t1": 363.129,
+"beat": 21,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 170.5,
+"desc": "American soldiers at G\u00f6ring's car, May 1945"
+},
+{
+"kind": "film",
+"seg": "g_room",
+"marks": [],
+"t0": 362.279,
+"t1": 366.899,
+"beat": 22,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 214.64,
+"desc": "G\u00f6ring seated indoors under guard, May 1945"
+},
+{
+"kind": "type",
+"lines": [
+"A \"THIRD CAPSULE\""
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "\"THIRD CAPSULE\"",
+"at": 0.54
+}
+],
+"t0": 366.899,
+"t1": 370.979,
+"beat": 22
+},
+{
+"kind": "number",
+"text": "3",
+"kicker": "CAPSULES",
+"t0": 370.979,
+"t1": 373.589,
+"beat": 22
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+11.08,
+49.45
+],
+"label": "Nuremberg, August 1945",
+"dx": 1,
+"at": 3.65
+}
+],
+"routes": [],
+"t0": 372.739,
+"t1": 378.029,
+"beat": 23
+},
+{
+"kind": "film",
+"seg": "en_ext",
+"marks": [],
+"t0": 378.029,
+"t1": 380.429,
+"beat": 23,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 8.0,
+"desc": "the Palace of Justice, Nuremberg, November 1945 (Universal Newsreel)"
+},
+{
+"kind": "film",
+"seg": "p_gate",
+"marks": [],
+"t0": 380.429,
+"t1": 386.669,
+"beat": 23,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 60.0,
+"desc": "guards check people at the court gate, April 1946",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"AND HIS POISON?"
+],
+"size": 130,
+"marks": [],
+"t0": 386.669,
+"t1": 388.908,
+"beat": 23
+},
+{
+"kind": "film",
+"seg": "s_tank",
+"marks": [],
+"t0": 388.058,
+"t1": 393.388,
+"beat": 24,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 48.0,
+"desc": "an armoured car and infantry outside the Palace of Justice, October 1946"
+},
+{
+"kind": "film",
+"seg": "p_sentry2",
+"marks": [],
+"t0": 393.388,
+"t1": 395.368,
+"beat": 24,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 42.74,
+"desc": "a white-helmeted sentry at the Palace of Justice gate, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_cp",
+"marks": [],
+"t0": 395.368,
+"t1": 399.068,
+"beat": 24,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 100.5,
+"desc": "sign: 'Command Post, Enclave N\u00fcrnberg-F\u00fcrth', April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_bn",
+"marks": [],
+"t0": 399.068,
+"t1": 405.628,
+"beat": 24,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 113.5,
+"desc": "the guard post of the 3rd Battalion, 26th Infantry Regiment, Nuremberg, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_mp",
+"marks": [],
+"t0": 405.628,
+"t1": 408.798,
+"beat": 24,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 420.46,
+"desc": "white-helmeted American guards in formation outside the Palace of Justice, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "en_court",
+"marks": [],
+"t0": 407.948,
+"t1": 411.758,
+"beat": 25,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 17.9,
+"desc": "the Nuremberg courtroom, November 1945"
+},
+{
+"kind": "film",
+"seg": "r3_court",
+"marks": [],
+"t0": 411.758,
+"t1": 414.578,
+"beat": 25,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 303.8,
+"desc": "the Nuremberg courtroom during the trial (US Army film 'Nuremberg', 1948)",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "en_dock",
+"marks": [],
+"t0": 414.578,
+"t1": 416.858,
+"beat": 25,
+"src": "/home/user/footage/hitler/raw/1945-11-29_Nuremberg_War_Crimes_Trials_Open.mpeg",
+"ss": 44.57,
+"desc": "the defendants in the dock, G\u00f6ring at the front, November 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "d09_dock",
+"marks": [],
+"t0": 416.858,
+"t1": 421.178,
+"beat": 25,
+"src": "/home/user/footage/gcy/raw/A10009.mp4",
+"ss": 40.0,
+"desc": "the dock under guard during the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"PUT IN SOLITARY"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "SOLITARY",
+"at": 1.22
+}
+],
+"t0": 421.178,
+"t1": 425.216,
+"beat": 25
+},
+{
+"kind": "film",
+"seg": "sync_dc_5.6",
+"t0": 425.216,
+"t1": 434.616,
+"beat": "25s0",
+"src": "/home/user/footage/hitler/raw/1945-12-06_Nazis_Face_War_Crime_Evidence.mpeg",
+"ss": 5.5,
+"desc": "Universal Newsreel, December 1945: 'The greatest war crimes trial in modern history proceeds at Nuremberg, with Hermann G\u00f6ring, Rudolf Hess and ex-foreign minister von Ribbentrop playing star roles.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r3_docs",
+"marks": [],
+"t0": 434.616,
+"t1": 440.606,
+"beat": 26,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 337.0,
+"desc": "captured German documents used as evidence at Nuremberg"
+},
+{
+"kind": "type",
+"lines": [
+"ROBERT JACKSON",
+"U.S. CHIEF PROSECUTOR"
+],
+"size": 100,
+"marks": [],
+"t0": 440.606,
+"t1": 444.046,
+"beat": 26
+},
+{
+"kind": "film",
+"seg": "fdr_shop",
+"marks": [],
+"t0": 444.046,
+"t1": 449.646,
+"beat": 26,
+"src": "/home/user/footage/hitler/raw/1938-11-16_FDR_Leads_Nation_Against_Nazi_Persecutions.mpeg",
+"ss": 7.8,
+"desc": "a damaged Jewish-owned shop in Germany after the November 1938 pogrom (Universal Newsreel, Nov 1938)"
+},
+{
+"kind": "film",
+"seg": "r3_court",
+"marks": [],
+"t0": 449.646,
+"t1": 452.396,
+"beat": 26,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
+"ss": 306.92,
+"desc": "the Nuremberg courtroom during the trial (US Army film 'Nuremberg', 1948)",
+"tr": "cut"
+},
+{
+"kind": "number",
+"text": "50",
+"kicker": "ESCAPED AIRMEN MURDERED",
+"t0": 452.396,
+"t1": 457.306,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"THE JEWS OF HUNGARY"
+],
+"size": 110,
+"marks": [],
+"t0": 457.306,
+"t1": 459.461,
+"beat": 26
+},
+{
+"kind": "film",
+"seg": "d19_bench",
+"marks": [],
+"t0": 458.611,
+"t1": 462.921,
+"beat": 27,
+"src": "/home/user/footage/gcy/raw/A10019.mp4",
+"ss": 70.0,
+"desc": "the judges read the judgment, 1946"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "THE GESTAPO",
+"x": 0.27,
+"y": 0.32,
+"w": 0.28,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "THE FIRST\nCONCENTRATION\nCAMPS",
+"x": 0.66,
+"y": 0.36,
+"w": 0.3,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 1.84
+},
+{
+"type": "type",
+"text": "THE WAR",
+"x": 0.3,
+"y": 0.68,
+"w": 0.24,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 7.16
+},
+{
+"type": "type",
+"text": "THE PLUNDER\nOF EUROPE",
+"x": 0.68,
+"y": 0.7,
+"w": 0.3,
+"rot": -1.5,
+"pin": true,
+"size": 68,
+"at": 9.12
+}
+],
+"strings": [],
+"t0": 462.921,
+"t1": 475.146,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"THE VICTIMS",
+"WERE MADE TO PAY"
+],
+"size": 110,
+"marks": [],
+"t0": 474.296,
+"t1": 483.756,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"1 BILLION",
+"REICHSMARKS"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "1 BILLION",
+"at": 0.08
+}
+],
+"t0": 483.756,
+"t1": 485.916,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"THE INSURANCE MONEY",
+"WENT TO THE STATE"
+],
+"size": 100,
+"marks": [],
+"t0": 485.916,
+"t1": 490.465,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"31 JULY 1941"
+],
+"size": 150,
+"marks": [],
+"t0": 489.615,
+"t1": 499.085,
+"beat": 29
+},
+{
+"kind": "type",
+"lines": [
+"\"NECESSARY PREPARATIONS\"",
+"FOR A \"TOTAL SOLUTION",
+"OF THE JEWISH QUESTION\""
+],
+"size": 88,
+"marks": [
+{
+"type": "underline",
+"words": "FOR A \"TOTAL SOLUTION",
+"at": 3.06
+}
+],
+"t0": 499.085,
+"t1": 505.425,
+"beat": 29
+},
+{
+"kind": "film",
+"seg": "d17_dock",
+"marks": [],
+"t0": 505.425,
+"t1": 510.721,
+"beat": 29,
+"src": "/home/user/footage/gcy/raw/A10017.mp4",
+"ss": 75.97,
+"desc": "G\u00f6ring and the defendants in the dock, 1946"
+},
+{
+"kind": "film",
+"seg": "p_sentry3",
+"marks": [],
+"t0": 509.871,
+"t1": 513.521,
+"beat": 30,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 74.99,
+"desc": "visitors pass the sentry box at the Palace of Justice, April 1946"
+},
+{
+"kind": "film",
+"seg": "d17_dock2",
+"marks": [],
+"t0": 513.521,
+"t1": 519.031,
+"beat": 30,
+"src": "/home/user/footage/gcy/raw/A10017.mp4",
+"ss": 130.0,
+"desc": "the defendants listen to the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"SIX MILLION",
+"MURDERED"
+],
+"size": 130,
+"marks": [],
+"t0": 519.031,
+"t1": 526.146,
+"beat": 30
+},
+{
+"kind": "film",
+"seg": "sync_dc_64.8",
+"t0": 526.146,
+"t1": 531.946,
+"beat": "30s0",
+"src": "/home/user/footage/hitler/raw/1945-12-06_Nazis_Face_War_Crime_Evidence.mpeg",
+"ss": 64.7,
+"desc": "Universal Newsreel, December 1945, over G\u00f6ring in the dock: 'Could it be a slight case of rope burn, Mr. G\u00f6ring?'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "GUSTAVE GILBERT\nPRISON PSYCHOLOGIST",
+"x": 0.3,
+"y": 0.38,
+"w": 0.36,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "DOUGLAS KELLEY\nARMY PSYCHIATRIST",
+"x": 0.7,
+"y": 0.4,
+"w": 0.36,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 8.29
+}
+],
+"strings": [],
+"t0": 531.946,
+"t1": 546.296,
+"beat": 31
+},
+{
+"kind": "number",
+"text": "138",
+"kicker": "IQ SCORE",
+"t0": 546.296,
+"t1": 550.835,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"\"AMIABLE",
+"PSYCHOPATH\""
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "PSYCHOPATH\"",
+"at": 3.34
+}
+],
+"t0": 549.985,
+"t1": 554.435,
+"beat": 32
+},
+{
+"kind": "film",
+"seg": "d21_g1",
+"marks": [],
+"t0": 554.435,
+"t1": 561.945,
+"beat": 32,
+"src": "/home/user/footage/gcy/raw/A10021.mp4",
+"ss": 21.36,
+"desc": "G\u00f6ring in the dock, headphones on, during the reading of the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"NO SIGN",
+"OF POISON"
+],
+"size": 130,
+"marks": [],
+"t0": 561.945,
+"t1": 565.188,
+"beat": 32
+},
+{
+"kind": "film",
+"seg": "d14_read",
+"marks": [],
+"t0": 564.338,
+"t1": 569.458,
+"beat": 33,
+"src": "/home/user/footage/gcy/raw/A10014.mp4",
+"ss": 425.0,
+"desc": "a judge reads the judgment, 1946"
+},
+{
+"kind": "film",
+"seg": "d11_bench",
+"marks": [],
+"t0": 569.458,
+"t1": 575.148,
+"beat": 33,
+"src": "/home/user/footage/gcy/raw/A10011.mp4",
+"ss": 160.0,
+"desc": "the British and American judges at the bench, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "d16_dock",
+"marks": [],
+"t0": 575.148,
+"t1": 579.046,
+"beat": 33,
+"src": "/home/user/footage/gcy/raw/A10016.mp4",
+"ss": 18.02,
+"desc": "the defendants in the dock, G\u00f6ring at the front left, during the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_r8_574.8",
+"t0": 579.046,
+"t1": 584.546,
+"beat": "33s0",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 574.7,
+"desc": "'Nuremberg: Its Lesson for Today' (US Army, 1948), over the courtroom: '...guilty of war crimes and crimes against humanity. Death by hanging.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "s_jeep",
+"marks": [],
+"t0": 584.546,
+"t1": 589.296,
+"beat": 34,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 26.0,
+"desc": "a military police jeep patrols, October 1946"
+},
+{
+"kind": "film",
+"seg": "s_tank3",
+"marks": [],
+"t0": 589.296,
+"t1": 592.376,
+"beat": 34,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 184.0,
+"desc": "an armoured car at the courthouse railings, October 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "s_pass",
+"marks": [],
+"t0": 592.376,
+"t1": 594.936,
+"beat": 34,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 96.0,
+"desc": "guards check passes at the court, October 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "s_halt",
+"marks": [],
+"t0": 594.936,
+"t1": 599.882,
+"beat": 34,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 164.0,
+"desc": "a 'Stop - Halt - Detour' barricade, October 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "d16_dock",
+"marks": [],
+"t0": 599.032,
+"t1": 606.882,
+"beat": 35,
+"src": "/home/user/footage/gcy/raw/A10016.mp4",
+"ss": 22.22,
+"desc": "the defendants in the dock, G\u00f6ring at the front left, during the judgment, 1946"
+},
+{
+"kind": "film",
+"seg": "d21_g2",
+"marks": [],
+"t0": 606.882,
+"t1": 611.162,
+"beat": 35,
+"src": "/home/user/footage/gcy/raw/A10021.mp4",
+"ss": 59.6,
+"desc": "G\u00f6ring in the dock in dark glasses and headphones, during the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "d19_bench",
+"marks": [],
+"t0": 611.162,
+"t1": 614.13,
+"beat": 35,
+"src": "/home/user/footage/gcy/raw/A10019.mp4",
+"ss": 74.61,
+"desc": "the judges read the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "s_rifles",
+"marks": [],
+"t0": 613.28,
+"t1": 619.73,
+"beat": 36,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 40.0,
+"desc": "armed guards at the courthouse, October 1946"
+},
+{
+"kind": "film",
+"seg": "s_check",
+"marks": [],
+"t0": 619.73,
+"t1": 622.25,
+"beat": 36,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 148.0,
+"desc": "a pass office outside the Palace of Justice, October 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "d09_dock",
+"marks": [],
+"t0": 622.25,
+"t1": 626.604,
+"beat": 36,
+"src": "/home/user/footage/gcy/raw/A10009.mp4",
+"ss": 44.62,
+"desc": "the dock under guard during the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_a10024_112.2",
+"t0": 626.604,
+"t1": 637.204,
+"beat": "36s0",
+"src": "/home/user/footage/gcy/raw/A10014.mp4",
+"ss": 109.0,
+"desc": "the judges of the tribunal on the judgment days (the sentencing itself was not filmed) | sound: the original courtroom recording, 1 October 1946 (US Army Signal Corps, 111-ADC-10024): 'The International Military Tribunal will now pronounce the sentences on the defendants convicted on this indictment.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "sync_a10024_147.6",
+"t0": 638.504,
+"t1": 654.104,
+"beat": "36s1",
+"src": "/home/user/footage/gcy/raw/A10021.mp4",
+"ss": 44.0,
+"desc": "G\u00f6ring in the dock during the judgment, 1946 (the sentencing itself was not filmed) | sound: the original courtroom recording, 1 October 1946: 'Defendant Hermann Wilhelm G\u00f6ring, on the counts of the indictment on which you have been convicted...' (the reading stops)",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"THE PAUSE IS IN",
+"THE ORIGINAL RECORDING"
+],
+"size": 100,
+"marks": [],
+"t0": 654.104,
+"t1": 660.434,
+"beat": 37
+},
+{
+"kind": "type",
+"lines": [
+"LORD JUSTICE LAWRENCE",
+"PRESIDENT OF THE TRIBUNAL"
+],
+"size": 96,
+"marks": [],
+"t0": 660.434,
+"t1": 664.394,
+"beat": 37
+},
+{
+"kind": "type",
+"lines": [
+"MORE THAN",
+"A MINUTE"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "A MINUTE",
+"at": 0.32
+}
+],
+"t0": 664.394,
+"t1": 666.374,
+"beat": 37
+},
+{
+"kind": "film",
+"seg": "d09_dock",
+"marks": [],
+"t0": 666.374,
+"t1": 670.252,
+"beat": 37,
+"src": "/home/user/footage/gcy/raw/A10009.mp4",
+"ss": 49.27,
+"desc": "the dock under guard during the judgment, 1946"
+},
+{
+"kind": "film",
+"seg": "sync_a10024_236.6",
+"t0": 670.252,
+"t1": 698.252,
+"beat": "37s0",
+"src": "/home/user/footage/gcy/raw/A10021.mp4",
+"ss": 248.5,
+"desc": "G\u00f6ring in the dock during the judgment, 1946 (the sentencing itself was not filmed) | sound: the original courtroom recording, 1 October 1946: 'Defendant Hermann Wilhelm G\u00f6ring, on the counts of the indictment on which you have been convicted, the International Military Tribunal sentences you to death by hanging.' ... 'G\u00f6ring has left the dock.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"...SENTENCES YOU TO",
+"DEATH BY HANGING.\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "DEATH BY HANGING.\"",
+"at": 5.03
+}
+],
+"t0": 698.252,
+"t1": 705.722,
+"beat": 38
+},
+{
+"kind": "film",
+"seg": "d07_rise",
+"marks": [],
+"t0": 705.722,
+"t1": 712.082,
+"beat": 38,
+"src": "/home/user/footage/gcy/raw/A10007.mp4",
+"ss": 330.0,
+"desc": "the defendants rise and leave the dock after the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"SHOT LIKE A SOLDIER?",
+"REFUSED."
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "REFUSED.",
+"at": 1.36
+}
+],
+"t0": 712.082,
+"t1": 715.47,
+"beat": 38
+},
+{
+"kind": "film",
+"seg": "d07_dock",
+"marks": [],
+"t0": 714.62,
+"t1": 720.29,
+"beat": 39,
+"src": "/home/user/footage/gcy/raw/A10007.mp4",
+"ss": 106.0,
+"desc": "defendants in the dock during the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"RUDOLF HESS:",
+"LIFE IMPRISONMENT"
+],
+"size": 110,
+"marks": [],
+"t0": 720.29,
+"t1": 723.25,
+"beat": 39
+},
+{
+"kind": "type",
+"lines": [
+"JOACHIM VON RIBBENTROP",
+"FOREIGN MINISTER"
+],
+"size": 100,
+"marks": [],
+"t0": 723.25,
+"t1": 729.929,
+"beat": 39
+},
+{
+"kind": "film",
+"seg": "sync_a10024_317.9",
+"t0": 729.929,
+"t1": 743.329,
+"beat": "39s0",
+"src": "/home/user/footage/gcy/raw/A10019.mp4",
+"ss": 186.0,
+"desc": "the judges of the tribunal on the judgment days (the sentencing itself was not filmed) | sound: the original courtroom recording, 1 October 1946: 'Defendant Joachim von Ribbentrop, on the counts of the indictment on which you have been convicted, the Tribunal sentences you to death by hanging.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "number",
+"text": "12",
+"kicker": "SENTENCED TO DEATH",
+"t0": 743.329,
+"t1": 750.519,
+"beat": 40
+},
+{
+"kind": "number",
+"text": "7",
+"kicker": "SENT TO PRISON",
+"t0": 750.519,
+"t1": 752.419,
+"beat": 40
+},
+{
+"kind": "number",
+"text": "3",
+"kicker": "ACQUITTED",
+"t0": 752.419,
+"t1": 754.126,
+"beat": 40
+},
+{
+"kind": "film",
+"seg": "d07_rise",
+"marks": [],
+"t0": 754.126,
+"t1": 758.874,
+"beat": 40,
+"src": "/home/user/footage/gcy/raw/A10007.mp4",
+"ss": 336.66,
+"desc": "the defendants rise and leave the dock after the judgment, 1946"
+},
+{
+"kind": "film",
+"seg": "r8_wall",
+"marks": [],
+"t0": 758.024,
+"t1": 761.534,
+"beat": 41,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 636.58,
+"desc": "the wall of the Nuremberg prison"
+},
+{
+"kind": "type",
+"lines": [
+"TOLD IN HIS CELL",
+"BY GUSTAVE GILBERT"
+],
+"size": 100,
+"marks": [],
+"t0": 761.534,
+"t1": 766.434,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"WHERE THE MYSTERY",
+"BEGINS"
+],
+"size": 120,
+"marks": [],
+"t0": 766.434,
+"t1": 772.834,
+"beat": 41
+},
+{
+"kind": "film",
+"seg": "s_line",
+"marks": [],
+"t0": 771.984,
+"t1": 777.874,
+"beat": 42,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 60.0,
+"desc": "a line of American guards, October 1946"
+},
+{
+"kind": "type",
+"lines": [
+"THE PRISON GYMNASIUM:",
+"THREE GALLOWS"
+],
+"size": 100,
+"marks": [],
+"t0": 777.874,
+"t1": 781.034,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"THE HANGMAN:",
+"M/SGT. JOHN C. WOODS"
+],
+"size": 100,
+"marks": [],
+"t0": 781.034,
+"t1": 785.961,
+"beat": 42
+},
+{
+"kind": "film",
+"seg": "sync_r8_601.6",
+"t0": 785.961,
+"t1": 798.861,
+"beat": "42s0",
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 601.5,
+"desc": "'Nuremberg: Its Lesson for Today' (US Army, 1948), over the prison at night: 'Seven begin their prison sentences. G\u00f6ring chooses to die by his own hand. The other ten wait for the gallows.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "r8_corr",
+"marks": [],
+"t0": 798.861,
+"t1": 804.631,
+"beat": 43,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 614.6,
+"desc": "the Nuremberg prison corridor at night (US Army film 'Nuremberg', 1948)"
+},
+{
+"kind": "film",
+"seg": "r8_win",
+"marks": [],
+"t0": 804.631,
+"t1": 807.111,
+"beat": 43,
+"src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r8.usa.mpeg",
+"ss": 621.6,
+"desc": "a barred cell window of the Nuremberg prison",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"HANDS OUTSIDE",
+"THE BLANKET"
+],
+"size": 120,
+"marks": [],
+"t0": 807.111,
+"t1": 811.429,
+"beat": 43
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "15 OCTOBER,\nLATE EVENING",
+"x": 0.5,
+"y": 0.14,
+"w": 0.3,
+"rot": 0,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "HAND TO\nTHE MOUTH",
+"x": 0.22,
+"y": 0.4,
+"w": 0.26,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 4.63
+},
+{
+"type": "type",
+"text": "AN ODD\nNOISE",
+"x": 0.46,
+"y": 0.3,
+"w": 0.22,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 7.25
+},
+{
+"type": "type",
+"text": "A TWITCH",
+"x": 0.7,
+"y": 0.36,
+"w": 0.22,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 8.61
+},
+{
+"type": "type",
+"text": "THE SENTRY\nSHOUTS",
+"x": 0.34,
+"y": 0.66,
+"w": 0.26,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 9.49
+},
+{
+"type": "stamp",
+"text": "DOCTOR AND CHAPLAIN RUN IN",
+"x": 0.66,
+"y": 0.74,
+"w": 0.42,
+"rot": -5,
+"mustard": false,
+"at": 10.87
+}
+],
+"strings": [],
+"t0": 810.579,
+"t1": 826.016,
+"beat": 44
+},
+{
+"kind": "type",
+"lines": [
+"GLASS IN",
+"HIS MOUTH"
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "GLASS",
+"at": 3.63
+}
+],
+"t0": 825.166,
+"t1": 830.316,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"A SMELL",
+"OF CYANIDE"
+],
+"size": 130,
+"marks": [],
+"t0": 830.316,
+"t1": 833.443,
+"beat": 45
+},
+{
+"kind": "film",
+"seg": "d21_g1",
+"marks": [],
+"t0": 833.443,
+"t1": 835.516,
+"beat": 45,
+"src": "/home/user/footage/gcy/raw/A10021.mp4",
+"ss": 29.17,
+"desc": "G\u00f6ring in the dock, headphones on, during the reading of the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"A BRASS CASE",
+"FOR A GLASS CAPSULE"
+],
+"size": 110,
+"marks": [],
+"t0": 835.516,
+"t1": 842.746,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"ASKED FOR THE LAST RITES.",
+"REFUSED."
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "REFUSED.",
+"at": 8.59
+}
+],
+"t0": 841.896,
+"t1": 852.579,
+"beat": 46
+},
+{
+"kind": "film",
+"seg": "s_guards",
+"marks": [],
+"t0": 851.729,
+"t1": 854.689,
+"beat": 47,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 8.0,
+"desc": "American guards outside the court, October 1946 (US Army Signal Corps)"
+},
+{
+"kind": "type",
+"lines": [
+"LT. JEAN WILLIS"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "JEAN WILLIS",
+"at": 2.71
+}
+],
+"t0": 854.689,
+"t1": 862.599,
+"beat": 47
+},
+{
+"kind": "type",
+"lines": [
+"PARTICLES OF GLASS",
+"ON HIS LIPS"
+],
+"size": 110,
+"marks": [],
+"t0": 862.599,
+"t1": 866.748,
+"beat": 47
+},
+{
+"kind": "film",
+"seg": "s_tank2",
+"marks": [],
+"t0": 865.898,
+"t1": 869.298,
+"beat": 48,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 72.0,
+"desc": "armoured cars guard the court, October 1946"
+},
+{
+"kind": "film",
+"seg": "p_sentry3",
+"marks": [],
+"t0": 869.298,
+"t1": 877.288,
+"beat": 48,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 78.94,
+"desc": "visitors pass the sentry box at the Palace of Justice, April 1946",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"A GUARD AT",
+"THE WINDOW"
+],
+"size": 130,
+"marks": [],
+"t0": 877.288,
+"t1": 880.29,
+"beat": 48
+},
+{
+"kind": "film",
+"seg": "s_street",
+"marks": [],
+"t0": 879.44,
+"t1": 882.34,
+"beat": 49,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 124.0,
+"desc": "traffic halted outside the court, October 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"DISCOVERED AT ONCE",
+"BY THE SENTINEL",
+"WHO WATCHED.\""
+],
+"size": 100,
+"marks": [],
+"t0": 882.34,
+"t1": 890.96,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"WHERE DID THE",
+"POISON COME FROM?"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "POISON",
+"at": 1.74
+}
+],
+"t0": 890.96,
+"t1": 895.296,
+"beat": 49
+},
+{
+"kind": "film",
+"seg": "d09_dock",
+"marks": [],
+"t0": 894.446,
+"t1": 900.986,
+"beat": 50,
+"src": "/home/user/footage/gcy/raw/A10009.mp4",
+"ss": 53.45,
+"desc": "the dock under guard during the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"JOACHIM VON RIBBENTROP"
+],
+"size": 110,
+"marks": [],
+"t0": 900.986,
+"t1": 904.526,
+"beat": 50
+},
+{
+"kind": "number",
+"text": "1:30",
+"kicker": "IN THE MORNING",
+"t0": 904.526,
+"t1": 907.584,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"ACCORDING TO",
+"ANDRUS"
+],
+"size": 110,
+"marks": [],
+"t0": 906.734,
+"t1": 913.424,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"\"I'LL SEE",
+"YOU AGAIN.\""
+],
+"size": 140,
+"marks": [],
+"t0": 913.424,
+"t1": 916.964,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"KINGSBURY SMITH",
+"INTERNATIONAL NEWS SERVICE"
+],
+"size": 96,
+"marks": [],
+"t0": 916.964,
+"t1": 925.332,
+"beat": 51
+},
+{
+"kind": "number",
+"text": "10",
+"kicker": "MEN HANGED",
+"t0": 924.482,
+"t1": 931.752,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"SHOWN TO",
+"THE WITNESSES"
+],
+"size": 120,
+"marks": [],
+"t0": 931.752,
+"t1": 936.792,
+"beat": 52
+},
+{
+"kind": "film",
+"seg": "s_jeep",
+"marks": [],
+"t0": 936.792,
+"t1": 938.979,
+"beat": 52,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 31.05,
+"desc": "a military police jeep patrols, October 1946"
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+11.58,
+48.14
+],
+"label": "Munich: cremated",
+"dx": 1,
+"at": 2.01
+}
+],
+"routes": [],
+"t0": 938.129,
+"t1": 947.379,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"NO ANSWER"
+],
+"size": 150,
+"marks": [],
+"t0": 947.379,
+"t1": 949.544,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"THE HANGMAN",
+"JOHN C. WOODS"
+],
+"size": 110,
+"marks": [],
+"t0": 948.694,
+"t1": 953.164,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"\"I HANGED THOSE TEN NAZIS",
+"...AND I AM PROUD OF IT.\""
+],
+"size": 92,
+"marks": [],
+"t0": 953.164,
+"t1": 957.604,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"NOT ELEVEN."
+],
+"size": 150,
+"marks": [
+{
+"type": "circle",
+"words": "ELEVEN.",
+"at": 3.04
+}
+],
+"t0": 957.604,
+"t1": 962.747,
+"beat": 54
+},
+{
+"kind": "type",
+"lines": [
+"HE HAD",
+"LEFT LETTERS"
+],
+"size": 130,
+"marks": [],
+"t0": 961.897,
+"t1": 967.487,
+"beat": 55
+},
+{
+"kind": "film",
+"seg": "d21_g1",
+"marks": [],
+"t0": 967.487,
+"t1": 970.83,
+"beat": 55,
+"src": "/home/user/footage/gcy/raw/A10021.mp4",
+"ss": 31.54,
+"desc": "G\u00f6ring in the dock, headphones on, during the reading of the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"I HAVE ALWAYS HELD",
+"THE CAPSULE OF POISON",
+"WITH ME...\""
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "THE CAPSULE OF POISON",
+"at": 2.57
+}
+],
+"t0": 969.98,
+"t1": 978.39,
+"beat": 56
+},
+{
+"kind": "type",
+"lines": [
+"\"THE THIRD CAPSULE IS STILL",
+"IN MY SMALL SUITCASE",
+"IN THE ROUND BOX OF SKIN CREAM\""
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "IN THE ROUND BOX OF SKIN CREAM\"",
+"at": 4.88
+}
+],
+"t0": 978.39,
+"t1": 986.044,
+"beat": 56
+},
+{
+"kind": "film",
+"seg": "g_close",
+"marks": [],
+"t0": 985.194,
+"t1": 993.734,
+"beat": 57,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 39.27,
+"desc": "G\u00f6ring, smiling, wearing his Knight's Cross, May 1945"
+},
+{
+"kind": "type",
+"lines": [
+"\"I WILL NOT FACILITATE",
+"EXECUTION OF GERMANY'S",
+"REICHSMARSCHALL BY HANGING!\""
+],
+"size": 88,
+"marks": [],
+"t0": 993.734,
+"t1": 1001.274,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"\"LIKE THE",
+"GREAT HANNIBAL\""
+],
+"size": 130,
+"marks": [],
+"t0": 1001.274,
+"t1": 1007.057,
+"beat": 57
+},
+{
+"kind": "film",
+"seg": "d17_dock",
+"marks": [],
+"t0": 1006.207,
+"t1": 1013.657,
+"beat": 58,
+"src": "/home/user/footage/gcy/raw/A10017.mp4",
+"ss": 81.57,
+"desc": "G\u00f6ring and the defendants in the dock, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"NOBODY HELPED."
+],
+"size": 140,
+"marks": [],
+"t0": 1013.657,
+"t1": 1016.777,
+"beat": 58
+},
+{
+"kind": "type",
+"lines": [
+"PERHAPS",
+"TOO NEAT."
+],
+"size": 140,
+"marks": [],
+"t0": 1016.777,
+"t1": 1019.398,
+"beat": 58
+},
+{
+"kind": "film",
+"seg": "s_facade",
+"marks": [],
+"t0": 1018.548,
+"t1": 1025.138,
+"beat": 59,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 215.2,
+"desc": "the Palace of Justice and the Allied flags, October 1946"
+},
+{
+"kind": "type",
+"lines": [
+"25 OCTOBER 1946"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "25 OCTOBER 1946",
+"at": 1.53
+}
+],
+"t0": 1025.138,
+"t1": 1029.675,
+"beat": 59
+},
+{
+"kind": "type",
+"lines": [
+"THE COMMISSION AGREED"
+],
+"size": 110,
+"marks": [],
+"t0": 1028.825,
+"t1": 1034.315,
+"beat": 60
+},
+{
+"kind": "film",
+"seg": "g_point",
+"marks": [],
+"t0": 1034.315,
+"t1": 1038.415,
+"beat": 60,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 71.13,
+"desc": "a US officer shows G\u00f6ring inside, May 1945"
+},
+{
+"kind": "type",
+"lines": [
+"\"...IN THE CAVITY",
+"OF HIS UMBILICUS\""
+],
+"size": 120,
+"marks": [],
+"t0": 1038.415,
+"t1": 1043.27,
+"beat": 60
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "HIS NAVEL",
+"x": 0.25,
+"y": 0.36,
+"w": 0.26,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "HIS DIGESTIVE\nTRACT",
+"x": 0.62,
+"y": 0.34,
+"w": 0.3,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 3.91
+},
+{
+"type": "type",
+"text": "UNDER THE RIM\nOF THE TOILET",
+"x": 0.42,
+"y": 0.66,
+"w": 0.32,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 6.67
+},
+{
+"type": "stamp",
+"text": "THE COMMISSION'S THEORIES",
+"x": 0.72,
+"y": 0.8,
+"w": 0.42,
+"rot": -5,
+"mustard": false,
+"at": 8.15
+}
+],
+"strings": [],
+"t0": 1042.42,
+"t1": 1054.07,
+"beat": 61
+},
+{
+"kind": "film",
+"seg": "s_pass",
+"marks": [],
+"t0": 1053.22,
+"t1": 1059.53,
+"beat": 62,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 98.86,
+"desc": "guards check passes at the court, October 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"SECURITY MEASURES",
+"TAKEN WERE PROPER\""
+],
+"size": 110,
+"marks": [],
+"t0": 1059.53,
+"t1": 1065.39,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"CASE CLOSED."
+],
+"size": 150,
+"marks": [
+{
+"type": "underline",
+"words": "CASE CLOSED.",
+"at": 0.32
+}
+],
+"t0": 1065.39,
+"t1": 1067.899,
+"beat": 62
+},
+{
+"kind": "type",
+"lines": [
+"THE SECOND",
+"CAPSULE"
+],
+"size": 140,
+"marks": [],
+"t0": 1067.049,
+"t1": 1077.559,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"IN HIS LUGGAGE?",
+"IN THE JAR OF CREAM?"
+],
+"size": 110,
+"marks": [],
+"t0": 1077.559,
+"t1": 1081.311,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"THE OFFICIAL ANSWER:",
+"HE DID IT ALONE"
+],
+"size": 110,
+"marks": [],
+"t0": 1080.461,
+"t1": 1086.851,
+"beat": 64
+},
+{
+"kind": "film",
+"seg": "d16_dock",
+"marks": [],
+"t0": 1086.851,
+"t1": 1092.471,
+"beat": 64,
+"src": "/home/user/footage/gcy/raw/A10016.mp4",
+"ss": 30.37,
+"desc": "the defendants in the dock, G\u00f6ring at the front left, during the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"WHY DID",
+"HE WAIT?"
+],
+"size": 150,
+"marks": [
+{
+"type": "circle",
+"words": "WAIT?",
+"at": 0.08
+}
+],
+"t0": 1092.471,
+"t1": 1094.645,
+"beat": 64
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "IF HE HAD IT ALL ALONG...",
+"x": 0.5,
+"y": 0.14,
+"w": 0.44,
+"rot": 0,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "MONDORF",
+"x": 0.2,
+"y": 0.4,
+"w": 0.22,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 3.67
+},
+{
+"type": "type",
+"text": "THE TRIAL",
+"x": 0.44,
+"y": 0.3,
+"w": 0.22,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 5.39
+},
+{
+"type": "type",
+"text": "THE SENTENCE",
+"x": 0.68,
+"y": 0.36,
+"w": 0.24,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 6.81
+},
+{
+"type": "type",
+"text": "THE LAST\nNIGHT",
+"x": 0.5,
+"y": 0.64,
+"w": 0.24,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 8.97
+},
+{
+"type": "stamp",
+"text": "UNLESS HE ONLY GOT IT AT THE END",
+"x": 0.5,
+"y": 0.86,
+"w": 0.6,
+"rot": -5,
+"mustard": false,
+"at": 10.51
+}
+],
+"strings": [],
+"t0": 1093.795,
+"t1": 1109.075,
+"beat": 65
+},
+{
+"kind": "type",
+"lines": [
+"MICHAEL MARRUS",
+"HISTORIAN"
+],
+"size": 110,
+"marks": [],
+"t0": 1108.225,
+"t1": 1113.975,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"\"IT WAS OBVIOUSLY",
+"A VERY LIGHT INQUIRY.\""
+],
+"size": 110,
+"marks": [],
+"t0": 1113.975,
+"t1": 1117.255,
+"beat": 66
+},
+{
+"kind": "film",
+"seg": "d11_bench",
+"marks": [],
+"t0": 1117.255,
+"t1": 1124.054,
+"beat": 66,
+"src": "/home/user/footage/gcy/raw/A10011.mp4",
+"ss": 165.99,
+"desc": "the British and American judges at the bench, 1946"
+},
+{
+"kind": "film",
+"seg": "g_car2",
+"marks": [],
+"t0": 1123.204,
+"t1": 1127.094,
+"beat": 67,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 176.78,
+"desc": "American soldiers at G\u00f6ring's car, May 1945"
+},
+{
+"kind": "type",
+"lines": [
+"THE PRISON",
+"STOREROOM"
+],
+"size": 130,
+"marks": [],
+"t0": 1127.094,
+"t1": 1134.414,
+"beat": 67
+},
+{
+"kind": "type",
+"lines": [
+"WHO HELD",
+"THE KEY?"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "THE KEY?",
+"at": 0.08
+}
+],
+"t0": 1134.414,
+"t1": 1136.526,
+"beat": 67
+},
+{
+"kind": "film",
+"seg": "p_mp",
+"marks": [],
+"t0": 1135.676,
+"t1": 1140.206,
+"beat": 68,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 423.93,
+"desc": "white-helmeted American guards in formation outside the Palace of Justice, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"LT. JACK WHEELIS"
+],
+"size": 120,
+"marks": [],
+"t0": 1140.206,
+"t1": 1144.426,
+"beat": 68
+},
+{
+"kind": "type",
+"lines": [
+"A KEY TO",
+"THE STOREROOM"
+],
+"size": 120,
+"marks": [],
+"t0": 1144.426,
+"t1": 1151.453,
+"beat": 68
+},
+{
+"kind": "film",
+"seg": "g_luft",
+"marks": [],
+"t0": 1150.603,
+"t1": 1154.953,
+"beat": 69,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 120.09,
+"desc": "G\u00f6ring with a Luftwaffe officer and Americans, May 1945"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "A GOLD\nWRISTWATCH",
+"x": 0.26,
+"y": 0.38,
+"w": 0.3,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "A PEN",
+"x": 0.6,
+"y": 0.32,
+"w": 0.2,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 1.4
+},
+{
+"type": "type",
+"text": "A CIGARETTE\nCASE",
+"x": 0.42,
+"y": 0.66,
+"w": 0.3,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 2.48
+},
+{
+"type": "stamp",
+"text": "FROM G\u00d6RING",
+"x": 0.74,
+"y": 0.76,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 3.86
+}
+],
+"strings": [],
+"t0": 1154.953,
+"t1": 1165.622,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"BEN SWEARINGEN, 1984"
+],
+"size": 110,
+"marks": [],
+"t0": 1164.772,
+"t1": 1175.192,
+"beat": 70
+},
+{
+"kind": "film",
+"seg": "g_car3",
+"marks": [],
+"t0": 1175.192,
+"t1": 1176.622,
+"beat": 70,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 188.34,
+"desc": "American soldiers search G\u00f6ring's car, May 1945"
+},
+{
+"kind": "type",
+"lines": [
+"OR DID HE LET",
+"G\u00d6RING REACH IT?"
+],
+"size": 110,
+"marks": [],
+"t0": 1176.622,
+"t1": 1181.49,
+"beat": 70
+},
+{
+"kind": "type",
+"lines": [
+"A HOLE IN",
+"THE STORY"
+],
+"size": 130,
+"marks": [],
+"t0": 1180.64,
+"t1": 1187.14,
+"beat": 71
+},
+{
+"kind": "film",
+"seg": "g_guard",
+"marks": [],
+"t0": 1187.14,
+"t1": 1194.23,
+"beat": 71,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 261.63,
+"desc": "an American sentry posted outside G\u00f6ring's quarters, May 1945"
+},
+{
+"kind": "type",
+"lines": [
+"WHEELIS DIED",
+"BEFORE THE BOOK"
+],
+"size": 120,
+"marks": [],
+"t0": 1194.23,
+"t1": 1199.656,
+"beat": 71
+},
+{
+"kind": "type",
+"lines": [
+"FEBRUARY 2005"
+],
+"size": 140,
+"marks": [],
+"t0": 1198.806,
+"t1": 1208.976,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"LOS ANGELES TIMES"
+],
+"size": 120,
+"marks": [],
+"t0": 1208.976,
+"t1": 1211.086,
+"beat": 72
+},
+{
+"kind": "number",
+"text": "78",
+"kicker": "YEARS OLD",
+"t0": 1211.086,
+"t1": 1213.716,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"\"I GAVE IT",
+"TO HIM.\""
+],
+"size": 150,
+"marks": [],
+"t0": 1213.716,
+"t1": 1216.15,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"HERBERT LEE STIVERS"
+],
+"size": 120,
+"marks": [],
+"t0": 1215.3,
+"t1": 1222.01,
+"beat": 73
+},
+{
+"kind": "film",
+"seg": "p_bn",
+"marks": [],
+"t0": 1222.01,
+"t1": 1225.98,
+"beat": 73,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 120.36,
+"desc": "the guard post of the 3rd Battalion, 26th Infantry Regiment, Nuremberg, April 1946"
+},
+{
+"kind": "film",
+"seg": "d07_dock",
+"marks": [],
+"t0": 1225.98,
+"t1": 1229.29,
+"beat": 73,
+"src": "/home/user/footage/gcy/raw/A10007.mp4",
+"ss": 111.97,
+"desc": "defendants in the dock during the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "d07_rise",
+"marks": [],
+"t0": 1229.29,
+"t1": 1232.592,
+"beat": 73,
+"src": "/home/user/footage/gcy/raw/A10007.mp4",
+"ss": 341.71,
+"desc": "the defendants rise and leave the dock after the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "p_mp",
+"marks": [],
+"t0": 1231.742,
+"t1": 1240.812,
+"beat": 74,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 428.76,
+"desc": "white-helmeted American guards in formation outside the Palace of Justice, April 1946"
+},
+{
+"kind": "film",
+"seg": "p_sentry2",
+"marks": [],
+"t0": 1240.812,
+"t1": 1245.717,
+"beat": 74,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 45.02,
+"desc": "a white-helmeted sentry at the Palace of Justice gate, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "d21_g3",
+"marks": [],
+"t0": 1244.867,
+"t1": 1247.897,
+"beat": 75,
+"src": "/home/user/footage/gcy/raw/A10021.mp4",
+"ss": 277.0,
+"desc": "G\u00f6ring (front left, dark glasses) in the dock, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"GOERING WAS A",
+"VERY PLEASANT GUY\""
+],
+"size": 110,
+"marks": [],
+"t0": 1247.897,
+"t1": 1255.837,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"\"MONA\""
+],
+"size": 150,
+"marks": [],
+"t0": 1255.837,
+"t1": 1258.057,
+"beat": 75
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "MONA",
+"x": 0.5,
+"y": 0.26,
+"w": 0.2,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "ERICH",
+"x": 0.28,
+"y": 0.58,
+"w": 0.2,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 4.95
+},
+{
+"type": "type",
+"text": "MATHIAS",
+"x": 0.72,
+"y": 0.58,
+"w": 0.22,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 6.04
+},
+{
+"type": "stamp",
+"text": "\"A VERY SICK MAN\"",
+"x": 0.5,
+"y": 0.84,
+"w": 0.42,
+"rot": -5,
+"mustard": false,
+"at": 8.23
+}
+],
+"strings": [
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 5.35
+},
+{
+"a": 1,
+"b": 3,
+"dur": 0.7,
+"at": 6.59
+}
+],
+"t0": 1257.207,
+"t1": 1271.103,
+"beat": 76
+},
+{
+"kind": "film",
+"seg": "d07_rise",
+"marks": [],
+"t0": 1270.253,
+"t1": 1273.643,
+"beat": 77,
+"src": "/home/user/footage/gcy/raw/A10007.mp4",
+"ss": 345.31,
+"desc": "the defendants rise and leave the dock after the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"TWICE: NOTES",
+"IN A FOUNTAIN PEN"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "IN A FOUNTAIN PEN",
+"at": 1.34
+}
+],
+"t0": 1273.643,
+"t1": 1276.123,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"THE THIRD TIME:",
+"A CAPSULE"
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "A CAPSULE",
+"at": 1.32
+}
+],
+"t0": 1276.123,
+"t1": 1281.043,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"ABOUT TWO WEEKS",
+"BEFORE THE EXECUTIONS"
+],
+"size": 100,
+"marks": [],
+"t0": 1281.043,
+"t1": 1287.049,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"\"I NEVER SAW",
+"MONA AGAIN.\""
+],
+"size": 130,
+"marks": [],
+"t0": 1286.199,
+"t1": 1289.269,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"\"I GUESS",
+"SHE USED ME.\""
+],
+"size": 130,
+"marks": [],
+"t0": 1289.269,
+"t1": 1294.189,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"\"I WOULD HAVE NEVER",
+"KNOWINGLY TAKEN SOMETHING IN...\""
+],
+"size": 92,
+"marks": [],
+"t0": 1294.189,
+"t1": 1300.017,
+"beat": 78
+},
+{
+"kind": "number",
+"text": "60",
+"kicker": "YEARS OF SILENCE",
+"t0": 1299.167,
+"t1": 1309.617,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"\"WHY WOULD HE WAIT",
+"ALL THAT TIME?\""
+],
+"size": 110,
+"marks": [],
+"t0": 1309.617,
+"t1": 1313.011,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"ONLY WHEN HE COULD",
+"NO LONGER BE PROSECUTED"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "NO LONGER BE PROSECUTED",
+"at": 4.27
+}
+],
+"t0": 1312.161,
+"t1": 1318.821,
+"beat": 80
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "HOLES IN HIS STORY",
+"x": 0.5,
+"y": 0.13,
+"w": 0.36,
+"rot": 0,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "MONA, ERICH, MATHIAS:\nNEVER IDENTIFIED",
+"x": 0.3,
+"y": 0.38,
+"w": 0.4,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 3.11
+},
+{
+"type": "type",
+"text": "NOBODY ELSE\nSAW THE PEN",
+"x": 0.72,
+"y": 0.34,
+"w": 0.3,
+"rot": 2,
+"pin": true,
+"size": 68,
+"at": 6.65
+},
+{
+"type": "type",
+"text": "THE ARMY:\nNO COMMENT",
+"x": 0.4,
+"y": 0.66,
+"w": 0.3,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 8.75
+},
+{
+"type": "stamp",
+"text": "THEN G\u00d6RING'S LETTER LIED",
+"x": 0.7,
+"y": 0.8,
+"w": 0.42,
+"rot": -5,
+"mustard": false,
+"at": 16.53
+}
+],
+"strings": [],
+"t0": 1317.971,
+"t1": 1336.543,
+"beat": 81
+},
+{
+"kind": "type",
+"lines": [
+"\"IT DOESN'T SOUND LIKE",
+"SOMETHING MADE UP.\""
+],
+"size": 100,
+"marks": [],
+"t0": 1335.693,
+"t1": 1342.483,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"\"THERE'S NO WAY IN THE WORLD",
+"IT CAN BE PROVEN.\""
+],
+"size": 92,
+"marks": [],
+"t0": 1342.483,
+"t1": 1349.103,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"\"IS THIS STORY PLAUSIBLE?",
+"WELL, JUST BARELY IT IS.\""
+],
+"size": 92,
+"marks": [
+{
+"type": "underline",
+"words": "WELL, JUST BARELY IT IS.\"",
+"at": 2.14
+}
+],
+"t0": 1349.103,
+"t1": 1353.873,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"WEAKER CLAIMS"
+],
+"size": 140,
+"marks": [],
+"t0": 1353.023,
+"t1": 1361.093,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"NED PUTZELL",
+"OSS VETERAN, 2003"
+],
+"size": 110,
+"marks": [],
+"t0": 1361.093,
+"t1": 1366.933,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"NOT A PILL:",
+"A GLASS CAPSULE"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "A GLASS CAPSULE",
+"at": 0.56
+}
+],
+"t0": 1366.933,
+"t1": 1369.767,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"DOUGLAS KELLEY",
+"ARMY PSYCHIATRIST"
+],
+"size": 110,
+"marks": [],
+"t0": 1368.917,
+"t1": 1376.087,
+"beat": 84
+},
+{
+"kind": "film",
+"seg": "d16_dock",
+"marks": [],
+"t0": 1376.087,
+"t1": 1378.827,
+"beat": 84,
+"src": "/home/user/footage/gcy/raw/A10016.mp4",
+"ss": 36.29,
+"desc": "the defendants in the dock, G\u00f6ring at the front left, during the judgment, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"AN ADMIRABLY DEFIANT ACT\""
+],
+"size": 110,
+"marks": [],
+"t0": 1378.827,
+"t1": 1384.485,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"A SOUVENIR:",
+"G\u00d6RING'S PAINKILLER CAPSULES"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "G\u00d6RING'S PAINKILLER CAPSULES",
+"at": 7.21
+}
+],
+"t0": 1383.635,
+"t1": 1394.213,
+"beat": 85
+},
+{
+"kind": "type",
+"lines": [
+"1 JANUARY 1958"
+],
+"size": 140,
+"marks": [],
+"t0": 1393.363,
+"t1": 1398.893,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"POTASSIUM CYANIDE"
+],
+"size": 130,
+"marks": [],
+"t0": 1398.893,
+"t1": 1404.033,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"HIS FAMILY",
+"DISPUTES THE MATCH"
+],
+"size": 110,
+"marks": [],
+"t0": 1404.033,
+"t1": 1410.263,
+"beat": 86
+},
+{
+"kind": "film",
+"seg": "s_tank3",
+"marks": [],
+"t0": 1409.413,
+"t1": 1419.023,
+"beat": 87,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 187.38,
+"desc": "an armoured car at the courthouse railings, October 1946"
+},
+{
+"kind": "type",
+"lines": [
+"HE ALWAYS FELT",
+"G\u00d6RING HAD CHEATED HIM"
+],
+"size": 100,
+"marks": [],
+"t0": 1419.023,
+"t1": 1420.643,
+"beat": 87
+},
+{
+"kind": "type",
+"lines": [
+"JOHN WOODS:",
+"DIED IN AN ACCIDENT, 1950"
+],
+"size": 100,
+"marks": [],
+"t0": 1420.643,
+"t1": 1425.87,
+"beat": 87
+},
+{
+"kind": "type",
+"lines": [
+"WHO GAVE",
+"HERMANN G\u00d6RING",
+"THE CYANIDE?"
+],
+"size": 120,
+"marks": [],
+"t0": 1425.02,
+"t1": 1428.89,
+"beat": 88
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "THREE ANSWERS",
+"x": 0.5,
+"y": 0.13,
+"w": 0.32,
+"rot": 0,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "1. G\u00d6RING\nHIMSELF",
+"x": 0.22,
+"y": 0.42,
+"w": 0.26,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 1.48
+},
+{
+"type": "type",
+"text": "2. LT. JACK\nWHEELIS",
+"x": 0.5,
+"y": 0.32,
+"w": 0.26,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 6.22
+},
+{
+"type": "type",
+"text": "3. PVT. HERBERT\nSTIVERS",
+"x": 0.78,
+"y": 0.38,
+"w": 0.28,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 9.3
+}
+],
+"strings": [],
+"t0": 1428.89,
+"t1": 1442.286,
+"beat": 88
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "A DEAD MAN'S\nCONFESSION",
+"x": 0.22,
+"y": 0.36,
+"w": 0.28,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "A GOLD WATCH\nAND A KEY",
+"x": 0.5,
+"y": 0.32,
+"w": 0.26,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 3.81
+},
+{
+"type": "type",
+"text": "A WORD, AND\nA WOMAN NOBODY\nCOULD FIND",
+"x": 0.78,
+"y": 0.38,
+"w": 0.3,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 6.37
+},
+{
+"type": "stamp",
+"text": "NO PROOF",
+"x": 0.5,
+"y": 0.76,
+"w": 0.3,
+"rot": -5,
+"mustard": false,
+"at": 9.55
+}
+],
+"strings": [],
+"t0": 1441.436,
+"t1": 1455.149,
+"beat": 89
+},
+{
+"kind": "film",
+"seg": "d16_dock",
+"marks": [],
+"t0": 1454.299,
+"t1": 1463.529,
+"beat": 90,
+"src": "/home/user/footage/gcy/raw/A10016.mp4",
+"ss": 39.33,
+"desc": "the defendants in the dock, G\u00f6ring at the front left, during the judgment, 1946"
+},
+{
+"kind": "film",
+"seg": "d14_read",
+"marks": [],
+"t0": 1463.529,
+"t1": 1465.609,
+"beat": 90,
+"src": "/home/user/footage/gcy/raw/A10014.mp4",
+"ss": 430.42,
+"desc": "a judge reads the judgment, 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "g_luft",
+"marks": [],
+"t0": 1465.609,
+"t1": 1470.65,
+"beat": 90,
+"src": "/home/user/footage/gcy/raw/A4420.mp4",
+"ss": 124.74,
+"desc": "G\u00f6ring with a Luftwaffe officer and Americans, May 1945",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "s_box",
+"marks": [],
+"t0": 1469.8,
+"t1": 1476.57,
+"beat": 91,
+"src": "/home/user/footage/gcy/raw/A10012.mp4",
+"ss": 15.0,
+"desc": "military police at the court gate, October 1946"
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "A GAP",
+"x": 0.5,
+"y": 0.14,
+"w": 0.2,
+"rot": 0,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "A SUITCASE",
+"x": 0.25,
+"y": 0.42,
+"w": 0.26,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 2.46
+},
+{
+"type": "type",
+"text": "A PEN",
+"x": 0.5,
+"y": 0.34,
+"w": 0.2,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 3.58
+},
+{
+"type": "type",
+"text": "A FRIENDLY\nWORD",
+"x": 0.75,
+"y": 0.4,
+"w": 0.26,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 4.58
+}
+],
+"strings": [],
+"t0": 1476.57,
+"t1": 1485.59,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"ONE SMALL",
+"GLASS CAPSULE"
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "GLASS CAPSULE",
+"at": 0.08
+}
+],
+"t0": 1485.59,
+"t1": 1488.683,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"ARCHIVE FILM:",
+"U.S. NATIONAL ARCHIVES",
+"U.S. ARMY SIGNAL CORPS",
+"UNIVERSAL NEWSREEL"
+],
+"size": 84,
+"marks": [],
+"t0": 1488.683,
+"t1": 1500.283,
+"beat": "end",
+"tr": "glide"
+}
+]
+}
