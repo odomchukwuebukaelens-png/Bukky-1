@@ -16,7 +16,7 @@
 | 11 | 0:56 | 2 | type | HOW YOUNG / SHE HAD BEEN | So why was Irma Grese hanged at just twenty-two? What did th... |
 | 12 | 0:59 | 3 | doc | document: lr003 | The answers are in the official record of the trial, publish... |
 | 13 | 1:07 | 3 | film | an SS man of the Belsen staff, April 1945 | The answers are in the official record of the trial, publish... |
-| 14 | 1:12 | 3 | map | map GERMANY, POLAND, Wrechen, Auschwitz, Belsen, Lüneburg, Hamelin | The answers are in the official record of the trial, publish... |
+| 14 | 1:12 | 3 | map | map GERMANY, POLAND, Wrechen, Auschwitz, Belsen, Hamelin | The answers are in the official record of the trial, publish... |
 | 15 | 1:21 | 4 | type | THE DEBT OF WAR | Before we go back to the beginning: this channel tells the s... |
 | 16 | 1:26 | 4 | type | WHAT THEY SAID AND DID / ONCE THE WAR WAS LOST | Before we go back to the beginning: this channel tells the s... |
 | 17 | 1:36 | 5 | map | map GERMANY, Wrechen, Berlin | Wrechen is a small village in Mecklenburg, about a hundred k... |

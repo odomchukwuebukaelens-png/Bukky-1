@@ -13,7 +13,7 @@ Do NOT use unless sourced
 - Telephone operator / Strafkommando violation: citation needed.
 
 Footage (US Government, PD)
-- 111-ADC-10263 "Belsen Concentration Camp" (NARA 24025): Belsen section of the Nuremberg film "Nazi Concentration Camps" (US Navy affidavit, Ford/Kellogg, Aug 1945). Usable, non-graphic: Brig. Glyn Hughes speaking 0:16-1:16; women survivors and a woman speaking 1:20-4:20; camp road 4:24; Kramer in custody ~4:32; SS women guards in a doorway ~8:16-8:30. Everything else graphic: do not use.
+- 111-ADC-10263 "Belsen Concentration Camp" (NARA 24025): Belsen section of the Nuremberg film "Nazi Concentration Camps" (US Navy affidavit, Ford/Kellogg, Aug 1945). Usable, non-graphic: the officer commanding the Royal Artillery regiment guarding the camp speaking 0:14-1:23 (NOT Glyn Hughes: he names his own post on the sound track; do not name him); the prisoner doctor of the women's section speaking through an interpreter 1:39-3:25 (not named; possibly Ada Bimko, unconfirmed); camp road 4:24; Kramer in custody ~4:32; SS women guards in a doorway ~8:16-8:30. Everything else graphic: do not use.
 - 111-ADC-4427 (NARA 18228) Retreat parade, Hameln: town and parade 0:08-1:20 only (rest is Lorient, France).
 
 Photos (PD-UKGov, expired Crown copyright, via Wikimedia Commons; originals IWM; user approved 28 Dec)
