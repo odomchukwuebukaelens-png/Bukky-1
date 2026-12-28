@@ -8,14 +8,20 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
   - **Cold open.** Like the Göring cyanide video, it opens on a place, a date and an execution ("Hamelin prison. The thirteenth of December 1945…"). The Höss video opened differently, in the psychologist's cell. For the Eichmann video I will open on something other than an execution.
   - **Series frame.** The subscribe call reuses the series line ("what they said and did once the war was lost") and the same subscribe/bell animation as the Höss video. That is intended branding, not filler, but the two calls look the same across videos.
   - **Footage.** The Universal Newsreel of 29 November 1945 was also used in the Göring cyanide, Hitler-order and Jewish-soldiers videos. This video uses only ranges those did not use (22–38 s, 100–129 s), for the Nuremberg opening on 20 November. Everything else is new to the channel: the Belsen film 111-ADC-10263 with its two sound passages, United News 176 (the trial), the Hameln street, the Celle photographs, the Truman Library Belsen photos, four Birkenau aerials not used in the Höss video, and the law-report pages.
+  - **FLAG (re-edit): repeated Auschwitz shots.** The Soviet Auschwitz film (111-ADC-8556) is the only public-domain moving film of Birkenau we have. Many of its shots (fences, barracks, the aerial pan, the gate, women in bunks) were also used in the Mengele video, and 2 in the Göring psychologist video. The builder only checks for repeats within this video, and a frame-range check against the channel's timelines found these overlaps. The 1930s films (Your Job in Germany, Prelude to War, The Nazis Strike, Death Mills) were also used in older videos, though no overlapping ranges were found in the timelines checked (Göring, Höss, children, Vrba, Hitler-order, Jewish soldiers).
 - PASS. It adds something a generic search doesn't. It reads the official trial record side by side with the popular story: the names struck out of the findings, what Kramer and Grese herself said, the Judge Advocate's three points, and why "she was only 22" did not save her. It also says plainly which famous details (last words, "dragged kicking") have no reliable source.
 - PASS. All film is US Government work (NARA; United News CC0). The Celle photographs are British Army photographs with expired Crown copyright (PD-UKGov, via Wikimedia Commons; you approved these). The law-report pages are HMSO 1947 (Crown copyright expired). Music is CC BY 4.0, credited. Rights lines are quoted in sources.md.
-- PASS. No film segment or photo is used twice, except the Celle portrait. It appears twice on purpose: the cold-open face crop and the Celle section where it was taken. The longest shots are the two Belsen sound passages (68.8 s and 44.8 s). Those are continuous film of the speakers, not loops.
-- FLAG: **typed cards are 68% of screen time; archive film is 12%, documents 9%, photos 5%, boards 6%, maps 2%.**
-  - There is no public-domain film of Grese in the camps, at Celle in motion, or at Hamelin. The only film of her is a few seconds in the dock (United News 176), used at the opening.
-  - The middle third (the trial evidence) is told mostly through typed cards and the law-report pages, with highlighter on the exact words the narration quotes.
-  - Every card names or quotes what the narration says at that moment; none is filler.
-  - This is a lower film share than you asked for ("more of real video footages"). I could not find more PD film of this trial. IWM film is excluded by your rules, and British Pathé/Movietone are excluded too.
+- PASS. No film frame is used twice (the builder checks every range for overlap). Her two Celle photographs are the only repeated images. The portrait appears 5 times (cold open, Celle, "what was in her mind", her lawyer's plea, last shot) and the courtyard photo 4 times, in different crops. There is no other image of her face.
+- **Re-edit (footage-first, after your feedback).** Screen time is now 72% archive film, 6% her photos and Belsen photos, 4% law-report pages and 17% text cards. The rejected desk cut was 68% cards and 12% film.
+- FLAG: **generic period film.** Where no film of her exists, the video shows film of the same kind of place or event, and every such shot carries an on-screen label saying what it really shows. None of these shots is labelled with her name. Examples:
+  - a farm village, country people and farm work in 1930s Germany for Wrechen;
+  - a 1930s German school class and the Hitler Youth for her school years and the League of German Girls;
+  - a 1930s concentration camp and SS parades for Ravensbrück and the SS;
+  - Soviet film of Auschwitz-Birkenau at liberation (January 1945, inside a US Nuremberg exhibit), labelled as such, for her years there;
+  - for the trial: other courts, each labelled with the real court and year: the Ravensbrück trial (British military court, Hamburg, 1947), the Hadamar trial (a German court, 1947), a denazification tribunal (Nuremberg, 1947) and the Dachau trial (a US military court, 1945).
+  - The only film of the Belsen trial itself is United News 176 (about 55 s), used at the opening and at "the trial opened".
+- FLAG: about 40 of 200 film pieces run 1.1x to 1.6x slower than real time to fill the line they sit under. That is visible on people walking.
+- FLAG: **repetition vs the channel.** This uses the same full-screen style (grey film, slow zoom, place/date label strip) as the Göring psychologist and Holocaust videos. You asked for exactly that, but the look is now a template across the channel.
 - PASS. It would still be worth watching if you read it yourself.
 
 ## 2. Facts and sources
@@ -43,17 +49,19 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 
 ## 4. Audio and edit quality
 - UNKNOWN: listen through once before publishing. Word alignment of the narration against the script was 82–95% per batch.
-- PASS. On-screen text was checked in the still grids (133 stills of 306 shots). Fixed:
-  - map pins for Belsen and Hamelin overlapping, and their label offset;
-  - the Lüneburg pin removed from the opening overview map, where its label ran into Belsen and Wrechen (Lüneburg keeps its own map later);
-  - the Kramer highlight now covers "very seriously and very well", the words he actually said (Law Reports p. 41).
+- PASS. Grid check: one still from each of the 270 shots, with its label, before rendering. Fixed:
+  - an Auschwitz gate shot that was labelled "liberated prisoners" in the Belsen section (removed);
+  - a shot whose range ran into a torture demonstration in "Death Mills" (cut short);
+  - a map, a globe animation and a city street that had crept into "village", "classroom" and "farm" ranges (removed);
+  - the same Belsen doctor close-up appearing 6 times before she is introduced (now only in her own sound passage);
+  - grey side bars baked into the 1930s reels (cropped to the 4:3 picture).
 - PASS. The subscribe overlays (after the hook, and about 3 minutes before the end) were checked frame by frame in the preview. The pointer clicks "subscribe", the button turns to "subscribed", then the pointer clicks the bell, which rings.
 - See the QC section below for loudness.
 
 ## 5. Policy and copyright
 - PASS. The title asks a question the video answers. The thumbnail shows her real photo, "HANGED AT 22" and "WHY?", all true.
 - PASS. No third-party characters or logos. The YouTube subscribe button and bell are a generic drawn call to action.
-- FLAG: Holocaust subject matter. No graphic images are used: the atrocity parts of both films were left out, and so was the cannibalism passage of the doctor's testimony. Deaths and beatings are described in words only. YouTube may still add an age restriction; that's out of our hands.
+- FLAG: Holocaust subject matter. No graphic images are used: the atrocity parts of every film (Belsen, Death Mills, the Auschwitz exhibit) were left out, and so was the cannibalism passage of the doctor's testimony. Deaths and beatings are described in words only. YouTube may still add an age restriction; that's out of our hands.
 - PASS. Not medical or safety advice.
 
 ## 6. Packaging and metadata

@@ -245,6 +245,8 @@ def cut(name, src, t, use, seg, cropb=0.0):
             w, h, x, y = map(int, cb.split(":"))
             if w < 200 or h < 150: cb = None
             else:
+                if w / h > 1.45:   # 4:3 picture inside a 16:9 file with grey (not black) side bars
+                    nw = int(h * 4 / 3) // 2 * 2; x += (w - nw) // 2; w = nw
                 if cropb: h = int(h * (1 - cropb)) // 2 * 2
                 vf.append(f"crop={w}:{h}:{x}:{y}")
         elif cropb: vf.append(f"crop=iw:ih*{1 - cropb}:0:0")
