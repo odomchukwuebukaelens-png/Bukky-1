@@ -38,12 +38,12 @@ SEG = {
     "w_press2": (C70, 229.0, 240.0, "journalists in the press gallery, April 1946"),
     "w_court":  (C70, 270.0, 330.0, "the courtroom, April 1946"),
     # 12 April 1946 (111-ADC-5850)
-    "x_wide":   (C50, 16.0, 40.0, "the courtroom, 12 April 1946"),
+    "x_wide":   (C50, 16.6, 40.0, "the courtroom, 12 April 1946"),
     "x_court":  (C50, 106.0, 140.0, "the courtroom, April 1946"),
     "x_box":    (C50, 141.0, 168.0, "the witness box and the courtroom, April 1946"),
     "x_table":  (C50, 322.0, 356.0, "lawyers' tables, April 1946"),
     # April 1946 (111-ADC-5871)
-    "y_wide":   (C71, 17.0, 58.0, "the courtroom from the gallery, April 1946"),
+    "y_wide":   (C71, 18.6, 58.0, "the courtroom from the gallery, April 1946"),
     "y_dock":   (C71, 112.0, 140.0, "the dock, April 1946"),
     "y_bench":  (C71, 228.0, 262.0, "the bench and the flags of the four powers, April 1946"),
     "y_dock2":  (C71, 420.0, 474.0, "defendants reading in the dock, an MP beside them, April 1946"),

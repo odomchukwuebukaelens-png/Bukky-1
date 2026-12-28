@@ -35,6 +35,7 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - FLAG (wording, not quotes): two narrator descriptions are characterisations. Neither is presented as a quote.
   - "the tone of a man describing a building project". Gilbert's wording was "quiet, apathetic, matter-of-fact".
   - "a man who never asked the question" (the closing line).
+- FLAG (small wording gap): the narration says it took almost a week "to find a priest who spoke good German". Hughes's account, as I read it, says the priest understood enough German, not that he spoke it well. If you want it exact, the safe wording is "a priest who could speak with him in German". I left it as is to avoid another full render; it is not a quote.
 - FLAG: Höss's two German sound clips have English subtitles. They use the official IMT English transcript, which is the court's translation, not a word-for-word one.
 
 ## 3. AI use and disclosure
@@ -64,5 +65,13 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 ## 7. Channel hygiene
 - UNKNOWN (monthly, yours): Studio checks for claims and limited ads.
 
-## QC (filled in after the render)
-- pending
+## QC (final file)
+- PASS. Length 27:35 (1,655.7 s). This is in your 27–32 min range and 2.6 min longer than the Göring cyanide video (25:01).
+- PASS. HEVC 1920x1080, two-pass, about 161 MB; AAC 160 kbps, 48 kHz.
+- PASS. Loudness −16.1 LUFS integrated, true peak −1.0 dBFS (loudnorm I=−16, TP=−1.2).
+- PASS. No black stretches (blackdetect d=0.3, pix_th=0.08) and no flicker frames (0 events in 49,666 frames).
+- PASS. Contact sheets (contact/contact_01–05.jpg, one frame every 9.2 s) were checked for stray text, logos and repeats.
+- Fixed in QC:
+  - An archive slate ("MUNICH No. 112") showed for about 1 s at 3:36. That clip now starts after the slate. I also moved the 3:17 courtroom clip, whose reel slate (No. 102) ended just before it.
+  - The subtitles under Höss's two sound clips (15:29–16:10, 17:10–17:47) were too thin to read over the film. They now sit on a semi-transparent black box.
+- PASS. Both subscribe calls checked in the final file: 1:23–1:30 (pointer clicks "SUBSCRIBE" on "subscribe" at 1:25.3, then the bell at 1:26.9 with the ding) and 24:15–24:21 (click 24:16.7, bell 24:17.9). The second sits beside the "NEXT IN THIS SERIES" card about 3 minutes from the end.

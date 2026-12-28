@@ -111,7 +111,7 @@ SPL = [17.5, 49.3, 21.5, 51.0]
 PLAN = {
     # ---- cold open ----
     0: [F("j_facade"), P("cell_nbg", on="cell", focus=[0.2, 0.1, 0.8, 0.8], focus_on="psychologist"),
-        T(["\"ARE YOU NORMAL?\""], on="Are", size=130),
+        T(["IS HE NORMAL?"], on="guesses", marks=[("circle", "IS HE NORMAL?", "normal")], size=130),
         T(["\"I AM ENTIRELY NORMAL.\""], on="entirely", marks=[("underline", "\"I AM ENTIRELY NORMAL.\"", "normal")], size=120)],
     1: [F("u_box"), T(["COMMANDANT OF AUSCHWITZ", "MAY 1940 - DECEMBER 1943"], on="commandant", size=96),
         T(["HOW MANY", "IN A SINGLE DAY"], on="killed", marks=[("underline", "IN A SINGLE DAY", "day")], size=120),
@@ -137,7 +137,7 @@ PLAN = {
         T(["WAR CRIMES", "INVESTIGATION TEAM"], on="officer", size=110)],
     7: [Bd([X(1, "THE WIFE", 0.26, 0.4, w=0.24, rot=-2), X(2, "THE CHILDREN", 0.56, 0.34, w=0.26, rot=1.5, on="children"),
             ST("ACCOUNTS DIFFER", 0.5, 0.7, w=0.34, on="differ"), X(3, "THE ADDRESS", 0.8, 0.5, w=0.24, rot=-1, on="address")],
-           strings=[(1, 3, "address")], on="trail")],
+           strings=[(0, 3, "address")], on="trail")],
     8: [T(["11 MARCH 1946"], size=150),
         M([8.0, 53.9, 11.2, 55.3], on="farm", spots=[(DE, "GERMANY", None)], pins=[(GOTTRUPEL, "Gottrupel", "Gottrupel")]),
         T(["\"JUST A GARDENER\""], on="gardener", marks=[("circle", "\"JUST A GARDENER\"", "ring")], size=120)],
@@ -212,7 +212,7 @@ PLAN = {
              X(3, "PRISONERS'\nPROPERTY", 0.5, 0.3, w=0.24, rot=-1, on="property"),
              X(4, "1938\nSACHSENHAUSEN", 0.66, 0.56, w=0.26, rot=1.5, on="Sachsenhausen"),
              X(5, "MAY 1940\nAUSCHWITZ", 0.85, 0.36, w=0.24, rot=-1.5, on="1940")],
-            strings=[(1, 2, "clerk"), (2, 3, "property"), (3, 4, "Sachsenhausen"), (4, 5, "1940")])],
+            strings=[(0, 1, "clerk"), (1, 2, "property"), (2, 3, "Sachsenhausen"), (3, 4, "1940")])],
     36: [M(PLV, spots=[(PL, "POLAND", None), (DE, "GERMANY", None)], pins=[(AUSCHWITZ, "Auschwitz", "Auschwitz")]),
          T(["TRANSPORT.", "ISOLATION."], on="transport", marks=[("underline", "ISOLATION.", "isolation")], size=130)],
     37: [P("aer_main", focus=[0.15, 0.15, 0.85, 0.85], focus_on="photographed"),

@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|
 | 0 | 0:00 | 0 | film | the Palace of Justice, Nuremberg, flags over the entrance, 15 April 19 | Nuremberg, April 1946. In a small cell in the prison of the ... |
 | 1 | 0:04 | 0 | photo | cell_nbg | Nuremberg, April 1946. In a small cell in the prison of the ... |
-| 2 | 0:12 | 0 | type | "ARE YOU NORMAL?" | Nuremberg, April 1946. In a small cell in the prison of the ... |
+| 2 | 0:11 | 0 | type | IS HE NORMAL? | Nuremberg, April 1946. In a small cell in the prison of the ... |
 | 3 | 0:19 | 0 | type | "I AM ENTIRELY NORMAL." | Nuremberg, April 1946. In a small cell in the prison of the ... |
 | 4 | 0:20 | 1 | film | Rudolf Höss in the witness box between two guards, 15 April 1946 | The prisoner was Rudolf Höss. For three and a half years, he... |
 | 5 | 0:25 | 1 | type | COMMANDANT OF AUSCHWITZ / MAY 1940 - DECEMBER 1943 | The prisoner was Rudolf Höss. For three and a half years, he... |
