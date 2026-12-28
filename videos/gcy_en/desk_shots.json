@@ -1178,7 +1178,7 @@
 "t1": 414.892,
 "beat": 25,
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
-"ss": 303.8,
+"ss": 305.2,
 "desc": "the Nuremberg courtroom during the trial (US Army film 'Nuremberg', 1948)",
 "tr": "cut"
 },
@@ -1264,11 +1264,23 @@
 "seg": "fdr_shop",
 "marks": [],
 "t0": 444.36,
-"t1": 449.96,
+"t1": 447.12,
 "beat": 26,
 "src": "/home/user/footage/hitler/raw/1938-11-16_FDR_Leads_Nation_Against_Nazi_Persecutions.mpeg",
-"ss": 7.8,
+"ss": 10.4,
 "desc": "a damaged Jewish-owned shop in Germany after the November 1938 pogrom (Universal Newsreel, Nov 1938)"
+},
+{
+"kind": "type",
+"lines": [
+"SEIZING THE PROPERTY",
+"OF GERMANY'S JEWS"
+],
+"size": 100,
+"marks": [],
+"t0": 447.12,
+"t1": 449.96,
+"beat": 26
 },
 {
 "kind": "film",
@@ -1278,9 +1290,8 @@
 "t1": 452.71,
 "beat": 26,
 "src": "/home/user/footage/hitler/raw/gov.archives.arc.35957.r3.usa.mpeg",
-"ss": 306.92,
-"desc": "the Nuremberg courtroom during the trial (US Army film 'Nuremberg', 1948)",
-"tr": "cut"
+"ss": 308.32,
+"desc": "the Nuremberg courtroom during the trial (US Army film 'Nuremberg', 1948)"
 },
 {
 "kind": "number",

@@ -44,7 +44,7 @@ SEG = {
     "e_stairs": (FAM, 40.5, 50.5, "Emmy and Edda Göring with American soldiers, 1945"),
     "e_garden": (FAM, 51.0, 76.0, "Emmy and Edda Göring at a garden table, 1945"),
     "loot":     (LOOT, 69.0, 81.5, "paintings and sculpture from Göring's looted collection, found by US troops, 1945 (Universal Newsreel)"),
-    "fdr_shop": (FDR, 7.8, 13.6, "a damaged Jewish-owned shop in Germany after the November 1938 pogrom (Universal Newsreel, Nov 1938)"),
+    "fdr_shop": (FDR, 10.4, 13.6, "a damaged Jewish-owned shop in Germany after the November 1938 pogrom (Universal Newsreel, Nov 1938)"),
     # Nuremberg 1945-46
     "p_sentry": (PJG, 18.0, 31.0, "the guard post at the Palace of Justice, Nuremberg, April 1946 (US Army Signal Corps)"),
     "p_sentry2":(PJG, 34.0, 59.5, "a white-helmeted sentry at the Palace of Justice gate, April 1946"),
@@ -58,7 +58,7 @@ SEG = {
     "en_dock":  (EN, 40.0, 52.0, "the defendants in the dock, Göring at the front, November 1945"),
     "dc_dock":  (DC, 6.5, 19.5, "the defendants in the dock confer, December 1945 (Universal Newsreel)"),
     "dc_chart": (DC, 48.0, 56.0, "the prosecution's chart of the Nazi leadership in the courtroom, December 1945"),
-    "r3_court": (R3, 303.8, 336.0, "the Nuremberg courtroom during the trial (US Army film 'Nuremberg', 1948)"),
+    "r3_court": (R3, 305.2, 336.0, "the Nuremberg courtroom during the trial (US Army film 'Nuremberg', 1948)"),
     "r3_docs":  (R3, 337.0, 345.5, "captured German documents used as evidence at Nuremberg"),
     # the judgment, Sept-Oct 1946
     "s_guards": (SEC, 8.0, 15.0, "American guards outside the court, October 1946 (US Army Signal Corps)"),
