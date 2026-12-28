@@ -1,0 +1,3767 @@
+{
+"duration": 1651.58,
+"shots": [
+{
+"kind": "film",
+"seg": "j_facade",
+"marks": [],
+"t0": 0.0,
+"t1": 4.16,
+"beat": 0,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 292.0,
+"desc": "the Palace of Justice, Nuremberg, flags over the entrance, 15 April 1946"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/cell_nbg.jpg",
+"photo": "cell_nbg",
+"focus": {
+"box": [
+0.2,
+0.1,
+0.8,
+0.8
+],
+"at": 3.28
+},
+"t0": 4.16,
+"t1": 16.46,
+"beat": 0
+},
+{
+"kind": "type",
+"lines": [
+"\"I AM ENTIRELY NORMAL.\""
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "\"I AM ENTIRELY NORMAL.\"",
+"at": 0.46
+}
+],
+"t0": 16.46,
+"t1": 19.034,
+"beat": 0
+},
+{
+"kind": "film",
+"seg": "u_box",
+"marks": [],
+"t0": 18.184,
+"t1": 23.034,
+"beat": 1,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 49.5,
+"desc": "Rudolf H\u00f6ss in the witness box between two guards, 15 April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"COMMANDANT OF AUSCHWITZ",
+"MAY 1940 - DECEMBER 1943"
+],
+"size": 96,
+"marks": [],
+"t0": 23.034,
+"t1": 28.114,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"HOW MANY",
+"IN A SINGLE DAY"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "IN A SINGLE DAY",
+"at": 1.12
+}
+],
+"t0": 28.114,
+"t1": 35.006,
+"beat": 1
+},
+{
+"kind": "type",
+"lines": [
+"WHAT DID RUDOLF H\u00d6SS",
+"TELL THE NUREMBERG",
+"PSYCHOLOGIST?"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "PSYCHOLOGIST?",
+"at": 3.19
+}
+],
+"t0": 34.156,
+"t1": 43.986,
+"beat": 2
+},
+{
+"kind": "film",
+"seg": "y_dock",
+"marks": [],
+"t0": 43.986,
+"t1": 47.066,
+"beat": 2,
+"src": "/home/user/footage/hoess/raw/C5871.mp4",
+"ss": 112.0,
+"desc": "the dock, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"ONE YEAR LATER:",
+"A POLISH PRISON CELL"
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "A POLISH PRISON CELL",
+"at": 1.9
+}
+],
+"t0": 47.066,
+"t1": 52.989,
+"beat": 2
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/gil_hess.jpg",
+"photo": "gil_hess",
+"focus": {
+"box": [
+0.62,
+0.05,
+1.0,
+0.95
+],
+"at": 1.69
+},
+"t0": 52.139,
+"t1": 63.289,
+"beat": 3
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "3 CONVERSATIONS\nIN A CELL",
+"x": 0.24,
+"y": 0.42,
+"w": 0.3,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "1 MORNING\nIN COURT",
+"x": 0.55,
+"y": 0.36,
+"w": 0.28,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 2.86
+},
+{
+"type": "type",
+"text": "THE LAST\nLETTERS",
+"x": 0.8,
+"y": 0.52,
+"w": 0.26,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 4.44
+}
+],
+"strings": [],
+"t0": 63.289,
+"t1": 71.39,
+"beat": 3
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/jail46.jpg",
+"photo": "jail46",
+"focus": {
+"box": [
+0.0,
+0.1,
+1.0,
+0.9
+],
+"at": 3.15
+},
+"t0": 70.54,
+"t1": 80.95,
+"beat": 4
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/block_main2.jpg",
+"photo": "block_main2",
+"focus": {
+"box": [
+0.1,
+0.1,
+0.9,
+0.9
+],
+"at": 1.32
+},
+"t0": 80.95,
+"t1": 86.709,
+"beat": 4
+},
+{
+"kind": "type",
+"lines": [
+"MARCH 1946"
+],
+"size": 150,
+"marks": [],
+"t0": 85.859,
+"t1": 92.349,
+"beat": 5
+},
+{
+"kind": "map",
+"view": [
+6.0,
+52.6,
+13.5,
+56.2
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+9.44,
+54.79
+],
+"label": "Flensburg",
+"dx": 1,
+"at": 0.96
+}
+],
+"routes": [],
+"t0": 92.349,
+"t1": 96.049,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"\"FRANZ LANG\"",
+"FARM WORKER"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "\"FRANZ LANG\"",
+"at": 3.44
+}
+],
+"t0": 96.049,
+"t1": 106.103,
+"beat": 5
+},
+{
+"kind": "type",
+"lines": [
+"FRANZ LANG",
+"WAS NOT HIS NAME"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "WAS NOT HIS NAME",
+"at": 2.19
+}
+],
+"t0": 105.253,
+"t1": 113.453,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"HANNS ALEXANDER",
+"GERMAN-BORN JEW",
+"BRITISH ARMY, 1940"
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "GERMAN-BORN JEW",
+"at": 1.53
+}
+],
+"t0": 113.453,
+"t1": 119.783,
+"beat": 6
+},
+{
+"kind": "type",
+"lines": [
+"WAR CRIMES",
+"INVESTIGATION TEAM"
+],
+"size": 110,
+"marks": [],
+"t0": 119.783,
+"t1": 123.747,
+"beat": 6
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "THE WIFE",
+"x": 0.26,
+"y": 0.4,
+"w": 0.24,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "THE CHILDREN",
+"x": 0.56,
+"y": 0.34,
+"w": 0.26,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 3.77
+},
+{
+"type": "stamp",
+"text": "ACCOUNTS DIFFER",
+"x": 0.5,
+"y": 0.7,
+"w": 0.34,
+"rot": -5,
+"mustard": false,
+"at": 8.03
+},
+{
+"type": "type",
+"text": "THE ADDRESS",
+"x": 0.8,
+"y": 0.5,
+"w": 0.24,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 14.09
+}
+],
+"strings": [
+{
+"a": 1,
+"b": 3,
+"dur": 0.7,
+"at": 14.64
+}
+],
+"t0": 122.897,
+"t1": 139.196,
+"beat": 7
+},
+{
+"kind": "type",
+"lines": [
+"11 MARCH 1946"
+],
+"size": 150,
+"marks": [],
+"t0": 138.346,
+"t1": 144.976,
+"beat": 8
+},
+{
+"kind": "map",
+"view": [
+8.0,
+53.9,
+11.2,
+55.3
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+9.33,
+54.79
+],
+"label": "Gottrupel",
+"dx": 1,
+"at": 1.43
+}
+],
+"routes": [],
+"t0": 144.976,
+"t1": 148.436,
+"beat": 8
+},
+{
+"kind": "type",
+"lines": [
+"\"JUST A GARDENER\""
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "\"JUST A GARDENER\"",
+"at": 3.76
+}
+],
+"t0": 148.436,
+"t1": 159.53,
+"beat": 8
+},
+{
+"kind": "type",
+"lines": [
+"INSIDE THE RING:"
+],
+"size": 120,
+"marks": [],
+"t0": 158.68,
+"t1": 164.77,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"RUDOLF H\u00d6SS"
+],
+"size": 150,
+"marks": [
+{
+"type": "circle",
+"words": "RUDOLF H\u00d6SS",
+"at": 1.09
+}
+],
+"t0": 164.77,
+"t1": 170.83,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"AXE HANDLES"
+],
+"size": 140,
+"marks": [],
+"t0": 170.83,
+"t1": 176.521,
+"beat": 9
+},
+{
+"kind": "type",
+"lines": [
+"\"MISTREATED BY",
+"MY BRITISH CAPTORS\"",
+"- H\u00d6SS, LATER"
+],
+"size": 100,
+"marks": [],
+"t0": 175.671,
+"t1": 182.581,
+"beat": 10
+},
+{
+"kind": "type",
+"lines": [
+"FIRST STATEMENT:",
+"\"UNDER DURESS\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "\"UNDER DURESS\"",
+"at": 0.08
+}
+],
+"t0": 182.581,
+"t1": 186.601,
+"beat": 10
+},
+{
+"kind": "film",
+"seg": "w_wide",
+"marks": [],
+"t0": 186.601,
+"t1": 193.381,
+"beat": 10,
+"src": "/home/user/footage/hoess/raw/C5870.mp4",
+"ss": 73.0,
+"desc": "the courtroom, 16 April 1946"
+},
+{
+"kind": "film",
+"seg": "x_wide",
+"marks": [],
+"t0": 192.531,
+"t1": 200.641,
+"beat": 11,
+"src": "/home/user/footage/hoess/raw/C5850.mp4",
+"ss": 16.0,
+"desc": "the courtroom, 12 April 1946"
+},
+{
+"kind": "film",
+"seg": "v_goering",
+"marks": [],
+"t0": 200.641,
+"t1": 204.021,
+"beat": 11,
+"src": "/home/user/footage/hoess/raw/U5875c.mp4",
+"ss": 167.0,
+"desc": "G\u00f6ring in the dock, hand over his eyes; Hess beside him, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "v_dockrow",
+"marks": [],
+"t0": 204.021,
+"t1": 212.409,
+"beat": 11,
+"src": "/home/user/footage/hoess/raw/U5875c.mp4",
+"ss": 448.0,
+"desc": "the second row of the dock: Frank (dark glasses), Rosenberg and others, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "y_wide",
+"marks": [],
+"t0": 211.559,
+"t1": 216.239,
+"beat": 12,
+"src": "/home/user/footage/hoess/raw/C5871.mp4",
+"ss": 17.0,
+"desc": "the courtroom from the gallery, April 1946"
+},
+{
+"kind": "film",
+"seg": "x_box",
+"marks": [],
+"t0": 216.239,
+"t1": 226.329,
+"beat": 12,
+"src": "/home/user/footage/hoess/raw/C5850.mp4",
+"ss": 141.0,
+"desc": "the witness box and the courtroom, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "u_lect",
+"marks": [],
+"t0": 226.329,
+"t1": 228.721,
+"beat": 12,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 1.0,
+"desc": "Kaltenbrunner's counsel Dr. Kurt Kauffmann at the lectern, 15 April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "j_drill",
+"marks": [],
+"t0": 227.871,
+"t1": 233.191,
+"beat": 13,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 150.0,
+"desc": "white-helmeted US guards in the courtyard of the Palace of Justice, 15 April 1946"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/guard_chk.jpg",
+"photo": "guard_chk",
+"focus": {
+"box": [
+0.2,
+0.1,
+0.9,
+0.8
+],
+"at": 1.93
+},
+"t0": 233.191,
+"t1": 235.541,
+"beat": 13
+},
+{
+"kind": "type",
+"lines": [
+"9 APRIL 1946"
+],
+"size": 150,
+"marks": [],
+"t0": 235.541,
+"t1": 240.513,
+"beat": 13
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/gil_dock.jpg",
+"photo": "gil_dock",
+"focus": {
+"box": [
+0.55,
+0.0,
+1.0,
+1.0
+],
+"at": 2.01
+},
+"t0": 239.663,
+"t1": 243.293,
+"beat": 14
+},
+{
+"kind": "type",
+"lines": [
+"GUSTAVE GILBERT",
+"US ARMY PSYCHOLOGIST"
+],
+"size": 100,
+"marks": [],
+"t0": 243.293,
+"t1": 250.073,
+"beat": 14
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/gil_recess.jpg",
+"photo": "gil_recess",
+"focus": {
+"box": [
+0.4,
+0.0,
+1.0,
+0.95
+],
+"at": 3.22
+},
+"t0": 250.073,
+"t1": 259.201,
+"beat": 14
+},
+{
+"kind": "type",
+"lines": [
+"NUREMBERG DIARY",
+"G. M. GILBERT, 1947"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "NUREMBERG DIARY",
+"at": 5.79
+}
+],
+"t0": 258.351,
+"t1": 265.361,
+"beat": 15
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "GILBERT'S\nDIARY",
+"x": 0.24,
+"y": 0.42,
+"w": 0.28,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "TRIAL\nTRANSCRIPT",
+"x": 0.52,
+"y": 0.36,
+"w": 0.28,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 4.62
+},
+{
+"type": "type",
+"text": "H\u00d6SS'S OWN\nWRITINGS",
+"x": 0.8,
+"y": 0.5,
+"w": 0.26,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 7.84
+},
+{
+"type": "stamp",
+"text": "NOTHING ADDED",
+"x": 0.5,
+"y": 0.76,
+"w": 0.36,
+"rot": -5,
+"mustard": false,
+"at": 9.06
+}
+],
+"strings": [],
+"t0": 265.361,
+"t1": 277.028,
+"beat": 15
+},
+{
+"kind": "type",
+"lines": [
+"\"HOESS'S CELL:",
+"EXAMINED RUDOLF HOESS...",
+"COMMANDANT OF THE AUSCHWITZ",
+"CONCENTRATION CAMP\""
+],
+"size": 84,
+"marks": [
+{
+"type": "underline",
+"words": "EXAMINED RUDOLF HOESS...",
+"at": 3.95
+}
+],
+"t0": 276.178,
+"t1": 290.928,
+"beat": 16
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/cell_empty.jpg",
+"photo": "cell_empty",
+"focus": {
+"box": [
+0.2,
+0.15,
+0.9,
+0.9
+],
+"at": 1.06
+},
+"t0": 290.928,
+"t1": 294.28,
+"beat": 16
+},
+{
+"kind": "type",
+"lines": [
+"MAY 1940 - DECEMBER 1943"
+],
+"size": 110,
+"marks": [],
+"t0": 293.43,
+"t1": 302.44,
+"beat": 17
+},
+{
+"kind": "type",
+"lines": [
+"\"ABOUT 2,500,000\"",
+"- GILBERT'S NOTE"
+],
+"size": 110,
+"marks": [
+{
+"type": "circle",
+"words": "\"ABOUT 2,500,000\"",
+"at": 4.72
+}
+],
+"t0": 302.44,
+"t1": 312.341,
+"beat": 17
+},
+{
+"kind": "film",
+"seg": "v_goer2",
+"marks": [],
+"t0": 311.491,
+"t1": 319.301,
+"beat": 18,
+"src": "/home/user/footage/hoess/raw/U5875c.mp4",
+"ss": 371.0,
+"desc": "G\u00f6ring making notes in the dock, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"G\u00d6RING'S QUESTION:",
+"\"TECHNICALLY POSSIBLE?\""
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "\"TECHNICALLY POSSIBLE?\"",
+"at": 0.08
+}
+],
+"t0": 319.301,
+"t1": 326.929,
+"beat": 18
+},
+{
+"kind": "type",
+"lines": [
+"\"TECHNICALLY?\""
+],
+"size": 150,
+"marks": [],
+"t0": 326.079,
+"t1": 329.229,
+"beat": 19
+},
+{
+"kind": "type",
+"lines": [
+"\"THAT WASN'T SO HARD.\""
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "\"THAT WASN'T SO HARD.\"",
+"at": 0.64
+}
+],
+"t0": 329.229,
+"t1": 335.038,
+"beat": 19
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/aer_birk2.jpg",
+"photo": "aer_birk2",
+"focus": {
+"box": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"at": 3.04
+},
+"t0": 334.188,
+"t1": 343.315,
+"beat": 20
+},
+{
+"kind": "number",
+"text": "10,000",
+"kicker": "IN ONE DAY",
+"t0": 343.315,
+"t1": 346.934,
+"beat": 20
+},
+{
+"kind": "type",
+"lines": [
+"\"THE KILLING ITSELF",
+"TOOK THE LEAST TIME.\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "TOOK THE LEAST TIME.\"",
+"at": 7.27
+}
+],
+"t0": 346.084,
+"t1": 354.774,
+"beat": 21
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/aer_complex.jpg",
+"photo": "aer_complex",
+"focus": {
+"box": [
+0.3,
+0.2,
+0.8,
+0.7
+],
+"at": 5.6
+},
+"t0": 354.774,
+"t1": 362.802,
+"beat": 21
+},
+{
+"kind": "type",
+"lines": [
+"\"QUIET, APATHETIC,",
+"MATTER-OF-FACT\""
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "MATTER-OF-FACT\"",
+"at": 7.71
+}
+],
+"t0": 361.952,
+"t1": 372.452,
+"beat": 22
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/gil_schirach.jpg",
+"photo": "gil_schirach",
+"focus": {
+"box": [
+0.0,
+0.0,
+1.0,
+0.9
+],
+"at": 1.87
+},
+"t0": 371.602,
+"t1": 375.612,
+"beat": 23
+},
+{
+"kind": "type",
+"lines": [
+"NOT HOW.",
+"WHY."
+],
+"size": 150,
+"marks": [
+{
+"type": "circle",
+"words": "WHY.",
+"at": 0.08
+}
+],
+"t0": 375.612,
+"t1": 386.595,
+"beat": 23
+},
+{
+"kind": "type",
+"lines": [
+"SUMMER 1941"
+],
+"size": 150,
+"marks": [],
+"t0": 385.745,
+"t1": 391.188,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"\"THE F\u00dcHRER HAS ORDERED",
+"THE ENDL\u00d6SUNG...\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "THE ENDL\u00d6SUNG...\"",
+"at": 1.467
+}
+],
+"t0": 391.188,
+"t1": 399.355,
+"beat": 24
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/aer_main3.jpg",
+"photo": "aer_main3",
+"focus": {
+"box": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"at": 1.98
+},
+"t0": 399.355,
+"t1": 405.493,
+"beat": 24
+},
+{
+"kind": "type",
+"lines": [
+"\"I COULD ONLY",
+"SAY JAWOHL!\""
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "SAY JAWOHL!\"",
+"at": 9.19
+}
+],
+"t0": 404.643,
+"t1": 415.903,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"\"THAT IS THE",
+"WAY IT WAS.\""
+],
+"size": 120,
+"marks": [],
+"t0": 415.903,
+"t1": 421.804,
+"beat": 25
+},
+{
+"kind": "type",
+"lines": [
+"\"GUESS YOU CANNOT",
+"UNDERSTAND OUR WORLD.\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "UNDERSTAND OUR WORLD.\"",
+"at": 15.07
+}
+],
+"t0": 420.954,
+"t1": 438.116,
+"beat": 26
+},
+{
+"kind": "type",
+"lines": [
+"\"THEY WILL HAVE A TRIAL",
+"AND HANG ME, NATURALLY.\""
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "AND HANG ME, NATURALLY.\"",
+"at": 5.61
+}
+],
+"t0": 437.266,
+"t1": 447.096,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"\"NO CONSEQUENCES",
+"TO CONSIDER.\""
+],
+"size": 120,
+"marks": [],
+"t0": 447.096,
+"t1": 452.808,
+"beat": 27
+},
+{
+"kind": "type",
+"lines": [
+"\"BUT, WHAT ABOUT",
+"THE HUMAN-?\""
+],
+"size": 130,
+"marks": [],
+"t0": 451.958,
+"t1": 459.688,
+"beat": 28
+},
+{
+"kind": "type",
+"lines": [
+"\"THAT JUST DIDN'T",
+"ENTER INTO IT.\""
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "ENTER INTO IT.\"",
+"at": 0.64
+}
+],
+"t0": 459.688,
+"t1": 462.667,
+"beat": 28
+},
+{
+"kind": "film",
+"seg": "v_court",
+"marks": [],
+"t0": 461.817,
+"t1": 464.527,
+"beat": 29,
+"src": "/home/user/footage/hoess/raw/U5875c.mp4",
+"ss": 16.0,
+"desc": "the courtroom from above, April 1946"
+},
+{
+"kind": "film",
+"seg": "y_dock2",
+"marks": [],
+"t0": 464.527,
+"t1": 472.147,
+"beat": 29,
+"src": "/home/user/footage/hoess/raw/C5871.mp4",
+"ss": 420.0,
+"desc": "defendants reading in the dock, an MP beside them, April 1946",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"EXTREMELY",
+"UNCOMFORTABLE\""
+],
+"size": 130,
+"marks": [],
+"t0": 472.147,
+"t1": 480.18,
+"beat": 29
+},
+{
+"kind": "film",
+"seg": "w_court",
+"marks": [],
+"t0": 479.33,
+"t1": 486.14,
+"beat": 30,
+"src": "/home/user/footage/hoess/raw/C5870.mp4",
+"ss": 270.0,
+"desc": "the courtroom, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"SOMEBODY ELSE WOULD",
+"HAVE DONE IT ANYWAY.\""
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "HAVE DONE IT ANYWAY.\"",
+"at": 1.44
+}
+],
+"t0": 486.14,
+"t1": 494.323,
+"beat": 30
+},
+{
+"kind": "map",
+"view": [
+5,
+46.5,
+17,
+55.5
+],
+"spots": [
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+8.24,
+48.76
+],
+"label": "Baden-Baden",
+"dx": 1,
+"at": 8.11
+}
+],
+"routes": [],
+"t0": 493.473,
+"t1": 509.543,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"FATHER'S PLAN:",
+"THE PRIESTHOOD"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "THE PRIESTHOOD",
+"at": 0.08
+}
+],
+"t0": 509.543,
+"t1": 511.575,
+"beat": 31
+},
+{
+"kind": "type",
+"lines": [
+"1914 - 1918"
+],
+"size": 150,
+"marks": [],
+"t0": 510.725,
+"t1": 518.935,
+"beat": 32
+},
+{
+"kind": "map",
+"view": [
+28,
+28,
+50,
+39
+],
+"spots": [
+{
+"id": "368",
+"label": "IRAQ",
+"at": 0.22
+},
+{
+"id": "275",
+"label": "PALESTINE",
+"at": 3.2
+}
+],
+"pins": [
+{
+"ll": [
+44.37,
+33.31
+],
+"label": "Baghdad",
+"dx": -1,
+"at": 1.34
+},
+{
+"ll": [
+45.82,
+32.51
+],
+"label": "Kut",
+"dx": 1,
+"at": 2.61
+}
+],
+"routes": [],
+"t0": 518.935,
+"t1": 523.855,
+"beat": 32
+},
+{
+"kind": "number",
+"text": "17",
+"kicker": "YOUNGEST NCO",
+"t0": 523.855,
+"t1": 528.043,
+"beat": 32
+},
+{
+"kind": "type",
+"lines": [
+"FREIKORPS"
+],
+"size": 150,
+"marks": [],
+"t0": 527.193,
+"t1": 538.47,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"1923: WALTHER KADOW",
+"BEATEN TO DEATH"
+],
+"size": 100,
+"marks": [],
+"t0": 538.47,
+"t1": 540.983,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"10 YEARS",
+"OUT IN 1928"
+],
+"size": 120,
+"marks": [],
+"t0": 540.983,
+"t1": 546.549,
+"beat": 33
+},
+{
+"kind": "type",
+"lines": [
+"1929: HEDWIG HENSEL",
+"5 CHILDREN"
+],
+"size": 110,
+"marks": [],
+"t0": 545.699,
+"t1": 554.389,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"1934: THE SS"
+],
+"size": 140,
+"marks": [],
+"t0": 554.389,
+"t1": 558.589,
+"beat": 34
+},
+{
+"kind": "type",
+"lines": [
+"DACHAU"
+],
+"size": 150,
+"marks": [],
+"t0": 558.589,
+"t1": 560.77,
+"beat": 34
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "DACHAU\nBLOCK LEADER",
+"x": 0.18,
+"y": 0.36,
+"w": 0.24,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "CLERK",
+"x": 0.38,
+"y": 0.52,
+"w": 0.18,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 5.63
+},
+{
+"type": "type",
+"text": "PRISONERS'\nPROPERTY",
+"x": 0.5,
+"y": 0.3,
+"w": 0.24,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 8.07
+},
+{
+"type": "type",
+"text": "1938\nSACHSENHAUSEN",
+"x": 0.66,
+"y": 0.56,
+"w": 0.26,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 11.21
+},
+{
+"type": "type",
+"text": "MAY 1940\nAUSCHWITZ",
+"x": 0.85,
+"y": 0.36,
+"w": 0.24,
+"rot": -1.5,
+"pin": true,
+"size": 68,
+"at": 13.37
+}
+],
+"strings": [
+{
+"a": 1,
+"b": 2,
+"dur": 0.7,
+"at": 6.03
+},
+{
+"a": 2,
+"b": 3,
+"dur": 0.7,
+"at": 8.62
+},
+{
+"a": 3,
+"b": 4,
+"dur": 0.7,
+"at": 11.91
+},
+{
+"a": 4,
+"b": 5,
+"dur": 0.7,
+"at": 14.22
+}
+],
+"t0": 559.92,
+"t1": 581.392,
+"beat": 35
+},
+{
+"kind": "map",
+"view": [
+12.5,
+48.3,
+25.5,
+55.0
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.22
+},
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": 1,
+"at": 1.05
+}
+],
+"routes": [],
+"t0": 580.542,
+"t1": 594.972,
+"beat": 36
+},
+{
+"kind": "type",
+"lines": [
+"TRANSPORT.",
+"ISOLATION."
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "ISOLATION.",
+"at": 1.24
+}
+],
+"t0": 594.972,
+"t1": 598.487,
+"beat": 36
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/aer_main.jpg",
+"photo": "aer_main",
+"focus": {
+"box": [
+0.15,
+0.15,
+0.85,
+0.85
+],
+"at": 4.59
+},
+"t0": 597.637,
+"t1": 607.167,
+"beat": 37
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/aer_main2.jpg",
+"photo": "aer_main2",
+"focus": {
+"box": [
+0.2,
+0.05,
+0.85,
+0.7
+],
+"at": 1.04
+},
+"t0": 607.167,
+"t1": 610.514,
+"beat": 37
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/aer_birk.jpg",
+"photo": "aer_birk",
+"focus": {
+"box": [
+0.05,
+0.05,
+0.95,
+0.95
+],
+"at": 3.39
+},
+"t0": 609.664,
+"t1": 617.614,
+"beat": 38
+},
+{
+"kind": "type",
+"lines": [
+"\"DEEP IN THE WOODS\"",
+"\"A PROHIBITED AREA\""
+],
+"size": 100,
+"marks": [],
+"t0": 617.614,
+"t1": 619.954,
+"beat": 38
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/aer_complex2.jpg",
+"photo": "aer_complex2",
+"focus": {
+"box": [
+0.1,
+0.1,
+0.9,
+0.9
+],
+"at": 2.82
+},
+"t0": 619.954,
+"t1": 625.781,
+"beat": 38
+},
+{
+"kind": "type",
+"lines": [
+"4 WEEKS LATER:",
+"ADOLF EICHMANN"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "ADOLF EICHMANN",
+"at": 3.18
+}
+],
+"t0": 624.931,
+"t1": 632.971,
+"beat": 39
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/aer_main45.jpg",
+"photo": "aer_main45",
+"focus": {
+"box": [
+0.2,
+0.2,
+0.8,
+0.8
+],
+"at": 2.2
+},
+"t0": 632.971,
+"t1": 638.279,
+"beat": 39
+},
+{
+"kind": "type",
+"lines": [
+"A VILLA AT THE CAMP"
+],
+"size": 120,
+"marks": [],
+"t0": 637.429,
+"t1": 644.849,
+"beat": 40
+},
+{
+"kind": "type",
+"lines": [
+"5 CHILDREN",
+"THE YOUNGEST BORN AT",
+"AUSCHWITZ, NOV 1943"
+],
+"size": 96,
+"marks": [],
+"t0": 644.849,
+"t1": 650.071,
+"beat": 40
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/cell_int.jpg",
+"photo": "cell_int",
+"focus": {
+"box": [
+0.1,
+0.1,
+0.9,
+0.9
+],
+"at": 4.07
+},
+"t0": 649.221,
+"t1": 651.071,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"12 APRIL 1946"
+],
+"size": 150,
+"marks": [],
+"t0": 651.071,
+"t1": 657.131,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"\"...IF MY THOUGHTS AND",
+"HABITS ARE NORMAL.\""
+],
+"size": 104,
+"marks": [],
+"t0": 657.131,
+"t1": 661.706,
+"beat": 41
+},
+{
+"kind": "type",
+"lines": [
+"\"I AM ENTIRELY NORMAL.\""
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "\"I AM ENTIRELY NORMAL.\"",
+"at": 5.91
+}
+],
+"t0": 660.856,
+"t1": 670.486,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"\"...I LED A NORMAL",
+"FAMILY LIFE\""
+],
+"size": 120,
+"marks": [],
+"t0": 670.486,
+"t1": 673.838,
+"beat": 42
+},
+{
+"kind": "type",
+"lines": [
+"\"I NEVER HAD",
+"A FRIEND\""
+],
+"size": 130,
+"marks": [],
+"t0": 672.988,
+"t1": 683.898,
+"beat": 43
+},
+{
+"kind": "type",
+"lines": [
+"\"PRESENT, BUT",
+"NOT SPIRITUALLY\""
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "NOT SPIRITUALLY\"",
+"at": 1.62
+}
+],
+"t0": 683.898,
+"t1": 687.799,
+"beat": 43
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/wit_ex2.jpg",
+"photo": "wit_ex2",
+"focus": {
+"box": [
+0.1,
+0.1,
+0.9,
+0.9
+],
+"at": 3.01
+},
+"t0": 686.949,
+"t1": 691.899,
+"beat": 44
+},
+{
+"kind": "type",
+"lines": [
+"\"ALONE WITH THE",
+"HORSES IN THE FIELD\""
+],
+"size": 110,
+"marks": [],
+"t0": 691.899,
+"t1": 702.412,
+"beat": 44
+},
+{
+"kind": "type",
+"lines": [
+"WERE THEY GUILTY?"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "WERE THEY GUILTY?",
+"at": 6.95
+}
+],
+"t0": 701.562,
+"t1": 710.912,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"DID THEY DESERVE IT?"
+],
+"size": 130,
+"marks": [],
+"t0": 710.912,
+"t1": 713.943,
+"beat": 45
+},
+{
+"kind": "type",
+"lines": [
+"\"WE SS MEN WERE NOT",
+"SUPPOSED TO THINK",
+"ABOUT THESE THINGS\""
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "ABOUT THESE THINGS\"",
+"at": 6.99
+}
+],
+"t0": 713.093,
+"t1": 725.583,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"\"TAKEN FOR GRANTED\""
+],
+"size": 130,
+"marks": [],
+"t0": 725.583,
+"t1": 730.254,
+"beat": 46
+},
+{
+"kind": "type",
+"lines": [
+"\"WE JUST NEVER",
+"HEARD ANYTHING ELSE\""
+],
+"size": 120,
+"marks": [],
+"t0": 729.404,
+"t1": 738.081,
+"beat": 47
+},
+{
+"kind": "film",
+"seg": "z_sturmer",
+"marks": [],
+"t0": 738.081,
+"t1": 741.434,
+"beat": 47,
+"src": "/home/user/footage/hoess/raw/C5727.mp4",
+"ss": 18.0,
+"desc": "pages of Der St\u00fcrmer shown as evidence at Nuremberg"
+},
+{
+"kind": "type",
+"lines": [
+"\"PROTECT GERMANY",
+"FROM THE JEWS\""
+],
+"size": 110,
+"marks": [],
+"t0": 741.434,
+"t1": 746.383,
+"beat": 47
+},
+{
+"kind": "type",
+"lines": [
+"\"MAYBE IT WAS",
+"NOT QUITE RIGHT\""
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "NOT QUITE RIGHT\"",
+"at": 8.01
+}
+],
+"t0": 745.533,
+"t1": 755.503,
+"beat": 48
+},
+{
+"kind": "type",
+"lines": [
+"DID HIMMLER",
+"BELIEVE IT?"
+],
+"size": 130,
+"marks": [],
+"t0": 755.503,
+"t1": 761.258,
+"beat": 48
+},
+{
+"kind": "type",
+"lines": [
+"\"THAT REALLY",
+"DIDN'T MATTER.\""
+],
+"size": 130,
+"marks": [],
+"t0": 760.408,
+"t1": 773.178,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"\"SOMEBODY ELSE WOULD",
+"HAVE DONE JUST AS WELL\""
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "HAVE DONE JUST AS WELL\"",
+"at": 1.64
+}
+],
+"t0": 773.178,
+"t1": 777.439,
+"beat": 49
+},
+{
+"kind": "type",
+"lines": [
+"\"NOT ALWAYS",
+"A PLEASURE\""
+],
+"size": 130,
+"marks": [],
+"t0": 776.589,
+"t1": 791.999,
+"beat": 50
+},
+{
+"kind": "type",
+"lines": [
+"\"IT JUST SEEMED",
+"A NECESSITY.\""
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "A NECESSITY.\"",
+"at": 0.74
+}
+],
+"t0": 791.999,
+"t1": 794.926,
+"beat": 50
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/block_sec.jpg",
+"photo": "block_sec",
+"focus": {
+"box": [
+0.2,
+0.1,
+0.9,
+0.9
+],
+"at": 3.55
+},
+"t0": 794.076,
+"t1": 803.306,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"\"TOO MUCH APATHY",
+"TO LEAVE ANY SUGGESTION",
+"OF REMORSE\""
+],
+"size": 96,
+"marks": [
+{
+"type": "underline",
+"words": "OF REMORSE\"",
+"at": 1.9
+}
+],
+"t0": 803.306,
+"t1": 811.211,
+"beat": 51
+},
+{
+"kind": "type",
+"lines": [
+"\"INTELLECTUALLY NORMAL\""
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "\"INTELLECTUALLY NORMAL\"",
+"at": 7.67
+}
+],
+"t0": 810.361,
+"t1": 819.571,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"\"SCHIZOID APATHY,",
+"INSENSITIVITY AND",
+"LACK OF EMPATHY\""
+],
+"size": 104,
+"marks": [],
+"t0": 819.571,
+"t1": 828.149,
+"beat": 52
+},
+{
+"kind": "type",
+"lines": [
+"NOT A MADMAN."
+],
+"size": 140,
+"marks": [],
+"t0": 827.299,
+"t1": 836.869,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"A MAN WHO DID NOT",
+"FEEL WHAT HE HAD DONE"
+],
+"size": 110,
+"marks": [],
+"t0": 836.869,
+"t1": 843.181,
+"beat": 53
+},
+{
+"kind": "type",
+"lines": [
+"MONDAY",
+"15 APRIL 1946"
+],
+"size": 130,
+"marks": [],
+"t0": 842.331,
+"t1": 848.221,
+"beat": 54
+},
+{
+"kind": "film",
+"seg": "j_march",
+"marks": [],
+"t0": 848.221,
+"t1": 850.021,
+"beat": 54,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 200.0,
+"desc": "US guards march across the courtyard of the Palace of Justice, 15 April 1946"
+},
+{
+"kind": "film",
+"seg": "x_court",
+"marks": [],
+"t0": 850.021,
+"t1": 856.841,
+"beat": 54,
+"src": "/home/user/footage/hoess/raw/C5850.mp4",
+"ss": 106.0,
+"desc": "the courtroom, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "y_bench",
+"marks": [],
+"t0": 856.841,
+"t1": 858.891,
+"beat": 54,
+"src": "/home/user/footage/hoess/raw/C5871.mp4",
+"ss": 228.0,
+"desc": "the bench and the flags of the four powers, April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "v_pros",
+"marks": [],
+"t0": 858.041,
+"t1": 860.591,
+"beat": 55,
+"src": "/home/user/footage/hoess/raw/U5875c.mp4",
+"ss": 42.0,
+"desc": "the prosecution at work, April 1946"
+},
+{
+"kind": "film",
+"seg": "u_room2",
+"marks": [],
+"t0": 860.591,
+"t1": 866.918,
+"beat": 55,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 129.0,
+"desc": "the courtroom, 15 April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "u_lect3",
+"marks": [],
+"t0": 866.918,
+"t1": 873.296,
+"beat": 55,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 164.0,
+"desc": "counsel at the lectern, 15 April 1946",
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "u_lect2",
+"marks": [],
+"t0": 872.446,
+"t1": 878.366,
+"beat": 56,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 90.0,
+"desc": "counsel at the lectern, 15 April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"YOUR STATEMENTS WILL HAVE",
+"FAR-REACHING SIGNIFICANCE\""
+],
+"size": 96,
+"marks": [],
+"t0": 878.366,
+"t1": 888.766,
+"beat": 56
+},
+{
+"kind": "film",
+"seg": "u_def",
+"marks": [],
+"t0": 888.766,
+"t1": 892.977,
+"beat": 56,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 110.0,
+"desc": "defence counsel at their desks, 15 April 1946"
+},
+{
+"kind": "film",
+"seg": "c_tables",
+"marks": [],
+"t0": 892.127,
+"t1": 895.537,
+"beat": 57,
+"src": "/home/user/footage/hoess/raw/C5727.mp4",
+"ss": 332.0,
+"desc": "counsel at their tables in the Nuremberg courtroom, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"HUNDREDS OF THOUSANDS\"",
+"- \"YES.\""
+],
+"size": 110,
+"marks": [],
+"t0": 895.537,
+"t1": 900.097,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"\"MEN, WOMEN AND CHILDREN?\"",
+"- \"YES.\""
+],
+"size": 104,
+"marks": [],
+"t0": 900.097,
+"t1": 907.337,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"A SECRET REICH MATTER"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "A SECRET REICH MATTER",
+"at": 0.08
+}
+],
+"t0": 907.337,
+"t1": 911.535,
+"beat": 57
+},
+{
+"kind": "type",
+"lines": [
+"\"NOT UNTIL",
+"THE END OF 1942\""
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "THE END OF 1942\"",
+"at": 4.79
+}
+],
+"t0": 910.685,
+"t1": 916.905,
+"beat": 58
+},
+{
+"kind": "film",
+"seg": "v_court2",
+"marks": [],
+"t0": 916.905,
+"t1": 925.08,
+"beat": 58,
+"src": "/home/user/footage/hoess/raw/U5875c.mp4",
+"ss": 82.0,
+"desc": "the courtroom, April 1946"
+},
+{
+"kind": "film",
+"seg": "sync_u75_138.0",
+"t0": 925.08,
+"t1": 963.28,
+"beat": "58s0",
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 229.0,
+"desc": "the judges listening, 15 April 1946 | sound: H\u00f6ss in court, 15 April 1946: 'At the end of 1942 my wife's curiosity was aroused... I admitted that it was. That was my only breach of the promise I had given to the Reichsf\u00fchrer.'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "film",
+"seg": "w_press",
+"marks": [],
+"t0": 963.28,
+"t1": 973.53,
+"beat": 59,
+"src": "/home/user/footage/hoess/raw/C5870.mp4",
+"ss": 172.0,
+"desc": "the press gallery listening on headphones, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"MY ONLY BREACH",
+"OF THE PROMISE\""
+],
+"size": 120,
+"marks": [],
+"t0": 973.53,
+"t1": 977.049,
+"beat": 59
+},
+{
+"kind": "film",
+"seg": "x_table",
+"marks": [],
+"t0": 976.199,
+"t1": 982.619,
+"beat": 60,
+"src": "/home/user/footage/hoess/raw/C5850.mp4",
+"ss": 322.0,
+"desc": "lawyers' tables, April 1946"
+},
+{
+"kind": "number",
+"text": "2,000",
+"kicker": "PEOPLE PER TRAIN",
+"t0": 982.619,
+"t1": 988.079,
+"beat": 60
+},
+{
+"kind": "type",
+"lines": [
+"2 SS DOCTORS",
+"DECIDED WHO WOULD WORK"
+],
+"size": 104,
+"marks": [],
+"t0": 988.079,
+"t1": 994.588,
+"beat": 60
+},
+{
+"kind": "film",
+"seg": "c_bench",
+"marks": [],
+"t0": 993.738,
+"t1": 999.338,
+"beat": 61,
+"src": "/home/user/footage/hoess/raw/C5727.mp4",
+"ss": 492.0,
+"desc": "the tribunal's bench and the four flags, 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"DID YOU YOURSELF",
+"EVER FEEL PITY?\""
+],
+"size": 110,
+"marks": [],
+"t0": 999.338,
+"t1": 1003.278,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"\"YES.\""
+],
+"size": 150,
+"marks": [],
+"t0": 1003.278,
+"t1": 1008.998,
+"beat": 61
+},
+{
+"kind": "type",
+"lines": [
+"\"THE STRICT ORDER\""
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "\"THE STRICT ORDER\"",
+"at": 2.58
+}
+],
+"t0": 1008.998,
+"t1": 1016.672,
+"beat": 61
+},
+{
+"kind": "film",
+"seg": "w_press2",
+"marks": [],
+"t0": 1015.822,
+"t1": 1020.892,
+"beat": 62,
+"src": "/home/user/footage/hoess/raw/C5870.mp4",
+"ss": 208.0,
+"desc": "journalists in the press gallery, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"TORTURED?\""
+],
+"size": 150,
+"marks": [],
+"t0": 1020.892,
+"t1": 1026.273,
+"beat": 62
+},
+{
+"kind": "film",
+"seg": "sync_u74_186.0",
+"t0": 1026.273,
+"t1": 1063.373,
+"beat": "62s0",
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 185.9,
+"desc": "H\u00f6ss in court, 15 April 1946: 'Until the outbreak of war in 1939, the situation in the camps... was the same as in any other prison or penitentiary in the Reich. The internees were treated severely...'",
+"sync": true,
+"fill": 1.12,
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"TREATED SEVERELY\""
+],
+"size": 130,
+"marks": [],
+"t0": 1063.373,
+"t1": 1072.703,
+"beat": 63
+},
+{
+"kind": "type",
+"lines": [
+"\"EXCESSES BY",
+"INDIVIDUALS\""
+],
+"size": 120,
+"marks": [],
+"t0": 1072.703,
+"t1": 1075.063,
+"beat": 63
+},
+{
+"kind": "film",
+"seg": "v_bench",
+"marks": [],
+"t0": 1075.063,
+"t1": 1077.899,
+"beat": 63,
+"src": "/home/user/footage/hoess/raw/U5875c.mp4",
+"ss": 1.0,
+"desc": "the tribunal at the bench, April 1946"
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/amen.jpg",
+"photo": "amen",
+"focus": {
+"box": [
+0.3,
+0.0,
+1.0,
+0.9
+],
+"at": 1.48
+},
+"t0": 1077.049,
+"t1": 1083.289,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"AFFIDAVIT, 5 APRIL 1946",
+"DOCUMENT 3868-PS"
+],
+"size": 100,
+"marks": [],
+"t0": 1083.289,
+"t1": 1089.149,
+"beat": 64
+},
+{
+"kind": "type",
+"lines": [
+"\"VOLUNTARILY?\" - \"YES.\""
+],
+"size": 110,
+"marks": [],
+"t0": 1089.149,
+"t1": 1095.726,
+"beat": 64
+},
+{
+"kind": "film",
+"seg": "u_lect4",
+"marks": [],
+"t0": 1094.876,
+"t1": 1099.886,
+"beat": 65,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 286.0,
+"desc": "counsel at the lectern before the bench, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"AT LEAST 2,500,000\""
+],
+"size": 120,
+"marks": [
+{
+"type": "circle",
+"words": "\"AT LEAST 2,500,000\"",
+"at": 0.32
+}
+],
+"t0": 1099.886,
+"t1": 1108.866,
+"beat": 65
+},
+{
+"kind": "type",
+"lines": [
+"\"ABOUT 3,000,000\"",
+"IN ALL"
+],
+"size": 120,
+"marks": [],
+"t0": 1108.866,
+"t1": 1111.724,
+"beat": 65
+},
+{
+"kind": "film",
+"seg": "u_wide2",
+"marks": [],
+"t0": 1110.874,
+"t1": 1115.044,
+"beat": 66,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 334.0,
+"desc": "the courtroom: counsel, secretaries and the bench, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"IS THAT ALL TRUE",
+"AND CORRECT, WITNESS?\""
+],
+"size": 110,
+"marks": [],
+"t0": 1115.044,
+"t1": 1119.704,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"\"YES.\""
+],
+"size": 160,
+"marks": [],
+"t0": 1119.704,
+"t1": 1127.356,
+"beat": 66
+},
+{
+"kind": "type",
+"lines": [
+"\"I UNDERSTAND ENGLISH",
+"AS IT IS WRITTEN ABOVE.\""
+],
+"size": 100,
+"marks": [
+{
+"type": "underline",
+"words": "AS IT IS WRITTEN ABOVE.\"",
+"at": 6.53
+}
+],
+"t0": 1126.506,
+"t1": 1141.186,
+"beat": 67
+},
+{
+"kind": "film",
+"seg": "u_room",
+"marks": [],
+"t0": 1140.336,
+"t1": 1150.486,
+"beat": 68,
+"src": "/home/user/footage/hoess/raw/U5874c.mp4",
+"ss": 69.0,
+"desc": "the courtroom, US military police behind the dock, 15 April 1946"
+},
+{
+"kind": "film",
+"seg": "c_dock",
+"marks": [],
+"t0": 1150.486,
+"t1": 1152.506,
+"beat": 68,
+"src": "/home/user/footage/hoess/raw/C5727.mp4",
+"ss": 82.0,
+"desc": "the defendants in the dock, white-helmeted US guards behind them, 1946",
+"tr": "cut"
+},
+{
+"kind": "type",
+"lines": [
+"\"IN GLOOMY SILENCE\""
+],
+"size": 130,
+"marks": [],
+"t0": 1152.506,
+"t1": 1155.094,
+"beat": 68
+},
+{
+"kind": "film",
+"seg": "v_dockrow",
+"marks": [],
+"t0": 1154.244,
+"t1": 1165.214,
+"beat": 69,
+"src": "/home/user/footage/hoess/raw/U5875c.mp4",
+"ss": 456.69,
+"desc": "the second row of the dock: Frank (dark glasses), Rosenberg and others, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"THE LOW POINT OF",
+"THE ENTIRE TRIAL\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "THE ENTIRE TRIAL\"",
+"at": 1.3
+}
+],
+"t0": 1165.214,
+"t1": 1175.734,
+"beat": 69
+},
+{
+"kind": "type",
+"lines": [
+"\"...FOR A THOUSAND YEARS\""
+],
+"size": 110,
+"marks": [],
+"t0": 1175.734,
+"t1": 1178.093,
+"beat": 69
+},
+{
+"kind": "film",
+"seg": "y_dock",
+"marks": [],
+"t0": 1177.243,
+"t1": 1186.596,
+"beat": 70,
+"src": "/home/user/footage/hoess/raw/C5871.mp4",
+"ss": 115.38,
+"desc": "the dock, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"\"NOT A PRUSSIAN\""
+],
+"size": 140,
+"marks": [],
+"t0": 1186.596,
+"t1": 1193.438,
+"beat": 70
+},
+{
+"kind": "film",
+"seg": "x_box",
+"marks": [],
+"t0": 1192.588,
+"t1": 1205.968,
+"beat": 71,
+"src": "/home/user/footage/hoess/raw/C5850.mp4",
+"ss": 151.39,
+"desc": "the witness box and the courtroom, April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"OCTOBER 1946:",
+"KALTENBRUNNER",
+"SENTENCED TO DEATH"
+],
+"size": 100,
+"marks": [],
+"t0": 1205.968,
+"t1": 1210.298,
+"beat": 71
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/guard_cell.jpg",
+"photo": "guard_cell",
+"focus": {
+"box": [
+0.1,
+0.05,
+0.9,
+0.95
+],
+"at": 3.79
+},
+"t0": 1209.448,
+"t1": 1211.488,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"16 APRIL 1946"
+],
+"size": 150,
+"marks": [],
+"t0": 1211.488,
+"t1": 1218.738,
+"beat": 72
+},
+{
+"kind": "type",
+"lines": [
+"NOT THE ORDER.",
+"THE BELIEF."
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "THE BELIEF.",
+"at": 0.08
+}
+],
+"t0": 1218.738,
+"t1": 1224.128,
+"beat": 72
+},
+{
+"kind": "board",
+"w": 2400,
+"h": 1350,
+"pieces": [
+{
+"type": "type",
+"text": "GOEBBELS\nDAS REICH",
+"x": 0.22,
+"y": 0.38,
+"w": 0.26,
+"rot": -2,
+"pin": true,
+"size": 68,
+"at": 0.0
+},
+{
+"type": "type",
+"text": "ROSENBERG",
+"x": 0.48,
+"y": 0.32,
+"w": 0.22,
+"rot": 1.5,
+"pin": true,
+"size": 68,
+"at": 7.12
+},
+{
+"type": "type",
+"text": "MEIN KAMPF",
+"x": 0.74,
+"y": 0.4,
+"w": 0.24,
+"rot": -1,
+"pin": true,
+"size": 68,
+"at": 8.8
+},
+{
+"type": "type",
+"text": "SS PAMPHLETS",
+"x": 0.36,
+"y": 0.64,
+"w": 0.26,
+"rot": 1,
+"pin": true,
+"size": 68,
+"at": 11.68
+},
+{
+"type": "type",
+"text": "DER ST\u00dcRMER:\n\"TOO SUPERFICIAL\"",
+"x": 0.68,
+"y": 0.66,
+"w": 0.3,
+"rot": -1.5,
+"pin": true,
+"size": 68,
+"at": 15.52
+}
+],
+"strings": [],
+"t0": 1223.278,
+"t1": 1241.066,
+"beat": 73
+},
+{
+"kind": "type",
+"lines": [
+"\"AN OLD FANATIC",
+"NATIONAL SOCIALIST\""
+],
+"size": 120,
+"marks": [],
+"t0": 1240.216,
+"t1": 1246.666,
+"beat": 74
+},
+{
+"kind": "type",
+"lines": [
+"\"JUST AS A CATHOLIC",
+"BELIEVES IN HIS",
+"CHURCH DOGMA\""
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "CHURCH DOGMA\"",
+"at": 1.3
+}
+],
+"t0": 1246.666,
+"t1": 1254.034,
+"beat": 74
+},
+{
+"kind": "type",
+"lines": [
+"NOTHING NEW"
+],
+"size": 140,
+"marks": [],
+"t0": 1253.184,
+"t1": 1262.314,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"\"...ONLY THAT I WAS TO BE",
+"THE ONE TO CARRY IT OUT,",
+"FRIGHTENED ME AT FIRST\""
+],
+"size": 96,
+"marks": [],
+"t0": 1262.314,
+"t1": 1271.625,
+"beat": 75
+},
+{
+"kind": "type",
+"lines": [
+"HIS FATHER:",
+"\"VERY STRICT",
+"AND FANATICAL\""
+],
+"size": 110,
+"marks": [],
+"t0": 1270.775,
+"t1": 1285.285,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"PUNISHED",
+"WITH PRAYER"
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "WITH PRAYER",
+"at": 0.08
+}
+],
+"t0": 1285.285,
+"t1": 1287.466,
+"beat": 76
+},
+{
+"kind": "type",
+"lines": [
+"\"A KIND OF HIGHER BEING",
+"THAT I COULD NEVER",
+"APPROACH\""
+],
+"size": 100,
+"marks": [],
+"t0": 1286.616,
+"t1": 1294.546,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"1922: LEAVES",
+"THE CHURCH"
+],
+"size": 120,
+"marks": [],
+"t0": 1294.546,
+"t1": 1304.823,
+"beat": 77
+},
+{
+"kind": "type",
+"lines": [
+"2,500,000"
+],
+"size": 170,
+"marks": [
+{
+"type": "circle",
+"words": "2,500,000",
+"at": 6.97
+}
+],
+"t0": 1303.973,
+"t1": 1315.883,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"FAR TOO HIGH"
+],
+"size": 150,
+"marks": [],
+"t0": 1315.883,
+"t1": 1318.574,
+"beat": 78
+},
+{
+"kind": "type",
+"lines": [
+"H\u00d6SS'S OWN LIST:",
+"1,130,000"
+],
+"size": 120,
+"marks": [
+{
+"type": "underline",
+"words": "1,130,000",
+"at": 12.0
+}
+],
+"t0": 1317.724,
+"t1": 1330.734,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"\"I REGARD A TOTAL OF",
+"2.5 MILLION AS",
+"FAR TOO HIGH\""
+],
+"size": 100,
+"marks": [],
+"t0": 1330.734,
+"t1": 1335.93,
+"beat": 79
+},
+{
+"kind": "type",
+"lines": [
+"AUSCHWITZ MEMORIAL:",
+"ABOUT 1,100,000 KILLED"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "ABOUT 1,100,000 KILLED",
+"at": 5.95
+}
+],
+"t0": 1335.08,
+"t1": 1343.76,
+"beat": 80
+},
+{
+"kind": "type",
+"lines": [
+"ABOUT 1,000,000",
+"OF THEM JEWS"
+],
+"size": 120,
+"marks": [],
+"t0": 1343.76,
+"t1": 1350.805,
+"beat": 80
+},
+{
+"kind": "film",
+"seg": "j_guards",
+"marks": [],
+"t0": 1349.955,
+"t1": 1353.585,
+"beat": 81,
+"src": "/home/user/footage/gcy/raw/A5913.mp4",
+"ss": 378.0,
+"desc": "US guards line up outside the Palace of Justice, 15 April 1946"
+},
+{
+"kind": "type",
+"lines": [
+"25 MAY 1946"
+],
+"size": 150,
+"marks": [],
+"t0": 1353.585,
+"t1": 1356.305,
+"beat": 81
+},
+{
+"kind": "map",
+"view": [
+4,
+45,
+24,
+56
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.22
+},
+{
+"id": "276",
+"label": "GERMANY",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+11.08,
+49.45
+],
+"label": "Nuremberg",
+"dx": 1,
+"at": 0.08
+},
+{
+"ll": [
+21.01,
+52.23
+],
+"label": "Warsaw",
+"dx": 1,
+"at": 1.7
+}
+],
+"routes": [
+{
+"pts": [
+[
+11.08,
+49.45
+],
+[
+21.01,
+52.23
+]
+],
+"dur": 1.6,
+"at": 1.4
+}
+],
+"t0": 1356.305,
+"t1": 1362.284,
+"beat": 81
+},
+{
+"kind": "type",
+"lines": [
+"\"COMMANDANT OF AUSCHWITZ\"",
+"HIS OWN LIFE STORY"
+],
+"size": 104,
+"marks": [],
+"t0": 1361.434,
+"t1": 1374.39,
+"beat": 82
+},
+{
+"kind": "type",
+"lines": [
+"\"STILL A",
+"NATIONAL SOCIALIST\""
+],
+"size": 130,
+"marks": [],
+"t0": 1373.54,
+"t1": 1387.73,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"\"...CANNOT SIMPLY",
+"THROW IT AWAY.\""
+],
+"size": 120,
+"marks": [],
+"t0": 1387.73,
+"t1": 1390.231,
+"beat": 83
+},
+{
+"kind": "type",
+"lines": [
+"PROFESSOR BATAWIA",
+"POLISH PRISON PSYCHIATRIST"
+],
+"size": 100,
+"marks": [],
+"t0": 1389.381,
+"t1": 1398.051,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"\"PROFOUNDLY SHOCKED\""
+],
+"size": 130,
+"marks": [
+{
+"type": "underline",
+"words": "\"PROFOUNDLY SHOCKED\"",
+"at": 0.92
+}
+],
+"t0": 1398.051,
+"t1": 1405.262,
+"beat": 84
+},
+{
+"kind": "type",
+"lines": [
+"HITLER: SUICIDE",
+"HIMMLER: SUICIDE"
+],
+"size": 120,
+"marks": [],
+"t0": 1404.412,
+"t1": 1414.082,
+"beat": 85
+},
+{
+"kind": "type",
+"lines": [
+"\"UNABLE TO...",
+"DENY WHAT HAD",
+"HAPPENED\""
+],
+"size": 110,
+"marks": [],
+"t0": 1414.082,
+"t1": 1419.928,
+"beat": 85
+},
+{
+"kind": "map",
+"view": [
+12.5,
+48.3,
+25.5,
+55.0
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+21.01,
+52.23
+],
+"label": "Warsaw",
+"dx": 1,
+"at": 3.77
+}
+],
+"routes": [],
+"t0": 1419.078,
+"t1": 1422.288,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"11 - 29 MARCH 1947",
+"SUPREME NATIONAL TRIBUNAL"
+],
+"size": 96,
+"marks": [],
+"t0": 1422.288,
+"t1": 1429.558,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"2 APRIL 1947:",
+"DEATH BY HANGING"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "DEATH BY HANGING",
+"at": 2.31
+}
+],
+"t0": 1429.558,
+"t1": 1433.888,
+"beat": 86
+},
+{
+"kind": "type",
+"lines": [
+"NO APPEAL"
+],
+"size": 150,
+"marks": [],
+"t0": 1433.038,
+"t1": 1440.248,
+"beat": 87
+},
+{
+"kind": "map",
+"view": [
+17.5,
+49.3,
+21.5,
+51.0
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.49,
+49.88
+],
+"label": "Wadowice",
+"dx": 1,
+"at": 0.08
+},
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": 1,
+"at": 1.24
+}
+],
+"routes": [],
+"t0": 1440.248,
+"t1": 1443.728,
+"beat": 87
+},
+{
+"kind": "type",
+"lines": [
+"\"A PRIEST\""
+],
+"size": 150,
+"marks": [],
+"t0": 1443.728,
+"t1": 1448.58,
+"beat": 87
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/cell_door.jpg",
+"photo": "cell_door",
+"focus": {
+"box": [
+0.1,
+0.0,
+0.9,
+1.0
+],
+"at": 1.59
+},
+"t0": 1447.73,
+"t1": 1452.3,
+"beat": 88
+},
+{
+"kind": "photo",
+"src": "/home/user/footage/hoess/photos/wit_ex1.jpg",
+"photo": "wit_ex1",
+"focus": {
+"box": [
+0.1,
+0.1,
+0.9,
+0.9
+],
+"at": 2.54
+},
+"t0": 1452.3,
+"t1": 1462.541,
+"beat": 88
+},
+{
+"kind": "type",
+"lines": [
+"10 APRIL 1947"
+],
+"size": 150,
+"marks": [],
+"t0": 1461.691,
+"t1": 1468.161,
+"beat": 89
+},
+{
+"kind": "type",
+"lines": [
+"FATHER W\u0141ADYS\u0141AW LOHN SJ"
+],
+"size": 110,
+"marks": [],
+"t0": 1468.161,
+"t1": 1473.941,
+"beat": 89
+},
+{
+"kind": "type",
+"lines": [
+"27 JESUITS IN AUSCHWITZ",
+"12 DIED THERE"
+],
+"size": 104,
+"marks": [
+{
+"type": "underline",
+"words": "12 DIED THERE",
+"at": 3.66
+}
+],
+"t0": 1473.941,
+"t1": 1480.707,
+"beat": 89
+},
+{
+"kind": "type",
+"lines": [
+"CONFESSION"
+],
+"size": 150,
+"marks": [],
+"t0": 1479.857,
+"t1": 1493.827,
+"beat": 90
+},
+{
+"kind": "type",
+"lines": [
+"HOLY COMMUNION"
+],
+"size": 140,
+"marks": [],
+"t0": 1493.827,
+"t1": 1499.134,
+"beat": 90
+},
+{
+"kind": "type",
+"lines": [
+"11 APRIL 1947",
+"LETTER TO HIS WIFE"
+],
+"size": 110,
+"marks": [],
+"t0": 1498.284,
+"t1": 1508.114,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"\"...BASED ON COMPLETELY",
+"WRONG PREMISES\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "WRONG PREMISES\"",
+"at": 1.08
+}
+],
+"t0": 1508.114,
+"t1": 1517.17,
+"beat": 91
+},
+{
+"kind": "type",
+"lines": [
+"\"LEARN TO THINK AND",
+"JUDGE FOR YOURSELF\""
+],
+"size": 110,
+"marks": [],
+"t0": 1516.32,
+"t1": 1528.47,
+"beat": 92
+},
+{
+"kind": "type",
+"lines": [
+"\"THE BIGGEST MISTAKE",
+"OF MY LIFE...\""
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "OF MY LIFE...\"",
+"at": 1.04
+}
+],
+"t0": 1528.47,
+"t1": 1534.761,
+"beat": 92
+},
+{
+"kind": "type",
+"lines": [
+"12 APRIL 1947",
+"TO THE STATE PROSECUTOR"
+],
+"size": 104,
+"marks": [],
+"t0": 1533.911,
+"t1": 1539.581,
+"beat": 93
+},
+{
+"kind": "type",
+"lines": [
+"\"MY CONSCIENCE",
+"COMPELS ME...\""
+],
+"size": 120,
+"marks": [],
+"t0": 1539.581,
+"t1": 1546.181,
+"beat": 93
+},
+{
+"kind": "type",
+"lines": [
+"\"I HAVE SINNED GRAVELY",
+"AGAINST HUMANITY.\""
+],
+"size": 104,
+"marks": [],
+"t0": 1546.181,
+"t1": 1549.401,
+"beat": 93
+},
+{
+"kind": "type",
+"lines": [
+"\"UNSPEAKABLE SUFFERING\""
+],
+"size": 120,
+"marks": [],
+"t0": 1548.551,
+"t1": 1556.121,
+"beat": 94
+},
+{
+"kind": "type",
+"lines": [
+"\"MAY THE LORD GOD",
+"FORGIVE ONE DAY",
+"WHAT I HAVE DONE.\""
+],
+"size": 104,
+"marks": [],
+"t0": 1556.121,
+"t1": 1562.29,
+"beat": 94
+},
+{
+"kind": "type",
+"lines": [
+"WHAT IS MISSING?"
+],
+"size": 140,
+"marks": [
+{
+"type": "circle",
+"words": "WHAT IS MISSING?",
+"at": 2.73
+}
+],
+"t0": 1561.44,
+"t1": 1571.65,
+"beat": 95
+},
+{
+"kind": "type",
+"lines": [
+"HUMANITY. POLAND.",
+"NOT ONE WORD",
+"ABOUT THE JEWS."
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "ABOUT THE JEWS.",
+"at": 3.3
+}
+],
+"t0": 1571.65,
+"t1": 1577.217,
+"beat": 95
+},
+{
+"kind": "map",
+"view": [
+17.5,
+49.3,
+21.5,
+51.0
+],
+"spots": [
+{
+"id": "616",
+"label": "POLAND",
+"at": 0.22
+}
+],
+"pins": [
+{
+"ll": [
+19.2,
+50.03
+],
+"label": "Auschwitz",
+"dx": 1,
+"at": 5.67
+}
+],
+"routes": [
+{
+"pts": [
+[
+19.49,
+49.88
+],
+[
+19.2,
+50.03
+]
+],
+"dur": 1.4,
+"at": 5.05
+}
+],
+"t0": 1576.367,
+"t1": 1578.387,
+"beat": 96
+},
+{
+"kind": "type",
+"lines": [
+"16 APRIL 1947"
+],
+"size": 150,
+"marks": [],
+"t0": 1578.387,
+"t1": 1585.017,
+"beat": 96
+},
+{
+"kind": "type",
+"lines": [
+"AUSCHWITZ I",
+"BESIDE THE OLD CREMATORIUM"
+],
+"size": 104,
+"marks": [],
+"t0": 1585.017,
+"t1": 1596.532,
+"beat": 96
+},
+{
+"kind": "type",
+"lines": [
+"\"COMPLETELY CALM",
+"RIGHT UP TO THE END\""
+],
+"size": 120,
+"marks": [],
+"t0": 1595.682,
+"t1": 1602.172,
+"beat": 97
+},
+{
+"kind": "type",
+"lines": [
+"\"NO FINAL WISHES\""
+],
+"size": 130,
+"marks": [],
+"t0": 1602.172,
+"t1": 1604.563,
+"beat": 97
+},
+{
+"kind": "type",
+"lines": [
+"NUREMBERG, 1946:",
+"\"ENTIRELY NORMAL\""
+],
+"size": 110,
+"marks": [],
+"t0": 1603.713,
+"t1": 1611.863,
+"beat": 98
+},
+{
+"kind": "type",
+"lines": [
+"POLAND, 1947:",
+"\"THE BIGGEST MISTAKE",
+"OF MY LIFE\""
+],
+"size": 104,
+"marks": [],
+"t0": 1611.863,
+"t1": 1619.856,
+"beat": 98
+},
+{
+"kind": "type",
+"lines": [
+"G. M. GILBERT",
+"THE PSYCHOLOGY OF",
+"DICTATORSHIP, 1950"
+],
+"size": 100,
+"marks": [],
+"t0": 1619.006,
+"t1": 1629.846,
+"beat": 99
+},
+{
+"kind": "type",
+"lines": [
+"A MAN WHO NEVER",
+"ASKED THE QUESTION"
+],
+"size": 110,
+"marks": [
+{
+"type": "underline",
+"words": "ASKED THE QUESTION",
+"at": 0.98
+}
+],
+"t0": 1629.846,
+"t1": 1631.746,
+"beat": 99
+},
+{
+"kind": "type",
+"lines": [
+"\"THAT JUST DIDN'T",
+"ENTER INTO IT.\""
+],
+"size": 130,
+"marks": [
+{
+"type": "circle",
+"words": "ENTER INTO IT.\"",
+"at": 4.34
+}
+],
+"t0": 1631.746,
+"t1": 1639.978,
+"beat": 99
+},
+{
+"kind": "type",
+"lines": [
+"ARCHIVE FILM:",
+"U.S. NATIONAL ARCHIVES",
+"U.S. ARMY SIGNAL CORPS",
+"COPIES: U.S. HOLOCAUST MEMORIAL MUSEUM"
+],
+"size": 84,
+"marks": [],
+"t0": 1639.978,
+"t1": 1651.578,
+"beat": "end",
+"tr": "glide"
+}
+]
+}
