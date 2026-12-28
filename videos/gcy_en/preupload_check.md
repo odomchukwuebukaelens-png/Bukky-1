@@ -11,7 +11,7 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - PASS. It adds something a generic search does not give: the original Army recording of the sentence, including Lawrence's pause, and a side-by-side test of the three theories.
 - PASS. All film, sound and photos are US Government or Universal Newsreel material in the public domain. The music is CC BY 4.0, credited in the description.
 - PASS. Within this video, no film segment is used twice (the planner enforces this). The only repeated photo is the cell block (cold open, then the system beat), shown with different framing. The longest single shot is 28 s: the original sentence recording over film of Göring in the dock.
-- FLAG: typed cards make up 41% of the screen time and archive film 42%. No film exists of the night itself, the letters, the commission or the 2005 interview, so beats 43–89 lean on cards and boards. Every card quotes or names what the narrator is saying at that moment; none is filler.
+- FLAG: typed cards make up 42% of the screen time and archive film 42%. No film exists of the night itself, the letters, the commission or the 2005 interview, so beats 43–89 lean on cards and boards. Every card quotes or names what the narrator is saying at that moment; none is filler.
 - PASS. It would still be worth watching if you read it yourself.
 
 ## 2. Facts and sources
@@ -36,7 +36,7 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 
 ## 4. Audio and edit quality
 - UNKNOWN: listen through once before publishing. Alignment matched 93–97% of the words in every batch, and no beat fell below 80%.
-- PASS. On-screen text was checked in the still grids (270 shots), and the empty board openings were fixed.
+- PASS. On-screen text was checked in the still grids (271 shots), and the empty board openings were fixed.
 - See the QC section below for loudness.
 
 ## 5. Policy and copyright
@@ -54,3 +54,10 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - UNKNOWN (monthly, yours): Studio checks for claims and limited ads.
 
 ## QC (filled in after the render)
+- PASS. Encode: HEVC 1920x1080, 25:01, 150.8 MB (two-pass).
+- PASS. Loudness: -16.2 LUFS integrated, true peak -0.6 dBFS (target -16).
+- PASS. Black detect: no black stretches of 0.3 s or longer. A 1-second dark gap in a courtroom reel (9:25) was found and trimmed out.
+- PASS. Bad frames found in QC and fixed: a film slate at the start of the balcony shot, a Reich eagle emblem frame (6:52), a black frame in the 1938 shop shot (7:24), and a white splice frame (6:28).
+- FLAG (minor): the flicker scan finds 8 one-frame flashes (3:33, 3:45, 3:50, 5:59, 11:57, 18:46, 20:26, 24:28). These are splice marks in the original 1945–46 Army film, about 1/12 s each, not strobing.
+- PASS. Contact sheets of the final encode (contact/contact_01-05.jpg) show no slates, logos or watermarks, and no graphic images.
+
