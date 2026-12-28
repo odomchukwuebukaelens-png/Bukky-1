@@ -40,7 +40,7 @@ if not os.path.exists(raw):
     try:
         d = json.load(urllib.request.urlopen(req, timeout=900))
     except urllib.error.HTTPError as e:
-        print("HTTP", e.code, e.read().decode()[-800:]); sys.exit(1)
+        print("HTTP", e.code, e.read().decode()[-2500:]); sys.exit(1)
     part = d["candidates"][0]["content"]["parts"][0]["inlineData"]
     pcm = base64.b64decode(part["data"])
     fmt = [] if "wav" in part["mimeType"] else ["-f", "s16le", "-ar", "24000", "-ac", "1"]
