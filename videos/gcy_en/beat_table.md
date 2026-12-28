@@ -49,7 +49,7 @@
 | 44 | 4:13 | 16 | film | Göring is led away by American soldiers, May 1945 | Then he is driven to the headquarters of the U.S. Seventh Ar... |
 | 45 | 4:16 | 16 | film | an American sentry posted outside Göring's quarters, May 1945 | Then he is driven to the headquarters of the U.S. Seventh Ar... |
 | 46 | 4:24 | 16s0 | film | Göring beside his car at Seventh Army headquarters, May 1945 (US Army  | [archive sound] Universal Newsreel, June 1945: 'The number t... |
-| 47 | 4:38 | 17 | film | Göring seated indoors under guard, May 1945 | The Army cameramen kept filming: Göring indoors, American se... |
+| 47 | 4:38 | 17 | film | Göring seated indoors, May 1945 | The Army cameramen kept filming: Göring indoors, American se... |
 | 48 | 4:43 | 17 | film | an American guard at the door of Göring's quarters, May 1945 | The Army cameramen kept filming: Göring indoors, American se... |
 | 49 | 4:49 | 17 | type | DECIDED BY / HIS JAILERS | The Army cameramen kept filming: Göring indoors, American se... |
 | 50 | 4:50 | 18 | film | Emmy Göring and her daughter Edda, filmed by the US Army, 1945 | His family did not escape either. His wife Emmy, filmed here... |
@@ -67,7 +67,7 @@
 | 62 | 5:47 | 20 | number | -60 LB ON THE CAMP DIET | Ashcan held the eighty-six most prominent Nazi leaders the A... |
 | 63 | 5:48 | 21 | type | ADDICTED TO / PAINKILLERS | He was also addicted to painkillers, a habit that went back ... |
 | 64 | 5:55 | 21 | film | American soldiers at Göring's car, May 1945 | He was also addicted to painkillers, a habit that went back ... |
-| 65 | 6:01 | 22 | film | Göring seated indoors under guard, May 1945 | Göring would later write that they had not. In his last lett... |
+| 65 | 6:01 | 22 | film | Göring seated indoors, May 1945 | Göring would later write that they had not. In his last lett... |
 | 66 | 6:05 | 22 | type | A "THIRD CAPSULE" | Göring would later write that they had not. In his last lett... |
 | 67 | 6:09 | 22 | number | 3 CAPSULES | Göring would later write that they had not. In his last lett... |
 | 68 | 6:11 | 23 | map | map GERMANY, Nuremberg, August 1945 | In August 1945, the prisoners were moved to Nuremberg, to th... |

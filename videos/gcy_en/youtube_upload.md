@@ -16,21 +16,21 @@ Chapters
 0:00 The last night
 1:07 The jailer and his system
 3:05 May 1945: the surrender
-6:12 Nuremberg
-6:47 The trial
+6:11 Nuremberg
+6:48 The trial
 9:24 The judgment
 10:13 The recording of the sentence
-12:51 The night of 15 October
-16:01 Göring's letters
+12:52 The night of 15 October
+16:02 Göring's letters
 16:58 The commission
 18:00 Why did he wait?
 18:55 The officer with the key
-19:58 The private with the pen
-22:48 Kelley's souvenir
+19:59 The private with the pen
+22:49 Kelley's souvenir
 23:45 Three answers
 
 Sources
-- Wikipedia: Hermann Göring; Nuremberg executions; Burton C. Andrus; Camp Ashcan; Gustave Gilbert; Douglas Kelley; John C. Woods; Emmy Göring; Kristallnacht; Final Solution (and the works they cite: Botting 2006; Taylor 1992; El-Hai 2013).
+- Wikipedia: Hermann Göring; Nuremberg trials; Nuremberg executions; Burton C. Andrus; Camp Ashcan; Gustave Gilbert; Douglas Kelley; John C. Woods; Emmy Göring; Kristallnacht; Final Solution (and the works they cite: Botting 2006; Taylor 1992; El-Hai 2013).
 - Historic Mysteries, "Who gave Hermann Göring the cyanide?" (citing the Los Angeles Times, 7 Feb 2005; The Guardian, 8 Feb 2005; and the UP report of the commission, 27 Oct 1946).
 - The Harvard Crimson, 16 Oct 1946; TIME, 28 Oct 1946; PBS Antiques Roadshow (2011); The Week; JTA.
 - Archive film and sound: US Army Signal Corps films 111-ADC-4420, 9771, 5913, 10007–10024 (including the original courtroom recording of 1 October 1946); "Nuremberg: Its Lesson for Today" (US Army, 1948); Universal Newsreel (1938, 1945). All public domain, via the US National Archives and the Internet Archive.
