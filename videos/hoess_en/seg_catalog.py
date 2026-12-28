@@ -32,10 +32,10 @@ SEG = {
     "v_gall":   (U75, 186.0, 206.0, "the courtroom and gallery, April 1946"),
     "v_goer2":  (U75, 371.0, 400.0, "Göring making notes in the dock, April 1946"),
     "v_dockrow": (U75, 448.0, 490.0, "the second row of the dock: Frank (dark glasses), Rosenberg and others, April 1946"),
-    # 16 April 1946 (111-ADC-5870)
-    "w_wide":   (C70, 73.0, 100.0, "the courtroom, 16 April 1946"),
-    "w_press":  (C70, 172.0, 206.0, "the press gallery listening on headphones, April 1946"),
-    "w_press2": (C70, 208.0, 262.0, "journalists in the press gallery, April 1946"),
+    # 16 April 1946 (111-ADC-5870); ranges chosen to avoid 80-108 (Hitler-order video) and 196-228 (Vrba video)
+    "w_wide":   (C70, 342.0, 372.0, "the courtroom, 16 April 1946"),
+    "w_press":  (C70, 172.0, 195.0, "the press gallery listening on headphones, April 1946"),
+    "w_press2": (C70, 229.0, 240.0, "journalists in the press gallery, April 1946"),
     "w_court":  (C70, 270.0, 330.0, "the courtroom, April 1946"),
     # 12 April 1946 (111-ADC-5850)
     "x_wide":   (C50, 16.0, 40.0, "the courtroom, 12 April 1946"),

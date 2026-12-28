@@ -141,6 +141,8 @@ def main():
     json.dump({"duration": round(total, 2), "shots": shots}, open(EP + "/desk_shots.json", "w"), indent=0)
     json.dump([[round(bi["start"], 3), round(bi["start"] + bi["dur"], 3)] for bi in info if bi.get("sync")],
               open(EP + "/audio/sync_intervals.json", "w"))
+    json.dump({str(bi["id"]): dict(start=round(bi["start"], 3), dur=round(bi["dur"], 3), words=bi["words"]) for bi in info},
+              open(EP + "/audio/beat_times.json", "w"))
     # VO track
     lst = EP + "/audio/desk_vo_list.txt"
     with open(lst, "w") as f:
@@ -174,7 +176,7 @@ def main():
                "type": lambda: " / ".join(l for l in s["lines"] if l), "board": lambda: "board: " + " | ".join((p.get("text") or p.get("type")).replace(chr(10), " ") for p in s["pieces"]), "number": lambda: s["text"] + " " + s["kicker"], "match": lambda: "text match cut: the word Fuehrer across 4 NCA pages"}[s["kind"]]()
         mm, ss = divmod(int(s["t0"]), 60)
         rows.append(f"| {n} | {mm}:{ss:02d} | {s['beat']} | {s['kind']} | {vis[:70]} | {bi['text'][:60]}... |")
-    open(EP + "/beat_table.md", "w").write("# Beat table: Who Gave Hermann Göring the Cyanide Before His Hanging?\n\n" + "\n".join(rows) + "\n")
+    open(EP + "/beat_table.md", "w").write("# Beat table: What Rudolf Höss Told the Nuremberg Psychologist\n\n" + "\n".join(rows) + "\n")
 
 
 if __name__ == "__main__":

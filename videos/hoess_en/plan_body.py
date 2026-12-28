@@ -16,19 +16,22 @@ SPL = [17.5, 49.3, 21.5, 51.0]
 PLAN = {
     # ---- cold open ----
     0: [F("j_facade"), P("cell_nbg", on="cell", focus=[0.2, 0.1, 0.8, 0.8], focus_on="psychologist"),
+        T(["IS HE NORMAL?"], on="guesses", marks=[("circle", "IS HE NORMAL?", "normal")], size=130),
         T(["\"I AM ENTIRELY NORMAL.\""], on="entirely", marks=[("underline", "\"I AM ENTIRELY NORMAL.\"", "normal")], size=120)],
     1: [F("u_box"), T(["COMMANDANT OF AUSCHWITZ", "MAY 1940 - DECEMBER 1943"], on="commandant", size=96),
-        T(["HOW MANY", "IN A SINGLE DAY"], on="killed", marks=[("underline", "IN A SINGLE DAY", "day")], size=120)],
+        T(["HOW MANY", "IN A SINGLE DAY"], on="killed", marks=[("underline", "IN A SINGLE DAY", "day")], size=120),
+        T(["LIKE A", "BUILDING PROJECT"], on="tone", size=130)],
     2: [T(["WHAT DID RUDOLF HÖSS", "TELL THE NUREMBERG", "PSYCHOLOGIST?"],
           marks=[("underline", "PSYCHOLOGIST?", "psychologist")], size=110),
-        F("y_dock", on="ordinary"),
+        P("aer_main2", on="largest", focus=[0.2, 0.05, 0.85, 0.7], focus_on="insist"),
+        T(["\"PERFECTLY ORDINARY\""], on="ordinary", size=130),
         T(["ONE YEAR LATER:", "A POLISH PRISON CELL"], on="Polish", marks=[("underline", "A POLISH PRISON CELL", "write")], size=100)],
     3: [P("gil_hess", focus=[0.62, 0.05, 1.0, 0.95], focus_on="notes"),
         Bd([X(1, "3 CONVERSATIONS\nIN A CELL", 0.24, 0.42, w=0.3, rot=-2),
             X(2, "1 MORNING\nIN COURT", 0.55, 0.36, w=0.28, rot=1.5, on="courtroom"),
             X(3, "THE LAST\nLETTERS", 0.8, 0.52, w=0.26, rot=-1, on="letters")], on="three")],
-    4: [P("jail46", focus=[0.0, 0.1, 1.0, 0.9], focus_on="channel"),
-        P("block_main2", on="subscribe", focus=[0.1, 0.1, 0.9, 0.9], focus_on="bell")],
+    4: [P("block_main2", focus=[0.1, 0.1, 0.9, 0.9], focus_on="door"),
+        P("jail46", on="channel", focus=[0.0, 0.1, 1.0, 0.9], focus_on="watch")],
     # ---- the capture ----
     5: [T(["MARCH 1946"], size=150),
         M([6.0, 52.6, 13.5, 56.2], on="Schleswig", spots=[(DE, "GERMANY", None)], pins=[(FLENSBURG, "Flensburg", "far")]),
@@ -118,7 +121,7 @@ PLAN = {
     36: [M(PLV, spots=[(PL, "POLAND", None), (DE, "GERMANY", None)], pins=[(AUSCHWITZ, "Auschwitz", "Auschwitz")]),
          T(["TRANSPORT.", "ISOLATION."], on="transport", marks=[("underline", "ISOLATION.", "isolation")], size=130)],
     37: [P("aer_main", focus=[0.15, 0.15, 0.85, 0.85], focus_on="photographed"),
-         P("aer_main2", on="main", focus=[0.2, 0.05, 0.85, 0.7], focus_on="One")],
+         T(["THE MAIN CAMP", "AUSCHWITZ I"], on="main", size=120)],
     38: [P("aer_birk", focus=[0.05, 0.05, 0.95, 0.95], focus_on="Birkenau"),
          T(["\"DEEP IN THE WOODS\"", "\"A PROHIBITED AREA\""], on="woods", size=100),
          P("aer_complex2", on="cleared", focus=[0.1, 0.1, 0.9, 0.9], focus_on="passes")],
@@ -235,7 +238,7 @@ PLAN = {
          M(SPL, on="Wadowice", spots=[(PL, "POLAND", None)], pins=[(WADOWICE, "Wadowice", "Wadowice"), (AUSCHWITZ, "Auschwitz", "Auschwitz")]),
          T(["\"A PRIEST\""], on="priest", size=150)],
     88: [P("cell_door", focus=[0.1, 0.0, 0.9, 1.0], focus_on="end"),
-         P("wit_ex1", on="subscribe", focus=[0.1, 0.1, 0.9, 0.9], focus_on="series")],
+         T(["NEXT IN THIS SERIES:", "A CAMP GUARD HANGED AT 22", "THE MAN WHO ORGANISED THE TRAINS"], on="Next", size=86)],
     89: [T(["10 APRIL 1947"], on="tenth", size=150),
          T(["FATHER WŁADYSŁAW LOHN SJ"], on="Lohn", size=110),
          T(["27 JESUITS IN AUSCHWITZ", "12 DIED THERE"], on="twenty", marks=[("underline", "12 DIED THERE", "Twelve")], size=104)],
@@ -288,3 +291,6 @@ SUBS = {
             (20.7, 29.7, "was the same as in any other prison or penitentiary in the Reich."),
             (29.7, 36.9, "The internees were treated severely...")],
 }
+
+# subscribe calls: (beat, word for the subscribe click, word for the bell click)
+CTA = [(4, "subscribe", "bell"), (88, "subscribe", "bell")]
