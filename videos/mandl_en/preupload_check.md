@@ -12,7 +12,8 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - PASS. It adds something a generic search does not: it sets the three versions of her last words side by side, says which rest on one witness, and points out what the execution protocol leaves out.
 - PASS. All film and photos are public domain or CC0 (US Government / NARA, PD-Poland, Auschwitz Album). Music is CC BY 4.0, credited. Licence lines and links are in sources.md.
 - PASS. No film segment is used twice (the planner enforces this; 292 scenes). Photos are reused on purpose up to 4 times (the trial portrait, Bierut, the Brandl photo), each time where the narration names that person.
-- PASS (share of screen time): **archive film 71%, photos 8%, text cards 20%.**
+- PASS (share of screen time): **archive film 70%, photos 8%, text cards 21%.**
+- FLAG (looks repetitive): the Nuremberg judge-reading film appears several times in the second half (around 18:34, 22:50, 25:20, 29:30, 31:00). These are different segments of the reel, but the bench looks the same each time.
 - FLAG (generic film): no film of Montelupich prison or of her execution exists. Prison scenes use the Landsberg and Dachau prison films, tagged on screen with what they really show (e.g. "A PRISON · LANDSBERG, 1945", "A CELL DOOR · DACHAU, 1946"). The narration says plainly there was no camera at her execution.
 - PASS (duration): 31:58, against Eichmann at 28:28. More than 2 minutes apart.
 - PASS. It would still be worth watching if you read it yourself.
