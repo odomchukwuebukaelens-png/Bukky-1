@@ -46,7 +46,7 @@ P = {
  "argland":  [("ARG1", 225, 238, "THE ARGENTINE COUNTRYSIDE · 1945"), ("ARG1", 280, 298, "THE ARGENTINE PAMPAS · 1945"),
               ("ARG1", 245, 275, "ARGENTINA · 1945")],
  # --- 1945: US Army, prisoners, Germany ---
- "ustroops": [("POW", 25, 48, "US TROOPS IN GERMANY · 1945")],
+ "ustroops": [("POW", 27.6, 48, "US TROOPS IN GERMANY · 1945")],
  "pow":      [("POW", 335, 356, "GERMAN PRISONERS IN A US ARMY STOCKADE · AUSTRIA, 1945"),
               ("POW", 360, 418, "GERMAN PRISONERS REGISTERED BY THE US ARMY · 1945"),
               ("POW", 180, 200, "GERMAN PRISONERS IN A US ARMY STOCKADE · AUSTRIA, 1945")],
