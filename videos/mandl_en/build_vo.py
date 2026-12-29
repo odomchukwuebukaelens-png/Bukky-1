@@ -14,7 +14,7 @@ SYNC = {6: [("6s0", WIF, 445.5, 462.3)],    # "In Krakau ging vor einem polnisch
         18: [("18s0", WIF, 476.5, 486.6)],  # "Das Gericht verurteilte 23 Angeklagte zum Tode ..." (the verdict)
         41: [("41s0", WIF, 397.4, 408.2)],  # Nuremberg prison yard and cells, 1945
         68: [("68s0", WIF, 18.75, 34.3)]}    # Jackson's closing words, read by the newsreel narrator
-LEAD, GAP, GAP_LONG = 0.5, 0.7, 1.2
+LEAD, GAP, GAP_LONG = 0.5, 0.9, 1.5
 
 
 def load(p, a=None, b=None):

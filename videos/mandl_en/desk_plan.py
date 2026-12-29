@@ -1,5 +1,5 @@
 """Settings read by tools/desk/post_cta.py for the Mandl video (the picture is built by plan_fs.py)."""
-GAP = 0.7
+GAP = 0.9
 CTA = [(4, "subscribe", "bell"), (101, "subscribe", "bell")]
 SYNC = {6: [("6s0", 445.5, 462.3)], 18: [("18s0", 476.5, 486.6)], 41: [("41s0", 397.4, 408.2)], 68: [("68s0", 18.75, 34.3)]}
 # Archive sound: Welt im Film (US/UK newsreel for occupied Germany), NARA 111-ADC-10089, CC0. German, so English subtitles.
