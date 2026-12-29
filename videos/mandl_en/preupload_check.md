@@ -52,4 +52,15 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - UNKNOWN (your action): monthly Studio check.
 
 ## QC (final render)
-QC_PLACEHOLDER
+- PASS. File: mandl_final.mp4, 31:58 (1918.4 s), 1920×1080 HEVC + AAC, 182 MB. Decodes start to end with no errors.
+- PASS. Loudness: −15.6 LUFS integrated, LRA 5.1 LU, true peak −0.9 dBFS (YouTube normalises to −14).
+- PASS. Contact sheets every 8 s across the whole video, plus a check of the first, middle and last frame of every clip: no reel slates, leaders, camera slates or burned-in reel titles; no Hitler, no swastika portrait, no combat footage outside the 1939 occupation beat; no graphic images.
+- PASS. Both subscribe calls render correctly (button, bell, pointer) after the hook and about 3 minutes before the end. The four original-sound moments play with subtitles.
+- Fixed during QC (all were in an earlier render):
+  - A "Hitler's Room, Landsberg Prison" slate, a library leader and a Hitler portrait with a swastika in the Landsberg film.
+  - Tanks and artillery in the "Winter Grips Western Front" reel; Hitler with generals and Soviet generals in the Warsaw shots.
+  - The "Bunker Rolle II" chalk slate and an "MA" leader in the Dachau prison film.
+  - A "JUDGMENT" camera slate (Nuremberg medical case), a "PARIS 0261" reel title (Vienna reel).
+  - The "Prozess Ravensbrück: Das Urteil" title, which played under narration about the Kraków verdict.
+  - 1939 invasion film that had fallen in under narration about the petitions reaching Warsaw and the 1945 government in Warsaw; replaced with cards.
+- FLAG (minor): one clip in the 1:40-ish courtroom run ends on a near-white frame for a fraction of a second.
