@@ -866,12 +866,10 @@
    "id": "27b",
    "start": 505.388,
    "dur": 5.407,
-   "type": "foot",
+   "type": "say",
    "params": {
-    "tag": "GERMANY INVADES POLAND · SEPTEMBER 1939"
-   },
-   "media": "media/clips/mn_027b_NS_16500_ca7c81e7.mp4",
-   "aspect": 1.333
+    "t": "PETITIONS FOR MERCY · TO WARSAW"
+   }
   },
   {
    "id": "27c",
@@ -892,7 +890,7 @@
    "params": {
     "tag": "GERMANY INVADES POLAND · SEPTEMBER 1939"
    },
-   "media": "media/clips/mn_028a_NS_16555_739a0d21.mp4",
+   "media": "media/clips/mn_028a_NS_16500_242f8afb.mp4",
    "aspect": 1.333
   },
   {
@@ -1417,7 +1415,7 @@
    "params": {
     "tag": "GERMANY INVADES POLAND · SEPTEMBER 1939"
    },
-   "media": "media/clips/mn_046b_NS_16629_7f57ffee.mp4",
+   "media": "media/clips/mn_046b_NS_16573_056d37b8.mp4",
    "aspect": 1.333
   },
   {
@@ -1456,12 +1454,10 @@
    "id": "48a",
    "start": 848.651,
    "dur": 5.103,
-   "type": "foot",
+   "type": "say",
    "params": {
-    "tag": "GERMANY INVADES POLAND · SEPTEMBER 1939"
-   },
-   "media": "media/clips/mn_048a_NS_16695_8ccecb2f.mp4",
-   "aspect": 1.333
+    "t": "1945 · A NEW GOVERNMENT IN WARSAW"
+   }
   },
   {
    "id": "48b",
@@ -1759,12 +1755,10 @@
    "id": "59a",
    "start": 1045.891,
    "dur": 3.5,
-   "type": "foot",
+   "type": "say",
    "params": {
-    "tag": "POLISH CIVILIANS · 1939"
-   },
-   "media": "media/clips/mn_059a_NS_15720_dc006b26.mp4",
-   "aspect": 1.333
+    "t": "WARSAW · THE PETITIONS ARE READ"
+   }
   },
   {
    "id": "59b",
@@ -2395,10 +2389,10 @@
    "dur": 5.71,
    "type": "foot",
    "params": {
-    "tag": "POLISH CIVILIANS · 1939"
+    "tag": "POLAND · 1960s"
    },
-   "media": "media/clips/mn_083b_NS_15756_19ccc6d9.mp4",
-   "aspect": 1.333
+   "media": "media/clips/mn_083b_K_3255_4262ed24.mp4",
+   "aspect": 1.331
   },
   {
    "id": "84a",
@@ -2713,7 +2707,7 @@
    "params": {
     "tag": "POLAND · 1960s"
    },
-   "media": "media/clips/mn_097c_K_3255_3ba09dca.mp4",
+   "media": "media/clips/mn_097c_K_3322_9c0a6d7d.mp4",
    "aspect": 1.331
   },
   {
@@ -2724,7 +2718,7 @@
    "params": {
     "tag": "POLAND · 1960s"
    },
-   "media": "media/clips/mn_098a_K_3322_06373731.mp4",
+   "media": "media/clips/mn_098a_K_3377_e4c674ff.mp4",
    "aspect": 1.331
   },
   {
@@ -2776,9 +2770,9 @@
    "dur": 10.06,
    "type": "foot",
    "params": {
-    "tag": "POLAND · 1960s"
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/mn_100a_K_3377_6f1e7560.mp4",
+   "media": "media/clips/mn_100a_A_706_1420615a.mp4",
    "aspect": 1.331
   },
   {
@@ -3074,7 +3068,7 @@
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/mn_111b_A_706_c834bbe7.mp4",
+   "media": "media/clips/mn_111b_A_4200_bb97ead9.mp4",
    "aspect": 1.331
   },
   {
@@ -3085,7 +3079,7 @@
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/mn_111c_A_4200_bb97ead9.mp4",
+   "media": "media/clips/mn_111c_A_4257_0e184d6c.mp4",
    "aspect": 1.331
   },
   {
@@ -3106,7 +3100,7 @@
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/mn_112b_A_4257_67769cea.mp4",
+   "media": "media/clips/mn_112b_A_4315_31a3928a.mp4",
    "aspect": 1.331
   },
   {
