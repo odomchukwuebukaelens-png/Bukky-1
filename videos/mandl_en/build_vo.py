@@ -10,7 +10,7 @@ EP = os.path.dirname(os.path.abspath(__file__))
 SR = 48000
 WIF = "/home/user/footage/mandl/gen/gov.archives.arc.23851.mpeg"
 # original sound, played with its own film: Welt im Film no. 137 (Allied newsreel for occupied Germany, US Army 111-ADC-10089, CC0)
-SYNC = {6: [("6s0", WIF, 441.2, 462.3)],    # "In Krakau ging vor einem polnischen Gerichtshof der Prozess ... zu Ende" (the Kraków trial)
+SYNC = {6: [("6s0", WIF, 445.5, 462.3)],    # "In Krakau ging vor einem polnischen Gerichtshof der Prozess ... zu Ende" (the Kraków trial)
         18: [("18s0", WIF, 476.5, 486.6)],  # "Das Gericht verurteilte 23 Angeklagte zum Tode ..." (the verdict)
         41: [("41s0", WIF, 397.4, 408.2)],  # Nuremberg prison yard and cells, 1945
         68: [("68s0", WIF, 18.75, 34.3)]}    # Jackson's closing words, read by the newsreel narrator

@@ -238,7 +238,7 @@ FALLBACK = {"p_corr": ["p_door", "p_cell"], "p_door": ["p_cell", "p_corr"], "p_c
  "plfaces":  [("K", 318.0, 332.0, "POLAND · 1960s"), ("K", 332.2, 346.0, "POLAND · 1960s")],
  "wreath": ["candles"], "campA": ["fenceA"], "rav": ["sent48"], "hadamar": ["usct"], "trees": ["winter", "plfield"], "plfaces": ["plwomen", "crowdA"], "land": ["plfield", "vienna"], "k_acc": ["usct"], "candles": ["nightchurch"], "nightchurch": ["candles"], "vienna": ["land"],
             "warsaw45": ["poland39"], "poland39": ["warsaw45"], "maut": ["usct"], "p_women": ["p_cell"], "altar": ["nightchurch"]}
-SYNC = {"6s0": ("W", 441.2, "WELT IM FILM NO. 137 · THE AUSCHWITZ TRIAL, KRAKÓW"),
+SYNC = {"6s0": ("W", 445.5, "WELT IM FILM NO. 137 · THE AUSCHWITZ TRIAL, KRAKÓW"),
         "18s0": ("W", 476.5, "WELT IM FILM NO. 137 · THE AUSCHWITZ TRIAL, KRAKÓW"),
         "41s0": ("W", 397.4, "THE PRISON AT NUREMBERG · WELT IM FILM, 1945"),
         "68s0": ("W", 18.75, "ROBERT H. JACKSON'S WORDS · WELT IM FILM, 1946")}
