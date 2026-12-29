@@ -903,7 +903,7 @@
    "params": {
     "tag": "A PRISON · LANDSBERG, BAVARIA, 1945"
    },
-   "media": "media/clips/mn_028b_LB_200_7df9ee1c.mp4",
+   "media": "media/clips/mn_028b_LB_220_9c7b82dd.mp4",
    "aspect": 1.333
   },
   {
@@ -1177,7 +1177,7 @@
    "params": {
     "tag": "A CELL DOOR · DACHAU, 1946"
    },
-   "media": "media/clips/mn_039a_B_1600_ab6be216.mp4",
+   "media": "media/clips/mn_039a_B_1599_a66973a9.mp4",
    "aspect": 1.333
   },
   {
@@ -1245,7 +1245,7 @@
    "params": {
     "tag": "A CELL DOOR · DACHAU, 1946"
    },
-   "media": "media/clips/mn_041b_B_1663_1ad58443.mp4",
+   "media": "media/clips/mn_041b_B_1686_c564a2c9.mp4",
    "aspect": 1.333
   },
   {
@@ -1471,7 +1471,7 @@
    "params": {
     "tag": "SNOW · EUROPE, JANUARY 1945"
    },
-   "media": "media/clips/mn_048b_UN_1022_a5fa0117.mp4",
+   "media": "media/clips/mn_048b_UN_1037_95285b6e.mp4",
    "aspect": 1.333
   },
   {
@@ -1493,7 +1493,7 @@
    "params": {
     "tag": "A PRISON · LANDSBERG, BAVARIA, 1945"
    },
-   "media": "media/clips/mn_049a_LB_273_f330a5c0.mp4",
+   "media": "media/clips/mn_049a_LB_293_302cb9e3.mp4",
    "aspect": 1.333
   },
   {
@@ -1921,9 +1921,9 @@
    "dur": 7.335,
    "type": "foot",
    "params": {
-    "tag": "SNOW · EUROPE, JANUARY 1945"
+    "tag": "A CELL HATCH · DACHAU, 1946"
    },
-   "media": "media/clips/mn_064b_UN_1062_2e585854.mp4",
+   "media": "media/clips/mn_064b_B_2002_b4228f50.mp4",
    "aspect": 1.333
   },
   {
@@ -2071,10 +2071,10 @@
    "dur": 5.62,
    "type": "foot",
    "params": {
-    "tag": "SNOW · EUROPE, JANUARY 1945"
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/mn_069c_UN_1136_1a5a8921.mp4",
-   "aspect": 1.333
+   "media": "media/clips/mn_069c_A_1560_74454d14.mp4",
+   "aspect": 1.331
   },
   {
    "id": "70a",
@@ -2091,21 +2091,19 @@
    "dur": 5.727,
    "type": "foot",
    "params": {
-    "tag": "SNOW · EUROPE, JANUARY 1945"
+    "tag": "PRISON WINDOWS · LANDSBERG, 1945"
    },
-   "media": "media/clips/mn_070b_UN_1200_9c9f7cac.mp4",
+   "media": "media/clips/mn_070b_LB_575_fe2461eb.mp4",
    "aspect": 1.333
   },
   {
    "id": "70c",
    "start": 1250.711,
    "dur": 5.727,
-   "type": "foot",
+   "type": "say",
    "params": {
-    "tag": "PRISON WINDOWS · LANDSBERG, 1945"
-   },
-   "media": "media/clips/mn_070c_LB_575_fe2461eb.mp4",
-   "aspect": 1.333
+    "t": "21 PRISONERS · ONE MORNING"
+   }
   },
   {
    "id": "71a",
@@ -2124,9 +2122,9 @@
    "dur": 8.845,
    "type": "foot",
    "params": {
-    "tag": "SNOW · EUROPE, JANUARY 1945"
+    "tag": "DEFENDANTS IN THE DOCK · NUREMBERG, 1948"
    },
-   "media": "media/clips/mn_071b_UN_1258_a116a3a7.mp4",
+   "media": "media/clips/mn_071b_SE_660_14cc14bf.mp4",
    "aspect": 1.333
   },
   {
@@ -2156,10 +2154,10 @@
    "dur": 5.03,
    "type": "foot",
    "params": {
-    "tag": "BARE TREES · POLAND, 1960s"
+    "tag": "DEFENDANTS IN THE DOCK · NUREMBERG, 1948"
    },
-   "media": "media/clips/mn_072c_K_1765_0bc9958c.mp4",
-   "aspect": 1.331
+   "media": "media/clips/mn_072c_SE_749_0e8bc8b3.mp4",
+   "aspect": 1.333
   },
   {
    "id": "73a",
@@ -2169,7 +2167,7 @@
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/mn_073a_A_1560_0d515048.mp4",
+   "media": "media/clips/mn_073a_A_1617_267053c6.mp4",
    "aspect": 1.331
   },
   {
@@ -2209,9 +2207,9 @@
    "dur": 6.213,
    "type": "foot",
    "params": {
-    "tag": "SNOW · EUROPE, JANUARY 1945"
+    "tag": "THE NUREMBERG VERDICT · OCTOBER 1946"
    },
-   "media": "media/clips/mn_074c_UN_1322_2ea1da3a.mp4",
+   "media": "media/clips/mn_074c_NV_935_88cec495.mp4",
    "aspect": 1.333
   },
   {
@@ -2222,7 +2220,7 @@
    "params": {
     "tag": "DEFENDANTS IN THE DOCK · NUREMBERG, 1948"
    },
-   "media": "media/clips/mn_075a_SE_556_a108f612.mp4",
+   "media": "media/clips/mn_075a_SE_801_7ace9e8e.mp4",
    "aspect": 1.333
   },
   {
@@ -2253,7 +2251,7 @@
    "params": {
     "tag": "DEFENDANTS IN THE DOCK · NUREMBERG, 1948"
    },
-   "media": "media/clips/mn_077a_SE_660_2273632b.mp4",
+   "media": "media/clips/mn_077a_SE_851_6bb0acfd.mp4",
    "aspect": 1.333
   },
   {
@@ -2315,7 +2313,7 @@
    "params": {
     "tag": "DEFENDANTS IN THE DOCK · NUREMBERG, 1948"
    },
-   "media": "media/clips/mn_080a_SE_743_6f9aada0.mp4",
+   "media": "media/clips/mn_080a_SE_935_b337f5cb.mp4",
    "aspect": 1.333
   },
   {
@@ -2335,7 +2333,7 @@
    "params": {
     "tag": "DEFENDANTS IN THE DOCK · NUREMBERG, 1948"
    },
-   "media": "media/clips/mn_081a_SE_826_8a35191a.mp4",
+   "media": "media/clips/mn_081a_SE_1018_3e381b82.mp4",
    "aspect": 1.333
   },
   {
@@ -2443,7 +2441,7 @@
    "params": {
     "tag": "THE NUREMBERG VERDICT · OCTOBER 1946"
    },
-   "media": "media/clips/mn_085b_NV_935_3bf34cb9.mp4",
+   "media": "media/clips/mn_085b_NV_1020_d96f0785.mp4",
    "aspect": 1.333
   },
   {
@@ -2507,7 +2505,7 @@
    "params": {
     "tag": "THE NUREMBERG VERDICT · OCTOBER 1946"
    },
-   "media": "media/clips/mn_088b_NV_1020_732a2292.mp4",
+   "media": "media/clips/mn_088b_NV_1093_bd6cbf6f.mp4",
    "aspect": 1.333
   },
   {
@@ -2529,7 +2527,7 @@
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/mn_089a_A_1621_37eebc30.mp4",
+   "media": "media/clips/mn_089a_A_1679_9197b501.mp4",
    "aspect": 1.331
   },
   {
@@ -2815,7 +2813,7 @@
    "params": {
     "tag": "THE NUREMBERG VERDICT · OCTOBER 1946"
    },
-   "media": "media/clips/mn_101b_NV_1096_b3fcc3ad.mp4",
+   "media": "media/clips/mn_101b_NV_1169_fa8671d8.mp4",
    "aspect": 1.333
   },
   {
@@ -3011,7 +3009,7 @@
    "params": {
     "tag": "DEFENDANTS IN THE DOCK · NUREMBERG, 1948"
    },
-   "media": "media/clips/mn_109b_SE_910_d6583d80.mp4",
+   "media": "media/clips/mn_109b_SE_1102_4d7646c3.mp4",
    "aspect": 1.333
   },
   {
@@ -3022,8 +3020,8 @@
    "params": {
     "tag": "THE NUREMBERG VERDICT · OCTOBER 1946"
    },
-   "media": "media/clips/mn_109c_NV_1145_04d4fb50.mp4",
-   "aspect": 1.331
+   "media": "media/clips/mn_109c_NV_1219_9209f6e7.mp4",
+   "aspect": 1.333
   },
   {
    "id": "110a",
@@ -3121,7 +3119,7 @@
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/mn_113a_A_1698_86cab499.mp4",
+   "media": "media/clips/mn_113a_A_2000_1a5f8cbf.mp4",
    "aspect": 1.331
   },
   {
