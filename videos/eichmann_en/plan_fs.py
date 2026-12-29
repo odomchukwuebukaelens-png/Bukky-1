@@ -61,7 +61,7 @@ P = {
  # --- the Nazi state ---
  "rally":    [("NS", 96, 114, "NAZI PARTY RALLY, NUREMBERG · 1930s"), ("YJ", 576, 599.5, "NAZI PARTY RALLY · 1930s"),
               ("PR", 568, 600, "NAZI PARTY RALLY · 1930s"), ("YJ", 544, 551, "NAZI PARTY RALLY · 1930s")],
- "ss":       [("YJ", 488, 503, "THE SS · 1930s"), ("YJ", 604, 615, "THE SS · 1930s"), ("NS", 700, 718, "SS AND ARMY UNITS · 1930s"),
+ "ss":       [("YJ", 488, 503, "THE SS · 1930s"), ("YJ", 604, 615, "THE SS · 1930s"), ("NS", 700, 705.8, "SS AND ARMY UNITS · 1930s"),  # 706+ has a VERSAILLES title, then Hindenburg
               ("NS", 900, 936, "A NAZI PARADE · 1930s")],
  "reichstag":[("PR", 720, 728, "THE REICHSTAG, BERLIN · 1930s")],
  "officers": [("NS", 738, 750, "GERMAN OFFICERS · 1930s")],
@@ -194,7 +194,7 @@ PLAN = {
  46: [F("fenceA"), Q("All the time, this comes back to the gas. I never had anything to do with gas.", TL, w=1.4)],
  47: [S("THE WETZEL MEMO · OCTOBER 1941"), F("crowdA"), F("womenA")],
  48: [Q("Yes, to this I can only say, it is all described with accuracy.", TL, w=1.3), F("fenceA")],
- 49: [S("OCCUPIED SERBIA · AUTUMN 1941"), Q("Eichmann proposes to kill them by shooting.", "Franz Rademacher, note on the Foreign Office file", w=1.4), F("ss")],
+ 49: [S("OCCUPIED SERBIA · AUTUMN 1941"), Q("Eichmann proposes to kill them by shooting.", "Franz Rademacher, note on the Foreign Office file", w=1.4), F("polpow")],
  50: [Q("I did not myself give the order to kill by shooting, but the order by my superiors was at the time in fact: to kill by shooting.", TL, w=1.5), Ph("judges", closeup=True, cap=False), F("court2")],
  51: [Ph("wannsee1"), N("11,000,000", "JEWS COUNTED FOR THE MEETING"), F("city")],
  52: [Ph("wannsee1", closeup=True, cap=False), Q("Various ways of killing were discussed.", "Eichmann, at his trial, 1961", w=1.2), F("city")],

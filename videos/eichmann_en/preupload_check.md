@@ -50,4 +50,9 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - UNKNOWN (your action): monthly Studio check.
 
 ## QC (final render)
-To be filled in after the full render.
+- PASS. Duration 28:28 (1708 s). Integrated loudness −15.8 LUFS before the final loudnorm pass (target −16), LRA 4.5 LU.
+- PASS. Black-frame scan: every "black" stretch found (5–10 s each, e.g. 7:28, 10:13, 13:00) is a dark quote card, checked on the contact sheets. No empty frames.
+- PASS. Contact sheets of the whole video (one frame every 6 s) checked for stray text, logos, slates and graphic content.
+- Fixed after the full render: a shot at 14:46 from *The Nazis Strike* had the film's own title "VERSAILLES" across it, then Hindenburg, unrelated to the narration (Serbia, 1941). Replaced with Polish prisoners on the march, 1939, tagged as such, and that part re-rendered.
+- PASS. Subscribe calls: 2:08–2:13 (click 2:08.6, bell 2:10.0) and 25:48–25:54 (click 25:49.8, bell 25:50.9), 2 min 38 s before the end.
+- FLAG: during the second subscribe call the picture is Vienna town hall and a crowd (beat 85 footage), which is generic; it is short (6 s).
