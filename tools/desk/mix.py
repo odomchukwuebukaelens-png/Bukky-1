@@ -39,7 +39,7 @@ def main():
     vo = load(vo_p)
     n = len(vo)
     fx = np.zeros(n, np.float32)
-    bank = {k: [load(os.path.join(SND, f)) for f in v[0]] for k, v in SFX.items()}
+    bank = {k: [load(os.path.join(SND, f)) for f in v[0]] for k, v in SFX.items()} if json.load(open(ev_p)) else {}
     rng = np.random.default_rng(3)
     last = {}
     for e in json.load(open(ev_p)):

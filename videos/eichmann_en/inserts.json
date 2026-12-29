@@ -1,0 +1,11 @@
+{
+ "order_note": "new beats are inserted after the old beat id given in 'after'; old beat 81 (CTA 2) moves to after old beat 78",
+ "inserts": [
+  {"key": "S1", "after": 48, "type": "doc", "text": "In the autumn of 1941, the German Foreign Office asked what should be done with the Jewish men held in occupied Serbia. A Foreign Office official, Franz Rademacher, scribbled a note on the file after contact with Eichmann's office. Less put that note on the table. It read: \"Eichmann proposes to kill them by shooting.\""},
+  {"key": "S2", "after": "S1", "type": "quote", "text": "Eichmann's answer is the whole interrogation in one sentence: \"I did not myself give the order to kill by shooting, but the order by my superiors was at the time in fact: to kill by shooting.\" The judges did not believe him. They found that Eichmann had said exactly what the note recorded."},
+  {"key": "R1", "after": 57, "type": "quote", "text": "Sometimes the admissions came out in a single word. Less asked about Jews from Romania. Eichmann began: \"This is clear. If these Jews from Romania were marched here illegally now...\" Less cut in: \"By exterminating them?\" And Eichmann answered: \"Yes.\""},
+  {"key": "T1", "after": "R1", "type": "foot", "text": "On Theresienstadt, the ghetto in Bohemia that the Nazis showed to the Red Cross as a model town for elderly Jews, he was just as frank. He told Less it was \"only Himmler's exterior signboard for people abroad, and nothing else\". A shop window. Tens of thousands died there, and most of those sent on from it were murdered in the East."},
+  {"key": "B1", "after": 63, "type": "photo", "text": "In the spring of 1944, Eichmann also summoned a Budapest Zionist activist named Joel Brand and made him an offer: one million Jews, in exchange for ten thousand trucks from the Western Allies. Brand was sent abroad to negotiate. The Allies refused, and the British detained him. While the talks went on, the trains to Auschwitz never stopped."},
+  {"key": "D1", "after": 75, "type": "photo", "text": "One of those voices belonged to the writer Yehiel De-Nur, who had survived Auschwitz and wrote under the name Ka-Tzetnik. On the stand, trying to describe the camp he called another planet, he collapsed and was carried out of the courtroom unconscious. The film of that moment went around the world."}
+ ]
+}
