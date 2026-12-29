@@ -96,7 +96,7 @@ PHOTO = {  # key -> (file, cap, orig, sub)
  "frontrow": ("frontrow.jpg", "THE FRONT ROW", "Liebehenschel, Mandl, Grabner · Kraków, November 1947", PD),
  "seated": ("seated.jpg", "MARIA MANDL LISTENING", "Supreme National Tribunal, Kraków, 1947", PD),
  "book46": ("book46.jpg", "HER ENTRY IN A PRISON REGISTER", "5 November 1946", "Document (PD)"),
- "sep44": ("sep44.png", "MARIA MANDL", "1 September 1944", "USHMM · " + PD),
+ "sep44": ("sep44.png", "MARIA MANDL AMONG SS OFFICERS", "Auschwitz area, 1 September 1944", "USHMM · " + PD),
  "bierut47": ("bierut47.png", "BOLESŁAW BIERUT", "President of Poland, 1947", "Polish National Archives · " + PD),
  "brandl": ("brandl.jpg", "THERESE BRANDL", "SS guard, Ravensbrück and Auschwitz", PD),
  "women_sel": ("women_sel.jpg", "WOMEN SELECTED FOR LABOUR", "Birkenau, 1944", "Auschwitz Album · USHMM (PD)"),
