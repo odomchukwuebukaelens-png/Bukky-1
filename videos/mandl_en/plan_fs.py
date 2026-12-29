@@ -66,8 +66,8 @@ P = {
  "plfaces":  [("K", 318.0, 332.0, "POLAND · 1960s"), ("K", 332.2, 346.0, "POLAND · 1960s")],
  "wreath":   [("K", 526.0, 542.0, "A COMMEMORATION · POLAND, 1960s")],
  # --- winter 1945, Warsaw (US Office of War Information, United News, January 1945) ---
- "winter":   [("UN", 42.0, 56.0, "WINTER · EUROPE, JANUARY 1945"), ("UN", 60.0, 76.0, "WINTER · EUROPE, JANUARY 1945"), ("UN", 150.0, 170.0, "WINTER · EUROPE, JANUARY 1945"), ("UN", 76.0, 95.0, "WINTER · EUROPE, JANUARY 1945"), ("UN", 178.0, 190.0, "WINTER · EUROPE, JANUARY 1945"), ("UN", 96.0, 106.0, "WINTER · EUROPE, JANUARY 1945"), ("UN", 106.2, 118.0, "WINTER · EUROPE, JANUARY 1945"),
-              ("UN", 120.0, 132.0, "WINTER · EUROPE, JANUARY 1945"), ("UN", 132.2, 144.0, "WINTER · EUROPE, JANUARY 1945")],
+ "winter":   [("UN", 96.0, 106.0, "SNOW · EUROPE, JANUARY 1945"), ("UN", 106.2, 118.0, "SNOW · EUROPE, JANUARY 1945"),
+              ("UN", 120.0, 132.0, "SNOW · EUROPE, JANUARY 1945"), ("UN", 132.2, 144.0, "SNOW · EUROPE, JANUARY 1945")],
  "warsaw45": [("UN", 288.0, 300.0, "WARSAW IN RUINS · JANUARY 1945"), ("UN", 300.2, 312.0, "WARSAW · JANUARY 1945")],
  "poland39": [("NS", 1650, 1674, "GERMANY INVADES POLAND · SEPTEMBER 1939"), ("NS", 1572, 1583, "POLISH CIVILIANS · 1939")],
  # --- Austria / Germany ---
@@ -121,7 +121,7 @@ PLAN = {
  2: [F("p_corr"), N("33", "DAYS"), F("p_door"), F("altar")],
  3: [F("p_ext"), S("THIS EXECUTION WAS NEVER FILMED"), F("nurcell")],
  4: [F("k_public", w=0.6), F("nv46"), F("usct")],
- 5: [F("winter"), S("DAY 1 · 22 DECEMBER 1947"), F("k_court", w=0.6)],
+ 5: [F("trees"), S("DAY 1 · 22 DECEMBER 1947"), F("k_court", w=0.6)],
  6: [F("k_tables", w=0.5), F("usct"), F("k_pros", w=0.5), F("hadamar"), F("nur46")],
  7: [F("k_judges", w=0.6), F("medj"), F("usct")],
  8: [Ph("frontrow"), F("k_acc"), Ph("frontrow", closeup=True, cap=False)],
@@ -197,18 +197,18 @@ PLAN = {
  78: [T("\"LONG LIVE POLAND\"", "LANGUAGE NOT RECORDED")],
  79: [F("medj"), S("A RUMOUR AMONG POLISH PROSECUTORS"), F("nur46")],
  80: [F("sent48"), S("THE PROTOCOL IS SILENT")],
- 81: [F("sent48"), F("trees"), F("winter")],
+ 81: [F("sent48"), F("medj")],
  82: [Ph("trial1", closeup=True, cap=False), F("womenA"), F("plwomen")],
  83: [Ph("bierut47", cap=False), F("warsaw45")],
  84: [F("plwomen"), F("altar")],
  85: [F("medj"), F("nv46")],
- 86: [Ph("brandl", cap=False), F("winter"), F("trees")],
+ 86: [Ph("brandl", cap=False), F("rav")],
  87: [F("wreath"), F("candles")],
  88: [F("usct"), F("nv46"), F("medj")],
- 89: [F("winter"), F("trees")],
+ 89: [F("fenceA"), F("crowdA")],
  90: [F("warsaw45", "POLAND · JANUARY 1945"), F("medj", "A COURTROOM · NUREMBERG, 1947")],
- 91: [F("winter"), S("SIX WEEKS")],
- 92: [F("candles"), S("6 MARCH 1948 · AN UNMARKED SPOT"), F("trees")],
+ 91: [S("JAGIELLONIAN UNIVERSITY MEDICAL COLLEGE"), S("SIX WEEKS")],
+ 92: [F("candles"), S("6 MARCH 1948 · AN UNMARKED SPOT")],
  93: [F("land", "THE COUNTRYSIDE · 1940s"), F("vienna")],
  94: [F("nightchurch"), F("wreath")],
  95: [F("campA"), S("A BODY WITHOUT A GRAVE · A NAME WITHOUT A BODY")],
@@ -216,7 +216,7 @@ PLAN = {
  97: [Ph("bierut47", cap=False), F("hadamar"), F("plfaces")],
  98: [F("plfaces"), N("10", "YEARS"), F("usct")],
  99: [F("hadamar"), F("candles")],
- 100: [F("plfaces"), F("trees"), F("hadamar")],
+ 100: [F("plfaces"), F("hadamar")],
  101: [F("vienna"), F("nv46"), F("usct")],
  102: [F("bavaria"), S("RIED IM INNKREIS · NOVEMBER 1975"), F("vienna")],
  103: [Ph("arrest45", cap=False), S("\"ADMITTED TO A CAMP IN 1939 — AND DIED THERE\"")],
@@ -232,7 +232,7 @@ PLAN = {
  113: [F("fenceA"), F("crowdA"), S("NEXT: HOW JOSEF MENGELE ESCAPED JUSTICE FOR 34 YEARS")],
 }
 FALLBACK = {"p_corr": ["p_door", "p_cell"], "p_door": ["p_cell", "p_corr"], "p_cell": ["p_door", "p_yard"], "p_yard": ["p_cell"],
-            "p_ext": ["lprison", "nurcell"], "lprison": ["p_ext", "nurcell"], "lcell": ["p_cell"], "nurcell": ["p_ext"], "winter": ["land"], "womenA": ["crowdA"], "crowdA": ["womenA"],
+            "p_ext": ["lprison", "nurcell"], "lprison": ["p_ext", "nurcell"], "lcell": ["p_cell"], "nurcell": ["p_ext"], "winter": ["trees", "land", "plfield"], "womenA": ["crowdA"], "crowdA": ["womenA"],
             "fenceA": ["aerialA", "barracks"], "aerialA": ["fenceA"], "barracks": ["fenceA"], "usct": ["nur46", "medj"], "nur46": ["usct"],
             "medj": ["usct", "sent48"], "sent48": ["medj", "nv46"], "nv46": ["sent48", "nur46"], "plwomen": ["womenA"], "plfield": ["land"], "trees":    [("K", 164.0, 180.0, "BARE TREES · POLAND, 1960s")],
  "plfaces":  [("K", 318.0, 332.0, "POLAND · 1960s"), ("K", 332.2, 346.0, "POLAND · 1960s")],
@@ -274,7 +274,9 @@ def cropbox(src, t, d):
     return c[0][0] if c else None
 
 def cut(name, src, t, use, seg, cropb=0.0):
-    out = f"media/clips/mn_{name}.mp4"; p = f"{ENG}/{out}"
+    import hashlib
+    hk = hashlib.md5(f"{src}|{t:.3f}|{use:.3f}|{seg:.3f}|{cropb}".encode()).hexdigest()[:8]
+    out = f"media/clips/mn_{name}_{hk}.mp4"; p = f"{ENG}/{out}"
     if not os.path.exists(p) or os.path.getsize(p) < 1000:
         cb = cropbox(src, t, use); vf = []
         if cb:
