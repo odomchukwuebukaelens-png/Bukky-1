@@ -50,4 +50,8 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - UNKNOWN: only you can check Studio for claims and notices.
 
 ## QC (final render)
-(pending)
+- PASS. Duration 27:39.9 (1659.9 s), as planned.
+- PASS. File: 182 MB, HEVC 1920×1080, AAC 160k, two-pass encode. It decodes start to end with no errors.
+- PASS. Loudness: −15.7 LUFS integrated; true peak −1.2 dBTP.
+- PASS. Frame scan, one frame every 6 s across the whole video: no graphic shots, logos, slates, burnt-in timecode or stray text. The Auschwitz footage (111-ADC-8556) shows living children and prisoners only; one shot shows a sick woman lying in a bunk. The subscribe calls appear after the hook and at 24:59.
+- PASS. Original-sound subtitles appear on all 4 sync moments.
