@@ -1,25 +1,53 @@
-# /preupload: "The Real Reason Mengele Was Never Caught" (final video, 20 Dec 2026)
+# Pre-upload check: How Josef Mengele Escaped Justice for 34 Years
 
-Final file: output/The_Real_Reason_Mengele_Was_Never_Caught.mp4: 26:57, 1920x1080 HEVC, 142 MB, -16.1 LUFS.
+Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, but you should know about it. FAIL = fix before upload. UNKNOWN = only you can check it.
 
-## FAIL / UNKNOWN first
-- 3. AI disclosure: CREATOR'S CALL. The narration is a synthetic voice (it imitates no real person). The description says so openly. Turn ON "Altered or synthetic content" in YouTube Studio if you want the cautious option.
-- 4. Listen-through: UNKNOWN. Nobody has listened to the full narration yet. Spot-listen to the names: Mengele, Günzburg, Bertioga, Aharoni, Sedlmeier, Embu.
-- 2. On-screen sources: PARTIAL. On-screen tags give places and dates only. Sources are in the description, not on screen.
-- 5. Date tags: FLAG. Some tags mark when the story is happening rather than when the film was shot. Examples: "AUSCHWITZ · JANUARY 1985" over 1945 Soviet film, and "AUSCHWITZ · 1995" over 1944 Westerbork train film. This matches the style of earlier videos, but a viewer could read the tag as a caption for the footage.
-- 6. Thumbnail: FLAG. The SS collar insignia is visible on the Mengele portrait. It is historical and not glorifying, but crop it if you want a lower risk of limited ads.
+## 1. Originality
+- PASS. The script is my own wording and structure. It is built around one idea, "at least five times, someone had him", and walks through those five moments in order (US camp 1945, Red Cross 1949, West German embassy 1956, the Mossad's 1962 order to stop, his son in 1977). The Eva and Miriam Mozes thread runs through it and closes it. It replaces the older, never-uploaded Mengele script ("The Real Reason Mengele Was Never Caught"), which was rewritten from scratch with the retention fixes taken from the Eichmann graph.
+- FLAG (overlap with recent videos):
+  - **Eichmann video.** It shares the Mossad 1960 operation, the ratlines, the Red Cross travel document (the Eichmann document is shown, labelled as his) and the 1961 trial newsreel. That is unavoidable, since the two stories cross, but it gets less than 2 minutes here.
+  - **Mandl and Höss videos.** Some footage returns: Soviet Auschwitz film (8556), the Auschwitz Album, the Doctors' Trial judgment film, the Nuremberg verdict reel. Different segments are used.
+  - **New to the channel:** the films of Paraguay (1945), São Paulo (1944), Brazil at War (1943), Brazil 1948, the Bolzano refugee film (1945), the Höcker album photos, Helmer's superimposition and the Brazilian archive portrait.
+- PASS (different structure). This is a chase/near-miss structure with five numbered "times". Eichmann was built around an interrogation and Mandl around a 33-day countdown.
+- PASS. It adds something a generic search does not: it lines up the five missed chances and argues that the failure was a chain of people treating him as "somebody else's problem". The narration labels this as the video's own argument.
+- PASS. All film and photos are public domain, CC0 or US Government (sources.md has a line for each). Music is CC BY 4.0, credited.
+- PASS. No film segment is used twice (the planner checks this; 245 scenes). No photo is used more than twice.
+- PASS (share of screen time): **archive film 62%, photos 15%, text cards 23%.**
+- FLAG (text cards): cards cluster in 1977–1985 (around 19:00–25:00), where no free film exists: the Mossad files, the Jerusalem panel, the DNA test. Each card states a fact from the narration and none is filler, but this stretch is lighter on film than the rest.
+- FLAG (generic film, honestly labelled): no film exists of Mengele after 1945. South American scenes use 1940s government films labelled with what they really show (e.g. "SÃO PAULO · 1944", "A DIRT ROAD · SOUTH AMERICA, 1940s", "THE ALPS · SOUTH TYROL, MAY 1945" under the Swiss ski trip). His name is never put on film that does not show him.
+- PASS (duration): 27:40. Mandl was 31:58 (4:18 shorter) and Eichmann 28:28. The 2-minute rule was set against the previous video, Mandl.
+- PASS. It would still be worth watching if you read it yourself.
 
-## PASS
-- 1. Originality: own script and research. "Five near misses" structure, different from the last 3 uploads.
-- 1. Visuals: public-domain or freely licensed archive film and photos, all credited. The video is 93% film, with a shot change about every 6 s.
-- 1. No loops or repeated film ranges (the planner check passed).
-- 2. Facts traced to sources [1]–[11] in the description. Uncertain points are softened. No invented quotes.
-- 3. Not hiding AI use. One consistent narrator voice on the channel.
-- 4. Loudness: -16.1 LUFS integrated. Music: Kevin MacLeod, CC BY 4.0, credited.
-- 5. Graphic content: one shot of human remains (26:03) was found in QA and replaced with survivors at liberation. No corpse imagery remains in the 5-second frame scan.
-- 5. Technical scans: frames every 5 s are clear of logos, watermarks, subtitles and slates. 36 white flashes and one 0.4 s black were fixed by holding the previous frame. The strobe scan found only false positives. The fixed spots were re-checked in the final file.
-- 6. Title and thumbnail match the content. The description is written for this video (4,270 chars, 32 chapters). Audience: not made for kids.
+## 2. Facts and sources
+- PASS. Dates and numbers trace to sources.md (biographies by Posner & Ware and Marwell, the 1992 US DoJ report, Eva Kor's accounts, the 2017 Mossad-file reports, the 1992 DNA paper).
+- FLAG (second-hand): I worked from summaries of the biographies, not the books. The narration says "according to his biographers" wherever it relies on them.
+- FLAG (LOWER confidence, worth checking before upload): the 1958 arrest and release, the early-1960s West German request to Paraguay, the details of Klarsfeld's protest in Asunción and the 1977 Mossad surveillance of the family. All are attributed in narration ("his biographers write", "according to reports on the Mossad files").
+- PASS (quotes): only one quote card is used, Eva Mozes Kor's recollection ("Too bad. She is so young. She has only two weeks to live."), attributed as her account. Her exact wording varies slightly between tellings. Rolf Mengele's statements are paraphrased on cards, never put in quotation marks.
+- PASS. No invented quotes, experts or stories.
 
-Note: after the patch encode, the whole final file was not re-scanned end to end. Only the patched spots were re-checked. Every other frame comes from the same render that passed the full scans.
+## 3. AI use and disclosure
+- REMINDER: turn ON **"Altered or synthetic content"**. The narration is a synthetic voice (Gemini TTS, Orus) that could be taken for a real narrator. The description says so.
+- PASS. Nothing is hidden. The description states that the narration is AI-generated and that no images or film were AI-generated.
+- PASS. The same narrator voice is used as in the recent videos.
 
-Verdict: ready to upload once you decide on the disclosure toggle and do a quick listen to the names.
+## 4. Audio and edit quality
+- (filled in after the final render; see QC below)
+- PASS (captions): the four original-sound clips are subtitled in English.
+- PASS (music): Kevin MacLeod, CC BY 4.0, with the licence link in the description. No "Long Note" tracks.
+
+## 5. Policy and copyright
+- PASS. Title and thumbnail deliver: the video opens on the 1985 exhumation ("dead for six years") and answers the title question.
+- PASS. The thumbnail uses a public-domain photo of Mengele and the US Navy Medicine superimposition. No logos or characters.
+- FLAG: The Boys from Brazil (1978) is mentioned by name on a card. No footage, poster or stills are used.
+- FLAG (sensitive topic): human experiments are described in words only. Nothing graphic is shown (no bodies, medical images or atrocity film). YouTube may still apply an age gate to Holocaust content.
+
+## 6. Packaging and metadata
+- PASS. The description is written for this video, with chapters and sources.
+- PASS. Audience: not made for kids.
+- FLAG (thumbnail): a new design, a split portrait/skull with "DEAD 6 YEARS". It is not the template used by Mandl (tally wall) or Eichmann.
+
+## 7. Channel hygiene
+- UNKNOWN: only you can check Studio for claims and notices.
+
+## QC (final render)
+(pending)
