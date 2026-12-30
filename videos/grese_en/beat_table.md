@@ -1,310 +1,90 @@
 # Beat table: Why Was Irma Grese Hanged at Just 22?
 
-| # | time | beat | kind | visual | line |
-|---|---|---|---|---|---|
-| 0 | 0:00 | 0 | type | HAMELIN PRISON / 13 DECEMBER 1945 | Hamelin prison. The thirteenth of December 1945. At three mi... |
-| 1 | 0:04 | 0 | number | 10:03 A.M. | Hamelin prison. The thirteenth of December 1945. At three mi... |
-| 2 | 0:09 | 0 | photo | grese_mug | Hamelin prison. The thirteenth of December 1945. At three mi... |
-| 3 | 0:17 | 0 | number | 22 YEARS OLD | Hamelin prison. The thirteenth of December 1945. At three mi... |
-| 4 | 0:17 | 1 | film | Irma Grese (No. 9) and Ilse Lothe (No. 10) in the dock, Lüneburg, 1945 | Her name was Irma Grese. A British military court had heard ... |
-| 5 | 0:20 | 1 | type | A BRITISH / MILITARY COURT | Her name was Irma Grese. A British military court had heard ... |
-| 6 | 0:23 | 1 | type | "THE WORST OF / THE WOMEN GUARDS"? | Her name was Irma Grese. A British military court had heard ... |
-| 7 | 0:29 | 1 | type | ONE NAME / STRUCK OUT | Her name was Irma Grese. A British military court had heard ... |
-| 8 | 0:36 | 1 | type | STILL GUILTY / ON BOTH CHARGES | Her name was Irma Grese. A British military court had heard ... |
-| 9 | 0:39 | 2 | type | WHY WAS IRMA GRESE / HANGED AT JUST 22? | So why was Irma Grese hanged at just twenty-two? What did th... |
-| 10 | 0:46 | 2 | type | WHAT DID / SHE ADMIT? | So why was Irma Grese hanged at just twenty-two? What did th... |
-| 11 | 0:52 | 2 | type | HOW YOUNG / SHE HAD BEEN | So why was Irma Grese hanged at just twenty-two? What did th... |
-| 12 | 0:55 | 3 | doc | document: lr003 | The answers are in the official record of the trial, publish... |
-| 13 | 1:03 | 3 | film | an SS man of the Belsen staff, April 1945 | The answers are in the official record of the trial, publish... |
-| 14 | 1:08 | 3 | map | map GERMANY, POLAND, Wrechen, Auschwitz, Belsen, Hamelin | The answers are in the official record of the trial, publish... |
-| 15 | 1:17 | 4 | type | THE DEBT OF WAR | Before we go back to the beginning: this channel tells the s... |
-| 16 | 1:22 | 4 | type | WHAT THEY SAID AND DID / ONCE THE WAR WAS LOST | Before we go back to the beginning: this channel tells the s... |
-| 17 | 1:32 | 5 | map | map GERMANY, Wrechen, Berlin | Wrechen is a small village in Mecklenburg, about a hundred k... |
-| 18 | 1:39 | 5 | type | BORN / 7 OCTOBER 1923 | Wrechen is a small village in Mecklenburg, about a hundred k... |
-| 19 | 1:42 | 5 | type | THIRD OF / FIVE CHILDREN | Wrechen is a small village in Mecklenburg, about a hundred k... |
-| 20 | 1:44 | 5 | type | HER FATHER, ALFRED: / A MILKER | Wrechen is a small village in Mecklenburg, about a hundred k... |
-| 21 | 1:50 | 6 | type | HER MOTHER, BERTA | When Irma was a child, her mother, Berta, took her own life,... |
-| 22 | 1:58 | 6 | type | BROWN: / JANUARY 1936, AGE 12 | When Irma was a child, her mother, Berta, took her own life,... |
-| 23 | 2:05 | 6 | type | AT THE TRIAL: / AGE 14 | When Irma was a child, her mother, Berta, took her own life,... |
-| 24 | 2:11 | 7 | type | HER SISTER, / HELENE | At school she was not a fighter. Her older sister Helene lat... |
-| 25 | 2:20 | 7 | type | "SHE NEVER HAD / THE COURAGE / TO FIGHT" | At school she was not a fighter. Her older sister Helene lat... |
-| 26 | 2:21 | 7 | type | HOLD ON TO / THAT SENTENCE | At school she was not a fighter. Her older sister Helene lat... |
-| 27 | 2:27 | 8 | type | 1937-38: / LEAGUE OF GERMAN GIRLS | Around 1937 or 1938, Irma joined the League of German Girls,... |
-| 28 | 2:36 | 8 | type | HER FATHER / DID NOT WANT IT | Around 1937 or 1938, Irma joined the League of German Girls,... |
-| 29 | 2:39 | 8 | type | LEFT SCHOOL / AT 14 | Around 1937 or 1938, Irma joined the League of German Girls,... |
-| 30 | 2:42 | 9 | board | board: 6 MONTHS A DAIRY FÜRSTENBERG | 6 MONTHS A SHOP LYCHEN | 1939 HO | Then came a string of small jobs. Six months at a dairy in F... |
-| 31 | 2:55 | 9 | type | A CLINIC FOR / MEMBERS OF THE SS | Then came a string of small jobs. Six months at a dairy in F... |
-| 32 | 2:57 | 10 | type | DR KARL GEBHARDT / SS DOCTOR | At Hohenlychen she worked under an SS doctor, Karl Gebhardt.... |
-| 33 | 3:07 | 10 | type | A CONTACT AT / A CAMP FOR WOMEN | At Hohenlychen she worked under an SS doctor, Karl Gebhardt.... |
-| 34 | 3:12 | 10 | map | map Hohenlychen, Ravensbrück | At Hohenlychen she worked under an SS doctor, Karl Gebhardt.... |
-| 35 | 3:14 | 11 | type | THE RECORD / SPLITS IN TWO | Here the record splits in two. At the trial, her lawyer told... |
-| 36 | 3:18 | 11 | type | HER LAWYER: / CONSCRIPTED AT 18 | Here the record splits in two. At the trial, her lawyer told... |
-| 37 | 3:23 | 11 | type | BROWN: / SHE APPLIED HERSELF | Here the record splits in two. At the trial, her lawyer told... |
-| 38 | 3:33 | 11 | type | SENT? / OR DID SHE ASK? | Here the record splits in two. At the trial, her lawyer told... |
-| 39 | 3:40 | 12 | type | JULY 1942 / RAVENSBRÜCK | In July 1942, at eighteen, Irma Grese began training at Rave... |
-| 40 | 3:48 | 12 | type | AUFSEHERIN / = OVERSEER | In July 1942, at eighteen, Irma Grese began training at Rave... |
-| 41 | 3:51 | 12 | type | PRISONERS FROM ALL / OVER OCCUPIED EUROPE | In July 1942, at eighteen, Irma Grese began training at Rave... |
-| 42 | 3:55 | 12 | type | TRAINED IN / A FEW WEEKS | In July 1942, at eighteen, Irma Grese began training at Rave... |
-| 43 | 3:57 | 13 | type | 1943: HOME ON LEAVE, / IN UNIFORM | In 1943 she went home on leave, in her uniform. According to... |
-| 44 | 4:04 | 13 | type | BROWN: HER FATHER / STRUCK HER | In 1943 she went home on leave, in her uniform. According to... |
-| 45 | 4:06 | 13 | type | HELENE: NEVER SAW IT, / HEARD THEM ARGUE | In 1943 she went home on leave, in her uniform. According to... |
-| 46 | 4:13 | 13 | type | THE MOMENT SHE / CRIED IN COURT | In 1943 she went home on leave, in her uniform. According to... |
-| 47 | 4:18 | 14 | type | BACK TO / RAVENSBRÜCK | She went straight back to Ravensbrück. It was, as far as the... |
-| 48 | 4:24 | 14 | type | THE LAST TIME / SHE WENT HOME | She went straight back to Ravensbrück. It was, as far as the... |
-| 49 | 4:27 | 14 | map | map GERMANY, POLAND, Ravensbrück, Auschwitz | She went straight back to Ravensbrück. It was, as far as the... |
-| 50 | 4:35 | 15 | type | AUSCHWITZ-BIRKENAU / MARCH 1943 | Auschwitz-Birkenau. Irma Grese arrived in March 1943. She wa... |
-| 51 | 4:42 | 15 | number | 19 YEARS OLD | Auschwitz-Birkenau. Irma Grese arrived in March 1943. She wa... |
-| 52 | 4:43 | 15 | type | UNTIL / 18 JANUARY 1945 | Auschwitz-Birkenau. Irma Grese arrived in March 1943. She wa... |
-| 53 | 4:50 | 16 | type | HER OWN ACCOUNT | What did she do there? Here is her own account, as the court... |
-| 54 | 4:58 | 16 | board | board: TELEPHONE DUTY | PUNISHMENT PARTY (2 DAYS) | WORK DETAIL | CENS | What did she do there? Here is her own account, as the court... |
-| 55 | 5:13 | 17 | photo | aer_305906 | Camp C was one of the fenced compounds at Birkenau, and by 1... |
-| 56 | 5:23 | 17 | number | 30,000 WOMEN, ACCORDING TO BROWN | Camp C was one of the fenced compounds at Birkenau, and by 1... |
-| 57 | 5:32 | 17 | type | SUMMER 1944: / SHE WAS 20 | Camp C was one of the fenced compounds at Birkenau, and by 1... |
-| 58 | 5:36 | 18 | type | ILONA STEIN / DEPORTED FROM HUNGARY | One of them, Ilona Stein, a Jewish woman from Hungary, was d... |
-| 59 | 5:46 | 18 | photo | aer_305900 | One of them, Ilona Stein, a Jewish woman from Hungary, was d... |
-| 60 | 5:56 | 18 | type | A RIDING WHIP | One of them, Ilona Stein, a Jewish woman from Hungary, was d... |
-| 61 | 5:57 | 19 | type | A MOTHER AND / HER DAUGHTER | Stein also told a story about a mother and her daughter, hel... |
-| 62 | 6:01 | 19 | type | TWO COMPOUNDS | Stein also told a story about a mother and her daughter, hel... |
-| 63 | 6:08 | 19 | type | ON A BICYCLE | Stein also told a story about a mother and her daughter, hel... |
-| 64 | 6:13 | 20 | type | ABRAHAM / GLINOWIESKI | Another witness, Abraham Glinowieski, worked near Camp C eve... |
-| 65 | 6:20 | 20 | photo | aer_305905 | Another witness, Abraham Glinowieski, worked near Camp C eve... |
-| 66 | 6:27 | 20 | type | A STICK / AND A PISTOL | Another witness, Abraham Glinowieski, worked near Camp C eve... |
-| 67 | 6:30 | 21 | type | ACCUSATIONS | These were serious accusations. But they were accusations. A... |
-| 68 | 6:37 | 21 | type | TO BE TESTED | These were serious accusations. But they were accusations. A... |
-| 69 | 6:39 | 21 | type | SEPTEMBER 1945 | These were serious accusations. But they were accusations. A... |
-| 70 | 6:44 | 21 | film | British guards at the courtroom door, Belsen trial, Lüneburg, 1945 (Un | These were serious accusations. But they were accusations. A... |
-| 71 | 6:46 | 21 | type | HOW DID SHE / GET THERE? | These were serious accusations. But they were accusations. A... |
-| 72 | 6:51 | 21 | type | WHERE THE BRITISH / FOUND HER | These were serious accusations. But they were accusations. A... |
-| 73 | 6:54 | 22 | photo | aer_305911 | In January 1945, as the Red Army closed in, the SS emptied A... |
-| 74 | 7:01 | 22 | map | map GERMANY, POLAND, Auschwitz, Ravensbrück, Bergen-Belsen | In January 1945, as the Red Army closed in, the SS emptied A... |
-| 75 | 7:10 | 22 | type | NOW 21 | In January 1945, as the Red Army closed in, the SS emptied A... |
-| 76 | 7:11 | 23 | type | BELSEN / WAS COLLAPSING | Belsen was collapsing. Its commandant was Josef Kramer, the ... |
-| 77 | 7:15 | 23 | film | Josef Kramer under British guard, Belsen, April 1945 | Belsen was collapsing. Its commandant was Josef Kramer, the ... |
-| 78 | 7:21 | 23 | number | 28,000 ARRIVED, 4-13 APRIL | Belsen was collapsing. Its commandant was Josef Kramer, the ... |
-| 79 | 7:29 | 23 | type | NOT ENOUGH FOOD. / TYPHUS. | Belsen was collapsing. Its commandant was Josef Kramer, the ... |
-| 80 | 7:32 | 24 | photo | bel_womenhut | Grese told the court that she arrived to find transports com... |
-| 81 | 7:41 | 24 | type | ARBEITSDIENSTFÜHRERIN / IN CHARGE OF LABOUR | Grese told the court that she arrived to find transports com... |
-| 82 | 7:46 | 24 | type | WORK PARTIES / IN THE WOODS | Grese told the court that she arrived to find transports com... |
-| 83 | 7:48 | 25 | type | LIDIA SUNSCHEIN | A prisoner named Lidia Sunschein gave the court her version.... |
-| 84 | 7:54 | 25 | type | A LOST RAG | A prisoner named Lidia Sunschein gave the court her version.... |
-| 85 | 7:57 | 25 | type | RUN. KNEEL. RISE. / HALF AN HOUR. | A prisoner named Lidia Sunschein gave the court her version.... |
-| 86 | 8:03 | 25 | type | "MAKING SPORT" | A prisoner named Lidia Sunschein gave the court her version.... |
-| 87 | 8:06 | 26 | type | SHE DID NOT / DENY IT | And Grese did not deny it. She told the court about an incid... |
-| 88 | 8:14 | 26 | type | TWO PARCELS / OF MEAT | And Grese did not deny it. She told the court about an incid... |
-| 89 | 8:22 | 26 | type | SPORT, UNTIL / SOMEONE OWNED UP | And Grese did not deny it. She told the court about an incid... |
-| 90 | 8:27 | 26 | type | NOT REPORTED: / "PUNISHED ENOUGH" | And Grese did not deny it. She told the court about an incid... |
-| 91 | 8:31 | 27 | type | REMEMBER / THIS ADMISSION | Hold on to that admission, because it matters later. Grese d... |
-| 92 | 8:44 | 27 | type | HER DEFENCE: / ONLY HER HAND | Hold on to that admission, because it matters later. Grese d... |
-| 93 | 8:45 | 27 | type | A HAND, / OR A STICK? | Hold on to that admission, because it matters later. Grese d... |
-| 94 | 8:51 | 28 | type | 15 APRIL 1945 | On the fifteenth of April 1945, British troops entered Berge... |
-| 95 | 8:55 | 28 | film | the camp road and a watchtower, Belsen, April 1945 | On the fifteenth of April 1945, British troops entered Berge... |
-| 96 | 8:59 | 28 | photo | bel_shoes | On the fifteenth of April 1945, British troops entered Berge... |
-| 97 | 9:03 | 28 | type | SOME SS FLED. / SOME STAYED. | On the fifteenth of April 1945, British troops entered Berge... |
-| 98 | 9:07 | 28 | film | Kramer is led out by British soldiers, Belsen, April 1945 | On the fifteenth of April 1945, British troops entered Berge... |
-| 99 | 9:09 | 28 | type | AND SO DID / IRMA GRESE | On the fifteenth of April 1945, British troops entered Berge... |
-| 100 | 9:11 | 29 | type | BRITISH ARMY / CAMERAMEN | British army cameramen filmed the camp. Their footage was la... |
-| 101 | 9:18 | 29 | type | LATER SHOWN / AT NUREMBERG | British army cameramen filmed the camp. Their footage was la... |
-| 102 | 9:20 | 29 | type | THE COMMANDER / OF THE GUARD REGIMENT | British army cameramen filmed the camp. Their footage was la... |
-| 103 | 9:29 | 29s0 | film | the officer commanding the Royal Artillery regiment guarding Belsen, A | [archive sound] the officer commanding the Royal Artillery r... |
-| 104 | 10:38 | 30 | film | SS women of the Belsen staff at a hut door, under British guard, April | The British put the SS who stayed behind, men and women, to ... |
-| 105 | 10:44 | 30 | photo | bel_washing | The British put the SS who stayed behind, men and women, to ... |
-| 106 | 10:54 | 30s0 | film | the prisoner doctor of the women's section, Belsen, 24 April 1945 (int | [archive sound] the prisoner doctor of the women's section, ... |
-| 107 | 11:40 | 30s1 | film | the prisoner doctor (interpreter): no medicines; the Red Cross chocola | [archive sound] the prisoner doctor (interpreter): no medici... |
-| 108 | 12:11 | 31 | film | SS men of the Belsen staff lined up under British guard, April 1945 | That is the camp as the British found it: dying, starving, a... |
-| 109 | 12:18 | 31 | type | RUN BY THOSE / WHO STAYED BEHIND | That is the camp as the British found it: dying, starving, a... |
-| 110 | 12:20 | 31 | type | NOW PRISONERS / THEMSELVES | That is the camp as the British found it: dying, starving, a... |
-| 111 | 12:26 | 31 | type | WHO WAS / RESPONSIBLE? | That is the camp as the British found it: dying, starving, a... |
-| 112 | 12:28 | 31 | type | UNDER / WHAT LAW? | That is the camp as the British found it: dying, starving, a... |
-| 113 | 12:30 | 32 | type | FIVE MONTHS IN / BRITISH CUSTODY | For the next five months, Grese was held by the British. On ... |
-| 114 | 12:34 | 32 | type | 8 AUGUST 1945 / CELLE | For the next five months, Grese was held by the British. On ... |
-| 115 | 12:39 | 32 | photo | grese_mug | For the next five months, Grese was held by the British. On ... |
-| 116 | 12:49 | 33 | photo | grese_kramer | The same day, he photographed her again, in the courtyard, s... |
-| 117 | 13:01 | 33 | type | SIX WEEKS LATER: / THE DOCK | The same day, he photographed her again, in the courtyard, s... |
-| 118 | 13:04 | 34 | type | MONDAY / 17 SEPTEMBER 1945 | The trial opened on Monday, the seventeenth of September 194... |
-| 119 | 13:09 | 34 | film | the accused arrive by lorry at the court, Lüneburg, 1945 | The trial opened on Monday, the seventeenth of September 194... |
-| 120 | 13:12 | 34 | film | the converted gymnasium: the dock and the court, Lüneburg, 1945 | The trial opened on Monday, the seventeenth of September 194... |
-| 121 | 13:15 | 34 | number | 100+ JOURNALISTS | The trial opened on Monday, the seventeenth of September 194... |
-| 122 | 13:18 | 34 | type | "THE FIRST CASE / OF ITS KIND" | The trial opened on Monday, the seventeenth of September 194... |
-| 123 | 13:21 | 35 | type | A BRITISH / MILITARY COURT | The court was a British military court. Its president was a ... |
-| 124 | 13:24 | 35 | film | the British military court at its bench, Lüneburg, 1945 | The court was a British military court. Its president was a ... |
-| 125 | 13:27 | 35 | board | board: PRESIDENT MAJ-GEN BERNEY-FICKLIN | + 4 OFFICERS | JUDGE ADVOCAT | The court was a British military court. Its president was a ... |
-| 126 | 13:43 | 36 | type | DEFENDING GRESE: / MAJOR L. S. W. CRANFIELD | Irma Grese's lawyer was Major L. S. W. Cranfield. He defende... |
-| 127 | 13:50 | 36 | film | the 45 accused in the dock, Lüneburg, 1945 | Irma Grese's lawyer was Major L. S. W. Cranfield. He defende... |
-| 128 | 13:52 | 36 | film | Josef Kramer (No. 1) in the dock, Lüneburg, 1945 | Irma Grese's lawyer was Major L. S. W. Cranfield. He defende... |
-| 129 | 13:54 | 36 | type | DR FRITZ KLEIN | Irma Grese's lawyer was Major L. S. W. Cranfield. He defende... |
-| 130 | 13:55 | 36 | film | male accused climb down under British guard, Lüneburg, 1945 | Irma Grese's lawyer was Major L. S. W. Cranfield. He defende... |
-| 131 | 13:57 | 36 | film | the women accused climb down from the lorry, Lüneburg, 1945 | Irma Grese's lawyer was Major L. S. W. Cranfield. He defende... |
-| 132 | 13:59 | 36 | type | 12 PRISONER / FUNCTIONARIES | Irma Grese's lawyer was Major L. S. W. Cranfield. He defende... |
-| 133 | 14:05 | 37 | type | CHARGE 1: BELSEN / CHARGE 2: AUSCHWITZ | They faced two charges. The first was about Belsen. The seco... |
-| 134 | 14:11 | 37 | type | GRESE: / BOTH CHARGES | They faced two charges. The first was about Belsen. The seco... |
-| 135 | 14:13 | 37 | doc | document: lr018 | They faced two charges. The first was about Belsen. The seco... |
-| 136 | 14:26 | 38 | doc | document: lr018 | Together concerned. The charge did not say that Irma Grese k... |
-| 137 | 14:29 | 38 | type | NOT ONE PERSON, / NOT ONE DAY | Together concerned. The charge did not say that Irma Grese k... |
-| 138 | 14:35 | 38 | type | "TOGETHER" | Together concerned. The charge did not say that Irma Grese k... |
-| 139 | 14:44 | 38 | type | + "ALLIED NATIONALS / WHOSE NAMES / ARE UNKNOWN" | Together concerned. The charge did not say that Irma Grese k... |
-| 140 | 14:47 | 39 | type | WHY "ALLIED / NATIONALS"? | Why Allied nationals? Because this was a trial for war crime... |
-| 141 | 14:54 | 39 | doc | document: lr022 | Why Allied nationals? Because this was a trial for war crime... |
-| 142 | 15:03 | 39 | type | VICTIMS FROM / COUNTRIES AT WAR / WITH GERMANY | Why Allied nationals? Because this was a trial for war crime... |
-| 143 | 15:05 | 39 | type | REMEMBER / THAT DETAIL | Why Allied nationals? Because this was a trial for war crime... |
-| 144 | 15:09 | 40 | type | THE PROSECUTION'S / CASE | The prosecutor then told the court what he would ask them to... |
-| 145 | 15:15 | 40 | type | "THOUSANDS, / PROBABLY MILLIONS" | The prosecutor then told the court what he would ask them to... |
-| 146 | 15:20 | 40 | type | "A SHARE IN THAT / JOINT ENDEAVOUR" | The prosecutor then told the court what he would ask them to... |
-| 147 | 15:29 | 40 | doc | document: lr023 | The prosecutor then told the court what he would ask them to... |
-| 148 | 15:32 | 41 | type | "THE SLIGHTEST / SHADOW OF DOUBT" | But then he added something. Lest there should be the slight... |
-| 149 | 15:43 | 41 | type | "PERSONAL ACTS OF / DELIBERATE CRUELTY" | But then he added something. Lest there should be the slight... |
-| 150 | 15:46 | 41 | type | A PROMISE, / FOR ALL 45 | But then he added something. Lest there should be the slight... |
-| 151 | 15:51 | 41 | film | women accused walk into the court under British guard, Lüneburg, 1945 | But then he added something. Lest there should be the slight... |
-| 152 | 15:53 | 41 | type | INCLUDING A GIRL / FROM WRECHEN | But then he added something. Lest there should be the slight... |
-| 153 | 15:56 | 42 | film | the accused in the dock, Lüneburg, 1945 | On the first day, Grese's lawyer and the other defence offic... |
-| 154 | 15:58 | 42 | type | THE DEFENCE: / TWO TRIALS? | On the first day, Grese's lawyer and the other defence offic... |
-| 155 | 16:07 | 42 | type | REFUSED | On the first day, Grese's lawyer and the other defence offic... |
-| 156 | 16:12 | 42 | type | TWO CAMPS. / TWO YEARS. / ONE COURT. | On the first day, Grese's lawyer and the other defence offic... |
-| 157 | 16:17 | 43 | type | FIRST WITNESS: / BRIG. HUGH GLYN HUGHES | The first witness was the British medical officer who entere... |
-| 158 | 16:25 | 43 | photo | bel_bunks | The first witness was the British medical officer who entere... |
-| 159 | 16:28 | 43 | type | 600 TO 1,000 / IN HUTS BUILT FOR 100 | The first witness was the British medical officer who entere... |
-| 160 | 16:37 | 43 | type | "CALLOUS AND / INDIFFERENT" | The first witness was the British medical officer who entere... |
-| 161 | 16:39 | 44 | type | THE SURVIVORS | Then came the survivors. Some came in person, and were cross... |
-| 162 | 16:45 | 44 | type | SWORN STATEMENTS: / AFFIDAVITS | Then came the survivors. Some came in person, and were cross... |
-| 163 | 16:54 | 44 | number | 11 PICKED HER OUT | Then came the survivors. Some came in person, and were cross... |
-| 164 | 16:57 | 45 | type | DORA SZAFRAN / POLAND | Dora Szafran, a Jewish woman from Poland, told the court she... |
-| 165 | 17:07 | 45 | type | ONE OF THE FEW / ALLOWED A GUN | Dora Szafran, a Jewish woman from Poland, told the court she... |
-| 166 | 17:14 | 45 | type | TWO GIRLS. / A WINDOW. | Dora Szafran, a Jewish woman from Poland, told the court she... |
-| 167 | 17:17 | 46 | type | HANKA ROZENWAYG / POLAND | Hanka Rozenwayg, a Jewish woman from Poland, told the court ... |
-| 168 | 17:24 | 46 | type | KAPO: / ILSE LOTHE | Hanka Rozenwayg, a Jewish woman from Poland, told the court ... |
-| 169 | 17:29 | 46 | type | THE CLAIM: / A DOG | Hanka Rozenwayg, a Jewish woman from Poland, told the court ... |
-| 170 | 17:32 | 46 | type | MARKS STILL / VISIBLE IN 1945 | Hanka Rozenwayg, a Jewish woman from Poland, told the court ... |
-| 171 | 17:37 | 47 | type | SWORN / STATEMENTS | And then there were the sworn statements. Edith Trieger, a S... |
-| 172 | 17:41 | 47 | board | board: EDITH TRIEGER AUGUST 1944: A SHOOTING | KLARA LOBOWITZ STONES H | And then there were the sworn statements. Edith Trieger, a S... |
-| 173 | 18:03 | 48 | type | HELENA KOPPER / PRISONER FUNCTIONARY | Helena Kopper, herself a prisoner functionary in the dock, t... |
-| 174 | 18:14 | 48 | type | SENT ACROSS / THE WIRE | Helena Kopper, herself a prisoner functionary in the dock, t... |
-| 175 | 18:26 | 48 | number | 30 A DAY, KOPPER CLAIMED | Helena Kopper, herself a prisoner functionary in the dock, t... |
-| 176 | 18:29 | 49 | type | IF ALL OF THIS / WAS TRUE... | If all of this was true, it was overwhelming. But Grese's la... |
-| 177 | 18:33 | 49 | type | MAJOR / CRANFIELD | If all of this was true, it was overwhelming. But Grese's la... |
-| 178 | 18:38 | 49 | type | ONE STORY / AT A TIME | If all of this was true, it was overwhelming. But Grese's la... |
-| 179 | 18:43 | 50 | type | KOPPER'S STATEMENT: / 1942 TO 1944 | Kopper, he pointed out, had said in her written statement th... |
-| 180 | 18:53 | 50 | type | IN THE WITNESS BOX: / SEVEN MONTHS | Kopper, he pointed out, had said in her written statement th... |
-| 181 | 18:58 | 50 | type | GRESE ARRIVED: / MARCH 1943 | Kopper, he pointed out, had said in her written statement th... |
-| 182 | 19:00 | 50 | type | 30 A DAY, AND / NO ONE ELSE SAW? | Kopper, he pointed out, had said in her written statement th... |
-| 183 | 19:09 | 51 | type | THE WINDOW / STORY | Szafran's story of the two girls at the window? Cranfield re... |
-| 184 | 19:14 | 51 | type | NOT IN HER / WRITTEN STATEMENT | Szafran's story of the two girls at the window? Cranfield re... |
-| 185 | 19:23 | 51 | type | FRANZ HÖSSLER: / THE WINDOWS / COULD NOT OPEN | Szafran's story of the two girls at the window? Cranfield re... |
-| 186 | 19:28 | 52 | type | THE DOG | Then there was Grese's dog. Several defendants and witnesses... |
-| 187 | 19:31 | 52 | type | "NEVER SEEN / WITH A DOG"? | Then there was Grese's dog. Several defendants and witnesses... |
-| 188 | 19:36 | 52 | type | ELISABETH / VOLKENRATH: NO DOG | Then there was Grese's dog. Several defendants and witnesses... |
-| 189 | 19:40 | 52 | doc | document: lr055 | Then there was Grese's dog. Several defendants and witnesses... |
-| 190 | 19:52 | 53 | doc | document: lr055 | Pause on that sentence for a moment. It was meant as a defen... |
-| 191 | 19:56 | 53 | type | MEANT AS / A DEFENCE | Pause on that sentence for a moment. It was meant as a defen... |
-| 192 | 20:03 | 53 | type | DID IT / HELP HER? | Pause on that sentence for a moment. It was meant as a defen... |
-| 193 | 20:07 | 54 | type | THE MOST / SURPRISING ARGUMENT | And then there was the most surprising argument of all. Edit... |
-| 194 | 20:18 | 54 | type | THE VICTIM: / A HUNGARIAN | And then there was the most surprising argument of all. Edit... |
-| 195 | 20:20 | 54 | type | HUNGARY FOUGHT / ON GERMANY'S SIDE | And then there was the most surprising argument of all. Edit... |
-| 196 | 20:25 | 54 | type | NOT AN / ALLIED NATIONAL | And then there was the most surprising argument of all. Edit... |
-| 197 | 20:30 | 55 | type | IT SOUNDS / COLD | It sounds cold. It was meant to. Cranfield was a lawyer, tes... |
-| 198 | 20:35 | 55 | type | THE CHARGE, / AS WRITTEN | It sounds cold. It was meant to. Cranfield was a lawyer, tes... |
-| 199 | 20:43 | 55 | type | 7 OCTOBER 1945: / SHE TURNS 22, IN A CELL | It sounds cold. It was meant to. Cranfield was a lawyer, tes... |
-| 200 | 20:49 | 55 | type | 8 OCTOBER: / THE DEFENCE OPENS | It sounds cold. It was meant to. Cranfield was a lawyer, tes... |
-| 201 | 20:52 | 56 | type | THE ACCUSED / TAKES THE OATH | Then it was her turn. Irma Grese took the oath and gave evid... |
-| 202 | 20:56 | 56 | type | IRMA GRESE, / IN HER OWN DEFENCE | Then it was her turn. Irma Grese took the oath and gave evid... |
-| 203 | 21:02 | 56 | type | MORE THAN / A DENIAL | Then it was her turn. Irma Grese took the oath and gave evid... |
-| 204 | 21:05 | 57 | type | SHE DENIED | She denied almost every specific story. She said she never s... |
-| 205 | 21:11 | 57 | board | board: NEVER MADE ANYONE BLEED | NEVER KICKED | NEVER SHOT | NO SELECT | She denied almost every specific story. She said she never s... |
-| 206 | 21:29 | 58 | type | THEN SHE / ADMITTED THINGS | But then she admitted things. She agreed that selections wer... |
-| 207 | 21:33 | 58 | type | SELECTIONS / WERE MADE | But then she admitted things. She agreed that selections wer... |
-| 208 | 21:40 | 58 | type | HER DUTY: / KEEPING ORDER | But then she admitted things. She agreed that selections wer... |
-| 209 | 21:43 | 58 | type | SHE BEAT THOSE / WHO RAN AWAY | But then she admitted things. She agreed that selections wer... |
-| 210 | 21:46 | 59 | type | "DID NOT KNOW" / WHAT THEY WERE FOR | She said she did not know, at the time, what the parades wer... |
-| 211 | 21:53 | 59 | type | A CELLOPHANE WHIP. / A STICK. | She said she did not know, at the time, what the parades wer... |
-| 212 | 21:58 | 59 | type | AGAINST / KRAMER'S ORDERS | She said she did not know, at the time, what the parades wer... |
-| 213 | 22:01 | 59 | type | SHE ORDERED / OTHERS TO BEAT | She said she did not know, at the time, what the parades wer... |
-| 214 | 22:09 | 60 | type | WHAT THAT MEANS / IN THIS COURTROOM | Think about what that means in this courtroom. The Judge Adv... |
-| 215 | 22:15 | 60 | type | REASONABLE FORCE: / NOT A WAR CRIME | Think about what that means in this courtroom. The Judge Adv... |
-| 216 | 22:24 | 60 | type | "A SYSTEM / OF CRUELTY" | Think about what that means in this courtroom. The Judge Adv... |
-| 217 | 22:27 | 60 | type | THE ACCUSED HERSELF: / THE STICK. THE WHIP. | Think about what that means in this courtroom. The Judge Adv... |
-| 218 | 22:36 | 61 | type | WHY SAY IT? | So why did she say it? Perhaps because it was true, and she ... |
-| 219 | 22:39 | 61 | type | TRUE, AND / NOT A CRIME? | So why did she say it? Perhaps because it was true, and she ... |
-| 220 | 22:43 | 61 | type | SMALL ADMISSIONS, / BIGGER DENIALS? | So why did she say it? Perhaps because it was true, and she ... |
-| 221 | 22:51 | 61 | type | THE RECORD: / ONLY WHAT SHE SAID | So why did she say it? Perhaps because it was true, and she ... |
-| 222 | 22:55 | 62 | type | MID-NOVEMBER 1945 | By the middle of November, after almost two months of eviden... |
-| 223 | 23:01 | 62 | type | THE JUDGE ADVOCATE / SUMS UP | By the middle of November, after almost two months of eviden... |
-| 224 | 23:06 | 62 | number | 3 THINGS THAT DECIDED IT | By the middle of November, after almost two months of eviden... |
-| 225 | 23:10 | 63 | type | 1. THE / AFFIDAVITS | The first was about the sworn statements. He told the judges... |
-| 226 | 23:16 | 63 | doc | document: lr133 | The first was about the sworn statements. He told the judges... |
-| 227 | 23:18 | 63 | type | NEVER / CROSS-EXAMINED | The first was about the sworn statements. He told the judges... |
-| 228 | 23:24 | 63 | type | ONE OR TWO / WITNESSES ALONE? | The first was about the sworn statements. He told the judges... |
-| 229 | 23:28 | 64 | type | 2. ORDERS | The second was about orders. Many of the accused said they h... |
-| 230 | 23:31 | 64 | type | "WE DID WHAT / WE WERE TOLD"? | The second was about orders. Many of the accused said they h... |
-| 231 | 23:37 | 64 | type | A TEXTBOOK OF / INTERNATIONAL LAW | The second was about orders. Many of the accused said they h... |
-| 232 | 23:45 | 64 | type | LAWFUL / ORDERS ONLY | The second was about orders. Many of the accused said they h... |
-| 233 | 23:47 | 65 | type | 3. THE MOST / IMPORTANT | And the third was the most important. The charge, he said, d... |
-| 234 | 23:55 | 65 | doc | document: lr134 | And the third was the most important. The charge, he said, d... |
-| 235 | 24:04 | 65 | type | "IDENTIFYING THEMSELVES / WITH THE SYSTEM" | And the third was the most important. The charge, he said, d... |
-| 236 | 24:08 | 66 | type | THE QUESTION | So that was the question for Irma Grese. Not whether she had... |
-| 237 | 24:11 | 66 | type | NOT: / WAS SHE THERE? | So that was the question for Irma Grese. Not whether she had... |
-| 238 | 24:15 | 66 | type | BUT: WAS SHE PART / OF THE SYSTEM? | So that was the question for Irma Grese. Not whether she had... |
-| 239 | 24:26 | 66 | type | THE STICK. THE WHIP. / THE PARADES. | So that was the question for Irma Grese. Not whether she had... |
-| 240 | 24:31 | 67 | type | SATURDAY / 17 NOVEMBER 1945 | On Saturday, the seventeenth of November 1945, the fifty-fou... |
-| 241 | 24:40 | 67 | number | 30 GUILTY | On Saturday, the seventeenth of November 1945, the fifty-fou... |
-| 242 | 24:42 | 67 | number | 14 ACQUITTED | On Saturday, the seventeenth of November 1945, the fifty-fou... |
-| 243 | 24:44 | 67 | doc | document: lr135 | On Saturday, the seventeenth of November 1945, the fifty-fou... |
-| 244 | 24:48 | 68 | doc | document: lr135 | Six were found guilty on both charges, Belsen and Auschwitz.... |
-| 245 | 25:08 | 69 | type | "VERY PRECISELY" | And then the court did something that the record notes very ... |
-| 246 | 25:15 | 69 | doc | document: lr136 | And then the court did something that the record notes very ... |
-| 247 | 25:22 | 69 | type | HANKA ROZENWAYG: / THE DOG | And then the court did something that the record notes very ... |
-| 248 | 25:29 | 69 | type | ILSE LOTHE: / ACQUITTED | And then the court did something that the record notes very ... |
-| 249 | 25:30 | 70 | type | THE BELSEN CHARGE: / MORE NAMES STRUCK OUT | In the Belsen charge, the court struck out more names, among... |
-| 250 | 25:36 | 70 | type | ANNA KIS, SARA KOHN / HUNGARIANS | In the Belsen charge, the court struck out more names, among... |
-| 251 | 25:39 | 70 | type | CRANFIELD'S / ARGUMENT | In the Belsen charge, the court struck out more names, among... |
-| 252 | 25:44 | 70 | type | REASONS? / NOT RECORDED | In the Belsen charge, the court struck out more names, among... |
-| 253 | 25:50 | 71 | type | NOT FOR / THE DOG | So Grese was not convicted for the dog. She was not convicte... |
-| 254 | 25:56 | 71 | type | NOT FOR ONE / NAMED KILLING | So Grese was not convicted for the dog. She was not convicte... |
-| 255 | 26:01 | 71 | type | "TOGETHER CONCERNED / AS PARTIES" | So Grese was not convicted for the dog. She was not convicte... |
-| 256 | 26:09 | 72 | type | MITIGATION | Before the sentences, the defence officers spoke in mitigati... |
-| 257 | 26:14 | 72 | type | MAJOR CRANFIELD, / ONE LAST TIME | Before the sentences, the defence officers spoke in mitigati... |
-| 258 | 26:17 | 72 | doc | document: lr137 | Before the sentences, the defence officers spoke in mitigati... |
-| 259 | 26:27 | 73 | doc | document: lr137 | "Grese was a girl of only nineteen," he said, as the record ... |
-| 260 | 26:44 | 74 | type | MAJOR WINWOOD, / FOR KRAMER | Kramer's lawyer, Major Winwood, made a different point. The ... |
-| 261 | 26:50 | 74 | type | THE SMALL / FIGURES? | Kramer's lawyer, Major Winwood, made a different point. The ... |
-| 262 | 26:55 | 74 | film | the bench of the International Military Tribunal, Nuremberg, November  | Kramer's lawyer, Major Winwood, made a different point. The ... |
-| 263 | 26:59 | 74 | type | "...NOT BE EXCEEDED / AT NUREMBERG?" | Kramer's lawyer, Major Winwood, made a different point. The ... |
-| 264 | 27:01 | 75 | doc | document: lr139 | The court sentenced eleven of the accused to death by hangin... |
-| 265 | 27:23 | 76 | doc | document: lr139 | Hilde Lobauer, found guilty on the same two charges as Grese... |
-| 266 | 27:43 | 76 | type | EVERY SS WOMAN / GUILTY AT AUSCHWITZ: / SENTENCED TO HANG | Hilde Lobauer, found guilty on the same two charges as Grese... |
-| 267 | 27:48 | 77 | type | IF YOU HAVE / WATCHED THIS FAR | Before the last part of this story: if you have watched this... |
-| 268 | 27:58 | 77 | type | NEXT IN / THIS SERIES | Before the last part of this story: if you have watched this... |
-| 269 | 28:00 | 77 | type | ISRAEL, 1960: / ADOLF EICHMANN | Before the last part of this story: if you have watched this... |
-| 270 | 28:04 | 78 | type | THREE DAYS LATER: / 20 NOVEMBER 1945 | Three days later, on the twentieth of November, the trial Ma... |
-| 271 | 28:10 | 78 | film | defendants and US military police, Nuremberg, November 1945 (Universal | Three days later, on the twentieth of November, the trial Ma... |
-| 272 | 28:11 | 78 | film | the defendants' dock at Nuremberg, November 1945 | Three days later, on the twentieth of November, the trial Ma... |
-| 273 | 28:16 | 78 | type | IRMA GRESE: / ALREADY SENTENCED | Three days later, on the twentieth of November, the trial Ma... |
-| 274 | 28:21 | 79 | type | NO REACTION. / THEN TEARS. | According to later accounts, Grese first showed no reaction ... |
-| 275 | 28:30 | 79 | type | SENT UP FOR / CONFIRMATION | According to later accounts, Grese first showed no reaction ... |
-| 276 | 28:33 | 79 | type | "CONFIRMED BY SUPERIOR / MILITARY AUTHORITY" | According to later accounts, Grese first showed no reaction ... |
-| 277 | 28:36 | 80 | type | 8 DECEMBER 1945 | On the eighth of December, the eleven condemned were moved f... |
-| 278 | 28:39 | 80 | map | map Lüneburg, Hamelin | On the eighth of December, the eleven condemned were moved f... |
-| 279 | 28:42 | 80 | film | a road in Hameln, 1945 (US Army Signal Corps) | On the eighth of December, the eleven condemned were moved f... |
-| 280 | 28:46 | 80 | type | THE HANGMAN: / ALBERT PIERREPOINT | On the eighth of December, the eleven condemned were moved f... |
-| 281 | 28:50 | 81 | type | THURSDAY / 13 DECEMBER 1945 | Thursday, the thirteenth of December 1945. According to the ... |
-| 282 | 28:55 | 81 | type | THE SIGNED / DEATH WARRANTS | Thursday, the thirteenth of December 1945. According to the ... |
-| 283 | 29:00 | 81 | board | board: 09:34 VOLKENRATH | 10:03 GRESE | 10:38 BORMANN | Thursday, the thirteenth of December 1945. According to the ... |
-| 284 | 29:09 | 81 | type | EIGHT MEN, / THE SAME DAY | Thursday, the thirteenth of December 1945. According to the ... |
-| 285 | 29:11 | 82 | type | THE LAST / MOMENTS | Many stories are told about Grese's last moments: what she s... |
-| 286 | 29:18 | 82 | type | NO RELIABLE / SOURCE | Many stories are told about Grese's last moments: what she s... |
-| 287 | 29:22 | 82 | type | A TIME. / A NAME. | Many stories are told about Grese's last moments: what she s... |
-| 288 | 29:25 | 82 | type | 22 YEARS, / 2 MONTHS | Many stories are told about Grese's last moments: what she s... |
-| 289 | 29:27 | 83 | type | NOT RETURNED / TO THEIR FAMILIES | The bodies were not handed to their families. To stop them b... |
-| 290 | 29:32 | 83 | type | BURIED INSIDE / THE PRISON WALLS | The bodies were not handed to their families. To stop them b... |
-| 291 | 29:36 | 83 | type | 1954: / AM WEHL CEMETERY | The bodies were not handed to their families. To stop them b... |
-| 292 | 29:45 | 83 | type | 1986: / THE GRAVE LEVELLED | The bodies were not handed to their families. To stop them b... |
-| 293 | 29:49 | 84 | type | WHY WAS SHE HANGED / AT JUST 22? | So why was Irma Grese hanged at just twenty-two? Not because... |
-| 294 | 29:53 | 84 | type | NOT HER AGE. / NOT ONE CRIME. | So why was Irma Grese hanged at just twenty-two? Not because... |
-| 295 | 30:00 | 84 | type | PART OF / THE SYSTEM? | So why was Irma Grese hanged at just twenty-two? Not because... |
-| 296 | 30:01 | 84 | type | WITNESS AFTER / WITNESS | So why was Irma Grese hanged at just twenty-two? Not because... |
-| 297 | 30:04 | 84 | type | DENIED: THE SHOOTINGS, THE DOG / ADMITTED: THE STICK, THE WHIP | So why was Irma Grese hanged at just twenty-two? Not because... |
-| 298 | 30:11 | 85 | type | CONSCRIPTED? / OR DID SHE ASK? | Was she conscripted, or did she ask? Her lawyer said one thi... |
-| 299 | 30:19 | 85 | type | THE COURT DID NOT / NEED TO DECIDE | Was she conscripted, or did she ask? Her lawyer said one thi... |
-| 300 | 30:22 | 85 | board | board: 18 RAVENSBRÜCK | 19-20 AUSCHWITZ | 21 BELSEN | Was she conscripted, or did she ask? Her lawyer said one thi... |
-| 301 | 30:30 | 86 | type | HER SISTER'S WORDS | Her sister said that Irma had never had the courage to fight... |
-| 302 | 30:34 | 86 | type | HER COMMANDANT'S / WORDS | Her sister said that Irma had never had the courage to fight... |
-| 303 | 30:39 | 86 | type | BOTH TRYING / TO SAVE HER | Her sister said that Irma had never had the courage to fight... |
-| 304 | 30:43 | 86 | type | THE SECOND / SENTENCE | Her sister said that Irma had never had the courage to fight... |
-| 305 | 30:48 | end | type | ARCHIVE FILM: U.S. NATIONAL ARCHIVES, / U.S. ARMY SIGNAL CORPS, UNIVER | (closing card, music)... |
+| beat | start | type | narration (start) | on screen |
+|---|---|---|---|---|
+| 0 | 0:00 | photo | The thirteenth of December 1945. At three minutes past ten in the morn… | US TROOPS IN HAMELIN · MAY 1945; photo; THE FINDINGS · LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; IRMA GRESE (No. 9) · LÜNEBURG, 1945 |
+| 1 | 0:23 | card | So why was Irma Grese hanged at just twenty-two?… | WHY WAS IRMA GRESE HANGED AT JUST 22? |
+| 2 | 0:29 | card | Because in the witness box, she denied almost every story the survivor… | THE WOMEN ACCUSED · LÜNEBURG, 1945; SHE DENIED ALMOST EVERYTHING; PRISONERS · AUSCHWITZ, JANUARY 1945; ...very seriously and very well. |
+| 3 | 0:53 | cta | This channel tells the stories of what the people of Nazi Germany said… | THE COURTROOM · LÜNEBURG, 1945; LIBERATED PRISONERS · 1945 |
+| 4 | 1:07 | map | Auschwitz-Birkenau. Irma Grese arrived in March 1943. She was nineteen… | AUSCHWITZ · JANUARY 1945 (SOVIET FILM); AUSCHWITZ-BIRKENAU FROM THE AIR; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM) |
+| 5 | 1:21 | card | What did she do there? Here is her own account, as the official record… | AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 6 | 1:44 | photo | Camp C was one of the fenced compounds at Birkenau, and by 1944 it was… | BIRKENAU FROM THE AIR; WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945; PRISONERS · AUSCHWITZ, JANUARY 1945; WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 7 | 2:07 | card | One of them, Ilona Stein, a Jewish woman from Hungary, was deported to… | WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945; ILONA STEIN · WITNESS; PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 8 | 2:28 | card | Stein also told a story about a mother and her daughter, held in two d… | AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 9 | 2:44 | card | Another witness, Abraham Glinowieski, worked near Camp C every day. He… | BIRKENAU: THE RAILWAY RAMP; ABRAHAM GLINOWIESKI · WITNESS; PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 10 | 3:00 | card | That is what the survivors said. But it leaves a question that the cou… | PRISONERS · AUSCHWITZ, JANUARY 1945; A MILKER'S DAUGHTER FROM A FARM VILLAGE; A VILLAGE IN GERMANY · 1930s |
+| 11 | 3:17 | map | Wrechen is a small village in Mecklenburg, about a hundred kilometres … | THE GERMAN COUNTRYSIDE · 1930s; FARM WORK IN GERMANY · 1930s; THE GERMAN COUNTRYSIDE · 1930s |
+| 12 | 3:33 | card | When Irma was a child, her mother, Berta, took her own life. Brown dat… | FARM WORK IN GERMANY · 1930s; HER BIOGRAPHER: 12 · HER LAWYER: 14; FARM WORK IN GERMANY · 1930s |
+| 13 | 3:50 | card | At school, her older sister Helene later said, Irma was not a fighter.… | A GERMAN SCHOOL CLASS · 1930s; She never had the courage to fight. |
+| 14 | 4:07 | card | Around 1937 or 1938, Irma joined the League of German Girls, the femal… | GIRLS IN A NAZI SCHOOL · 1930s; THE LEAGUE OF GERMAN GIRLS · 1930s; A GERMAN MARKET TOWN · 1930s; AN OLD GERMAN TOWN · 1930s |
+| 15 | 4:35 | card | At Hohenlychen she worked under an SS doctor, Karl Gebhardt. Brown wri… | THE SS · 1930s; A NAZI CONCENTRATION CAMP · 1930s |
+| 16 | 4:50 | card | Here the record splits in two. At the trial, her lawyer told the court… | HER LAWYER: CONSCRIPTED; A GERMAN TOWN · 1945; HER BIOGRAPHER: SHE WENT HERSELF; A GERMAN TOWN · 1930s |
+| 17 | 5:17 | map | In July 1942, at eighteen, Irma Grese began training at Ravensbrück as… | HEINRICH HIMMLER, HEAD OF THE SS; A CONCENTRATION CAMP AT LIBERATION · 1945; WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 18 | 5:32 | card | In 1943 she went home on leave, in her uniform. According to Brown, th… | A GERMAN CITY · 1930s; GERMANY · 1930s; GERMANY · 1930s |
+| 19 | 5:54 | card | She went straight back to Ravensbrück. As far as the sources tell us, … | A GERMAN FREIGHT TRAIN · 1930s; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); ACCUSATIONS HAVE TO BE TESTED |
+| 20 | 6:15 | card | So in September 1945, in a converted gymnasium in a small German town,… | A GERMAN COURT · 1947 (HADAMAR TRIAL); THE BELSEN TRIAL · LÜNEBURG, 1945; BERGEN-BELSEN · APRIL 1945 |
+| 21 | 6:32 | map | In January 1945, as the Red Army closed in, the SS emptied Auschwitz. … | AUSCHWITZ FROM THE AIR; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); A CONCENTRATION CAMP AT LIBERATION · 1945 |
+| 22 | 6:51 | card | Belsen was collapsing. Its commandant was Josef Kramer, the man Grese … | JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945; 28,000 MORE PRISONERS, KRAMER SAID; A CONCENTRATION CAMP AT LIBERATION · 1945 |
+| 23 | 7:14 | card | Grese told the court that she arrived to find transports coming in alm… | BERGEN-BELSEN; WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; SS MEN OF THE BELSEN STAFF · APRIL 1945 |
+| 24 | 7:31 | card | A prisoner named Lidia Sunschein gave the court her version. She said … | WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; BERGEN-BELSEN; LIBERATED PRISONERS · 1945 |
+| 25 | 7:51 | card | And Grese did not deny it. She told the court about an incident in Bel… | IN HER OWN WORDS; WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; SS MEN OF THE BELSEN STAFF · APRIL 1945; SS WOMEN OF THE BELSEN STAFF · APRIL 1945 |
+| 26 | 8:15 | card | Hold on to that admission, because it matters later. Grese did not cla… | SS WOMEN OF THE BELSEN STAFF · APRIL 1945; WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; LIBERATION · 1945 |
+| 27 | 8:36 | foot | On the fifteenth of April 1945, British troops entered Bergen-Belsen u… | A CONCENTRATION CAMP AT LIBERATION · 1945; JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945; ALLIED OFFICERS IN A LIBERATED CAMP · 1945; LIBERATED PRISONERS · 1945 |
+| 28 | 8:55 | foot | British army cameramen filmed the camp. Their footage was later copied… | SS WOMEN OF THE BELSEN STAFF · APRIL 1945; BERGEN-BELSEN; WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; THE OFFICER COMMANDING THE BRITISH GUARD · BELSEN, APRIL 1945 |
+| 29 | 9:53 | foot | The British put the SS who stayed behind, men and women, to work buryi… | SS WOMEN OF THE BELSEN STAFF · APRIL 1945; WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; THE PRISONER DOCTOR OF THE WOMEN'S SECTION · BELSEN, 24 APRIL 1945 |
+| 30 | 10:54 | foot | That is the camp as the British found it: dying, starving, and run by … | ALLIED INTERROGATIONS · 1945; ALLIED OFFICERS IN A LIBERATED CAMP · 1945; ALLIED INTERROGATIONS · 1945 |
+| 31 | 11:14 | photo | For the next five months, Grese was held by the British. On the eighth… | IRMA GRESE; THE BELSEN STAFF UNDER BRITISH GUARD · 1945; ALLIED INTERROGATIONS · 1945 |
+| 32 | 11:34 | photo | The same day, he photographed her again, in the courtyard, standing ne… | IRMA GRESE AND JOSEF KRAMER; photo |
+| 33 | 11:48 | card | The trial opened on Monday, the seventeenth of September 1945, in Lüne… | GERMAN CIVILIANS · 1945; THE ACCUSED ARRIVE · LÜNEBURG, 1945; THE BRITISH MILITARY COURT · LÜNEBURG, 1945 |
+| 34 | 12:06 | card | The court was a British military court. Its president was a major-gene… | A BRITISH MILITARY COURT · HAMBURG, 1947; A BRITISH MILITARY COURT · HAMBURG, 1947; A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947; A US MILITARY COURT · DACHAU, 1945 |
+| 35 | 12:28 | card | Irma Grese's lawyer was Major L. S. W. Cranfield. He defended three ot… | 45 ACCUSED IN THE DOCK; JOSEF KRAMER (No. 1) · LÜNEBURG, 1945; THE ACCUSED · LÜNEBURG, 1945; THE WOMEN ACCUSED · LÜNEBURG, 1945; A BRITISH MILITARY COURT · HAMBURG, 1947 |
+| 36 | 12:50 | card | They faced two charges. The first was about Belsen. The second was abo… | LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; A BRITISH MILITARY COURT · HAMBURG, 1947; A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947 |
+| 37 | 13:13 | card | Together concerned. The charge did not say that Irma Grese killed a pa… | ...were together concerned as parties to the ill-treatment...; A BRITISH MILITARY COURT · HAMBURG, 1947; WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945 |
+| 38 | 13:35 | card | Why Allied nationals? Because this was a trial for war crimes under th… | We are not, of course, concerned in this trial with atrocities by Germans against Germans.; A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947; LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947 |
+| 39 | 14:01 | card | The prosecutor then told the court what he would ask them to find. Tha… | PRISONERS · AUSCHWITZ, JANUARY 1945; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 40 | 14:26 | card | But then he added something. Lest there should be the slightest shadow… | A BRITISH MILITARY COURT · HAMBURG, 1947; A US MILITARY COURT · DACHAU, 1945; A GERMAN COURT · 1947 (HADAMAR TRIAL); A BRITISH MILITARY COURT · HAMBURG, 1947 |
+| 41 | 14:50 | card | On the first day, Grese's lawyer and the other defence officers tried … | A US MILITARY COURT · DACHAU, 1945; A GERMAN COURT · 1947 (HADAMAR TRIAL); A BRITISH MILITARY COURT · HAMBURG, 1947 |
+| 42 | 15:11 | foot | The first witness was the British medical officer who entered Belsen o… | photo; WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; LIBERATED PRISONERS RECEIVE MEDICAL CARE · 1945 |
+| 43 | 15:34 | card | Then came the survivors. Some came in person, and were cross-examined.… | WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; BERGEN-BELSEN; GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945 |
+| 44 | 15:54 | card | Dora Szafran, a Jewish woman from Poland, told the court she had seen … | WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945; DORA SZAFRAN · WITNESS; PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 45 | 16:15 | card | Hanka Rozenwayg, a Jewish woman from Poland, told the court that once,… | AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); HANKA ROZENWAYG · WITNESS; WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 46 | 16:37 | card | And then there were the sworn statements. Edith Trieger, a Slovak Jewi… | AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); EDITH TRIEGER · SWORN STATEMENT; PRISONERS · AUSCHWITZ, JANUARY 1945; WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 47 | 17:05 | card | Helena Kopper, herself a prisoner functionary in the dock, told the wo… | AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); HELENA KOPPER · HERSELF IN THE DOCK; PRISONERS · AUSCHWITZ, JANUARY 1945; WOMEN PRISONERS AT LIBERATION · 1945 |
+| 48 | 17:31 | card | If all of this was true, it was overwhelming. But Grese's lawyer, Majo… | A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947; A US MILITARY COURT · DACHAU, 1945 |
+| 49 | 17:47 | card | Kopper, he pointed out, had said in her written statement that Grese r… | WRITTEN STATEMENT: 1942 TO 1944; A US MILITARY COURT · DACHAU, 1945; IN THE WITNESS BOX: SEVEN MONTHS; CHILDREN · AUSCHWITZ, JANUARY 1945 |
+| 50 | 18:12 | card | Szafran's story of the two girls at the window? Cranfield reminded the… | AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947; CHILDREN · AUSCHWITZ, JANUARY 1945 |
+| 51 | 18:31 | card | Then there was Grese's dog. Several defendants and witnesses from Ausc… | JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945; VOLKENRATH: SHE NEVER SAW HER WITH A DOG; LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947 |
+| 52 | 18:54 | card | Pause on that sentence for a moment. It was meant as a defence. A comm… | WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; "VERY SERIOUSLY AND VERY WELL" |
+| 53 | 19:08 | card | And then there was the most surprising argument of all. Edith Trieger … | CHILDREN · AUSCHWITZ, JANUARY 1945; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); CHILDREN · AUSCHWITZ, JANUARY 1945; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM) |
+| 54 | 19:29 | card | It sounds cold. It was meant to. Cranfield was a lawyer, testing the c… | A BRITISH MILITARY COURT · HAMBURG, 1947; 7 OCTOBER 1945: SHE TURNS 22; A GERMAN COURT · 1947 (HADAMAR TRIAL) |
+| 55 | 19:53 | foot | Then it was her turn. Irma Grese took the oath and gave evidence for h… | A US MILITARY COURT · DACHAU, 1945; A GERMAN COURT · 1947 (HADAMAR TRIAL) |
+| 56 | 20:05 | card | She denied almost every specific story. She said she never struck anyo… | SHE DENIED ALMOST EVERY STORY; CHILDREN · AUSCHWITZ, JANUARY 1945; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 57 | 20:29 | card | But then she admitted things. She agreed that selections were made. Sh… | BUT SHE ADMITTED THINGS; PRISONERS · AUSCHWITZ, JANUARY 1945; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM) |
+| 58 | 20:45 | card | She said she did not know, at the time, what the parades were for. She… | AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); A WHIP. A STICK.; PRISONERS · AUSCHWITZ, JANUARY 1945; PRISONERS · AUSCHWITZ, JANUARY 1945 |
+| 59 | 21:07 | card | Think about what that means in this courtroom. The Judge Advocate woul… | A US MILITARY COURT · DACHAU, 1945; REASONABLE FORCE, OR PART OF A SYSTEM?; A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947; THE SS · 1930s |
+| 60 | 21:34 | card | So why did she say it? Perhaps because it was true, and she did not se… | THE DOCK · LÜNEBURG, 1945; A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947; THE RECORD DOES NOT SAY |
+| 61 | 21:54 | card | By the middle of November, after almost two months of evidence and spe… | A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947; A US MILITARY COURT · DACHAU, 1945 |
+| 62 | 22:08 | card | The first was about the sworn statements. He told the judges that affi… | LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; dangerous material |
+| 63 | 22:25 | card | The second was about orders. Many of the accused said they had only do… | NAZI PARTY RALLY · 1930s; NAZI PARTY RALLY, NUREMBERG · 1930s; NAZI PARTY RALLY · 1930s |
+| 64 | 22:44 | card | And the third was the most important. The charge, he said, did not mea… | LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; ...mere presence on the staff... was not of itself enough.; NAZI PARTY RALLY, NUREMBERG · 1930s |
+| 65 | 23:05 | card | So that was the question for Irma Grese. Not whether she had been ther… | A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947; WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947 |
+| 66 | 23:27 | foot | On Saturday, the seventeenth of November 1945, the fifty-fourth day of… | 30 GUILTY; 14 ACQUITTED; A US MILITARY COURT · DACHAU, 1945 |
+| 67 | 23:42 | card | Six were found guilty on both charges, Belsen and Auschwitz. Josef Kra… | LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; THE ACCUSED · HADAMAR TRIAL, 1947; THE ACCUSED · HADAMAR TRIAL, 1947 |
+| 68 | 23:59 | card | And then the court did something that the record notes very precisely.… | THE FINDINGS · LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; STRUCK OUT: HANKA ROZENWAYG; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM) |
+| 69 | 24:18 | card | In the Belsen charge, the court struck out more names, among them the … | STRUCK OUT: ANNA KIS, SARA KOHN; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945 |
+| 70 | 24:39 | card | So Grese was not convicted for the dog. She was not convicted of any o… | NOT THE DOG. NOT ONE NAMED KILLING.; AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM); photo |
+| 71 | 24:59 | card | Before the sentences, the defence officers spoke in mitigation. Major … | LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; A GERMAN COURT · 1947 (HADAMAR TRIAL); A GERMAN COURT · 1947 (HADAMAR TRIAL) |
+| 72 | 25:17 | card | "Grese was a girl of only nineteen," he said, as the record gives it, … | Grese was a girl of only nineteen when she came to the appalling atmosphere of Auschwitz.; HITLER YOUTH · 1930s |
+| 73 | 25:35 | card | Kramer's lawyer, Major Winwood, made a different point. The men and wo… | A GERMAN COURT · 1947 (HADAMAR TRIAL); NAZI PARTY RALLY · 1930s |
+| 74 | 25:51 | card | The court sentenced eleven of the accused to death by hanging. Josef K… | 11 SENTENCED TO DEATH; A GERMAN COURT · 1947 (HADAMAR TRIAL); THREE WOMEN AMONG THEM |
+| 75 | 26:12 | card | Hilde Lobauer, found guilty on the same two charges as Grese, received… | HILDE LOBAUER: 10 YEARS; LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947; HERTA EHLERT: 15 YEARS |
+| 76 | 26:35 | cta | Before the last part of this story: if you have watched this far, you … | NUREMBERG · NOVEMBER 1945; A US MILITARY COURT · DACHAU, 1945 |
+| 77 | 26:52 | foot | Three days later, on the twentieth of November, the trial Major Winwoo… | NUREMBERG · 20 NOVEMBER 1945; NUREMBERG · 20 NOVEMBER 1945; NAZI PARTY RALLY · 1930s |
+| 78 | 27:09 | card | According to later accounts, Grese first showed no reaction to her sen… | A CONFERENCE IN OCCUPIED GERMANY · 1947; SENTENCES CONFIRMED |
+| 79 | 27:25 | map | On the eighth of December, the eleven condemned were moved from Lünebu… | US TROOPS IN HAMELIN · MAY 1945; HAMELIN · MAY 1945; THE HANGMAN: ALBERT PIERREPOINT |
+| 80 | 27:40 | photo | Thursday, the thirteenth of December 1945. According to the signed dea… | THURSDAY, 13 DECEMBER 1945; 09:34 · ELISABETH VOLKENRATH; 10:03 · IRMA GRESE; 10:38 · JUANA BORMANN |
+| 81 | 28:00 | card | Many stories are told about Grese's last moments: what she said, and h… | HAMELIN · MAY 1945; A TIME. A NAME. |
+| 82 | 28:18 | card | The bodies were not handed to their families. To stop them becoming ma… | HAMELIN · MAY 1945; 1954: AM WEHL CEMETERY, HAMELIN; HAMELIN · MAY 1945 |
+| 83 | 28:40 | card | So why was Irma Grese hanged at just twenty-two? Not because of her ag… | WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945; NOT FOR HER AGE. NOT FOR THE DOG.; THE 45 ACCUSED · LÜNEBURG, 1945 |
+| 84 | 29:04 | card | Was she conscripted, or did she ask? Her lawyer said one thing, her bi… | HITLER YOUTH · 1930s; NAZI PARTY RALLY · 1930s; A NAZI PARADE · 1930s |
+| 85 | 29:23 | card | Her sister said that Irma had never had the courage to fight. Her comm… | "NEVER HAD THE COURAGE TO FIGHT"; "VERY SERIOUSLY AND VERY WELL"; (photo, close-up) |

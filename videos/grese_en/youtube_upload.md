@@ -14,33 +14,33 @@ Narration is AI-generated (synthetic voice). All film, sound recordings, photogr
 
 Chapters
 0:00 Hamelin, 13 December 1945
-1:36 Wrechen
-3:44 Ravensbrück
-4:39 Auschwitz-Birkenau
-6:58 Belsen
-8:55 What the British found
-12:34 Celle
-13:08 The trial opens
-14:09 "Together concerned"
-16:21 The witnesses
-18:33 The defence
-20:56 Her own words
-22:59 The law
-24:35 The verdict
-26:13 Mitigation
-27:05 The sentence
-28:08 Nuremberg opens
-28:40 Hamelin
-29:53 Why at 22?
+1:07 Auschwitz-Birkenau
+3:17 Wrechen
+5:17 Ravensbrück
+6:32 Belsen
+8:36 What the British found
+11:14 Celle
+11:48 The trial opens
+12:50 "Together concerned"
+15:34 The witnesses
+17:31 The defence
+19:53 Her own words
+21:54 The law
+23:27 The verdict
+24:59 Mitigation
+25:51 The sentence
+26:52 Nuremberg opens
+27:25 Hamelin
+28:40 Why at 22?
 
 Sources
 - United Nations War Crimes Commission, Law Reports of Trials of War Criminals, Vol. II: The Belsen Trial (HMSO, 1947), via the Library of Congress.
 - Wikipedia, "Irma Grese" and "Belsen trial", including their citations of Daniel Patrick Brown, The Beautiful Beast (2004); Álvarez (2012); and Caroline Sharples, "Burying the Past?" (2015).
-- Archive film: US National Archives 111-ADC-10263 "Belsen Concentration Camp" and 111-ADC-4427 (US Army Signal Corps); United News newsreel No. 176 (1945, NARA 208-UN-176); Universal Newsreel, 29 November 1945. Public domain.
+- Archive film: US National Archives 111-ADC-10263 "Belsen Concentration Camp" and 111-ADC-4427 (Hameln, May 1945; US Army Signal Corps); United News newsreel No. 176 (1945, NARA 208-UN-176); Universal Newsreel, 29 November 1945. Public domain.
 - Period film (labelled on screen with what it really shows): US War Department and Army films "Your Job in Germany", "Here Is Germany", "Prelude to War", "The Nazis Strike" and "Death Mills"; the Soviet film of Auschwitz at liberation from a US Nuremberg exhibit (NARA 111-ADC-8556); "Welt im Film" 1947 (NARA 111-ADC-1758: the Ravensbrück, Hadamar and denazification courts); Universal Newsreel, 22 October 1945 (the Dachau trial). Public domain.
 - Photographs: Irma Grese at Celle, 8 August 1945, by Sgt John Silverside, No 5 Army Film & Photographic Unit (IWM BU 9700, BU 9745; Crown copyright expired, via Wikimedia Commons). US Army Signal Corps photographs of Belsen and 1944 aerial photographs of Birkenau (US National Archives, public domain).
 
-Music: "Lightless Dawn", "Ossuary 5 - Rest", "Long Note Three" and "Echoes of Time v2" by Kevin MacLeod (incompetech.com), CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
+Music: "Lightless Dawn", "Echoes of Time v2" and "Dark Times" by Kevin MacLeod (incompetech.com), CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
 
 #IrmaGrese #BelsenTrial #WW2History
 
@@ -54,7 +54,7 @@ Irma Grese, Belsen trial, Bergen-Belsen, Josef Kramer, Lüneburg trial 1945, Ham
 - Age restriction: not needed by the content (no graphic images; deaths and beatings are described in words), but YouTube may still apply one to Holocaust material; accept it if it does.
 - Language: English. Captions: upload or check the auto-captions (the burned-in subtitles cover only the archive sound clips).
 - Thumbnail: thumbnail.jpg.
-- Playlist: the villains series, after "Who Gave Hermann Göring the Cyanide Before His Hanging?" and "What Rudolf Höss Told the Nuremberg Psychologist". End screen: the Höss video and the playlist; replace with the Eichmann video once it is published (the second subscribe call teases it).
+- Playlist: the villains series, after "Who Gave Hermann Göring the Cyanide Before His Hanging?" and "What Rudolf Höss Told the Nuremberg Psychologist". End screen: the Mengele video ("How Josef Mengele Escaped Justice for 34 Years", which the second subscribe call teases) and the playlist.
 
 ## Pinned comment (credits)
 Film: US National Archives (111-ADC-10263, 111-ADC-4427, 111-ADC-8556, 111-ADC-1758, United News 176, Your Job in Germany, Here Is Germany, Prelude to War, The Nazis Strike, Death Mills), Universal Newsreel 22 Oct and 29 Nov 1945. Period film of other places and courts is labelled on screen. Photographs: Sgt John Silverside, No 5 AFPU, 8 Aug 1945 (IWM BU 9700, BU 9745, Crown copyright expired); US Army Signal Corps (Belsen, April 1945); US National Archives aerial reconnaissance of Birkenau, 1944. Trial record: UNWCC Law Reports Vol. II (1947). Narration: synthetic voice. Full source list on request.

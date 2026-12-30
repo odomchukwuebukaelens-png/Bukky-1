@@ -5,18 +5,18 @@
   {
    "id": "0a",
    "start": 0.0,
-   "dur": 6.846,
+   "dur": 4.637,
    "type": "foot",
    "params": {
-    "tag": "US TROOPS IN HAMELIN · MAY 1945"
+    "tag": "HAMELIN · 1945"
    },
-   "media": "media/clips/gr_000a_HAM_700_99c15174.mp4",
+   "media": "media/clips/gr_000a_HAM_104_b6589962.mp4",
    "aspect": 1.333
   },
   {
    "id": "0b",
-   "start": 6.846,
-   "dur": 6.846,
+   "start": 4.637,
+   "dur": 7.729,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -26,8 +26,8 @@
   },
   {
    "id": "0c",
-   "start": 13.691,
-   "dur": 6.846,
+   "start": 12.366,
+   "dur": 7.729,
    "type": "photo",
    "params": {
     "tag": "THE FINDINGS · LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -37,13 +37,13 @@
   },
   {
    "id": "0d",
-   "start": 20.537,
-   "dur": 3.423,
+   "start": 20.095,
+   "dur": 3.865,
    "type": "foot",
    "params": {
     "tag": "IRMA GRESE (No. 9) · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_000d_UN_4260_a1f72659.mp4",
+   "media": "media/clips/gr_000d_UN_4260_36c7203d.mp4",
    "aspect": 1.333
   },
   {
@@ -566,35 +566,24 @@
   {
    "id": "17a",
    "start": 317.16,
-   "dur": 5.21,
+   "dur": 7.815,
    "type": "foot",
    "params": {
     "tag": "HEINRICH HIMMLER, HEAD OF THE SS"
    },
-   "media": "media/clips/gr_017a_NS_6902_d44d649d.mp4",
+   "media": "media/clips/gr_017a_NS_6902_97707d6b.mp4",
    "aspect": 1.333
   },
   {
    "id": "17b",
-   "start": 322.37,
-   "dur": 5.21,
+   "start": 324.975,
+   "dur": 7.815,
    "type": "foot",
    "params": {
     "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
    },
-   "media": "media/clips/gr_017b_DM_880_e36db58b.mp4",
+   "media": "media/clips/gr_017b_DM_880_b29fce0a.mp4",
    "aspect": 1.333
-  },
-  {
-   "id": "17c",
-   "start": 327.58,
-   "dur": 5.21,
-   "type": "foot",
-   "params": {
-    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/gr_017c_A_3813_69c33b27.mp4",
-   "aspect": 1.331
   },
   {
    "id": "18a",
@@ -779,9 +768,9 @@
    "dur": 5.737,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "tag": "LIBERATION · 1945"
    },
-   "media": "media/clips/gr_023b_B10_846_c0336c29.mp4",
+   "media": "media/clips/gr_023b_DM_1200_602bd397.mp4",
    "aspect": 1.333
   },
   {
@@ -801,9 +790,9 @@
    "dur": 6.407,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_024a_B10_904_de5a988b.mp4",
+   "media": "media/clips/gr_024a_DM_1600_050c2777.mp4",
    "aspect": 1.333
   },
   {
@@ -827,13 +816,13 @@
    "params": {
     "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_024c_DM_1600_050c2777.mp4",
+   "media": "media/clips/gr_024c_DM_1665_0d052218.mp4",
    "aspect": 1.333
   },
   {
    "id": "25a",
    "start": 471.01,
-   "dur": 6.205,
+   "dur": 8.273,
    "type": "say",
    "params": {
     "t": "IN HER OWN WORDS"
@@ -841,35 +830,24 @@
   },
   {
    "id": "25b",
-   "start": 477.215,
-   "dur": 6.205,
-   "type": "foot",
-   "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
-   },
-   "media": "media/clips/gr_025b_B10_1456_bd75e0af.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "25c",
-   "start": 483.42,
-   "dur": 6.205,
+   "start": 479.283,
+   "dur": 8.273,
    "type": "foot",
    "params": {
     "tag": "SS MEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_025c_B10_2981_f122e44f.mp4",
+   "media": "media/clips/gr_025b_B10_2981_7240f01a.mp4",
    "aspect": 1.333
   },
   {
-   "id": "25d",
-   "start": 489.625,
-   "dur": 6.205,
+   "id": "25c",
+   "start": 487.557,
+   "dur": 8.273,
    "type": "foot",
    "params": {
     "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_025d_DM_6280_97649080.mp4",
+   "media": "media/clips/gr_025c_DM_6280_81d298a9.mp4",
    "aspect": 1.333
   },
   {
@@ -880,7 +858,7 @@
    "params": {
     "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_026a_DM_6343_5192ec1d.mp4",
+   "media": "media/clips/gr_026a_B10_4946_abe22621.mp4",
    "aspect": 1.333
   },
   {
@@ -889,9 +867,9 @@
    "dur": 6.88,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "tag": "ALLIED OFFICERS IN A LIBERATED CAMP · 1945"
    },
-   "media": "media/clips/gr_026b_B10_1519_39698728.mp4",
+   "media": "media/clips/gr_026b_DM_2720_cd799196.mp4",
    "aspect": 1.333
   },
   {
@@ -900,9 +878,9 @@
    "dur": 6.88,
    "type": "foot",
    "params": {
-    "tag": "LIBERATION · 1945"
+    "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_026c_DM_1200_b7032404.mp4",
+   "media": "media/clips/gr_026c_DM_1770_13bef329.mp4",
    "aspect": 1.333
   },
   {
@@ -911,9 +889,9 @@
    "dur": 4.745,
    "type": "foot",
    "params": {
-    "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
+    "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_027a_DM_6120_caeba362.mp4",
+   "media": "media/clips/gr_027a_DM_1460_a117b519.mp4",
    "aspect": 1.333
   },
   {
@@ -935,7 +913,7 @@
    "params": {
     "tag": "ALLIED OFFICERS IN A LIBERATED CAMP · 1945"
    },
-   "media": "media/clips/gr_027c_DM_2720_0c81f8d6.mp4",
+   "media": "media/clips/gr_027c_DM_2790_2749abcd.mp4",
    "aspect": 1.333
   },
   {
@@ -944,26 +922,26 @@
    "dur": 4.745,
    "type": "foot",
    "params": {
-    "tag": "LIBERATED PRISONERS · 1945"
+    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "media": "media/clips/gr_027d_DM_1665_1f16e9a8.mp4",
+   "media": "media/clips/gr_027d_DM_3040_086658d5.mp4",
    "aspect": 1.333
   },
   {
    "id": "28a",
    "start": 535.45,
-   "dur": 6.053,
+   "dur": 9.08,
    "type": "foot",
    "params": {
     "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_028a_B10_4946_8ca2ec83.mp4",
+   "media": "media/clips/gr_028a_B10_5016_85d797b3.mp4",
    "aspect": 1.333
   },
   {
    "id": "28b",
-   "start": 541.503,
-   "dur": 6.053,
+   "start": 544.53,
+   "dur": 9.08,
    "type": "photo",
    "params": {
     "cap": "BERGEN-BELSEN",
@@ -972,17 +950,6 @@
    },
    "media": "media/photos/gr_bunks.jpg",
    "aspect": 1.457
-  },
-  {
-   "id": "28c",
-   "start": 547.557,
-   "dur": 6.053,
-   "type": "foot",
-   "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
-   },
-   "media": "media/clips/gr_028c_B10_1589_253e964d.mp4",
-   "aspect": 1.333
   },
   {
    "id": "28s0",
@@ -1001,9 +968,9 @@
    "dur": 7.805,
    "type": "foot",
    "params": {
-    "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
+    "tag": "THE BELSEN STAFF UNDER BRITISH GUARD · 1945"
    },
-   "media": "media/clips/gr_029a_B10_5008_e1a6e949.mp4",
+   "media": "media/clips/gr_029a_DM_6400_46e05b08.mp4",
    "aspect": 1.333
   },
   {
@@ -1012,9 +979,9 @@
    "dur": 7.805,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "media": "media/clips/gr_029b_B10_1651_59854350.mp4",
+   "media": "media/clips/gr_029b_DM_3088_9dcf884d.mp4",
    "aspect": 1.333
   },
   {
@@ -1045,9 +1012,9 @@
    "dur": 6.537,
    "type": "foot",
    "params": {
-    "tag": "ALLIED OFFICERS IN A LIBERATED CAMP · 1945"
+    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "media": "media/clips/gr_030b_DM_2768_41cbe9c5.mp4",
+   "media": "media/clips/gr_030b_DM_10830_63acf3b6.mp4",
    "aspect": 1.333
   },
   {
@@ -1064,7 +1031,7 @@
   {
    "id": "31a",
    "start": 674.23,
-   "dur": 6.6,
+   "dur": 9.9,
    "type": "photo",
    "params": {
     "cap": "IRMA GRESE",
@@ -1076,24 +1043,13 @@
   },
   {
    "id": "31b",
-   "start": 680.83,
-   "dur": 6.6,
-   "type": "foot",
-   "params": {
-    "tag": "THE BELSEN STAFF UNDER BRITISH GUARD · 1945"
-   },
-   "media": "media/clips/gr_031b_DM_6400_7e2dc4a0.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "31c",
-   "start": 687.43,
-   "dur": 6.6,
+   "start": 684.13,
+   "dur": 9.9,
    "type": "foot",
    "params": {
     "tag": "ALLIED INTERROGATIONS · 1945"
    },
-   "media": "media/clips/gr_031c_DM_6613_d62d45f3.mp4",
+   "media": "media/clips/gr_031b_DM_6680_3532785b.mp4",
    "aspect": 1.333
   },
   {
@@ -1309,12 +1265,12 @@
    "id": "37c",
    "start": 807.877,
    "dur": 7.333,
-   "type": "foot",
+   "type": "photo",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "closeup": "1"
    },
-   "media": "media/clips/gr_037c_B10_2300_2d01286b.mp4",
-   "aspect": 1.333
+   "media": "media/photos/gr_whut.jpg",
+   "aspect": 1.434
   },
   {
    "id": "38a",
@@ -1389,7 +1345,7 @@
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_039d_A_4200_52534990.mp4",
+   "media": "media/clips/gr_039d_A_3475_734c13d0.mp4",
    "aspect": 1.331
   },
   {
@@ -1444,7 +1400,7 @@
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_041a_CRT_30_4ad406e5.mp4",
+   "media": "media/clips/gr_041a_CRT_50_56e6bca5.mp4",
    "aspect": 1.333
   },
   {
@@ -1486,9 +1442,9 @@
    "dur": 7.67,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "media": "media/clips/gr_042b_B10_2374_9826aa44.mp4",
+   "media": "media/clips/gr_042b_DM_10896_7e42d549.mp4",
    "aspect": 1.333
   },
   {
@@ -1497,26 +1453,26 @@
    "dur": 7.67,
    "type": "foot",
    "params": {
-    "tag": "LIBERATED PRISONERS RECEIVE MEDICAL CARE · 1945"
+    "tag": "GERMAN CIVILIANS ON THEIR WAY TO A CAMP · 1945"
    },
-   "media": "media/clips/gr_042c_DM_2400_e0d74516.mp4",
+   "media": "media/clips/gr_042c_DM_11130_f75624a8.mp4",
    "aspect": 1.333
   },
   {
    "id": "43a",
    "start": 934.44,
-   "dur": 6.74,
+   "dur": 10.11,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "tag": "GERMAN CIVILIANS ON THEIR WAY TO A CAMP · 1945"
    },
-   "media": "media/clips/gr_043a_B10_2453_6a601c93.mp4",
+   "media": "media/clips/gr_043a_DM_11208_58f0ee65.mp4",
    "aspect": 1.333
   },
   {
    "id": "43b",
-   "start": 941.18,
-   "dur": 6.74,
+   "start": 944.55,
+   "dur": 10.11,
    "type": "photo",
    "params": {
     "cap": "BERGEN-BELSEN",
@@ -1527,17 +1483,6 @@
    "aspect": 1.455
   },
   {
-   "id": "43c",
-   "start": 947.92,
-   "dur": 6.74,
-   "type": "foot",
-   "params": {
-    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
-   },
-   "media": "media/clips/gr_043c_DM_3040_9480dac4.mp4",
-   "aspect": 1.333
-  },
-  {
    "id": "44a",
    "start": 954.66,
    "dur": 6.907,
@@ -1545,7 +1490,7 @@
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_044a_A_3867_9b8581b0.mp4",
+   "media": "media/clips/gr_044a_A_3813_ddb2f9ec.mp4",
    "aspect": 1.331
   },
   {
@@ -1565,7 +1510,7 @@
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_044c_A_4263_a073cd67.mp4",
+   "media": "media/clips/gr_044c_A_3560_8d7f7d35.mp4",
    "aspect": 1.331
   },
   {
@@ -1596,7 +1541,7 @@
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_045c_A_3938_7fb38168.mp4",
+   "media": "media/clips/gr_045c_A_3884_8510af51.mp4",
    "aspect": 1.331
   },
   {
@@ -1627,7 +1572,7 @@
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_046c_A_4334_87ed03da.mp4",
+   "media": "media/clips/gr_046c_A_3660_77eefb5d.mp4",
    "aspect": 1.331
   },
   {
@@ -1638,24 +1583,24 @@
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_046d_A_4013_c85c1ba4.mp4",
+   "media": "media/clips/gr_046d_A_3960_f0d1fe78.mp4",
    "aspect": 1.331
   },
   {
    "id": "47a",
    "start": 1025.1,
-   "dur": 6.6,
+   "dur": 6.947,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_047a_A_2230_e51f1858.mp4",
+   "media": "media/clips/gr_047a_A_2230_5e4844fb.mp4",
    "aspect": 1.331
   },
   {
    "id": "47b",
-   "start": 1031.7,
-   "dur": 6.6,
+   "start": 1032.047,
+   "dur": 6.947,
    "type": "say",
    "params": {
     "t": "HELENA KOPPER · HERSELF IN THE DOCK"
@@ -1663,25 +1608,25 @@
   },
   {
    "id": "47c",
-   "start": 1038.3,
-   "dur": 6.6,
+   "start": 1038.995,
+   "dur": 6.947,
    "type": "foot",
    "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_047c_A_4404_ad95f4eb.mp4",
+   "media": "media/clips/gr_047c_A_4030_003af791.mp4",
    "aspect": 1.331
   },
   {
    "id": "47d",
-   "start": 1044.9,
-   "dur": 6.6,
+   "start": 1045.942,
+   "dur": 5.558,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS AT LIBERATION · 1945"
+    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
    },
-   "media": "media/clips/gr_047d_DM_1520_4e83ca0c.mp4",
-   "aspect": 1.333
+   "media": "media/clips/gr_047d_A_1009_99c66b03.mp4",
+   "aspect": 1.331
   },
   {
    "id": "48a",
@@ -1740,43 +1685,32 @@
    "dur": 6.248,
    "type": "foot",
    "params": {
-    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
+    "tag": "US SOLDIERS IN A LIBERATED CAMP · 1945"
    },
-   "media": "media/clips/gr_049d_A_5120_70565b17.mp4",
-   "aspect": 1.331
+   "media": "media/clips/gr_049d_DM_10650_5eccddfe.mp4",
+   "aspect": 1.333
   },
   {
    "id": "50a",
    "start": 1092.3,
-   "dur": 6.31,
+   "dur": 9.465,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_050a_A_4480_b8026622.mp4",
+   "media": "media/clips/gr_050a_A_4480_530705d9.mp4",
    "aspect": 1.331
   },
   {
    "id": "50b",
-   "start": 1098.61,
-   "dur": 6.31,
+   "start": 1101.765,
+   "dur": 9.465,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_050b_RV_2240_1e89ac38.mp4",
+   "media": "media/clips/gr_050b_RV_2240_91f2928d.mp4",
    "aspect": 1.333
-  },
-  {
-   "id": "50c",
-   "start": 1104.92,
-   "dur": 6.31,
-   "type": "foot",
-   "params": {
-    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/gr_050c_A_5183_f40c3a52.mp4",
-   "aspect": 1.331
   },
   {
    "id": "51a",
@@ -1784,9 +1718,9 @@
    "dur": 7.607,
    "type": "foot",
    "params": {
-    "tag": "JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945"
+    "tag": "ALLIED INTERROGATIONS · 1945"
    },
-   "media": "media/clips/gr_051a_B10_2848_8744ca59.mp4",
+   "media": "media/clips/gr_051a_DM_6780_6db231a0.mp4",
    "aspect": 1.333
   },
   {
@@ -1815,9 +1749,9 @@
    "dur": 7.11,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "tag": "JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945"
    },
-   "media": "media/clips/gr_052a_B10_2521_163c8677.mp4",
+   "media": "media/clips/gr_052a_B10_2848_6cdf52a6.mp4",
    "aspect": 1.333
   },
   {
@@ -1832,45 +1766,34 @@
   {
    "id": "53a",
    "start": 1148.27,
-   "dur": 5.42,
+   "dur": 7.227,
    "type": "foot",
    "params": {
-    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
+    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_053a_A_5248_fae5429f.mp4",
+   "media": "media/clips/gr_053a_A_1166_51cef1d5.mp4",
    "aspect": 1.331
   },
   {
    "id": "53b",
-   "start": 1153.69,
-   "dur": 5.42,
-   "type": "foot",
+   "start": 1155.497,
+   "dur": 7.227,
+   "type": "photo",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+    "closeup": "1"
    },
-   "media": "media/clips/gr_053b_A_1166_7c14966b.mp4",
-   "aspect": 1.331
+   "media": "media/photos/gr_aer900.jpg",
+   "aspect": 1.208
   },
   {
    "id": "53c",
-   "start": 1159.11,
-   "dur": 5.42,
-   "type": "foot",
-   "params": {
-    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/gr_053c_A_5304_526f6757.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "53d",
-   "start": 1164.53,
-   "dur": 5.42,
+   "start": 1162.723,
+   "dur": 7.227,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_053d_A_5000_f788be34.mp4",
+   "media": "media/clips/gr_053c_A_5000_6d2ef78b.mp4",
    "aspect": 1.331
   },
   {
@@ -1929,7 +1852,7 @@
   {
    "id": "56a",
    "start": 1205.66,
-   "dur": 5.927,
+   "dur": 8.891,
    "type": "say",
    "params": {
     "t": "SHE DENIED ALMOST EVERY STORY"
@@ -1937,36 +1860,14 @@
   },
   {
    "id": "56b",
-   "start": 1211.588,
-   "dur": 5.927,
-   "type": "foot",
+   "start": 1214.551,
+   "dur": 14.819,
+   "type": "photo",
    "params": {
-    "tag": "CHILDREN · AUSCHWITZ, JANUARY 1945"
+    "closeup": "1"
    },
-   "media": "media/clips/gr_056b_A_5359_9da8e761.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "56c",
-   "start": 1217.515,
-   "dur": 5.927,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/gr_056c_A_5055_f23c77f8.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "56d",
-   "start": 1223.443,
-   "dur": 5.927,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/gr_056d_A_3460_a14cbfdb.mp4",
-   "aspect": 1.331
+   "media": "media/photos/gr_gk.jpg",
+   "aspect": 0.976
   },
   {
    "id": "57a",
@@ -1981,12 +1882,12 @@
    "id": "57b",
    "start": 1234.777,
    "dur": 5.407,
-   "type": "foot",
+   "type": "photo",
    "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "closeup": "1"
    },
-   "media": "media/clips/gr_057b_A_3560_5fbc173d.mp4",
-   "aspect": 1.331
+   "media": "media/photos/gr_aer905.jpg",
+   "aspect": 1.215
   },
   {
    "id": "57c",
@@ -1996,24 +1897,24 @@
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_057c_A_902_7f2d487c.mp4",
+   "media": "media/clips/gr_057c_A_4640_f3a30407.mp4",
    "aspect": 1.331
   },
   {
    "id": "58a",
    "start": 1245.591,
-   "dur": 5.59,
+   "dur": 7.453,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_058a_A_3200_a4dcaa10.mp4",
+   "media": "media/clips/gr_058a_A_4695_26a6c4be.mp4",
    "aspect": 1.331
   },
   {
    "id": "58b",
-   "start": 1251.181,
-   "dur": 5.59,
+   "start": 1253.044,
+   "dur": 7.453,
    "type": "say",
    "params": {
     "t": "A WHIP. A STICK."
@@ -2021,25 +1922,14 @@
   },
   {
    "id": "58c",
-   "start": 1256.771,
-   "dur": 5.59,
+   "start": 1260.498,
+   "dur": 7.453,
    "type": "foot",
    "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "tag": "THE SS · 1930s"
    },
-   "media": "media/clips/gr_058c_A_3660_f0cbed85.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "58d",
-   "start": 1262.361,
-   "dur": 5.59,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/gr_058d_A_3717_07e5acd8.mp4",
-   "aspect": 1.331
+   "media": "media/clips/gr_058c_YJ_4958_aa261d6c.mp4",
+   "aspect": 1.333
   },
   {
    "id": "59a",
@@ -2078,9 +1968,9 @@
    "dur": 6.605,
    "type": "foot",
    "params": {
-    "tag": "THE SS · 1930s"
+    "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_059d_YJ_4958_86381c26.mp4",
+   "media": "media/clips/gr_059d_YJ_5760_e4b783a6.mp4",
    "aspect": 1.333
   },
   {
@@ -2165,7 +2055,7 @@
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_063a_YJ_5760_65a4c3f1.mp4",
+   "media": "media/clips/gr_063a_YJ_5827_b5252d8f.mp4",
    "aspect": 1.333
   },
   {
@@ -2187,7 +2077,7 @@
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_063c_YJ_5824_440f6594.mp4",
+   "media": "media/clips/gr_063c_YJ_5891_aecb0eed.mp4",
    "aspect": 1.333
   },
   {
@@ -2237,12 +2127,12 @@
    "id": "65b",
    "start": 1393.131,
    "dur": 7.18,
-   "type": "foot",
+   "type": "photo",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "closeup": "1"
    },
-   "media": "media/clips/gr_065b_B10_1740_e364cec6.mp4",
-   "aspect": 1.333
+   "media": "media/photos/gr_wash.jpg",
+   "aspect": 1.449
   },
   {
    "id": "65c",
@@ -2347,7 +2237,7 @@
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_068c_A_4640_447d6986.mp4",
+   "media": "media/clips/gr_068c_A_1240_7d28b61c.mp4",
    "aspect": 1.331
   },
   {
@@ -2365,21 +2255,21 @@
    "dur": 6.793,
    "type": "foot",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
    },
-   "media": "media/clips/gr_069b_A_4706_27d0d16d.mp4",
+   "media": "media/clips/gr_069b_A_1066_c35136bf.mp4",
    "aspect": 1.331
   },
   {
    "id": "69c",
    "start": 1472.468,
    "dur": 6.793,
-   "type": "foot",
+   "type": "photo",
    "params": {
-    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
+    "closeup": "1"
    },
-   "media": "media/clips/gr_069c_A_1009_09541cbe.mp4",
-   "aspect": 1.331
+   "media": "media/photos/gr_aer906.jpg",
+   "aspect": 1.216
   },
   {
    "id": "70a",
@@ -2396,10 +2286,10 @@
    "dur": 6.6,
    "type": "foot",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+    "tag": "US SOLDIERS IN A LIBERATED CAMP · 1945"
    },
-   "media": "media/clips/gr_070b_A_1222_8642e892.mp4",
-   "aspect": 1.331
+   "media": "media/clips/gr_070b_DM_10713_1533cea8.mp4",
+   "aspect": 1.333
   },
   {
    "id": "70c",
@@ -2628,9 +2518,9 @@
    "dur": 5.07,
    "type": "foot",
    "params": {
-    "tag": "US TROOPS IN HAMELIN · MAY 1945"
+    "tag": "HAMELIN · 1945"
    },
-   "media": "media/clips/gr_079a_HAM_769_f0303a06.mp4",
+   "media": "media/clips/gr_079a_HAM_138_baad71e2.mp4",
    "aspect": 1.333
   },
   {
@@ -2639,9 +2529,9 @@
    "dur": 5.07,
    "type": "foot",
    "params": {
-    "tag": "HAMELIN · MAY 1945"
+    "tag": "US TROOPS IN HAMELIN · MAY 1945"
    },
-   "media": "media/clips/gr_079b_HAM_860_1592d35b.mp4",
+   "media": "media/clips/gr_079b_HAM_700_04e62f1c.mp4",
    "aspect": 1.333
   },
   {
@@ -2695,9 +2585,9 @@
    "dur": 8.84,
    "type": "foot",
    "params": {
-    "tag": "HAMELIN · MAY 1945"
+    "tag": "US TROOPS IN HAMELIN · MAY 1945"
    },
-   "media": "media/clips/gr_081a_HAM_912_cf6ad648.mp4",
+   "media": "media/clips/gr_081a_HAM_752_558ae58d.mp4",
    "aspect": 1.333
   },
   {
@@ -2717,7 +2607,7 @@
    "params": {
     "tag": "HAMELIN · MAY 1945"
    },
-   "media": "media/clips/gr_082a_HAM_1060_4bf38070.mp4",
+   "media": "media/clips/gr_082a_HAM_860_ecc243e6.mp4",
    "aspect": 1.333
   },
   {
@@ -2737,7 +2627,7 @@
    "params": {
     "tag": "HAMELIN · MAY 1945"
    },
-   "media": "media/clips/gr_082c_HAM_1135_6b52d743.mp4",
+   "media": "media/clips/gr_082c_HAM_935_adf5b7e9.mp4",
    "aspect": 1.333
   },
   {
@@ -2746,9 +2636,9 @@
    "dur": 7.767,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · BERGEN-BELSEN, APRIL 1945"
+    "tag": "THE 45 ACCUSED · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_083a_B10_1813_bad7e9e2.mp4",
+   "media": "media/clips/gr_083a_UN_4122_b18e716a.mp4",
    "aspect": 1.333
   },
   {
@@ -2764,12 +2654,12 @@
    "id": "83c",
    "start": 1736.424,
    "dur": 7.767,
-   "type": "foot",
+   "type": "photo",
    "params": {
-    "tag": "THE 45 ACCUSED · LÜNEBURG, 1945"
+    "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
    },
-   "media": "media/clips/gr_083c_UN_4122_b18e716a.mp4",
-   "aspect": 1.333
+   "media": "media/photos/gr_lr018.jpg",
+   "aspect": 0.607
   },
   {
    "id": "84a",
@@ -2788,9 +2678,9 @@
    "dur": 6.59,
    "type": "foot",
    "params": {
-    "tag": "NAZI PARTY RALLY · 1930s"
+    "tag": "SA MEN AT A NAZI RALLY · 1930s"
    },
-   "media": "media/clips/gr_084b_YJ_5888_0ac91618.mp4",
+   "media": "media/clips/gr_084b_NS_1280_b334e728.mp4",
    "aspect": 1.333
   },
   {
