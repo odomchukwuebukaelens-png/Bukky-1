@@ -17,7 +17,7 @@ This is the full rebuild after your retention feedback on the first cut (too muc
   - the Belsen women's doctor appearing about 12 times outside her own sound clip;
   - an old man's close-up split across two beats;
   - a woman in a white scarf at the end of one range and the start of another.
-- PASS. Screen time: 66% archive film, 14% photographs and law-report pages, 20% text cards (the rejected cut was 68% cards and 12% film). Her Celle portrait is used 3 times, the courtyard photo with Kramer 3 times, in different crops. There is no other image of her face apart from the newsreel shot of her in the dock.
+- PASS. Screen time: 67% archive film, 13% photographs and law-report pages, 20% text cards (the rejected cut was 68% cards and 12% film). Her Celle portrait is used 3 times, the courtyard photo with Kramer 3 times, in different crops. There is no other image of her face apart from the newsreel shot of her in the dock.
 - FLAG: **generic period film.** Where no film of her exists, the video shows film of the same kind of place or event, and every such shot is labelled with what it really shows. None is labelled with her name. Examples:
   - 1930s German villages, farm work and market towns for Wrechen;
   - a 1930s school class, the League of German Girls and the Hitler Youth for her school years;
@@ -27,7 +27,7 @@ This is the full rebuild after your retention feedback on the first cut (too muc
   - US troops and the square in Hameln, May 1945, for Hamelin;
   - "Death Mills" shots of liberated prisoners, US soldiers and German civilians made to see a camp, each labelled.
 - FLAG: the only film of the Belsen trial itself is United News 176 (about 55 s, 11 shots). Each shot is used once: the cold open, the title, the trial opening, the dock and the last beat.
-- FLAG: 46 film pieces run up to 1.6x slower than real time to fill the line they sit under. That is visible on people walking.
+- FLAG: 44 film pieces run up to 1.6x slower than real time to fill the line they sit under. That is visible on people walking.
 - FLAG: one shot from "The Nazis Strike" has the word "Himmler" burned into the film (beat 17, 5:17). It names him correctly; I left it in.
 - PASS. It would still be worth watching if you read it yourself.
 
