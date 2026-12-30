@@ -12,7 +12,7 @@ B10 = "/home/user/footage/grese/raw/B10263.mp4"   # NARA 111-ADC-10263, Belsen (
 # original sound, played with its own film
 SYNC = {28: [("28s0", B10, 14.0, 53.6)],     # the officer commanding the Royal Artillery regiment guarding Belsen
         29: [("29s0", B10, 99.0, 143.6)]}    # the prisoner doctor of the women's section, 24 April 1945, through an interpreter
-LEAD, GAP, GAP_LONG = 0.5, 0.9, 1.5
+LEAD, GAP, GAP_LONG = 0.5, 1.25, 1.8
 
 
 def load(p, a=None, b=None):

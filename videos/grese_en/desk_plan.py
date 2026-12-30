@@ -1,6 +1,6 @@
 """Settings read by tools/desk/post_cta.py for the Grese video (the picture is built by plan_fs.py).
 The older desk-cut plan is in git history."""
-GAP = 0.9
+GAP = 1.25
 CTA = [(3, "subscribe", "bell"), (76, "subscribe", "bell")]
 SYNC = {28: [("28s0", 14.0, 53.6)], 29: [("29s0", 99.0, 143.6)]}
 # Archive sound, in English; subtitled so the words can be read as well as heard (times relative to clip start).
