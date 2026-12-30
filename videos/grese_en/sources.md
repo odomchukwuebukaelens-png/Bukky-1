@@ -6,7 +6,7 @@
 - Wikipedia, "Belsen trial": the court, its president, the 45 accused, the trial dates.
 
 ## Archive sound
-- Three clips from the sound track of NARA 111-ADC-10263 (below): the officer commanding the Royal Artillery regiment guarding Belsen, and the prisoner doctor of the women's section (24 April 1945) through an interpreter. Neither is named in the film's sound or in the video. The English subtitles were transcribed from the sound track (machine transcription, then checked by ear-alignment; "straw sacks" is a best reading).
+- Two clips from the sound track of NARA 111-ADC-10263 (below): the officer commanding the Royal Artillery regiment guarding Belsen, and the prisoner doctor of the women's section (24 April 1945) through an interpreter. Neither is named in the film's sound or in the video. The English subtitles were transcribed from the sound track (machine transcription, then checked by ear-alignment; "straw sacks" is a best reading).
 
 ## Film
 - NARA 111-ADC-10263, "Belsen Concentration Camp" (the Belsen section of the US film shown at Nuremberg; British army footage): https://catalog.archives.gov/id/24025 · https://archive.org/details/111-adc-10263. US Government work, public domain (17 U.S.C. § 105). Only non-graphic shots are used.
@@ -21,9 +21,9 @@ Where no film of Irma Grese herself exists, the video shows period film of the s
 - Universal Newsreel, 22 October 1945, "Nazi War Criminal Sentenced" (the Dachau trial of Strasser, a US military court): https://archive.org/details/1945-10-22_Nazi_War_Criminal_Sentenced (licence on the item: http://creativecommons.org/licenses/publicdomain/). Labelled "A US MILITARY COURT · DACHAU, 1945".
 - "Death Mills" (111-OF-19, US War Department, 1945): NARA https://catalog.archives.gov/id/36082 · https://archive.org/details/111-of-19. Only non-graphic shots: camp fences and gates at liberation, liberated prisoners, the SS staff of Belsen under British guard, Allied interrogations.
 - "Your Job in Germany" (111-OF-8, US Army, 1945): NARA https://catalog.archives.gov/id/4529712 · https://archive.org/details/111-OF-8. German villages, farms, towns, schoolgirls, Hitler Youth, SS parades (1930s German film used in the US film).
-- "Here Is Germany" (111-OF-11, US War Department, 1945): NARA https://catalog.archives.gov/id/36077. Farm villages, country people, towns, a railway.
-- "Prelude to War" (111-OF-1, Why We Fight No. 1, US War Department, 1942): NARA https://catalog.archives.gov/id/36067 · https://archive.org/details/111-of-1-r6_5Mbps (licence on the Internet Archive item: CC0). A German school class (bottom cropped to remove the English subtitles burned in by the US film), Hitler Youth, SA flags.
-- "The Nazis Strike" (111-OF-2, Why We Fight No. 2, US War Department, 1943): NARA https://catalog.archives.gov/id/36068. A 1930s concentration camp, Heinrich Himmler, a party rally, a German classroom, a freight train.
+- "Here Is Germany" (111-OF-11, US War Department, 1945): NARA https://catalog.archives.gov/id/36077 (full-length copy, as used in the Eichmann video). Only the German countryside and city street shots; none of the atrocity footage in the film.
+- "Prelude to War" (111-OF-1, Why We Fight No. 1, US War Department, 1942): NARA https://catalog.archives.gov/id/36067 · https://archive.org/details/111-of-1-r6_5Mbps (licence on the Internet Archive item: CC0). Full-length copy (Internet Archive gov.fdr.44, FDR Library). A German school class and girls in a Nazi school (bottom cropped to remove the English subtitles burned in by the US film), the League of German Girls, Hitler Youth, a Nazi parade.
+- "The Nazis Strike" (111-OF-2, Why We Fight No. 2, US War Department, 1943): NARA https://catalog.archives.gov/id/36068. Full-length copy (Internet Archive gov.archives.arc.36068). A 1930s concentration camp, Heinrich Himmler, SA men and a party rally, a freight train.
 
 ## Photographs
 | on screen | source | rights |
