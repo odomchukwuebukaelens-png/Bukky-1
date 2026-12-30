@@ -145,7 +145,7 @@ def Q(text, who, w=1.0): return {"type": "quote", "params": {"text": text, "who"
 
 EK = "Eva Mozes Kor, recalling Mengele's words at Auschwitz"
 PLAN = {
- 0: [N("$3,000,000", "ON ONE MAN'S HEAD · 1985"), Ph("mbr"), Ph("skull")],
+ 0: [Ph("mbr", w=1.1), N("$3,000,000", "ON ONE MAN'S HEAD · 1985", w=0.8), T("DEAD", "FOR SIX YEARS", w=0.6), Ph("skull", w=1.5)],
  1: [Ph("m44", closeup=True), F("aerialA")],
  2: [T("HOW DID HE ESCAPE JUSTICE", "FOR 34 YEARS?"), F("beach")],
  3: [F("pow"), Ph("passport"), F("dirtroad")],

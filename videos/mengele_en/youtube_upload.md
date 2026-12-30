@@ -1,81 +1,74 @@
-# YouTube upload: The Real Reason Mengele Was Never Caught (English, The Debt of War)
+# YouTube upload: How Josef Mengele Escaped Justice for 34 Years
 
 ## Title
-The Real Reason Mengele Was Never Caught (Full Documentary)
+How Josef Mengele Escaped Justice for 34 Years
 
-Alternatives:
-- How the Angel of Death Escaped Justice for 34 Years
-- Five Times They Almost Caught Josef Mengele
+(46 characters: the whole title shows on mobile.)
 
 ## Description
-```
-In February 1979, an old man walked into the sea at Bertioga, Brazil, and never came out. He was buried under a false name, and for six more years the world kept hunting him. He was Josef Mengele, the Auschwitz doctor who chose who would live and who would die. How did the most hunted man of the Holocaust stay free for 34 years?
+In June 1985, three governments were hunting Josef Mengele, the Auschwitz doctor who chose who would live and who would die on the ramp. The rewards had passed three million dollars. Then a grave outside São Paulo was opened, and it turned out he had been dead for six years.
 
-The answer is not one lucky escape but five near misses: an American prisoner-of-war camp in 1945; a Red Cross passport in Genoa in 1949; the Mossad team in Buenos Aires that seized Eichmann in 1960; an Israeli agent on a Brazilian dirt road in 1962; and his own son's visit in 1977. Along the way: Eva and Miriam Mozes, the twins who survived him; the family money from Günzburg; Argentina, Paraguay and Brazil; the 1985 manhunt; the grave at Embu; and the scientists who proved the bones were his.
+How did the most wanted doctor of the Holocaust stay free from 1945 until his death in 1979? Not by genius. At least five times, someone had him:
+- an American prisoner-of-war camp in 1945, where he was held under his own name;
+- the Red Cross office in Genoa that gave him a travel document as "Helmut Gregor";
+- the West German embassy in Buenos Aires, where he gave his real name in 1956;
+- an Israeli agent who, by his own account and according to Mossad files released in 2017, believed he had found him in Brazil in 1962;
+- and his own son, who visited him in 1977 and told no one.
 
-⏱ Chapters
-0:00 Bertioga, 1979: an old man walks into the sea
-0:38 How did the most hunted man escape?
-1:06 The twins on the ramp
-3:01 Who was Josef Mengele?
-3:53 Auschwitz, 1943
-5:15 January 1945: he runs
-6:26 Near miss one: the missing tattoo
-7:46 Farmhand "Fritz Hollmann"
-8:45 Near miss two: a Red Cross passport
-9:48 The ratlines to Buenos Aires
-10:17 The family money
-10:47 Living under his own name
-11:49 Why nobody was looking
-12:25 Germany starts asking
-12:56 Paraguay
-13:29 Near miss three: the Eichmann operation
-14:49 Hiding on a Brazilian farm
-15:53 Near miss four: the agent told to stop
-16:53 The legend of the hunt
-17:46 The hardest truth
-17:57 Alone in São Paulo
-18:49 Near miss five: his son's visit
-19:29 The last protectors and the beach
-20:12 Eva Kor goes back to Auschwitz
-21:05 The great manhunt of 1985
-21:24 The trail leads back to Günzburg
-22:22 Opening the grave
-22:37 Proving it was him
-23:30 The family's silence
-23:47 The answer
-25:27 Justice that waits
-25:55 Eva's forgiveness
+This is also the story of Eva and Miriam Mozes, twins he experimented on at Auschwitz, and of how survivors helped bring the hunt back to life in 1985.
 
-📚 Sources
-[1] Gerald L. Posner & John Ware, Mengele: The Complete Story (1986)
-[2] David G. Marwell, Mengele: Unmasking the "Angel of Death" (2020)
-[3] Eva Mozes Kor & Lisa Rojany Buccieri, Surviving the Angel of Death (2009)
-[4] U.S. Department of Justice, Office of Special Investigations, "In the Matter of Josef Mengele" (1992)
-[5] Red Cross travel document issued to "Helmut Gregor", Genoa 1949 (Argentine immigration records)
-[6] Argentine federal police files on Mengele, released 1992; Nazi-related files declassified by Argentina in 2025
-[7] Mossad files on the Mengele search, released 2017 (reported by Yedioth Ahronoth and Haaretz)
-[8] Zvi Aharoni & Wilhelm Dietl, Operation Eichmann (1996)
-[9] Report of the forensic team on the Embu remains (Brazil, West Germany, United States), June 1985
-[10] A.J. Jeffreys et al., "Identification of the skeletal remains of Josef Mengele by DNA analysis", Forensic Science International (1992)
-[11] Statement of the Mengele family and interviews with Rolf Mengele (1985)
+At four moments the narration stops and archive film plays with its own sound: the 1946 Nuremberg verdict, a 1945 film about Paraguay, the 1961 Eichmann trial newsreel and a 1948 film about São Paulo.
 
-🎬 Archive film: U.S. National Archives (U.S. Army Signal Corps films; "A Defeated People", War Department, 1946; Welt im Film, 1946–47; "Post-War Germany", 1947; Ford in São Paulo, 1948); Soviet film of Auschwitz, Jan–Feb 1945, Nuremberg evidence (NARA ADC-8556, ADC-8557); Westerbork Film by Rudolf Breslauer (1944); Universal Newsreels and United News via Internet Archive; "Brazil: South American Medley" (National Geographic, 1948) and "Argentina: People of the Pampa" via Prelinger Archives; "The Good Neighbor Family" (CIAA, 1943); "The Battle of Russia" (U.S. War Department, 1943).
-🖼 Photos: Auschwitz Album (Yad Vashem, public domain); Höcker Album (USHMM, public domain); U.S. Navy Medicine / Dr. Richard Helmer (public domain); Israeli Government Press Office (public domain); Nationaal Archief / Anefo: Rob Bogaerts (CC0), Bert Verhoeff (CC BY-SA 3.0); Wikimedia Commons: Oregon State University (CC BY-SA 2.0), -wuppertaler (CC BY 4.0), Pedro Henrique Ponchio (CC BY 2.0), Wlademir Villas Boas (CC BY-SA 3.0), Hagai Agmon-Snir (CC BY-SA 4.0), Daderot (CC0), Frank Scherschel (public domain), Stan45 (public domain).
-🎵 Music: "Dark Times", "Despair and Triumph" and "Echoes of Time v2" by Kevin MacLeod (incompetech.com), CC BY 4.0
+Narration is AI-generated (synthetic voice). All film and photographs are historical archive material; no images or film were AI-generated. Where no film of the exact event exists, general period film is labelled on screen with what it really shows (for example "SÃO PAULO · 1944"). Nothing graphic is shown.
 
-The narration voice in this video is AI-generated. Archive film and photos are real historical material.
+Chapters
+0:00 Dead for six years
+1:19 Auschwitz, 17 January 1945
+3:31 The first time: an American camp
+5:09 A farm in Bavaria
+5:39 Nuremberg goes on without him
+6:45 The second time: the Red Cross
+7:28 Buenos Aires
+8:49 The third time: his real name
+9:55 "Uncle Fritz"
+10:57 A warrant at last
+11:36 Paraguay
+12:10 The Mossad comes for Eichmann
+13:54 Brazil
+15:41 The fourth time: the order to stop
+16:40 Eldorado
+17:39 The hunt becomes a legend
+19:21 The fifth time: his son
+20:31 Bertioga, 1979
+21:40 The twins come back
+23:51 The grave
+25:03 What the investigations found
+25:51 How he escaped justice
+26:30 Eva
 
-#history #Holocaust #Mengele #Auschwitz #TheDebtOfWar
-```
+Sources
+- Gerald L. Posner and John Ware, Mengele: The Complete Story (1986).
+- David G. Marwell, Mengele: Unmasking the "Angel of Death" (2020).
+- US Department of Justice, Office of Special Investigations, In the Matter of Josef Mengele: A Report to the Attorney General (1992).
+- Eva Mozes Kor, Surviving the Angel of Death (2009), and her many public accounts.
+- Reports on the Mossad's Mengele files released in 2017 (Yedioth Ahronoth; Haaretz; The Times of Israel).
+- Alec Jeffreys et al., "Identification of the skeletal remains of Josef Mengele by DNA analysis", Forensic Science International (1992).
+- US Navy Medicine (1986) on the forensic identification, including Richard Helmer's skull-face superimposition.
+- Wikipedia: "Josef Mengele", "Eva Mozes Kor", "Rolf Mengele", "Wolfgang Gerhard", "The Boys from Brazil".
+- Film: US Army Signal Corps (NARA 111-ADC-4337, 4604, 6563, 8556, 1758, 6043; 111-OF-8, 111-OF-19); Office of the Coordinator of Inter-American Affairs films on Paraguay, São Paulo and Argentina; "Brazil at War" (OWI, 1943); "Brazil: South American Medley" (1948, Prelinger Archives, public domain); Universal Newsreel (1945, 1946, 1957, 1961); The Nazis Strike; Here Is Germany. All US Government works or public domain.
+- Photographs: Wikimedia Commons (public domain or CC0): Höcker album (USHMM), Auschwitz Album (Yad Vashem), Arquivo Nacional (Brazil), USHMM, US National Archives, Nationaal Archief (Anefo), Israel GPO, US Navy Medicine.
+
+Music: "Ossuary 5 - Rest", "Ossuary 6 - Air" and "Despair and Triumph" by Kevin MacLeod (incompetech.com), CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
+
+#JosefMengele #Holocaust #WW2History
 
 ## Tags
-Josef Mengele, Mengele, Angel of Death, Auschwitz, Holocaust, Nazi hunters, Eva Mozes Kor, Mengele twins, ratlines, Adolf Eichmann, Mossad, Simon Wiesenthal, Nazis in South America, Nazis in Argentina, Nazis in Brazil, Bertioga, Embu, Holocaust history, World War 2 documentary, history documentary, The Debt of War
+Josef Mengele, Mengele, Angel of Death, Auschwitz, Nazi hunters, Mossad, Eva Mozes Kor, Mengele twins, Nazis in South America, ratlines, Holocaust history, WW2 history, Simon Wiesenthal, Eichmann, Brazil 1985
 
-## Pinned comment
-Mengele was never caught, but the twins he tried to erase outlived him and told the world what he did. Of the five near misses (the 1945 POW camp, the Red Cross passport, the Eichmann operation, the agent told to stop, and his son's silence), which one do you think was the biggest failure? 👇
+## Settings
+- Altered or synthetic content: **turn ON** (the narration is a synthetic voice that could be taken for a real narrator).
+- Category: Education. Audience: not made for kids. Age restriction: not needed (nothing graphic is shown), but YouTube may still apply one.
+- Thumbnail: thumbnail.jpg.
 
-## Upload settings
-- Altered or synthetic content: the narration is an AI voice. Real archive film and photos are used, and nothing depicts a real person saying or doing something they did not. YouTube asks for disclosure when realistic content could be mistaken for real; turning it on is the creator's decision (see preupload_check.md).
-- Category: Education · Language: English · Not made for kids
-- Age restriction: none expected. No corpses or injuries are shown; liberation film is limited to living survivors, barracks, fences and belongings.
+## Pinned comment (suggestion)
+Which of the five moments do you think was the real failure: the US camp, the Red Cross, the embassy, the Mossad's order to stop, or his son? Sources are in the description.

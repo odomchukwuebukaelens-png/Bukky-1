@@ -5,17 +5,7 @@
   {
    "id": "0a",
    "start": 0.0,
-   "dur": 7.003,
-   "type": "num",
-   "params": {
-    "n": "$3,000,000",
-    "s": "ON ONE MAN'S HEAD · 1985"
-   }
-  },
-  {
-   "id": "0b",
-   "start": 7.003,
-   "dur": 7.003,
+   "dur": 5.778,
    "type": "photo",
    "params": {
     "cap": "JOSEF MENGELE",
@@ -26,9 +16,29 @@
    "aspect": 0.856
   },
   {
+   "id": "0b",
+   "start": 5.778,
+   "dur": 4.202,
+   "type": "num",
+   "params": {
+    "n": "$3,000,000",
+    "s": "ON ONE MAN'S HEAD · 1985"
+   }
+  },
+  {
    "id": "0c",
-   "start": 14.007,
-   "dur": 7.003,
+   "start": 9.98,
+   "dur": 3.151,
+   "type": "title",
+   "params": {
+    "a": "DEAD",
+    "b": "FOR SIX YEARS"
+   }
+  },
+  {
+   "id": "0d",
+   "start": 13.131,
+   "dur": 7.879,
    "type": "photo",
    "params": {
     "cap": "THE SKULL FROM EMBU",
