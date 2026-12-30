@@ -57,7 +57,7 @@ This is the full rebuild after your retention feedback on the first cut (too muc
 - PASS (your action): **turn ON "Altered or synthetic content"** when uploading. The narration voice is synthetic and could pass as a real person. This is in youtube_upload.md, and the description says the narration is AI-generated.
 - PASS. Nothing is hidden. No images or film were AI-generated. The subscribe button, bell and pointer are drawn graphics, plainly not archive material.
 - PASS. One narrator voice (Orus, Gemini TTS) for the whole video, all from the same model this time.
-- FLAG: the pauses between lines were lengthened (0.9 s to 1.25 s) to bring the length to 29:42, so it is at least 2 minutes away from Mengele (27:40). Listen once to check the pace doesn't feel slow.
+- PASS. Normal pauses between lines (0.9 s; 1.5 s after cards). To reach at least 2 minutes more than Mengele (27:40) without padding, the British officer's Belsen sound clip now runs its full statement (68 s, to "none of us are likely to forget what the German people have done here"), subtitled. Total length 29:45.
 
 ## 4. Audio and edit quality
 - UNKNOWN: listen through once before publishing. Word alignment of the narration against the script was 70/72 to 56/56 per batch.
@@ -70,7 +70,7 @@ This is the full rebuild after your retention feedback on the first cut (too muc
   - a village range that ran into a town gate;
   - Auschwitz film that had been standing in for Ravensbrück;
   - children's shots that had been standing in for adult witnesses.
-- PASS. Subscribe overlays after the hook (about 0:53) and 3:07 before the end (26:35). See the QC section for the frame check of the final file.
+- PASS. Subscribe overlays after the hook (about 0:52) and 3:05 before the end (26:40). See the QC section for the frame check of the final file.
 - See the QC section below for loudness.
 
 ## 5. Policy and copyright

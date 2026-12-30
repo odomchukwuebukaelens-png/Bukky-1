@@ -10,28 +10,28 @@ On 13 December 1945, at three minutes past ten, a British hangman at Hamelin pri
 
 This video follows the official record of the Belsen trial, published by the United Nations War Crimes Commission in 1947: what the witnesses said, how her lawyer took their stories apart, what Grese herself admitted in the witness box, the three points of law the Judge Advocate gave the court, the verdict, and the sentence. With film of Belsen in April 1945, the Lüneburg courtroom and the opening of Nuremberg three days after her sentence, and period film of the places her story passed through.
 
-Narration is AI-generated (synthetic voice). All film, sound recordings, photographs and documents are historical archive material; no images or film were AI-generated. The two people heard speaking at Belsen are the British officer commanding the guard regiment and the prisoner doctor of the women's section (through an interpreter), from the British army film used as evidence at Nuremberg. Their names are not given in the film. The subtitles were transcribed from the sound.
+Narration is AI-generated (synthetic voice). All film, sound recordings, photographs and documents are historical archive material; no images or film were AI-generated. The two people heard speaking at Belsen (about 1:50 of archive sound in total) are the British officer commanding the guard regiment and the prisoner doctor of the women's section (through an interpreter), from the British army film used as evidence at Nuremberg. Their names are not given in the film. The subtitles were transcribed from the sound.
 
 Chapters
 0:00 Hamelin, 13 December 1945
-1:07 Auschwitz-Birkenau
-3:17 Wrechen
-5:17 Ravensbrück
-6:32 Belsen
-8:36 What the British found
-11:14 Celle
-11:48 The trial opens
-12:50 "Together concerned"
-15:34 The witnesses
-17:31 The defence
-19:53 Her own words
-21:54 The law
-23:27 The verdict
-24:59 Mitigation
-25:51 The sentence
-26:52 Nuremberg opens
-27:25 Hamelin
-28:40 Why at 22?
+1:06 Auschwitz-Birkenau
+3:14 Wrechen
+5:11 Ravensbrück
+6:26 Belsen
+8:28 What the British found
+11:33 Celle
+12:07 The trial opens
+13:08 "Together concerned"
+15:49 The witnesses
+17:45 The defence
+20:04 Her own words
+22:04 The law
+23:35 The verdict
+25:06 Mitigation
+25:57 The sentence
+26:57 Nuremberg opens
+27:29 Hamelin
+28:44 Why at 22?
 
 Sources
 - United Nations War Crimes Commission, Law Reports of Trials of War Criminals, Vol. II: The Belsen Trial (HMSO, 1947), via the Library of Congress.

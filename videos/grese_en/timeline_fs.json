@@ -1,22 +1,22 @@
 {
- "total": 1782.501,
+ "total": 1784.802,
  "vo": "audio/vo.mp3",
  "scenes": [
   {
    "id": "0a",
    "start": 0.0,
-   "dur": 4.637,
+   "dur": 4.57,
    "type": "foot",
    "params": {
     "tag": "HAMELIN · 1945"
    },
-   "media": "media/clips/gr_000a_HAM_104_b6589962.mp4",
+   "media": "media/clips/gr_000a_HAM_104_fcbd8f49.mp4",
    "aspect": 1.333
   },
   {
    "id": "0b",
-   "start": 4.637,
-   "dur": 7.729,
+   "start": 4.57,
+   "dur": 7.616,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -26,8 +26,8 @@
   },
   {
    "id": "0c",
-   "start": 12.366,
-   "dur": 7.729,
+   "start": 12.186,
+   "dur": 7.616,
    "type": "photo",
    "params": {
     "tag": "THE FINDINGS · LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -37,19 +37,19 @@
   },
   {
    "id": "0d",
-   "start": 20.095,
-   "dur": 3.865,
+   "start": 19.802,
+   "dur": 3.808,
    "type": "foot",
    "params": {
     "tag": "IRMA GRESE (No. 9) · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_000d_UN_4260_36c7203d.mp4",
+   "media": "media/clips/gr_000d_UN_4260_b6e79e09.mp4",
    "aspect": 1.333
   },
   {
    "id": "1a",
-   "start": 23.96,
-   "dur": 5.41,
+   "start": 23.61,
+   "dur": 5.11,
    "type": "title",
    "params": {
     "a": "WHY WAS IRMA GRESE",
@@ -58,19 +58,19 @@
   },
   {
    "id": "2a",
-   "start": 29.37,
-   "dur": 6.105,
+   "start": 28.72,
+   "dur": 6.03,
    "type": "foot",
    "params": {
     "tag": "THE WOMEN ACCUSED · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_002a_UN_3972_a1463a1a.mp4",
+   "media": "media/clips/gr_002a_UN_3972_721fdcef.mp4",
    "aspect": 1.333
   },
   {
    "id": "2b",
-   "start": 35.475,
-   "dur": 6.105,
+   "start": 34.75,
+   "dur": 6.03,
    "type": "say",
    "params": {
     "t": "SHE DENIED ALMOST EVERYTHING"
@@ -78,19 +78,19 @@
   },
   {
    "id": "2c",
-   "start": 41.58,
-   "dur": 6.105,
+   "start": 40.78,
+   "dur": 6.03,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_002c_A_2880_7bee0959.mp4",
+   "media": "media/clips/gr_002c_A_2880_572a629d.mp4",
    "aspect": 1.331
   },
   {
    "id": "2d",
-   "start": 47.685,
-   "dur": 6.105,
+   "start": 46.81,
+   "dur": 6.03,
    "type": "quote",
    "params": {
     "text": "...very seriously and very well.",
@@ -99,41 +99,41 @@
   },
   {
    "id": "3a",
-   "start": 53.79,
-   "dur": 6.955,
+   "start": 52.84,
+   "dur": 6.805,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_003a_UN_4032_88d4da4c.mp4",
+   "media": "media/clips/gr_003a_UN_4032_96c037bc.mp4",
    "aspect": 1.333
   },
   {
    "id": "3b",
-   "start": 60.745,
-   "dur": 6.955,
+   "start": 59.645,
+   "dur": 6.805,
    "type": "foot",
    "params": {
     "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_003b_DM_1360_6dab2307.mp4",
+   "media": "media/clips/gr_003b_DM_1360_bb8a453d.mp4",
    "aspect": 1.333
   },
   {
    "id": "4a",
-   "start": 67.7,
-   "dur": 4.52,
+   "start": 66.45,
+   "dur": 4.403,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_004a_A_1920_691a7f74.mp4",
+   "media": "media/clips/gr_004a_A_1920_34117f29.mp4",
    "aspect": 1.331
   },
   {
    "id": "4b",
-   "start": 72.22,
-   "dur": 4.52,
+   "start": 70.853,
+   "dur": 4.403,
    "type": "photo",
    "params": {
     "cap": "AUSCHWITZ-BIRKENAU FROM THE AIR",
@@ -145,63 +145,63 @@
   },
   {
    "id": "4c",
-   "start": 76.74,
-   "dur": 4.52,
+   "start": 75.257,
+   "dur": 4.403,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_004c_A_1120_0c062fef.mp4",
+   "media": "media/clips/gr_004c_A_1120_54e92b68.mp4",
    "aspect": 1.331
   },
   {
    "id": "5a",
-   "start": 81.26,
-   "dur": 5.81,
+   "start": 79.66,
+   "dur": 5.735,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_005a_A_440_b44ae8f7.mp4",
+   "media": "media/clips/gr_005a_A_440_6ecf3351.mp4",
    "aspect": 1.331
   },
   {
    "id": "5b",
-   "start": 87.07,
-   "dur": 5.81,
+   "start": 85.395,
+   "dur": 5.735,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
    },
-   "media": "media/clips/gr_005b_A_950_ebd14666.mp4",
+   "media": "media/clips/gr_005b_A_950_febc24fe.mp4",
    "aspect": 1.331
   },
   {
    "id": "5c",
-   "start": 92.88,
-   "dur": 5.81,
+   "start": 91.13,
+   "dur": 5.735,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_005c_A_499_7611b6c3.mp4",
+   "media": "media/clips/gr_005c_A_498_c2900b5b.mp4",
    "aspect": 1.331
   },
   {
    "id": "5d",
-   "start": 98.69,
-   "dur": 5.81,
+   "start": 96.865,
+   "dur": 5.735,
    "type": "foot",
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_005d_A_2320_12c292ef.mp4",
+   "media": "media/clips/gr_005d_A_2320_8ca104f5.mp4",
    "aspect": 1.331
   },
   {
    "id": "6a",
-   "start": 104.5,
-   "dur": 5.87,
+   "start": 102.6,
+   "dur": 5.783,
    "type": "photo",
    "params": {
     "cap": "BIRKENAU FROM THE AIR",
@@ -213,52 +213,52 @@
   },
   {
    "id": "6b",
-   "start": 110.37,
-   "dur": 5.87,
+   "start": 108.382,
+   "dur": 5.783,
    "type": "foot",
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_006b_A_2379_47323719.mp4",
+   "media": "media/clips/gr_006b_A_2378_9f7a3d8b.mp4",
    "aspect": 1.331
   },
   {
    "id": "6c",
-   "start": 116.24,
-   "dur": 5.87,
+   "start": 114.165,
+   "dur": 5.783,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_006c_A_2942_577d147c.mp4",
+   "media": "media/clips/gr_006c_A_2941_f149ebd5.mp4",
    "aspect": 1.331
   },
   {
    "id": "6d",
-   "start": 122.11,
-   "dur": 5.87,
+   "start": 119.947,
+   "dur": 5.783,
    "type": "foot",
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_006d_A_2439_da1ecaf8.mp4",
+   "media": "media/clips/gr_006d_A_2438_591dec8d.mp4",
    "aspect": 1.331
   },
   {
    "id": "7a",
-   "start": 127.98,
-   "dur": 6.77,
+   "start": 125.73,
+   "dur": 6.67,
    "type": "foot",
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_007a_A_2500_e62b2251.mp4",
+   "media": "media/clips/gr_007a_A_2497_819bf555.mp4",
    "aspect": 1.331
   },
   {
    "id": "7b",
-   "start": 134.75,
-   "dur": 6.77,
+   "start": 132.4,
+   "dur": 6.67,
    "type": "say",
    "params": {
     "t": "ILONA STEIN · WITNESS"
@@ -266,52 +266,52 @@
   },
   {
    "id": "7c",
-   "start": 141.52,
-   "dur": 6.77,
+   "start": 139.07,
+   "dur": 6.67,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_007c_A_3002_3854ca3c.mp4",
+   "media": "media/clips/gr_007c_A_3001_41c95b14.mp4",
    "aspect": 1.331
   },
   {
    "id": "8a",
-   "start": 148.29,
-   "dur": 5.247,
+   "start": 145.74,
+   "dur": 5.147,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_008a_A_559_2179ea4f.mp4",
+   "media": "media/clips/gr_008a_A_557_7a071cbe.mp4",
    "aspect": 1.331
   },
   {
    "id": "8b",
-   "start": 153.537,
-   "dur": 5.247,
+   "start": 150.887,
+   "dur": 5.147,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_008b_A_800_7999b196.mp4",
+   "media": "media/clips/gr_008b_A_800_712fcca6.mp4",
    "aspect": 1.331
   },
   {
    "id": "8c",
-   "start": 158.783,
-   "dur": 5.247,
+   "start": 156.033,
+   "dur": 5.147,
    "type": "foot",
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_008c_A_3760_bf04cd7c.mp4",
+   "media": "media/clips/gr_008c_A_2565_72e600d9.mp4",
    "aspect": 1.331
   },
   {
    "id": "9a",
-   "start": 164.03,
-   "dur": 5.553,
+   "start": 161.18,
+   "dur": 5.453,
    "type": "photo",
    "params": {
     "cap": "BIRKENAU: THE RAILWAY RAMP",
@@ -323,8 +323,8 @@
   },
   {
    "id": "9b",
-   "start": 169.583,
-   "dur": 5.553,
+   "start": 166.633,
+   "dur": 5.453,
    "type": "say",
    "params": {
     "t": "ABRAHAM GLINOWIESKI · WITNESS"
@@ -332,30 +332,30 @@
   },
   {
    "id": "9c",
-   "start": 175.137,
-   "dur": 5.553,
+   "start": 172.087,
+   "dur": 5.453,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_009c_A_3071_af99a3c4.mp4",
+   "media": "media/clips/gr_009c_A_3069_70952a18.mp4",
    "aspect": 1.331
   },
   {
    "id": "10a",
-   "start": 180.69,
-   "dur": 5.673,
+   "start": 177.54,
+   "dur": 5.573,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_010a_A_630_fb35001b.mp4",
+   "media": "media/clips/gr_010a_A_630_f1582fbc.mp4",
    "aspect": 1.331
   },
   {
    "id": "10b",
-   "start": 186.363,
-   "dur": 5.673,
+   "start": 183.113,
+   "dur": 5.573,
    "type": "say",
    "params": {
     "t": "A MILKER'S DAUGHTER FROM A FARM VILLAGE"
@@ -363,63 +363,63 @@
   },
   {
    "id": "10c",
-   "start": 192.037,
-   "dur": 5.673,
+   "start": 188.687,
+   "dur": 5.573,
    "type": "foot",
    "params": {
     "tag": "A VILLAGE IN GERMANY · 1930s"
    },
-   "media": "media/clips/gr_010c_YJ_1360_29d74f4a.mp4",
+   "media": "media/clips/gr_010c_YJ_1360_e0ce4471.mp4",
    "aspect": 1.333
   },
   {
    "id": "11a",
-   "start": 197.71,
-   "dur": 5.193,
+   "start": 194.26,
+   "dur": 5.077,
    "type": "foot",
    "params": {
     "tag": "THE GERMAN COUNTRYSIDE · 1930s"
    },
-   "media": "media/clips/gr_011a_HIG_200_316b727f.mp4",
+   "media": "media/clips/gr_011a_HIG_200_12fd8c7d.mp4",
    "aspect": 1.331
   },
   {
    "id": "11b",
-   "start": 202.903,
-   "dur": 5.193,
+   "start": 199.337,
+   "dur": 5.077,
    "type": "foot",
    "params": {
     "tag": "FARM WORK IN GERMANY · 1930s"
    },
-   "media": "media/clips/gr_011b_YJ_2060_c029451f.mp4",
+   "media": "media/clips/gr_011b_YJ_2060_898bb192.mp4",
    "aspect": 1.333
   },
   {
    "id": "11c",
-   "start": 208.097,
-   "dur": 5.193,
+   "start": 204.413,
+   "dur": 5.077,
    "type": "foot",
    "params": {
     "tag": "THE GERMAN COUNTRYSIDE · 1930s"
    },
-   "media": "media/clips/gr_011c_HIG_253_9a9e57a3.mp4",
+   "media": "media/clips/gr_011c_HIG_252_ef2ca6a9.mp4",
    "aspect": 1.331
   },
   {
    "id": "12a",
-   "start": 213.29,
-   "dur": 5.88,
+   "start": 209.49,
+   "dur": 5.78,
    "type": "foot",
    "params": {
     "tag": "FARM WORK IN GERMANY · 1930s"
    },
-   "media": "media/clips/gr_012a_YJ_2113_2f3ea2bd.mp4",
+   "media": "media/clips/gr_012a_YJ_2112_feaeadf3.mp4",
    "aspect": 1.333
   },
   {
    "id": "12b",
-   "start": 219.17,
-   "dur": 5.88,
+   "start": 215.27,
+   "dur": 5.78,
    "type": "say",
    "params": {
     "t": "HER BIOGRAPHER: 12 · HER LAWYER: 14"
@@ -427,30 +427,30 @@
   },
   {
    "id": "12c",
-   "start": 225.05,
-   "dur": 5.88,
+   "start": 221.05,
+   "dur": 5.78,
    "type": "foot",
    "params": {
     "tag": "FARM WORK IN GERMANY · 1930s"
    },
-   "media": "media/clips/gr_012c_YJ_2173_5e912f44.mp4",
+   "media": "media/clips/gr_012c_YJ_2171_8f882a18.mp4",
    "aspect": 1.333
   },
   {
    "id": "13a",
-   "start": 230.93,
-   "dur": 8.52,
+   "start": 226.83,
+   "dur": 8.37,
    "type": "foot",
    "params": {
     "tag": "A GERMAN SCHOOL CLASS · 1930s"
    },
-   "media": "media/clips/gr_013a_PR_10650_610717b3.mp4",
+   "media": "media/clips/gr_013a_PR_10650_ee911442.mp4",
    "aspect": 1.91
   },
   {
    "id": "13b",
-   "start": 239.45,
-   "dur": 8.52,
+   "start": 235.2,
+   "dur": 8.37,
    "type": "quote",
    "params": {
     "text": "She never had the courage to fight.",
@@ -459,74 +459,74 @@
   },
   {
    "id": "14a",
-   "start": 247.97,
-   "dur": 6.825,
+   "start": 243.57,
+   "dur": 6.75,
    "type": "foot",
    "params": {
     "tag": "GIRLS IN A NAZI SCHOOL · 1930s"
    },
-   "media": "media/clips/gr_014a_PR_10830_861eab9c.mp4",
+   "media": "media/clips/gr_014a_PR_10830_01593243.mp4",
    "aspect": 1.905
   },
   {
    "id": "14b",
-   "start": 254.795,
-   "dur": 6.825,
+   "start": 250.32,
+   "dur": 6.75,
    "type": "foot",
    "params": {
     "tag": "THE LEAGUE OF GERMAN GIRLS · 1930s"
    },
-   "media": "media/clips/gr_014b_PR_11610_3670e7b4.mp4",
+   "media": "media/clips/gr_014b_PR_11610_c71e14b9.mp4",
    "aspect": 1.333
   },
   {
    "id": "14c",
-   "start": 261.62,
-   "dur": 6.825,
+   "start": 257.07,
+   "dur": 6.75,
    "type": "foot",
    "params": {
     "tag": "A GERMAN MARKET TOWN · 1930s"
    },
-   "media": "media/clips/gr_014c_YJ_6482_58134b0f.mp4",
+   "media": "media/clips/gr_014c_YJ_6482_6574f3d6.mp4",
    "aspect": 1.333
   },
   {
    "id": "14d",
-   "start": 268.445,
-   "dur": 6.825,
+   "start": 263.82,
+   "dur": 6.75,
    "type": "foot",
    "params": {
     "tag": "AN OLD GERMAN TOWN · 1930s"
    },
-   "media": "media/clips/gr_014d_YJ_1440_fe02476b.mp4",
+   "media": "media/clips/gr_014d_YJ_1440_6d81c121.mp4",
    "aspect": 1.333
   },
   {
    "id": "15a",
-   "start": 275.27,
-   "dur": 7.69,
+   "start": 270.57,
+   "dur": 7.54,
    "type": "foot",
    "params": {
     "tag": "THE SS · 1930s"
    },
-   "media": "media/clips/gr_015a_YJ_4880_3707a040.mp4",
+   "media": "media/clips/gr_015a_YJ_4880_46b9eee9.mp4",
    "aspect": 1.333
   },
   {
    "id": "15b",
-   "start": 282.96,
-   "dur": 7.69,
+   "start": 278.11,
+   "dur": 7.54,
    "type": "foot",
    "params": {
     "tag": "A NAZI CONCENTRATION CAMP · 1930s"
    },
-   "media": "media/clips/gr_015b_NS_6822_b9a1479d.mp4",
+   "media": "media/clips/gr_015b_NS_6822_2cb64786.mp4",
    "aspect": 1.333
   },
   {
    "id": "16a",
-   "start": 290.65,
-   "dur": 6.628,
+   "start": 285.65,
+   "dur": 6.553,
    "type": "say",
    "params": {
     "t": "HER LAWYER: CONSCRIPTED"
@@ -534,19 +534,19 @@
   },
   {
    "id": "16b",
-   "start": 297.277,
-   "dur": 6.628,
+   "start": 292.202,
+   "dur": 6.553,
    "type": "foot",
    "params": {
     "tag": "A GERMAN TOWN · 1945"
    },
-   "media": "media/clips/gr_016b_YJ_4700_6f58f489.mp4",
+   "media": "media/clips/gr_016b_YJ_4700_503f2b1d.mp4",
    "aspect": 1.333
   },
   {
    "id": "16c",
-   "start": 303.905,
-   "dur": 6.628,
+   "start": 298.755,
+   "dur": 6.553,
    "type": "say",
    "params": {
     "t": "HER BIOGRAPHER: SHE WENT HERSELF"
@@ -554,96 +554,96 @@
   },
   {
    "id": "16d",
-   "start": 310.532,
-   "dur": 6.628,
+   "start": 305.308,
+   "dur": 6.553,
    "type": "foot",
    "params": {
     "tag": "A GERMAN TOWN · 1930s"
    },
-   "media": "media/clips/gr_016d_YJ_1760_2321bb86.mp4",
+   "media": "media/clips/gr_016d_YJ_1760_e42be8bf.mp4",
    "aspect": 1.333
   },
   {
    "id": "17a",
-   "start": 317.16,
-   "dur": 7.815,
+   "start": 311.86,
+   "dur": 7.64,
    "type": "foot",
    "params": {
     "tag": "HEINRICH HIMMLER, HEAD OF THE SS"
    },
-   "media": "media/clips/gr_017a_NS_6902_97707d6b.mp4",
+   "media": "media/clips/gr_017a_NS_6902_67e29acc.mp4",
    "aspect": 1.333
   },
   {
    "id": "17b",
-   "start": 324.975,
-   "dur": 7.815,
+   "start": 319.5,
+   "dur": 7.64,
    "type": "foot",
    "params": {
     "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
    },
-   "media": "media/clips/gr_017b_DM_880_b29fce0a.mp4",
+   "media": "media/clips/gr_017b_DM_880_43747c72.mp4",
    "aspect": 1.333
   },
   {
    "id": "18a",
-   "start": 332.79,
-   "dur": 7.24,
+   "start": 327.14,
+   "dur": 7.14,
    "type": "foot",
    "params": {
     "tag": "A GERMAN CITY · 1930s"
    },
-   "media": "media/clips/gr_018a_HIG_560_3e6cb36d.mp4",
+   "media": "media/clips/gr_018a_HIG_560_341670f1.mp4",
    "aspect": 1.331
   },
   {
    "id": "18b",
-   "start": 340.03,
-   "dur": 7.24,
+   "start": 334.28,
+   "dur": 7.14,
    "type": "foot",
    "params": {
     "tag": "GERMANY · 1930s"
    },
-   "media": "media/clips/gr_018b_YJ_6622_e793c3b0.mp4",
+   "media": "media/clips/gr_018b_YJ_6622_816e6dfd.mp4",
    "aspect": 1.333
   },
   {
    "id": "18c",
-   "start": 347.27,
-   "dur": 7.24,
+   "start": 341.42,
+   "dur": 7.14,
    "type": "foot",
    "params": {
     "tag": "GERMANY · 1930s"
    },
-   "media": "media/clips/gr_018c_YJ_6695_b7a0e6c8.mp4",
+   "media": "media/clips/gr_018c_YJ_6694_d09d3ce0.mp4",
    "aspect": 1.333
   },
   {
    "id": "19a",
-   "start": 354.51,
-   "dur": 4.904,
+   "start": 348.56,
+   "dur": 4.835,
    "type": "foot",
    "params": {
     "tag": "A GERMAN FREIGHT TRAIN · 1930s"
    },
-   "media": "media/clips/gr_019a_NS_8283_b4d043cd.mp4",
+   "media": "media/clips/gr_019a_NS_8283_78aeb6f1.mp4",
    "aspect": 1.333
   },
   {
    "id": "19b",
-   "start": 359.414,
-   "dur": 8.173,
+   "start": 353.395,
+   "dur": 8.058,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_019b_A_1560_729def52.mp4",
+   "media": "media/clips/gr_019b_A_1560_696a89f3.mp4",
    "aspect": 1.331
   },
   {
    "id": "19c",
-   "start": 367.587,
-   "dur": 8.173,
+   "start": 361.452,
+   "dur": 8.058,
    "type": "say",
    "params": {
     "t": "ACCUSATIONS HAVE TO BE TESTED"
@@ -651,41 +651,41 @@
   },
   {
    "id": "20a",
-   "start": 375.76,
-   "dur": 6.623,
+   "start": 369.51,
+   "dur": 6.508,
    "type": "foot",
    "params": {
     "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_020a_RV_740_ca7539e6.mp4",
+   "media": "media/clips/gr_020a_RV_740_670fdaf4.mp4",
    "aspect": 1.331
   },
   {
    "id": "20b",
-   "start": 382.383,
-   "dur": 3.974,
+   "start": 376.018,
+   "dur": 3.905,
    "type": "foot",
    "params": {
     "tag": "THE BELSEN TRIAL · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_020b_UN_3712_8251a5e2.mp4",
+   "media": "media/clips/gr_020b_UN_3712_3497f458.mp4",
    "aspect": 1.333
   },
   {
    "id": "20c",
-   "start": 386.357,
-   "dur": 6.623,
+   "start": 379.922,
+   "dur": 6.508,
    "type": "foot",
    "params": {
     "tag": "BERGEN-BELSEN · APRIL 1945"
    },
-   "media": "media/clips/gr_020c_B10_2662_5fe81b2a.mp4",
+   "media": "media/clips/gr_020c_B10_2662_89882788.mp4",
    "aspect": 1.333
   },
   {
    "id": "21a",
-   "start": 392.98,
-   "dur": 6.257,
+   "start": 386.43,
+   "dur": 6.14,
    "type": "photo",
    "params": {
     "cap": "AUSCHWITZ FROM THE AIR",
@@ -697,41 +697,41 @@
   },
   {
    "id": "21b",
-   "start": 399.237,
-   "dur": 6.257,
+   "start": 392.57,
+   "dur": 6.14,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_021b_A_1643_7b5ada58.mp4",
+   "media": "media/clips/gr_021b_A_1642_7fa260a9.mp4",
    "aspect": 1.331
   },
   {
    "id": "21c",
-   "start": 405.493,
-   "dur": 6.257,
+   "start": 398.71,
+   "dur": 6.14,
    "type": "foot",
    "params": {
     "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
    },
-   "media": "media/clips/gr_021c_DM_1040_94c51139.mp4",
+   "media": "media/clips/gr_021c_DM_1040_899b3b83.mp4",
    "aspect": 1.333
   },
   {
    "id": "22a",
-   "start": 411.75,
-   "dur": 7.61,
+   "start": 404.85,
+   "dur": 7.51,
    "type": "foot",
    "params": {
     "tag": "JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945"
    },
-   "media": "media/clips/gr_022a_B10_2722_1f4805c5.mp4",
+   "media": "media/clips/gr_022a_B10_2722_e10778be.mp4",
    "aspect": 1.333
   },
   {
    "id": "22b",
-   "start": 419.36,
-   "dur": 7.61,
+   "start": 412.36,
+   "dur": 7.51,
    "type": "num",
    "params": {
     "n": "28,000",
@@ -740,19 +740,19 @@
   },
   {
    "id": "22c",
-   "start": 426.97,
-   "dur": 7.61,
+   "start": 419.87,
+   "dur": 7.51,
    "type": "foot",
    "params": {
     "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
    },
-   "media": "media/clips/gr_022c_DM_1104_077cb7cc.mp4",
+   "media": "media/clips/gr_022c_DM_1102_bc34ec59.mp4",
    "aspect": 1.333
   },
   {
    "id": "23a",
-   "start": 434.58,
-   "dur": 5.737,
+   "start": 427.38,
+   "dur": 5.637,
    "type": "photo",
    "params": {
     "cap": "BERGEN-BELSEN",
@@ -764,41 +764,41 @@
   },
   {
    "id": "23b",
-   "start": 440.317,
-   "dur": 5.737,
+   "start": 433.017,
+   "dur": 5.637,
    "type": "foot",
    "params": {
     "tag": "LIBERATION · 1945"
    },
-   "media": "media/clips/gr_023b_DM_1200_602bd397.mp4",
+   "media": "media/clips/gr_023b_DM_1200_5e3a3f7f.mp4",
    "aspect": 1.333
   },
   {
    "id": "23c",
-   "start": 446.053,
-   "dur": 5.737,
+   "start": 438.653,
+   "dur": 5.637,
    "type": "foot",
    "params": {
     "tag": "SS MEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_023c_B10_2923_ad5fe8a8.mp4",
+   "media": "media/clips/gr_023c_B10_2923_8d5d12ad.mp4",
    "aspect": 1.333
   },
   {
    "id": "24a",
-   "start": 451.79,
-   "dur": 6.407,
+   "start": 444.29,
+   "dur": 6.307,
    "type": "foot",
    "params": {
     "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_024a_DM_1600_050c2777.mp4",
+   "media": "media/clips/gr_024a_DM_1600_841f8cd5.mp4",
    "aspect": 1.333
   },
   {
    "id": "24b",
-   "start": 458.197,
-   "dur": 6.407,
+   "start": 450.597,
+   "dur": 6.307,
    "type": "photo",
    "params": {
     "cap": "BERGEN-BELSEN",
@@ -810,19 +810,19 @@
   },
   {
    "id": "24c",
-   "start": 464.603,
-   "dur": 6.407,
+   "start": 456.903,
+   "dur": 6.307,
    "type": "foot",
    "params": {
-    "tag": "LIBERATED PRISONERS · 1945"
+    "tag": "A CONCENTRATION CAMP AT LIBERATION · 1945"
    },
-   "media": "media/clips/gr_024c_DM_1665_0d052218.mp4",
+   "media": "media/clips/gr_024c_DM_6120_5accf9ae.mp4",
    "aspect": 1.333
   },
   {
    "id": "25a",
-   "start": 471.01,
-   "dur": 8.273,
+   "start": 463.21,
+   "dur": 8.173,
    "type": "say",
    "params": {
     "t": "IN HER OWN WORDS"
@@ -830,118 +830,118 @@
   },
   {
    "id": "25b",
-   "start": 479.283,
-   "dur": 8.273,
+   "start": 471.383,
+   "dur": 8.173,
    "type": "foot",
    "params": {
     "tag": "SS MEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_025b_B10_2981_7240f01a.mp4",
+   "media": "media/clips/gr_025b_B10_2980_a12c18ca.mp4",
    "aspect": 1.333
   },
   {
    "id": "25c",
-   "start": 487.557,
-   "dur": 8.273,
+   "start": 479.557,
+   "dur": 8.173,
    "type": "foot",
    "params": {
     "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_025c_DM_6280_81d298a9.mp4",
+   "media": "media/clips/gr_025c_DM_6280_e7c30a75.mp4",
    "aspect": 1.333
   },
   {
    "id": "26a",
-   "start": 495.83,
-   "dur": 6.88,
+   "start": 487.73,
+   "dur": 6.78,
    "type": "foot",
    "params": {
     "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_026a_B10_4946_abe22621.mp4",
+   "media": "media/clips/gr_026a_B10_4946_df77cf8c.mp4",
    "aspect": 1.333
   },
   {
    "id": "26b",
-   "start": 502.71,
-   "dur": 6.88,
+   "start": 494.51,
+   "dur": 6.78,
    "type": "foot",
    "params": {
     "tag": "ALLIED OFFICERS IN A LIBERATED CAMP · 1945"
    },
-   "media": "media/clips/gr_026b_DM_2720_cd799196.mp4",
+   "media": "media/clips/gr_026b_DM_2720_3ba3c620.mp4",
    "aspect": 1.333
   },
   {
    "id": "26c",
-   "start": 509.59,
-   "dur": 6.88,
+   "start": 501.29,
+   "dur": 6.78,
    "type": "foot",
    "params": {
     "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_026c_DM_1770_13bef329.mp4",
+   "media": "media/clips/gr_026c_DM_1664_9a387578.mp4",
    "aspect": 1.333
   },
   {
    "id": "27a",
-   "start": 516.47,
-   "dur": 4.745,
+   "start": 508.07,
+   "dur": 4.658,
    "type": "foot",
    "params": {
     "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_027a_DM_1460_a117b519.mp4",
+   "media": "media/clips/gr_027a_DM_1770_133531c4.mp4",
    "aspect": 1.333
   },
   {
    "id": "27b",
-   "start": 521.215,
-   "dur": 4.745,
+   "start": 512.727,
+   "dur": 4.658,
    "type": "foot",
    "params": {
     "tag": "JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945"
    },
-   "media": "media/clips/gr_027b_B10_2799_9c27b91c.mp4",
+   "media": "media/clips/gr_027b_B10_2798_fa0b9b16.mp4",
    "aspect": 1.333
   },
   {
    "id": "27c",
-   "start": 525.96,
-   "dur": 4.745,
+   "start": 517.385,
+   "dur": 4.658,
    "type": "foot",
    "params": {
     "tag": "ALLIED OFFICERS IN A LIBERATED CAMP · 1945"
    },
-   "media": "media/clips/gr_027c_DM_2790_2749abcd.mp4",
+   "media": "media/clips/gr_027c_DM_2789_b5b6ba24.mp4",
    "aspect": 1.333
   },
   {
    "id": "27d",
-   "start": 530.705,
-   "dur": 4.745,
+   "start": 522.043,
+   "dur": 4.658,
    "type": "foot",
    "params": {
-    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
+    "tag": "LIBERATED PRISONERS · 1945"
    },
-   "media": "media/clips/gr_027d_DM_3040_086658d5.mp4",
+   "media": "media/clips/gr_027d_DM_1460_4b227c53.mp4",
    "aspect": 1.333
   },
   {
    "id": "28a",
-   "start": 535.45,
-   "dur": 9.08,
+   "start": 526.7,
+   "dur": 8.905,
    "type": "foot",
    "params": {
     "tag": "SS WOMEN OF THE BELSEN STAFF · APRIL 1945"
    },
-   "media": "media/clips/gr_028a_B10_5016_85d797b3.mp4",
+   "media": "media/clips/gr_028a_B10_5015_2132e4fc.mp4",
    "aspect": 1.333
   },
   {
    "id": "28b",
-   "start": 544.53,
-   "dur": 9.08,
+   "start": 535.605,
+   "dur": 8.905,
    "type": "photo",
    "params": {
     "cap": "BERGEN-BELSEN",
@@ -957,31 +957,31 @@
    "params": {
     "tag": "THE OFFICER COMMANDING THE BRITISH GUARD · BELSEN, APRIL 1945"
    },
-   "start": 553.61,
-   "dur": 40.2,
-   "media": "media/clips/gr_28s0_cd9043aa.mp4",
+   "start": 544.51,
+   "dur": 69.2,
+   "media": "media/clips/gr_28s0_667457bb.mp4",
    "aspect": 1.333
   },
   {
    "id": "29a",
-   "start": 593.81,
-   "dur": 7.805,
+   "start": 613.71,
+   "dur": 7.63,
    "type": "foot",
    "params": {
     "tag": "THE BELSEN STAFF UNDER BRITISH GUARD · 1945"
    },
-   "media": "media/clips/gr_029a_DM_6400_46e05b08.mp4",
+   "media": "media/clips/gr_029a_DM_6400_f60d2680.mp4",
    "aspect": 1.333
   },
   {
    "id": "29b",
-   "start": 601.615,
-   "dur": 7.805,
+   "start": 621.34,
+   "dur": 7.63,
    "type": "foot",
    "params": {
     "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "media": "media/clips/gr_029b_DM_3088_9dcf884d.mp4",
+   "media": "media/clips/gr_029b_DM_3040_f0d5d17a.mp4",
    "aspect": 1.333
   },
   {
@@ -990,48 +990,48 @@
    "params": {
     "tag": "THE PRISONER DOCTOR OF THE WOMEN'S SECTION · BELSEN, 24 APRIL 1945"
    },
-   "start": 609.42,
+   "start": 628.97,
    "dur": 45.2,
    "media": "media/clips/gr_29s0_3a8c0fda.mp4",
    "aspect": 1.333
   },
   {
    "id": "30a",
-   "start": 654.62,
-   "dur": 6.537,
+   "start": 674.17,
+   "dur": 6.42,
    "type": "foot",
    "params": {
     "tag": "ALLIED INTERROGATIONS · 1945"
    },
-   "media": "media/clips/gr_030a_DM_6480_801c97fd.mp4",
+   "media": "media/clips/gr_030a_DM_6480_efdd9cdd.mp4",
    "aspect": 1.333
   },
   {
    "id": "30b",
-   "start": 661.157,
-   "dur": 6.537,
+   "start": 680.59,
+   "dur": 6.42,
    "type": "foot",
    "params": {
     "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "media": "media/clips/gr_030b_DM_10830_63acf3b6.mp4",
+   "media": "media/clips/gr_030b_DM_3117_b7e8b449.mp4",
    "aspect": 1.333
   },
   {
    "id": "30c",
-   "start": 667.693,
-   "dur": 6.537,
+   "start": 687.01,
+   "dur": 6.42,
    "type": "foot",
    "params": {
     "tag": "ALLIED INTERROGATIONS · 1945"
    },
-   "media": "media/clips/gr_030c_DM_6546_6386c355.mp4",
+   "media": "media/clips/gr_030c_DM_6545_35af467d.mp4",
    "aspect": 1.333
   },
   {
    "id": "31a",
-   "start": 674.23,
-   "dur": 9.9,
+   "start": 693.43,
+   "dur": 9.725,
    "type": "photo",
    "params": {
     "cap": "IRMA GRESE",
@@ -1043,19 +1043,19 @@
   },
   {
    "id": "31b",
-   "start": 684.13,
-   "dur": 9.9,
+   "start": 703.155,
+   "dur": 9.725,
    "type": "foot",
    "params": {
     "tag": "ALLIED INTERROGATIONS · 1945"
    },
-   "media": "media/clips/gr_031b_DM_6680_3532785b.mp4",
+   "media": "media/clips/gr_031b_DM_6680_a6773df0.mp4",
    "aspect": 1.333
   },
   {
    "id": "32a",
-   "start": 694.03,
-   "dur": 7.31,
+   "start": 712.88,
+   "dur": 7.135,
    "type": "photo",
    "params": {
     "cap": "IRMA GRESE AND JOSEF KRAMER",
@@ -1067,8 +1067,8 @@
   },
   {
    "id": "32b",
-   "start": 701.34,
-   "dur": 7.31,
+   "start": 720.015,
+   "dur": 7.135,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -1078,85 +1078,85 @@
   },
   {
    "id": "33a",
-   "start": 708.65,
-   "dur": 7.939,
+   "start": 727.15,
+   "dur": 7.809,
    "type": "foot",
    "params": {
     "tag": "GERMAN CIVILIANS · 1945"
    },
-   "media": "media/clips/gr_033a_HIG_3800_c833b995.mp4",
+   "media": "media/clips/gr_033a_HIG_3800_a3eaa6e7.mp4",
    "aspect": 1.331
   },
   {
    "id": "33b",
-   "start": 716.589,
-   "dur": 6.351,
+   "start": 734.959,
+   "dur": 6.247,
    "type": "foot",
    "params": {
     "tag": "THE ACCUSED ARRIVE · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_033b_UN_3742_ef34c6e3.mp4",
+   "media": "media/clips/gr_033b_UN_3742_4c71ccaf.mp4",
    "aspect": 1.333
   },
   {
    "id": "33c",
-   "start": 722.94,
-   "dur": 3.97,
+   "start": 741.206,
+   "dur": 3.904,
    "type": "foot",
    "params": {
     "tag": "THE BRITISH MILITARY COURT · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_033c_UN_4182_2ec5de33.mp4",
+   "media": "media/clips/gr_033c_UN_4182_cd50c995.mp4",
    "aspect": 1.333
   },
   {
    "id": "34a",
-   "start": 726.91,
-   "dur": 5.415,
+   "start": 745.11,
+   "dur": 5.34,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_034a_RV_3480_b0741596.mp4",
+   "media": "media/clips/gr_034a_RV_3480_a8c0512f.mp4",
    "aspect": 1.333
   },
   {
    "id": "34b",
-   "start": 732.325,
-   "dur": 5.415,
+   "start": 750.45,
+   "dur": 5.34,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_034b_RV_3535_86ffb023.mp4",
+   "media": "media/clips/gr_034b_RV_3534_1955cf6f.mp4",
    "aspect": 1.333
   },
   {
    "id": "34c",
-   "start": 737.74,
-   "dur": 5.415,
+   "start": 755.79,
+   "dur": 5.34,
    "type": "foot",
    "params": {
-    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_034c_RV_1760_3d887e16.mp4",
+   "media": "media/clips/gr_034c_RV_806_9888457f.mp4",
    "aspect": 1.333
   },
   {
    "id": "34d",
-   "start": 743.155,
-   "dur": 5.415,
+   "start": 761.13,
+   "dur": 5.34,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_034d_CRT_300_f9765c3f.mp4",
+   "media": "media/clips/gr_034d_CRT_300_0650b9f3.mp4",
    "aspect": 1.333
   },
   {
    "id": "35a",
-   "start": 748.57,
-   "dur": 4.778,
+   "start": 766.47,
+   "dur": 4.713,
    "type": "num",
    "params": {
     "n": "45",
@@ -1165,52 +1165,52 @@
   },
   {
    "id": "35b",
-   "start": 753.348,
-   "dur": 3.823,
+   "start": 771.183,
+   "dur": 3.77,
    "type": "foot",
    "params": {
     "tag": "JOSEF KRAMER (No. 1) · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_035b_UN_4212_a3dc3798.mp4",
+   "media": "media/clips/gr_035b_UN_4212_005b8143.mp4",
    "aspect": 1.333
   },
   {
    "id": "35c",
-   "start": 757.171,
-   "dur": 3.823,
+   "start": 774.953,
+   "dur": 3.77,
    "type": "foot",
    "params": {
     "tag": "THE ACCUSED · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_035c_UN_3832_9724f632.mp4",
+   "media": "media/clips/gr_035c_UN_3832_3943dd56.mp4",
    "aspect": 1.333
   },
   {
    "id": "35d",
-   "start": 760.993,
-   "dur": 4.778,
+   "start": 778.724,
+   "dur": 4.713,
    "type": "foot",
    "params": {
     "tag": "THE WOMEN ACCUSED · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_035d_UN_3892_db64974c.mp4",
+   "media": "media/clips/gr_035d_UN_3892_c25af5ef.mp4",
    "aspect": 1.333
   },
   {
    "id": "35e",
-   "start": 765.772,
-   "dur": 4.778,
+   "start": 783.437,
+   "dur": 4.713,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_035e_RV_3320_d0a4e04b.mp4",
+   "media": "media/clips/gr_035e_RV_3320_2284d8fe.mp4",
    "aspect": 1.333
   },
   {
    "id": "36a",
-   "start": 770.55,
-   "dur": 7.553,
+   "start": 788.15,
+   "dur": 7.453,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -1220,30 +1220,30 @@
   },
   {
    "id": "36b",
-   "start": 778.103,
-   "dur": 7.553,
+   "start": 795.603,
+   "dur": 7.453,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_036b_RV_3600_989797ae.mp4",
+   "media": "media/clips/gr_036b_RV_3600_10f208b1.mp4",
    "aspect": 1.333
   },
   {
    "id": "36c",
-   "start": 785.657,
-   "dur": 7.553,
+   "start": 803.057,
+   "dur": 7.453,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_036c_RV_1815_2ffd3609.mp4",
+   "media": "media/clips/gr_036c_RV_1760_9be58b19.mp4",
    "aspect": 1.333
   },
   {
    "id": "37a",
-   "start": 793.21,
-   "dur": 7.333,
+   "start": 810.51,
+   "dur": 7.233,
    "type": "quote",
    "params": {
     "text": "...were together concerned as parties to the ill-treatment...",
@@ -1252,19 +1252,19 @@
   },
   {
    "id": "37b",
-   "start": 800.543,
-   "dur": 7.333,
+   "start": 817.743,
+   "dur": 7.233,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_037b_RV_3960_98699a48.mp4",
+   "media": "media/clips/gr_037b_RV_3960_a96c3933.mp4",
    "aspect": 1.333
   },
   {
    "id": "37c",
-   "start": 807.877,
-   "dur": 7.333,
+   "start": 824.977,
+   "dur": 7.233,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -1274,8 +1274,8 @@
   },
   {
    "id": "38a",
-   "start": 815.21,
-   "dur": 8.767,
+   "start": 832.21,
+   "dur": 8.667,
    "type": "quote",
    "params": {
     "text": "We are not, of course, concerned in this trial with atrocities by Germans against Germans.",
@@ -1284,19 +1284,19 @@
   },
   {
    "id": "38b",
-   "start": 823.977,
-   "dur": 8.767,
+   "start": 840.877,
+   "dur": 8.667,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_038b_RV_1892_ffd963c1.mp4",
+   "media": "media/clips/gr_038b_RV_1836_ba6ba57f.mp4",
    "aspect": 1.333
   },
   {
    "id": "38c",
-   "start": 832.743,
-   "dur": 8.767,
+   "start": 849.543,
+   "dur": 8.667,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -1306,30 +1306,30 @@
   },
   {
    "id": "39a",
-   "start": 841.51,
-   "dur": 6.24,
+   "start": 858.21,
+   "dur": 6.165,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_039a_A_688_abd648fa.mp4",
+   "media": "media/clips/gr_039a_A_687_2fda7fa7.mp4",
    "aspect": 1.331
   },
   {
    "id": "39b",
-   "start": 847.75,
-   "dur": 6.24,
+   "start": 864.375,
+   "dur": 6.165,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_039b_A_1707_95a63ed2.mp4",
+   "media": "media/clips/gr_039b_A_1704_6af261c5.mp4",
    "aspect": 1.331
   },
   {
    "id": "39c",
-   "start": 853.99,
-   "dur": 6.24,
+   "start": 870.54,
+   "dur": 6.165,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -1339,96 +1339,96 @@
   },
   {
    "id": "39d",
-   "start": 860.23,
-   "dur": 6.24,
+   "start": 876.705,
+   "dur": 6.165,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_039d_A_3475_734c13d0.mp4",
+   "media": "media/clips/gr_039d_A_750_b5ea5a61.mp4",
    "aspect": 1.331
   },
   {
    "id": "40a",
-   "start": 866.47,
-   "dur": 6.007,
+   "start": 882.87,
+   "dur": 5.933,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_040a_RV_4034_8bd6472b.mp4",
+   "media": "media/clips/gr_040a_RV_4033_12ba3156.mp4",
    "aspect": 1.333
   },
   {
    "id": "40b",
-   "start": 872.477,
-   "dur": 6.007,
+   "start": 888.803,
+   "dur": 5.933,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_040b_CRT_510_b1c291f2.mp4",
+   "media": "media/clips/gr_040b_CRT_510_e78715f1.mp4",
    "aspect": 1.333
   },
   {
    "id": "40c",
-   "start": 878.485,
-   "dur": 6.007,
+   "start": 894.735,
+   "dur": 5.933,
    "type": "foot",
    "params": {
-    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
+    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_040c_RV_1000_22121566.mp4",
+   "media": "media/clips/gr_040c_RV_1924_696045e9.mp4",
    "aspect": 1.333
   },
   {
    "id": "40d",
-   "start": 884.492,
-   "dur": 6.007,
+   "start": 900.668,
+   "dur": 5.933,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_040d_RV_3400_017039b7.mp4",
+   "media": "media/clips/gr_040d_RV_3400_62feac13.mp4",
    "aspect": 1.333
   },
   {
    "id": "41a",
-   "start": 890.5,
-   "dur": 6.977,
+   "start": 906.6,
+   "dur": 6.877,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_041a_CRT_50_56e6bca5.mp4",
+   "media": "media/clips/gr_041a_CRT_50_257ae071.mp4",
    "aspect": 1.333
   },
   {
    "id": "41b",
-   "start": 897.477,
-   "dur": 6.977,
+   "start": 913.477,
+   "dur": 6.877,
    "type": "foot",
    "params": {
     "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_041b_RV_1061_c82cc321.mp4",
+   "media": "media/clips/gr_041b_RV_1000_972f4de7.mp4",
    "aspect": 1.333
   },
   {
    "id": "41c",
-   "start": 904.453,
-   "dur": 6.977,
+   "start": 920.353,
+   "dur": 6.877,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_041c_RV_3840_a393a83c.mp4",
+   "media": "media/clips/gr_041c_RV_3840_02599e72.mp4",
    "aspect": 1.333
   },
   {
    "id": "42a",
-   "start": 911.43,
-   "dur": 7.67,
+   "start": 927.23,
+   "dur": 7.553,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -1438,41 +1438,41 @@
   },
   {
    "id": "42b",
-   "start": 919.1,
-   "dur": 7.67,
+   "start": 934.783,
+   "dur": 7.553,
    "type": "foot",
    "params": {
     "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "media": "media/clips/gr_042b_DM_10896_7e42d549.mp4",
+   "media": "media/clips/gr_042b_DM_10830_14856729.mp4",
    "aspect": 1.333
   },
   {
    "id": "42c",
-   "start": 926.77,
-   "dur": 7.67,
+   "start": 942.337,
+   "dur": 7.553,
    "type": "foot",
    "params": {
-    "tag": "GERMAN CIVILIANS ON THEIR WAY TO A CAMP · 1945"
+    "tag": "GERMAN CIVILIANS ARE MADE TO SEE A CAMP · 1945"
    },
-   "media": "media/clips/gr_042c_DM_11130_f75624a8.mp4",
+   "media": "media/clips/gr_042c_DM_10907_e5d2b28d.mp4",
    "aspect": 1.333
   },
   {
    "id": "43a",
-   "start": 934.44,
-   "dur": 10.11,
+   "start": 949.89,
+   "dur": 9.96,
    "type": "foot",
    "params": {
     "tag": "GERMAN CIVILIANS ON THEIR WAY TO A CAMP · 1945"
    },
-   "media": "media/clips/gr_043a_DM_11208_58f0ee65.mp4",
+   "media": "media/clips/gr_043a_DM_11130_75d03bb6.mp4",
    "aspect": 1.333
   },
   {
    "id": "43b",
-   "start": 944.55,
-   "dur": 10.11,
+   "start": 959.85,
+   "dur": 9.96,
    "type": "photo",
    "params": {
     "cap": "BERGEN-BELSEN",
@@ -1484,19 +1484,19 @@
   },
   {
    "id": "44a",
-   "start": 954.66,
-   "dur": 6.907,
+   "start": 969.81,
+   "dur": 6.807,
    "type": "foot",
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_044a_A_3813_ddb2f9ec.mp4",
+   "media": "media/clips/gr_044a_A_3760_72ea4189.mp4",
    "aspect": 1.331
   },
   {
    "id": "44b",
-   "start": 961.567,
-   "dur": 6.907,
+   "start": 976.617,
+   "dur": 6.807,
    "type": "say",
    "params": {
     "t": "DORA SZAFRAN · WITNESS"
@@ -1504,30 +1504,30 @@
   },
   {
    "id": "44c",
-   "start": 968.473,
-   "dur": 6.907,
+   "start": 983.423,
+   "dur": 6.807,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_044c_A_3560_8d7f7d35.mp4",
+   "media": "media/clips/gr_044c_A_3475_ae8b42b8.mp4",
    "aspect": 1.331
   },
   {
    "id": "45a",
-   "start": 975.38,
-   "dur": 7.433,
+   "start": 990.23,
+   "dur": 7.333,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_045a_A_2000_216a3bf5.mp4",
+   "media": "media/clips/gr_045a_A_2000_84d8625c.mp4",
    "aspect": 1.331
   },
   {
    "id": "45b",
-   "start": 982.813,
-   "dur": 7.433,
+   "start": 997.563,
+   "dur": 7.333,
    "type": "say",
    "params": {
     "t": "HANKA ROZENWAYG · WITNESS"
@@ -1535,30 +1535,30 @@
   },
   {
    "id": "45c",
-   "start": 990.247,
-   "dur": 7.433,
+   "start": 1004.897,
+   "dur": 7.333,
    "type": "foot",
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_045c_A_3884_8510af51.mp4",
+   "media": "media/clips/gr_045c_A_3829_b74f77e5.mp4",
    "aspect": 1.331
   },
   {
    "id": "46a",
-   "start": 997.68,
-   "dur": 6.855,
+   "start": 1012.23,
+   "dur": 6.78,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_046a_A_2075_52618dfe.mp4",
+   "media": "media/clips/gr_046a_A_2074_7bd5e60e.mp4",
    "aspect": 1.331
   },
   {
    "id": "46b",
-   "start": 1004.535,
-   "dur": 6.855,
+   "start": 1019.01,
+   "dur": 6.78,
    "type": "say",
    "params": {
     "t": "EDITH TRIEGER · SWORN STATEMENT"
@@ -1566,41 +1566,41 @@
   },
   {
    "id": "46c",
-   "start": 1011.39,
-   "dur": 6.855,
+   "start": 1025.79,
+   "dur": 6.78,
    "type": "foot",
    "params": {
     "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_046c_A_3660_77eefb5d.mp4",
+   "media": "media/clips/gr_046c_A_3560_1e3485ce.mp4",
    "aspect": 1.331
   },
   {
    "id": "46d",
-   "start": 1018.245,
-   "dur": 6.855,
+   "start": 1032.57,
+   "dur": 6.78,
    "type": "foot",
    "params": {
     "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_046d_A_3960_f0d1fe78.mp4",
+   "media": "media/clips/gr_046d_A_3904_d79ceaa9.mp4",
    "aspect": 1.331
   },
   {
    "id": "47a",
-   "start": 1025.1,
-   "dur": 6.947,
+   "start": 1039.35,
+   "dur": 6.868,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_047a_A_2230_5e4844fb.mp4",
+   "media": "media/clips/gr_047a_A_2230_08932968.mp4",
    "aspect": 1.331
   },
   {
    "id": "47b",
-   "start": 1032.047,
-   "dur": 6.947,
+   "start": 1046.218,
+   "dur": 6.868,
    "type": "say",
    "params": {
     "t": "HELENA KOPPER · HERSELF IN THE DOCK"
@@ -1608,52 +1608,52 @@
   },
   {
    "id": "47c",
-   "start": 1038.995,
-   "dur": 6.947,
+   "start": 1053.087,
+   "dur": 6.868,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
    },
-   "media": "media/clips/gr_047c_A_4030_003af791.mp4",
+   "media": "media/clips/gr_047c_A_3660_3e935ba8.mp4",
    "aspect": 1.331
   },
   {
    "id": "47d",
-   "start": 1045.942,
-   "dur": 5.558,
+   "start": 1059.955,
+   "dur": 5.495,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
    },
-   "media": "media/clips/gr_047d_A_1009_99c66b03.mp4",
+   "media": "media/clips/gr_047d_A_1008_9decbe2f.mp4",
    "aspect": 1.331
   },
   {
    "id": "48a",
-   "start": 1051.5,
-   "dur": 7.905,
+   "start": 1065.45,
+   "dur": 7.755,
    "type": "foot",
    "params": {
-    "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
+    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_048a_RV_2160_ab56a9de.mp4",
+   "media": "media/clips/gr_048a_RV_1070_2c63ee52.mp4",
    "aspect": 1.333
   },
   {
    "id": "48b",
-   "start": 1059.405,
-   "dur": 7.905,
+   "start": 1073.205,
+   "dur": 7.755,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_048b_CRT_120_f6cc0b70.mp4",
+   "media": "media/clips/gr_048b_CRT_120_b221b981.mp4",
    "aspect": 1.333
   },
   {
    "id": "49a",
-   "start": 1067.31,
-   "dur": 6.248,
+   "start": 1080.96,
+   "dur": 6.173,
    "type": "say",
    "params": {
     "t": "WRITTEN STATEMENT: 1942 TO 1944"
@@ -1661,19 +1661,19 @@
   },
   {
    "id": "49b",
-   "start": 1073.557,
-   "dur": 6.248,
+   "start": 1087.133,
+   "dur": 6.173,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_049b_CRT_200_045518b7.mp4",
+   "media": "media/clips/gr_049b_CRT_199_64db9712.mp4",
    "aspect": 1.333
   },
   {
    "id": "49c",
-   "start": 1079.805,
-   "dur": 6.248,
+   "start": 1093.305,
+   "dur": 6.173,
    "type": "say",
    "params": {
     "t": "IN THE WITNESS BOX: SEVEN MONTHS"
@@ -1681,52 +1681,52 @@
   },
   {
    "id": "49d",
-   "start": 1086.052,
-   "dur": 6.248,
+   "start": 1099.478,
+   "dur": 6.173,
    "type": "foot",
    "params": {
-    "tag": "US SOLDIERS IN A LIBERATED CAMP · 1945"
+    "tag": "GERMAN CIVILIANS ON THEIR WAY TO A CAMP · 1945"
    },
-   "media": "media/clips/gr_049d_DM_10650_5eccddfe.mp4",
+   "media": "media/clips/gr_049d_DM_11231_5f30024a.mp4",
    "aspect": 1.333
   },
   {
    "id": "50a",
-   "start": 1092.3,
-   "dur": 9.465,
+   "start": 1105.65,
+   "dur": 9.315,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_050a_A_4480_530705d9.mp4",
+   "media": "media/clips/gr_050a_A_4480_470b2e25.mp4",
    "aspect": 1.331
   },
   {
    "id": "50b",
-   "start": 1101.765,
-   "dur": 9.465,
+   "start": 1114.965,
+   "dur": 9.315,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_050b_RV_2240_91f2928d.mp4",
+   "media": "media/clips/gr_050b_RV_2160_3b245f98.mp4",
    "aspect": 1.333
   },
   {
    "id": "51a",
-   "start": 1111.23,
-   "dur": 7.607,
+   "start": 1124.28,
+   "dur": 7.507,
    "type": "foot",
    "params": {
     "tag": "ALLIED INTERROGATIONS · 1945"
    },
-   "media": "media/clips/gr_051a_DM_6780_6db231a0.mp4",
+   "media": "media/clips/gr_051a_DM_6778_2927a2fc.mp4",
    "aspect": 1.333
   },
   {
    "id": "51b",
-   "start": 1118.837,
-   "dur": 7.607,
+   "start": 1131.787,
+   "dur": 7.507,
    "type": "say",
    "params": {
     "t": "VOLKENRATH: SHE NEVER SAW HER WITH A DOG"
@@ -1734,8 +1734,8 @@
   },
   {
    "id": "51c",
-   "start": 1126.443,
-   "dur": 7.607,
+   "start": 1139.293,
+   "dur": 7.507,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -1745,19 +1745,19 @@
   },
   {
    "id": "52a",
-   "start": 1134.05,
-   "dur": 7.11,
+   "start": 1146.8,
+   "dur": 6.96,
    "type": "foot",
    "params": {
     "tag": "JOSEF KRAMER UNDER BRITISH GUARD · BELSEN, APRIL 1945"
    },
-   "media": "media/clips/gr_052a_B10_2848_6cdf52a6.mp4",
+   "media": "media/clips/gr_052a_B10_2846_244c42be.mp4",
    "aspect": 1.333
   },
   {
    "id": "52b",
-   "start": 1141.16,
-   "dur": 7.11,
+   "start": 1153.76,
+   "dur": 6.96,
    "type": "say",
    "params": {
     "t": "\"VERY SERIOUSLY AND VERY WELL\""
@@ -1765,19 +1765,19 @@
   },
   {
    "id": "53a",
-   "start": 1148.27,
-   "dur": 7.227,
+   "start": 1160.72,
+   "dur": 7.127,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_053a_A_1166_51cef1d5.mp4",
+   "media": "media/clips/gr_053a_A_1165_bffd639b.mp4",
    "aspect": 1.331
   },
   {
    "id": "53b",
-   "start": 1155.497,
-   "dur": 7.227,
+   "start": 1167.847,
+   "dur": 7.127,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -1787,30 +1787,30 @@
   },
   {
    "id": "53c",
-   "start": 1162.723,
-   "dur": 7.227,
+   "start": 1174.973,
+   "dur": 7.127,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_053c_A_5000_6d2ef78b.mp4",
+   "media": "media/clips/gr_053c_A_5000_af6a1805.mp4",
    "aspect": 1.331
   },
   {
    "id": "54a",
-   "start": 1169.95,
-   "dur": 7.693,
+   "start": 1182.1,
+   "dur": 7.593,
    "type": "foot",
    "params": {
     "tag": "A BRITISH MILITARY COURT · HAMBURG, 1947"
    },
-   "media": "media/clips/gr_054a_RV_3911_4422eb66.mp4",
+   "media": "media/clips/gr_054a_RV_3910_dd893296.mp4",
    "aspect": 1.333
   },
   {
    "id": "54b",
-   "start": 1177.643,
-   "dur": 7.693,
+   "start": 1189.693,
+   "dur": 7.593,
    "type": "say",
    "params": {
     "t": "7 OCTOBER 1945: SHE TURNS 22"
@@ -1818,41 +1818,41 @@
   },
   {
    "id": "54c",
-   "start": 1185.337,
-   "dur": 7.693,
+   "start": 1197.287,
+   "dur": 7.593,
    "type": "foot",
    "params": {
     "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_054c_RV_1400_9d725c37.mp4",
+   "media": "media/clips/gr_054c_RV_1400_f57e5dba.mp4",
    "aspect": 1.333
   },
   {
    "id": "55a",
-   "start": 1193.03,
-   "dur": 6.315,
+   "start": 1204.88,
+   "dur": 6.14,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_055a_CRT_390_f47c70be.mp4",
+   "media": "media/clips/gr_055a_CRT_390_121673d7.mp4",
    "aspect": 1.333
   },
   {
    "id": "55b",
-   "start": 1199.345,
-   "dur": 6.315,
+   "start": 1211.02,
+   "dur": 6.14,
    "type": "foot",
    "params": {
     "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_055b_RV_1478_10b3f9a2.mp4",
+   "media": "media/clips/gr_055b_RV_1477_484e116d.mp4",
    "aspect": 1.331
   },
   {
    "id": "56a",
-   "start": 1205.66,
-   "dur": 8.891,
+   "start": 1217.16,
+   "dur": 8.779,
    "type": "say",
    "params": {
     "t": "SHE DENIED ALMOST EVERY STORY"
@@ -1860,8 +1860,8 @@
   },
   {
    "id": "56b",
-   "start": 1214.551,
-   "dur": 14.819,
+   "start": 1225.939,
+   "dur": 14.631,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -1871,8 +1871,8 @@
   },
   {
    "id": "57a",
-   "start": 1229.37,
-   "dur": 5.407,
+   "start": 1240.57,
+   "dur": 5.307,
    "type": "say",
    "params": {
     "t": "BUT SHE ADMITTED THINGS"
@@ -1880,8 +1880,8 @@
   },
   {
    "id": "57b",
-   "start": 1234.777,
-   "dur": 5.407,
+   "start": 1245.877,
+   "dur": 5.307,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -1891,30 +1891,30 @@
   },
   {
    "id": "57c",
-   "start": 1240.184,
-   "dur": 5.407,
+   "start": 1251.184,
+   "dur": 5.307,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_057c_A_4640_f3a30407.mp4",
+   "media": "media/clips/gr_057c_A_4640_f336099a.mp4",
    "aspect": 1.331
   },
   {
    "id": "58a",
-   "start": 1245.591,
-   "dur": 7.453,
+   "start": 1256.491,
+   "dur": 7.353,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_058a_A_4695_26a6c4be.mp4",
+   "media": "media/clips/gr_058a_A_4694_978138dc.mp4",
    "aspect": 1.331
   },
   {
    "id": "58b",
-   "start": 1253.044,
-   "dur": 7.453,
+   "start": 1263.844,
+   "dur": 7.353,
    "type": "say",
    "params": {
     "t": "A WHIP. A STICK."
@@ -1922,30 +1922,30 @@
   },
   {
    "id": "58c",
-   "start": 1260.498,
-   "dur": 7.453,
+   "start": 1271.198,
+   "dur": 7.353,
    "type": "foot",
    "params": {
     "tag": "THE SS · 1930s"
    },
-   "media": "media/clips/gr_058c_YJ_4958_aa261d6c.mp4",
+   "media": "media/clips/gr_058c_YJ_4956_099e1aec.mp4",
    "aspect": 1.333
   },
   {
    "id": "59a",
-   "start": 1267.951,
-   "dur": 6.605,
+   "start": 1278.551,
+   "dur": 6.53,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_059a_CRT_454_dc1bffc5.mp4",
+   "media": "media/clips/gr_059a_CRT_452_706726d8.mp4",
    "aspect": 1.333
   },
   {
    "id": "59b",
-   "start": 1274.556,
-   "dur": 6.605,
+   "start": 1285.081,
+   "dur": 6.53,
    "type": "say",
    "params": {
     "t": "REASONABLE FORCE, OR PART OF A SYSTEM?"
@@ -1953,52 +1953,52 @@
   },
   {
    "id": "59c",
-   "start": 1281.161,
-   "dur": 6.605,
+   "start": 1291.611,
+   "dur": 6.53,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_059c_RV_2360_5125881b.mp4",
+   "media": "media/clips/gr_059c_RV_2360_37499a64.mp4",
    "aspect": 1.333
   },
   {
    "id": "59d",
-   "start": 1287.766,
-   "dur": 6.605,
+   "start": 1298.141,
+   "dur": 6.53,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_059d_YJ_5760_e4b783a6.mp4",
+   "media": "media/clips/gr_059d_YJ_5760_7c4ea4dd.mp4",
    "aspect": 1.333
   },
   {
    "id": "60a",
-   "start": 1294.371,
-   "dur": 3.615,
+   "start": 1304.671,
+   "dur": 3.56,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_060a_UN_4092_0cc87721.mp4",
+   "media": "media/clips/gr_060a_UN_4092_ddaa6f02.mp4",
    "aspect": 1.333
   },
   {
    "id": "60b",
-   "start": 1297.986,
-   "dur": 7.229,
+   "start": 1308.231,
+   "dur": 7.12,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_060b_RV_2427_48789535.mp4",
+   "media": "media/clips/gr_060b_RV_2426_f4b65798.mp4",
    "aspect": 1.333
   },
   {
    "id": "60c",
-   "start": 1305.215,
-   "dur": 9.036,
+   "start": 1315.351,
+   "dur": 8.9,
    "type": "say",
    "params": {
     "t": "THE RECORD DOES NOT SAY"
@@ -2006,30 +2006,30 @@
   },
   {
    "id": "61a",
-   "start": 1314.251,
-   "dur": 7.05,
+   "start": 1324.251,
+   "dur": 6.9,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_061a_RV_1640_226c4e27.mp4",
+   "media": "media/clips/gr_061a_RV_1640_c785d71b.mp4",
    "aspect": 1.333
   },
   {
    "id": "61b",
-   "start": 1321.301,
-   "dur": 7.05,
+   "start": 1331.151,
+   "dur": 6.9,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_061b_CRT_570_348d7d7e.mp4",
+   "media": "media/clips/gr_061b_CRT_570_d8fc822f.mp4",
    "aspect": 1.333
   },
   {
    "id": "62a",
-   "start": 1328.351,
-   "dur": 8.45,
+   "start": 1338.051,
+   "dur": 8.3,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -2039,8 +2039,8 @@
   },
   {
    "id": "62b",
-   "start": 1336.801,
-   "dur": 8.45,
+   "start": 1346.351,
+   "dur": 8.3,
    "type": "quote",
    "params": {
     "text": "dangerous material",
@@ -2049,41 +2049,41 @@
   },
   {
    "id": "63a",
-   "start": 1345.251,
-   "dur": 6.263,
+   "start": 1354.651,
+   "dur": 6.163,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_063a_YJ_5827_b5252d8f.mp4",
+   "media": "media/clips/gr_063a_YJ_5826_6dd7774f.mp4",
    "aspect": 1.333
   },
   {
    "id": "63b",
-   "start": 1351.514,
-   "dur": 6.263,
+   "start": 1360.814,
+   "dur": 6.163,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY, NUREMBERG · 1930s"
    },
-   "media": "media/clips/gr_063b_NS_960_54f888a2.mp4",
+   "media": "media/clips/gr_063b_NS_960_bf7ea07e.mp4",
    "aspect": 1.333
   },
   {
    "id": "63c",
-   "start": 1357.778,
-   "dur": 6.263,
+   "start": 1366.978,
+   "dur": 6.163,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_063c_YJ_5891_aecb0eed.mp4",
+   "media": "media/clips/gr_063c_YJ_5889_42b41c35.mp4",
    "aspect": 1.333
   },
   {
    "id": "64a",
-   "start": 1364.041,
-   "dur": 7.303,
+   "start": 1373.141,
+   "dur": 7.203,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -2093,8 +2093,8 @@
   },
   {
    "id": "64b",
-   "start": 1371.344,
-   "dur": 7.303,
+   "start": 1380.344,
+   "dur": 7.203,
    "type": "quote",
    "params": {
     "text": "...mere presence on the staff... was not of itself enough.",
@@ -2103,30 +2103,30 @@
   },
   {
    "id": "64c",
-   "start": 1378.648,
-   "dur": 7.303,
+   "start": 1387.548,
+   "dur": 7.203,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY, NUREMBERG · 1930s"
    },
-   "media": "media/clips/gr_064c_NS_1024_f7906c18.mp4",
+   "media": "media/clips/gr_064c_NS_1023_daed8961.mp4",
    "aspect": 1.333
   },
   {
    "id": "65a",
-   "start": 1385.951,
-   "dur": 7.18,
+   "start": 1394.751,
+   "dur": 7.08,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_065a_RV_1712_8b18ac38.mp4",
+   "media": "media/clips/gr_065a_RV_1710_f3bbb6a3.mp4",
    "aspect": 1.333
   },
   {
    "id": "65b",
-   "start": 1393.131,
-   "dur": 7.18,
+   "start": 1401.831,
+   "dur": 7.08,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -2136,19 +2136,19 @@
   },
   {
    "id": "65c",
-   "start": 1400.311,
-   "dur": 7.18,
+   "start": 1408.911,
+   "dur": 7.08,
    "type": "foot",
    "params": {
     "tag": "A DENAZIFICATION TRIBUNAL · NUREMBERG, 1947"
    },
-   "media": "media/clips/gr_065c_RV_2300_1a3c663d.mp4",
+   "media": "media/clips/gr_065c_RV_2300_ce2550dd.mp4",
    "aspect": 1.333
   },
   {
    "id": "66a",
-   "start": 1407.491,
-   "dur": 4.837,
+   "start": 1415.991,
+   "dur": 4.72,
    "type": "num",
    "params": {
     "n": "30",
@@ -2157,8 +2157,8 @@
   },
   {
    "id": "66b",
-   "start": 1412.328,
-   "dur": 4.837,
+   "start": 1420.711,
+   "dur": 4.72,
    "type": "num",
    "params": {
     "n": "14",
@@ -2167,19 +2167,19 @@
   },
   {
    "id": "66c",
-   "start": 1417.164,
-   "dur": 4.837,
+   "start": 1425.431,
+   "dur": 4.72,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_066c_CRT_642_d09f4245.mp4",
+   "media": "media/clips/gr_066c_CRT_640_93243da9.mp4",
    "aspect": 1.333
   },
   {
    "id": "67a",
-   "start": 1422.001,
-   "dur": 5.83,
+   "start": 1430.151,
+   "dur": 5.73,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -2189,30 +2189,30 @@
   },
   {
    "id": "67b",
-   "start": 1427.831,
-   "dur": 5.83,
+   "start": 1435.881,
+   "dur": 5.73,
    "type": "foot",
    "params": {
     "tag": "THE ACCUSED · HADAMAR TRIAL, 1947"
    },
-   "media": "media/clips/gr_067b_RV_860_8da6d719.mp4",
+   "media": "media/clips/gr_067b_RV_860_a3711377.mp4",
    "aspect": 1.333
   },
   {
    "id": "67c",
-   "start": 1433.661,
-   "dur": 5.83,
+   "start": 1441.611,
+   "dur": 5.73,
    "type": "foot",
    "params": {
     "tag": "THE ACCUSED · HADAMAR TRIAL, 1947"
    },
-   "media": "media/clips/gr_067c_RV_919_46cb6ee1.mp4",
+   "media": "media/clips/gr_067c_RV_918_f639dbf8.mp4",
    "aspect": 1.331
   },
   {
    "id": "68a",
-   "start": 1439.491,
-   "dur": 6.463,
+   "start": 1447.341,
+   "dur": 6.363,
    "type": "photo",
    "params": {
     "tag": "THE FINDINGS · LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -2222,8 +2222,8 @@
   },
   {
    "id": "68b",
-   "start": 1445.954,
-   "dur": 6.463,
+   "start": 1453.704,
+   "dur": 6.363,
    "type": "say",
    "params": {
     "t": "STRUCK OUT: HANKA ROZENWAYG"
@@ -2231,19 +2231,19 @@
   },
   {
    "id": "68c",
-   "start": 1452.418,
-   "dur": 6.463,
+   "start": 1460.068,
+   "dur": 6.363,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
    },
-   "media": "media/clips/gr_068c_A_1240_7d28b61c.mp4",
+   "media": "media/clips/gr_068c_A_1238_bc3a63de.mp4",
    "aspect": 1.331
   },
   {
    "id": "69a",
-   "start": 1458.881,
-   "dur": 6.793,
+   "start": 1466.431,
+   "dur": 6.693,
    "type": "say",
    "params": {
     "t": "STRUCK OUT: ANNA KIS, SARA KOHN"
@@ -2251,19 +2251,19 @@
   },
   {
    "id": "69b",
-   "start": 1465.674,
-   "dur": 6.793,
+   "start": 1473.124,
+   "dur": 6.693,
    "type": "foot",
    "params": {
     "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
    },
-   "media": "media/clips/gr_069b_A_1066_c35136bf.mp4",
+   "media": "media/clips/gr_069b_A_1065_527abdbb.mp4",
    "aspect": 1.331
   },
   {
    "id": "69c",
-   "start": 1472.468,
-   "dur": 6.793,
+   "start": 1479.818,
+   "dur": 6.693,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -2273,8 +2273,8 @@
   },
   {
    "id": "70a",
-   "start": 1479.261,
-   "dur": 6.6,
+   "start": 1486.511,
+   "dur": 6.5,
    "type": "say",
    "params": {
     "t": "NOT THE DOG. NOT ONE NAMED KILLING."
@@ -2282,19 +2282,19 @@
   },
   {
    "id": "70b",
-   "start": 1485.861,
-   "dur": 6.6,
+   "start": 1493.011,
+   "dur": 6.5,
    "type": "foot",
    "params": {
     "tag": "US SOLDIERS IN A LIBERATED CAMP · 1945"
    },
-   "media": "media/clips/gr_070b_DM_10713_1533cea8.mp4",
+   "media": "media/clips/gr_070b_DM_10650_04e9559c.mp4",
    "aspect": 1.333
   },
   {
    "id": "70c",
-   "start": 1492.461,
-   "dur": 6.6,
+   "start": 1499.511,
+   "dur": 6.5,
    "type": "photo",
    "params": {
     "closeup": "1"
@@ -2304,8 +2304,8 @@
   },
   {
    "id": "71a",
-   "start": 1499.061,
-   "dur": 6.103,
+   "start": 1506.011,
+   "dur": 6.004,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -2315,30 +2315,30 @@
   },
   {
    "id": "71b",
-   "start": 1505.164,
-   "dur": 6.103,
+   "start": 1512.015,
+   "dur": 6.004,
    "type": "foot",
    "params": {
     "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_071b_RV_1130_7e63e44e.mp4",
+   "media": "media/clips/gr_071b_RV_1130_ab21868c.mp4",
    "aspect": 1.333
   },
   {
    "id": "71c",
-   "start": 1511.268,
-   "dur": 6.103,
+   "start": 1518.018,
+   "dur": 6.004,
    "type": "foot",
    "params": {
     "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_071c_RV_1192_cb61968e.mp4",
+   "media": "media/clips/gr_071c_RV_1191_9e43829c.mp4",
    "aspect": 1.333
   },
   {
    "id": "72a",
-   "start": 1517.371,
-   "dur": 8.95,
+   "start": 1524.022,
+   "dur": 8.8,
    "type": "quote",
    "params": {
     "text": "Grese was a girl of only nineteen when she came to the appalling atmosphere of Auschwitz.",
@@ -2347,41 +2347,41 @@
   },
   {
    "id": "72b",
-   "start": 1526.321,
-   "dur": 8.95,
+   "start": 1532.822,
+   "dur": 8.8,
    "type": "foot",
    "params": {
     "tag": "HITLER YOUTH · 1930s"
    },
-   "media": "media/clips/gr_072b_PR_11130_a3b1ff45.mp4",
+   "media": "media/clips/gr_072b_PR_11130_0102c400.mp4",
    "aspect": 1.333
   },
   {
    "id": "73a",
-   "start": 1535.271,
-   "dur": 8.26,
+   "start": 1541.622,
+   "dur": 8.11,
    "type": "foot",
    "params": {
     "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_073a_RV_1240_49f60703.mp4",
+   "media": "media/clips/gr_073a_RV_1240_fa3c1c66.mp4",
    "aspect": 1.333
   },
   {
    "id": "73b",
-   "start": 1543.531,
-   "dur": 8.26,
+   "start": 1549.732,
+   "dur": 8.11,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_073b_YJ_5440_5ff062b2.mp4",
+   "media": "media/clips/gr_073b_YJ_5440_3e19df94.mp4",
    "aspect": 1.333
   },
   {
    "id": "74a",
-   "start": 1551.791,
-   "dur": 6.803,
+   "start": 1557.842,
+   "dur": 6.703,
    "type": "num",
    "params": {
     "n": "11",
@@ -2390,19 +2390,19 @@
   },
   {
    "id": "74b",
-   "start": 1558.594,
-   "dur": 6.803,
+   "start": 1564.545,
+   "dur": 6.703,
    "type": "foot",
    "params": {
     "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
    },
-   "media": "media/clips/gr_074b_RV_1324_411fc6ae.mp4",
+   "media": "media/clips/gr_074b_RV_1322_030fb690.mp4",
    "aspect": 1.333
   },
   {
    "id": "74c",
-   "start": 1565.398,
-   "dur": 6.803,
+   "start": 1571.249,
+   "dur": 6.703,
    "type": "say",
    "params": {
     "t": "THREE WOMEN AMONG THEM"
@@ -2410,8 +2410,8 @@
   },
   {
    "id": "75a",
-   "start": 1572.201,
-   "dur": 7.63,
+   "start": 1577.952,
+   "dur": 7.53,
    "type": "say",
    "params": {
     "t": "HILDE LOBAUER: 10 YEARS"
@@ -2419,8 +2419,8 @@
   },
   {
    "id": "75b",
-   "start": 1579.831,
-   "dur": 7.63,
+   "start": 1585.482,
+   "dur": 7.53,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -2430,8 +2430,8 @@
   },
   {
    "id": "75c",
-   "start": 1587.461,
-   "dur": 7.63,
+   "start": 1593.012,
+   "dur": 7.53,
    "type": "say",
    "params": {
     "t": "HERTA EHLERT: 15 YEARS"
@@ -2439,74 +2439,74 @@
   },
   {
    "id": "76a",
-   "start": 1595.091,
-   "dur": 8.62,
+   "start": 1600.542,
+   "dur": 8.47,
    "type": "foot",
    "params": {
     "tag": "NUREMBERG · NOVEMBER 1945"
    },
-   "media": "media/clips/gr_076a_EN_1002_e9ab4b58.mp4",
+   "media": "media/clips/gr_076a_EN_1002_3b8d515f.mp4",
    "aspect": 1.28
   },
   {
    "id": "76b",
-   "start": 1603.711,
-   "dur": 8.62,
+   "start": 1609.012,
+   "dur": 8.47,
    "type": "foot",
    "params": {
     "tag": "A US MILITARY COURT · DACHAU, 1945"
    },
-   "media": "media/clips/gr_076b_CRT_691_86b46420.mp4",
+   "media": "media/clips/gr_076b_CRT_689_9cae48b8.mp4",
    "aspect": 1.333
   },
   {
    "id": "77a",
-   "start": 1612.331,
-   "dur": 5.583,
+   "start": 1617.482,
+   "dur": 5.467,
    "type": "foot",
    "params": {
     "tag": "NUREMBERG · 20 NOVEMBER 1945"
    },
-   "media": "media/clips/gr_077a_EN_1175_ef109374.mp4",
+   "media": "media/clips/gr_077a_EN_1175_40f2948d.mp4",
    "aspect": 1.28
   },
   {
    "id": "77b",
-   "start": 1617.914,
-   "dur": 5.583,
+   "start": 1622.949,
+   "dur": 5.467,
    "type": "foot",
    "params": {
     "tag": "NUREMBERG · 20 NOVEMBER 1945"
    },
-   "media": "media/clips/gr_077b_EN_1232_7ebf7d67.mp4",
+   "media": "media/clips/gr_077b_EN_1231_97281498.mp4",
    "aspect": 1.28
   },
   {
    "id": "77c",
-   "start": 1623.498,
-   "dur": 5.583,
+   "start": 1628.415,
+   "dur": 5.467,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_077c_YJ_5680_4eb52b74.mp4",
+   "media": "media/clips/gr_077c_YJ_5680_7ba0af38.mp4",
    "aspect": 1.333
   },
   {
    "id": "78a",
-   "start": 1629.081,
-   "dur": 8.06,
+   "start": 1633.882,
+   "dur": 7.91,
    "type": "foot",
    "params": {
     "tag": "A CONFERENCE IN OCCUPIED GERMANY · 1947"
    },
-   "media": "media/clips/gr_078a_RV_180_04946fba.mp4",
+   "media": "media/clips/gr_078a_RV_180_17681617.mp4",
    "aspect": 1.333
   },
   {
    "id": "78b",
-   "start": 1637.141,
-   "dur": 8.06,
+   "start": 1641.792,
+   "dur": 7.91,
    "type": "say",
    "params": {
     "t": "SENTENCES CONFIRMED"
@@ -2514,30 +2514,30 @@
   },
   {
    "id": "79a",
-   "start": 1645.201,
-   "dur": 5.07,
+   "start": 1649.702,
+   "dur": 4.953,
    "type": "foot",
    "params": {
     "tag": "HAMELIN · 1945"
    },
-   "media": "media/clips/gr_079a_HAM_138_baad71e2.mp4",
+   "media": "media/clips/gr_079a_HAM_138_f15c299e.mp4",
    "aspect": 1.333
   },
   {
    "id": "79b",
-   "start": 1650.271,
-   "dur": 5.07,
+   "start": 1654.655,
+   "dur": 4.953,
    "type": "foot",
    "params": {
     "tag": "US TROOPS IN HAMELIN · MAY 1945"
    },
-   "media": "media/clips/gr_079b_HAM_700_04e62f1c.mp4",
+   "media": "media/clips/gr_079b_HAM_700_3a8c2cec.mp4",
    "aspect": 1.333
   },
   {
    "id": "79c",
-   "start": 1655.341,
-   "dur": 5.07,
+   "start": 1659.609,
+   "dur": 4.953,
    "type": "say",
    "params": {
     "t": "THE HANGMAN: ALBERT PIERREPOINT"
@@ -2545,8 +2545,8 @@
   },
   {
    "id": "80a",
-   "start": 1660.411,
-   "dur": 5.125,
+   "start": 1664.562,
+   "dur": 5.038,
    "type": "say",
    "params": {
     "t": "THURSDAY, 13 DECEMBER 1945"
@@ -2554,8 +2554,8 @@
   },
   {
    "id": "80b",
-   "start": 1665.536,
-   "dur": 5.125,
+   "start": 1669.599,
+   "dur": 5.038,
    "type": "say",
    "params": {
     "t": "09:34 · ELISABETH VOLKENRATH"
@@ -2563,8 +2563,8 @@
   },
   {
    "id": "80c",
-   "start": 1670.661,
-   "dur": 5.125,
+   "start": 1674.637,
+   "dur": 5.038,
    "type": "say",
    "params": {
     "t": "10:03 · IRMA GRESE"
@@ -2572,8 +2572,8 @@
   },
   {
    "id": "80d",
-   "start": 1675.786,
-   "dur": 5.125,
+   "start": 1679.674,
+   "dur": 5.038,
    "type": "say",
    "params": {
     "t": "10:38 · JUANA BORMANN"
@@ -2581,19 +2581,19 @@
   },
   {
    "id": "81a",
-   "start": 1680.911,
-   "dur": 8.84,
+   "start": 1684.712,
+   "dur": 8.69,
    "type": "foot",
    "params": {
     "tag": "US TROOPS IN HAMELIN · MAY 1945"
    },
-   "media": "media/clips/gr_081a_HAM_752_558ae58d.mp4",
+   "media": "media/clips/gr_081a_HAM_751_1667f931.mp4",
    "aspect": 1.333
   },
   {
    "id": "81b",
-   "start": 1689.751,
-   "dur": 8.84,
+   "start": 1693.402,
+   "dur": 8.69,
    "type": "say",
    "params": {
     "t": "A TIME. A NAME."
@@ -2601,19 +2601,19 @@
   },
   {
    "id": "82a",
-   "start": 1698.591,
-   "dur": 7.433,
+   "start": 1702.092,
+   "dur": 7.333,
    "type": "foot",
    "params": {
     "tag": "HAMELIN · MAY 1945"
    },
-   "media": "media/clips/gr_082a_HAM_860_ecc243e6.mp4",
+   "media": "media/clips/gr_082a_HAM_860_f29d10f0.mp4",
    "aspect": 1.333
   },
   {
    "id": "82b",
-   "start": 1706.024,
-   "dur": 7.433,
+   "start": 1709.425,
+   "dur": 7.333,
    "type": "say",
    "params": {
     "t": "1954: AM WEHL CEMETERY, HAMELIN"
@@ -2621,30 +2621,30 @@
   },
   {
    "id": "82c",
-   "start": 1713.458,
-   "dur": 7.433,
+   "start": 1716.759,
+   "dur": 7.333,
    "type": "foot",
    "params": {
     "tag": "HAMELIN · MAY 1945"
    },
-   "media": "media/clips/gr_082c_HAM_935_adf5b7e9.mp4",
+   "media": "media/clips/gr_082c_HAM_934_2fb97356.mp4",
    "aspect": 1.333
   },
   {
    "id": "83a",
-   "start": 1720.891,
-   "dur": 7.767,
+   "start": 1724.092,
+   "dur": 7.667,
    "type": "foot",
    "params": {
     "tag": "THE 45 ACCUSED · LÜNEBURG, 1945"
    },
-   "media": "media/clips/gr_083a_UN_4122_b18e716a.mp4",
+   "media": "media/clips/gr_083a_UN_4122_efaf235b.mp4",
    "aspect": 1.333
   },
   {
    "id": "83b",
-   "start": 1728.658,
-   "dur": 7.767,
+   "start": 1731.759,
+   "dur": 7.667,
    "type": "say",
    "params": {
     "t": "NOT FOR HER AGE. NOT FOR THE DOG."
@@ -2652,8 +2652,8 @@
   },
   {
    "id": "83c",
-   "start": 1736.424,
-   "dur": 7.767,
+   "start": 1739.425,
+   "dur": 7.667,
    "type": "photo",
    "params": {
     "tag": "LAW REPORTS OF TRIALS OF WAR CRIMINALS · VOL. II · UNWCC, 1947"
@@ -2663,41 +2663,41 @@
   },
   {
    "id": "84a",
-   "start": 1744.191,
-   "dur": 6.59,
+   "start": 1747.092,
+   "dur": 6.49,
    "type": "foot",
    "params": {
     "tag": "HITLER YOUTH · 1930s"
    },
-   "media": "media/clips/gr_084a_PR_11800_9b66c1b9.mp4",
+   "media": "media/clips/gr_084a_PR_11800_c44fa4f6.mp4",
    "aspect": 1.333
   },
   {
    "id": "84b",
-   "start": 1750.781,
-   "dur": 6.59,
+   "start": 1753.582,
+   "dur": 6.49,
    "type": "foot",
    "params": {
-    "tag": "SA MEN AT A NAZI RALLY · 1930s"
+    "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/gr_084b_NS_1280_b334e728.mp4",
+   "media": "media/clips/gr_084b_YJ_5953_dcde534b.mp4",
    "aspect": 1.333
   },
   {
    "id": "84c",
-   "start": 1757.371,
-   "dur": 6.59,
+   "start": 1760.072,
+   "dur": 6.49,
    "type": "foot",
    "params": {
     "tag": "A NAZI PARADE · 1930s"
    },
-   "media": "media/clips/gr_084c_PR_12040_4a0fce76.mp4",
+   "media": "media/clips/gr_084c_PR_12040_c74ff716.mp4",
    "aspect": 1.333
   },
   {
    "id": "85a",
-   "start": 1763.961,
-   "dur": 6.18,
+   "start": 1766.562,
+   "dur": 6.08,
    "type": "say",
    "params": {
     "t": "\"NEVER HAD THE COURAGE TO FIGHT\""
@@ -2705,8 +2705,8 @@
   },
   {
    "id": "85b",
-   "start": 1770.141,
-   "dur": 6.18,
+   "start": 1772.642,
+   "dur": 6.08,
    "type": "say",
    "params": {
     "t": "\"VERY SERIOUSLY AND VERY WELL\""
@@ -2714,8 +2714,8 @@
   },
   {
    "id": "85c",
-   "start": 1776.321,
-   "dur": 6.18,
+   "start": 1778.722,
+   "dur": 6.08,
    "type": "photo",
    "params": {},
    "media": "media/photos/gr_mug.jpg",
