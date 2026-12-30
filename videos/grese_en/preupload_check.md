@@ -93,4 +93,10 @@ This is the full rebuild after your retention feedback on the first cut (too muc
 - PASS. Project files (scripts, beats, plans, sources) are committed to the repository.
 
 ## QC (final file)
-- Pending: filled in after the render and encode.
+- PASS. File: 1920x1080 HEVC (hvc1) with AAC 48 kHz, 29:45 (1784.9 s), 181.8 MiB (190.6 MB). Decodes with no errors.
+- PASS. Loudness: -15.8 LUFS integrated, LRA 5.8 LU (target -16).
+- FLAG (minor): true peak -0.7 dBFS, a little above the -1.2 target. YouTube turns loud audio down, so it is very unlikely to clip, but it is noted here.
+- PASS. Black detection: no empty black. The five dark stretches (0:47, 3:55, 7:37, 13:30, 13:52) are typed quote cards on a black background.
+- PASS. Frame scan every 6 s (297 frames): nothing graphic, no slates, leaders or broadcaster logos. The burned-in "Himmler" caption in the 1930s film is still visible (FLAG above).
+- PASS. Subscribe overlays at about 0:52 and 26:40, with the bell click.
+- PASS. Archive sound: both Belsen clips play with subtitles (officer 9:04–10:13, doctor 10:29–11:14).
