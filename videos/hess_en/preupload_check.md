@@ -56,4 +56,10 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - PASS. Each chapter ends on an open question; five sound clips at 11:08, 12:18, 14:01, 15:41 and 24:09 re-hook the middle.
 
 ## QC (final file)
-QC_PLACEHOLDER
+- PASS. Length 29:53.5 (1,793.5 s): in your 27–32 min range, and 2:18 longer than the Höss video (27:35).
+- PASS. HEVC (hvc1) 1920x1080, two-pass, 190 MB (681 kbps); AAC 160 kbps, 48 kHz. Decodes with no errors.
+- PASS. Loudness −16.1 LUFS integrated, LRA 6.2 LU. FLAG: true peak −0.8 dBFS, 0.4 dB above the −1.2 target. YouTube normalises anyway; no audible clipping expected.
+- PASS. blackdetect (d=0.3, pix_th=0.08): 31 hits, all dark typed quote, date and number cards (checked against the contact sheets) plus the final fade.
+- PASS. Frames every 6 s (5 contact sheets, 299 frames) checked for slates, logos, stray reel text and repeats. None found.
+- PASS. Both subscribe calls (0:52 and 27:22) and the subtitles of all five sound clips are visible in the final frames.
+- FLAG: the second subscribe button briefly overlaps a Spandau photo caption (about 27:25).
