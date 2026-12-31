@@ -60,8 +60,13 @@ Checked against pre-upload-checklist.md. PASS = done and verified. FLAG = done, 
 - PASS. Paradox matching the thumbnail in the first 10 s.
 - FLAG: the title question starts at 0:21.2, about 1 s past the 0:20 target. Fixing it means re-recording the opening or shortening pauses, which you asked me not to do.
 - PASS. No archive sync in the first 2 minutes (first at 7:36).
-- PASS. Short subscribe call right after the hook (0:48), over moving film; the second at 24:30, about 3 minutes before the end.
+- PASS. Short subscribe call right after the hook (0:53, click 0:55, bell 0:57), over moving film; the second at 24:32 (click 24:34, bell 24:35), about 3 minutes before the end.
 - PASS. Re-hooks every 2–3 min (chapter-ending questions; the three sound clips at 7:36, 11:04 and 15:46).
 
 ## QC (final file)
-(filled in after the render)
+- PASS. Length 27:35 (1,655.2 s): in your 27–32 min range, and 2:10 shorter than the Grese video (29:45).
+- PASS. HEVC (hvc1) 1920x1080, two-pass, 190 MB; AAC 160 kbps, 48 kHz. Decodes with no errors.
+- PASS. Loudness −16.3 LUFS integrated, LRA 5.8 LU, true peak −1.0 dBFS.
+- PASS. blackdetect (d=0.3, pix_th=0.08): 37 hits. All but one are the dark typed quote and date cards. The other is a 0.4 s dark film frame inside the wife sound clip (11:18).
+- PASS. Frames every 6 s (5 contact sheets, 276 frames) checked for slates, logos, stray reel text and repeats. None found. A German warning sign in the Soviet Auschwitz film ("Vorsicht Lebensgefahr", 24:00) is part of the camp scene.
+- PASS. Both subscribe calls and the subtitles of all three sound clips (7:36, 11:04, 15:46) are visible in the final frames.
