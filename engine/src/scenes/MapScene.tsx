@@ -104,7 +104,7 @@ const VIEWS: Record<string, View> = {
   salo_1943: { box: [[6, 47.5], [16.5, 42]], hi: { "380": "#a3141c" }, pins: ["SALÒ", "VERONA", "MILAN"], title: "Italian Social Republic · 1943" },
   fossoli: { box: [[5, 53], [24, 40]], hi: { "380": "#a3141c", "616": "#5a1a1c" }, pins: ["FOSSOLI", "AUSCHWITZ"], routes: [["FOSSOLI", "AUSCHWITZ"]], title: "Fossoli · Auschwitz · 1944" },
   hess_flight: { box: [[-9, 59], [17, 46]], hi: { "276": "#a3141c", "826": "#5a4a3a" }, pins: ["AUGSBURG", "EAGLESHAM"],
-    lines: [[[10.85, 48.33], [7.1, 50.73], [5.2, 54.2], [2.5, 55.5], [-1.7, 55.6], [-4.28, 55.74]]], labels: [["NORTH SEA", 3.5, 56.6]], title: "10 May 1941" },
+    lines: [[[10.85, 48.33], [7.1, 50.73], [6.6, 53.6], [5.2, 56.3], [-1.7, 55.6], [-4.28, 55.74]]], labels: [["NORTH SEA", 3.5, 56.6]], title: "10 May 1941" },
   hess_scotland: { box: [[-7.5, 57.2], [-1, 54.6]], hi: { "826": "#5a4a3a" }, pins: ["EAGLESHAM"], labels: [["GLASGOW", -4.25, 56.0], ["DUNGAVEL HOUSE", -3.95, 55.5]], title: "Scotland · 10 May 1941, 11 p.m." },
   patagonia: { box: [[-76, -36], [-62, -46]], hi: { "032": "#3a3a3a" }, pins: ["ОСТРІВ УЕМУЛЬ"], title: "Патагонія" },
 };

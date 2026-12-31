@@ -99,6 +99,7 @@ Template 1 from your document (hook → setup → build → payoff → transitio
 | Mengele | S10 chase | H1 | title question | grave and skull (1985) | 27:40 |
 | Grese | S6-ish trial | H1/H2 | "So…?" → "Because…" | hanging | 29:45 |
 | Höss redo | S1 deep-dive | H1 | "So…?" → "Because…" | hanging | 27:35 |
+| Hess | S6 trial ("you are the judge") | H7 what-if | none (title idea inside the hook) | Spandau 1987, open question to the viewer | 29:53 |
 
 ## 7. Next five titles (researched; each with its spine, hook and ending, all different)
 Method, as before: well-known names with search demand, names woven into the title, under about 55 characters for mobile,
