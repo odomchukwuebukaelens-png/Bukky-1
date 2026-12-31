@@ -33,6 +33,7 @@ const P: Record<string, [number, number]> = {
   "MOSCOW": [37.6, 55.75], "MINSK": [27.56, 53.9], "TEL AVIV": [34.78, 32.08], "BIROBIDZHAN": [132.93, 48.79], "PRAGUE": [14.42, 50.09], "VALDAI": [33.24, 57.98],
   "ROME": [12.48, 41.89], "MILAN": [9.19, 45.46], "TURIN": [7.69, 45.07], "TRIESTE": [13.77, 45.65], "FLORENCE": [11.25, 43.77], "VENICE": [12.33, 45.44], "FERRARA": [11.62, 44.84], "NICE": [7.26, 43.70], "RAB": [14.76, 44.76], "THESSALONIKI": [22.94, 40.64], "ATHENS": [23.73, 37.98], "FERRAMONTI": [16.25, 39.57], "GIADO": [12.02, 31.96], "SALÒ": [10.52, 45.61], "VERONA": [10.99, 45.44], "FOSSOLI": [10.89, 44.79], "AUSCHWITZ": [19.20, 50.03], "ADDIS ABABA": [38.74, 9.03],
   "CRIMEA": [34.1, 44.95], "KYIV": [30.52, 50.45], "LONDON": [-0.13, 51.5], "NEW YORK": [-74.0, 40.71],
+  "AUGSBURG": [10.85, 48.33], "EAGLESHAM": [-4.28, 55.74], "DUNGAVEL": [-4.10, 55.64], "BERLIN": [13.4, 52.52], "NUREMBERG": [11.08, 49.45], "SPANDAU": [13.2, 52.53],
   "ШТЕТТІН": [14.55, 53.43], "ТРІЄСТ": [13.77, 45.65], "ЛОНДОН ": [-0.13, 51.5],
 };
 const EAST = ["643", "616", "203", "348", "642", "100", "804", "112", "233", "428", "440", "498", "008"];
@@ -102,6 +103,9 @@ const VIEWS: Record<string, View> = {
   libya_giado: { box: [[4, 43], [27, 28]], hi: { "380": "#a3141c", "434": "#5a1a1c" }, pins: ["GIADO", "ROME"], title: "Giado, Libya · 1942" },
   salo_1943: { box: [[6, 47.5], [16.5, 42]], hi: { "380": "#a3141c" }, pins: ["SALÒ", "VERONA", "MILAN"], title: "Italian Social Republic · 1943" },
   fossoli: { box: [[5, 53], [24, 40]], hi: { "380": "#a3141c", "616": "#5a1a1c" }, pins: ["FOSSOLI", "AUSCHWITZ"], routes: [["FOSSOLI", "AUSCHWITZ"]], title: "Fossoli · Auschwitz · 1944" },
+  hess_flight: { box: [[-9, 59], [17, 46]], hi: { "276": "#a3141c", "826": "#5a4a3a" }, pins: ["AUGSBURG", "EAGLESHAM"],
+    lines: [[[10.85, 48.33], [7.1, 50.73], [5.2, 54.2], [2.5, 55.5], [-1.7, 55.6], [-4.28, 55.74]]], labels: [["NORTH SEA", 3.5, 56.6]], title: "10 May 1941" },
+  hess_scotland: { box: [[-7.5, 57.2], [-1, 54.6]], hi: { "826": "#5a4a3a" }, pins: ["EAGLESHAM"], labels: [["GLASGOW", -4.25, 56.0], ["DUNGAVEL HOUSE", -3.95, 55.5]], title: "Scotland · 10 May 1941, 11 p.m." },
   patagonia: { box: [[-76, -36], [-62, -46]], hi: { "032": "#3a3a3a" }, pins: ["ОСТРІВ УЕМУЛЬ"], title: "Патагонія" },
 };
 

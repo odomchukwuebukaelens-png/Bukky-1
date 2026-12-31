@@ -1,2809 +1,3219 @@
 {
- "total": 1655.155,
+ "total": 1793.471,
  "vo": "audio/vo.mp3",
  "scenes": [
   {
    "id": "0a",
    "start": 0.0,
-   "dur": 3.614,
+   "dur": 3.957,
    "type": "foot",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_000a_A_1120_150221f8.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_000a_CU_1930_7cdefc74.mp4",
+   "aspect": 1.458
   },
   {
    "id": "0b",
-   "start": 3.614,
-   "dur": 4.517,
+   "start": 3.957,
+   "dur": 3.957,
    "type": "foot",
    "params": {
-    "tag": "RUDOLF HÖSS IN THE WITNESS BOX · NUREMBERG, 15 APRIL 1946"
+    "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_000b_U74_568_dbf82126.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_000b_H27_840_29b6cd27.mp4",
+   "aspect": 1.468
   },
   {
    "id": "0c",
-   "start": 8.131,
-   "dur": 4.517,
-   "type": "photo",
-   "params": {},
-   "media": "media/photos/hs_cell1.jpg",
-   "aspect": 1.268
+   "start": 7.915,
+   "dur": 5.441,
+   "type": "title",
+   "params": {
+    "a": "THE DAY RUDOLF HESS TOLD",
+    "b": "NUREMBERG HE WAS FAKING"
+   }
   },
   {
    "id": "0d",
-   "start": 12.648,
-   "dur": 4.517,
-   "type": "say",
+   "start": 13.356,
+   "dur": 4.947,
+   "type": "foot",
    "params": {
-    "t": "\"I AM ENTIRELY NORMAL.\""
-   }
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_000d_CU_1130_c4203f26.mp4",
+   "aspect": 1.458
   },
   {
    "id": "0e",
-   "start": 17.165,
-   "dur": 4.065,
-   "type": "photo",
+   "start": 18.303,
+   "dur": 4.947,
+   "type": "foot",
    "params": {
-    "cap": "GILBERT TALKS WITH THE DEFENDANTS",
-    "orig": "Nuremberg, 1946",
-    "sub": "US National Archives"
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/photos/hs_gil2.jpg",
-   "aspect": 1.247
+   "media": "media/clips/he_000e_H27_1040_36ad6fdf.mp4",
+   "aspect": 1.475
   },
   {
    "id": "1a",
-   "start": 21.23,
-   "dur": 6.375,
-   "type": "title",
+   "start": 23.25,
+   "dur": 3.473,
+   "type": "foot",
    "params": {
-    "a": "WHAT RUDOLF HÖSS TOLD",
-    "b": "THE NUREMBERG PSYCHOLOGIST"
-   }
+    "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_001a_H27_45_029080e6.mp4",
+   "aspect": 1.468
   },
   {
    "id": "1b",
-   "start": 27.605,
-   "dur": 3.825,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_001b_C50_200_ee34aeea.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "2a",
-   "start": 31.43,
-   "dur": 5.427,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_002a_A_440_a8d2fabe.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "2b",
-   "start": 36.857,
-   "dur": 5.427,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_002b_A_2880_18871ae6.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "2c",
-   "start": 42.283,
-   "dur": 5.427,
-   "type": "quote",
-   "params": {
-    "text": "...in a quiet, apathetic, matter-of-fact tone of voice.",
-    "who": "G. M. Gilbert, Nuremberg Diary"
-   }
-  },
-  {
-   "id": "3a",
-   "start": 47.71,
-   "dur": 6.62,
-   "type": "foot",
-   "params": {
-    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_003a_PJ_3000_4ea4731a.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "3b",
-   "start": 54.33,
-   "dur": 6.62,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM FROM THE GALLERY · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_003b_C71_200_d9d33f4d.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "4a",
-   "start": 60.95,
-   "dur": 5.332,
+   "start": 26.723,
+   "dur": 3.473,
    "type": "photo",
    "params": {
     "cap": "DR. GUSTAVE GILBERT (RIGHT) AT THE DOCK",
     "orig": "Nuremberg, 1946",
     "sub": "US National Archives"
    },
-   "media": "media/photos/hs_gil1.jpg",
+   "media": "media/photos/he_gil1.jpg",
    "aspect": 1.257
   },
   {
-   "id": "4b",
-   "start": 66.282,
-   "dur": 5.332,
+   "id": "1c",
+   "start": 30.197,
+   "dur": 3.473,
    "type": "foot",
    "params": {
-    "tag": "THE PRESS AND PUBLIC GALLERY · NUREMBERG, APRIL 1946"
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_004b_C70_1700_43b078e1.mp4",
+   "media": "media/clips/he_001c_CU_2720_9bf1abc6.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "2a",
+   "start": 33.67,
+   "dur": 3.866,
+   "type": "foot",
+   "params": {
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_002a_H27_1925_04416f76.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "2b",
+   "start": 37.536,
+   "dur": 3.093,
+   "type": "say",
+   "params": {
+    "t": "YOU ARE THE JUDGE"
+   }
+  },
+  {
+   "id": "2c",
+   "start": 40.628,
+   "dur": 3.866,
+   "type": "foot",
+   "params": {
+    "tag": "THE PRESS AND PUBLIC GALLERY · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_002c_C70_1700_a8f5d725.mp4",
    "aspect": 1.333
   },
   {
-   "id": "4c",
-   "start": 71.614,
-   "dur": 5.332,
-   "type": "photo",
-   "params": {
-    "cap": "GILBERT (RIGHT) AT THE DOCK",
-    "orig": "Nuremberg, 1946",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_gil3.jpg",
-   "aspect": 1.243
-  },
-  {
-   "id": "4d",
-   "start": 76.946,
-   "dur": 5.332,
-   "type": "foot",
-   "params": {
-    "tag": "AT WORK IN THE COURTROOM · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_004d_C70_4300_e930c45c.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "4e",
-   "start": 82.278,
-   "dur": 5.332,
-   "type": "foot",
-   "params": {
-    "tag": "DEFENCE COUNSEL · NUREMBERG, 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_004e_U74_900_f9faa256.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "5a",
-   "start": 87.61,
-   "dur": 4.9,
-   "type": "photo",
-   "params": {
-    "cap": "THE CELL BLOCK, NUREMBERG PRISON",
-    "orig": "1945-46",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_cell4.jpg",
-   "aspect": 1.261
-  },
-  {
-   "id": "5b",
-   "start": 92.51,
-   "dur": 4.9,
-   "type": "photo",
-   "params": {
-    "cap": "A GUARD AT A CELL DOOR",
-    "orig": "Nuremberg prison, 1945-46",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_celldoor.jpg",
-   "aspect": 0.782
-  },
-  {
-   "id": "6a",
-   "start": 97.41,
-   "dur": 5.067,
+   "id": "2d",
+   "start": 44.494,
+   "dur": 3.866,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
    },
-   "media": "media/clips/hs_006a_U75_3680_855655a9.mp4",
+   "media": "media/clips/he_002d_A58_560_5ff01ae8.mp4",
    "aspect": 1.333
+  },
+  {
+   "id": "3a",
+   "start": 48.36,
+   "dur": 6.545,
+   "type": "foot",
+   "params": {
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
+   },
+   "media": "media/clips/he_003a_PJ_3000_4d0fa736.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "3b",
+   "start": 54.905,
+   "dur": 6.545,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · NOVEMBER 1945"
+   },
+   "media": "media/clips/he_003b_EN_1002_4ba07883.mp4",
+   "aspect": 1.28
+  },
+  {
+   "id": "4a",
+   "start": 61.45,
+   "dur": 7.06,
+   "type": "quote",
+   "params": {
+    "text": "The Defendant Hess is capable of standing his trial at the present time.",
+    "who": "The Tribunal's ruling, 1 December 1945"
+   }
+  },
+  {
+   "id": "4b",
+   "start": 68.51,
+   "dur": 7.06,
+   "type": "foot",
+   "params": {
+    "tag": "THE BENCH · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_004b_F09_1805_5569fed8.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "4c",
+   "start": 75.57,
+   "dur": 7.06,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN AIRCRAFT IN FLIGHT · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_004c_BOB_8760_03e6ab70.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "5a",
+   "start": 82.63,
+   "dur": 7.605,
+   "type": "map",
+   "params": {
+    "v": "hess_flight"
+   }
+  },
+  {
+   "id": "5b",
+   "start": 90.235,
+   "dur": 5.432,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN AIRCRAFT · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_005b_BOB_7260_dc8dc01e.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "5c",
+   "start": 95.668,
+   "dur": 5.432,
+   "type": "foot",
+   "params": {
+    "tag": "IN FLIGHT · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_005c_BOB_9000_aef18ee8.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "6a",
+   "start": 101.1,
+   "dur": 5.36,
+   "type": "foot",
+   "params": {
+    "tag": "THE BRITISH COAST · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_006a_BOB_10800_1911dea5.mp4",
+   "aspect": 1.309
   },
   {
    "id": "6b",
-   "start": 102.477,
-   "dur": 5.067,
+   "start": 106.46,
+   "dur": 5.36,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
+    "tag": "RAF FIGHTER PILOTS SCRAMBLE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/hs_006b_U75_4480_74b8740b.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_006b_BOB_7920_aaf9a825.mp4",
+   "aspect": 1.309
   },
   {
    "id": "6c",
-   "start": 107.543,
-   "dur": 5.067,
+   "start": 111.819,
+   "dur": 6.431,
+   "type": "map",
+   "params": {
+    "v": "hess_scotland"
+   }
+  },
+  {
+   "id": "6d",
+   "start": 118.25,
+   "dur": 5.36,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
+    "tag": "THE BRITISH COUNTRYSIDE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/hs_006c_C70_800_6d1e4661.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_006d_BOB_10220_65c1fe0c.mp4",
+   "aspect": 1.309
   },
   {
    "id": "7a",
-   "start": 112.61,
-   "dur": 7.96,
-   "type": "quote",
+   "start": 123.61,
+   "dur": 5.843,
+   "type": "foot",
    "params": {
-    "text": "Technically? That wasn't so hard.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
+    "tag": "THE BRITISH COUNTRYSIDE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_007a_BOB_6060_c4499063.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "7b",
+   "start": 129.453,
+   "dur": 3.214,
+   "type": "say",
+   "params": {
+    "t": "\"HAUPTMANN ALFRED HORN\""
    }
+  },
+  {
+   "id": "7c",
+   "start": 132.667,
+   "dur": 5.843,
+   "type": "foot",
+   "params": {
+    "tag": "BRITAIN · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_007c_BOB_6180_7b143fd6.mp4",
+   "aspect": 1.379
   },
   {
    "id": "8a",
-   "start": 120.57,
-   "dur": 4.613,
+   "start": 138.51,
+   "dur": 5.969,
    "type": "photo",
    "params": {
-    "cap": "BIRKENAU FROM THE AIR",
-    "orig": "Allied reconnaissance photograph, 1944",
-    "sub": "US National Archives"
+    "cap": "RUDOLF HESS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US Army Signal Corps film (frame), USHMM RG-60.0006",
+    "closeup": "1"
    },
-   "media": "media/photos/hs_aer904.jpg",
-   "aspect": 1.215
+   "media": "media/photos/he_h125.jpg",
+   "aspect": 1.481
   },
   {
    "id": "8b",
-   "start": 125.183,
-   "dur": 4.613,
-   "type": "foot",
+   "start": 144.479,
+   "dur": 3.283,
+   "type": "say",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_008b_A_495_3b1c1e46.mp4",
-   "aspect": 1.331
+    "t": "\"A MISSION OF HUMANITY\""
+   }
   },
   {
    "id": "8c",
-   "start": 129.797,
-   "dur": 4.613,
+   "start": 147.761,
+   "dur": 5.969,
    "type": "foot",
    "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "tag": "THE BRITISH COAST · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/hs_008c_A_2935_0809f397.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_008c_BOB_6780_d4395418.mp4",
+   "aspect": 1.309
   },
   {
    "id": "9a",
-   "start": 134.41,
-   "dur": 5.947,
-   "type": "quote",
+   "start": 153.73,
+   "dur": 8.384,
+   "type": "foot",
    "params": {
-    "text": "The killing itself took the least time.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
+    "tag": "BRITAIN · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_009a_BOB_4040_9043c86a.mp4",
+   "aspect": 1.309
   },
   {
    "id": "9b",
-   "start": 140.357,
-   "dur": 5.947,
-   "type": "foot",
+   "start": 162.114,
+   "dur": 4.611,
+   "type": "say",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_009b_A_543_e5e85acc.mp4",
-   "aspect": 1.331
+    "t": "A PLOT TO POISON HIM"
+   }
   },
   {
    "id": "9c",
-   "start": 146.303,
-   "dur": 5.947,
+   "start": 166.726,
+   "dur": 8.384,
    "type": "foot",
    "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_009c_A_2983_2d93f66c.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_009c_CU_3300_4906fb03.mp4",
+   "aspect": 1.458
   },
   {
    "id": "10a",
-   "start": 152.25,
-   "dur": 5.847,
+   "start": 175.11,
+   "dur": 6.192,
    "type": "foot",
    "params": {
-    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
+    "tag": "NAZI PARTY RALLY, NUREMBERG · 1930s"
    },
-   "media": "media/clips/hs_010a_A_950_87f3277f.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_010a_NS_960_6ee812bf.mp4",
+   "aspect": 1.333
   },
   {
    "id": "10b",
-   "start": 158.097,
-   "dur": 5.847,
-   "type": "num",
-   "params": {
-    "n": "2,500,000",
-    "s": "THE NUMBER HE GAVE GILBERT"
-   }
-  },
-  {
-   "id": "10c",
-   "start": 163.943,
-   "dur": 5.847,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_010c_A_1157_32e2a33a.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "11a",
-   "start": 169.79,
-   "dur": 5.8,
-   "type": "foot",
-   "params": {
-    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_011a_A_2320_604ba438.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "11b",
-   "start": 175.59,
-   "dur": 5.8,
-   "type": "foot",
-   "params": {
-    "tag": "SS AND ARMY UNITS · 1930s"
-   },
-   "media": "media/clips/hs_011b_NS_7000_79dbd473.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "11c",
-   "start": 181.39,
-   "dur": 5.8,
-   "type": "foot",
-   "params": {
-    "tag": "NAZI PARTY RALLY, NUREMBERG · 1930s"
-   },
-   "media": "media/clips/hs_011c_NS_960_d6e5d149.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "12a",
-   "start": 187.19,
-   "dur": 3.801,
-   "type": "foot",
-   "params": {
-    "tag": "HEINRICH HIMMLER, HEAD OF THE SS"
-   },
-   "media": "media/clips/hs_012a_NS_6902_2eabaee9.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "12b",
-   "start": 190.991,
-   "dur": 5.43,
-   "type": "foot",
-   "params": {
-    "tag": "NAZI PARTY RALLY, NUREMBERG · 1930s"
-   },
-   "media": "media/clips/hs_012b_NS_1019_f4c1a332.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "12c",
-   "start": 196.421,
-   "dur": 5.43,
-   "type": "quote",
-   "params": {
-    "text": "You now have the hard job of carrying this out.",
-    "who": "Himmler, as Höss recalled it to Gilbert"
-   }
-  },
-  {
-   "id": "12d",
-   "start": 201.85,
-   "dur": 5.43,
-   "type": "foot",
-   "params": {
-    "tag": "THE SS · 1930s"
-   },
-   "media": "media/clips/hs_012d_YJ_4880_b2c82980.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "13a",
-   "start": 207.28,
-   "dur": 5.683,
-   "type": "quote",
-   "params": {
-    "text": "I could only say Jawohl!",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
-  },
-  {
-   "id": "13b",
-   "start": 212.963,
-   "dur": 5.683,
-   "type": "foot",
-   "params": {
-    "tag": "THE SS · 1930s"
-   },
-   "media": "media/clips/hs_013b_YJ_4935_6716329b.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "13c",
-   "start": 218.647,
-   "dur": 5.683,
+   "start": 181.302,
+   "dur": 6.192,
    "type": "foot",
    "params": {
     "tag": "GERMAN OFFICERS · 1930s"
    },
-   "media": "media/clips/hs_013c_NS_7380_9c93de09.mp4",
+   "media": "media/clips/he_010b_NS_7380_d7f7294d.mp4",
    "aspect": 1.333
   },
   {
+   "id": "10c",
+   "start": 187.494,
+   "dur": 3.406,
+   "type": "say",
+   "params": {
+    "t": "\"DELUDED\" · \"DERANGED\""
+   }
+  },
+  {
+   "id": "11a",
+   "start": 190.9,
+   "dur": 4.827,
+   "type": "foot",
+   "params": {
+    "tag": "NAZI SUPPORTERS · GERMANY, EARLY 1930s"
+   },
+   "media": "media/clips/he_011a_PR_4800_25dd3753.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "11b",
+   "start": 195.727,
+   "dur": 4.827,
+   "type": "quote",
+   "params": {
+    "text": "such a fool",
+    "who": "Goebbels's diary, May 1941, on public opinion"
+   }
+  },
+  {
+   "id": "11c",
+   "start": 200.553,
+   "dur": 4.827,
+   "type": "foot",
+   "params": {
+    "tag": "NAZI PARTY RALLY · 1930s"
+   },
+   "media": "media/clips/he_011c_YJ_5440_7c0e51f8.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "12a",
+   "start": 205.38,
+   "dur": 6.214,
+   "type": "foot",
+   "params": {
+    "tag": "SS AND ARMY UNITS · 1930s"
+   },
+   "media": "media/clips/he_012a_NS_7000_ec69cb61.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "12b",
+   "start": 211.594,
+   "dur": 3.418,
+   "type": "say",
+   "params": {
+    "t": "10 MAY 1941 · 10 DAYS AFTER THE DATE WAS SET FOR 22 JUNE"
+   }
+  },
+  {
+   "id": "12c",
+   "start": 215.012,
+   "dur": 6.214,
+   "type": "foot",
+   "params": {
+    "tag": "THE REICHSTAG, BERLIN · 1930s"
+   },
+   "media": "media/clips/he_012c_PR_7200_e9c56f25.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "12d",
+   "start": 221.226,
+   "dur": 6.214,
+   "type": "foot",
+   "params": {
+    "tag": "NAZI PARTY RALLY · 1930s"
+   },
+   "media": "media/clips/he_012d_YJ_5680_2e1120f0.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "13a",
+   "start": 227.44,
+   "dur": 4.871,
+   "type": "foot",
+   "params": {
+    "tag": "THE BRITISH COUNTRYSIDE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_013a_BOB_10275_e24bb6be.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "13b",
+   "start": 232.311,
+   "dur": 2.679,
+   "type": "say",
+   "params": {
+    "t": "CAMP Z · MYTCHETT PLACE, SURREY"
+   }
+  },
+  {
+   "id": "13c",
+   "start": 234.989,
+   "dur": 4.871,
+   "type": "num",
+   "params": {
+    "n": "150",
+    "s": "SOLDIERS, ONE PRISONER"
+   }
+  },
+  {
    "id": "14a",
-   "start": 224.33,
-   "dur": 5.613,
+   "start": 239.86,
+   "dur": 7.129,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_014a_CU_3760_90a6c25b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "14b",
+   "start": 246.989,
+   "dur": 3.921,
+   "type": "say",
+   "params": {
+    "t": "NO NEWSPAPERS · NO RADIO"
+   }
+  },
+  {
+   "id": "14c",
+   "start": 250.911,
+   "dur": 7.129,
+   "type": "foot",
+   "params": {
+    "tag": "THE BRITISH COUNTRYSIDE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_014c_BOB_6119_c082789e.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "15a",
+   "start": 258.04,
+   "dur": 3.543,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_015a_CU_4400_f316932c.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "15b",
+   "start": 261.583,
+   "dur": 2.834,
+   "type": "say",
+   "params": {
+    "t": "MAJOR FRANK FOLEY, MI6"
+   }
+  },
+  {
+   "id": "15c",
+   "start": 264.417,
+   "dur": 3.543,
+   "type": "foot",
+   "params": {
+    "tag": "BRITAIN · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
+   },
+   "media": "media/clips/he_015c_BOB_6239_8b452ac2.mp4",
+   "aspect": 1.309
+  },
+  {
+   "id": "16a",
+   "start": 267.96,
+   "dur": 6.863,
    "type": "photo",
    "params": {
     "cap": "A CELL IN THE NUREMBERG PRISON",
     "orig": "1945-46",
     "sub": "US National Archives"
    },
-   "media": "media/photos/hs_cell2.jpg",
-   "aspect": 1.257
+   "media": "media/photos/he_cell1.jpg",
+   "aspect": 1.268
   },
   {
-   "id": "14b",
-   "start": 229.943,
-   "dur": 5.613,
-   "type": "quote",
+   "id": "16b",
+   "start": 274.823,
+   "dur": 3.775,
+   "type": "say",
    "params": {
-    "text": "Guess you cannot understand our world.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
+    "t": "\"A SECRET FORCE\""
    }
   },
   {
-   "id": "14c",
-   "start": 235.557,
-   "dur": 5.613,
+   "id": "16c",
+   "start": 278.597,
+   "dur": 6.863,
    "type": "foot",
    "params": {
-    "tag": "A NAZI CONCENTRATION CAMP · 1930s"
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_014c_NS_6822_f96196e9.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_016c_CU_2440_cedc807a.mp4",
+   "aspect": 1.458
   },
   {
-   "id": "15a",
-   "start": 241.17,
-   "dur": 5.053,
+   "id": "17a",
+   "start": 285.46,
+   "dur": 5.243,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_017a_CU_2756_52c32f1e.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "17b",
+   "start": 290.703,
+   "dur": 5.243,
+   "type": "photo",
+   "params": {
+    "cap": "RUDOLF HESS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US Army Signal Corps film (frame), USHMM RG-60.0006",
+    "closeup": "1"
+   },
+   "media": "media/photos/he_h255.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "17c",
+   "start": 295.947,
+   "dur": 5.243,
+   "type": "foot",
+   "params": {
+    "tag": "HERMANN GÖRING · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_017c_CU_290_a4d19884.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "18a",
+   "start": 301.19,
+   "dur": 3.615,
+   "type": "say",
+   "params": {
+    "t": "16 JUNE 1942"
+   }
+  },
+  {
+   "id": "18b",
+   "start": 304.805,
+   "dur": 6.573,
    "type": "photo",
    "params": {
     "cap": "THE CELL BLOCK, NUREMBERG PRISON",
     "orig": "1945-46",
     "sub": "US National Archives"
    },
-   "media": "media/photos/hs_cell3.jpg",
+   "media": "media/photos/he_cell3.jpg",
    "aspect": 1.289
   },
   {
-   "id": "15b",
-   "start": 246.223,
-   "dur": 5.053,
-   "type": "foot",
-   "params": {
-    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_015b_PJ_4200_dcdfba53.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "15c",
-   "start": 251.277,
-   "dur": 5.053,
-   "type": "photo",
-   "params": {
-    "cap": "A GUARD CHECKS A CELL",
-    "orig": "Nuremberg prison, 1946",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_guard2.jpg",
-   "aspect": 0.807
-  },
-  {
-   "id": "16a",
-   "start": 256.33,
-   "dur": 4.685,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_016a_U75_160_08aae0b9.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "16b",
-   "start": 261.015,
-   "dur": 4.685,
-   "type": "quote",
-   "params": {
-    "text": "That just didn't enter into it.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
-  },
-  {
-   "id": "17a",
-   "start": 265.7,
-   "dur": 5.493,
-   "type": "foot",
-   "params": {
-    "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
-   },
-   "media": "media/clips/hs_017a_U75_3732_6c8bbac4.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "17b",
-   "start": 271.193,
-   "dur": 5.493,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK, A US GUARD BESIDE IT · APRIL 1946"
-   },
-   "media": "media/clips/hs_017b_C71_4200_786a9ac0.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "17c",
-   "start": 276.687,
-   "dur": 5.493,
-   "type": "foot",
-   "params": {
-    "tag": "THE GALLERY · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_017c_C70_2350_eebaaa0e.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "18a",
-   "start": 282.18,
-   "dur": 5.033,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_018a_U75_4700_b6221264.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "18b",
-   "start": 287.213,
-   "dur": 5.033,
-   "type": "quote",
-   "params": {
-    "text": "Of course, somebody else would have done it anyway.",
-    "who": "Hermann Göring, to Gilbert"
-   }
-  },
-  {
    "id": "18c",
-   "start": 292.247,
-   "dur": 5.033,
+   "start": 311.377,
+   "dur": 6.573,
    "type": "foot",
    "params": {
-    "tag": "DEFENCE COUNSEL · NUREMBERG, 15 APRIL 1946"
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_018c_U74_1090_5c1b63aa.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_018c_CU_3385_0861af37.mp4",
+   "aspect": 1.458
   },
   {
    "id": "19a",
-   "start": 297.28,
-   "dur": 4.427,
+   "start": 317.95,
+   "dur": 7.694,
    "type": "foot",
    "params": {
-    "tag": "A GERMAN CITY · 1940s"
+    "tag": "THE SEA · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/hs_019a_HIG_1600_3260dfa5.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_019a_BOB_1100_1412aade.mp4",
+   "aspect": 1.309
   },
   {
    "id": "19b",
-   "start": 301.707,
-   "dur": 4.427,
-   "type": "foot",
+   "start": 325.644,
+   "dur": 4.232,
+   "type": "say",
    "params": {
-    "tag": "FARM WORK IN GERMANY · 1930s"
-   },
-   "media": "media/clips/hs_019b_YJ_2060_c260476c.mp4",
-   "aspect": 1.333
+    "t": "MAINDIFF COURT, WALES · 1942–1945"
+   }
   },
   {
    "id": "19c",
-   "start": 306.133,
-   "dur": 4.427,
+   "start": 329.876,
+   "dur": 7.694,
    "type": "foot",
    "params": {
-    "tag": "A VILLAGE IN GERMANY · 1930s"
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_019c_YJ_1360_3b1747b3.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_019c_CU_3832_1341df28.mp4",
+   "aspect": 1.458
   },
   {
    "id": "20a",
-   "start": 310.56,
-   "dur": 5.223,
-   "type": "foot",
+   "start": 337.57,
+   "dur": 2.692,
+   "type": "say",
    "params": {
-    "tag": "THE GERMAN COUNTRYSIDE · 1930s"
-   },
-   "media": "media/clips/hs_020a_HIG_200_6c96aeee.mp4",
-   "aspect": 1.331
+    "t": "THE CASE FOR MADNESS"
+   }
   },
   {
    "id": "20b",
-   "start": 315.783,
-   "dur": 5.223,
+   "start": 340.262,
+   "dur": 4.894,
    "type": "foot",
    "params": {
-    "tag": "FARM WORK IN GERMANY · 1930s"
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_020b_YJ_2105_c509420e.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_020b_CU_705_079b1d76.mp4",
+   "aspect": 1.458
   },
   {
    "id": "20c",
-   "start": 321.007,
-   "dur": 5.223,
+   "start": 345.156,
+   "dur": 4.894,
    "type": "foot",
    "params": {
-    "tag": "GERMANY · 1930s"
+    "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/hs_020c_YJ_6420_6b880497.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_020c_F76_760_4f1c5bd9.mp4",
+   "aspect": 1.455
   },
   {
    "id": "21a",
-   "start": 326.23,
-   "dur": 5.874,
-   "type": "foot",
+   "start": 350.05,
+   "dur": 2.571,
+   "type": "say",
    "params": {
-    "tag": "ALLIED INTERROGATIONS · 1945"
-   },
-   "media": "media/clips/hs_021a_DM_6480_799aa0db.mp4",
-   "aspect": 1.333
+    "t": "THE CASE FOR FAKING"
+   }
   },
   {
    "id": "21b",
-   "start": 332.104,
-   "dur": 5.874,
-   "type": "foot",
+   "start": 352.621,
+   "dur": 4.675,
+   "type": "quote",
    "params": {
-    "tag": "US TROOPS IN GERMANY · 1945"
-   },
-   "media": "media/clips/hs_021b_POW_276_fd506f37.mp4",
-   "aspect": 1.333
+    "text": "...he wrote that he was simulating his amnesia.",
+    "who": "Soviet and French medical report, November 1945 (on his time in England)"
+   }
   },
   {
    "id": "21c",
-   "start": 337.978,
-   "dur": 4.112,
-   "type": "say",
+   "start": 357.295,
+   "dur": 4.675,
+   "type": "foot",
    "params": {
-    "t": "HANNS ALEXANDER · BRITISH ARMY"
-   }
+    "tag": "THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_021c_U75_4480_a4d01ca6.mp4",
+   "aspect": 1.333
   },
   {
    "id": "22a",
-   "start": 342.09,
-   "dur": 6.73,
+   "start": 361.97,
+   "dur": 5.325,
    "type": "foot",
    "params": {
-    "tag": "A GERMAN CITY · 1940s"
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_022a_HIG_1645_6690c4e4.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_022a_CU_4436_70123a4b.mp4",
+   "aspect": 1.458
   },
   {
    "id": "22b",
-   "start": 348.82,
-   "dur": 6.73,
-   "type": "foot",
-   "params": {
-    "tag": "GERMAN PRISONERS IN A US ARMY CAMP · 1945"
-   },
-   "media": "media/clips/hs_022b_POW_3350_ff0456eb.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "23a",
-   "start": 355.55,
-   "dur": 5.72,
-   "type": "foot",
-   "params": {
-    "tag": "A GERMAN MARKET TOWN · 1930s"
-   },
-   "media": "media/clips/hs_023a_YJ_6482_a940f809.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "23b",
-   "start": 361.27,
-   "dur": 5.72,
+   "start": 367.295,
+   "dur": 2.929,
    "type": "say",
    "params": {
-    "t": "GOTTRUPEL · 11 MARCH 1946"
+    "t": "THE GENEVA CONVENTIONS"
    }
   },
   {
-   "id": "23c",
-   "start": 366.99,
-   "dur": 5.72,
+   "id": "22c",
+   "start": 370.225,
+   "dur": 5.325,
    "type": "foot",
    "params": {
-    "tag": "FARM WORK IN GERMANY · 1930s"
+    "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_023c_YJ_2159_375dcfe7.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_022c_CU_840_2fdf802f.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "23a",
+   "start": 375.55,
+   "dur": 2.778,
+   "type": "say",
+   "params": {
+    "t": "4 FEBRUARY 1945"
+   }
+  },
+  {
+   "id": "23b",
+   "start": 378.328,
+   "dur": 5.051,
+   "type": "photo",
+   "params": {
+    "cap": "A CELL IN THE NUREMBERG PRISON",
+    "orig": "1945-46",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/he_cell2.jpg",
+   "aspect": 1.257
+  },
+  {
+   "id": "23c",
+   "start": 383.379,
+   "dur": 5.051,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_023c_CU_2810_e7c3b861.mp4",
+   "aspect": 1.458
   },
   {
    "id": "24a",
-   "start": 372.71,
-   "dur": 5.595,
+   "start": 388.43,
+   "dur": 5.053,
    "type": "foot",
    "params": {
-    "tag": "GERMAN PRISONERS IN A US ARMY CAMP · 1945"
+    "tag": "NUREMBERG · 20 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_024a_POW_3418_73d6f1a9.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_024a_EN_1175_9f06c8f1.mp4",
+   "aspect": 1.28
   },
   {
    "id": "24b",
-   "start": 378.305,
-   "dur": 5.595,
+   "start": 393.483,
+   "dur": 5.053,
    "type": "foot",
    "params": {
-    "tag": "ALLIED INTERROGATIONS · 1945"
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
    },
-   "media": "media/clips/hs_024b_DM_6540_2ab86b59.mp4",
+   "media": "media/clips/he_024b_PJ_4200_8e600b32.mp4",
    "aspect": 1.333
   },
   {
    "id": "24c",
-   "start": 383.9,
-   "dur": 5.595,
-   "type": "foot",
+   "start": 398.537,
+   "dur": 5.053,
+   "type": "photo",
    "params": {
-    "tag": "GERMAN PRISONERS IN A US ARMY CAMP · 1945"
+    "cap": "RUDOLF HESS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US Army Signal Corps film (frame), USHMM RG-60.0006",
+    "closeup": "1"
    },
-   "media": "media/clips/hs_024c_POW_3476_bc2488cb.mp4",
-   "aspect": 1.333
+   "media": "media/photos/he_h74.jpg",
+   "aspect": 1.481
   },
   {
    "id": "25a",
-   "start": 389.495,
-   "dur": 6.55,
-   "type": "foot",
-   "params": {
-    "tag": "ALLIED OFFICERS IN A LIBERATED CAMP · 1945"
-   },
-   "media": "media/clips/hs_025a_DM_2720_fce71bca.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "25b",
-   "start": 396.045,
-   "dur": 6.55,
-   "type": "foot",
-   "params": {
-    "tag": "SOLDIERS ON PARADE AT THE PALACE OF JUSTICE · 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_025b_PJ_5400_7c565db4.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "25c",
-   "start": 402.595,
-   "dur": 6.55,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_025c_C71_1700_77f47eae.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "26a",
-   "start": 409.145,
-   "dur": 5.577,
-   "type": "foot",
-   "params": {
-    "tag": "NUREMBERG · NOVEMBER 1945"
-   },
-   "media": "media/clips/hs_026a_EN_1002_5856ab54.mp4",
-   "aspect": 1.28
-  },
-  {
-   "id": "26b",
-   "start": 414.722,
-   "dur": 5.577,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_026b_U75_4100_71ef06d1.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "26c",
-   "start": 420.298,
-   "dur": 5.577,
-   "type": "foot",
-   "params": {
-    "tag": "NUREMBERG · NOVEMBER 1945"
-   },
-   "media": "media/clips/hs_026c_EN_1059_487db147.mp4",
-   "aspect": 1.28
-  },
-  {
-   "id": "27a",
-   "start": 425.875,
-   "dur": 6.267,
-   "type": "foot",
-   "params": {
-    "tag": "DR. KURT KAUFFMANN, KALTENBRUNNER'S COUNSEL · 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_027a_U74_5_a5397364.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "27b",
-   "start": 432.142,
-   "dur": 6.267,
-   "type": "foot",
-   "params": {
-    "tag": "DEFENCE COUNSEL · NUREMBERG, 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_027b_U74_1640_693a22af.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "27c",
-   "start": 438.408,
-   "dur": 6.267,
-   "type": "foot",
-   "params": {
-    "tag": "COUNSEL AT THE LECTERN · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_027c_C50_4200_1c57b5ab.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "28a",
-   "start": 444.675,
-   "dur": 5.64,
-   "type": "foot",
-   "params": {
-    "tag": "LAWYERS' TABLES · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_028a_C71_600_10761273.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "28b",
-   "start": 450.315,
-   "dur": 5.64,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_028b_C71_2700_9bd322e8.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "28s0",
-   "type": "foot",
-   "params": {
-    "tag": "RUDOLF HÖSS ANSWERS · NUREMBERG, 15 APRIL 1946 (ORIGINAL SOUND)"
-   },
-   "start": 455.955,
-   "dur": 36.0,
-   "media": "media/clips/hs_28s0_6343220c.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "29a",
-   "start": 491.955,
-   "dur": 6.04,
-   "type": "foot",
-   "params": {
-    "tag": "THE JUDGES · NUREMBERG, 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_029a_U74_2455_10d3a327.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "29b",
-   "start": 497.995,
-   "dur": 6.04,
-   "type": "foot",
-   "params": {
-    "tag": "THE GALLERY · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_029b_U75_1860_eb04f6fa.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "29c",
-   "start": 504.035,
-   "dur": 6.04,
-   "type": "foot",
-   "params": {
-    "tag": "AT WORK IN THE COURTROOM · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_029c_C70_4700_7340b706.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "30a",
-   "start": 510.075,
-   "dur": 7.03,
-   "type": "photo",
-   "params": {
-    "cap": "AUSCHWITZ FROM THE AIR",
-    "orig": "Allied reconnaissance photograph, 1944",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_aer895.jpg",
-   "aspect": 1.197
-  },
-  {
-   "id": "30b",
-   "start": 517.105,
-   "dur": 7.03,
-   "type": "photo",
-   "params": {
-    "cap": "AUSCHWITZ I, THE MAIN CAMP",
-    "orig": "Allied reconnaissance photograph, 1944",
-    "sub": "US National Archives",
-    "closeup": "1"
-   },
-   "media": "media/photos/hs_aer903.jpg",
-   "aspect": 1.208
-  },
-  {
-   "id": "31a",
-   "start": 524.135,
-   "dur": 7.27,
-   "type": "photo",
-   "params": {
-    "cap": "BIRKENAU FROM THE AIR",
-    "orig": "Allied reconnaissance photograph, 1944",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_aer908.jpg",
-   "aspect": 1.211
-  },
-  {
-   "id": "31b",
-   "start": 531.405,
-   "dur": 7.27,
-   "type": "photo",
-   "params": {
-    "cap": "AUSCHWITZ I FROM THE AIR",
-    "orig": "Allied reconnaissance photograph, 1944",
-    "sub": "US National Archives",
-    "closeup": "1"
-   },
-   "media": "media/photos/hs_aer909.jpg",
-   "aspect": 1.217
-  },
-  {
-   "id": "32a",
-   "start": 538.675,
-   "dur": 4.627,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_032a_A_800_0be1218f.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "32b",
-   "start": 543.302,
-   "dur": 4.627,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
-   },
-   "media": "media/clips/hs_032b_A_1009_444f6b6f.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "32c",
-   "start": 547.928,
-   "dur": 4.627,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_032c_A_3044_32278757.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "33a",
-   "start": 552.555,
-   "dur": 4.26,
-   "type": "foot",
-   "params": {
-    "tag": "A GERMAN FREIGHT TRAIN · 1930s"
-   },
-   "media": "media/clips/hs_033a_NS_8283_7cc36a98.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "33b",
-   "start": 556.815,
-   "dur": 7.1,
-   "type": "photo",
-   "params": {
-    "cap": "AUSCHWITZ AND BIRKENAU FROM THE AIR",
-    "orig": "Allied reconnaissance photograph, 1944",
-    "sub": "US National Archives",
-    "closeup": "1"
-   },
-   "media": "media/photos/hs_aer897.jpg",
-   "aspect": 1.186
-  },
-  {
-   "id": "33c",
-   "start": 563.915,
-   "dur": 7.1,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_033c_A_3092_fb78a93d.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "34a",
-   "start": 571.015,
-   "dur": 6.347,
-   "type": "photo",
-   "params": {
-    "cap": "AUSCHWITZ I, THE MAIN CAMP",
-    "orig": "Allied reconnaissance photograph, 1945",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_aer910.jpg",
-   "aspect": 1.212
-  },
-  {
-   "id": "34b",
-   "start": 577.362,
-   "dur": 6.347,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_034b_A_847_544a3357.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "34c",
-   "start": 583.708,
-   "dur": 6.347,
-   "type": "photo",
-   "params": {
-    "cap": "A CELL AT NUREMBERG",
-    "orig": "1945-46",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_cell5.jpg",
-   "aspect": 1.242
-  },
-  {
-   "id": "35a",
-   "start": 590.055,
-   "dur": 5.46,
+   "start": 403.59,
+   "dur": 5.74,
    "type": "photo",
    "params": {
     "cap": "THE PRISON BEHIND THE PALACE OF JUSTICE",
     "orig": "Nuremberg, 1946",
     "sub": "Harry S. Truman Library"
    },
-   "media": "media/photos/hs_jail.jpg",
+   "media": "media/photos/he_jail.jpg",
    "aspect": 1.268
   },
   {
-   "id": "35b",
-   "start": 595.515,
-   "dur": 5.46,
-   "type": "quote",
+   "id": "25b",
+   "start": 409.33,
+   "dur": 5.74,
+   "type": "foot",
    "params": {
-    "text": "I suppose you want to know in this way if my thoughts and habits are normal.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
+   },
+   "media": "media/clips/he_025b_PJ_1500_8cd37e0b.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "25c",
+   "start": 415.07,
+   "dur": 5.74,
+   "type": "photo",
+   "params": {
+    "cap": "THE CELL BLOCK, NUREMBERG PRISON",
+    "orig": "1945-46",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/he_cell4.jpg",
+   "aspect": 1.261
+  },
+  {
+   "id": "26a",
+   "start": 420.81,
+   "dur": 4.794,
+   "type": "photo",
+   "params": {
+    "cap": "A GUARD AT RUDOLF HESS'S CELL DOOR",
+    "orig": "Nuremberg prison, November 1945",
+    "sub": "US National Archives 292606"
+   },
+   "media": "media/photos/he_hessdoor.jpg",
+   "aspect": 0.813
+  },
+  {
+   "id": "26b",
+   "start": 425.604,
+   "dur": 4.794,
+   "type": "photo",
+   "params": {
+    "cap": "A GUARD AT EVERY CELL",
+    "orig": "Nuremberg prison, 1946",
+    "sub": "Harry S. Truman Library"
+   },
+   "media": "media/photos/he_guard.jpg",
+   "aspect": 0.744
+  },
+  {
+   "id": "26c",
+   "start": 430.397,
+   "dur": 4.794,
+   "type": "foot",
+   "params": {
+    "tag": "AT WORK IN THE COURTROOM · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_026c_C70_4300_a804b544.mp4",
+   "aspect": 1.331
+  },
+  {
+   "id": "27a",
+   "start": 435.191,
+   "dur": 5.716,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_027a_CU_1585_5b41e273.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "27b",
+   "start": 440.907,
+   "dur": 3.144,
+   "type": "say",
+   "params": {
+    "t": "NO RESPONSE"
    }
   },
   {
-   "id": "36a",
-   "start": 600.975,
-   "dur": 7.04,
+   "id": "28a",
+   "start": 444.051,
+   "dur": 4.673,
+   "type": "photo",
+   "params": {
+    "cap": "GILBERT TALKS WITH THE DEFENDANTS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/he_gil2.jpg",
+   "aspect": 1.247
+  },
+  {
+   "id": "28b",
+   "start": 448.724,
+   "dur": 4.673,
+   "type": "quote",
+   "params": {
+    "text": "...normal and in some instances above the average.",
+    "who": "Medical report on Gilbert's tests, November 1945"
+   }
+  },
+  {
+   "id": "28c",
+   "start": 453.398,
+   "dur": 4.673,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_028c_CU_3452_be5afbad.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "29a",
+   "start": 458.071,
+   "dur": 7.31,
+   "type": "foot",
+   "params": {
+    "tag": "HERMANN GÖRING · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_029a_CU_5_93dc168b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "29b",
+   "start": 465.381,
+   "dur": 7.31,
+   "type": "quote",
+   "params": {
+    "text": "...amnesia, partly genuine and partly feigned.",
+    "who": "Major Douglas Kelley, chief psychiatrist"
+   }
+  },
+  {
+   "id": "30a",
+   "start": 472.691,
+   "dur": 3.449,
+   "type": "say",
+   "params": {
+    "t": "PARTLY GENUINE · PARTLY FEIGNED"
+   }
+  },
+  {
+   "id": "30b",
+   "start": 476.14,
+   "dur": 6.271,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_030b_CU_1971_cf57ca7c.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "31a",
+   "start": 482.411,
+   "dur": 8.026,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_031a_CU_3911_124509f6.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "31b",
+   "start": 490.437,
+   "dur": 4.414,
+   "type": "say",
+   "params": {
+    "t": "\"INTENTIONAL AMNESIA\""
+   }
+  },
+  {
+   "id": "32a",
+   "start": 494.851,
+   "dur": 4.165,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · NOVEMBER 1945"
+   },
+   "media": "media/clips/he_032a_EN_223_a5730093.mp4",
+   "aspect": 1.28
+  },
+  {
+   "id": "32b",
+   "start": 499.016,
+   "dur": 4.165,
+   "type": "photo",
+   "params": {
+    "cap": "THE EXERCISE YARD",
+    "orig": "Nuremberg prison, 1946",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/he_yard.jpg",
+   "aspect": 1.264
+  },
+  {
+   "id": "32c",
+   "start": 503.181,
+   "dur": 4.165,
+   "type": "foot",
+   "params": {
+    "tag": "AT WORK IN THE COURTROOM · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_032c_C70_4700_85834f4c.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "32d",
+   "start": 507.346,
+   "dur": 4.165,
+   "type": "foot",
+   "params": {
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
+   },
+   "media": "media/clips/he_032d_PJ_2000_3858b520.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "33a",
+   "start": 511.511,
+   "dur": 5.223,
    "type": "photo",
    "params": {
     "cap": "A CELL AT NUREMBERG",
     "orig": "1945-46",
     "sub": "US National Archives"
    },
-   "media": "media/photos/hs_cell5.jpg",
+   "media": "media/photos/he_cell5.jpg",
    "aspect": 1.242
   },
   {
-   "id": "36b",
-   "start": 608.015,
-   "dur": 7.04,
+   "id": "33b",
+   "start": 516.734,
+   "dur": 5.223,
    "type": "quote",
    "params": {
-    "text": "I am entirely normal.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
+    "text": "His speech is coherent, his thoughts formed with precision and correctness...",
+    "who": "Soviet and French medical report, November 1945"
    }
+  },
+  {
+   "id": "33c",
+   "start": 521.958,
+   "dur": 5.223,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_033c_C50_200_f9443352.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "34a",
+   "start": 527.181,
+   "dur": 6.376,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_034a_CU_4491_c944f63e.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "34b",
+   "start": 533.557,
+   "dur": 3.507,
+   "type": "say",
+   "params": {
+    "t": "NUREMBERG · CHARGED AS A WAR CRIMINAL"
+   }
+  },
+  {
+   "id": "34c",
+   "start": 537.065,
+   "dur": 6.376,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK, A US GUARD BESIDE IT · 1946"
+   },
+   "media": "media/clips/he_034c_C71_4200_7e6c1a19.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "35a",
+   "start": 543.441,
+   "dur": 6.73,
+   "type": "foot",
+   "params": {
+    "tag": "HERMANN GÖRING · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_035a_CU_1400_e28b6cf7.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "35b",
+   "start": 550.171,
+   "dur": 6.73,
+   "type": "quote",
+   "params": {
+    "text": "...what he allegedly learned only recently from the information of those around him and the films which have been shown him.",
+    "who": "Soviet and French medical report, November 1945"
+   }
+  },
+  {
+   "id": "36a",
+   "start": 556.901,
+   "dur": 6.094,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_036a_CU_2862_89d5d874.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "36b",
+   "start": 562.995,
+   "dur": 3.352,
+   "type": "say",
+   "params": {
+    "t": "IT CHANGED FROM ONE OCCASION TO THE NEXT"
+   }
+  },
+  {
+   "id": "36c",
+   "start": 566.347,
+   "dur": 6.094,
+   "type": "foot",
+   "params": {
+    "tag": "THE GALLERY · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_036c_C70_2350_574f5bb0.mp4",
+   "aspect": 1.333
   },
   {
    "id": "37a",
-   "start": 615.055,
-   "dur": 4.907,
-   "type": "photo",
+   "start": 572.441,
+   "dur": 7.42,
+   "type": "quote",
    "params": {
-    "cap": "WITNESSES AT EXERCISE",
-    "orig": "Nuremberg prison, 1946",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_yard.jpg",
-   "aspect": 1.264
+    "text": "...not insane in the strict sense of the word.",
+    "who": "Soviet and French medical report, November 1945"
+   }
   },
   {
    "id": "37b",
-   "start": 619.962,
-   "dur": 4.907,
-   "type": "quote",
+   "start": 579.861,
+   "dur": 7.42,
+   "type": "foot",
    "params": {
-    "text": "I was sometimes present, but not spiritually.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_037b_CU_3500_d00b4a8e.mp4",
+   "aspect": 1.458
   },
   {
    "id": "37c",
-   "start": 624.868,
-   "dur": 4.907,
-   "type": "foot",
+   "start": 587.28,
+   "dur": 4.081,
+   "type": "say",
    "params": {
-    "tag": "THE GERMAN COUNTRYSIDE · 1930s"
-   },
-   "media": "media/clips/hs_037c_HIG_253_767fe9e3.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "38a",
-   "start": 629.775,
-   "dur": 7.91,
-   "type": "foot",
-   "params": {
-    "tag": "A GERMAN CITY · 1940s"
-   },
-   "media": "media/clips/hs_038a_HIG_3942_a3efa48e.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "38b",
-   "start": 637.685,
-   "dur": 7.91,
-   "type": "quote",
-   "params": {
-    "text": "...I felt best when I was alone with the horses in the field.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
+    "t": "\"MAY DISAPPEAR WITH CHANGING CIRCUMSTANCES\""
    }
   },
   {
-   "id": "39a",
-   "start": 645.595,
-   "dur": 6.167,
+   "id": "38a",
+   "start": 591.361,
+   "dur": 7.357,
+   "type": "photo",
+   "params": {
+    "cap": "A GUARD CHECKS A CELL",
+    "orig": "Nuremberg prison, 1946",
+    "sub": "US National Archives"
+   },
+   "media": "media/photos/he_guard2.jpg",
+   "aspect": 0.807
+  },
+  {
+   "id": "38b",
+   "start": 598.718,
+   "dur": 4.046,
+   "type": "say",
+   "params": {
+    "t": "14 NOVEMBER: REFUSED · 15 NOVEMBER: REFUSED"
+   }
+  },
+  {
+   "id": "38c",
+   "start": 602.764,
+   "dur": 7.357,
    "type": "foot",
    "params": {
-    "tag": "LAWYERS' TABLES · NUREMBERG, APRIL 1946"
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_039a_C71_2000_b8871b66.mp4",
+   "media": "media/clips/he_038c_CU_3992_01957f18.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "39a",
+   "start": 610.121,
+   "dur": 6.388,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS ARE BROUGHT IN · AUTUMN 1946"
+   },
+   "media": "media/clips/he_039a_UN_540_f11ff1f8.mp4",
    "aspect": 1.333
   },
   {
    "id": "39b",
-   "start": 651.762,
-   "dur": 6.167,
-   "type": "foot",
+   "start": 616.509,
+   "dur": 3.514,
+   "type": "say",
    "params": {
-    "tag": "DR. KURT KAUFFMANN, KALTENBRUNNER'S COUNSEL · 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_039b_U74_69_9708b00c.mp4",
-   "aspect": 1.333
+    "t": "\"NEIN.\""
+   }
   },
   {
    "id": "39c",
-   "start": 657.928,
-   "dur": 6.167,
+   "start": 620.023,
+   "dur": 6.388,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
+    "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
    },
-   "media": "media/clips/hs_039c_U74_3340_0b3e65f7.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "39s0",
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · SOUND: RUDOLF HÖSS, 15 APRIL 1946"
-   },
-   "start": 664.095,
-   "dur": 38.5,
-   "media": "media/clips/hs_39s0_16ddb139.mp4",
+   "media": "media/clips/he_039c_A58_600_08127b18.mp4",
    "aspect": 1.333
   },
   {
    "id": "40a",
-   "start": 702.595,
-   "dur": 4.967,
-   "type": "photo",
+   "start": 626.411,
+   "dur": 6.25,
+   "type": "foot",
    "params": {
-    "cap": "AUSCHWITZ I, THE MAIN CAMP",
-    "orig": "Allied reconnaissance photograph, 1944",
-    "sub": "US National Archives"
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/photos/hs_aer896.jpg",
-   "aspect": 1.205
+   "media": "media/clips/he_040a_CU_1180_e9e24549.mp4",
+   "aspect": 1.458
   },
   {
    "id": "40b",
-   "start": 707.562,
-   "dur": 4.967,
+   "start": 632.661,
+   "dur": 6.25,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "tag": "THE COURTROOM · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_040b_A_2379_194e2501.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "40c",
-   "start": 712.528,
-   "dur": 4.967,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_040c_A_630_f3d30ca9.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_040b_H27_5056_3ddbf3be.mp4",
+   "aspect": 1.468
   },
   {
    "id": "41a",
-   "start": 717.495,
-   "dur": 5.99,
-   "type": "photo",
+   "start": 638.911,
+   "dur": 5.373,
+   "type": "foot",
    "params": {
-    "cap": "A GUARD AT EVERY CELL",
-    "orig": "Nuremberg prison, 1946",
-    "sub": "Harry S. Truman Library"
+    "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
    },
-   "media": "media/photos/hs_guard.jpg",
-   "aspect": 0.744
+   "media": "media/clips/he_041a_H27_81_c71e3857.mp4",
+   "aspect": 1.468
   },
   {
    "id": "41b",
-   "start": 723.485,
-   "dur": 5.99,
+   "start": 644.284,
+   "dur": 5.373,
    "type": "foot",
    "params": {
-    "tag": "THE PALACE OF JUSTICE · NUREMBERG, 15 APRIL 1946"
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_041b_PJ_2920_d06f63b0.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_041b_H27_1090_cf180417.mp4",
+   "aspect": 1.502
+  },
+  {
+   "id": "41c",
+   "start": 649.658,
+   "dur": 5.373,
+   "type": "foot",
+   "params": {
+    "tag": "DR. GÜNTHER VON ROHRSCHEIDT, HESS'S COUNSEL · 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_041c_H27_445_16847481.mp4",
+   "aspect": 1.468
   },
   {
    "id": "42a",
-   "start": 729.475,
-   "dur": 7.955,
-   "type": "quote",
+   "start": 655.031,
+   "dur": 6.36,
+   "type": "foot",
    "params": {
-    "text": "Don't you see, we SS men were not supposed to think about these things...",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
+    "tag": "AT THE LECTERN · 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_042a_H27_2370_848ae299.mp4",
+   "aspect": 1.468
   },
   {
    "id": "42b",
-   "start": 737.43,
-   "dur": 7.955,
+   "start": 661.391,
+   "dur": 6.36,
    "type": "foot",
    "params": {
-    "tag": "NAZI PARTY RALLY · 1930s"
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_042b_YJ_5760_3fd139f9.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_042b_H27_1965_d16e7a50.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "42s0",
+   "type": "foot",
+   "params": {
+    "tag": "THE PRESIDENT, LORD JUSTICE LAWRENCE · 30 NOVEMBER 1945 (ORIGINAL SOUND)"
+   },
+   "start": 667.751,
+   "dur": 26.2,
+   "media": "media/clips/he_42s0_5f10c7bf.mp4",
+   "aspect": 1.468
   },
   {
    "id": "43a",
-   "start": 745.385,
-   "dur": 5.327,
+   "start": 693.951,
+   "dur": 5.19,
    "type": "foot",
    "params": {
-    "tag": "NAZI PARTY RALLY, NUREMBERG · 1930s"
+    "tag": "DR. GÜNTHER VON ROHRSCHEIDT, HESS'S COUNSEL · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_043a_NS_1075_8f41103c.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_043a_H27_500_df13aa84.mp4",
+   "aspect": 1.468
   },
   {
    "id": "43b",
-   "start": 750.712,
-   "dur": 5.327,
+   "start": 699.141,
+   "dur": 5.19,
    "type": "foot",
    "params": {
-    "tag": "A GERMAN SCHOOL CLASS · 1930s"
+    "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_043b_PR_10650_2ef5aac5.mp4",
-   "aspect": 1.91
-  },
-  {
-   "id": "43c",
-   "start": 756.038,
-   "dur": 5.327,
-   "type": "foot",
-   "params": {
-    "tag": "THE LEAGUE OF GERMAN GIRLS · 1930s"
-   },
-   "media": "media/clips/hs_043c_PR_11610_1127ff08.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_043b_H27_1245_45ba27e4.mp4",
+   "aspect": 1.471
   },
   {
    "id": "44a",
-   "start": 761.365,
-   "dur": 6.59,
-   "type": "quote",
+   "start": 704.331,
+   "dur": 6.573,
+   "type": "foot",
    "params": {
-    "text": "It only started to occur to me after the collapse that maybe it was not quite right.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
+    "tag": "AT THE LECTERN · 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_044a_H27_2435_ba5323f4.mp4",
+   "aspect": 1.468
   },
   {
    "id": "44b",
-   "start": 767.955,
-   "dur": 6.59,
+   "start": 710.904,
+   "dur": 6.573,
+   "type": "quote",
+   "params": {
+    "text": "A man cannot stand at the bar of the Court and assert that his amnesia is a defense to his being tried...",
+    "who": "Robert H. Jackson, in court, 30 November 1945"
+   }
+  },
+  {
+   "id": "44c",
+   "start": 717.478,
+   "dur": 6.573,
    "type": "foot",
    "params": {
-    "tag": "NAZI PARTY RALLY · 1930s"
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_044b_YJ_5841_51cf38df.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_044c_H27_1146_9a212ff4.mp4",
+   "aspect": 1.475
   },
   {
    "id": "45a",
-   "start": 774.545,
-   "dur": 7.34,
+   "start": 724.051,
+   "dur": 4.733,
    "type": "quote",
    "params": {
-    "text": "...somebody else would have done just as well if I hadn't.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
+    "text": "He is in the volunteer class with his amnesia.",
+    "who": "Robert H. Jackson, in court, 30 November 1945"
    }
   },
   {
    "id": "45b",
-   "start": 781.885,
-   "dur": 7.34,
+   "start": 728.784,
+   "dur": 4.733,
    "type": "foot",
    "params": {
-    "tag": "NAZI PARTY RALLY · 1930s"
+    "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_045b_YJ_5440_9cc359b2.mp4",
+   "media": "media/clips/he_045b_H27_881_c0438d83.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "45c",
+   "start": 733.518,
+   "dur": 4.733,
+   "type": "foot",
+   "params": {
+    "tag": "THE PRESS AND PUBLIC GALLERY · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_045c_C70_1740_b54b657f.mp4",
    "aspect": 1.333
   },
   {
-   "id": "46a",
-   "start": 789.225,
-   "dur": 5.687,
+   "id": "45s0",
    "type": "foot",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+    "tag": "ROBERT H. JACKSON AT THE LECTERN · 30 NOVEMBER 1945 (ORIGINAL SOUND)"
    },
-   "media": "media/clips/hs_046a_A_1560_8825ef9b.mp4",
-   "aspect": 1.331
+   "start": 738.251,
+   "dur": 23.6,
+   "media": "media/clips/he_45s0_4364f185.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "46a",
+   "start": 761.851,
+   "dur": 6.365,
+   "type": "foot",
+   "params": {
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_046a_H27_2030_a043603d.mp4",
+   "aspect": 1.468
   },
   {
    "id": "46b",
-   "start": 794.912,
-   "dur": 5.687,
+   "start": 768.216,
+   "dur": 6.365,
    "type": "quote",
    "params": {
-    "text": "...I really never gave much thought to whether it was wrong.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
+    "text": "Isn't Hess asserting that he wants to be tried?",
+    "who": "Judge Francis Biddle, 30 November 1945"
    }
-  },
-  {
-   "id": "46c",
-   "start": 800.598,
-   "dur": 5.687,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_046c_A_681_1deb4f1d.mp4",
-   "aspect": 1.331
   },
   {
    "id": "47a",
-   "start": 806.285,
-   "dur": 7.135,
-   "type": "photo",
+   "start": 774.581,
+   "dur": 4.886,
+   "type": "foot",
    "params": {
-    "cap": "GILBERT (RIGHT) AT THE DOCK",
-    "orig": "Nuremberg, 1946",
-    "sub": "US National Archives"
+    "tag": "DR. GÜNTHER VON ROHRSCHEIDT, HESS'S COUNSEL · 30 NOVEMBER 1945"
    },
-   "media": "media/photos/hs_gil3.jpg",
-   "aspect": 1.243
+   "media": "media/clips/he_047a_H27_553_a94a735e.mp4",
+   "aspect": 1.468
   },
   {
    "id": "47b",
-   "start": 813.42,
-   "dur": 7.135,
-   "type": "quote",
+   "start": 779.467,
+   "dur": 2.687,
+   "type": "say",
    "params": {
-    "text": "...too much apathy to leave any suggestion of remorse...",
-    "who": "G. M. Gilbert, Nuremberg Diary"
+    "t": "\"AN ABHORRENCE\" OF INJECTIONS"
    }
   },
   {
+   "id": "47c",
+   "start": 782.155,
+   "dur": 4.886,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_047c_H27_136_4173aa77.mp4",
+   "aspect": 1.468
+  },
+  {
    "id": "48a",
-   "start": 820.555,
-   "dur": 16.77,
+   "start": 787.041,
+   "dur": 6.43,
+   "type": "foot",
+   "params": {
+    "tag": "AT THE LECTERN · APRIL 1946"
+   },
+   "media": "media/clips/he_048a_A58_240_ad5feaa0.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "48b",
+   "start": 793.471,
+   "dur": 6.43,
    "type": "quote",
    "params": {
-    "text": "...a man who is intellectually normal but with the schizoid apathy, insensitivity and lack of empathy that could hardly be more extreme in a frank psychotic.",
-    "who": "G. M. Gilbert, Nuremberg Diary"
+    "text": "...when we ask him about anything in which he participated that might have a criminal aspect, the memory becomes bad.",
+    "who": "Robert H. Jackson, in court, 30 November 1945"
    }
   },
   {
    "id": "49a",
-   "start": 837.325,
-   "dur": 7.907,
+   "start": 799.901,
+   "dur": 4.153,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
+    "tag": "AT THE LECTERN · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_049a_C50_5600_946455a8.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_049a_H27_2502_099a1a3e.mp4",
+   "aspect": 1.468
   },
   {
    "id": "49b",
-   "start": 845.232,
-   "dur": 7.907,
+   "start": 804.054,
+   "dur": 4.153,
    "type": "foot",
    "params": {
-    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 15 APRIL 1946"
+    "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_049b_PJ_1500_2a0a9b6c.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_049b_H27_1298_70ef6b67.mp4",
+   "aspect": 1.471
   },
   {
    "id": "49c",
-   "start": 853.138,
-   "dur": 7.907,
+   "start": 808.208,
+   "dur": 4.153,
    "type": "foot",
    "params": {
-    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 15 APRIL 1946"
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_049c_PJ_2000_87a6e828.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_049c_CU_2510_b18328e3.mp4",
+   "aspect": 1.458
   },
   {
    "id": "50a",
-   "start": 861.045,
-   "dur": 6.133,
+   "start": 812.361,
+   "dur": 4.883,
    "type": "foot",
    "params": {
-    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 15 APRIL 1946"
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_050a_PJ_3780_13cab641.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_050a_H27_2095_c54fd56a.mp4",
+   "aspect": 1.468
   },
   {
    "id": "50b",
-   "start": 867.178,
-   "dur": 6.133,
+   "start": 817.244,
+   "dur": 4.883,
    "type": "foot",
    "params": {
-    "tag": "RUDOLF HÖSS IN THE WITNESS BOX · NUREMBERG, 15 APRIL 1946"
+    "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_050b_U74_722_090f5c92.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_050b_H27_186_13fe482a.mp4",
+   "aspect": 1.468
   },
   {
    "id": "50c",
-   "start": 873.312,
-   "dur": 6.133,
+   "start": 822.128,
+   "dur": 4.883,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
+    "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_050c_C71_4500_bcd2421b.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_050c_H27_929_361051f7.mp4",
+   "aspect": 1.468
   },
   {
    "id": "51a",
-   "start": 879.445,
-   "dur": 6.03,
+   "start": 827.011,
+   "dur": 7.13,
    "type": "foot",
    "params": {
-    "tag": "COUNSEL · NUREMBERG, APRIL 1946"
+    "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_051a_C71_3600_c581df19.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_051a_H27_237_a0fdc0ed.mp4",
+   "aspect": 1.468
   },
   {
    "id": "51b",
-   "start": 885.475,
-   "dur": 6.03,
-   "type": "quote",
+   "start": 834.141,
+   "dur": 7.13,
+   "type": "photo",
    "params": {
-    "text": "You are perhaps the only one who can throw some light upon certain hidden aspects.",
-    "who": "Dr. Kurt Kauffmann, 15 April 1946"
-   }
+    "cap": "RUDOLF HESS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US Army Signal Corps film (frame), USHMM RG-60.0006",
+    "closeup": "1"
+   },
+   "media": "media/photos/he_h205.jpg",
+   "aspect": 1.481
   },
   {
-   "id": "51c",
-   "start": 891.505,
-   "dur": 6.03,
+   "id": "51s0",
    "type": "foot",
    "params": {
-    "tag": "COUNSEL · NUREMBERG, APRIL 1946"
+    "tag": "RUDOLF HESS ADDRESSES THE TRIBUNAL · 30 NOVEMBER 1945 (ORIGINAL SOUND)"
    },
-   "media": "media/clips/hs_051c_C70_3800_f6e1270c.mp4",
-   "aspect": 1.333
+   "start": 841.271,
+   "dur": 85.6,
+   "media": "media/clips/he_51s0_b6bb8f8f.mp4",
+   "aspect": 1.468
   },
   {
    "id": "52a",
-   "start": 897.535,
-   "dur": 5.847,
-   "type": "foot",
-   "params": {
-    "tag": "THE TRIBUNAL · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_052a_U75_5_cddfb712.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "52b",
-   "start": 903.382,
-   "dur": 5.847,
-   "type": "foot",
-   "params": {
-    "tag": "THE PUBLIC GALLERY · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_052b_U75_2005_a9d175ef.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "52c",
-   "start": 909.228,
-   "dur": 5.847,
-   "type": "foot",
-   "params": {
-    "tag": "LAWYERS' TABLES · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_052c_C50_4700_78099eba.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "53a",
-   "start": 915.075,
-   "dur": 6.867,
-   "type": "foot",
-   "params": {
-    "tag": "COUNSEL · NUREMBERG, 12 APRIL 1946"
-   },
-   "media": "media/clips/hs_053a_C50_800_3566fb6f.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "53b",
-   "start": 921.942,
-   "dur": 6.867,
+   "start": 926.871,
+   "dur": 7.01,
    "type": "quote",
    "params": {
-    "text": "The only one and decisive argument was the strict order and the reason given for it by the Reichsführer Himmler.",
-    "who": "Rudolf Höss, in court, 15 April 1946"
+    "text": "The reasons for simulating loss of memory were of a tactical nature.",
+    "who": "Rudolf Hess, in court, 30 November 1945"
    }
   },
   {
-   "id": "53c",
-   "start": 928.808,
-   "dur": 6.867,
+   "id": "52b",
+   "start": 933.881,
+   "dur": 7.01,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/hs_053c_C70_2000_97ed5162.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_052b_H27_2145_c069b44b.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "52s0",
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS · 30 NOVEMBER 1945 (ORIGINAL SOUND)"
+   },
+   "start": 940.891,
+   "dur": 62.4,
+   "media": "media/clips/he_52s0_66688bcd.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "53a",
+   "start": 1003.291,
+   "dur": 4.593,
+   "type": "quote",
+   "params": {
+    "text": "The trial is adjourned.",
+    "who": "The President, 30 November 1945"
+   }
+  },
+  {
+   "id": "53b",
+   "start": 1007.884,
+   "dur": 4.593,
+   "type": "foot",
+   "params": {
+    "tag": "DR. GÜNTHER VON ROHRSCHEIDT, HESS'S COUNSEL · 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_053b_H27_603_b70dcea0.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "53c",
+   "start": 1012.478,
+   "dur": 4.593,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_053c_H27_309_26b2d107.mp4",
+   "aspect": 1.475
   },
   {
    "id": "54a",
-   "start": 935.675,
-   "dur": 5.02,
+   "start": 1017.071,
+   "dur": 7.27,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
+    "tag": "THE TRIBUNAL · APRIL 1946"
    },
-   "media": "media/clips/hs_054a_C70_5700_82aba0be.mp4",
+   "media": "media/clips/he_054a_A58_1200_14ff842e.mp4",
    "aspect": 1.333
   },
   {
    "id": "54b",
-   "start": 940.695,
-   "dur": 5.02,
-   "type": "foot",
+   "start": 1024.341,
+   "dur": 7.27,
+   "type": "quote",
    "params": {
-    "tag": "COUNSEL AT THE LECTERN · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_054b_C70_2700_6ab59533.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "54s0",
-   "type": "foot",
-   "params": {
-    "tag": "RUDOLF HÖSS IN THE WITNESS BOX · 15 APRIL 1946 (ORIGINAL SOUND)"
-   },
-   "start": 945.715,
-   "dur": 59.5,
-   "media": "media/clips/hs_54s0_c2af3f37.mp4",
-   "aspect": 1.333
+    "text": "...the Defendant Hess is capable of standing his trial at the present time...",
+    "who": "The Tribunal's ruling, 1 December 1945"
+   }
   },
   {
    "id": "55a",
-   "start": 1005.215,
-   "dur": 6.533,
-   "type": "foot",
+   "start": 1031.611,
+   "dur": 3.037,
+   "type": "say",
    "params": {
-    "tag": "THE TRIBUNAL AND THE FOUR FLAGS · APRIL 1946"
-   },
-   "media": "media/clips/hs_055a_C71_2300_6e942ed8.mp4",
-   "aspect": 1.333
+    "t": "CASE CLOSED?"
+   }
   },
   {
    "id": "55b",
-   "start": 1011.748,
-   "dur": 6.533,
+   "start": 1034.648,
+   "dur": 5.522,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_055b_C71_1100_064ffc50.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_055b_CU_755_4c87e4e3.mp4",
+   "aspect": 1.458
   },
   {
    "id": "55c",
-   "start": 1018.282,
-   "dur": 6.533,
-   "type": "foot",
+   "start": 1040.169,
+   "dur": 5.522,
+   "type": "photo",
    "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
+    "cap": "RUDOLF HESS AND, AT RIGHT, DR. GUSTAVE GILBERT",
+    "orig": "Nuremberg, 1946",
+    "sub": "US National Archives"
    },
-   "media": "media/clips/hs_055c_C70_3000_f85128d4.mp4",
-   "aspect": 1.333
+   "media": "media/photos/he_gil3.jpg",
+   "aspect": 1.243
   },
   {
    "id": "56a",
-   "start": 1024.815,
-   "dur": 6.087,
+   "start": 1045.691,
+   "dur": 5.32,
    "type": "photo",
    "params": {
-    "cap": "COL. JOHN AMEN, US PROSECUTION, AT A PRESS CONFERENCE",
-    "orig": "Nuremberg, 1945-46",
-    "sub": "US National Archives"
+    "cap": "DR. GUSTAVE GILBERT (RIGHT) AT THE DOCK",
+    "orig": "Nuremberg, 1946",
+    "sub": "US National Archives",
+    "closeup": "1"
    },
-   "media": "media/photos/hs_amen.jpg",
-   "aspect": 1.275
+   "media": "media/photos/he_gil1.jpg",
+   "aspect": 1.257
   },
   {
    "id": "56b",
-   "start": 1030.902,
-   "dur": 6.087,
+   "start": 1051.011,
+   "dur": 5.32,
    "type": "foot",
    "params": {
-    "tag": "THE AMERICAN PROSECUTION · NUREMBERG, APRIL 1946"
+    "tag": "THE GALLERY · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_056b_U75_470_9cd12166.mp4",
+   "media": "media/clips/he_056b_C70_2412_38e7d223.mp4",
    "aspect": 1.333
   },
   {
    "id": "56c",
-   "start": 1036.988,
-   "dur": 6.087,
-   "type": "foot",
+   "start": 1056.331,
+   "dur": 5.32,
+   "type": "photo",
    "params": {
-    "tag": "THE PROSECUTION AT THE LECTERN · NUREMBERG, APRIL 1946"
+    "cap": "THE CELL BLOCK, NUREMBERG PRISON",
+    "orig": "1945-46",
+    "sub": "US National Archives"
    },
-   "media": "media/clips/hs_056c_U74_2820_1420c141.mp4",
-   "aspect": 1.333
+   "media": "media/photos/he_cell3.jpg",
+   "aspect": 1.289
   },
   {
    "id": "57a",
-   "start": 1043.075,
-   "dur": 5.51,
-   "type": "foot",
+   "start": 1061.651,
+   "dur": 6.955,
+   "type": "quote",
    "params": {
-    "tag": "THE AMERICAN PROSECUTION · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_057a_U75_532_89f1ae5f.mp4",
-   "aspect": 1.333
+    "text": "On the day of the special hearing in his case, 30 November 1945, Rudolf Hess did, in fact, recover his memory.",
+    "who": "G. M. Gilbert, report to the Tribunal, August 1946"
+   }
   },
   {
    "id": "57b",
-   "start": 1048.585,
-   "dur": 5.51,
+   "start": 1068.606,
+   "dur": 6.955,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_057b_U75_1765_20fc61a2.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "57c",
-   "start": 1054.095,
-   "dur": 5.51,
-   "type": "say",
-   "params": {
-    "t": "\"IS THAT ALL TRUE AND CORRECT, WITNESS?\" \"YES.\""
-   }
-  },
-  {
-   "id": "57d",
-   "start": 1059.605,
-   "dur": 5.51,
-   "type": "foot",
-   "params": {
-    "tag": "THE TRIBUNAL · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_057d_C71_3000_86a2f08a.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_057b_CU_2035_795d5fd9.mp4",
+   "aspect": 1.458
   },
   {
    "id": "58a",
-   "start": 1065.115,
-   "dur": 4.805,
-   "type": "foot",
+   "start": 1075.561,
+   "dur": 4.437,
+   "type": "photo",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+    "cap": "THE CELL BLOCK, NUREMBERG PRISON",
+    "orig": "1945-46",
+    "sub": "US National Archives"
    },
-   "media": "media/clips/hs_058a_A_1618_24309b5f.mp4",
-   "aspect": 1.331
+   "media": "media/photos/he_cell4.jpg",
+   "aspect": 1.261
   },
   {
    "id": "58b",
-   "start": 1069.92,
-   "dur": 4.805,
+   "start": 1079.998,
+   "dur": 4.437,
    "type": "foot",
    "params": {
-    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_058b_A_2430_a4b161fb.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_058b_CU_343_722399a3.mp4",
+   "aspect": 1.458
   },
   {
    "id": "58c",
-   "start": 1074.725,
-   "dur": 4.805,
-   "type": "say",
-   "params": {
-    "t": "\"IMPROVEMENTS\""
-   }
-  },
-  {
-   "id": "58d",
-   "start": 1079.53,
-   "dur": 4.805,
+   "start": 1084.434,
+   "dur": 4.437,
    "type": "foot",
    "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_058d_A_739_d07d0613.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_058c_CU_4556_8f1dee3c.mp4",
+   "aspect": 1.458
   },
   {
    "id": "59a",
-   "start": 1084.335,
-   "dur": 6.747,
+   "start": 1088.871,
+   "dur": 5.39,
    "type": "foot",
    "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
+    "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_059a_A_1667_72ca1623.mp4",
-   "aspect": 1.331
+   "media": "media/clips/he_059a_CU_894_2a23faf7.mp4",
+   "aspect": 1.458
   },
   {
    "id": "59b",
-   "start": 1091.082,
-   "dur": 6.747,
+   "start": 1094.261,
+   "dur": 5.39,
    "type": "quote",
    "params": {
-    "text": "Very frequently women would hide their children under the clothes, but of course when we found them we would send the children in to be exterminated.",
-    "who": "Höss affidavit, 5 April 1946 (Nuremberg document 3868-PS)"
+    "text": "...he gave his declaration of malingering in court, apparently as a face-saving device.",
+    "who": "G. M. Gilbert, report to the Tribunal, August 1946"
    }
-  },
-  {
-   "id": "59c",
-   "start": 1097.828,
-   "dur": 6.747,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_059c_U74_1290_0d5e8a08.mp4",
-   "aspect": 1.333
   },
   {
    "id": "60a",
-   "start": 1104.575,
-   "dur": 6.327,
-   "type": "foot",
+   "start": 1099.651,
+   "dur": 5.61,
+   "type": "quote",
    "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_060a_C71_4000_ad178055.mp4",
-   "aspect": 1.333
+    "text": "In later conversations he admitted to me that he had not been malingering...",
+    "who": "G. M. Gilbert, report to the Tribunal, August 1946"
+   }
   },
   {
    "id": "60b",
-   "start": 1110.902,
-   "dur": 6.327,
+   "start": 1105.261,
+   "dur": 5.61,
    "type": "foot",
    "params": {
-    "tag": "COUNSEL · NUREMBERG, APRIL 1946"
+    "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/hs_060b_C71_3460_83fdc2b3.mp4",
+   "media": "media/clips/he_060b_F09_3710_ee15e6c9.mp4",
    "aspect": 1.333
-  },
-  {
-   "id": "60c",
-   "start": 1117.228,
-   "dur": 6.327,
-   "type": "quote",
-   "params": {
-    "text": "I understand English as it is written above.",
-    "who": "Höss affidavit, 5 April 1946 (Nuremberg document 3868-PS)"
-   }
   },
   {
    "id": "61a",
-   "start": 1123.555,
-   "dur": 6.19,
-   "type": "foot",
+   "start": 1110.871,
+   "dur": 2.615,
+   "type": "say",
    "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_061a_U75_4532_ae6bb814.mp4",
-   "aspect": 1.333
+    "t": "WHICH WAS THE LIE?"
+   }
   },
   {
    "id": "61b",
-   "start": 1129.745,
-   "dur": 6.19,
+   "start": 1113.486,
+   "dur": 4.755,
    "type": "foot",
    "params": {
-    "tag": "THE PRESS AND PUBLIC GALLERY · NUREMBERG, APRIL 1946"
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/hs_061b_C70_1754_64f30fdb.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_061b_CU_1244_f56d95bc.mp4",
+   "aspect": 1.458
   },
   {
-   "id": "62a",
-   "start": 1135.935,
-   "dur": 8.04,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK, A US GUARD BESIDE IT · APRIL 1946"
-   },
-   "media": "media/clips/hs_062a_C71_4256_3b812591.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "62b",
-   "start": 1143.975,
-   "dur": 8.04,
-   "type": "quote",
-   "params": {
-    "text": "That was the low point of the entire trial... That is something that people will talk about for a thousand years.",
-    "who": "Hans Frank, to Gilbert, 15 April 1946"
-   }
-  },
-  {
-   "id": "62c",
-   "start": 1152.015,
-   "dur": 8.04,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_062c_C50_1500_f7555192.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "63a",
-   "start": 1160.055,
-   "dur": 7.435,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_063a_U75_4751_10643640.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "63b",
-   "start": 1167.49,
-   "dur": 7.435,
-   "type": "say",
-   "params": {
-    "t": "\"NOT A PRUSSIAN\""
-   }
-  },
-  {
-   "id": "64a",
-   "start": 1174.925,
-   "dur": 6.73,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_064a_U75_4157_d73eef22.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "64b",
-   "start": 1181.655,
-   "dur": 6.73,
-   "type": "foot",
-   "params": {
-    "tag": "THE TRIBUNAL · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_064b_C71_3250_ca5c41ae.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "64c",
-   "start": 1188.385,
-   "dur": 6.73,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM FROM ABOVE · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_064c_U75_1000_7acb5825.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "65a",
-   "start": 1195.115,
-   "dur": 6.44,
-   "type": "photo",
-   "params": {
-    "cap": "A CELL IN THE NUREMBERG PRISON",
-    "orig": "1945-46",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_cell1.jpg",
-   "aspect": 1.268
-  },
-  {
-   "id": "65b",
-   "start": 1201.555,
-   "dur": 6.44,
-   "type": "foot",
-   "params": {
-    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_065b_PJ_3620_5228267a.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "66a",
-   "start": 1207.995,
-   "dur": 5.773,
-   "type": "foot",
-   "params": {
-    "tag": "NAZI PARTY RALLY · 1930s"
-   },
-   "media": "media/clips/hs_066a_YJ_5680_dbc09475.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "66b",
-   "start": 1213.768,
-   "dur": 5.773,
-   "type": "foot",
-   "params": {
-    "tag": "NAZI SUPPORTERS · GERMANY, EARLY 1930s"
-   },
-   "media": "media/clips/hs_066b_PR_4800_19cebe9c.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "66c",
-   "start": 1219.542,
-   "dur": 5.773,
-   "type": "foot",
-   "params": {
-    "tag": "GIRLS IN A NAZI SCHOOL · 1930s"
-   },
-   "media": "media/clips/hs_066c_PR_10830_7b4d134b.mp4",
-   "aspect": 1.905
-  },
-  {
-   "id": "67a",
-   "start": 1225.315,
-   "dur": 6.73,
-   "type": "quote",
-   "params": {
-    "text": "...just as a Catholic believes in his Church dogma.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
-  },
-  {
-   "id": "67b",
-   "start": 1232.045,
-   "dur": 6.73,
-   "type": "foot",
-   "params": {
-    "tag": "A NAZI PARADE · 1930s"
-   },
-   "media": "media/clips/hs_067b_PR_12040_5c44a667.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "68a",
-   "start": 1238.775,
-   "dur": 8.38,
-   "type": "foot",
-   "params": {
-    "tag": "NAZI PARTY RALLY · 1930s"
-   },
-   "media": "media/clips/hs_068a_YJ_5908_a491609f.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "68b",
-   "start": 1247.155,
-   "dur": 8.38,
-   "type": "quote",
-   "params": {
-    "text": "...only that I was to be the one to carry it out, frightened me at first.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
-  },
-  {
-   "id": "69a",
-   "start": 1255.535,
-   "dur": 5.067,
-   "type": "foot",
-   "params": {
-    "tag": "GERMAN CIVILIANS · 1945"
-   },
-   "media": "media/clips/hs_069a_HIG_3800_f7291e21.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "69b",
-   "start": 1260.602,
-   "dur": 5.067,
-   "type": "foot",
-   "params": {
-    "tag": "GERMANY · 1930s"
-   },
-   "media": "media/clips/hs_069b_YJ_6622_323b6775.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "69c",
-   "start": 1265.668,
-   "dur": 5.067,
-   "type": "foot",
-   "params": {
-    "tag": "AN OLD GERMAN TOWN · 1930s"
-   },
-   "media": "media/clips/hs_069c_YJ_1440_acb01724.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "70a",
-   "start": 1270.735,
-   "dur": 6.967,
-   "type": "quote",
-   "params": {
-    "text": "My father was a kind of higher being that I could never approach.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
-   }
-  },
-  {
-   "id": "70b",
-   "start": 1277.702,
-   "dur": 6.967,
-   "type": "foot",
-   "params": {
-    "tag": "GERMAN CIVILIANS · 1945"
-   },
-   "media": "media/clips/hs_070b_HIG_3852_4609cadb.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "70c",
-   "start": 1284.668,
-   "dur": 6.967,
-   "type": "foot",
-   "params": {
-    "tag": "GERMANY · 1930s"
-   },
-   "media": "media/clips/hs_070c_YJ_6674_d2a04d79.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "71a",
-   "start": 1291.635,
-   "dur": 5.73,
-   "type": "num",
-   "params": {
-    "n": "2,500,000",
-    "s": "WHAT HÖSS TOLD NUREMBERG"
-   }
-  },
-  {
-   "id": "71b",
-   "start": 1297.365,
-   "dur": 5.73,
-   "type": "foot",
-   "params": {
-    "tag": "THE BENCH · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_071b_C70_4100_49ee6ed1.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "71c",
-   "start": 1303.095,
-   "dur": 5.73,
-   "type": "foot",
-   "params": {
-    "tag": "AT THE LAWYERS' TABLES · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_071c_C71_1400_ada6d98c.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "72a",
-   "start": 1308.825,
-   "dur": 6.02,
-   "type": "num",
-   "params": {
-    "n": "1,130,000",
-    "s": "HIS OWN LIST, WRITTEN IN POLAND"
-   }
-  },
-  {
-   "id": "72b",
-   "start": 1314.845,
-   "dur": 6.02,
-   "type": "quote",
-   "params": {
-    "text": "I regard a total of 2.5 million as far too high.",
-    "who": "Rudolf Höss, in Polish custody"
-   }
-  },
-  {
-   "id": "72c",
-   "start": 1320.865,
-   "dur": 6.02,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_072c_A_2000_60548829.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "73a",
-   "start": 1326.885,
-   "dur": 6.227,
-   "type": "num",
-   "params": {
-    "n": "ABOUT 1.1 MILLION",
-    "s": "AUSCHWITZ MEMORIAL"
-   }
-  },
-  {
-   "id": "73b",
-   "start": 1333.112,
-   "dur": 6.227,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_073b_A_3475_423150bd.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "73c",
-   "start": 1339.338,
-   "dur": 6.227,
-   "type": "photo",
-   "params": {
-    "cap": "AUSCHWITZ I, THE MAIN CAMP",
-    "orig": "Allied reconnaissance photograph, 1944",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_aer903.jpg",
-   "aspect": 1.208
-  },
-  {
-   "id": "74a",
-   "start": 1345.565,
-   "dur": 5.75,
-   "type": "foot",
-   "params": {
-    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_074a_PJ_3067_bf160b86.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "74b",
-   "start": 1351.315,
-   "dur": 5.75,
-   "type": "foot",
-   "params": {
-    "tag": "A GERMAN TOWN · 1945"
-   },
-   "media": "media/clips/hs_074b_YJ_4700_180df3f8.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "75a",
-   "start": 1357.065,
-   "dur": 6.59,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ III (BUNA-MONOWITZ) · JANUARY 1945"
-   },
-   "media": "media/clips/hs_075a_A_1057_8ff3f112.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "75b",
-   "start": 1363.655,
-   "dur": 6.59,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_075b_A_3560_4c38073e.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "76a",
-   "start": 1370.245,
-   "dur": 8.15,
-   "type": "quote",
-   "params": {
-    "text": "...cannot simply throw it away.",
-    "who": "Rudolf Höss, Commandant of Auschwitz"
-   }
-  },
-  {
-   "id": "76b",
-   "start": 1378.395,
-   "dur": 8.15,
-   "type": "foot",
-   "params": {
-    "tag": "AN SA PARADE · 1930s"
-   },
-   "media": "media/clips/hs_076b_PR_5000_568a6a9f.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "77a",
-   "start": 1386.545,
-   "dur": 7.54,
-   "type": "photo",
-   "params": {
-    "cap": "A GUARD AT EVERY CELL",
-    "orig": "Nuremberg prison, 1946",
-    "sub": "Harry S. Truman Library"
-   },
-   "media": "media/photos/hs_guard.jpg",
-   "aspect": 0.744
-  },
-  {
-   "id": "77b",
-   "start": 1394.085,
-   "dur": 7.54,
-   "type": "quote",
-   "params": {
-    "text": "...profoundly shocked by Germany's military defeat, and deeply disillusioned by its former leaders.",
-    "who": "Professor Batawia, prison psychiatrist, Poland"
-   }
-  },
-  {
-   "id": "78a",
-   "start": 1401.625,
-   "dur": 5.95,
-   "type": "foot",
-   "params": {
-    "tag": "AN SA PARADE · 1930s"
-   },
-   "media": "media/clips/hs_078a_PR_5083_6ee7bf4a.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "78b",
-   "start": 1407.575,
-   "dur": 5.95,
-   "type": "quote",
-   "params": {
-    "text": "...unable to join his fellow Nazis in the tendency to deny what had happened.",
-    "who": "Professor Batawia, prison psychiatrist, Poland"
-   }
-  },
-  {
-   "id": "78c",
-   "start": 1413.525,
-   "dur": 5.95,
-   "type": "foot",
-   "params": {
-    "tag": "SA MEN AT A NAZI RALLY · 1930s"
-   },
-   "media": "media/clips/hs_078c_NS_1280_d6ca6895.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "79a",
-   "start": 1419.475,
-   "dur": 4.517,
-   "type": "say",
-   "params": {
-    "t": "WARSAW · 11–29 MARCH 1947"
-   }
-  },
-  {
-   "id": "79b",
-   "start": 1423.992,
-   "dur": 4.517,
-   "type": "foot",
-   "params": {
-    "tag": "A GERMAN COURT · 1947 (HADAMAR TRIAL)"
-   },
-   "media": "media/clips/hs_079b_RV_740_e5aee73a.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "79c",
-   "start": 1428.508,
-   "dur": 4.517,
-   "type": "say",
-   "params": {
-    "t": "2 APRIL 1947: DEATH BY HANGING"
-   }
-  },
-  {
-   "id": "80a",
-   "start": 1433.025,
-   "dur": 5.59,
-   "type": "say",
-   "params": {
-    "t": "NO APPEAL FOR CLEMENCY"
-   }
-  },
-  {
-   "id": "80b",
-   "start": 1438.615,
-   "dur": 5.59,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_080b_A_2061_bbbc3a1c.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "80c",
-   "start": 1444.205,
-   "dur": 5.59,
-   "type": "say",
-   "params": {
-    "t": "WADOWICE PRISON"
-   }
-  },
-  {
-   "id": "81a",
-   "start": 1449.795,
-   "dur": 6.82,
-   "type": "say",
-   "params": {
-    "t": "FATHER WŁADYSŁAW LOHN, SJ"
-   }
-  },
-  {
-   "id": "81b",
-   "start": 1456.615,
-   "dur": 6.82,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_081b_A_2230_1585460d.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "81c",
-   "start": 1463.435,
-   "dur": 6.82,
-   "type": "foot",
-   "params": {
-    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_081c_A_2480_7f2cc198.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "82a",
-   "start": 1470.255,
-   "dur": 4.3,
-   "type": "foot",
-   "params": {
-    "tag": "NUREMBERG · 20 NOVEMBER 1945"
-   },
-   "media": "media/clips/hs_082a_EN_1175_536efc0f.mp4",
-   "aspect": 1.28
-  },
-  {
-   "id": "82b",
-   "start": 1474.555,
-   "dur": 4.3,
-   "type": "foot",
-   "params": {
-    "tag": "A COURT STENOGRAPHER · NUREMBERG, APRIL 1946"
-   },
-   "media": "media/clips/hs_082b_C70_5300_aa8037fc.mp4",
-   "aspect": 1.425
-  },
-  {
-   "id": "83a",
-   "start": 1478.855,
-   "dur": 6.263,
-   "type": "foot",
-   "params": {
-    "tag": "AN OLD GERMAN TOWN · 1930s"
-   },
-   "media": "media/clips/hs_083a_YJ_2855_0c8857e1.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "83b",
-   "start": 1485.118,
-   "dur": 6.263,
-   "type": "foot",
-   "params": {
-    "tag": "GERMANY · 1930s"
-   },
-   "media": "media/clips/hs_083b_YJ_6745_38df3724.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "83c",
-   "start": 1491.382,
-   "dur": 6.263,
-   "type": "foot",
-   "params": {
-    "tag": "A GERMAN TOWN · 1945"
-   },
-   "media": "media/clips/hs_083c_YJ_4759_43c28843.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "84a",
-   "start": 1497.645,
-   "dur": 8.92,
-   "type": "quote",
-   "params": {
-    "text": "...based on completely wrong premises.",
-    "who": "Höss to his wife, 11 April 1947"
-   }
-  },
-  {
-   "id": "84b",
-   "start": 1506.565,
-   "dur": 8.92,
-   "type": "foot",
-   "params": {
-    "tag": "SA LEADERS · 1930s"
-   },
-   "media": "media/clips/hs_084b_PR_5160_307fe616.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "85a",
-   "start": 1515.485,
-   "dur": 8.98,
-   "type": "quote",
-   "params": {
-    "text": "The biggest mistake of my life was that I believed everything faithfully which came from the top.",
-    "who": "Höss to his son, 11 April 1947"
-   }
-  },
-  {
-   "id": "85b",
-   "start": 1524.465,
-   "dur": 8.98,
-   "type": "foot",
-   "params": {
-    "tag": "HITLER YOUTH · 1930s"
-   },
-   "media": "media/clips/hs_085b_PR_11130_47c5f385.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "86a",
-   "start": 1533.445,
-   "dur": 8.22,
-   "type": "quote",
-   "params": {
-    "text": "...I have sinned gravely against humanity.",
-    "who": "Höss to the Polish state prosecutor, 12 April 1947"
-   }
-  },
-  {
-   "id": "86b",
-   "start": 1541.665,
-   "dur": 8.22,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_086b_A_4480_4dfb6cdc.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "87a",
-   "start": 1549.885,
-   "dur": 6.2,
-   "type": "quote",
-   "params": {
-    "text": "I ask the Polish people for forgiveness.",
-    "who": "Höss to the Polish state prosecutor, 12 April 1947"
-   }
-  },
-  {
-   "id": "87b",
-   "start": 1556.085,
-   "dur": 6.2,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_087b_A_5000_972d1f2a.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "88a",
-   "start": 1562.285,
-   "dur": 5.6,
-   "type": "say",
-   "params": {
-    "t": "NOT ONE WORD ABOUT THE JEWS"
-   }
-  },
-  {
-   "id": "88b",
-   "start": 1567.885,
-   "dur": 5.6,
-   "type": "foot",
-   "params": {
-    "tag": "WOMEN PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_088b_A_2549_3ab05917.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "88c",
-   "start": 1573.485,
-   "dur": 5.6,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_088c_A_3660_10ab7b06.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "89a",
-   "start": 1579.085,
-   "dur": 5.412,
-   "type": "foot",
-   "params": {
-    "tag": "THE MAIN CAMP GATE · AUSCHWITZ, JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_089a_A_1920_b3f6275b.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "89b",
-   "start": 1584.497,
-   "dur": 5.412,
-   "type": "say",
-   "params": {
-    "t": "16 APRIL 1947"
-   }
-  },
-  {
-   "id": "89c",
-   "start": 1589.909,
-   "dur": 5.412,
-   "type": "foot",
-   "params": {
-    "tag": "AUSCHWITZ-BIRKENAU · JANUARY 1945 (SOVIET FILM)"
-   },
-   "media": "media/clips/hs_089c_A_5063_665a23bd.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "89d",
-   "start": 1595.321,
-   "dur": 5.412,
-   "type": "quote",
-   "params": {
-    "text": "...completely calm right up to the end, and expressed no final wishes.",
-    "who": "The official report of the execution"
-   }
-  },
-  {
-   "id": "89e",
-   "start": 1600.733,
-   "dur": 5.412,
-   "type": "foot",
-   "params": {
-    "tag": "PRISONERS · AUSCHWITZ, JANUARY 1945"
-   },
-   "media": "media/clips/hs_089e_A_3717_dbb564fb.mp4",
-   "aspect": 1.331
-  },
-  {
-   "id": "90a",
-   "start": 1606.145,
-   "dur": 5.08,
-   "type": "photo",
-   "params": {
-    "cap": "RUDOLF HÖSS",
-    "orig": "Nuremberg, 15 April 1946",
-    "sub": "US Army Signal Corps film 111-ADC-5874 (frame)",
-    "closeup": "1"
-   },
-   "media": "media/photos/hs_hs_cu.jpg",
-   "aspect": 1.6
-  },
-  {
-   "id": "90b",
-   "start": 1611.225,
-   "dur": 5.08,
-   "type": "photo",
-   "params": {
-    "cap": "A CELL IN THE NUREMBERG PRISON",
-    "orig": "1945-46",
-    "sub": "US National Archives"
-   },
-   "media": "media/photos/hs_cell2.jpg",
-   "aspect": 1.257
-  },
-  {
-   "id": "90c",
-   "start": 1616.305,
-   "dur": 5.08,
-   "type": "say",
-   "params": {
-    "t": "\"ENTIRELY NORMAL\""
-   }
-  },
-  {
-   "id": "91a",
-   "start": 1621.385,
-   "dur": 6.22,
-   "type": "foot",
-   "params": {
-    "tag": "THE JUDGES · NUREMBERG, 15 APRIL 1946"
-   },
-   "media": "media/clips/hs_091a_U74_2516_7632d415.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "91b",
-   "start": 1627.605,
-   "dur": 6.22,
-   "type": "say",
-   "params": {
-    "t": "OR THE MAN WHO WEPT?"
-   }
-  },
-  {
-   "id": "92a",
-   "start": 1633.825,
-   "dur": 5.332,
+   "id": "61c",
+   "start": 1118.241,
+   "dur": 4.755,
    "type": "photo",
    "params": {
     "cap": "THE NUREMBERG COURTROOM DURING A RECESS",
     "orig": "1946",
     "sub": "US National Archives"
    },
-   "media": "media/photos/hs_gil4.jpg",
+   "media": "media/photos/he_gil4.jpg",
    "aspect": 0.798
   },
   {
-   "id": "92b",
-   "start": 1639.158,
-   "dur": 5.332,
+   "id": "61d",
+   "start": 1122.996,
+   "dur": 4.755,
    "type": "foot",
    "params": {
-    "tag": "THE GALLERY · NUREMBERG, APRIL 1946"
+    "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/hs_092b_C70_2406_eb75a231.mp4",
-   "aspect": 1.333
+   "media": "media/clips/he_061d_F76_810_c32d5de9.mp4",
+   "aspect": 1.448
   },
   {
-   "id": "92c",
-   "start": 1644.49,
-   "dur": 5.332,
+   "id": "62a",
+   "start": 1127.751,
+   "dur": 6.47,
    "type": "quote",
    "params": {
-    "text": "That just didn't enter into it.",
-    "who": "Rudolf Höss to G. M. Gilbert · Nuremberg Diary"
+    "text": "During the months of December 1945, and January 1946, his memory was quite in order.",
+    "who": "G. M. Gilbert, report to the Tribunal, August 1946"
    }
   },
   {
-   "id": "92d",
-   "start": 1649.822,
-   "dur": 5.332,
+   "id": "62b",
+   "start": 1134.221,
+   "dur": 6.47,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_062b_F76_40_2b49c41e.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "63a",
+   "start": 1140.691,
+   "dur": 6.0,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_063a_F09_3767_cc46ba83.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "63b",
+   "start": 1146.691,
+   "dur": 6.0,
+   "type": "quote",
+   "params": {
+    "text": "...no one would believe him this time after he had said he had faked his amnesia the first time.",
+    "who": "G. M. Gilbert, report to the Tribunal, August 1946"
+   }
+  },
+  {
+   "id": "64a",
+   "start": 1152.691,
+   "dur": 5.027,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_064a_CU_2924_5a43c90b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "64b",
+   "start": 1157.718,
+   "dur": 5.027,
+   "type": "num",
+   "params": {
+    "n": "7 → 4",
+    "s": "DIGITS HE COULD REPEAT"
+   }
+  },
+  {
+   "id": "64c",
+   "start": 1162.744,
+   "dur": 5.027,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_064c_F76_859_e4babb70.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "65a",
+   "start": 1167.771,
+   "dur": 8.63,
+   "type": "quote",
+   "params": {
+    "text": "Hess is not insane but suffering from hysterical amnesia.",
+    "who": "G. M. Gilbert, report to the Tribunal, August 1946"
+   }
+  },
+  {
+   "id": "65b",
+   "start": 1176.401,
+   "dur": 8.63,
+   "type": "foot",
+   "params": {
+    "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
+   },
+   "media": "media/clips/he_065b_A58_665_bea78e47.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "66a",
+   "start": 1185.031,
+   "dur": 6.215,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_066a_F76_1080_756a5c2e.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "66b",
+   "start": 1191.246,
+   "dur": 6.215,
+   "type": "foot",
+   "params": {
+    "tag": "THE CASE AGAINST HESS IS PRESENTED · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_066b_F76_440_2d5449f4.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "67a",
+   "start": 1197.461,
+   "dur": 4.33,
+   "type": "foot",
+   "params": {
+    "tag": "THE SS · 1930s"
+   },
+   "media": "media/clips/he_067a_YJ_4880_a1100ee4.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "67b",
+   "start": 1201.791,
+   "dur": 3.031,
+   "type": "say",
+   "params": {
+    "t": "CONSCRIPTION LAW, 16 MARCH 1935"
+   }
+  },
+  {
+   "id": "67c",
+   "start": 1204.822,
+   "dur": 4.33,
+   "type": "foot",
+   "params": {
+    "tag": "A NAZI PARADE · 1930s"
+   },
+   "media": "media/clips/he_067c_PR_12040_abf1ee79.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "67d",
+   "start": 1209.151,
+   "dur": 4.33,
+   "type": "foot",
+   "params": {
+    "tag": "THE PROSECUTION AT THE LECTERN · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_067d_F76_1320_33661ea4.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "68a",
+   "start": 1213.481,
+   "dur": 5.545,
+   "type": "foot",
+   "params": {
+    "tag": "AN SA PARADE · 1930s"
+   },
+   "media": "media/clips/he_068a_PR_5000_2951cc4d.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "68b",
+   "start": 1219.026,
+   "dur": 3.05,
+   "type": "say",
+   "params": {
+    "t": "\"GUNS INSTEAD OF BUTTER\""
+   }
+  },
+  {
+   "id": "68c",
+   "start": 1222.076,
+   "dur": 5.545,
+   "type": "foot",
+   "params": {
+    "tag": "THE PROSECUTION AT THE LECTERN · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_068c_F09_480_74bdcd09.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "69a",
+   "start": 1227.621,
+   "dur": 4.907,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_069a_F76_911_ae980cf7.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "69b",
+   "start": 1232.528,
+   "dur": 4.907,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_069b_F76_2040_f288ee1e.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "69c",
+   "start": 1237.434,
+   "dur": 4.907,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_069c_U75_4700_23f78b06.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "70a",
+   "start": 1242.341,
+   "dur": 7.059,
+   "type": "foot",
+   "params": {
+    "tag": "THE PROSECUTION AT THE LECTERN · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_070a_F09_2480_23b8186a.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "70b",
+   "start": 1249.4,
+   "dur": 3.882,
+   "type": "say",
+   "params": {
+    "t": "DR. ALFRED SEIDL · 22–26 MARCH 1946"
+   }
+  },
+  {
+   "id": "70c",
+   "start": 1253.282,
+   "dur": 7.059,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_070c_F76_3360_c6beeb64.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "71a",
+   "start": 1260.341,
+   "dur": 4.42,
+   "type": "foot",
+   "params": {
+    "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
+   },
+   "media": "media/clips/he_071a_A58_753_e1e4ca21.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "71b",
+   "start": 1264.761,
+   "dur": 4.42,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_071b_CU_3576_ad49f04b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "71c",
+   "start": 1269.181,
+   "dur": 4.42,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · APRIL 1946"
+   },
+   "media": "media/clips/he_071c_A58_40_175e0e0d.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "72a",
+   "start": 1273.601,
+   "dur": 6.765,
    "type": "photo",
-   "params": {},
-   "media": "media/photos/hs_hs_cu2.jpg",
-   "aspect": 1.6
+   "params": {
+    "cap": "GILBERT TALKS WITH THE DEFENDANTS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US National Archives",
+    "closeup": "1"
+   },
+   "media": "media/photos/he_gil2.jpg",
+   "aspect": 1.247
+  },
+  {
+   "id": "72b",
+   "start": 1280.366,
+   "dur": 6.765,
+   "type": "foot",
+   "params": {
+    "tag": "THE BENCH · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_072b_F09_1877_ac20b1ec.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "72c",
+   "start": 1287.13,
+   "dur": 3.721,
+   "type": "say",
+   "params": {
+    "t": "NO NEW EXAMINATION"
+   }
+  },
+  {
+   "id": "73a",
+   "start": 1290.851,
+   "dur": 6.575,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · AUTUMN 1946"
+   },
+   "media": "media/clips/he_073a_UN_45_d0c2aa1f.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "73b",
+   "start": 1297.426,
+   "dur": 6.575,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · AUTUMN 1946"
+   },
+   "media": "media/clips/he_073b_UN_820_6ff3b24e.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "74a",
+   "start": 1304.001,
+   "dur": 5.083,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
+   },
+   "media": "media/clips/he_074a_UN_665_f5d634c6.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "74b",
+   "start": 1309.084,
+   "dur": 5.083,
+   "type": "quote",
+   "params": {
+    "text": "...an abnormal state of mind...",
+    "who": "Rudolf Hess, final statement, 31 August 1946"
+   }
+  },
+  {
+   "id": "74c",
+   "start": 1314.168,
+   "dur": 5.083,
+   "type": "foot",
+   "params": {
+    "tag": "DEFENCE COUNSEL · AUTUMN 1946"
+   },
+   "media": "media/clips/he_074c_UN_1760_aedc8144.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "75a",
+   "start": 1319.251,
+   "dur": 6.25,
+   "type": "quote",
+   "params": {
+    "text": "They were glassy and like eyes in a dream.",
+    "who": "Rudolf Hess, final statement, 31 August 1946"
+   }
+  },
+  {
+   "id": "75b",
+   "start": 1325.501,
+   "dur": 6.25,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_075b_CU_2553_6fe91e10.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "76a",
+   "start": 1331.751,
+   "dur": 4.64,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
+   },
+   "media": "media/clips/he_076a_UN_960_daf532e9.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "76b",
+   "start": 1336.391,
+   "dur": 4.64,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · AUTUMN 1946"
+   },
+   "media": "media/clips/he_076b_UN_1640_ecc6a9fd.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "76c",
+   "start": 1341.031,
+   "dur": 4.64,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_076c_CU_4068_3f4f1979.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "77a",
+   "start": 1345.671,
+   "dur": 4.97,
+   "type": "foot",
+   "params": {
+    "tag": "THE TRIBUNAL · APRIL 1946"
+   },
+   "media": "media/clips/he_077a_A58_1274_83e01b31.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "77b",
+   "start": 1350.641,
+   "dur": 4.97,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
+   },
+   "media": "media/clips/he_077b_UN_2000_156e52bb.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "78a",
+   "start": 1355.611,
+   "dur": 4.92,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_078a_CU_202_3c080d8d.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "78b",
+   "start": 1360.531,
+   "dur": 4.92,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · AUTUMN 1946"
+   },
+   "media": "media/clips/he_078b_UN_1120_cf87006d.mp4",
+   "aspect": 1.331
+  },
+  {
+   "id": "79a",
+   "start": 1365.451,
+   "dur": 5.99,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
+   },
+   "media": "media/clips/he_079a_UN_1560_b0ca5935.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "79b",
+   "start": 1371.441,
+   "dur": 5.99,
+   "type": "quote",
+   "params": {
+    "text": "I do not regret anything. If I were to begin all over again, I would act just as I have acted...",
+    "who": "Rudolf Hess, final statement, 31 August 1946"
+   }
+  },
+  {
+   "id": "80a",
+   "start": 1377.431,
+   "dur": 7.11,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_080a_CU_2106_8bf86060.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "80b",
+   "start": 1384.541,
+   "dur": 3.91,
+   "type": "say",
+   "params": {
+    "t": "WHICH PART DO YOU BELIEVE?"
+   }
+  },
+  {
+   "id": "81a",
+   "start": 1388.451,
+   "dur": 6.129,
+   "type": "foot",
+   "params": {
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · AUTUMN 1946"
+   },
+   "media": "media/clips/he_081a_UN_200_853d02cd.mp4",
+   "aspect": 1.331
+  },
+  {
+   "id": "81b",
+   "start": 1394.58,
+   "dur": 3.371,
+   "type": "say",
+   "params": {
+    "t": "GUILTY: COUNTS ONE AND TWO"
+   }
+  },
+  {
+   "id": "81c",
+   "start": 1397.951,
+   "dur": 6.129,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · AUTUMN 1946"
+   },
+   "media": "media/clips/he_081c_UN_887_653724bf.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "81d",
+   "start": 1404.08,
+   "dur": 3.371,
+   "type": "say",
+   "params": {
+    "t": "NOT GUILTY: COUNTS THREE AND FOUR"
+   }
+  },
+  {
+   "id": "82a",
+   "start": 1407.451,
+   "dur": 8.015,
+   "type": "quote",
+   "params": {
+    "text": "That Hess acts in an abnormal manner, suffers from loss of memory, and has mentally deteriorated during this trial, may be true.",
+    "who": "Judgment of the Tribunal, 1 October 1946"
+   }
+  },
+  {
+   "id": "82b",
+   "start": 1415.466,
+   "dur": 8.015,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
+   },
+   "media": "media/clips/he_082b_UN_717_3fb05110.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "83a",
+   "start": 1423.481,
+   "dur": 8.21,
+   "type": "quote",
+   "params": {
+    "text": "There is no suggestion that Hess was not completely sane when the acts charged against him were committed.",
+    "who": "Judgment of the Tribunal, 1 October 1946"
+   }
+  },
+  {
+   "id": "83b",
+   "start": 1431.691,
+   "dur": 8.21,
+   "type": "foot",
+   "params": {
+    "tag": "DEFENCE COUNSEL · AUTUMN 1946"
+   },
+   "media": "media/clips/he_083b_UN_1812_4bbec457.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "84a",
+   "start": 1439.901,
+   "dur": 4.71,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS ARE BROUGHT IN · AUTUMN 1946"
+   },
+   "media": "media/clips/he_084a_UN_605_5fc41765.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "84b",
+   "start": 1444.611,
+   "dur": 4.71,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
+   },
+   "media": "media/clips/he_084b_UN_1007_0171aa4c.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "84s0",
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · SOUND: THE SENTENCE, 1 OCTOBER 1946"
+   },
+   "start": 1449.321,
+   "dur": 14.2,
+   "media": "media/clips/he_84s0_706a10ee.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "85a",
+   "start": 1463.521,
+   "dur": 5.325,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · AUTUMN 1946"
+   },
+   "media": "media/clips/he_085a_UN_1687_97d133fd.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "85b",
+   "start": 1468.846,
+   "dur": 2.929,
+   "type": "say",
+   "params": {
+    "t": "THE SOVIET JUDGE DISSENTS"
+   }
+  },
+  {
+   "id": "85c",
+   "start": 1471.776,
+   "dur": 5.325,
+   "type": "num",
+   "params": {
+    "n": "41",
+    "s": "YEARS"
+   }
+  },
+  {
+   "id": "86a",
+   "start": 1477.101,
+   "dur": 5.075,
+   "type": "photo",
+   "params": {
+    "cap": "A WATCHTOWER AT SPANDAU PRISON",
+    "orig": "Berlin, September 1983",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp242.jpg",
+   "aspect": 1.323
+  },
+  {
+   "id": "86b",
+   "start": 1482.176,
+   "dur": 2.791,
+   "type": "say",
+   "params": {
+    "t": "NUMBER SEVEN"
+   }
+  },
+  {
+   "id": "86c",
+   "start": 1484.966,
+   "dur": 5.075,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
+   },
+   "media": "media/clips/he_086c_UN_2051_3104a0e7.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "87a",
+   "start": 1490.041,
+   "dur": 5.85,
+   "type": "photo",
+   "params": {
+    "cap": "THROUGH THE GATE, SPANDAU PRISON",
+    "orig": "Berlin, 1980s",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp227.jpg",
+   "aspect": 1.511
+  },
+  {
+   "id": "87b",
+   "start": 1495.891,
+   "dur": 5.85,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
+   },
+   "media": "media/clips/he_087b_UN_1056_15b46a4e.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "88a",
+   "start": 1501.741,
+   "dur": 5.875,
+   "type": "photo",
+   "params": {
+    "cap": "SOVIET GUARDS MARCH IN, SPANDAU",
+    "orig": "Berlin, August 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp172.jpg",
+   "aspect": 1.493
+  },
+  {
+   "id": "88b",
+   "start": 1507.616,
+   "dur": 5.875,
+   "type": "photo",
+   "params": {
+    "cap": "CHANGE OF GUARD, ALLIED WAR CRIMES PRISON, SPANDAU",
+    "orig": "Berlin, May 1986",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp205.jpg",
+   "aspect": 1.319
+  },
+  {
+   "id": "88c",
+   "start": 1513.49,
+   "dur": 3.231,
+   "type": "say",
+   "params": {
+    "t": "4 SHEETS OF PAPER A MONTH"
+   }
+  },
+  {
+   "id": "89a",
+   "start": 1516.721,
+   "dur": 5.647,
+   "type": "photo",
+   "params": {
+    "cap": "ALLIED OFFICERS AT SPANDAU PRISON",
+    "orig": "Berlin, August 1985",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp222.jpg",
+   "aspect": 1.497
+  },
+  {
+   "id": "89b",
+   "start": 1522.368,
+   "dur": 3.106,
+   "type": "say",
+   "params": {
+    "t": "28 YEARS WITHOUT A VISIT"
+   }
+  },
+  {
+   "id": "89c",
+   "start": 1525.474,
+   "dur": 5.647,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_089c_CU_1294_0c343115.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "90a",
+   "start": 1531.121,
+   "dur": 9.123,
+   "type": "photo",
+   "params": {
+    "cap": "BRITISH SOLDIERS ON GUARD DUTY, SPANDAU",
+    "orig": "Berlin, May 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp193.jpg",
+   "aspect": 0.662
+  },
+  {
+   "id": "90b",
+   "start": 1540.244,
+   "dur": 5.017,
+   "type": "say",
+   "params": {
+    "t": "DECEMBER 1969"
+   }
+  },
+  {
+   "id": "91a",
+   "start": 1545.261,
+   "dur": 7.11,
+   "type": "photo",
+   "params": {
+    "cap": "CHANGE OF GUARD IN THE SNOW, SPANDAU",
+    "orig": "Berlin, December 1985",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp216.jpg",
+   "aspect": 1.509
+  },
+  {
+   "id": "91b",
+   "start": 1552.371,
+   "dur": 7.11,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
+   },
+   "media": "media/clips/he_091b_H27_1341_29632f08.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "92a",
+   "start": 1559.481,
+   "dur": 6.047,
+   "type": "photo",
+   "params": {
+    "cap": "HANDOVER INSIDE SPANDAU PRISON",
+    "orig": "Berlin, August 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp171.jpg",
+   "aspect": 1.511
+  },
+  {
+   "id": "92b",
+   "start": 1565.528,
+   "dur": 3.326,
+   "type": "say",
+   "params": {
+    "t": "1977"
+   }
+  },
+  {
+   "id": "92c",
+   "start": 1568.854,
+   "dur": 6.047,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_092c_CU_4602_85179cd2.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "93a",
+   "start": 1574.901,
+   "dur": 7.04,
+   "type": "photo",
+   "params": {
+    "cap": "CHANGE OF GUARD, ALLIED WAR CRIMES PRISON, SPANDAU",
+    "orig": "Berlin, April 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp202.jpg",
+   "aspect": 1.485
+  },
+  {
+   "id": "93b",
+   "start": 1581.941,
+   "dur": 7.04,
+   "type": "num",
+   "params": {
+    "n": "1",
+    "s": "PRISONER · 600 CELLS"
+   }
+  },
+  {
+   "id": "94a",
+   "start": 1588.981,
+   "dur": 6.894,
+   "type": "photo",
+   "params": {
+    "cap": "BRITISH AND AMERICAN SOLDIERS AT SPANDAU",
+    "orig": "Berlin, May 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp189.jpg",
+   "aspect": 1.511
+  },
+  {
+   "id": "94b",
+   "start": 1595.875,
+   "dur": 3.792,
+   "type": "say",
+   "params": {
+    "t": "TELEVISION · FILMS · THE GARDEN"
+   }
+  },
+  {
+   "id": "94c",
+   "start": 1599.667,
+   "dur": 6.894,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_094c_CU_3622_f3d15721.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "95a",
+   "start": 1606.561,
+   "dur": 4.8,
+   "type": "photo",
+   "params": {
+    "cap": "AMERICAN GUARDS, SPANDAU PRISON",
+    "orig": "Berlin, 1980s",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp234.jpg",
+   "aspect": 1.499
+  },
+  {
+   "id": "95b",
+   "start": 1611.361,
+   "dur": 4.8,
+   "type": "num",
+   "params": {
+    "n": "DM 800,000",
+    "s": "A YEAR"
+   }
+  },
+  {
+   "id": "96a",
+   "start": 1616.161,
+   "dur": 7.54,
+   "type": "photo",
+   "params": {
+    "cap": "A SOVIET PHOTOGRAPHER AT SPANDAU",
+    "orig": "Berlin, August 1985",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp226.jpg",
+   "aspect": 1.511
+  },
+  {
+   "id": "96b",
+   "start": 1623.701,
+   "dur": 7.54,
+   "type": "num",
+   "params": {
+    "n": "350,000",
+    "s": "SIGNATURES BY 1974"
+   }
+  },
+  {
+   "id": "96c",
+   "start": 1631.241,
+   "dur": 7.54,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_096c_C71_4500_fcf7ec4c.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "97a",
+   "start": 1638.781,
+   "dur": 5.64,
+   "type": "photo",
+   "params": {
+    "cap": "SOVIET GUARDS, SPANDAU PRISON",
+    "orig": "Berlin, 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp173.jpg",
+   "aspect": 1.493
+  },
+  {
+   "id": "97b",
+   "start": 1644.421,
+   "dur": 5.64,
+   "type": "photo",
+   "params": {
+    "cap": "CHANGE OF GUARD, ALLIED WAR CRIMES PRISON, SPANDAU",
+    "orig": "Berlin, August 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp160.jpg",
+   "aspect": 1.493
+  },
+  {
+   "id": "98a",
+   "start": 1650.061,
+   "dur": 6.408,
+   "type": "photo",
+   "params": {
+    "cap": "THE SOVIET GUARD MARCHES OUT, SPANDAU",
+    "orig": "Berlin, December 1984",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp235.jpg",
+   "aspect": 0.662
+  },
+  {
+   "id": "98b",
+   "start": 1656.469,
+   "dur": 3.524,
+   "type": "say",
+   "params": {
+    "t": "\"AN UNJUSTLY CONVICTED MAN\""
+   }
+  },
+  {
+   "id": "98c",
+   "start": 1659.993,
+   "dur": 6.408,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_098c_CU_2617_17c0a70d.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "99a",
+   "start": 1666.401,
+   "dur": 9.845,
+   "type": "quote",
+   "params": {
+    "text": "Far from representing the beginning of irrationality, Hess's well considered attempt is to use his medical condition to 'force' his release.",
+    "who": "US Secretary of State Cyrus Vance, 1979"
+   }
+  },
+  {
+   "id": "99b",
+   "start": 1676.246,
+   "dur": 9.845,
+   "type": "photo",
+   "params": {
+    "cap": "THE PERIMETER, SPANDAU PRISON",
+    "orig": "Berlin, September 1983",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp244.jpg",
+   "aspect": 1.327
+  },
+  {
+   "id": "100a",
+   "start": 1686.091,
+   "dur": 7.515,
+   "type": "photo",
+   "params": {
+    "cap": "THE SOVIET GUARD, SPANDAU PRISON",
+    "orig": "Berlin, August 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp175.jpg",
+   "aspect": 1.493
+  },
+  {
+   "id": "100b",
+   "start": 1693.606,
+   "dur": 7.515,
+   "type": "quote",
+   "params": {
+    "text": "...never shown even a shadow of repentance.",
+    "who": "Andrei Gromyko, Soviet foreign minister, 1979"
+   }
+  },
+  {
+   "id": "101a",
+   "start": 1701.121,
+   "dur": 8.877,
+   "type": "photo",
+   "params": {
+    "cap": "CHANGE OF GUARD, ALLIED WAR CRIMES PRISON, SPANDAU",
+    "orig": "Berlin, August 1987",
+    "sub": "US Army photograph, AlliiertenMuseum Berlin (public domain)"
+   },
+   "media": "media/photos/he_sp168.jpg",
+   "aspect": 1.511
+  },
+  {
+   "id": "101b",
+   "start": 1709.998,
+   "dur": 4.883,
+   "type": "say",
+   "params": {
+    "t": "17 AUGUST 1987"
+   }
+  },
+  {
+   "id": "102a",
+   "start": 1714.881,
+   "dur": 5.337,
+   "type": "say",
+   "params": {
+    "t": "1989: NO EVIDENCE OF MURDER"
+   }
+  },
+  {
+   "id": "102b",
+   "start": 1720.218,
+   "dur": 9.703,
+   "type": "foot",
+   "params": {
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
+   },
+   "media": "media/clips/he_102b_PJ_3066_b4dc5f88.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "103a",
+   "start": 1729.921,
+   "dur": 3.908,
+   "type": "say",
+   "params": {
+    "t": "WUNSIEDEL · 1988–2011"
+   }
+  },
+  {
+   "id": "103b",
+   "start": 1733.829,
+   "dur": 7.106,
+   "type": "photo",
+   "params": {
+    "cap": "RUDOLF HESS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US Army Signal Corps film (frame), USHMM RG-60.0006",
+    "closeup": "1"
+   },
+   "media": "media/photos/he_h74.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "103c",
+   "start": 1740.935,
+   "dur": 7.106,
+   "type": "foot",
+   "params": {
+    "tag": "ARRIVING AT THE PALACE OF JUSTICE · AUTUMN 1946"
+   },
+   "media": "media/clips/he_103c_UN_320_13856561.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "104a",
+   "start": 1748.041,
+   "dur": 3.735,
+   "type": "say",
+   "params": {
+    "t": "SANE ENOUGH TO BE TRIED"
+   }
+  },
+  {
+   "id": "104b",
+   "start": 1751.776,
+   "dur": 6.79,
+   "type": "quote",
+   "params": {
+    "text": "...partly genuine and partly feigned.",
+    "who": "Major Douglas Kelley"
+   }
+  },
+  {
+   "id": "104c",
+   "start": 1758.566,
+   "dur": 3.735,
+   "type": "say",
+   "params": {
+    "t": "REAL · THE CONFESSION WAS THE MASK"
+   }
+  },
+  {
+   "id": "105a",
+   "start": 1762.301,
+   "dur": 4.45,
+   "type": "quote",
+   "params": {
+    "text": "The reasons for simulating loss of memory were of a tactical nature.",
+    "who": "Rudolf Hess, in court, 30 November 1945"
+   }
+  },
+  {
+   "id": "105b",
+   "start": 1766.751,
+   "dur": 4.45,
+   "type": "foot",
+   "params": {
+    "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_105b_CU_2178_f4e96b0e.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "106a",
+   "start": 1771.201,
+   "dur": 3.158,
+   "type": "say",
+   "params": {
+    "t": "MAD · FAKING · OR BOTH?"
+   }
+  },
+  {
+   "id": "106b",
+   "start": 1774.359,
+   "dur": 5.742,
+   "type": "photo",
+   "params": {
+    "cap": "RUDOLF HESS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US Army Signal Corps film (frame), USHMM RG-60.0006",
+    "closeup": "1"
+   },
+   "media": "media/photos/he_h125.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "107a",
+   "start": 1780.101,
+   "dur": 4.457,
+   "type": "photo",
+   "params": {
+    "cap": "RUDOLF HESS",
+    "orig": "Nuremberg, 1946",
+    "sub": "US Army Signal Corps film (frame), USHMM RG-60.0006",
+    "closeup": "1"
+   },
+   "media": "media/photos/he_h205.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "107b",
+   "start": 1784.558,
+   "dur": 4.457,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · NUREMBERG, 1946"
+   },
+   "media": "media/clips/he_107b_C70_2000_312c6109.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "107c",
+   "start": 1789.014,
+   "dur": 4.457,
+   "type": "quote",
+   "params": {
+    "text": "Henceforth my memory will again respond to the outside world.",
+    "who": "Rudolf Hess, in court, 30 November 1945"
+   }
   }
  ],
  "fullscreen": true,
