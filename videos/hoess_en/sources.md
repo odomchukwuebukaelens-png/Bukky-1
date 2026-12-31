@@ -1,4 +1,4 @@
-# Sources: What Rudolf Höss Told the Nuremberg Psychologist
+# Sources: What Rudolf Höss Told the Nuremberg Psychologist (redo)
 
 ## Text sources (every quote in the video comes from one of these)
 - G. M. Gilbert, *Nuremberg Diary* (New York: Farrar, Straus, 1947). Höss entries:
@@ -14,31 +14,29 @@
 - Auschwitz-Birkenau State Museum, "The number of victims": https://www.auschwitz.org/en/history/the-number-of-victims/ (about 1.1 million killed, about 1 million of them Jews).
 
 ## Archive sound (Höss's own voice)
-- Two clips of Höss answering in German in court on 15 April 1946, from the sound tracks of US Army Signal Corps films 111-ADC-5874 and 111-ADC-5875. The English subtitles use the wording of the official IMT English transcript (above).
+- Three clips of Höss answering in German in court on 15 April 1946, from the sound tracks of US Army Signal Corps films 111-ADC-5874 (20.0–55.4 s: "No, never. I was with Obergruppenführer Kaltenbrunner on only one single occasion…"; 186.0–244.9 s: "Until the outbreak of war in 1939…") and 111-ADC-5875 (138.0–175.9 s: "At the end of 1942 my wife's curiosity was aroused…"). Located with a speech-to-text pass over both reels and checked against the official record. The English subtitles use the wording of the official IMT English transcript (Vol. 11, pp. 398, 401–402). Two short questions by Dr. Kauffmann inside the first clip are subtitled as his. The film reel skips a sentence of the transcript inside the third clip ("The Reichsfuehrer gave frequent orders…"); the subtitles follow what is actually heard.
 
-## Film (all US Government works, public domain)
-- 111-ADC-5874, "Hoess testifies at Nuremberg Trial; questioning Kaltenbrunner" (Munich No. 105, 15 April 1946), USHMM copy, Film ID 2356, RG-60.2863: https://collections.ushmm.org/search/catalog/irn1002277
-  Rights, verbatim: "Copyright: None. Conditions on Use: To the best of the Museum's knowledge, this material is in the public domain. You do not require further permission from the Museum to reproduce or use this material."
-- 111-ADC-5875 (Munich No. 120; catalogued as 25 April 1946, but its sound track carries Höss's testimony of 15 April, matching the IMT transcript), USHMM copy, RG-60.2864: https://collections.ushmm.org/search/catalog/irn1002278 (same rights statement). Its pictures are used only as unnamed courtroom and dock shots, "April 1946".
-- 111-ADC-5870, MUNICH No. 111, War Crimes Trials, Nuremberg: https://catalog.archives.gov/id/19668
-- 111-ADC-5850, MUNICH No. 102: https://catalog.archives.gov/id/19648
-- 111-ADC-5871, MUNICH No. 112: https://catalog.archives.gov/id/19669
-- 111-ADC-5727, PARIS No. 489 / No. 510 (pages of Der Stürmer shown in court): https://catalog.archives.gov/id/19525
-- 111-ADC-5913, Palace of Justice guards, Nuremberg, 15 April 1946: https://archive.org/details/111-adc-5913 (also used in the Göring cyanide video; different shots here).
-- NARA lists these Signal Corps films without restriction; US Government works are public domain (17 U.S.C. § 105).
+## Film (all US Government works or public-domain newsreels)
+- 111-ADC-5874, "Hoess testifies at Nuremberg Trial; questioning Kaltenbrunner" (Munich No. 105, 15 April 1946), USHMM copy, Film ID 2356, RG-60.2863: https://collections.ushmm.org/search/catalog/irn1002277 (file https://film-assets.ushmm.org/mp4/FV2356_RG602863.01.01.mp4). Rights, verbatim: "Copyright: None. Conditions on Use: To the best of the Museum's knowledge, this material is in the public domain. You do not require further permission from the Museum to reproduce or use this material." The burned-in timecode is cropped off. Höss on screen: 0:05, 7:36–8:12 (his own voice), 14:30, 15:46–16:45 (his own voice).
+- 111-ADC-5875 (Munich No. 120), USHMM copy, RG-60.2864: https://collections.ushmm.org/search/catalog/irn1002278 (same rights statement). Its sound track carries Höss's answer about his wife (15 April 1946, matching the IMT transcript, p. 398); the picture under it is unnamed courtroom film, labelled "The courtroom · sound: Rudolf Höss, 15 April 1946". The reel also holds other days; its pictures are used only as unnamed courtroom, gallery and dock shots, "April 1946", except Göring and Hess in the dock (they are identifiable, and named).
+- 111-ADC-5850 (Munich No. 102, 12 April 1946), 111-ADC-5870 (Munich No. 111, 16 April 1946), 111-ADC-5871 (Munich No. 112, 12 April 1946), 111-ADC-5913 (Munich No. 137, Palace of Justice guards, 15 April 1946): https://archive.org/details/111-adc-5850 (and -5870, -5871, -5913); NARA https://catalog.archives.gov/id/19648, /19668, /19669, /19711. NARA's catalogue entry carries a generic "Restricted - Possibly" copyright flag; these are US Army Signal Corps productions, US Government works (17 U.S.C. § 105). Witness-box close-ups of other witnesses in these reels are not used.
+- Soviet film of Auschwitz, January 1945 (US prosecution exhibit), NARA copy 111-ADC-8556: https://archive.org/details/111-adc-8556. Only camp views, fences, the main gate and living prisoners; nothing graphic. Same non-graphic ranges as the Grese video (generic, labelled).
+- Universal Newsreel, "Nuremberg War Crimes Trials Open", 29 November 1945: https://archive.org/details/1945-11-29_Nuremberg_War_Crimes_Trials_Open (licence on the item: public domain).
+- "Your Job in Germany" (111-OF-8), "Death Mills" (111-OF-19, only Allied officers in a camp and Allied interrogations), "The Nazis Strike" (NARA 36068: Himmler with the burned-in "Himmler" caption of the US film, a 1930s camp, the SS, rallies, a freight train), "Prelude to War" (gov.fdr.44: the SA, Hitler Youth, a school class, the Reichstag), "Here Is Germany" (countryside and city streets only), 111-ADC-4604 (US troops and German prisoners in a US Army camp, 1945), 111-ADC-1758 (a German court, Hadamar trial, 1947). All labelled on screen with what they really show; none is presented as Höss, Schleswig-Holstein, the British arrest team or the Warsaw trial.
 
 ## Photographs (US Government works, public domain, US National Archives)
 | on screen | NARA title | link |
 |---|---|---|
 | Gilbert with defendants (×4) | Defendants in Their Docks Talking With Dr. Gustave Gilbert; Dr. Gustave Gilbert … Talks With the Defendants During Recess Time; Rudolf Hess … at Right: Dr. Gustave Gilbert; Baldur von Schirach … and Prison Psychologist, Dr. Gustave Gilbert | https://catalog.archives.gov/id/570036468 · https://catalog.archives.gov/id/570036256 · https://catalog.archives.gov/id/570036396 · https://catalog.archives.gov/id/570036504 |
-| Nuremberg cells and cell block | Empty Cell at Nuremberg Prison; Interior of Prison Cell in the Nuremberg Jail; Section of Prisoners Cell Block…; Main Section of Prisoner Cell Block…; Door to Defendants' Cell; The Jail, Nuremberg Trials; A guard at every cell…; A guard checks a cell at the Justice prison; A cell at Nurnberg | 570035367 · 570035310 · 570035312 · 570035347 · 570035355 · 348449119 · 348449129 · 169156498 · 169156478 (all https://catalog.archives.gov/id/…) |
+| Nuremberg cells and cell block (some as a cell "in the Nuremberg prison" while Höss's cell is described; his own cell was not photographed) | Empty Cell at Nuremberg Prison; Interior of Prison Cell in the Nuremberg Jail; Section of Prisoners Cell Block…; Main Section of Prisoner Cell Block…; Door to Defendants' Cell; The Jail, Nuremberg Trials; A guard at every cell…; A guard checks a cell at the Justice prison; A cell at Nurnberg | 570035367 · 570035310 · 570035312 · 570035347 · 570035355 · 348449119 · 348449129 · 169156498 · 169156478 (all https://catalog.archives.gov/id/…) |
 | Witnesses' exercise yard | Witnesses in the War Crimes Trials at Nuremberg Exercise Outside | https://catalog.archives.gov/id/570035326 |
 | Col. John Amen | Col. John Amen, Assistant U S Prosecutor, Holding a Press Conference in the Palace of Justice | https://catalog.archives.gov/id/570036228 |
 | Auschwitz from the air, 1944–45 (×8) | Auschwitz I (Main Camp); Auschwitz I Main Camp; Auschwitz Main Camp Complex; Auschwitz I; Birkenau Extermination Camp (×2); Auschwitz-Birkenau Complex (×2) – Oswiecim, Poland | 305903 · 305896 · 305895 · 305910 · 305904 · 305908 · 305909 · 305897 |
 
 ## Music
-"Ossuary 6 - Air", "Echoes of Time v2", "Long Note Two" and "Dark Times" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+"Ossuary 6 - Air", "Ossuary 5 - Rest" and "Despair and Triumph" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 
 ## Not used / not supported
 - The story that the arresting sergeant was named Bernard Clarke: not supported by the sources above, left out.
-- No photographs or film of the Warsaw trial or the execution are used (no public-domain source; and no execution images by rule).
+- No photographs or film of the Warsaw trial or the execution are used (no public-domain source; and no execution images by rule). The trial is shown with a labelled 1947 German court (Hadamar) and text.
+- Höss photographs: none of the known portraits has a clear public-domain status, so his face comes only from the US Army film of 15 April 1946 (moving film and two frames).

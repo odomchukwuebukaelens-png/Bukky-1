@@ -3,10 +3,10 @@ his own words typed on three paper strips. Different layout from the cream-panel
 import random
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 F = "/home/user/Bukky-1/tools/desk/fonts/"
-S = "/tmp/claude-0/-home-user-Bukky-1/b2163797-7b0f-5cb9-802d-21263e8476b5/scratchpad/hs/th_196.png"
+S = "/home/user/footage/hoess/photos/hs_cu.png"   # frame of 111-ADC-5874, 15 April 1946 (timecode cropped)
 W, H = 1280, 720
 bg = Image.new("RGB", (W, H), (22, 21, 20))
-fr = Image.open(S).convert("L").crop((150, 60, 470, 424))            # head, shoulders, headphones
+fr = Image.open(S).convert("L").crop((170, 60, 500, 400))            # head, shoulders, headphones
 fr = ImageOps.autocontrast(fr, cutoff=1)
 sc = 800 / fr.height
 fr = fr.resize((int(fr.width * sc), 800), Image.LANCZOS).filter(ImageFilter.UnsharpMask(3, 90, 2))
