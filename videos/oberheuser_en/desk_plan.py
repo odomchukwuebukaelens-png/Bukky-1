@@ -43,3 +43,6 @@ SUBS = {
              (23.8, 28.9, "to imprisonment for a term of twenty years, to be served at such prison or prisons,"),
              (29.4, 35.0, "or other appropriate place of confinement, as shall be determined by competent authority.")],
 }
+
+# the Taylor clip is id "7s0" but follows beat 6
+SYNC[7] = SYNC[6]
