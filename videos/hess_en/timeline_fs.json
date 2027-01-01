@@ -1,59 +1,60 @@
 {
- "total": 1793.471,
+ "total": 1776.311,
  "vo": "audio/vo.mp3",
  "scenes": [
   {
    "id": "0a",
    "start": 0.0,
-   "dur": 3.957,
+   "dur": 4.043,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_000a_CU_1930_7cdefc74.mp4",
+   "media": "media/clips/he_000a_CU_1930_397c0a11.mp4",
    "aspect": 1.458
   },
   {
    "id": "0b",
-   "start": 3.957,
-   "dur": 3.957,
+   "start": 4.043,
+   "dur": 4.043,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_000b_H27_840_29b6cd27.mp4",
+   "media": "media/clips/he_000b_H27_840_20a9b2b7.mp4",
    "aspect": 1.468
   },
   {
    "id": "0c",
-   "start": 7.915,
-   "dur": 5.441,
-   "type": "title",
-   "params": {
-    "a": "THE DAY RUDOLF HESS TOLD",
-    "b": "NUREMBERG HE WAS FAKING"
-   }
-  },
-  {
-   "id": "0d",
-   "start": 13.356,
-   "dur": 4.947,
+   "start": 8.087,
+   "dur": 5.054,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_000d_CU_1130_c4203f26.mp4",
+   "media": "media/clips/he_000c_CU_1130_d17c9e02.mp4",
    "aspect": 1.458
   },
   {
+   "id": "0d",
+   "start": 13.141,
+   "dur": 5.054,
+   "type": "foot",
+   "params": {
+    "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
+   },
+   "media": "media/clips/he_000d_A58_560_8ee99106.mp4",
+   "aspect": 1.333
+  },
+  {
    "id": "0e",
-   "start": 18.303,
-   "dur": 4.947,
+   "start": 18.196,
+   "dur": 5.054,
    "type": "foot",
    "params": {
     "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_000e_H27_1040_36ad6fdf.mp4",
+   "media": "media/clips/he_000e_H27_1040_a288c63a.mp4",
    "aspect": 1.475
   },
   {
@@ -130,150 +131,96 @@
    "params": {
     "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
    },
-   "media": "media/clips/he_002d_A58_560_5ff01ae8.mp4",
+   "media": "media/clips/he_002d_A58_612_9534f66e.mp4",
    "aspect": 1.333
   },
   {
    "id": "3a",
    "start": 48.36,
-   "dur": 6.545,
-   "type": "foot",
-   "params": {
-    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
-   },
-   "media": "media/clips/he_003a_PJ_3000_4d0fa736.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "3b",
-   "start": 54.905,
-   "dur": 6.545,
-   "type": "foot",
-   "params": {
-    "tag": "NUREMBERG · NOVEMBER 1945"
-   },
-   "media": "media/clips/he_003b_EN_1002_4ba07883.mp4",
-   "aspect": 1.28
-  },
-  {
-   "id": "4a",
-   "start": 61.45,
-   "dur": 7.06,
-   "type": "quote",
-   "params": {
-    "text": "The Defendant Hess is capable of standing his trial at the present time.",
-    "who": "The Tribunal's ruling, 1 December 1945"
-   }
-  },
-  {
-   "id": "4b",
-   "start": 68.51,
-   "dur": 7.06,
-   "type": "foot",
-   "params": {
-    "tag": "THE BENCH · 7 FEBRUARY 1946"
-   },
-   "media": "media/clips/he_004b_F09_1805_5569fed8.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "4c",
-   "start": 75.57,
-   "dur": 7.06,
+   "dur": 6.489,
    "type": "foot",
    "params": {
     "tag": "GERMAN AIRCRAFT IN FLIGHT · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_004c_BOB_8760_03e6ab70.mp4",
+   "media": "media/clips/he_003a_BOB_8760_4a2b1bc7.mp4",
    "aspect": 1.309
   },
   {
-   "id": "5a",
-   "start": 82.63,
-   "dur": 7.605,
+   "id": "3b",
+   "start": 54.849,
+   "dur": 6.989,
    "type": "map",
    "params": {
     "v": "hess_flight"
    }
   },
   {
-   "id": "5b",
-   "start": 90.235,
-   "dur": 5.432,
+   "id": "3c",
+   "start": 61.838,
+   "dur": 4.992,
    "type": "foot",
    "params": {
     "tag": "GERMAN AIRCRAFT · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_005b_BOB_7260_dc8dc01e.mp4",
+   "media": "media/clips/he_003c_BOB_7260_1c4ef17b.mp4",
    "aspect": 1.309
   },
   {
-   "id": "5c",
-   "start": 95.668,
-   "dur": 5.432,
-   "type": "foot",
-   "params": {
-    "tag": "IN FLIGHT · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
-   },
-   "media": "media/clips/he_005c_BOB_9000_aef18ee8.mp4",
-   "aspect": 1.309
-  },
-  {
-   "id": "6a",
-   "start": 101.1,
-   "dur": 5.36,
+   "id": "4a",
+   "start": 66.83,
+   "dur": 8.012,
    "type": "foot",
    "params": {
     "tag": "THE BRITISH COAST · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_006a_BOB_10800_1911dea5.mp4",
+   "media": "media/clips/he_004a_BOB_10800_04b673d0.mp4",
    "aspect": 1.309
   },
   {
-   "id": "6b",
-   "start": 106.46,
-   "dur": 5.36,
+   "id": "4b",
+   "start": 74.842,
+   "dur": 8.012,
    "type": "foot",
    "params": {
     "tag": "RAF FIGHTER PILOTS SCRAMBLE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_006b_BOB_7920_aaf9a825.mp4",
+   "media": "media/clips/he_004b_BOB_7920_e27dd67c.mp4",
    "aspect": 1.309
   },
   {
-   "id": "6c",
-   "start": 111.819,
-   "dur": 6.431,
+   "id": "4c",
+   "start": 82.854,
+   "dur": 9.614,
    "type": "map",
    "params": {
     "v": "hess_scotland"
    }
   },
   {
-   "id": "6d",
-   "start": 118.25,
-   "dur": 5.36,
+   "id": "4d",
+   "start": 92.468,
+   "dur": 8.012,
    "type": "foot",
    "params": {
     "tag": "THE BRITISH COUNTRYSIDE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_006d_BOB_10220_65c1fe0c.mp4",
+   "media": "media/clips/he_004d_BOB_10220_7db0374b.mp4",
    "aspect": 1.309
   },
   {
-   "id": "7a",
-   "start": 123.61,
+   "id": "5a",
+   "start": 100.48,
    "dur": 5.843,
    "type": "foot",
    "params": {
     "tag": "THE BRITISH COUNTRYSIDE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_007a_BOB_6060_c4499063.mp4",
+   "media": "media/clips/he_005a_BOB_6060_c4499063.mp4",
    "aspect": 1.309
   },
   {
-   "id": "7b",
-   "start": 129.453,
+   "id": "5b",
+   "start": 106.323,
    "dur": 3.214,
    "type": "say",
    "params": {
@@ -281,19 +228,19 @@
    }
   },
   {
-   "id": "7c",
-   "start": 132.667,
+   "id": "5c",
+   "start": 109.537,
    "dur": 5.843,
    "type": "foot",
    "params": {
     "tag": "BRITAIN · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_007c_BOB_6180_7b143fd6.mp4",
+   "media": "media/clips/he_005c_BOB_6180_7b143fd6.mp4",
    "aspect": 1.379
   },
   {
-   "id": "8a",
-   "start": 138.51,
+   "id": "6a",
+   "start": 115.38,
    "dur": 5.969,
    "type": "photo",
    "params": {
@@ -306,8 +253,8 @@
    "aspect": 1.481
   },
   {
-   "id": "8b",
-   "start": 144.479,
+   "id": "6b",
+   "start": 121.349,
    "dur": 3.283,
    "type": "say",
    "params": {
@@ -315,30 +262,30 @@
    }
   },
   {
-   "id": "8c",
-   "start": 147.761,
+   "id": "6c",
+   "start": 124.631,
    "dur": 5.969,
    "type": "foot",
    "params": {
     "tag": "THE BRITISH COAST · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_008c_BOB_6780_d4395418.mp4",
+   "media": "media/clips/he_006c_BOB_6780_d4395418.mp4",
    "aspect": 1.309
   },
   {
-   "id": "9a",
-   "start": 153.73,
+   "id": "7a",
+   "start": 130.6,
    "dur": 8.384,
    "type": "foot",
    "params": {
     "tag": "BRITAIN · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_009a_BOB_4040_9043c86a.mp4",
+   "media": "media/clips/he_007a_BOB_4040_9043c86a.mp4",
    "aspect": 1.309
   },
   {
-   "id": "9b",
-   "start": 162.114,
+   "id": "7b",
+   "start": 138.984,
    "dur": 4.611,
    "type": "say",
    "params": {
@@ -346,41 +293,41 @@
    }
   },
   {
-   "id": "9c",
-   "start": 166.726,
+   "id": "7c",
+   "start": 143.596,
    "dur": 8.384,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_009c_CU_3300_4906fb03.mp4",
+   "media": "media/clips/he_007c_CU_3300_4906fb03.mp4",
    "aspect": 1.458
   },
   {
-   "id": "10a",
-   "start": 175.11,
+   "id": "8a",
+   "start": 151.98,
    "dur": 6.192,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY, NUREMBERG · 1930s"
    },
-   "media": "media/clips/he_010a_NS_960_6ee812bf.mp4",
+   "media": "media/clips/he_008a_NS_960_6ee812bf.mp4",
    "aspect": 1.333
   },
   {
-   "id": "10b",
-   "start": 181.302,
+   "id": "8b",
+   "start": 158.172,
    "dur": 6.192,
    "type": "foot",
    "params": {
     "tag": "GERMAN OFFICERS · 1930s"
    },
-   "media": "media/clips/he_010b_NS_7380_d7f7294d.mp4",
+   "media": "media/clips/he_008b_NS_7380_d7f7294d.mp4",
    "aspect": 1.333
   },
   {
-   "id": "10c",
-   "start": 187.494,
+   "id": "8c",
+   "start": 164.364,
    "dur": 3.406,
    "type": "say",
    "params": {
@@ -388,19 +335,19 @@
    }
   },
   {
-   "id": "11a",
-   "start": 190.9,
+   "id": "9a",
+   "start": 167.77,
    "dur": 4.827,
    "type": "foot",
    "params": {
     "tag": "NAZI SUPPORTERS · GERMANY, EARLY 1930s"
    },
-   "media": "media/clips/he_011a_PR_4800_25dd3753.mp4",
+   "media": "media/clips/he_009a_PR_4800_25dd3753.mp4",
    "aspect": 1.333
   },
   {
-   "id": "11b",
-   "start": 195.727,
+   "id": "9b",
+   "start": 172.597,
    "dur": 4.827,
    "type": "quote",
    "params": {
@@ -409,30 +356,30 @@
    }
   },
   {
-   "id": "11c",
-   "start": 200.553,
+   "id": "9c",
+   "start": 177.423,
    "dur": 4.827,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/he_011c_YJ_5440_7c0e51f8.mp4",
+   "media": "media/clips/he_009c_YJ_5440_7c0e51f8.mp4",
    "aspect": 1.333
   },
   {
-   "id": "12a",
-   "start": 205.38,
+   "id": "10a",
+   "start": 182.25,
    "dur": 6.214,
    "type": "foot",
    "params": {
     "tag": "SS AND ARMY UNITS · 1930s"
    },
-   "media": "media/clips/he_012a_NS_7000_ec69cb61.mp4",
+   "media": "media/clips/he_010a_NS_7000_ec69cb61.mp4",
    "aspect": 1.333
   },
   {
-   "id": "12b",
-   "start": 211.594,
+   "id": "10b",
+   "start": 188.464,
    "dur": 3.418,
    "type": "say",
    "params": {
@@ -440,41 +387,41 @@
    }
   },
   {
-   "id": "12c",
-   "start": 215.012,
+   "id": "10c",
+   "start": 191.882,
    "dur": 6.214,
    "type": "foot",
    "params": {
     "tag": "THE REICHSTAG, BERLIN · 1930s"
    },
-   "media": "media/clips/he_012c_PR_7200_e9c56f25.mp4",
+   "media": "media/clips/he_010c_PR_7200_e9c56f25.mp4",
    "aspect": 1.333
   },
   {
-   "id": "12d",
-   "start": 221.226,
+   "id": "10d",
+   "start": 198.096,
    "dur": 6.214,
    "type": "foot",
    "params": {
     "tag": "NAZI PARTY RALLY · 1930s"
    },
-   "media": "media/clips/he_012d_YJ_5680_2e1120f0.mp4",
+   "media": "media/clips/he_010d_YJ_5680_2e1120f0.mp4",
    "aspect": 1.333
   },
   {
-   "id": "13a",
-   "start": 227.44,
+   "id": "11a",
+   "start": 204.31,
    "dur": 4.871,
    "type": "foot",
    "params": {
     "tag": "THE BRITISH COUNTRYSIDE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_013a_BOB_10275_e24bb6be.mp4",
+   "media": "media/clips/he_011a_BOB_10301_e2d5db5a.mp4",
    "aspect": 1.309
   },
   {
-   "id": "13b",
-   "start": 232.311,
+   "id": "11b",
+   "start": 209.181,
    "dur": 2.679,
    "type": "say",
    "params": {
@@ -482,8 +429,8 @@
    }
   },
   {
-   "id": "13c",
-   "start": 234.989,
+   "id": "11c",
+   "start": 211.859,
    "dur": 4.871,
    "type": "num",
    "params": {
@@ -492,19 +439,19 @@
    }
   },
   {
-   "id": "14a",
-   "start": 239.86,
+   "id": "12a",
+   "start": 216.73,
    "dur": 7.129,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_014a_CU_3760_90a6c25b.mp4",
+   "media": "media/clips/he_012a_CU_3760_90a6c25b.mp4",
    "aspect": 1.458
   },
   {
-   "id": "14b",
-   "start": 246.989,
+   "id": "12b",
+   "start": 223.859,
    "dur": 3.921,
    "type": "say",
    "params": {
@@ -512,30 +459,30 @@
    }
   },
   {
-   "id": "14c",
-   "start": 250.911,
+   "id": "12c",
+   "start": 227.781,
    "dur": 7.129,
    "type": "foot",
    "params": {
     "tag": "THE BRITISH COUNTRYSIDE · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_014c_BOB_6119_c082789e.mp4",
+   "media": "media/clips/he_012c_BOB_6119_c082789e.mp4",
    "aspect": 1.309
   },
   {
-   "id": "15a",
-   "start": 258.04,
+   "id": "13a",
+   "start": 234.91,
    "dur": 3.543,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_015a_CU_4400_f316932c.mp4",
+   "media": "media/clips/he_013a_CU_4400_f316932c.mp4",
    "aspect": 1.458
   },
   {
-   "id": "15b",
-   "start": 261.583,
+   "id": "13b",
+   "start": 238.453,
    "dur": 2.834,
    "type": "say",
    "params": {
@@ -543,19 +490,19 @@
    }
   },
   {
-   "id": "15c",
-   "start": 264.417,
+   "id": "13c",
+   "start": 241.287,
    "dur": 3.543,
    "type": "foot",
    "params": {
     "tag": "BRITAIN · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_015c_BOB_6239_8b452ac2.mp4",
+   "media": "media/clips/he_013c_BOB_6239_8b452ac2.mp4",
    "aspect": 1.309
   },
   {
-   "id": "16a",
-   "start": 267.96,
+   "id": "14a",
+   "start": 244.83,
    "dur": 6.863,
    "type": "photo",
    "params": {
@@ -567,8 +514,8 @@
    "aspect": 1.268
   },
   {
-   "id": "16b",
-   "start": 274.823,
+   "id": "14b",
+   "start": 251.693,
    "dur": 3.775,
    "type": "say",
    "params": {
@@ -576,30 +523,30 @@
    }
   },
   {
-   "id": "16c",
-   "start": 278.597,
+   "id": "14c",
+   "start": 255.467,
    "dur": 6.863,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_016c_CU_2440_cedc807a.mp4",
+   "media": "media/clips/he_014c_CU_2440_cedc807a.mp4",
    "aspect": 1.458
   },
   {
-   "id": "17a",
-   "start": 285.46,
+   "id": "15a",
+   "start": 262.33,
    "dur": 5.243,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_017a_CU_2756_52c32f1e.mp4",
+   "media": "media/clips/he_015a_CU_2756_52c32f1e.mp4",
    "aspect": 1.458
   },
   {
-   "id": "17b",
-   "start": 290.703,
+   "id": "15b",
+   "start": 267.573,
    "dur": 5.243,
    "type": "photo",
    "params": {
@@ -612,19 +559,19 @@
    "aspect": 1.481
   },
   {
-   "id": "17c",
-   "start": 295.947,
+   "id": "15c",
+   "start": 272.817,
    "dur": 5.243,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_017c_CU_290_a4d19884.mp4",
+   "media": "media/clips/he_015c_CU_290_a4d19884.mp4",
    "aspect": 1.458
   },
   {
-   "id": "18a",
-   "start": 301.19,
+   "id": "16a",
+   "start": 278.06,
    "dur": 3.615,
    "type": "say",
    "params": {
@@ -632,8 +579,8 @@
    }
   },
   {
-   "id": "18b",
-   "start": 304.805,
+   "id": "16b",
+   "start": 281.675,
    "dur": 6.573,
    "type": "photo",
    "params": {
@@ -645,30 +592,30 @@
    "aspect": 1.289
   },
   {
-   "id": "18c",
-   "start": 311.377,
+   "id": "16c",
+   "start": 288.247,
    "dur": 6.573,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_018c_CU_3385_0861af37.mp4",
+   "media": "media/clips/he_016c_CU_3385_0861af37.mp4",
    "aspect": 1.458
   },
   {
-   "id": "19a",
-   "start": 317.95,
+   "id": "17a",
+   "start": 294.82,
    "dur": 7.694,
    "type": "foot",
    "params": {
     "tag": "THE SEA · 1940 (US ARMY FILM 'THE BATTLE OF BRITAIN', 1943)"
    },
-   "media": "media/clips/he_019a_BOB_1100_1412aade.mp4",
+   "media": "media/clips/he_017a_BOB_1100_1412aade.mp4",
    "aspect": 1.309
   },
   {
-   "id": "19b",
-   "start": 325.644,
+   "id": "17b",
+   "start": 302.514,
    "dur": 4.232,
    "type": "say",
    "params": {
@@ -676,19 +623,19 @@
    }
   },
   {
-   "id": "19c",
-   "start": 329.876,
+   "id": "17c",
+   "start": 306.746,
    "dur": 7.694,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_019c_CU_3832_1341df28.mp4",
+   "media": "media/clips/he_017c_CU_3832_1341df28.mp4",
    "aspect": 1.458
   },
   {
-   "id": "20a",
-   "start": 337.57,
+   "id": "18a",
+   "start": 314.44,
    "dur": 2.692,
    "type": "say",
    "params": {
@@ -696,30 +643,30 @@
    }
   },
   {
-   "id": "20b",
-   "start": 340.262,
+   "id": "18b",
+   "start": 317.132,
    "dur": 4.894,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_020b_CU_705_079b1d76.mp4",
+   "media": "media/clips/he_018b_CU_705_079b1d76.mp4",
    "aspect": 1.458
   },
   {
-   "id": "20c",
-   "start": 345.156,
+   "id": "18c",
+   "start": 322.026,
    "dur": 4.894,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_020c_F76_760_4f1c5bd9.mp4",
+   "media": "media/clips/he_018c_F76_760_4f1c5bd9.mp4",
    "aspect": 1.455
   },
   {
-   "id": "21a",
-   "start": 350.05,
+   "id": "19a",
+   "start": 326.92,
    "dur": 2.571,
    "type": "say",
    "params": {
@@ -727,8 +674,8 @@
    }
   },
   {
-   "id": "21b",
-   "start": 352.621,
+   "id": "19b",
+   "start": 329.491,
    "dur": 4.675,
    "type": "quote",
    "params": {
@@ -737,30 +684,30 @@
    }
   },
   {
-   "id": "21c",
-   "start": 357.295,
+   "id": "19c",
+   "start": 334.165,
    "dur": 4.675,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_021c_U75_4480_a4d01ca6.mp4",
+   "media": "media/clips/he_019c_U75_4480_a4d01ca6.mp4",
    "aspect": 1.333
   },
   {
-   "id": "22a",
-   "start": 361.97,
+   "id": "20a",
+   "start": 338.84,
    "dur": 5.325,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_022a_CU_4436_70123a4b.mp4",
+   "media": "media/clips/he_020a_CU_4436_70123a4b.mp4",
    "aspect": 1.458
   },
   {
-   "id": "22b",
-   "start": 367.295,
+   "id": "20b",
+   "start": 344.165,
    "dur": 2.929,
    "type": "say",
    "params": {
@@ -768,19 +715,19 @@
    }
   },
   {
-   "id": "22c",
-   "start": 370.225,
+   "id": "20c",
+   "start": 347.095,
    "dur": 5.325,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_022c_CU_840_2fdf802f.mp4",
+   "media": "media/clips/he_020c_CU_840_2fdf802f.mp4",
    "aspect": 1.458
   },
   {
-   "id": "23a",
-   "start": 375.55,
+   "id": "21a",
+   "start": 352.42,
    "dur": 2.778,
    "type": "say",
    "params": {
@@ -788,8 +735,8 @@
    }
   },
   {
-   "id": "23b",
-   "start": 378.328,
+   "id": "21b",
+   "start": 355.198,
    "dur": 5.051,
    "type": "photo",
    "params": {
@@ -801,41 +748,41 @@
    "aspect": 1.257
   },
   {
-   "id": "23c",
-   "start": 383.379,
+   "id": "21c",
+   "start": 360.249,
    "dur": 5.051,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_023c_CU_2810_e7c3b861.mp4",
+   "media": "media/clips/he_021c_CU_2810_e7c3b861.mp4",
    "aspect": 1.458
   },
   {
-   "id": "24a",
-   "start": 388.43,
+   "id": "22a",
+   "start": 365.3,
    "dur": 5.053,
    "type": "foot",
    "params": {
-    "tag": "NUREMBERG · 20 NOVEMBER 1945"
+    "tag": "NUREMBERG · NOVEMBER 1945"
    },
-   "media": "media/clips/he_024a_EN_1175_9f06c8f1.mp4",
+   "media": "media/clips/he_022a_EN_1002_b4406696.mp4",
    "aspect": 1.28
   },
   {
-   "id": "24b",
-   "start": 393.483,
+   "id": "22b",
+   "start": 370.353,
    "dur": 5.053,
    "type": "foot",
    "params": {
     "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
    },
-   "media": "media/clips/he_024b_PJ_4200_8e600b32.mp4",
+   "media": "media/clips/he_022b_PJ_3000_02e9be6a.mp4",
    "aspect": 1.333
   },
   {
-   "id": "24c",
-   "start": 398.537,
+   "id": "22c",
+   "start": 375.407,
    "dur": 5.053,
    "type": "photo",
    "params": {
@@ -848,8 +795,8 @@
    "aspect": 1.481
   },
   {
-   "id": "25a",
-   "start": 403.59,
+   "id": "23a",
+   "start": 380.46,
    "dur": 5.74,
    "type": "photo",
    "params": {
@@ -861,19 +808,19 @@
    "aspect": 1.268
   },
   {
-   "id": "25b",
-   "start": 409.33,
+   "id": "23b",
+   "start": 386.2,
    "dur": 5.74,
    "type": "foot",
    "params": {
     "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
    },
-   "media": "media/clips/he_025b_PJ_1500_8cd37e0b.mp4",
+   "media": "media/clips/he_023b_PJ_4200_c4f01411.mp4",
    "aspect": 1.333
   },
   {
-   "id": "25c",
-   "start": 415.07,
+   "id": "23c",
+   "start": 391.94,
    "dur": 5.74,
    "type": "photo",
    "params": {
@@ -885,8 +832,8 @@
    "aspect": 1.261
   },
   {
-   "id": "26a",
-   "start": 420.81,
+   "id": "24a",
+   "start": 397.68,
    "dur": 4.794,
    "type": "photo",
    "params": {
@@ -898,8 +845,8 @@
    "aspect": 0.813
   },
   {
-   "id": "26b",
-   "start": 425.604,
+   "id": "24b",
+   "start": 402.474,
    "dur": 4.794,
    "type": "photo",
    "params": {
@@ -911,30 +858,30 @@
    "aspect": 0.744
   },
   {
-   "id": "26c",
-   "start": 430.397,
+   "id": "24c",
+   "start": 407.267,
    "dur": 4.794,
    "type": "foot",
    "params": {
     "tag": "AT WORK IN THE COURTROOM · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_026c_C70_4300_a804b544.mp4",
+   "media": "media/clips/he_024c_C70_4300_a804b544.mp4",
    "aspect": 1.331
   },
   {
-   "id": "27a",
-   "start": 435.191,
+   "id": "25a",
+   "start": 412.061,
    "dur": 5.716,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_027a_CU_1585_5b41e273.mp4",
+   "media": "media/clips/he_025a_CU_1585_5b41e273.mp4",
    "aspect": 1.458
   },
   {
-   "id": "27b",
-   "start": 440.907,
+   "id": "25b",
+   "start": 417.777,
    "dur": 3.144,
    "type": "say",
    "params": {
@@ -942,8 +889,8 @@
    }
   },
   {
-   "id": "28a",
-   "start": 444.051,
+   "id": "26a",
+   "start": 420.921,
    "dur": 4.673,
    "type": "photo",
    "params": {
@@ -955,8 +902,8 @@
    "aspect": 1.247
   },
   {
-   "id": "28b",
-   "start": 448.724,
+   "id": "26b",
+   "start": 425.594,
    "dur": 4.673,
    "type": "quote",
    "params": {
@@ -965,30 +912,30 @@
    }
   },
   {
-   "id": "28c",
-   "start": 453.398,
+   "id": "26c",
+   "start": 430.268,
    "dur": 4.673,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_028c_CU_3452_be5afbad.mp4",
+   "media": "media/clips/he_026c_CU_3452_be5afbad.mp4",
    "aspect": 1.458
   },
   {
-   "id": "29a",
-   "start": 458.071,
+   "id": "27a",
+   "start": 434.941,
    "dur": 7.31,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_029a_CU_5_93dc168b.mp4",
+   "media": "media/clips/he_027a_CU_5_93dc168b.mp4",
    "aspect": 1.458
   },
   {
-   "id": "29b",
-   "start": 465.381,
+   "id": "27b",
+   "start": 442.251,
    "dur": 7.31,
    "type": "quote",
    "params": {
@@ -997,8 +944,8 @@
    }
   },
   {
-   "id": "30a",
-   "start": 472.691,
+   "id": "28a",
+   "start": 449.561,
    "dur": 3.449,
    "type": "say",
    "params": {
@@ -1006,30 +953,30 @@
    }
   },
   {
-   "id": "30b",
-   "start": 476.14,
+   "id": "28b",
+   "start": 453.01,
    "dur": 6.271,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_030b_CU_1971_cf57ca7c.mp4",
+   "media": "media/clips/he_028b_CU_1971_198181da.mp4",
    "aspect": 1.458
   },
   {
-   "id": "31a",
-   "start": 482.411,
+   "id": "29a",
+   "start": 459.281,
    "dur": 8.026,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_031a_CU_3911_124509f6.mp4",
+   "media": "media/clips/he_029a_CU_3911_124509f6.mp4",
    "aspect": 1.458
   },
   {
-   "id": "31b",
-   "start": 490.437,
+   "id": "29b",
+   "start": 467.307,
    "dur": 4.414,
    "type": "say",
    "params": {
@@ -1037,19 +984,19 @@
    }
   },
   {
-   "id": "32a",
-   "start": 494.851,
+   "id": "30a",
+   "start": 471.721,
    "dur": 4.165,
    "type": "foot",
    "params": {
-    "tag": "NUREMBERG · NOVEMBER 1945"
+    "tag": "NUREMBERG · 20 NOVEMBER 1945"
    },
-   "media": "media/clips/he_032a_EN_223_a5730093.mp4",
+   "media": "media/clips/he_030a_EN_1175_a8d62ee8.mp4",
    "aspect": 1.28
   },
   {
-   "id": "32b",
-   "start": 499.016,
+   "id": "30b",
+   "start": 475.886,
    "dur": 4.165,
    "type": "photo",
    "params": {
@@ -1061,30 +1008,30 @@
    "aspect": 1.264
   },
   {
-   "id": "32c",
-   "start": 503.181,
+   "id": "30c",
+   "start": 480.051,
    "dur": 4.165,
    "type": "foot",
    "params": {
     "tag": "AT WORK IN THE COURTROOM · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_032c_C70_4700_85834f4c.mp4",
+   "media": "media/clips/he_030c_C70_4700_85834f4c.mp4",
    "aspect": 1.333
   },
   {
-   "id": "32d",
-   "start": 507.346,
+   "id": "30d",
+   "start": 484.216,
    "dur": 4.165,
    "type": "foot",
    "params": {
     "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
    },
-   "media": "media/clips/he_032d_PJ_2000_3858b520.mp4",
+   "media": "media/clips/he_030d_PJ_1500_5c4bd07a.mp4",
    "aspect": 1.333
   },
   {
-   "id": "33a",
-   "start": 511.511,
+   "id": "31a",
+   "start": 488.381,
    "dur": 5.223,
    "type": "photo",
    "params": {
@@ -1096,8 +1043,8 @@
    "aspect": 1.242
   },
   {
-   "id": "33b",
-   "start": 516.734,
+   "id": "31b",
+   "start": 493.604,
    "dur": 5.223,
    "type": "quote",
    "params": {
@@ -1106,30 +1053,30 @@
    }
   },
   {
-   "id": "33c",
-   "start": 521.958,
+   "id": "31c",
+   "start": 498.828,
    "dur": 5.223,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_033c_C50_200_f9443352.mp4",
+   "media": "media/clips/he_031c_C50_200_f9443352.mp4",
    "aspect": 1.333
   },
   {
-   "id": "34a",
-   "start": 527.181,
+   "id": "32a",
+   "start": 504.051,
    "dur": 6.376,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_034a_CU_4491_c944f63e.mp4",
+   "media": "media/clips/he_032a_CU_4491_c944f63e.mp4",
    "aspect": 1.458
   },
   {
-   "id": "34b",
-   "start": 533.557,
+   "id": "32b",
+   "start": 510.427,
    "dur": 3.507,
    "type": "say",
    "params": {
@@ -1137,30 +1084,30 @@
    }
   },
   {
-   "id": "34c",
-   "start": 537.065,
+   "id": "32c",
+   "start": 513.935,
    "dur": 6.376,
    "type": "foot",
    "params": {
     "tag": "THE DOCK, A US GUARD BESIDE IT · 1946"
    },
-   "media": "media/clips/he_034c_C71_4200_7e6c1a19.mp4",
+   "media": "media/clips/he_032c_C71_4200_7e6c1a19.mp4",
    "aspect": 1.333
   },
   {
-   "id": "35a",
-   "start": 543.441,
+   "id": "33a",
+   "start": 520.311,
    "dur": 6.73,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_035a_CU_1400_e28b6cf7.mp4",
+   "media": "media/clips/he_033a_CU_1400_e28b6cf7.mp4",
    "aspect": 1.458
   },
   {
-   "id": "35b",
-   "start": 550.171,
+   "id": "33b",
+   "start": 527.041,
    "dur": 6.73,
    "type": "quote",
    "params": {
@@ -1169,19 +1116,19 @@
    }
   },
   {
-   "id": "36a",
-   "start": 556.901,
+   "id": "34a",
+   "start": 533.771,
    "dur": 6.094,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_036a_CU_2862_89d5d874.mp4",
+   "media": "media/clips/he_034a_CU_2862_89d5d874.mp4",
    "aspect": 1.458
   },
   {
-   "id": "36b",
-   "start": 562.995,
+   "id": "34b",
+   "start": 539.865,
    "dur": 3.352,
    "type": "say",
    "params": {
@@ -1189,19 +1136,19 @@
    }
   },
   {
-   "id": "36c",
-   "start": 566.347,
+   "id": "34c",
+   "start": 543.217,
    "dur": 6.094,
    "type": "foot",
    "params": {
     "tag": "THE GALLERY · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_036c_C70_2350_574f5bb0.mp4",
+   "media": "media/clips/he_034c_C70_2350_574f5bb0.mp4",
    "aspect": 1.333
   },
   {
-   "id": "37a",
-   "start": 572.441,
+   "id": "35a",
+   "start": 549.311,
    "dur": 7.42,
    "type": "quote",
    "params": {
@@ -1210,19 +1157,19 @@
    }
   },
   {
-   "id": "37b",
-   "start": 579.861,
+   "id": "35b",
+   "start": 556.731,
    "dur": 7.42,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_037b_CU_3500_d00b4a8e.mp4",
+   "media": "media/clips/he_035b_CU_3500_d00b4a8e.mp4",
    "aspect": 1.458
   },
   {
-   "id": "37c",
-   "start": 587.28,
+   "id": "35c",
+   "start": 564.15,
    "dur": 4.081,
    "type": "say",
    "params": {
@@ -1230,8 +1177,8 @@
    }
   },
   {
-   "id": "38a",
-   "start": 591.361,
+   "id": "36a",
+   "start": 568.231,
    "dur": 7.357,
    "type": "photo",
    "params": {
@@ -1243,8 +1190,8 @@
    "aspect": 0.807
   },
   {
-   "id": "38b",
-   "start": 598.718,
+   "id": "36b",
+   "start": 575.588,
    "dur": 4.046,
    "type": "say",
    "params": {
@@ -1252,30 +1199,30 @@
    }
   },
   {
-   "id": "38c",
-   "start": 602.764,
+   "id": "36c",
+   "start": 579.634,
    "dur": 7.357,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_038c_CU_3992_01957f18.mp4",
+   "media": "media/clips/he_036c_CU_3992_01957f18.mp4",
    "aspect": 1.458
   },
   {
-   "id": "39a",
-   "start": 610.121,
+   "id": "37a",
+   "start": 586.991,
    "dur": 6.388,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS ARE BROUGHT IN · AUTUMN 1946"
    },
-   "media": "media/clips/he_039a_UN_540_f11ff1f8.mp4",
+   "media": "media/clips/he_037a_UN_540_f11ff1f8.mp4",
    "aspect": 1.333
   },
   {
-   "id": "39b",
-   "start": 616.509,
+   "id": "37b",
+   "start": 593.379,
    "dur": 3.514,
    "type": "say",
    "params": {
@@ -1283,91 +1230,91 @@
    }
   },
   {
-   "id": "39c",
-   "start": 620.023,
+   "id": "37c",
+   "start": 596.893,
    "dur": 6.388,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
    },
-   "media": "media/clips/he_039c_A58_600_08127b18.mp4",
+   "media": "media/clips/he_037c_A58_652_85ade8d2.mp4",
    "aspect": 1.333
   },
   {
-   "id": "40a",
-   "start": 626.411,
+   "id": "38a",
+   "start": 603.281,
    "dur": 6.25,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_040a_CU_1180_e9e24549.mp4",
+   "media": "media/clips/he_038a_CU_1182_91fada94.mp4",
    "aspect": 1.458
   },
   {
-   "id": "40b",
-   "start": 632.661,
+   "id": "38b",
+   "start": 609.531,
    "dur": 6.25,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_040b_H27_5056_3ddbf3be.mp4",
+   "media": "media/clips/he_038b_H27_5056_3ddbf3be.mp4",
    "aspect": 1.468
   },
   {
-   "id": "41a",
-   "start": 638.911,
+   "id": "39a",
+   "start": 615.781,
    "dur": 5.373,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_041a_H27_81_c71e3857.mp4",
+   "media": "media/clips/he_039a_H27_81_c71e3857.mp4",
    "aspect": 1.468
   },
   {
-   "id": "41b",
-   "start": 644.284,
+   "id": "39b",
+   "start": 621.154,
    "dur": 5.373,
    "type": "foot",
    "params": {
     "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_041b_H27_1090_cf180417.mp4",
+   "media": "media/clips/he_039b_H27_1092_15dd732c.mp4",
    "aspect": 1.502
   },
   {
-   "id": "41c",
-   "start": 649.658,
+   "id": "39c",
+   "start": 626.528,
    "dur": 5.373,
    "type": "foot",
    "params": {
     "tag": "DR. GÜNTHER VON ROHRSCHEIDT, HESS'S COUNSEL · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_041c_H27_445_16847481.mp4",
+   "media": "media/clips/he_039c_H27_445_16847481.mp4",
    "aspect": 1.468
   },
   {
-   "id": "42a",
-   "start": 655.031,
+   "id": "40a",
+   "start": 631.901,
    "dur": 6.36,
    "type": "foot",
    "params": {
     "tag": "AT THE LECTERN · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_042a_H27_2370_848ae299.mp4",
+   "media": "media/clips/he_040a_H27_2370_848ae299.mp4",
    "aspect": 1.468
   },
   {
-   "id": "42b",
-   "start": 661.391,
+   "id": "40b",
+   "start": 638.261,
    "dur": 6.36,
    "type": "foot",
    "params": {
     "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_042b_H27_1965_d16e7a50.mp4",
+   "media": "media/clips/he_040b_H27_1965_d16e7a50.mp4",
    "aspect": 1.468
   },
   {
@@ -1376,47 +1323,47 @@
    "params": {
     "tag": "THE PRESIDENT, LORD JUSTICE LAWRENCE · 30 NOVEMBER 1945 (ORIGINAL SOUND)"
    },
-   "start": 667.751,
+   "start": 644.621,
    "dur": 26.2,
    "media": "media/clips/he_42s0_5f10c7bf.mp4",
    "aspect": 1.468
   },
   {
-   "id": "43a",
-   "start": 693.951,
+   "id": "41a",
+   "start": 670.821,
    "dur": 5.19,
    "type": "foot",
    "params": {
     "tag": "DR. GÜNTHER VON ROHRSCHEIDT, HESS'S COUNSEL · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_043a_H27_500_df13aa84.mp4",
+   "media": "media/clips/he_041a_H27_500_df13aa84.mp4",
    "aspect": 1.468
   },
   {
-   "id": "43b",
-   "start": 699.141,
+   "id": "41b",
+   "start": 676.011,
    "dur": 5.19,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_043b_H27_1245_45ba27e4.mp4",
+   "media": "media/clips/he_041b_H27_1245_45ba27e4.mp4",
    "aspect": 1.471
   },
   {
-   "id": "44a",
-   "start": 704.331,
+   "id": "42a",
+   "start": 681.201,
    "dur": 6.573,
    "type": "foot",
    "params": {
     "tag": "AT THE LECTERN · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_044a_H27_2435_ba5323f4.mp4",
+   "media": "media/clips/he_042a_H27_2435_ba5323f4.mp4",
    "aspect": 1.468
   },
   {
-   "id": "44b",
-   "start": 710.904,
+   "id": "42b",
+   "start": 687.774,
    "dur": 6.573,
    "type": "quote",
    "params": {
@@ -1425,19 +1372,19 @@
    }
   },
   {
-   "id": "44c",
-   "start": 717.478,
+   "id": "42c",
+   "start": 694.348,
    "dur": 6.573,
    "type": "foot",
    "params": {
     "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_044c_H27_1146_9a212ff4.mp4",
+   "media": "media/clips/he_042c_H27_1147_cb836b52.mp4",
    "aspect": 1.475
   },
   {
-   "id": "45a",
-   "start": 724.051,
+   "id": "43a",
+   "start": 700.921,
    "dur": 4.733,
    "type": "quote",
    "params": {
@@ -1446,25 +1393,25 @@
    }
   },
   {
-   "id": "45b",
-   "start": 728.784,
+   "id": "43b",
+   "start": 705.654,
    "dur": 4.733,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_045b_H27_881_c0438d83.mp4",
+   "media": "media/clips/he_043b_H27_881_5e644eb6.mp4",
    "aspect": 1.468
   },
   {
-   "id": "45c",
-   "start": 733.518,
+   "id": "43c",
+   "start": 710.388,
    "dur": 4.733,
    "type": "foot",
    "params": {
     "tag": "THE PRESS AND PUBLIC GALLERY · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_045c_C70_1740_b54b657f.mp4",
+   "media": "media/clips/he_043c_C70_1740_b54b657f.mp4",
    "aspect": 1.333
   },
   {
@@ -1473,25 +1420,25 @@
    "params": {
     "tag": "ROBERT H. JACKSON AT THE LECTERN · 30 NOVEMBER 1945 (ORIGINAL SOUND)"
    },
-   "start": 738.251,
+   "start": 715.121,
    "dur": 23.6,
    "media": "media/clips/he_45s0_4364f185.mp4",
    "aspect": 1.468
   },
   {
-   "id": "46a",
-   "start": 761.851,
+   "id": "44a",
+   "start": 738.721,
    "dur": 6.365,
    "type": "foot",
    "params": {
     "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_046a_H27_2030_a043603d.mp4",
+   "media": "media/clips/he_044a_H27_2030_a043603d.mp4",
    "aspect": 1.468
   },
   {
-   "id": "46b",
-   "start": 768.216,
+   "id": "44b",
+   "start": 745.086,
    "dur": 6.365,
    "type": "quote",
    "params": {
@@ -1500,19 +1447,19 @@
    }
   },
   {
-   "id": "47a",
-   "start": 774.581,
+   "id": "45a",
+   "start": 751.451,
    "dur": 4.886,
    "type": "foot",
    "params": {
     "tag": "DR. GÜNTHER VON ROHRSCHEIDT, HESS'S COUNSEL · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_047a_H27_553_a94a735e.mp4",
+   "media": "media/clips/he_045a_H27_553_a94a735e.mp4",
    "aspect": 1.468
   },
   {
-   "id": "47b",
-   "start": 779.467,
+   "id": "45b",
+   "start": 756.337,
    "dur": 2.687,
    "type": "say",
    "params": {
@@ -1520,30 +1467,30 @@
    }
   },
   {
-   "id": "47c",
-   "start": 782.155,
+   "id": "45c",
+   "start": 759.025,
    "dur": 4.886,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_047c_H27_136_4173aa77.mp4",
+   "media": "media/clips/he_045c_H27_136_4173aa77.mp4",
    "aspect": 1.468
   },
   {
-   "id": "48a",
-   "start": 787.041,
+   "id": "46a",
+   "start": 763.911,
    "dur": 6.43,
    "type": "foot",
    "params": {
     "tag": "AT THE LECTERN · APRIL 1946"
    },
-   "media": "media/clips/he_048a_A58_240_ad5feaa0.mp4",
+   "media": "media/clips/he_046a_A58_240_ad5feaa0.mp4",
    "aspect": 1.333
   },
   {
-   "id": "48b",
-   "start": 793.471,
+   "id": "46b",
+   "start": 770.341,
    "dur": 6.43,
    "type": "quote",
    "params": {
@@ -1552,85 +1499,85 @@
    }
   },
   {
-   "id": "49a",
-   "start": 799.901,
+   "id": "47a",
+   "start": 776.771,
    "dur": 4.153,
    "type": "foot",
    "params": {
     "tag": "AT THE LECTERN · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_049a_H27_2502_099a1a3e.mp4",
+   "media": "media/clips/he_047a_H27_2502_099a1a3e.mp4",
    "aspect": 1.468
   },
   {
-   "id": "49b",
-   "start": 804.054,
+   "id": "47b",
+   "start": 780.924,
    "dur": 4.153,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_049b_H27_1298_70ef6b67.mp4",
+   "media": "media/clips/he_047b_H27_1298_70ef6b67.mp4",
    "aspect": 1.471
   },
   {
-   "id": "49c",
-   "start": 808.208,
+   "id": "47c",
+   "start": 785.078,
    "dur": 4.153,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_049c_CU_2510_b18328e3.mp4",
+   "media": "media/clips/he_047c_CU_2510_b18328e3.mp4",
    "aspect": 1.458
   },
   {
-   "id": "50a",
-   "start": 812.361,
+   "id": "48a",
+   "start": 789.231,
    "dur": 4.883,
    "type": "foot",
    "params": {
     "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_050a_H27_2095_c54fd56a.mp4",
+   "media": "media/clips/he_048a_H27_2095_c54fd56a.mp4",
    "aspect": 1.468
   },
   {
-   "id": "50b",
-   "start": 817.244,
+   "id": "48b",
+   "start": 794.114,
    "dur": 4.883,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_050b_H27_186_13fe482a.mp4",
+   "media": "media/clips/he_048b_H27_186_13fe482a.mp4",
    "aspect": 1.468
   },
   {
-   "id": "50c",
-   "start": 822.128,
+   "id": "48c",
+   "start": 798.998,
    "dur": 4.883,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_050c_H27_929_361051f7.mp4",
+   "media": "media/clips/he_048c_H27_930_98d6d94b.mp4",
    "aspect": 1.468
   },
   {
-   "id": "51a",
-   "start": 827.011,
+   "id": "49a",
+   "start": 803.881,
    "dur": 7.13,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_051a_H27_237_a0fdc0ed.mp4",
+   "media": "media/clips/he_049a_H27_237_a0fdc0ed.mp4",
    "aspect": 1.468
   },
   {
-   "id": "51b",
-   "start": 834.141,
+   "id": "49b",
+   "start": 811.011,
    "dur": 7.13,
    "type": "photo",
    "params": {
@@ -1648,14 +1595,14 @@
    "params": {
     "tag": "RUDOLF HESS ADDRESSES THE TRIBUNAL · 30 NOVEMBER 1945 (ORIGINAL SOUND)"
    },
-   "start": 841.271,
+   "start": 818.141,
    "dur": 85.6,
    "media": "media/clips/he_51s0_b6bb8f8f.mp4",
    "aspect": 1.468
   },
   {
-   "id": "52a",
-   "start": 926.871,
+   "id": "50a",
+   "start": 903.741,
    "dur": 7.01,
    "type": "quote",
    "params": {
@@ -1664,14 +1611,14 @@
    }
   },
   {
-   "id": "52b",
-   "start": 933.881,
+   "id": "50b",
+   "start": 910.751,
    "dur": 7.01,
    "type": "foot",
    "params": {
     "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_052b_H27_2145_c069b44b.mp4",
+   "media": "media/clips/he_050b_H27_2145_c069b44b.mp4",
    "aspect": 1.468
   },
   {
@@ -1680,14 +1627,14 @@
    "params": {
     "tag": "RUDOLF HESS · 30 NOVEMBER 1945 (ORIGINAL SOUND)"
    },
-   "start": 940.891,
+   "start": 917.761,
    "dur": 62.4,
    "media": "media/clips/he_52s0_66688bcd.mp4",
    "aspect": 1.468
   },
   {
-   "id": "53a",
-   "start": 1003.291,
+   "id": "51a",
+   "start": 980.161,
    "dur": 4.593,
    "type": "quote",
    "params": {
@@ -1696,42 +1643,53 @@
    }
   },
   {
-   "id": "53b",
-   "start": 1007.884,
+   "id": "51b",
+   "start": 984.754,
    "dur": 4.593,
    "type": "foot",
    "params": {
     "tag": "DR. GÜNTHER VON ROHRSCHEIDT, HESS'S COUNSEL · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_053b_H27_603_b70dcea0.mp4",
+   "media": "media/clips/he_051b_H27_603_b70dcea0.mp4",
    "aspect": 1.468
   },
   {
-   "id": "53c",
-   "start": 1012.478,
+   "id": "51c",
+   "start": 989.348,
    "dur": 4.593,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · NUREMBERG, 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_053c_H27_309_26b2d107.mp4",
+   "media": "media/clips/he_051c_H27_309_26b2d107.mp4",
    "aspect": 1.475
   },
   {
-   "id": "54a",
-   "start": 1017.071,
-   "dur": 7.27,
+   "id": "52a",
+   "start": 993.941,
+   "dur": 6.627,
    "type": "foot",
    "params": {
-    "tag": "THE TRIBUNAL · APRIL 1946"
+    "tag": "THE JUDGES · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_054a_A58_1200_14ff842e.mp4",
+   "media": "media/clips/he_052a_H27_2217_8037fdc8.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "52b",
+   "start": 1000.568,
+   "dur": 6.627,
+   "type": "foot",
+   "params": {
+    "tag": "THE BENCH · 7 FEBRUARY 1946"
+   },
+   "media": "media/clips/he_052b_F09_1805_06e9f866.mp4",
    "aspect": 1.333
   },
   {
-   "id": "54b",
-   "start": 1024.341,
-   "dur": 7.27,
+   "id": "52c",
+   "start": 1007.194,
+   "dur": 6.627,
    "type": "quote",
    "params": {
     "text": "...the Defendant Hess is capable of standing his trial at the present time...",
@@ -1739,8 +1697,8 @@
    }
   },
   {
-   "id": "55a",
-   "start": 1031.611,
+   "id": "53a",
+   "start": 1013.821,
    "dur": 3.037,
    "type": "say",
    "params": {
@@ -1748,19 +1706,19 @@
    }
   },
   {
-   "id": "55b",
-   "start": 1034.648,
+   "id": "53b",
+   "start": 1016.858,
    "dur": 5.522,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_055b_CU_755_4c87e4e3.mp4",
+   "media": "media/clips/he_053b_CU_755_4c87e4e3.mp4",
    "aspect": 1.458
   },
   {
-   "id": "55c",
-   "start": 1040.169,
+   "id": "53c",
+   "start": 1022.379,
    "dur": 5.522,
    "type": "photo",
    "params": {
@@ -1772,8 +1730,8 @@
    "aspect": 1.243
   },
   {
-   "id": "56a",
-   "start": 1045.691,
+   "id": "54a",
+   "start": 1027.901,
    "dur": 5.32,
    "type": "photo",
    "params": {
@@ -1786,19 +1744,19 @@
    "aspect": 1.257
   },
   {
-   "id": "56b",
-   "start": 1051.011,
+   "id": "54b",
+   "start": 1033.221,
    "dur": 5.32,
    "type": "foot",
    "params": {
     "tag": "THE GALLERY · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_056b_C70_2412_38e7d223.mp4",
+   "media": "media/clips/he_054b_C70_2412_38e7d223.mp4",
    "aspect": 1.333
   },
   {
-   "id": "56c",
-   "start": 1056.331,
+   "id": "54c",
+   "start": 1038.541,
    "dur": 5.32,
    "type": "photo",
    "params": {
@@ -1810,8 +1768,8 @@
    "aspect": 1.289
   },
   {
-   "id": "57a",
-   "start": 1061.651,
+   "id": "55a",
+   "start": 1043.861,
    "dur": 6.955,
    "type": "quote",
    "params": {
@@ -1820,19 +1778,19 @@
    }
   },
   {
-   "id": "57b",
-   "start": 1068.606,
+   "id": "55b",
+   "start": 1050.816,
    "dur": 6.955,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_057b_CU_2035_795d5fd9.mp4",
+   "media": "media/clips/he_055b_CU_2036_747e0755.mp4",
    "aspect": 1.458
   },
   {
-   "id": "58a",
-   "start": 1075.561,
+   "id": "56a",
+   "start": 1057.771,
    "dur": 4.437,
    "type": "photo",
    "params": {
@@ -1844,41 +1802,41 @@
    "aspect": 1.261
   },
   {
-   "id": "58b",
-   "start": 1079.998,
+   "id": "56b",
+   "start": 1062.208,
    "dur": 4.437,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_058b_CU_343_722399a3.mp4",
+   "media": "media/clips/he_056b_CU_343_722399a3.mp4",
    "aspect": 1.458
   },
   {
-   "id": "58c",
-   "start": 1084.434,
+   "id": "56c",
+   "start": 1066.644,
    "dur": 4.437,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_058c_CU_4556_8f1dee3c.mp4",
+   "media": "media/clips/he_056c_CU_4556_8f1dee3c.mp4",
    "aspect": 1.458
   },
   {
-   "id": "59a",
-   "start": 1088.871,
+   "id": "57a",
+   "start": 1071.081,
    "dur": 5.39,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_059a_CU_894_2a23faf7.mp4",
+   "media": "media/clips/he_057a_CU_894_2a23faf7.mp4",
    "aspect": 1.458
   },
   {
-   "id": "59b",
-   "start": 1094.261,
+   "id": "57b",
+   "start": 1076.471,
    "dur": 5.39,
    "type": "quote",
    "params": {
@@ -1887,8 +1845,8 @@
    }
   },
   {
-   "id": "60a",
-   "start": 1099.651,
+   "id": "58a",
+   "start": 1081.861,
    "dur": 5.61,
    "type": "quote",
    "params": {
@@ -1897,19 +1855,19 @@
    }
   },
   {
-   "id": "60b",
-   "start": 1105.261,
+   "id": "58b",
+   "start": 1087.471,
    "dur": 5.61,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_060b_F09_3710_ee15e6c9.mp4",
+   "media": "media/clips/he_058b_F09_3710_ee15e6c9.mp4",
    "aspect": 1.333
   },
   {
-   "id": "61a",
-   "start": 1110.871,
+   "id": "59a",
+   "start": 1093.081,
    "dur": 2.615,
    "type": "say",
    "params": {
@@ -1917,19 +1875,19 @@
    }
   },
   {
-   "id": "61b",
-   "start": 1113.486,
+   "id": "59b",
+   "start": 1095.696,
    "dur": 4.755,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_061b_CU_1244_f56d95bc.mp4",
+   "media": "media/clips/he_059b_CU_1246_032da44e.mp4",
    "aspect": 1.458
   },
   {
-   "id": "61c",
-   "start": 1118.241,
+   "id": "59c",
+   "start": 1100.451,
    "dur": 4.755,
    "type": "photo",
    "params": {
@@ -1941,19 +1899,19 @@
    "aspect": 0.798
   },
   {
-   "id": "61d",
-   "start": 1122.996,
+   "id": "59d",
+   "start": 1105.206,
    "dur": 4.755,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_061d_F76_810_c32d5de9.mp4",
+   "media": "media/clips/he_059d_F76_810_c32d5de9.mp4",
    "aspect": 1.448
   },
   {
-   "id": "62a",
-   "start": 1127.751,
+   "id": "60a",
+   "start": 1109.961,
    "dur": 6.47,
    "type": "quote",
    "params": {
@@ -1962,30 +1920,30 @@
    }
   },
   {
-   "id": "62b",
-   "start": 1134.221,
+   "id": "60b",
+   "start": 1116.431,
    "dur": 6.47,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_062b_F76_40_2b49c41e.mp4",
+   "media": "media/clips/he_060b_F76_40_2b49c41e.mp4",
    "aspect": 1.455
   },
   {
-   "id": "63a",
-   "start": 1140.691,
+   "id": "61a",
+   "start": 1122.901,
    "dur": 6.0,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_063a_F09_3767_cc46ba83.mp4",
+   "media": "media/clips/he_061a_F09_3767_cc46ba83.mp4",
    "aspect": 1.333
   },
   {
-   "id": "63b",
-   "start": 1146.691,
+   "id": "61b",
+   "start": 1128.901,
    "dur": 6.0,
    "type": "quote",
    "params": {
@@ -1994,19 +1952,19 @@
    }
   },
   {
-   "id": "64a",
-   "start": 1152.691,
+   "id": "62a",
+   "start": 1134.901,
    "dur": 5.027,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_064a_CU_2924_5a43c90b.mp4",
+   "media": "media/clips/he_062a_CU_2924_5a43c90b.mp4",
    "aspect": 1.458
   },
   {
-   "id": "64b",
-   "start": 1157.718,
+   "id": "62b",
+   "start": 1139.928,
    "dur": 5.027,
    "type": "num",
    "params": {
@@ -2015,19 +1973,19 @@
    }
   },
   {
-   "id": "64c",
-   "start": 1162.744,
+   "id": "62c",
+   "start": 1144.954,
    "dur": 5.027,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_064c_F76_859_e4babb70.mp4",
+   "media": "media/clips/he_062c_F76_859_e4babb70.mp4",
    "aspect": 1.455
   },
   {
-   "id": "65a",
-   "start": 1167.771,
+   "id": "63a",
+   "start": 1149.981,
    "dur": 8.63,
    "type": "quote",
    "params": {
@@ -2036,52 +1994,52 @@
    }
   },
   {
-   "id": "65b",
-   "start": 1176.401,
+   "id": "63b",
+   "start": 1158.611,
    "dur": 8.63,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
    },
-   "media": "media/clips/he_065b_A58_665_bea78e47.mp4",
+   "media": "media/clips/he_063b_A58_717_5158a81e.mp4",
    "aspect": 1.333
   },
   {
-   "id": "66a",
-   "start": 1185.031,
+   "id": "64a",
+   "start": 1167.241,
    "dur": 6.215,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_066a_F76_1080_756a5c2e.mp4",
+   "media": "media/clips/he_064a_F76_1080_756a5c2e.mp4",
    "aspect": 1.455
   },
   {
-   "id": "66b",
-   "start": 1191.246,
+   "id": "64b",
+   "start": 1173.456,
    "dur": 6.215,
    "type": "foot",
    "params": {
     "tag": "THE CASE AGAINST HESS IS PRESENTED · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_066b_F76_440_2d5449f4.mp4",
+   "media": "media/clips/he_064b_F76_440_2d5449f4.mp4",
    "aspect": 1.455
   },
   {
-   "id": "67a",
-   "start": 1197.461,
+   "id": "65a",
+   "start": 1179.671,
    "dur": 4.33,
    "type": "foot",
    "params": {
     "tag": "THE SS · 1930s"
    },
-   "media": "media/clips/he_067a_YJ_4880_a1100ee4.mp4",
+   "media": "media/clips/he_065a_YJ_4880_a1100ee4.mp4",
    "aspect": 1.333
   },
   {
-   "id": "67b",
-   "start": 1201.791,
+   "id": "65b",
+   "start": 1184.001,
    "dur": 3.031,
    "type": "say",
    "params": {
@@ -2089,41 +2047,41 @@
    }
   },
   {
-   "id": "67c",
-   "start": 1204.822,
+   "id": "65c",
+   "start": 1187.032,
    "dur": 4.33,
    "type": "foot",
    "params": {
     "tag": "A NAZI PARADE · 1930s"
    },
-   "media": "media/clips/he_067c_PR_12040_abf1ee79.mp4",
+   "media": "media/clips/he_065c_PR_12040_abf1ee79.mp4",
    "aspect": 1.333
   },
   {
-   "id": "67d",
-   "start": 1209.151,
+   "id": "65d",
+   "start": 1191.361,
    "dur": 4.33,
    "type": "foot",
    "params": {
     "tag": "THE PROSECUTION AT THE LECTERN · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_067d_F76_1320_33661ea4.mp4",
+   "media": "media/clips/he_065d_F76_1320_33661ea4.mp4",
    "aspect": 1.455
   },
   {
-   "id": "68a",
-   "start": 1213.481,
+   "id": "66a",
+   "start": 1195.691,
    "dur": 5.545,
    "type": "foot",
    "params": {
     "tag": "AN SA PARADE · 1930s"
    },
-   "media": "media/clips/he_068a_PR_5000_2951cc4d.mp4",
+   "media": "media/clips/he_066a_PR_5000_2951cc4d.mp4",
    "aspect": 1.333
   },
   {
-   "id": "68b",
-   "start": 1219.026,
+   "id": "66b",
+   "start": 1201.236,
    "dur": 3.05,
    "type": "say",
    "params": {
@@ -2131,63 +2089,63 @@
    }
   },
   {
-   "id": "68c",
-   "start": 1222.076,
+   "id": "66c",
+   "start": 1204.286,
    "dur": 5.545,
    "type": "foot",
    "params": {
     "tag": "THE PROSECUTION AT THE LECTERN · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_068c_F09_480_74bdcd09.mp4",
+   "media": "media/clips/he_066c_F09_480_74bdcd09.mp4",
    "aspect": 1.333
   },
   {
-   "id": "69a",
-   "start": 1227.621,
+   "id": "67a",
+   "start": 1209.831,
    "dur": 4.907,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_069a_F76_911_ae980cf7.mp4",
+   "media": "media/clips/he_067a_F76_911_ae980cf7.mp4",
    "aspect": 1.448
   },
   {
-   "id": "69b",
-   "start": 1232.528,
+   "id": "67b",
+   "start": 1214.738,
    "dur": 4.907,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_069b_F76_2040_f288ee1e.mp4",
+   "media": "media/clips/he_067b_F76_2040_f288ee1e.mp4",
    "aspect": 1.455
   },
   {
-   "id": "69c",
-   "start": 1237.434,
+   "id": "67c",
+   "start": 1219.644,
    "dur": 4.907,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_069c_U75_4700_23f78b06.mp4",
+   "media": "media/clips/he_067c_U75_4700_23f78b06.mp4",
    "aspect": 1.333
   },
   {
-   "id": "70a",
-   "start": 1242.341,
+   "id": "68a",
+   "start": 1224.551,
    "dur": 7.059,
    "type": "foot",
    "params": {
     "tag": "THE PROSECUTION AT THE LECTERN · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_070a_F09_2480_23b8186a.mp4",
+   "media": "media/clips/he_068a_F09_2480_23b8186a.mp4",
    "aspect": 1.333
   },
   {
-   "id": "70b",
-   "start": 1249.4,
+   "id": "68b",
+   "start": 1231.61,
    "dur": 3.882,
    "type": "say",
    "params": {
@@ -2195,52 +2153,52 @@
    }
   },
   {
-   "id": "70c",
-   "start": 1253.282,
+   "id": "68c",
+   "start": 1235.492,
    "dur": 7.059,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_070c_F76_3360_c6beeb64.mp4",
+   "media": "media/clips/he_068c_F76_3360_c6beeb64.mp4",
    "aspect": 1.455
   },
   {
-   "id": "71a",
-   "start": 1260.341,
+   "id": "69a",
+   "start": 1242.551,
    "dur": 4.42,
    "type": "foot",
    "params": {
     "tag": "HERMANN GÖRING AND RUDOLF HESS IN THE DOCK · APRIL 1946"
    },
-   "media": "media/clips/he_071a_A58_753_e1e4ca21.mp4",
+   "media": "media/clips/he_069a_A58_805_d703c417.mp4",
    "aspect": 1.333
   },
   {
-   "id": "71b",
-   "start": 1264.761,
+   "id": "69b",
+   "start": 1246.971,
    "dur": 4.42,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_071b_CU_3576_ad49f04b.mp4",
+   "media": "media/clips/he_069b_CU_3576_ad49f04b.mp4",
    "aspect": 1.458
   },
   {
-   "id": "71c",
-   "start": 1269.181,
+   "id": "69c",
+   "start": 1251.391,
    "dur": 4.42,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · APRIL 1946"
    },
-   "media": "media/clips/he_071c_A58_40_175e0e0d.mp4",
+   "media": "media/clips/he_069c_A58_40_175e0e0d.mp4",
    "aspect": 1.333
   },
   {
-   "id": "72a",
-   "start": 1273.601,
+   "id": "70a",
+   "start": 1255.811,
    "dur": 6.765,
    "type": "photo",
    "params": {
@@ -2253,19 +2211,19 @@
    "aspect": 1.247
   },
   {
-   "id": "72b",
-   "start": 1280.366,
+   "id": "70b",
+   "start": 1262.576,
    "dur": 6.765,
    "type": "foot",
    "params": {
-    "tag": "THE BENCH · 7 FEBRUARY 1946"
+    "tag": "THE TRIBUNAL · APRIL 1946"
    },
-   "media": "media/clips/he_072b_F09_1877_ac20b1ec.mp4",
+   "media": "media/clips/he_070b_A58_1200_9f9a865a.mp4",
    "aspect": 1.333
   },
   {
-   "id": "72c",
-   "start": 1287.13,
+   "id": "70c",
+   "start": 1269.34,
    "dur": 3.721,
    "type": "say",
    "params": {
@@ -2273,41 +2231,41 @@
    }
   },
   {
-   "id": "73a",
-   "start": 1290.851,
+   "id": "71a",
+   "start": 1273.061,
    "dur": 6.575,
    "type": "foot",
    "params": {
     "tag": "NUREMBERG · AUTUMN 1946"
    },
-   "media": "media/clips/he_073a_UN_45_d0c2aa1f.mp4",
+   "media": "media/clips/he_071a_UN_45_d0c2aa1f.mp4",
    "aspect": 1.333
   },
   {
-   "id": "73b",
-   "start": 1297.426,
+   "id": "71b",
+   "start": 1279.636,
    "dur": 6.575,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · AUTUMN 1946"
    },
-   "media": "media/clips/he_073b_UN_820_6ff3b24e.mp4",
+   "media": "media/clips/he_071b_UN_820_6ff3b24e.mp4",
    "aspect": 1.333
   },
   {
-   "id": "74a",
-   "start": 1304.001,
+   "id": "72a",
+   "start": 1286.211,
    "dur": 5.083,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
    },
-   "media": "media/clips/he_074a_UN_665_f5d634c6.mp4",
+   "media": "media/clips/he_072a_UN_665_f5d634c6.mp4",
    "aspect": 1.333
   },
   {
-   "id": "74b",
-   "start": 1309.084,
+   "id": "72b",
+   "start": 1291.294,
    "dur": 5.083,
    "type": "quote",
    "params": {
@@ -2316,19 +2274,19 @@
    }
   },
   {
-   "id": "74c",
-   "start": 1314.168,
+   "id": "72c",
+   "start": 1296.378,
    "dur": 5.083,
    "type": "foot",
    "params": {
     "tag": "DEFENCE COUNSEL · AUTUMN 1946"
    },
-   "media": "media/clips/he_074c_UN_1760_aedc8144.mp4",
+   "media": "media/clips/he_072c_UN_1760_aedc8144.mp4",
    "aspect": 1.333
   },
   {
-   "id": "75a",
-   "start": 1319.251,
+   "id": "73a",
+   "start": 1301.461,
    "dur": 6.25,
    "type": "quote",
    "params": {
@@ -2337,107 +2295,107 @@
    }
   },
   {
-   "id": "75b",
-   "start": 1325.501,
+   "id": "73b",
+   "start": 1307.711,
    "dur": 6.25,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_075b_CU_2553_6fe91e10.mp4",
+   "media": "media/clips/he_073b_CU_2553_6fe91e10.mp4",
    "aspect": 1.458
   },
   {
-   "id": "76a",
-   "start": 1331.751,
+   "id": "74a",
+   "start": 1313.961,
    "dur": 4.64,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
    },
-   "media": "media/clips/he_076a_UN_960_daf532e9.mp4",
+   "media": "media/clips/he_074a_UN_960_daf532e9.mp4",
    "aspect": 1.333
   },
   {
-   "id": "76b",
-   "start": 1336.391,
+   "id": "74b",
+   "start": 1318.601,
    "dur": 4.64,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · AUTUMN 1946"
    },
-   "media": "media/clips/he_076b_UN_1640_ecc6a9fd.mp4",
+   "media": "media/clips/he_074b_UN_1640_ecc6a9fd.mp4",
    "aspect": 1.333
   },
   {
-   "id": "76c",
-   "start": 1341.031,
+   "id": "74c",
+   "start": 1323.241,
    "dur": 4.64,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_076c_CU_4068_3f4f1979.mp4",
+   "media": "media/clips/he_074c_CU_4068_3f4f1979.mp4",
    "aspect": 1.458
   },
   {
-   "id": "77a",
-   "start": 1345.671,
+   "id": "75a",
+   "start": 1327.881,
    "dur": 4.97,
    "type": "foot",
    "params": {
-    "tag": "THE TRIBUNAL · APRIL 1946"
+    "tag": "THE BENCH · 7 FEBRUARY 1946"
    },
-   "media": "media/clips/he_077a_A58_1274_83e01b31.mp4",
+   "media": "media/clips/he_075a_F09_1872_868eb9b5.mp4",
    "aspect": 1.333
   },
   {
-   "id": "77b",
-   "start": 1350.641,
+   "id": "75b",
+   "start": 1332.851,
    "dur": 4.97,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
    },
-   "media": "media/clips/he_077b_UN_2000_156e52bb.mp4",
+   "media": "media/clips/he_075b_UN_2000_156e52bb.mp4",
    "aspect": 1.333
   },
   {
-   "id": "78a",
-   "start": 1355.611,
+   "id": "76a",
+   "start": 1337.821,
    "dur": 4.92,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_078a_CU_202_3c080d8d.mp4",
+   "media": "media/clips/he_076a_CU_202_3c080d8d.mp4",
    "aspect": 1.458
   },
   {
-   "id": "78b",
-   "start": 1360.531,
+   "id": "76b",
+   "start": 1342.741,
    "dur": 4.92,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · AUTUMN 1946"
    },
-   "media": "media/clips/he_078b_UN_1120_cf87006d.mp4",
+   "media": "media/clips/he_076b_UN_1120_cf87006d.mp4",
    "aspect": 1.331
   },
   {
-   "id": "79a",
-   "start": 1365.451,
+   "id": "77a",
+   "start": 1347.661,
    "dur": 5.99,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
    },
-   "media": "media/clips/he_079a_UN_1560_b0ca5935.mp4",
+   "media": "media/clips/he_077a_UN_1560_b0ca5935.mp4",
    "aspect": 1.333
   },
   {
-   "id": "79b",
-   "start": 1371.441,
+   "id": "77b",
+   "start": 1353.651,
    "dur": 5.99,
    "type": "quote",
    "params": {
@@ -2446,19 +2404,19 @@
    }
   },
   {
-   "id": "80a",
-   "start": 1377.431,
+   "id": "78a",
+   "start": 1359.641,
    "dur": 7.11,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_080a_CU_2106_8bf86060.mp4",
+   "media": "media/clips/he_078a_CU_2107_333dd2c5.mp4",
    "aspect": 1.458
   },
   {
-   "id": "80b",
-   "start": 1384.541,
+   "id": "78b",
+   "start": 1366.751,
    "dur": 3.91,
    "type": "say",
    "params": {
@@ -2466,19 +2424,19 @@
    }
   },
   {
-   "id": "81a",
-   "start": 1388.451,
+   "id": "79a",
+   "start": 1370.661,
    "dur": 6.129,
    "type": "foot",
    "params": {
     "tag": "US GUARDS AT THE PALACE OF JUSTICE · AUTUMN 1946"
    },
-   "media": "media/clips/he_081a_UN_200_853d02cd.mp4",
+   "media": "media/clips/he_079a_UN_200_853d02cd.mp4",
    "aspect": 1.331
   },
   {
-   "id": "81b",
-   "start": 1394.58,
+   "id": "79b",
+   "start": 1376.79,
    "dur": 3.371,
    "type": "say",
    "params": {
@@ -2486,19 +2444,19 @@
    }
   },
   {
-   "id": "81c",
-   "start": 1397.951,
+   "id": "79c",
+   "start": 1380.161,
    "dur": 6.129,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · AUTUMN 1946"
    },
-   "media": "media/clips/he_081c_UN_887_653724bf.mp4",
+   "media": "media/clips/he_079c_UN_887_653724bf.mp4",
    "aspect": 1.333
   },
   {
-   "id": "81d",
-   "start": 1404.08,
+   "id": "79d",
+   "start": 1386.29,
    "dur": 3.371,
    "type": "say",
    "params": {
@@ -2506,8 +2464,8 @@
    }
   },
   {
-   "id": "82a",
-   "start": 1407.451,
+   "id": "80a",
+   "start": 1389.661,
    "dur": 8.015,
    "type": "quote",
    "params": {
@@ -2516,19 +2474,19 @@
    }
   },
   {
-   "id": "82b",
-   "start": 1415.466,
+   "id": "80b",
+   "start": 1397.676,
    "dur": 8.015,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
    },
-   "media": "media/clips/he_082b_UN_717_3fb05110.mp4",
+   "media": "media/clips/he_080b_UN_717_3fb05110.mp4",
    "aspect": 1.333
   },
   {
-   "id": "83a",
-   "start": 1423.481,
+   "id": "81a",
+   "start": 1405.691,
    "dur": 8.21,
    "type": "quote",
    "params": {
@@ -2537,36 +2495,36 @@
    }
   },
   {
-   "id": "83b",
-   "start": 1431.691,
+   "id": "81b",
+   "start": 1413.901,
    "dur": 8.21,
    "type": "foot",
    "params": {
     "tag": "DEFENCE COUNSEL · AUTUMN 1946"
    },
-   "media": "media/clips/he_083b_UN_1812_4bbec457.mp4",
+   "media": "media/clips/he_081b_UN_1812_4bbec457.mp4",
    "aspect": 1.333
   },
   {
-   "id": "84a",
-   "start": 1439.901,
+   "id": "82a",
+   "start": 1422.111,
    "dur": 4.71,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS ARE BROUGHT IN · AUTUMN 1946"
    },
-   "media": "media/clips/he_084a_UN_605_5fc41765.mp4",
+   "media": "media/clips/he_082a_UN_605_5fc41765.mp4",
    "aspect": 1.333
   },
   {
-   "id": "84b",
-   "start": 1444.611,
+   "id": "82b",
+   "start": 1426.821,
    "dur": 4.71,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
    },
-   "media": "media/clips/he_084b_UN_1007_0171aa4c.mp4",
+   "media": "media/clips/he_082b_UN_1007_0171aa4c.mp4",
    "aspect": 1.333
   },
   {
@@ -2575,25 +2533,25 @@
    "params": {
     "tag": "THE DOCK · SOUND: THE SENTENCE, 1 OCTOBER 1946"
    },
-   "start": 1449.321,
+   "start": 1431.531,
    "dur": 14.2,
    "media": "media/clips/he_84s0_706a10ee.mp4",
    "aspect": 1.333
   },
   {
-   "id": "85a",
-   "start": 1463.521,
+   "id": "83a",
+   "start": 1445.731,
    "dur": 5.325,
    "type": "foot",
    "params": {
     "tag": "THE COURTROOM · AUTUMN 1946"
    },
-   "media": "media/clips/he_085a_UN_1687_97d133fd.mp4",
+   "media": "media/clips/he_083a_UN_1687_97d133fd.mp4",
    "aspect": 1.333
   },
   {
-   "id": "85b",
-   "start": 1468.846,
+   "id": "83b",
+   "start": 1451.056,
    "dur": 2.929,
    "type": "say",
    "params": {
@@ -2601,8 +2559,8 @@
    }
   },
   {
-   "id": "85c",
-   "start": 1471.776,
+   "id": "83c",
+   "start": 1453.986,
    "dur": 5.325,
    "type": "num",
    "params": {
@@ -2611,8 +2569,8 @@
    }
   },
   {
-   "id": "86a",
-   "start": 1477.101,
+   "id": "84a",
+   "start": 1459.311,
    "dur": 5.075,
    "type": "photo",
    "params": {
@@ -2624,8 +2582,8 @@
    "aspect": 1.323
   },
   {
-   "id": "86b",
-   "start": 1482.176,
+   "id": "84b",
+   "start": 1464.386,
    "dur": 2.791,
    "type": "say",
    "params": {
@@ -2633,19 +2591,19 @@
    }
   },
   {
-   "id": "86c",
-   "start": 1484.966,
+   "id": "84c",
+   "start": 1467.176,
    "dur": 5.075,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
    },
-   "media": "media/clips/he_086c_UN_2051_3104a0e7.mp4",
+   "media": "media/clips/he_084c_UN_2051_3104a0e7.mp4",
    "aspect": 1.333
   },
   {
-   "id": "87a",
-   "start": 1490.041,
+   "id": "85a",
+   "start": 1472.251,
    "dur": 5.85,
    "type": "photo",
    "params": {
@@ -2657,19 +2615,19 @@
    "aspect": 1.511
   },
   {
-   "id": "87b",
-   "start": 1495.891,
+   "id": "85b",
+   "start": 1478.101,
    "dur": 5.85,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, AUTUMN 1946"
    },
-   "media": "media/clips/he_087b_UN_1056_15b46a4e.mp4",
+   "media": "media/clips/he_085b_UN_1056_15b46a4e.mp4",
    "aspect": 1.333
   },
   {
-   "id": "88a",
-   "start": 1501.741,
+   "id": "86a",
+   "start": 1483.951,
    "dur": 5.875,
    "type": "photo",
    "params": {
@@ -2681,8 +2639,8 @@
    "aspect": 1.493
   },
   {
-   "id": "88b",
-   "start": 1507.616,
+   "id": "86b",
+   "start": 1489.826,
    "dur": 5.875,
    "type": "photo",
    "params": {
@@ -2694,8 +2652,8 @@
    "aspect": 1.319
   },
   {
-   "id": "88c",
-   "start": 1513.49,
+   "id": "86c",
+   "start": 1495.7,
    "dur": 3.231,
    "type": "say",
    "params": {
@@ -2703,8 +2661,8 @@
    }
   },
   {
-   "id": "89a",
-   "start": 1516.721,
+   "id": "87a",
+   "start": 1498.931,
    "dur": 5.647,
    "type": "photo",
    "params": {
@@ -2716,8 +2674,8 @@
    "aspect": 1.497
   },
   {
-   "id": "89b",
-   "start": 1522.368,
+   "id": "87b",
+   "start": 1504.578,
    "dur": 3.106,
    "type": "say",
    "params": {
@@ -2725,19 +2683,19 @@
    }
   },
   {
-   "id": "89c",
-   "start": 1525.474,
+   "id": "87c",
+   "start": 1507.684,
    "dur": 5.647,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_089c_CU_1294_0c343115.mp4",
+   "media": "media/clips/he_087c_CU_1295_f7fd6632.mp4",
    "aspect": 1.458
   },
   {
-   "id": "90a",
-   "start": 1531.121,
+   "id": "88a",
+   "start": 1513.331,
    "dur": 9.123,
    "type": "photo",
    "params": {
@@ -2749,8 +2707,8 @@
    "aspect": 0.662
   },
   {
-   "id": "90b",
-   "start": 1540.244,
+   "id": "88b",
+   "start": 1522.454,
    "dur": 5.017,
    "type": "say",
    "params": {
@@ -2758,8 +2716,8 @@
    }
   },
   {
-   "id": "91a",
-   "start": 1545.261,
+   "id": "89a",
+   "start": 1527.471,
    "dur": 7.11,
    "type": "photo",
    "params": {
@@ -2771,19 +2729,19 @@
    "aspect": 1.509
   },
   {
-   "id": "91b",
-   "start": 1552.371,
+   "id": "89b",
+   "start": 1534.581,
    "dur": 7.11,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · 30 NOVEMBER 1945"
    },
-   "media": "media/clips/he_091b_H27_1341_29632f08.mp4",
+   "media": "media/clips/he_089b_H27_1341_29632f08.mp4",
    "aspect": 1.475
   },
   {
-   "id": "92a",
-   "start": 1559.481,
+   "id": "90a",
+   "start": 1541.691,
    "dur": 6.047,
    "type": "photo",
    "params": {
@@ -2795,8 +2753,8 @@
    "aspect": 1.511
   },
   {
-   "id": "92b",
-   "start": 1565.528,
+   "id": "90b",
+   "start": 1547.738,
    "dur": 3.326,
    "type": "say",
    "params": {
@@ -2804,19 +2762,19 @@
    }
   },
   {
-   "id": "92c",
-   "start": 1568.854,
+   "id": "90c",
+   "start": 1551.064,
    "dur": 6.047,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_092c_CU_4602_85179cd2.mp4",
+   "media": "media/clips/he_090c_CU_4602_85179cd2.mp4",
    "aspect": 1.458
   },
   {
-   "id": "93a",
-   "start": 1574.901,
+   "id": "91a",
+   "start": 1557.111,
    "dur": 7.04,
    "type": "photo",
    "params": {
@@ -2828,8 +2786,8 @@
    "aspect": 1.485
   },
   {
-   "id": "93b",
-   "start": 1581.941,
+   "id": "91b",
+   "start": 1564.151,
    "dur": 7.04,
    "type": "num",
    "params": {
@@ -2838,8 +2796,8 @@
    }
   },
   {
-   "id": "94a",
-   "start": 1588.981,
+   "id": "92a",
+   "start": 1571.191,
    "dur": 6.894,
    "type": "photo",
    "params": {
@@ -2851,8 +2809,8 @@
    "aspect": 1.511
   },
   {
-   "id": "94b",
-   "start": 1595.875,
+   "id": "92b",
+   "start": 1578.085,
    "dur": 3.792,
    "type": "say",
    "params": {
@@ -2860,19 +2818,19 @@
    }
   },
   {
-   "id": "94c",
-   "start": 1599.667,
+   "id": "92c",
+   "start": 1581.877,
    "dur": 6.894,
    "type": "foot",
    "params": {
     "tag": "THE DEFENDANTS · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_094c_CU_3622_f3d15721.mp4",
+   "media": "media/clips/he_092c_CU_3622_f3d15721.mp4",
    "aspect": 1.458
   },
   {
-   "id": "95a",
-   "start": 1606.561,
+   "id": "93a",
+   "start": 1588.771,
    "dur": 4.8,
    "type": "photo",
    "params": {
@@ -2884,8 +2842,8 @@
    "aspect": 1.499
   },
   {
-   "id": "95b",
-   "start": 1611.361,
+   "id": "93b",
+   "start": 1593.571,
    "dur": 4.8,
    "type": "num",
    "params": {
@@ -2894,8 +2852,8 @@
    }
   },
   {
-   "id": "96a",
-   "start": 1616.161,
+   "id": "94a",
+   "start": 1598.371,
    "dur": 7.54,
    "type": "photo",
    "params": {
@@ -2907,8 +2865,8 @@
    "aspect": 1.511
   },
   {
-   "id": "96b",
-   "start": 1623.701,
+   "id": "94b",
+   "start": 1605.911,
    "dur": 7.54,
    "type": "num",
    "params": {
@@ -2917,20 +2875,20 @@
    }
   },
   {
-   "id": "96c",
-   "start": 1631.241,
+   "id": "94c",
+   "start": 1613.451,
    "dur": 7.54,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_096c_C71_4500_fcf7ec4c.mp4",
+   "media": "media/clips/he_094c_C71_4500_fcf7ec4c.mp4",
    "aspect": 1.333
   },
   {
-   "id": "97a",
-   "start": 1638.781,
-   "dur": 5.64,
+   "id": "95a",
+   "start": 1620.991,
+   "dur": 5.955,
    "type": "photo",
    "params": {
     "cap": "SOVIET GUARDS, SPANDAU PRISON",
@@ -2941,9 +2899,9 @@
    "aspect": 1.493
   },
   {
-   "id": "97b",
-   "start": 1644.421,
-   "dur": 5.64,
+   "id": "95b",
+   "start": 1626.946,
+   "dur": 5.955,
    "type": "photo",
    "params": {
     "cap": "CHANGE OF GUARD, ALLIED WAR CRIMES PRISON, SPANDAU",
@@ -2954,8 +2912,8 @@
    "aspect": 1.493
   },
   {
-   "id": "98a",
-   "start": 1650.061,
+   "id": "96a",
+   "start": 1632.901,
    "dur": 6.408,
    "type": "photo",
    "params": {
@@ -2967,8 +2925,8 @@
    "aspect": 0.662
   },
   {
-   "id": "98b",
-   "start": 1656.469,
+   "id": "96b",
+   "start": 1639.309,
    "dur": 3.524,
    "type": "say",
    "params": {
@@ -2976,19 +2934,19 @@
    }
   },
   {
-   "id": "98c",
-   "start": 1659.993,
+   "id": "96c",
+   "start": 1642.833,
    "dur": 6.408,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_098c_CU_2617_17c0a70d.mp4",
+   "media": "media/clips/he_096c_CU_2617_17c0a70d.mp4",
    "aspect": 1.458
   },
   {
-   "id": "99a",
-   "start": 1666.401,
+   "id": "97a",
+   "start": 1649.241,
    "dur": 9.845,
    "type": "quote",
    "params": {
@@ -2997,8 +2955,8 @@
    }
   },
   {
-   "id": "99b",
-   "start": 1676.246,
+   "id": "97b",
+   "start": 1659.086,
    "dur": 9.845,
    "type": "photo",
    "params": {
@@ -3010,8 +2968,8 @@
    "aspect": 1.327
   },
   {
-   "id": "100a",
-   "start": 1686.091,
+   "id": "98a",
+   "start": 1668.931,
    "dur": 7.515,
    "type": "photo",
    "params": {
@@ -3023,8 +2981,8 @@
    "aspect": 1.493
   },
   {
-   "id": "100b",
-   "start": 1693.606,
+   "id": "98b",
+   "start": 1676.446,
    "dur": 7.515,
    "type": "quote",
    "params": {
@@ -3033,8 +2991,8 @@
    }
   },
   {
-   "id": "101a",
-   "start": 1701.121,
+   "id": "99a",
+   "start": 1683.961,
    "dur": 8.877,
    "type": "photo",
    "params": {
@@ -3046,8 +3004,8 @@
    "aspect": 1.511
   },
   {
-   "id": "101b",
-   "start": 1709.998,
+   "id": "99b",
+   "start": 1692.838,
    "dur": 4.883,
    "type": "say",
    "params": {
@@ -3055,8 +3013,8 @@
    }
   },
   {
-   "id": "102a",
-   "start": 1714.881,
+   "id": "100a",
+   "start": 1697.721,
    "dur": 5.337,
    "type": "say",
    "params": {
@@ -3064,19 +3022,19 @@
    }
   },
   {
-   "id": "102b",
-   "start": 1720.218,
+   "id": "100b",
+   "start": 1703.058,
    "dur": 9.703,
    "type": "foot",
    "params": {
     "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
    },
-   "media": "media/clips/he_102b_PJ_3066_b4dc5f88.mp4",
+   "media": "media/clips/he_100b_PJ_2000_a39f3e6f.mp4",
    "aspect": 1.333
   },
   {
-   "id": "103a",
-   "start": 1729.921,
+   "id": "101a",
+   "start": 1712.761,
    "dur": 3.908,
    "type": "say",
    "params": {
@@ -3084,8 +3042,8 @@
    }
   },
   {
-   "id": "103b",
-   "start": 1733.829,
+   "id": "101b",
+   "start": 1716.669,
    "dur": 7.106,
    "type": "photo",
    "params": {
@@ -3098,19 +3056,19 @@
    "aspect": 1.481
   },
   {
-   "id": "103c",
-   "start": 1740.935,
+   "id": "101c",
+   "start": 1723.775,
    "dur": 7.106,
    "type": "foot",
    "params": {
     "tag": "ARRIVING AT THE PALACE OF JUSTICE · AUTUMN 1946"
    },
-   "media": "media/clips/he_103c_UN_320_13856561.mp4",
+   "media": "media/clips/he_101c_UN_320_13856561.mp4",
    "aspect": 1.333
   },
   {
-   "id": "104a",
-   "start": 1748.041,
+   "id": "102a",
+   "start": 1730.881,
    "dur": 3.735,
    "type": "say",
    "params": {
@@ -3118,8 +3076,8 @@
    }
   },
   {
-   "id": "104b",
-   "start": 1751.776,
+   "id": "102b",
+   "start": 1734.616,
    "dur": 6.79,
    "type": "quote",
    "params": {
@@ -3128,8 +3086,8 @@
    }
   },
   {
-   "id": "104c",
-   "start": 1758.566,
+   "id": "102c",
+   "start": 1741.406,
    "dur": 3.735,
    "type": "say",
    "params": {
@@ -3137,8 +3095,8 @@
    }
   },
   {
-   "id": "105a",
-   "start": 1762.301,
+   "id": "103a",
+   "start": 1745.141,
    "dur": 4.45,
    "type": "quote",
    "params": {
@@ -3147,19 +3105,19 @@
    }
   },
   {
-   "id": "105b",
-   "start": 1766.751,
+   "id": "103b",
+   "start": 1749.591,
    "dur": 4.45,
    "type": "foot",
    "params": {
     "tag": "RUDOLF HESS IN THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_105b_CU_2178_f4e96b0e.mp4",
+   "media": "media/clips/he_103b_CU_2179_90260594.mp4",
    "aspect": 1.458
   },
   {
-   "id": "106a",
-   "start": 1771.201,
+   "id": "104a",
+   "start": 1754.041,
    "dur": 3.158,
    "type": "say",
    "params": {
@@ -3167,8 +3125,8 @@
    }
   },
   {
-   "id": "106b",
-   "start": 1774.359,
+   "id": "104b",
+   "start": 1757.199,
    "dur": 5.742,
    "type": "photo",
    "params": {
@@ -3181,8 +3139,8 @@
    "aspect": 1.481
   },
   {
-   "id": "107a",
-   "start": 1780.101,
+   "id": "105a",
+   "start": 1762.941,
    "dur": 4.457,
    "type": "photo",
    "params": {
@@ -3195,19 +3153,19 @@
    "aspect": 1.481
   },
   {
-   "id": "107b",
-   "start": 1784.558,
+   "id": "105b",
+   "start": 1767.398,
    "dur": 4.457,
    "type": "foot",
    "params": {
     "tag": "THE DOCK · NUREMBERG, 1946"
    },
-   "media": "media/clips/he_107b_C70_2000_312c6109.mp4",
+   "media": "media/clips/he_105b_C70_2000_312c6109.mp4",
    "aspect": 1.333
   },
   {
-   "id": "107c",
-   "start": 1789.014,
+   "id": "105c",
+   "start": 1771.854,
    "dur": 4.457,
    "type": "quote",
    "params": {

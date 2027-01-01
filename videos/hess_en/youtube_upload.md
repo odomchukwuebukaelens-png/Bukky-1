@@ -19,29 +19,28 @@ Narration is AI-generated (synthetic voice). All film, sound recordings and phot
 
 Chapters
 0:00 The confession
-1:01 Exhibit one
-1:22 The flight to Scotland
-2:55 The first evidence for madness
-3:47 Camp Z
-5:37 The first evidence for faking
-6:28 Nuremberg
-8:14 Four countries' doctors
-10:10 "Nein"
-10:38 30 November 1945: the hearing
-13:32 Hess speaks
-17:11 The psychologist who did not believe him
-19:45 The case against Hess
-21:30 The final statement
-23:27 The judgment
-24:37 Number Seven
-26:46 One prisoner, 600 cells
-28:21 17 August 1987
-29:08 Your verdict
+0:48 The flight to Scotland
+2:31 The first evidence for madness
+3:24 Camp Z
+5:14 The first evidence for faking
+6:05 Nuremberg
+7:51 Four countries' doctors
+9:46 "Nein"
+10:15 30 November 1945: the hearing
+13:09 Hess speaks
+16:53 The psychologist who did not believe him
+19:27 The case against Hess
+21:13 The final statement
+23:09 The judgment
+24:19 Number Seven
+26:28 One prisoner, 600 cells
+28:03 17 August 1987
+28:50 Your verdict
 
 Sources
 - Trial of the Major War Criminals before the International Military Tribunal, Vol. 2 (30 November 1945, pp. 478–496), Vol. 3 (1 December 1945), Vol. 22 (31 August and 1 October 1946); the Judgment, "Hess" (Avalon Project, Yale Law School).
 - Medical reports on Rudolf Hess (Soviet, British, French and American experts, 14–17 November 1945) and G. M. Gilbert's report to the Tribunal (August 1946), printed in the IMT record, Vol. 1 (Avalon Project).
-- Wikipedia, "Rudolf Hess" (flight, captivity in Britain, Spandau, death), with the sources it cites, including Norman Goda, Tales from Spandau (2007).
+- Wikipedia, "Rudolf Hess" (flight, captivity in Britain, Spandau, death), with the sources it cites (including the radar and Spitfire details of the flight), including Norman Goda, Tales from Spandau (2007).
 - Archive film and sound: US Army Signal Corps films of the Nuremberg trial (US Holocaust Memorial Museum copies of US National Archives films RG-60.2786, 60.2951, 60.3324 and 60.0006; NARA 111-ADC-5844b, 5850, 5870, 5871, 5875, 5913); Universal Newsreel, 8 October 1946; US War Department, "The Battle of Britain" (1943); other US Government films listed in the pinned comment. All public domain.
 - Photographs: US Army photographs of Spandau prison, 1983–87 (AlliiertenMuseum Berlin, Public Domain Mark); US National Archives and Harry S. Truman Library (Nuremberg 1945–46), public domain.
 

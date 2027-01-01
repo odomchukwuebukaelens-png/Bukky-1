@@ -10,11 +10,11 @@ EP = os.path.dirname(os.path.abspath(__file__))
 SR = 48000
 H27 = "/home/user/footage/hess/raw/H2786.mp4"     # USHMM RG-60.2786 (NARA), Hess amnesia hearing, 30 November 1945, sound
 UN = "/home/user/footage/hess/raw/UN461008.mpeg"  # Universal Newsreel 8 Oct 1946 (public domain), sound of the sentencing, 1 October 1946
-SYNC = {42: [("42s0", H27, 149.0, 174.6)],   # Lord Justice Lawrence: 'Is it not consistent with all the medical opinions...'
-        45: [("45s0", H27, 270.8, 293.8)],   # Robert Jackson: 'So we feel that so long as Hess refuses the ordinary, simple expedients...'
-        51: [("51s0", H27, 321.8, 406.8)],   # Hess: '...Die Gründe für das Vortäuschen von Gedächtnisverlust sind taktischer Art.'
-        52: [("52s0", H27, 442.8, 504.6)],   # Hess: '...volle Verantwortung... guten Glaubens vertreten.'
-        84: [("84s0", UN, 230.2, 243.8)]}    # Lawrence: 'Defendant Rudolf Hess... imprisonment for life.'
+SYNC = {40: [("42s0", H27, 149.0, 174.6)],   # Lord Justice Lawrence: 'Is it not consistent with all the medical opinions...'
+        43: [("45s0", H27, 270.8, 293.8)],   # Robert Jackson: 'So we feel that so long as Hess refuses the ordinary, simple expedients...'
+        49: [("51s0", H27, 321.8, 406.8)],   # Hess: '...Die Gründe für das Vortäuschen von Gedächtnisverlust sind taktischer Art.'
+        50: [("52s0", H27, 442.8, 504.6)],   # Hess: '...volle Verantwortung... guten Glaubens vertreten.'
+        82: [("84s0", UN, 230.2, 243.8)]}    # Lawrence: 'Defendant Rudolf Hess... imprisonment for life.'
 LEAD, GAP, GAP_LONG = 0.5, 0.9, 1.5
 
 

@@ -1,8 +1,8 @@
 """Settings read by tools/desk/post_cta.py for the Hess video (the picture is built by plan_fs.py)."""
 GAP = 0.9
-CTA = [(3, "subscribe", "bell"), (97, "subscribe", "bell")]
-SYNC = {42: [("42s0", 149.0, 174.6)], 45: [("45s0", 270.8, 293.8)], 51: [("51s0", 321.8, 406.8)],
-        52: [("52s0", 442.8, 504.6)], 84: [("84s0", 230.2, 243.8)]}
+CTA = [(3, 1.0, 3.0), (95, "subscribe", "bell")]  # beat 3: visual-only call over the flight film (seconds into the beat)
+SYNC = {40: [("42s0", 149.0, 174.6)], 43: [("45s0", 270.8, 293.8)], 49: [("51s0", 321.8, 406.8)],
+        50: [("52s0", 442.8, 504.6)], 82: [("84s0", 230.2, 243.8)]}
 # Original sound, 30 November 1945 and 1 October 1946. English subtitles use the wording of the official IMT English
 # transcript (Trial of the Major War Criminals, Vol. 2, pp. 483-496; Vol. 22, p. 588; Avalon page 587-588). Times are relative to the clip start.
 SUBS = {

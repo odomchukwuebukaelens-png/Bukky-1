@@ -34,8 +34,12 @@ def word_t(beat, word, after=0.0):
 ctas = []
 for beat, w_sub, w_bell in getattr(P, "CTA", []):
     b = bt[str(beat)]
-    ts = word_t(beat, w_sub) + 0.25
-    tb = word_t(beat, w_bell, ts) + 0.25
+    if isinstance(w_sub, (int, float)):   # visual-only call: cue times in seconds from the beat start
+        ts = b["start"] + w_sub
+        tb = b["start"] + w_bell
+    else:
+        ts = word_t(beat, w_sub) + 0.25
+        tb = word_t(beat, w_bell, ts) + 0.25
     start = max(b["start"], ts - 2.0)
     end = min(b["start"] + b["dur"] + 1.0, b["start"] + b["dur"] + P.GAP - 0.2, tb + 3.2)
     dur = round(end - start, 2)
