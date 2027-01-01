@@ -53,6 +53,8 @@ No invented quotes or experts. Lines the video labels as claims are attributed: 
 - RG-60.2791 (FV2340): the War Crimes Branch at Dachau, Nov 1945.
 - NARA 111-ADC-4196a (Landsberg prison), Welt im Film no. 215 (West Germany 1949), 111-ADC-9013 (Bremerhaven 1951, labelled "a West German town"), 111-LC-44442 (West Germany 1959); Nuremberg 1945 and Palace of Justice film reused from earlier episodes. All public domain.
 
+QC note (1 Jan 2027): a frame-by-frame check of the first render found four clips that broke the exclusions above (the tattooed-skin exhibit at 0:44, bodies at 4:41 and 8:31, the exhibit table at 1:21 and 10:09) plus reel slates and intertitles at several clip heads. All were re-cut to clean ranges before the final render; the corrected ranges are in plan_fs.py.
+
 ## Photographs
 US Army Signal Corps, Buchenwald trial, Dachau 1947; USHMM, courtesy of NARA College Park (public domain): pa1040520, pa1040528, pa1040530, pa1040532 (also the thumbnail), pa1040539, pa1040548, pa1040587. Photos credited to private donors (e.g. of Denson and Clay) are NOT used.
 

@@ -27,13 +27,16 @@ def rng(src, a, b, tag, step=None):
     while t < b - 3: out.append((src, t, min(b, t + step), tag)); t += step
     return out
 P = {
+ # QC 1 Jan 2027: starts moved past reel slates/intertitles and away from graphic shots (WIF 207.7-214.2 shrunken head + tattooed skin;
+ # BUC 64-68.4 and 200-205.8 bodies / ash; C1 550-558 exhibit table; B64 144-145.4 bodies). I32 also has in-shot slates at
+ # 3-6, 188-190, 305-311, 360-368, 415-420, 499.6-503.5, 587.5-590; BRE 212-214 is black; W215 fades out after ~246.2.
  # --- Ilse Koch herself
  "kdock":  [("T12", 456.0, 478.5, "ILSE KOCH PLEADS NOT GUILTY · " + AP), ("T11", 383.5, 400.5, "ILSE KOCH IN THE DOCK · " + AP)],
  "ksent":  [("WIF", 50.6, 57.7, "ILSE KOCH HEARS HER SENTENCE · " + AU + WT)],
  "kstand": [("WIF", 195.8, 199.9, "ILSE KOCH ON THE WITNESS STAND · DACHAU, 1947" + WT), ("WIF", 228.6, 235.8, "ILSE KOCH IS CROSS-EXAMINED · DACHAU, 1947" + WT),
-            ("WIF", 213.9, 216.7, "ILSE KOCH ON THE WITNESS STAND · DACHAU, 1947" + WT)],
+            ("WIF", 214.3, 216.7, "ILSE KOCH ON THE WITNESS STAND · DACHAU, 1947" + WT)],
  # --- the Dachau courtroom
- "open":   [("T12", 0.5, 57.5, "SPECTATORS ARRIVE · THE BUCHENWALD TRIAL OPENS, " + AP), ("T12", 84.0, 117.5, "THE COURTROOM · " + AP)],
+ "open":   [("T12", 1.5, 57.5, "SPECTATORS ARRIVE · THE BUCHENWALD TRIAL OPENS, " + AP), ("T12", 84.0, 117.5, "THE COURTROOM · " + AP)],
  "oath":   [("T12", 124.0, 167.5, "THE COURT IS SWORN IN · " + AP)],
  "bench":  [("T12", 210.0, 233.5, "THE AMERICAN JUDGES · " + AP), ("T12", 324.0, 341.5, "THE AMERICAN JUDGES · " + AP)],
  "deft":   [("T12", 58.0, 80.0, "DEFENCE COUNSEL · " + AP), ("T12", 168.0, 209.5, "THE DEFENCE TABLES · " + AP), ("T12", 366.0, 383.5, "AN AMERICAN DEFENCE COUNSEL · " + AP)],
@@ -42,37 +45,37 @@ P = {
  "plead":  [("T12", 384.0, 419.5, "THE DEFENDANTS PLEAD · " + AP), ("T12", 480.0, 521.5, "THE DEFENDANTS PLEAD · " + AP)],
  "hide":   [("T12", 421.0, 450.5, "A DEFENDANT HIDES HIS FACE · " + AP)],
  "cwide":  [("T12", 522.0, 579.5, "THE COURTROOM · " + AP), ("T11", 216.0, 251.5, "THE COURTROOM · " + AP), ("T12", 240.0, 269.5, "THE COURTROOM · " + AP)],
- "cext":   [("T11", 186.0, 209.5, "THE DACHAU COURTHOUSE · " + AP)],
+ "cext":   [("T11", 187.3, 209.5, "THE DACHAU COURTHOUSE · " + AP)],
  "sentw":  [("WIF", 10.0, 19.1, "THE DACHAU COURTHOUSE · 14 AUGUST 1947" + WT), ("WIF", 31.5, 50.4, "THE SENTENCES ARE READ · " + AU + WT),
             ("WIF", 68.3, 72.0, "THE JUDGES · " + AU + WT)],
  "wald":   [("WIF", 28.7, 31.3, "JOSIAS, PRINCE OF WALDECK, HEARS HIS SENTENCE · " + AU + WT)],
  "xw":     [("WIF", 185.2, 195.6, "THE BUCHENWALD TRIAL · DACHAU, 1947" + WT), ("WIF", 200.0, 204.6, "THE BUCHENWALD TRIAL · DACHAU, 1947" + WT)],
- "denson": [("WIF", 205.8, 208.0, "WILLIAM DENSON, CHIEF PROSECUTOR · DACHAU, 1947" + WT)],
+ "denson": [("WIF", 206.4, 207.6, "WILLIAM DENSON, CHIEF PROSECUTOR · DACHAU, 1947" + WT)],
  "map":    [("WIF", 237.8, 246.4, "A MAP OF BUCHENWALD IN THE DACHAU COURTROOM · 1947" + WT)],
- "dwb":    [("DWB", 408.0, 431.5, "THE WAR CRIMES BRANCH, DACHAU · NOVEMBER 1945"), ("DWB", 432.0, 528.0, "SS PRISONERS ARRIVE FOR TRIAL · DACHAU, NOVEMBER 1945")],
+ "dwb":    [("DWB", 409.1, 431.5, "THE WAR CRIMES BRANCH, DACHAU · NOVEMBER 1945"), ("DWB", 432.0, 528.0, "SS PRISONERS ARRIVE FOR TRIAL · DACHAU, NOVEMBER 1945")],
  # --- Nuremberg
- "dodd":   [("DOD", 0.5, 87.5, "THE NUREMBERG TRIAL · 13 DECEMBER 1945"), ("DOD", 108.5, 150.5, "THE NUREMBERG TRIAL · 13 DECEMBER 1945"),
+ "dodd":   [("DOD", 1.75, 87.5, "THE NUREMBERG TRIAL · 13 DECEMBER 1945"), ("DOD", 108.5, 150.5, "THE NUREMBERG TRIAL · 13 DECEMBER 1945"),
             ("DOD", 207.0, 262.0, "THE NUREMBERG TRIAL · 13 DECEMBER 1945"), ("DOD", 300.0, 338.0, "THE NUREMBERG TRIAL · 13 DECEMBER 1945")],
  "ddock":  [("DOD", 341.0, 362.0, "THE DEFENDANTS AT NUREMBERG · 13 DECEMBER 1945")],
  "nur":    [("EN", 100.2, 111, "NUREMBERG · NOVEMBER 1945"), ("EN", 117.5, 128.5, "NUREMBERG · NOVEMBER 1945"), ("EN", 22.3, 27.7, "NUREMBERG · NOVEMBER 1945")],
  "palace": [("PJ", 300, 316, "US GUARDS AT THE PALACE OF JUSTICE · 1946"), ("PJ", 420, 470, "US GUARDS AT THE PALACE OF JUSTICE · 1946")],
  # --- Buchenwald, April 1945
- "gate":   [("BUC", 6.0, 17.0, "BUCHENWALD · APRIL 1945"), ("BUC", 17.5, 24.0, "THE CAMP GATE: \"JEDEM DAS SEINE\" · BUCHENWALD, APRIL 1945")],
- "surv":   [("BUC", 30.0, 45.5, "SURVIVORS · BUCHENWALD, APRIL 1945"), ("I32", 6.0, 70.0, "SURVIVORS · BUCHENWALD, 26 APRIL 1945"), ("C1", 174.0, 330.0, "SURVIVORS · BUCHENWALD, 16 APRIL 1945"),
-            ("I32", 84.0, 120.0, "SURVIVORS · BUCHENWALD, 26 APRIL 1945"), ("BUC", 66.0, 95.5, "SURVIVORS · BUCHENWALD, APRIL 1945"), ("I32", 132.0, 240.0, "SURVIVORS · BUCHENWALD, 26 APRIL 1945"),
+ "gate":   [("BUC", 8.6, 17.0, "BUCHENWALD · APRIL 1945"), ("BUC", 17.5, 24.0, "THE CAMP GATE: \"JEDEM DAS SEINE\" · BUCHENWALD, APRIL 1945")],
+ "surv":   [("BUC", 30.0, 45.5, "SURVIVORS · BUCHENWALD, APRIL 1945"), ("I32", 7.5, 70.0, "SURVIVORS · BUCHENWALD, 26 APRIL 1945"), ("C1", 174.0, 330.0, "SURVIVORS · BUCHENWALD, 16 APRIL 1945"),
+            ("I32", 84.0, 120.0, "SURVIVORS · BUCHENWALD, 26 APRIL 1945"), ("BUC", 68.5, 95.5, "SURVIVORS · BUCHENWALD, APRIL 1945"), ("I32", 132.0, 240.0, "SURVIVORS · BUCHENWALD, 26 APRIL 1945"),
             ("I32", 246.0, 450.0, "SURVIVORS · BUCHENWALD, 26 APRIL 1945"), ("I32", 492.0, 650.0, "SURVIVORS · BUCHENWALD, 26 APRIL 1945"), ("B64", 234.0, 262.0, "YOUNG SURVIVORS · BUCHENWALD, APRIL 1945")],
  "camp":   [("B64", 60.0, 100.0, "THE ROLL-CALL SQUARE · BUCHENWALD, APRIL 1945"), ("B64", 294.0, 305.5, "A WATCHTOWER · BUCHENWALD, APRIL 1945"),
-            ("C1", 6.0, 46.0, "THE ROLL-CALL SQUARE · BUCHENWALD, 16 APRIL 1945"), ("C1", 354.0, 390.0, "BUCHENWALD · BUCHENWALD, 16 APRIL 1945"), ("B64", 0.5, 40.0, "SURVIVORS LEAVE FOR HOME · BUCHENWALD, APRIL 1945")],
- "memo":   [("B64", 144.0, 162.0, "THE PRISONERS' MEMORIAL TO 51,000 DEAD · BUCHENWALD, APRIL 1945"), ("I32", 474.0, 486.0, "THE PRISONERS' MEMORIAL · BUCHENWALD, 26 APRIL 1945")],
+            ("C1", 6.8, 46.0, "THE ROLL-CALL SQUARE · BUCHENWALD, 16 APRIL 1945"), ("C1", 354.0, 390.0, "BUCHENWALD · BUCHENWALD, 16 APRIL 1945"), ("B64", 0.5, 40.0, "SURVIVORS LEAVE FOR HOME · BUCHENWALD, APRIL 1945")],
+ "memo":   [("B64", 145.5, 162.0, "THE PRISONERS' MEMORIAL TO 51,000 DEAD · BUCHENWALD, APRIL 1945"), ("I32", 474.0, 486.0, "THE PRISONERS' MEMORIAL · BUCHENWALD, 26 APRIL 1945")],
  "lamp":   [("C1", 456.0, 503.0, "A LAMPSHADE ON THE EXHIBIT TABLE · BUCHENWALD, 16 APRIL 1945")],
- "sen":    [("S41", 0.5, 58.0, "US SENATORS AND CONGRESSMEN AT BUCHENWALD · 24 APRIL 1945"), ("S41", 120.0, 240.0, "THE CONGRESSIONAL GROUP · WEIMAR, 24 APRIL 1945")],
+ "sen":    [("S41", 2.4, 58.0, "US SENATORS AND CONGRESSMEN AT BUCHENWALD · 24 APRIL 1945"), ("S41", 120.0, 240.0, "THE CONGRESSIONAL GROUP · WEIMAR, 24 APRIL 1945")],
  "bunker": [("D96", 0.5, 35.5, "THE PRISON FOR DEFENDANTS · DACHAU, MAY 1946"), ("D96", 42.0, 58.0, "PRISONERS IN THE YARD · DACHAU, MAY 1946"),
-            ("D96", 66.0, 110.0, "THE CELL BLOCK · DACHAU, MAY 1946"), ("D96", 146.0, 160.0, "THE CELL BLOCK · DACHAU, MAY 1946")],
- "wei":    [("WEI", 72.0, 113.5, "WEIMAR CIVILIANS MARCHED TO BUCHENWALD · 16 APRIL 1945"), ("WEI", 120.0, 197.5, "WEIMAR CIVILIANS AT BUCHENWALD · 16 APRIL 1945"),
-            ("WEI", 342.0, 401.5, "WEIMAR CIVILIANS LEAVE BUCHENWALD · 16 APRIL 1945")],
- "weif":   [("C1", 552.0, 830.0, "WEIMAR CIVILIANS · BUCHENWALD, 16 APRIL 1945"), ("C1", 918.0, 1010.0, "WEIMAR CIVILIANS · BUCHENWALD, 16 APRIL 1945"), ("C1", 396.0, 450.0, "WEIMAR CIVILIANS LINE UP · BUCHENWALD, 16 APRIL 1945"), ("WEI", 204.0, 263.5, "WEIMAR CIVILIANS AT BUCHENWALD · 16 APRIL 1945"), ("BUC", 204.0, 250.0, "GERMAN CIVILIANS AT BUCHENWALD · APRIL 1945"),
+            ("D96", 66.0, 110.0, "THE CELL BLOCK · DACHAU, MAY 1946"), ("D96", 150.7, 158.3, "THE CELL BLOCK · DACHAU, MAY 1946")],
+ "wei":    [("WEI", 73.8, 113.5, "WEIMAR CIVILIANS MARCHED TO BUCHENWALD · 16 APRIL 1945"), ("WEI", 120.0, 197.5, "WEIMAR CIVILIANS AT BUCHENWALD · 16 APRIL 1945"),
+            ("WEI", 342.5, 401.5, "WEIMAR CIVILIANS LEAVE BUCHENWALD · 16 APRIL 1945")],
+ "weif":   [("C1", 558.2, 830.0, "WEIMAR CIVILIANS · BUCHENWALD, 16 APRIL 1945"), ("C1", 918.0, 1010.0, "WEIMAR CIVILIANS · BUCHENWALD, 16 APRIL 1945"), ("C1", 396.0, 450.0, "WEIMAR CIVILIANS LINE UP · BUCHENWALD, 16 APRIL 1945"), ("WEI", 206.3, 263.5, "WEIMAR CIVILIANS AT BUCHENWALD · 16 APRIL 1945"), ("BUC", 206.0, 250.0, "GERMAN CIVILIANS AT BUCHENWALD · APRIL 1945"),
             ("BUC", 300.0, 318.0, "GERMAN CIVILIANS AT BUCHENWALD · APRIL 1945")],
- "dachau": [("BUC", 378.0, 419.5, "DACHAU · APRIL 1945"), ("BUC", 438.0, 455.5, "DACHAU SURVIVORS · APRIL 1945")],
+ "dachau": [("BUC", 379.1, 419.5, "DACHAU · APRIL 1945"), ("BUC", 438.0, 455.5, "DACHAU SURVIVORS · APRIL 1945")],
  # --- occupation and after
  "acc":    [("ACC", 6.0, 58.0, "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"), ("ACC", 72.0, 118.0, "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"),
             ("ACC", 126.0, 178.0, "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945")],
@@ -81,7 +84,7 @@ P = {
  "wg":     rng("W215", 88.0, 250.0, "WEST GERMANY · 1949" + WT, 14),
  "town":   [("BRE", 24.0, 34.5, "A WEST GERMAN TOWN · 1951")] + rng("BRE", 96.0, 136.0, "A WEST GERMAN TOWN · 1951", 10)
            + rng("BRE", 150.0, 262.0, "A WEST GERMAN TOWN · 1951", 10),
- "g59":    [("G59", 30.0, 48.0, "WEST GERMANY · 1959 (US ARMY FILM)")],
+ "g59":    [("G59", 33.9, 48.0, "WEST GERMANY · 1959 (US ARMY FILM)")],
 }
 NA = "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
 PHOTO = {  # key -> (file, cap, orig, sub)
@@ -275,7 +278,7 @@ def cut(name, src, t, use, seg, cropb=0.0):
         vf += ["scale=1280:-2", "format=gray", "format=yuv420p"]
         if seg > use + 0.05: vf.append(f"setpts={seg / use:.4f}*PTS")
         vf.append("fps=30")
-        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", src, "-t", f"{use:.3f}", "-an", "-vf", ",".join(vf),
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{t:.3f}", "-t", f"{use:.3f}", "-i", src, "-an", "-vf", ",".join(vf),
                         "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", p], check=True)
     w, h = map(int, subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", p]).decode().strip().split(","))
     return out, round(w / h, 3)
