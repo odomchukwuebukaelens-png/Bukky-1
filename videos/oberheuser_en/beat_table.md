@@ -1,0 +1,105 @@
+# Beat table: How Nazi Doctor Herta Oberheuser Became a Family Doctor
+
+| beat | start | shots | narration (start) | on screen |
+|---|---|---|---|---|
+| 0 | 0:00 | foot, foot, foot, foot, foot, foot | In the summer of 1958, in a small town near Kiel, in northern Germany,… | HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947 |
+| 1 | 0:26 | foot, foot, foot, foot | Birmingham, England. July 1958. At a meeting of the British Medical As… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951 |
+| 2 | 0:47 | foot, foot, foot | Within weeks, the interior ministry of Schleswig-Holstein moved to tak… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; THE WITNESS STAND · 8 APRIL 1947 |
+| 3 | 1:03 | foot, foot, foot | It was not the first time she had been named in public. Twelve years e… | THE COURTROOM · 20 DECEMBER 1946; A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946; A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946 |
+| 4 | 1:15 | foot, foot, foot, foot | Nuremberg, the ninth of December 1946. In the same Palace of Justice w… | NUREMBERG · NOVEMBER 1945; THE DOCTORS' TRIAL OPENS · DECEMBER 1946 (WELT IM FILM); THE JUDGES · 9 DECEMBER 1946; THE DOCK · 21 NOVEMBER 1946 |
+| 5 | 1:31 | foot, foot, foot, foot | As each name is called, the defendant stands. Karl Brandt, Hitler's pe… | THE DEFENDANTS STAND · ARRAIGNMENT, 21 NOVEMBER 1946; THE DEFENDANTS STAND · ARRAIGNMENT, 21 NOVEMBER 1946; THE DOCK · 9 DECEMBER 1946; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947 |
+| 6 | 1:47 | foot, num, foot, num, foot | Over the next nine months, this court will hear eighty-five witnesses … | THE COURTROOM · 21 NOVEMBER 1946; 85 WITNESSES; THE COURTROOM · DECEMBER 1946 (WELT IM FILM); ~1,500 DOCUMENTS; TELFORD TAYLOR OPENS THE CASE · 9 DECEMBER 1946 |
+| 7s0 | 2:03 | foot | [ORIGINAL SOUND] | TELFORD TAYLOR, CHIEF OF COUNSEL · 9 DECEMBER 1946 (ORIGINAL SOUND) |
+| 7 | 3:19 | foot, quote, foot | Later in that opening, Taylor came to the experiments at Ravensbrück. … | TELFORD TAYLOR · 9 DECEMBER 1946; ...consisted chiefly of utter neglect.…; THE DOCK · 9 DECEMBER 1946 |
+| 8 | 3:35 | foot, quote | He had one sentence for all of it. "These experiments were senseless, … | TELFORD TAYLOR, CHIEF OF COUNSEL · DOCTORS' TRIAL, 1946; These experiments were senseless, sadistic, and ut… |
+| 9 | 3:42 | foot, say, foot | Taylor's list of charges against her was short. Physician at the Raven… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; RAVENSBRÜCK · HOHENLYCHEN; THE DOCK · DOCTORS' TRIAL, 1946 |
+| 10 | 3:56 | foot, say, say, photo | She was born in Cologne in 1911. She qualified as a doctor at the Univ… | THE WITNESS STAND · 8 APRIL 1947; COLOGNE 1911 · BONN 1937; NAZI PARTY · AUGUST 1937; HERTA OBERHEUSER |
+| 11 | 4:13 | say, foot, num | In December 1940 she went to Ravensbrück. It was a concentration camp … | RAVENSBRÜCK · DECEMBER 1940; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; 29 YEARS OLD |
+| 12 | 4:26 | foot, say, foot, quote, foot | Among the prisoners were thousands of Polish women, many of them arres… | A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946; JADWIGA DZIDO · PHARMACY STUDENT, WARSAW; THE COURTROOM · 20 DECEMBER 1946; Never.…; A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946 |
+| 13 | 4:48 | foot, quote | Years later, in court, Dzido described the camp in 1942. "We were told… | A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946; ...nothing but numbers, that we had to forget that… |
+| 14 | 5:02 | say, foot, say | The reason went back to Prague. In May 1942, Reinhard Heydrich, one of… | PRAGUE · MAY 1942; KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947; 4 JUNE 1942: HEYDRICH DIES OF INFECTION |
+| 15 | 5:18 | foot, say | According to histories of Gebhardt's career, Himmler then suggested a … | KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947; TEST THE DRUGS ON PRISONERS |
+| 16 | 5:28 | foot, say, foot | That summer, Karl Gebhardt came to Ravensbrück with orders. He was to … | KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947; SULFANILAMIDES; KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947 |
+| 17 | 5:47 | say, num | The first report from the Ravensbrück trials is dated the twenty-ninth… | 29 AUGUST 1942; 36 WOMEN · 3 GROUPS OF 12 |
+| 18 | 5:58 | say, foot, say | The twenty-second of November 1942. A camp policewoman came to Dzido's… | 22 NOVEMBER 1942; A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946; EXECUTION? TRANSPORT? OPERATION? |
+| 19 | 6:14 | quote, foot | At the hospital, she told the court, "Dr. Oberheuser appeared and told… | Dr. Oberheuser appeared and told me to undress and…; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947 |
+| 20 | 6:28 | foot, quote | When she woke, her leg had been operated on. The dressings were change… | A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946; Yes... Very much.… |
+| 21 | 6:39 | foot, say, foot | The court later set out what Herta Oberheuser did in these experiments… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; SELECTED · EXAMINED · PREPARED · ASSISTED; THE WITNESS STAND · 8 APRIL 1947 |
+| 22 | 6:51 | quote, photo | And then the sentence that matters most. After each operation, the jud… | ...deliberately neglecting the patients so that th…; HERTA OBERHEUSER |
+| 23 | 7:04 | photo, foot, foot | Another survivor, Władysława Karolewska, told the court about one even… | WŁADYSŁAWA KAROLEWSKA ON THE WITNESS STAND; THE COURTROOM · 20 DECEMBER 1946; THE DOCK · 20 DECEMBER 1946 |
+| 24 | 7:23 | quote, foot, say | Oberheuser ordered them to get dressed and go to the dressing room. "B… | Being unable to walk, we had to hop on one leg.…; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; NO CHANGE OF DRESSING THAT DAY |
+| 25 | 7:38 | say, num, foot, say | The prisoners had a name for the women used in the experiments. They c… | "THE RABBITS"; 74 POLISH WOMEN · 1 GERMAN · 1 UKRAINIAN; THE PROSECUTION PRESENTS ITS CASE · 10 DECEMBER 1946; NONE OF THEM VOLUNTEERED |
+| 26 | 7:58 | photo, quote | Maria Broel-Plater described the nights after her operation. "My leg p… | DR. LEO ALEXANDER AND MARIA BROEL-PLATER; At night we were all alone without any care. I hea… |
+| 27 | 8:15 | foot, say, foot | According to the prosecution, the women were often given no medicine a… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; NO MEDICINE · NO MORPHINE; THE DOCK · DOCTORS' TRIAL, 1946 |
+| 28 | 8:29 | say, say, say | At least five of them died as a result of the operations. The prosecut… | WERONIKA KRASKA · KAZIMIERA KUROWSKA, 23; ANIELA LEFANOWICZ · ZOFIA KIECOL; ALFREDA PRUS, 21 |
+| 29 | 8:43 | foot, say, say, foot | Maria Kuśmierczuk was infected in the same series as three of them. Sh… | A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946; MARIA KUŚMIERCZUK; OCTOBER 1942 → JUNE 1944; THE COURTROOM · DECEMBER 1946 |
+| 30 | 9:02 | foot, quote | The X-ray technician Sofia Maczka watched Kazimiera Kurowska die. From… | THE PROSECUTION PRESENTS ITS CASE · 10 DECEMBER 1946; ...an immediate amputation would have saved her li… |
+| 31 | 9:18 | num | Six more of the women were shot later, after they had survived the ope… | 6 SURVIVORS SHOT LATER |
+| 32 | 9:23 | say, foot, say | A second series of operations went further. Pieces of bone, muscle and… | BONE · MUSCLE · NERVE; THE DOCK · 9 DECEMBER 1946; KRYSTINA DABSKA |
+| 33 | 9:42 | foot, quote | Maczka saw that bone had been taken from both of Dabska's legs, with t… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; That is just what we want to check.… |
+| 34 | 10:00 | say, num, foot | In May 1943, at a conference of army medical consultants at the Milita… | BERLIN · MAY 1943; 75 EXPERIMENTED ON · 3 DEAD; THE COURTROOM · 5 MARCH 1947 |
+| 35 | 10:18 | foot, say | Karl Brandt, Hitler's own doctor, was in the room. The court found no … | THE DOCK · 21 NOVEMBER 1946; NO OBJECTION |
+| 36 | 10:26 | say, foot, say | The conference did not even adopt the results. The army's medical dire… | RESULTS NOT ADOPTED; THE COURTROOM · DOCTORS' TRIAL, 1946; "ENTIRELY UNNECESSARY" |
+| 37 | 10:44 | say, foot, quote | The women in Ravensbrück did not know any of this. In August 1943, whe… | AUGUST 1943 · THE WOMEN REFUSE; A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946; Death is victory. You must suffer for it and you w… |
+| 38 | 11:06 | foot, say, foot | By then Herta Oberheuser was gone. In June 1943 she had left Ravensbrü… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; HOHENLYCHEN · JUNE 1943; THE WITNESS STAND · 8 APRIL 1947 |
+| 39 | 11:20 | foot, foot, say | Dorothea Binz, the guard who told the women that death was victory, wa… | THE RAVENSBRÜCK TRIAL, HAMBURG · 1947 (WELT IM FILM); THE RAVENSBRÜCK TRIAL, HAMBURG · 1947 (WELT IM FILM); HANGED · 2 MAY 1947 |
+| 40 | 11:35 | foot, photo | Then the war ended. And in December 1946, four of the rabbits came to … | US GUARDS AT THE PALACE OF JUSTICE · 1946; POLISH SURVIVORS ARRIVE IN NUREMBERG |
+| 41 | 11:49 | foot, foot, foot | The twentieth of December 1946. The American army cameras are running.… | THE COURTROOM · 20 DECEMBER 1946; A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946; THE COURTROOM · 20 DECEMBER 1946 |
+| 42 | 12:00 | foot | She walks across the courtroom, and stops in front of the defendants. … | A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946 |
+| 43 | 12:05 | foot, quote, foot, say | In the case of Jadwiga Dzido, the record of that day survives. "And wh… | THE DOCK · DECEMBER 1946; And who is that, Witness? — Dr. Oberheuser.…; THE DOCK · 20 DECEMBER 1946; "THE RECORD WILL SO SHOW" |
+| 44 | 12:18 | foot, quote, foot | Then the prosecutor asked her something else. When Dr. Oberheuser trea… | A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946; She was not bad.…; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947 |
+| 45 | 12:31 | foot, photo, foot | An American doctor, Leo Alexander, had examined the women's legs befor… | DR. LEO ALEXANDER AND A POLISH WITNESS · 20 DECEMBER 1946; DR. LEO ALEXANDER AND MARIA BROEL-PLATER; DR. LEO ALEXANDER AND A POLISH WITNESS · 20 DECEMBER 1946 |
+| 46 | 12:44 | foot, say, foot | The judges did not have to rely on words alone. They saw the women's i… | THE COURTROOM · DECEMBER 1946; PHOTOGRAPHS OF THE SCARS · ENTERED AS EVIDENCE; THE DOCK · 20 DECEMBER 1946 |
+| 47 | 12:54 | foot, foot | So the court had the survivors, the X-rays, the reports from Berlin. W… | THE BENCH · DOCTORS' TRIAL, 1946; THE WITNESS STAND · 8 APRIL 1947 |
+| 48 | 13:03 | foot, say, foot | But first, back to 1958. To the small town of Stocksee, in Schleswig-H… | A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; STOCKSEE · SCHLESWIG-HOLSTEIN; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951 |
+| 49 | 13:18 | foot, say, foot | The answer is that people had tried. According to a news report from J… | WEST GERMANY REBUILDS · 1949 (WELT IM FILM); 1957: A COURT THROWS OUT THE CASE; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951 |
+| 50 | 13:37 | foot, foot | Part of the answer is in what she said herself, under oath, in the wit… | THE WITNESS STAND · 8 APRIL 1947; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947 |
+| 51 | 13:45 | foot, quote, foot | The eighth of April 1947. Herta Oberheuser is in the witness stand. Sh… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; I have myself dispensed five or six injections.…; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947 |
+| 51s0 | 14:03 | foot | [ORIGINAL SOUND] | HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND) |
+| 52 | 14:32 | foot, say, foot | "No." That was her answer. The prosecutor pressed her. She had given i… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; "NEIN."; THE WITNESS STAND · 8 APRIL 1947 |
+| 53 | 14:45 | photo, quote | "I can only say," she told the court in German, "that in my case it wa… | HERTA OBERHEUSER; ...medical help for suffering patients in their de… |
+| 53s0 | 15:02 | foot | [ORIGINAL SOUND] | HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND) |
+| 54 | 15:35 | foot, say | Then the prosecutor tried a different door. Had she ever been given a … | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; A MEDAL? |
+| 54s0 | 15:42 | foot | [ORIGINAL SOUND] | HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND) |
+| 55 | 16:45 | foot, foot, quote, foot | She was not the only one who said it had all been done properly. On th… | KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947; THE COURTROOM · 5 MARCH 1947; ...more or less volunteers, condemned persons.…; KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947 |
+| 56 | 17:17 | foot, say, foot | At one point he called the women "more or less volunteers, condemned p… | KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947; NO TRIAL · NO CONSENT; THE DOCK · DOCTORS' TRIAL, 1946 |
+| 57 | 17:34 | foot, num, foot | He described how the first operations were done on three groups of twe… | KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947; 3 × 12 WOMEN IN THE FIRST OPERATIONS; KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947 |
+| 58 | 17:46 | photo, say, foot | Her own line, as histories of the trial summarise it, was harder. The … | HERTA OBERHEUSER; "THE POLISH UNDERGROUND"; THE DOCK · 19 JULY 1947 |
+| 59 | 17:58 | say, foot, foot | The evidence closed on the nineteenth of July 1947, after a hundred an… | 19 JULY 1947 · DAY 139; THE DOCK · 19 JULY 1947; THE DOCK · 19 JULY 1947 |
+| 59s0 | 18:10 | foot | [ORIGINAL SOUND] | HERTA OBERHEUSER'S FINAL STATEMENT · 19 JULY 1947 (ORIGINAL SOUND) |
+| 60 | 18:58 | foot, quote, foot, quote, say | Four weeks later, on the twentieth of August 1947, the judges delivere… | THE JUDGES · 20 AUGUST 1947; The voluntary consent of the human subject is abso…; DEFENCE COUNSEL · 19 JULY 1947; It is a personal duty and responsibility...…; THE NUREMBERG CODE |
+| 61 | 19:34 | num, foot | Sixteen of the twenty-three were found guilty. Seven were sentenced to… | 16 GUILTY · 7 SENTENCED TO DEATH; THE COURTROOM · 20 AUGUST 1947 |
+| 62 | 19:43 | quote, photo, quote | On Herta Oberheuser, the judgment was plain. She "was thoroughly aware… | ...was thoroughly aware of the nature and purpose …; HERTA OBERHEUSER; ...personally committed atrocities...… |
+| 63 | 19:57 | foot, foot | Then, one at a time, the defendants were brought into the dock to hear… | A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947; A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947 |
+| 64 | 20:04 | foot, foot, foot | The sentences came one after another. On the American army's film of t… | A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947; WILHELM BEIGLBÖCK HEARS HIS SENTENCE · 20 AUGUST 1947; WILHELM BEIGLBÖCK HEARS HIS SENTENCE · 20 AUGUST 1947 |
+| 64s0 | 20:17 | foot | [ORIGINAL SOUND] | HERTA OBERHEUSER IS SENTENCED · 20 AUGUST 1947 (ORIGINAL SOUND) |
+| 65 | 20:53 | photo, num | Twenty years. On the twentieth of August 1947, that sounded like most … | HERTA OBERHEUSER HEARS HER SENTENCE; 20 YEARS |
+| 66 | 21:01 | num | Instead, she would serve five.… | 5 YEARS SERVED |
+| 67 | 21:05 | foot, foot, say | Landsberg prison, in Bavaria. This is where the Americans held the men… | LANDSBERG PRISON, BAVARIA · 1945; LANDSBERG PRISON, BAVARIA · 1945; 2 JUNE 1948: SEVEN HANGED |
+| 68 | 21:19 | foot, foot, foot | Herta Oberheuser stayed in her cell. And outside the walls, Germany wa… | LANDSBERG PRISON, BAVARIA · 1945; WEST GERMANY REBUILDS · 1949 (WELT IM FILM); WEST GERMANY REBUILDS · 1949 (WELT IM FILM) |
+| 69 | 21:33 | foot, say, foot | In West Germany, pressure grew to free the men at Landsberg. There wer… | THE AMERICAN HIGH COMMISSIONER IN WEST GERMANY · 1949 (WELT IM FILM); A PETITION FOR CLEMENCY; WEST GERMANY REBUILDS · 1949 (WELT IM FILM) |
+| 70 | 21:47 | say, foot, say | In January 1951, her sentence was cut in half, to ten years. In April … | JANUARY 1951: CUT TO 10 YEARS; WEST GERMANY REBUILDS · 1949 (WELT IM FILM); APRIL 1952: RELEASED |
+| 71 | 21:59 | foot, foot, say, foot | She went north, to Schleswig-Holstein, and opened a practice in Stocks… | A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; A FAMILY DOCTOR; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951 |
+| 72 | 22:12 | foot, say, foot, say | She was not the only one. Fritz Fischer, sentenced to life in the same… | THE DOCK · 9 DECEMBER 1946; FRITZ FISCHER: LIFE → 15 YEARS → FREE, 1954; WEST GERMANY REBUILDS · 1949 (WELT IM FILM); BOEHRINGER, INGELHEIM |
+| 73 | 22:31 | foot, say, foot | For six years, that is how it stayed. Former prisoners tried to have h… | A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; 1957: LICENCE CASE THROWN OUT; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951 |
+| 74 | 22:42 | foot, quote, foot | Then came July 1958, and the meeting in Birmingham. Eric Townsend's sp… | WEST GERMANY · 1959 (US ARMY FILM); ...a cynical affront to the ideals of the practice…; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951 |
+| 75 | 22:56 | say, foot, say | Its interior ministry announced that it had moved again to revoke her … | KIEL · 6 AUGUST 1958; HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; "THREE MERCY KILLINGS" |
+| 76 | 23:08 | foot, say | On the same day, former concentration camp prisoners demonstrated in W… | WEST GERMANY REBUILDS · 1949 (WELT IM FILM); CAMP SURVIVORS DEMONSTRATE |
+| 77 | 23:17 | say | On the thirteenth of August 1958, Herta Oberheuser lost her licence to… | 13 AUGUST 1958: LICENCE REVOKED |
+| 78 | 23:23 | photo, num | That same year, in December 1958, thirty-five of the women she had hel… | POLISH SURVIVORS ARRIVE IN NUREMBERG; 35 WOMEN BROUGHT TO THE US · DECEMBER 1958 |
+| 79 | 23:35 | say, foot, say | Who brought her down? The newspapers of that summer credit the protest… | BRITAIN'S PROTEST?; THE WITNESS STAND · 8 APRIL 1947; A SURVIVOR WHO RECOGNISED HER? |
+| 80 | 23:50 | foot, foot | Still to come: what a German court decided about her in 1960, and the … | THE COURTROOM · 21 NOVEMBER 1946; THE DOCK · 19 JULY 1947 |
+| 81 | 24:05 | say, foot, say | She appealed. For more than two years the case went through the courts… | DECEMBER 1960; WEST GERMANY · 1959 (US ARMY FILM); LICENCE STAYS REVOKED |
+| 82 | 24:22 | quote, foot | On the same day, the West German Medical Association made a declaratio… | ...unequivocally determined to express opposition …; WEST GERMANY REBUILDS · 1949 (WELT IM FILM) |
+| 83 | 24:38 | num, quote, foot | Thirteen years after the judgment, the German doctors' own association… | 13 YEARS AFTER THE JUDGMENT; ...avoid all unnecessary physical and mental suffe…; THE JUDGES · 20 AUGUST 1947 |
+| 84 | 25:04 | say, foot, say | The state justice ministry announced that it would prosecute her on ot… | THREE "MERCY" KILLINGS; THE WITNESS STAND · 8 APRIL 1947; NO RECORD OF A TRIAL FOUND |
+| 85 | 25:15 | say, foot | Two weeks later, on the twentieth of December 1960, the authorities or… | 20 DECEMBER 1960; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951 |
+| 86 | 25:25 | say, say | In July 1961, she gave up. She surrendered the title "doctor", and wit… | JULY 1961; SHE GIVES UP THE TITLE "DOCTOR" |
+| 87 | 25:32 | foot, say | She lived for another seventeen years. Herta Oberheuser died on the tw… | A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; DIED 24 JANUARY 1978 · LINZ AM RHEIN |
+| 88 | 25:42 | foot, foot | Jadwiga Dzido, the pharmacy student from Warsaw, had been twenty-four … | A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946; THE COURTROOM · DECEMBER 1946 |
+| 89 | 25:52 | foot, say | She went home to Warsaw, qualified as a pharmacist, and worked at the … | A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946; JADWIGA DZIDO · DIED WARSAW, DECEMBER 1985 |
+| 90 | 26:06 | photo, foot | The four Polish women who came to Nuremberg in December 1946 had been … | WŁADYSŁAWA KAROLEWSKA ON THE WITNESS STAND; THE DOCK · DECEMBER 1946 |
+| 91 | 26:15 | num, foot, say | Twenty years, cut to ten, served five. Then six years as a family doct… | 20 → 10 → 5 YEARS; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; LICENCE REVOKED · 1958 |
+| 92 | 26:24 | foot, say, foot | Today, more people may know her name from fiction than from the trial.… | HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947; "LILAC GIRLS"; THE DOCK · DOCTORS' TRIAL, 1946 |
+| 93 | 26:39 | say, photo, foot, say | Was that justice? The court in Nuremberg thought it had answered that … | WAS THAT JUSTICE?; HERTA OBERHEUSER HEARS HER SENTENCE; A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951; WHAT WOULD YOU HAVE DONE? |
+| 94 | 26:51 | foot, foot, quote, foot | In the camp, the Polish women were told they would never get out. Four… | A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946; A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946; Dr. Oberheuser.…; HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947 |
