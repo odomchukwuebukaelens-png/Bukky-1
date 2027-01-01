@@ -1,9 +1,9 @@
-# YouTube upload: How Nazi Doctor Herta Oberheuser Became a Family Doctor
+# YouTube upload: How Nazi Killer Doctor Herta Oberheuser Shockingly Went Back to Treating Normal Patients
 
 ## Title
-How Nazi Doctor Herta Oberheuser Became a Family Doctor
+How Nazi Killer Doctor Herta Oberheuser Shockingly Went Back to Treating Normal Patients
 
-(55 characters. On mobile the name and "Became a Family Doctor" show; the paradox is in the title itself.)
+(88 characters, under YouTube's 100 limit. On mobile about the first 60-70 characters show: "How Nazi Killer Doctor Herta Oberheuser Shockingly Went Back..." still carries the villain, the name and the twist. "Killer" is supported: she admitted giving five or six injections after which prisoners died, and the video shows it.)
 
 ## Thumbnail
 thumbnail.jpg: Herta Oberheuser in the dock hearing her sentence (US Army Signal Corps photo, 20 August 1947, USHMM pa1040824, public domain), "20 YEARS" struck through in red, "SHE SERVED 5" in yellow. Face on the right and figures on the left: a new layout for the channel (the Hess video had the face on the left and words on the right). Checked at 168x94 and in greyscale. Every word is sourced: sentence 20 years (judgment), released April 1952 after about five years.

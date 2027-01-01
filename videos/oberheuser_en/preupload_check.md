@@ -1,4 +1,4 @@
-# Pre-upload check: How Nazi Doctor Herta Oberheuser Became a Family Doctor
+# Pre-upload check: How Nazi Killer Doctor Herta Oberheuser Shockingly Went Back to Treating Normal Patients
 
 Checked against `pre-upload-checklist.md`. PASS = ticked, FAIL = fix before upload, UNKNOWN = only you can check, FLAG = passes but worth a look.
 
@@ -37,7 +37,7 @@ Checked against `pre-upload-checklist.md`. PASS = ticked, FAIL = fix before uplo
 ## 5. Policy and copyright
 | item | result | note |
 |---|---|---|
-| Nothing misleading or clickbait | PASS | Title and thumbnail claims (20-year sentence, served 5, later a family doctor) are in the judgment and the 1958 news reports. |
+| Nothing misleading or clickbait | PASS | Title and thumbnail claims ("killer": she admitted five or six injections after which prisoners died; "went back to treating normal patients": her practice in Stocksee, 1952-58) are in the trial record and the 1958 news reports. |
 | Thumbnail uses no copyrighted characters or logos | PASS | Public-domain Signal Corps photo (USHMM pa1040824) plus our own text. |
 | No third-party trademarks as the main subject | PASS | Lilac Girls is mentioned once, as context. |
 | Medical topics framed as information | PASS | Historical; no graphic wound images or film are shown. |

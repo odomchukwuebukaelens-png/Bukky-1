@@ -89,6 +89,9 @@ Template 1 from your document (hook → setup → build → payoff → transitio
 5. **Subscribe call:** vary the wording and the placement (after the first payoff, not always at 0:50). Keep the logo, bell and click animation.
 6. **Length:** keep varying by at least 2 minutes (your rule). Vary the number of chapters too (6–12).
 7. **Title shape:** alternate "Why…", "How…", "The day…", "The letter that…" and statement titles.
+8. **House title frame (your rule, from the Oberheuser title):** "How Nazi Killer [role] [Full Name] Shockingly [twist]".
+   Name the villain as a Nazi, name what made them evil, weave the name in (no colon), add a word of shock, and end on the twist without revealing how it happened.
+   Up to about 90 characters is fine; the villain, the name and the start of the twist must sit in the first 60. Every word must be supported by the video.
 8. **Thumbnail layout:** never the same layout twice in a row. Follow your doc: one zoomed face, one concept, one highlight, 2–3 words that don't repeat the title, one bright accent (yellow or red on dark), and test at 168×94 and in greyscale.
 
 ### Tracker (fill in each video)
