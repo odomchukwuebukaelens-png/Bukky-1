@@ -1,2891 +1,4007 @@
 {
- "total": 1627.084,
+ "total": 1823.095,
  "vo": "audio/vo.mp3",
  "scenes": [
   {
    "id": "0a",
    "start": 0.0,
-   "dur": 4.403,
+   "dur": 2.992,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947"
+    "tag": "ILSE KOCH HEARS HER SENTENCE · DACHAU, 14 AUGUST 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_000a_S81_620_5b038753.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_000a_WIF_506_67c43545.mp4",
+   "aspect": 1.471
   },
   {
    "id": "0b",
-   "start": 4.403,
-   "dur": 4.403,
+   "start": 2.992,
+   "dur": 2.992,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "OCCUPATION OFFICIALS SIGN · BERLIN, DECEMBER 1945"
    },
-   "media": "media/clips/ob_000b_BRE_240_d06b2b00.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_000b_ACC_2460_863cc2a5.mp4",
+   "aspect": 1.471
   },
   {
    "id": "0c",
-   "start": 8.807,
-   "dur": 4.403,
+   "start": 5.983,
+   "dur": 2.992,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "ILSE KOCH PLEADS NOT GUILTY · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_000c_S15_600_62984d82.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_000c_T12_4560_053db842.mp4",
+   "aspect": 1.455
   },
   {
    "id": "0d",
-   "start": 13.21,
-   "dur": 4.403,
+   "start": 8.975,
+   "dur": 2.992,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "media": "media/clips/ob_000d_BRE_960_22bfde5e.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_000d_ACC_60_31c8938f.mp4",
+   "aspect": 1.471
   },
   {
    "id": "0e",
-   "start": 17.613,
-   "dur": 4.403,
+   "start": 11.967,
+   "dur": 2.992,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947"
+    "tag": "ILSE KOCH HEARS HER SENTENCE · DACHAU, 14 AUGUST 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_000e_S81_1080_0ca37947.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_000e_WIF_537_94f9fbbb.mp4",
+   "aspect": 1.471
   },
   {
    "id": "0f",
-   "start": 22.017,
-   "dur": 4.403,
+   "start": 14.958,
+   "dur": 2.992,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "OCCUPATION OFFICIALS SIGN · BERLIN, DECEMBER 1945"
    },
-   "media": "media/clips/ob_000f_S15_1346_8c49ee99.mp4",
-   "aspect": 1.465
+   "media": "media/clips/ko_000f_ACC_2491_19fea627.mp4",
+   "aspect": 1.468
   },
   {
    "id": "1a",
-   "start": 26.42,
-   "dur": 5.237,
+   "start": 17.95,
+   "dur": 2.666,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "ILSE KOCH IN THE DOCK · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_001a_S15_5_590711a2.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_001a_T11_3835_dfe15085.mp4",
+   "aspect": 1.448
   },
   {
    "id": "1b",
-   "start": 31.657,
-   "dur": 5.237,
+   "start": 20.616,
+   "dur": 2.666,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "ILSE KOCH ON THE WITNESS STAND · DACHAU, 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_001b_BRE_1060_e774ecd4.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_001b_WIF_1958_74f199e1.mp4",
+   "aspect": 1.468
   },
   {
    "id": "1c",
-   "start": 36.895,
-   "dur": 5.237,
+   "start": 23.283,
+   "dur": 2.666,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE DACHAU COURTHOUSE · 14 AUGUST 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_001c_S15_3360_cde03ffa.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_001c_WIF_100_19c967de.mp4",
+   "aspect": 1.471
   },
   {
    "id": "1d",
-   "start": 42.132,
-   "dur": 5.237,
+   "start": 25.949,
+   "dur": 2.666,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "ILSE KOCH IS CROSS-EXAMINED · DACHAU, 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_001d_BRE_1160_30b6a147.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_001d_WIF_2286_8b447459.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "1e",
+   "start": 28.615,
+   "dur": 3.555,
+   "type": "photo",
+   "params": {
+    "cap": "ILSE KOCH LEAVES THE COURTROOM",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)",
+    "closeup": "1"
+   },
+   "media": "media/photos/ko_pface.jpg",
+   "aspect": 0.816
   },
   {
    "id": "2a",
-   "start": 47.37,
-   "dur": 5.293,
+   "start": 32.17,
+   "dur": 4.145,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "media": "media/clips/ob_002a_S15_2880_86bb5a3e.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_002a_ACC_720_a04fa758.mp4",
+   "aspect": 1.471
   },
   {
    "id": "2b",
-   "start": 52.663,
-   "dur": 5.293,
+   "start": 36.315,
+   "dur": 4.145,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "SURVIVORS · BUCHENWALD, APRIL 1945"
    },
-   "media": "media/clips/ob_002b_BRE_1260_bbc1516d.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_002b_BUC_300_42ae5550.mp4",
+   "aspect": 1.455
   },
   {
    "id": "2c",
-   "start": 57.957,
-   "dur": 5.293,
+   "start": 40.46,
+   "dur": 4.145,
    "type": "foot",
    "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_002c_S15_3720_8cc4ea66.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_002c_T12_5220_42ac8810.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "2d",
+   "start": 44.605,
+   "dur": 4.145,
+   "type": "foot",
+   "params": {
+    "tag": "ILSE KOCH ON THE WITNESS STAND · DACHAU, 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_002d_WIF_2139_6ed47c8d.mp4",
+   "aspect": 1.471
   },
   {
    "id": "3a",
-   "start": 63.25,
-   "dur": 4.147,
+   "start": 48.75,
+   "dur": 3.603,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · 20 DECEMBER 1946"
+    "tag": "THE AMERICAN JUDGES · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_003a_S06_5_08b5072a.mp4",
+   "media": "media/clips/ko_003a_T12_2100_be04ce3c.mp4",
    "aspect": 1.455
   },
   {
    "id": "3b",
-   "start": 67.397,
-   "dur": 4.147,
+   "start": 52.353,
+   "dur": 3.603,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+    "tag": "THE SENTENCES ARE READ · DACHAU, 14 AUGUST 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_003b_S06_360_e36b0678.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_003b_WIF_315_6e2be54a.mp4",
+   "aspect": 1.471
   },
   {
    "id": "3c",
-   "start": 71.543,
-   "dur": 4.147,
+   "start": 55.955,
+   "dur": 2.522,
    "type": "foot",
    "params": {
-    "tag": "A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946"
+    "tag": "WILLIAM DENSON, CHIEF PROSECUTOR · DACHAU, 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_003c_S06_1740_c56cb147.mp4",
+   "media": "media/clips/ko_003c_WIF_2058_703c9926.mp4",
    "aspect": 1.465
   },
   {
-   "id": "4a",
-   "start": 75.69,
-   "dur": 3.855,
+   "id": "3d",
+   "start": 58.477,
+   "dur": 3.603,
    "type": "foot",
    "params": {
-    "tag": "NUREMBERG · NOVEMBER 1945"
+    "tag": "THE BUCHENWALD TRIAL · DACHAU, 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_004a_EN_1002_ee3338ee.mp4",
-   "aspect": 1.28
+   "media": "media/clips/ko_003d_WIF_1852_c2765671.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "4a",
+   "start": 62.08,
+   "dur": 4.46,
+   "type": "foot",
+   "params": {
+    "tag": "DEFENCE COUNSEL · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_004a_T12_580_3e9ef60b.mp4",
+   "aspect": 1.448
   },
   {
    "id": "4b",
-   "start": 79.545,
-   "dur": 3.855,
-   "type": "foot",
+   "start": 66.54,
+   "dur": 6.69,
+   "type": "quote",
    "params": {
-    "tag": "THE DOCTORS' TRIAL OPENS · DECEMBER 1946 (WELT IM FILM)"
-   },
-   "media": "media/clips/ob_004b_S21_180_2165f78b.mp4",
-   "aspect": 1.419
+    "text": "I am completely responsible and I stand on my conscience and before my God.",
+    "who": "Lt. Col. Cleo E. Straight, review board, September 1948 (as reported by the Jewish Telegraphic Agency)"
+   }
   },
   {
    "id": "4c",
-   "start": 83.4,
-   "dur": 3.855,
+   "start": 73.23,
+   "dur": 4.46,
    "type": "foot",
    "params": {
-    "tag": "THE JUDGES · 9 DECEMBER 1946"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_004c_S20_80_3e1b418d.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "4d",
-   "start": 87.255,
-   "dur": 3.855,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK · 21 NOVEMBER 1946"
-   },
-   "media": "media/clips/ob_004d_S84_5_0e13cb52.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_004c_T11_2160_584eea5b.mp4",
+   "aspect": 1.455
   },
   {
    "id": "5a",
-   "start": 91.11,
-   "dur": 4.15,
+   "start": 77.69,
+   "dur": 3.155,
    "type": "foot",
    "params": {
-    "tag": "THE DEFENDANTS STAND · ARRAIGNMENT, 21 NOVEMBER 1946"
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
    },
-   "media": "media/clips/ob_005a_S84_240_1292a0b6.mp4",
+   "media": "media/clips/ko_005a_I32_60_1a09771e.mp4",
    "aspect": 1.458
   },
   {
    "id": "5b",
-   "start": 95.26,
-   "dur": 4.15,
+   "start": 80.845,
+   "dur": 3.155,
    "type": "foot",
    "params": {
-    "tag": "THE DEFENDANTS STAND · ARRAIGNMENT, 21 NOVEMBER 1946"
+    "tag": "WEIMAR CIVILIANS · BUCHENWALD, 16 APRIL 1945"
    },
-   "media": "media/clips/ob_005b_S84_410_dc5cb315.mp4",
+   "media": "media/clips/ko_005b_C1_5520_d755e9d8.mp4",
    "aspect": 1.458
   },
   {
    "id": "5c",
-   "start": 99.41,
-   "dur": 4.15,
+   "start": 84.0,
+   "dur": 3.155,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 9 DECEMBER 1946"
+    "tag": "THE DEFENCE TABLES · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_005c_S20_720_00b89260.mp4",
-   "aspect": 1.485
+   "media": "media/clips/ko_005c_T12_1680_f9188a8f.mp4",
+   "aspect": 1.448
   },
   {
    "id": "5d",
-   "start": 103.561,
-   "dur": 4.15,
+   "start": 87.155,
+   "dur": 3.155,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE AMERICAN JUDGES · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_005d_S15_2580_a5be2a19.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_005d_T12_3240_4f34915d.mp4",
+   "aspect": 1.455
   },
   {
    "id": "6a",
-   "start": 107.711,
-   "dur": 3.08,
+   "start": 90.31,
+   "dur": 4.076,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · 21 NOVEMBER 1946"
+    "tag": "THE DACHAU COURTHOUSE · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_006a_S84_2700_39279f22.mp4",
+   "media": "media/clips/ko_006a_T11_1860_dea80497.mp4",
    "aspect": 1.458
   },
   {
    "id": "6b",
-   "start": 110.791,
-   "dur": 3.08,
-   "type": "num",
+   "start": 94.386,
+   "dur": 4.076,
+   "type": "foot",
    "params": {
-    "n": "85",
-    "s": "WITNESSES"
-   }
+    "tag": "SPECTATORS ARRIVE · THE BUCHENWALD TRIAL OPENS, DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_006b_T12_5_bed16d40.mp4",
+   "aspect": 1.455
   },
   {
    "id": "6c",
-   "start": 113.871,
-   "dur": 3.08,
+   "start": 98.462,
+   "dur": 4.076,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · DECEMBER 1946 (WELT IM FILM)"
+    "tag": "A DEFENDANT · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_006c_S21_1580_fa49d289.mp4",
-   "aspect": 1.478
+   "media": "media/clips/ko_006c_T12_2760_4166fe7a.mp4",
+   "aspect": 1.455
   },
   {
    "id": "6d",
-   "start": 116.951,
-   "dur": 3.08,
-   "type": "num",
+   "start": 102.538,
+   "dur": 4.076,
+   "type": "foot",
    "params": {
-    "n": "~1,500",
-    "s": "DOCUMENTS"
-   }
+    "tag": "THE DEFENDANTS PLEAD · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_006d_T12_3840_b8083910.mp4",
+   "aspect": 1.448
   },
   {
    "id": "6e",
-   "start": 120.031,
-   "dur": 3.08,
-   "type": "foot",
+   "start": 106.614,
+   "dur": 4.076,
+   "type": "quote",
    "params": {
-    "tag": "TELFORD TAYLOR OPENS THE CASE · 9 DECEMBER 1946"
-   },
-   "media": "media/clips/ob_006e_S20_4280_f4e3c4d1.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "7s0",
-   "type": "foot",
-   "params": {
-    "tag": "TELFORD TAYLOR, CHIEF OF COUNSEL · 9 DECEMBER 1946 (ORIGINAL SOUND)"
-   },
-   "start": 123.111,
-   "dur": 76.0,
-   "media": "media/clips/ob_7s0_ad984eee.mp4",
-   "aspect": 1.478
+    "text": "...a creature from some other tortured world.",
+    "who": "William Denson, chief prosecutor, 1947"
+   }
   },
   {
    "id": "7a",
-   "start": 199.111,
-   "dur": 5.5,
-   "type": "foot",
+   "start": 110.69,
+   "dur": 4.305,
+   "type": "photo",
    "params": {
-    "tag": "TELFORD TAYLOR · 9 DECEMBER 1946"
+    "cap": "ILSE KOCH TESTIFIES",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
    },
-   "media": "media/clips/ob_007a_S20_4680_8a96ae3a.mp4",
-   "aspect": 1.485
+   "media": "media/photos/ko_ptest.jpg",
+   "aspect": 1.23
   },
   {
    "id": "7b",
-   "start": 204.611,
-   "dur": 5.5,
-   "type": "quote",
+   "start": 114.995,
+   "dur": 4.305,
+   "type": "foot",
    "params": {
-    "text": "...consisted chiefly of utter neglect.",
-    "who": "Telford Taylor, opening statement, 9 December 1946"
-   }
+    "tag": "THE DOCK · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_007b_T12_3000_8ccab77c.mp4",
+   "aspect": 1.448
   },
   {
    "id": "7c",
-   "start": 210.111,
-   "dur": 5.5,
+   "start": 119.3,
+   "dur": 4.305,
+   "type": "num",
+   "params": {
+    "n": "53,000",
+    "s": "DEAD IN BUCHENWALD (NEWSREEL FIGURE)"
+   }
+  },
+  {
+   "id": "7d",
+   "start": 123.605,
+   "dur": 4.305,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 9 DECEMBER 1946"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_007c_S20_1740_210039f6.mp4",
-   "aspect": 1.485
+   "media": "media/clips/ko_007d_T12_2400_c2ddfe9f.mp4",
+   "aspect": 1.448
   },
   {
    "id": "8a",
-   "start": 215.611,
-   "dur": 3.6,
+   "start": 127.91,
+   "dur": 3.9,
    "type": "foot",
    "params": {
-    "tag": "TELFORD TAYLOR, CHIEF OF COUNSEL · DOCTORS' TRIAL, 1946"
+    "tag": "THE JUDGES · DACHAU, 14 AUGUST 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_008a_S12_240_d8c90497.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_008a_WIF_683_97362d79.mp4",
+   "aspect": 1.471
   },
   {
    "id": "8b",
-   "start": 219.211,
-   "dur": 3.6,
-   "type": "quote",
+   "start": 131.81,
+   "dur": 3.9,
+   "type": "foot",
    "params": {
-    "text": "These experiments were senseless, sadistic, and utterly savage.",
-    "who": "Telford Taylor, opening statement, 9 December 1946"
-   }
+    "tag": "THE DACHAU COURTHOUSE · 14 AUGUST 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_008b_WIF_128_9d01fec2.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "8c",
+   "start": 135.71,
+   "dur": 3.9,
+   "type": "foot",
+   "params": {
+    "tag": "THE AMERICAN JUDGES · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_008c_T12_2137_fa382a6e.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "8s0",
+   "type": "foot",
+   "params": {
+    "tag": "THE BUCHENWALD VERDICT · DACHAU, 14 AUGUST 1947 (WELT IM FILM) (ORIGINAL SOUND)"
+   },
+   "start": 139.61,
+   "dur": 9.2,
+   "media": "media/clips/ko_8s0_54fe6ee6.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "8s1",
+   "type": "foot",
+   "params": {
+    "tag": "ILSE KOCH IS SENTENCED · DACHAU, 14 AUGUST 1947 (WELT IM FILM) (ORIGINAL SOUND)"
+   },
+   "start": 148.81,
+   "dur": 9.7,
+   "media": "media/clips/ko_8s1_7f019676.mp4",
+   "aspect": 1.471
   },
   {
    "id": "9a",
-   "start": 222.811,
-   "dur": 4.929,
+   "start": 158.51,
+   "dur": 3.848,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "JOSIAS, PRINCE OF WALDECK, HEARS HIS SENTENCE · DACHAU, 14 AUGUST 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_009a_S15_645_c7b06012.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_009a_WIF_287_5b282bdf.mp4",
+   "aspect": 1.468
   },
   {
    "id": "9b",
-   "start": 227.74,
-   "dur": 3.943,
-   "type": "say",
+   "start": 162.357,
+   "dur": 3.848,
+   "type": "photo",
    "params": {
-    "t": "RAVENSBRÜCK · HOHENLYCHEN"
-   }
+    "cap": "THE 31 BUCHENWALD DEFENDANTS ON THE DAY OF SENTENCING",
+    "orig": "Dachau, August 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
+   },
+   "media": "media/photos/ko_p31.jpg",
+   "aspect": 1.262
   },
   {
    "id": "9c",
-   "start": 231.682,
-   "dur": 4.929,
+   "start": 166.205,
+   "dur": 3.848,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · DOCTORS' TRIAL, 1946"
+    "tag": "ILSE KOCH PLEADS NOT GUILTY · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_009c_S12_1980_af7261cb.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_009c_T12_4591_7a3bd546.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "9d",
+   "start": 170.052,
+   "dur": 3.848,
+   "type": "foot",
+   "params": {
+    "tag": "THE SENTENCES ARE READ · DACHAU, 14 AUGUST 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_009d_WIF_352_3f456ba4.mp4",
+   "aspect": 1.471
   },
   {
    "id": "10a",
-   "start": 236.611,
-   "dur": 4.817,
-   "type": "foot",
+   "start": 173.9,
+   "dur": 6.0,
+   "type": "photo",
    "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+    "cap": "ILSE KOCH LEAVES THE COURTROOM",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)",
+    "closeup": "1"
    },
-   "media": "media/clips/ob_010a_S15_3120_ec9b028d.mp4",
-   "aspect": 1.458
+   "media": "media/photos/ko_pface.jpg",
+   "aspect": 0.816
   },
   {
    "id": "10b",
-   "start": 241.428,
-   "dur": 3.853,
-   "type": "say",
+   "start": 179.9,
+   "dur": 6.0,
+   "type": "foot",
    "params": {
-    "t": "COLOGNE 1911 · BONN 1937"
-   }
+    "tag": "ILSE KOCH IN THE DOCK · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_010b_T11_3863_c59095a2.mp4",
+   "aspect": 1.448
   },
   {
    "id": "10c",
-   "start": 245.281,
-   "dur": 3.853,
+   "start": 185.9,
+   "dur": 4.8,
    "type": "say",
    "params": {
-    "t": "NAZI PARTY · AUGUST 1937"
+    "t": "NAZI PARTY · MAY 1932"
    }
   },
   {
    "id": "10d",
-   "start": 249.134,
-   "dur": 4.817,
-   "type": "photo",
+   "start": 190.7,
+   "dur": 6.0,
+   "type": "quote",
    "params": {
-    "cap": "HERTA OBERHEUSER",
-    "orig": "Nuremberg, 8 April 1947",
-    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
-    "closeup": "1"
-   },
-   "media": "media/photos/ob_s95.jpg",
-   "aspect": 1.481
+    "text": "...to serve the party with all my strength.",
+    "who": "Ilse Köhler's party oath, 1932 (Tomaz Jardim, The Ilse Koch Trial)"
+   }
   },
   {
    "id": "11a",
-   "start": 253.951,
-   "dur": 3.54,
-   "type": "say",
+   "start": 196.7,
+   "dur": 4.284,
+   "type": "foot",
    "params": {
-    "t": "RAVENSBRÜCK · DECEMBER 1940"
-   }
+    "tag": "ILSE KOCH IS CROSS-EXAMINED · DACHAU, 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_011a_WIF_2314_69092fbc.mp4",
+   "aspect": 1.471
   },
   {
    "id": "11b",
-   "start": 257.491,
-   "dur": 4.425,
-   "type": "foot",
+   "start": 200.984,
+   "dur": 3.427,
+   "type": "say",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
-   },
-   "media": "media/clips/ob_011b_S15_1391_81eea0a3.mp4",
-   "aspect": 1.465
+    "t": "KARL OTTO KOCH · SS"
+   }
   },
   {
    "id": "11c",
-   "start": 261.916,
-   "dur": 4.425,
-   "type": "num",
+   "start": 204.412,
+   "dur": 4.284,
+   "type": "foot",
    "params": {
-    "n": "29",
-    "s": "YEARS OLD"
-   }
+    "tag": "THE WAR CRIMES BRANCH, DACHAU · NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_011c_DWB_4080_7b297fe7.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "11d",
+   "start": 208.696,
+   "dur": 4.284,
+   "type": "foot",
+   "params": {
+    "tag": "SS PRISONERS ARRIVE FOR TRIAL · DACHAU, NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_011d_DWB_4320_8880a60f.mp4",
+   "aspect": 1.471
   },
   {
    "id": "12a",
-   "start": 266.341,
-   "dur": 4.685,
-   "type": "foot",
+   "start": 212.98,
+   "dur": 4.027,
+   "type": "say",
    "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
-   },
-   "media": "media/clips/ob_012a_S06_1440_d588bbbd.mp4",
-   "aspect": 1.455
+    "t": "25 MAY 1937 · SACHSENHAUSEN"
+   }
   },
   {
    "id": "12b",
-   "start": 271.026,
-   "dur": 3.748,
-   "type": "say",
+   "start": 217.007,
+   "dur": 5.033,
+   "type": "foot",
    "params": {
-    "t": "JADWIGA DZIDO · PHARMACY STUDENT, WARSAW"
-   }
+    "tag": "THE DEFENDANTS PLEAD · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_012b_T12_4800_a5a7556d.mp4",
+   "aspect": 1.448
   },
   {
    "id": "12c",
-   "start": 274.775,
-   "dur": 4.685,
-   "type": "foot",
+   "start": 222.04,
+   "dur": 4.027,
+   "type": "say",
    "params": {
-    "tag": "THE COURTROOM · 20 DECEMBER 1946"
-   },
-   "media": "media/clips/ob_012c_S06_900_2d945efa.mp4",
-   "aspect": 1.455
+    "t": "MIDNIGHT · TORCHES · 50+ SS MEN"
+   }
   },
   {
    "id": "12d",
-   "start": 279.46,
-   "dur": 4.685,
-   "type": "quote",
-   "params": {
-    "text": "Never.",
-    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946, asked if a German court had ever tried her"
-   }
-  },
-  {
-   "id": "12e",
-   "start": 284.146,
-   "dur": 4.685,
+   "start": 226.067,
+   "dur": 5.033,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+    "tag": "A DEFENDANT · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_012e_S06_402_2334d0af.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_012d_T12_3420_fc0840a9.mp4",
+   "aspect": 1.448
   },
   {
    "id": "13a",
-   "start": 288.831,
-   "dur": 6.76,
+   "start": 231.1,
+   "dur": 4.245,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+    "tag": "ILSE KOCH PLEADS NOT GUILTY · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_013a_S06_1488_57963d45.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_013a_T12_4631_adb5b928.mp4",
+   "aspect": 1.448
   },
   {
    "id": "13b",
-   "start": 295.591,
-   "dur": 6.76,
-   "type": "quote",
+   "start": 235.345,
+   "dur": 3.396,
+   "type": "say",
    "params": {
-    "text": "...nothing but numbers, that we had to forget that we were human beings.",
-    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946"
+    "t": "NO OFFICIAL POST"
    }
+  },
+  {
+   "id": "13c",
+   "start": 238.741,
+   "dur": 4.245,
+   "type": "photo",
+   "params": {
+    "cap": "ILSE KOCH TESTIFIES",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)",
+    "closeup": "1"
+   },
+   "media": "media/photos/ko_ptest.jpg",
+   "aspect": 1.23
+  },
+  {
+   "id": "13d",
+   "start": 242.985,
+   "dur": 4.245,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_013d_C1_1740_d6eb5092.mp4",
+   "aspect": 1.458
   },
   {
    "id": "14a",
-   "start": 302.351,
-   "dur": 4.935,
-   "type": "say",
+   "start": 247.23,
+   "dur": 5.015,
+   "type": "foot",
    "params": {
-    "t": "PRAGUE · MAY 1942"
-   }
+    "tag": "WEIMAR CIVILIANS MARCHED TO BUCHENWALD · 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_014a_WEI_720_31f1f9be.mp4",
+   "aspect": 1.458
   },
   {
    "id": "14b",
-   "start": 307.286,
-   "dur": 6.169,
+   "start": 252.245,
+   "dur": 5.015,
    "type": "foot",
    "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+    "tag": "WEIMAR CIVILIANS AT BUCHENWALD · 16 APRIL 1945"
    },
-   "media": "media/clips/ob_014b_S13_420_9eea9878.mp4",
+   "media": "media/clips/ko_014b_WEI_1200_2d30dc8f.mp4",
    "aspect": 1.458
   },
   {
    "id": "14c",
-   "start": 313.456,
-   "dur": 4.935,
-   "type": "say",
+   "start": 257.26,
+   "dur": 5.015,
+   "type": "foot",
    "params": {
-    "t": "4 JUNE 1942: HEYDRICH DIES OF INFECTION"
-   }
+    "tag": "THE ROLL-CALL SQUARE · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_014c_B64_600_63f1e77a.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "14d",
+   "start": 262.275,
+   "dur": 5.015,
+   "type": "foot",
+   "params": {
+    "tag": "A MAP OF BUCHENWALD IN THE DACHAU COURTROOM · 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_014d_WIF_2378_39d55c62.mp4",
+   "aspect": 1.471
   },
   {
    "id": "15a",
-   "start": 318.391,
-   "dur": 5.701,
+   "start": 267.29,
+   "dur": 4.692,
    "type": "foot",
    "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+    "tag": "A WATCHTOWER · BUCHENWALD, APRIL 1945"
    },
-   "media": "media/clips/ob_015a_S13_120_5b038799.mp4",
+   "media": "media/clips/ko_015a_B64_2940_54f7f842.mp4",
    "aspect": 1.458
   },
   {
    "id": "15b",
-   "start": 324.092,
-   "dur": 4.56,
-   "type": "say",
+   "start": 271.983,
+   "dur": 4.692,
+   "type": "foot",
    "params": {
-    "t": "TEST THE DRUGS ON PRISONERS"
-   }
+    "tag": "WEIMAR CIVILIANS LEAVE BUCHENWALD · 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_015b_WEI_3420_056b9e26.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "15c",
+   "start": 276.675,
+   "dur": 4.692,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_015c_I32_840_61e00141.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "15d",
+   "start": 281.368,
+   "dur": 4.692,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_015d_BUC_660_99d007cf.mp4",
+   "aspect": 1.458
   },
   {
    "id": "16a",
-   "start": 328.652,
-   "dur": 6.696,
+   "start": 286.06,
+   "dur": 5.408,
    "type": "foot",
    "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
    },
-   "media": "media/clips/ob_016a_S13_2280_f06543f1.mp4",
+   "media": "media/clips/ko_016a_I32_1320_d42be88d.mp4",
    "aspect": 1.458
   },
   {
    "id": "16b",
-   "start": 335.348,
-   "dur": 5.357,
-   "type": "say",
+   "start": 291.468,
+   "dur": 5.408,
+   "type": "foot",
    "params": {
-    "t": "SULFANILAMIDES"
-   }
+    "tag": "BUCHENWALD · APRIL 1945"
+   },
+   "media": "media/clips/ko_016b_BUC_60_173f18c7.mp4",
+   "aspect": 1.455
   },
   {
    "id": "16c",
-   "start": 340.706,
-   "dur": 6.696,
+   "start": 296.877,
+   "dur": 9.735,
+   "type": "quote",
+   "params": {
+    "text": "...the wife of the mass murderer Koch and four other SS officers' wives stood at the barbed wire fence and stared lewdly at the naked prisoners.",
+    "who": "Fritz Männchen, survivor, in The Buchenwald Report, 1945"
+   }
+  },
+  {
+   "id": "16d",
+   "start": 306.612,
+   "dur": 5.408,
    "type": "foot",
    "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
    },
-   "media": "media/clips/ob_016c_S13_900_e12a7b64.mp4",
+   "media": "media/clips/ko_016d_I32_2460_0856f8a6.mp4",
    "aspect": 1.458
   },
   {
    "id": "17a",
-   "start": 347.402,
-   "dur": 5.0,
-   "type": "say",
+   "start": 312.02,
+   "dur": 4.245,
+   "type": "foot",
    "params": {
-    "t": "29 AUGUST 1942"
-   }
+    "tag": "THE ROLL-CALL SQUARE · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_017a_C1_60_76c44fca.mp4",
+   "aspect": 1.458
   },
   {
    "id": "17b",
-   "start": 352.402,
-   "dur": 6.25,
-   "type": "num",
-   "params": {
-    "n": "36",
-    "s": "WOMEN · 3 GROUPS OF 12"
-   }
-  },
-  {
-   "id": "18a",
-   "start": 358.652,
-   "dur": 4.803,
+   "start": 316.265,
+   "dur": 3.396,
    "type": "say",
    "params": {
-    "t": "22 NOVEMBER 1942"
+    "t": "\"BATHS IN MADEIRA WINE\""
    }
   },
   {
-   "id": "18b",
-   "start": 363.455,
-   "dur": 6.004,
+   "id": "17c",
+   "start": 319.661,
+   "dur": 4.245,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
    },
-   "media": "media/clips/ob_018b_S06_451_0191a398.mp4",
+   "media": "media/clips/ko_017c_I32_4920_b111afb0.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "17d",
+   "start": 323.905,
+   "dur": 4.245,
+   "type": "foot",
+   "params": {
+    "tag": "YOUNG SURVIVORS · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_017d_B64_2340_30f3024e.mp4",
    "aspect": 1.455
   },
   {
-   "id": "18c",
-   "start": 369.459,
-   "dur": 4.803,
-   "type": "say",
+   "id": "18a",
+   "start": 328.15,
+   "dur": 4.32,
+   "type": "foot",
    "params": {
-    "t": "EXECUTION? TRANSPORT? OPERATION?"
+    "tag": "A MAP OF BUCHENWALD IN THE DACHAU COURTROOM · 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_018a_WIF_2429_a8f7f249.mp4",
+   "aspect": 1.468
+  },
+  {
+   "id": "18b",
+   "start": 332.47,
+   "dur": 4.32,
+   "type": "num",
+   "params": {
+    "n": "250,000+",
+    "s": "REICHSMARKS · A RIDING HALL"
    }
+  },
+  {
+   "id": "18c",
+   "start": 336.79,
+   "dur": 4.32,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_018c_BUC_342_65a12b2c.mp4",
+   "aspect": 1.458
   },
   {
    "id": "19a",
-   "start": 374.262,
-   "dur": 6.95,
-   "type": "quote",
+   "start": 341.11,
+   "dur": 4.286,
+   "type": "foot",
    "params": {
-    "text": "Dr. Oberheuser appeared and told me to undress and examined me.",
-    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946"
-   }
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_019a_I32_93_c08d160a.mp4",
+   "aspect": 1.458
   },
   {
    "id": "19b",
-   "start": 381.212,
-   "dur": 6.95,
+   "start": 345.396,
+   "dur": 3.429,
+   "type": "say",
+   "params": {
+    "t": "NO SALUTE → FLOGGED"
+   }
+  },
+  {
+   "id": "19c",
+   "start": 348.824,
+   "dur": 4.286,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "WEIMAR CIVILIANS · BUCHENWALD, 16 APRIL 1945"
    },
-   "media": "media/clips/ob_019b_S15_3413_d298dd97.mp4",
+   "media": "media/clips/ko_019c_C1_9180_0c468dca.mp4",
    "aspect": 1.458
   },
   {
    "id": "20a",
-   "start": 388.162,
-   "dur": 5.74,
+   "start": 353.11,
+   "dur": 4.953,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+    "tag": "ILSE KOCH IN THE DOCK · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_020a_S06_1557_1b3f4e3e.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_020a_T11_3924_5e178a36.mp4",
+   "aspect": 1.458
   },
   {
    "id": "20b",
-   "start": 393.902,
-   "dur": 5.74,
-   "type": "quote",
+   "start": 358.063,
+   "dur": 4.953,
+   "type": "foot",
    "params": {
-    "text": "Yes... Very much.",
-    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946"
+    "tag": "THE CAMP GATE: \"JEDEM DAS SEINE\" · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_020b_BUC_175_a11d2909.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "20c",
+   "start": 363.015,
+   "dur": 3.962,
+   "type": "say",
+   "params": {
+    "t": "DR. ERICH WAGNER · A DISSERTATION ON TATTOOS"
    }
   },
   {
-   "id": "21a",
-   "start": 399.642,
-   "dur": 4.25,
+   "id": "20d",
+   "start": 366.977,
+   "dur": 4.953,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "SURVIVORS · BUCHENWALD, 16 APRIL 1945"
    },
-   "media": "media/clips/ob_021a_S15_2934_2125af51.mp4",
+   "media": "media/clips/ko_020d_C1_1783_e7845688.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "21a",
+   "start": 371.93,
+   "dur": 4.58,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_021a_I32_888_1bb4c4ff.mp4",
    "aspect": 1.458
   },
   {
    "id": "21b",
-   "start": 403.892,
-   "dur": 3.4,
-   "type": "say",
+   "start": 376.51,
+   "dur": 4.58,
+   "type": "foot",
    "params": {
-    "t": "SELECTED · EXAMINED · PREPARED · ASSISTED"
-   }
+    "tag": "BUCHENWALD · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_021b_C1_3540_633db2ac.mp4",
+   "aspect": 1.458
   },
   {
    "id": "21c",
-   "start": 407.292,
-   "dur": 4.25,
+   "start": 381.09,
+   "dur": 4.58,
    "type": "foot",
    "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "SURVIVORS · BUCHENWALD, APRIL 1945"
    },
-   "media": "media/clips/ob_021c_S15_2700_c281df41.mp4",
+   "media": "media/clips/ko_021c_BUC_708_a1095feb.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "21d",
+   "start": 385.67,
+   "dur": 4.58,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS LEAVE FOR HOME · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_021d_B64_5_7cfd50f9.mp4",
    "aspect": 1.458
   },
   {
    "id": "22a",
-   "start": 411.542,
-   "dur": 8.258,
-   "type": "quote",
-   "params": {
-    "text": "...deliberately neglecting the patients so that the wounds which had been given the subjects would reach the maximum degree of infection.",
-    "who": "Judgment of Military Tribunal I, 20 August 1947"
-   }
-  },
-  {
-   "id": "22b",
-   "start": 419.8,
-   "dur": 5.162,
-   "type": "photo",
-   "params": {
-    "cap": "HERTA OBERHEUSER",
-    "orig": "Nuremberg, 8 April 1947",
-    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
-    "closeup": "1"
-   },
-   "media": "media/photos/ob_s300.jpg",
-   "aspect": 1.481
-  },
-  {
-   "id": "23a",
-   "start": 424.962,
-   "dur": 6.227,
-   "type": "photo",
-   "params": {
-    "cap": "WŁADYSŁAWA KAROLEWSKA ON THE WITNESS STAND",
-    "orig": "Nuremberg, December 1946",
-    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)"
-   },
-   "media": "media/photos/ob_pkar.jpg",
-   "aspect": 1.284
-  },
-  {
-   "id": "23b",
-   "start": 431.189,
-   "dur": 6.227,
+   "start": 390.25,
+   "dur": 5.2,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · 20 DECEMBER 1946"
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
    },
-   "media": "media/clips/ob_023b_S06_2040_22dfd69c.mp4",
-   "aspect": 1.455
-  },
-  {
-   "id": "23c",
-   "start": 437.415,
-   "dur": 6.227,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK · 20 DECEMBER 1946"
-   },
-   "media": "media/clips/ob_023c_S06_1240_3a36914a.mp4",
-   "aspect": 1.455
-  },
-  {
-   "id": "24a",
-   "start": 443.642,
-   "dur": 5.211,
-   "type": "quote",
-   "params": {
-    "text": "Being unable to walk, we had to hop on one leg.",
-    "who": "Władysława Karolewska, testimony, December 1946"
-   }
-  },
-  {
-   "id": "24b",
-   "start": 448.853,
-   "dur": 5.211,
-   "type": "foot",
-   "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
-   },
-   "media": "media/clips/ob_024b_S15_2623_24978912.mp4",
+   "media": "media/clips/ko_022a_I32_1375_6acf494e.mp4",
    "aspect": 1.458
   },
   {
-   "id": "24c",
-   "start": 454.063,
-   "dur": 4.169,
+   "id": "22b",
+   "start": 395.45,
+   "dur": 4.16,
    "type": "say",
    "params": {
-    "t": "NO CHANGE OF DRESSING THAT DAY"
+    "t": "A LAMP · A HANDBAG · LAMPSHADES?"
    }
+  },
+  {
+   "id": "22c",
+   "start": 399.61,
+   "dur": 5.2,
+   "type": "foot",
+   "params": {
+    "tag": "ILSE KOCH PLEADS NOT GUILTY · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_022c_T12_4675_4f7a6f9b.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "22d",
+   "start": 404.811,
+   "dur": 5.2,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_022d_I32_2515_075280d0.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "23a",
+   "start": 410.011,
+   "dur": 4.8,
+   "type": "foot",
+   "params": {
+    "tag": "THE WAR CRIMES BRANCH, DACHAU · NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_023a_DWB_4124_fd3005a3.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "23b",
+   "start": 414.811,
+   "dur": 4.8,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_023b_T11_2760_f0d603c5.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "23c",
+   "start": 419.611,
+   "dur": 4.8,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_023c_T11_3360_c79037e3.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "23d",
+   "start": 424.411,
+   "dur": 4.8,
+   "type": "foot",
+   "params": {
+    "tag": "SS PRISONERS ARRIVE FOR TRIAL · DACHAU, NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_023d_DWB_4364_2f4c470c.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "24a",
+   "start": 429.211,
+   "dur": 5.42,
+   "type": "foot",
+   "params": {
+    "tag": "THE ROLL-CALL SQUARE · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_024a_B64_651_50db2ce3.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "24b",
+   "start": 434.631,
+   "dur": 4.336,
+   "type": "say",
+   "params": {
+    "t": "WALTER KRÄMER · KARL PEIX"
+   }
+  },
+  {
+   "id": "24c",
+   "start": 438.966,
+   "dur": 5.42,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_024c_I32_4963_22524227.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "24d",
+   "start": 444.386,
+   "dur": 5.42,
+   "type": "foot",
+   "params": {
+    "tag": "DACHAU · APRIL 1945"
+   },
+   "media": "media/clips/ko_024d_BUC_3780_712084b1.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "24e",
+   "start": 449.806,
+   "dur": 4.336,
+   "type": "say",
+   "params": {
+    "t": "MAJDANEK · 1942"
+   }
+  },
+  {
+   "id": "24f",
+   "start": 454.141,
+   "dur": 5.42,
+   "type": "foot",
+   "params": {
+    "tag": "THE WAR CRIMES BRANCH, DACHAU · NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_024f_DWB_4173_6563fe54.mp4",
+   "aspect": 1.471
   },
   {
    "id": "25a",
-   "start": 458.232,
-   "dur": 4.52,
-   "type": "say",
+   "start": 459.561,
+   "dur": 4.364,
+   "type": "foot",
    "params": {
-    "t": "\"THE RABBITS\""
-   }
+    "tag": "SS PRISONERS ARRIVE FOR TRIAL · DACHAU, NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_025a_DWB_4413_97c5a809.mp4",
+   "aspect": 1.468
   },
   {
    "id": "25b",
-   "start": 462.752,
-   "dur": 5.65,
-   "type": "num",
+   "start": 463.925,
+   "dur": 3.491,
+   "type": "say",
    "params": {
-    "n": "74",
-    "s": "POLISH WOMEN · 1 GERMAN · 1 UKRAINIAN"
+    "t": "24 AUGUST 1943: BOTH ARRESTED"
    }
   },
   {
    "id": "25c",
-   "start": 468.402,
-   "dur": 5.65,
+   "start": 467.417,
+   "dur": 4.364,
    "type": "foot",
    "params": {
-    "tag": "THE PROSECUTION PRESENTS ITS CASE · 10 DECEMBER 1946"
+    "tag": "ILSE KOCH IN THE DOCK · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_025c_S12_4240_5233c406.mp4",
-   "aspect": 1.458
-  },
-  {
-   "id": "25d",
-   "start": 474.052,
-   "dur": 4.52,
-   "type": "say",
-   "params": {
-    "t": "NONE OF THEM VOLUNTEERED"
-   }
+   "media": "media/clips/ko_025c_T11_3975_3b474e70.mp4",
+   "aspect": 1.448
   },
   {
    "id": "26a",
-   "start": 478.572,
-   "dur": 6.836,
-   "type": "photo",
+   "start": 471.781,
+   "dur": 4.127,
+   "type": "foot",
    "params": {
-    "cap": "DR. LEO ALEXANDER AND MARIA BROEL-PLATER",
-    "orig": "Nuremberg, December 1946",
-    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "media": "media/photos/ob_palex.jpg",
-   "aspect": 1.268
+   "media": "media/clips/ko_026a_ACC_1260_4b1acfbd.mp4",
+   "aspect": 1.468
   },
   {
    "id": "26b",
-   "start": 485.408,
-   "dur": 10.254,
-   "type": "quote",
+   "start": 475.909,
+   "dur": 4.127,
+   "type": "num",
    "params": {
-    "text": "At night we were all alone without any care. I heard only the screaming of my fellow prisoners...",
-    "who": "Maria Broel-Plater, testimony, December 1946"
+    "n": "200,000+",
+    "s": "RM · KARL"
    }
   },
   {
-   "id": "27a",
-   "start": 495.662,
-   "dur": 4.964,
+   "id": "26c",
+   "start": 480.036,
+   "dur": 4.127,
+   "type": "num",
+   "params": {
+    "n": "25,000+",
+    "s": "RM · ILSE"
+   }
+  },
+  {
+   "id": "26d",
+   "start": 484.163,
+   "dur": 4.127,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE DACHAU COURTHOUSE · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_027a_S15_58_352ea1f6.mp4",
+   "media": "media/clips/ko_026d_T11_1902_0b7f4183.mp4",
    "aspect": 1.458
   },
   {
+   "id": "27a",
+   "start": 488.291,
+   "dur": 5.221,
+   "type": "foot",
+   "params": {
+    "tag": "THE SENTENCES ARE READ · DACHAU, 14 AUGUST 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_027a_WIF_392_832d71c8.mp4",
+   "aspect": 1.468
+  },
+  {
    "id": "27b",
-   "start": 500.626,
-   "dur": 3.971,
+   "start": 493.512,
+   "dur": 4.177,
    "type": "say",
    "params": {
-    "t": "NO MEDICINE · NO MORPHINE"
+    "t": "KARL: DEATH · ILSE: ACQUITTED"
    }
   },
   {
    "id": "27c",
-   "start": 504.598,
-   "dur": 4.964,
+   "start": 497.69,
+   "dur": 5.221,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · DOCTORS' TRIAL, 1946"
+    "tag": "ILSE KOCH PLEADS NOT GUILTY · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_027c_S12_2220_c43d17ce.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_027c_T12_4728_1c105af2.mp4",
+   "aspect": 1.448
   },
   {
    "id": "28a",
-   "start": 509.562,
-   "dur": 4.783,
-   "type": "say",
+   "start": 502.911,
+   "dur": 4.5,
+   "type": "foot",
    "params": {
-    "t": "WERONIKA KRASKA · KAZIMIERA KUROWSKA, 23"
-   }
+    "tag": "A WATCHTOWER · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_028a_B64_2988_39d7f274.mp4",
+   "aspect": 1.458
   },
   {
    "id": "28b",
-   "start": 514.345,
-   "dur": 4.783,
+   "start": 507.411,
+   "dur": 3.6,
    "type": "say",
    "params": {
-    "t": "ANIELA LEFANOWICZ · ZOFIA KIECOL"
+    "t": "5 APRIL 1945"
    }
   },
   {
    "id": "28c",
-   "start": 519.129,
-   "dur": 4.783,
-   "type": "say",
-   "params": {
-    "t": "ALFREDA PRUS, 21"
-   }
-  },
-  {
-   "id": "29a",
-   "start": 523.912,
-   "dur": 5.089,
+   "start": 511.011,
+   "dur": 4.5,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946"
+    "tag": "THE PRISONERS' MEMORIAL TO 51,000 DEAD · BUCHENWALD, APRIL 1945"
    },
-   "media": "media/clips/ob_029a_S05_840_d8b65a5e.mp4",
-   "aspect": 1.455
-  },
-  {
-   "id": "29b",
-   "start": 529.001,
-   "dur": 4.071,
-   "type": "say",
-   "params": {
-    "t": "MARIA KUŚMIERCZUK"
-   }
-  },
-  {
-   "id": "29c",
-   "start": 533.072,
-   "dur": 4.071,
-   "type": "say",
-   "params": {
-    "t": "OCTOBER 1942 → JUNE 1944"
-   }
-  },
-  {
-   "id": "29d",
-   "start": 537.143,
-   "dur": 5.089,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · DECEMBER 1946"
-   },
-   "media": "media/clips/ob_029d_S05_1560_9d5d922f.mp4",
+   "media": "media/clips/ko_028c_B64_1440_10022354.mp4",
    "aspect": 1.458
   },
   {
-   "id": "30a",
-   "start": 542.232,
-   "dur": 8.31,
+   "id": "28d",
+   "start": 515.511,
+   "dur": 4.5,
    "type": "foot",
    "params": {
-    "tag": "THE PROSECUTION PRESENTS ITS CASE · 10 DECEMBER 1946"
+    "tag": "A WEST GERMAN TOWN · 1951"
    },
-   "media": "media/clips/ob_030a_S12_4298_c46a9ead.mp4",
+   "media": "media/clips/ko_028d_BRE_240_14348441.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "29a",
+   "start": 520.011,
+   "dur": 4.735,
+   "type": "foot",
+   "params": {
+    "tag": "THE ROLL-CALL SQUARE · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_029a_C1_103_41f6591c.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "29b",
+   "start": 524.746,
+   "dur": 4.735,
+   "type": "foot",
+   "params": {
+    "tag": "YOUNG SURVIVORS · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_029b_B64_2383_dd4d2377.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "29c",
+   "start": 529.48,
+   "dur": 4.735,
+   "type": "photo",
+   "params": {
+    "cap": "ILSE KOCH LEAVES THE COURTROOM",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
+   },
+   "media": "media/photos/ko_pface.jpg",
+   "aspect": 0.816
+  },
+  {
+   "id": "30a",
+   "start": 534.215,
+   "dur": 4.427,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_030a_BUC_387_3452845a.mp4",
    "aspect": 1.458
   },
   {
    "id": "30b",
-   "start": 550.542,
-   "dur": 8.31,
-   "type": "quote",
+   "start": 538.642,
+   "dur": 4.427,
+   "type": "foot",
    "params": {
-    "text": "...an immediate amputation would have saved her life.",
-    "who": "Sofia Maczka, X-ray technician, testimony (as summarised by the prosecution)"
-   }
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_030b_I32_137_3e6d155b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "30c",
+   "start": 543.068,
+   "dur": 4.427,
+   "type": "foot",
+   "params": {
+    "tag": "THE CAMP GATE: \"JEDEM DAS SEINE\" (TO EACH HIS OWN) · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_030c_BUC_115_e176f3bd.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "30d",
+   "start": 547.495,
+   "dur": 4.427,
+   "type": "foot",
+   "params": {
+    "tag": "WEIMAR CIVILIANS MARCHED TO BUCHENWALD · 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_030d_WEI_771_70a7a44b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "30e",
+   "start": 551.922,
+   "dur": 4.427,
+   "type": "foot",
+   "params": {
+    "tag": "WEIMAR CIVILIANS AT BUCHENWALD · 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_030e_WEI_1251_46cac3ae.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "30f",
+   "start": 556.348,
+   "dur": 4.427,
+   "type": "foot",
+   "params": {
+    "tag": "WEIMAR CIVILIANS LINE UP · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_030f_C1_3960_f04d08c3.mp4",
+   "aspect": 1.458
   },
   {
    "id": "31a",
-   "start": 558.852,
-   "dur": 4.36,
-   "type": "num",
+   "start": 560.775,
+   "dur": 5.426,
+   "type": "foot",
    "params": {
-    "n": "6",
-    "s": "SURVIVORS SHOT LATER"
+    "tag": "WEIMAR CIVILIANS AT BUCHENWALD · 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_031a_WEI_2040_22e1de06.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "31b",
+   "start": 566.201,
+   "dur": 5.426,
+   "type": "foot",
+   "params": {
+    "tag": "A LAMPSHADE ON THE EXHIBIT TABLE · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_031b_C1_4560_f61dc32b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "31c",
+   "start": 571.626,
+   "dur": 5.426,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN CIVILIANS AT BUCHENWALD · APRIL 1945"
+   },
+   "media": "media/clips/ko_031c_BUC_2040_5f9952ec.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "31d",
+   "start": 577.052,
+   "dur": 7.053,
+   "type": "quote",
+   "params": {
+    "text": "...all three specimens are tattooed human skin.",
+    "who": "US Army 7th Medical Laboratory, 25 May 1945"
    }
   },
   {
    "id": "32a",
-   "start": 563.212,
-   "dur": 6.02,
-   "type": "say",
-   "params": {
-    "t": "BONE · MUSCLE · NERVE"
-   }
-  },
-  {
-   "id": "32b",
-   "start": 569.232,
-   "dur": 7.525,
+   "start": 584.105,
+   "dur": 5.589,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 9 DECEMBER 1946"
+    "tag": "US SENATORS AND CONGRESSMEN AT BUCHENWALD · 24 APRIL 1945"
    },
-   "media": "media/clips/ob_032b_S20_1980_592012e8.mp4",
-   "aspect": 1.485
-  },
-  {
-   "id": "32c",
-   "start": 576.757,
-   "dur": 6.02,
-   "type": "say",
-   "params": {
-    "t": "KRYSTINA DABSKA"
-   }
-  },
-  {
-   "id": "33a",
-   "start": 582.777,
-   "dur": 8.642,
-   "type": "foot",
-   "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
-   },
-   "media": "media/clips/ob_033a_S15_696_d3e9da89.mp4",
+   "media": "media/clips/ko_032a_S41_5_a01d68d5.mp4",
    "aspect": 1.458
   },
   {
-   "id": "33b",
-   "start": 591.419,
-   "dur": 8.642,
+   "id": "32b",
+   "start": 589.694,
+   "dur": 5.589,
+   "type": "foot",
+   "params": {
+    "tag": "THE CONGRESSIONAL GROUP · WEIMAR, 24 APRIL 1945"
+   },
+   "media": "media/clips/ko_032b_S41_1200_82a39788.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "32c",
+   "start": 595.282,
+   "dur": 7.824,
    "type": "quote",
    "params": {
-    "text": "That is just what we want to check.",
-    "who": "Herta Oberheuser, as recalled by Sofia Maczka"
+    "text": "A lampshade was found - and this I saw - made from tattooed human skin.",
+    "who": "Georges Vanier, Canadian ambassador to France, April 1945"
+   }
+  },
+  {
+   "id": "32d",
+   "start": 603.106,
+   "dur": 5.589,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN CIVILIANS AT BUCHENWALD · APRIL 1945"
+   },
+   "media": "media/clips/ko_032d_BUC_3000_a93b7bb9.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "33a",
+   "start": 608.695,
+   "dur": 5.54,
+   "type": "foot",
+   "params": {
+    "tag": "WEIMAR CIVILIANS · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_033a_C1_5553_a7553abd.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "33b",
+   "start": 614.235,
+   "dur": 5.54,
+   "type": "say",
+   "params": {
+    "t": "WERE THEY HERS?"
    }
   },
   {
    "id": "34a",
-   "start": 600.062,
-   "dur": 5.337,
-   "type": "say",
+   "start": 619.775,
+   "dur": 4.6,
+   "type": "foot",
    "params": {
-    "t": "BERLIN · MAY 1943"
-   }
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_034a_BRE_960_6ceb4e1e.mp4",
+   "aspect": 1.333
   },
   {
    "id": "34b",
-   "start": 605.399,
-   "dur": 6.671,
-   "type": "num",
+   "start": 624.375,
+   "dur": 4.6,
+   "type": "foot",
    "params": {
-    "n": "75",
-    "s": "EXPERIMENTED ON · 3 DEAD"
-   }
+    "tag": "THE PRISON FOR DEFENDANTS · DACHAU, MAY 1946"
+   },
+   "media": "media/clips/ko_034b_D96_5_d7250247.mp4",
+   "aspect": 1.455
   },
   {
    "id": "34c",
-   "start": 612.071,
-   "dur": 6.671,
+   "start": 628.975,
+   "dur": 4.6,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · 5 MARCH 1947"
+    "tag": "PRISONERS IN THE YARD · DACHAU, MAY 1946"
    },
-   "media": "media/clips/ob_034c_S13_1920_da88bf04.mp4",
+   "media": "media/clips/ko_034c_D96_420_8ac0e4c9.mp4",
    "aspect": 1.458
   },
   {
    "id": "35a",
-   "start": 618.742,
-   "dur": 4.033,
+   "start": 633.575,
+   "dur": 4.89,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 21 NOVEMBER 1946"
+    "tag": "NUREMBERG · NOVEMBER 1945"
    },
-   "media": "media/clips/ob_035a_S84_1320_cc351eb9.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_035a_EN_1002_012bab25.mp4",
+   "aspect": 1.28
   },
   {
    "id": "35b",
-   "start": 622.775,
-   "dur": 3.227,
-   "type": "say",
-   "params": {
-    "t": "NO OBJECTION"
-   }
-  },
-  {
-   "id": "36a",
-   "start": 626.002,
-   "dur": 5.692,
-   "type": "say",
-   "params": {
-    "t": "RESULTS NOT ADOPTED"
-   }
-  },
-  {
-   "id": "36b",
-   "start": 631.694,
-   "dur": 7.115,
-   "type": "foot",
-   "params": {
-    "tag": "THE COURTROOM · DOCTORS' TRIAL, 1946"
-   },
-   "media": "media/clips/ob_036b_S12_1260_3fa1f9b9.mp4",
-   "aspect": 1.455
-  },
-  {
-   "id": "36c",
-   "start": 638.81,
-   "dur": 5.692,
-   "type": "say",
-   "params": {
-    "t": "\"ENTIRELY UNNECESSARY\""
-   }
-  },
-  {
-   "id": "37a",
-   "start": 644.502,
-   "dur": 5.5,
-   "type": "say",
-   "params": {
-    "t": "AUGUST 1943 · THE WOMEN REFUSE"
-   }
-  },
-  {
-   "id": "37b",
-   "start": 650.002,
-   "dur": 6.875,
-   "type": "foot",
-   "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
-   },
-   "media": "media/clips/ob_037b_S06_512_5cf4e70f.mp4",
-   "aspect": 1.455
-  },
-  {
-   "id": "37c",
-   "start": 656.877,
-   "dur": 9.625,
-   "type": "quote",
-   "params": {
-    "text": "Death is victory. You must suffer for it and you will never get out of the camp.",
-    "who": "Dorothea Binz, camp guard, as recalled by Jadwiga Dzido"
-   }
-  },
-  {
-   "id": "38a",
-   "start": 666.502,
-   "dur": 5.057,
-   "type": "foot",
-   "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
-   },
-   "media": "media/clips/ob_038a_S15_1437_58083146.mp4",
-   "aspect": 1.465
-  },
-  {
-   "id": "38b",
-   "start": 671.559,
-   "dur": 4.046,
-   "type": "say",
-   "params": {
-    "t": "HOHENLYCHEN · JUNE 1943"
-   }
-  },
-  {
-   "id": "38c",
-   "start": 675.605,
-   "dur": 5.057,
-   "type": "foot",
-   "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
-   },
-   "media": "media/clips/ob_038c_S15_3774_288c6d51.mp4",
-   "aspect": 1.458
-  },
-  {
-   "id": "39a",
-   "start": 680.662,
-   "dur": 5.229,
-   "type": "foot",
-   "params": {
-    "tag": "THE RAVENSBRÜCK TRIAL, HAMBURG · 1947 (WELT IM FILM)"
-   },
-   "media": "media/clips/ob_039a_S07_120_89bec621.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "39b",
-   "start": 685.891,
-   "dur": 5.229,
-   "type": "foot",
-   "params": {
-    "tag": "THE RAVENSBRÜCK TRIAL, HAMBURG · 1947 (WELT IM FILM)"
-   },
-   "media": "media/clips/ob_039b_S07_173_d11a5db2.mp4",
-   "aspect": 1.478
-  },
-  {
-   "id": "39c",
-   "start": 691.119,
-   "dur": 4.183,
-   "type": "say",
-   "params": {
-    "t": "HANGED · 2 MAY 1947"
-   }
-  },
-  {
-   "id": "40a",
-   "start": 695.302,
-   "dur": 6.985,
+   "start": 638.465,
+   "dur": 4.89,
    "type": "foot",
    "params": {
     "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
    },
-   "media": "media/clips/ob_040a_PJ_3000_b7e6aa31.mp4",
+   "media": "media/clips/ko_035b_PJ_3000_efc79712.mp4",
    "aspect": 1.333
   },
   {
-   "id": "40b",
-   "start": 702.287,
-   "dur": 6.985,
-   "type": "photo",
+   "id": "35c",
+   "start": 643.355,
+   "dur": 4.89,
+   "type": "foot",
    "params": {
-    "cap": "POLISH SURVIVORS ARRIVE IN NUREMBERG",
-    "orig": "15 December 1946",
-    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)"
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
    },
-   "media": "media/photos/ob_pwit.jpg",
-   "aspect": 1.25
+   "media": "media/clips/ko_035c_DOD_5_670bf6d6.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "35d",
+   "start": 648.245,
+   "dur": 4.89,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_035d_DOD_1085_61874b61.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "36a",
+   "start": 653.135,
+   "dur": 5.203,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_036a_DOD_2070_6ff64c4c.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "36b",
+   "start": 658.338,
+   "dur": 5.203,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS AT NUREMBERG · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_036b_DOD_3410_fa2b5abe.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "36c",
+   "start": 663.541,
+   "dur": 9.365,
+   "type": "quote",
+   "params": {
+    "text": "...turned over to SS Standartenfuehrer Koch's wife, who had them fashioned into lamp shades and other ornamental household articles.",
+    "who": "Statement of Andreas Pfaffenberger, read at the IMT, 13 December 1945"
+   }
+  },
+  {
+   "id": "36d",
+   "start": 672.906,
+   "dur": 5.203,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_036d_DOD_3000_68aaad5e.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "36e",
+   "start": 678.109,
+   "dur": 5.203,
+   "type": "foot",
+   "params": {
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
+   },
+   "media": "media/clips/ko_036e_PJ_4200_d57dd853.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "36f",
+   "start": 683.312,
+   "dur": 5.203,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_036f_DOD_55_235dd3e6.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "36s0",
+   "type": "foot",
+   "params": {
+    "tag": "THOMAS DODD READS THE STATEMENT · NUREMBERG, 13 DECEMBER 1945 (ORIGINAL SOUND)"
+   },
+   "start": 688.515,
+   "dur": 54.2,
+   "media": "media/clips/ko_36s0_a8126a81.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "37a",
+   "start": 742.715,
+   "dur": 5.346,
+   "type": "quote",
+   "params": {
+    "text": "We do not wish to dwell on this pathological phase of the Nazi culture...",
+    "who": "Thomas Dodd, IMT, 13 December 1945"
+   }
+  },
+  {
+   "id": "37b",
+   "start": 748.061,
+   "dur": 4.112,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_037b_DOD_1135_212b0b29.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "37c",
+   "start": 752.173,
+   "dur": 4.112,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS AT NUREMBERG · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_037c_DOD_3463_bf19e4a2.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "38a",
+   "start": 756.285,
+   "dur": 5.866,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_038a_DOD_2123_c58f5987.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "38b",
+   "start": 762.151,
+   "dur": 5.866,
+   "type": "foot",
+   "params": {
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
+   },
+   "media": "media/clips/ko_038b_PJ_3050_fc8df7a4.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "38c",
+   "start": 768.017,
+   "dur": 7.626,
+   "type": "quote",
+   "params": {
+    "text": "...it is too easy to draw false conclusions.",
+    "who": "Defence counsel Dr. Kurt Kauffmann, IMT, 14 December 1945"
+   }
+  },
+  {
+   "id": "38d",
+   "start": 775.643,
+   "dur": 5.866,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS AT NUREMBERG · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_038d_DOD_3506_13d9069e.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "38e",
+   "start": 781.51,
+   "dur": 5.866,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_038e_DOD_3053_66959fb2.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "38f",
+   "start": 787.376,
+   "dur": 4.693,
+   "type": "say",
+   "params": {
+    "t": "SHE HAD BEEN ACQUITTED"
+   }
+  },
+  {
+   "id": "38g",
+   "start": 792.069,
+   "dur": 5.866,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_038g_EN_1175_2a3d5b8e.mp4",
+   "aspect": 1.28
+  },
+  {
+   "id": "39a",
+   "start": 797.935,
+   "dur": 5.561,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_039a_DOD_108_665a160e.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "39b",
+   "start": 803.496,
+   "dur": 5.561,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_039b_DOD_1178_19c4e09b.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "39c",
+   "start": 809.057,
+   "dur": 8.897,
+   "type": "quote",
+   "params": {
+    "text": "During the period when the camp was commanded by Koch, people who had particularly artistic tattoo marks were killed.",
+    "who": "Victor Dupont, IMT, 28 January 1946"
+   }
+  },
+  {
+   "id": "39d",
+   "start": 817.954,
+   "dur": 5.561,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_039d_DOD_2183_24fd7ba9.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "40a",
+   "start": 823.515,
+   "dur": 4.602,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_040a_DOD_3113_b7946ea1.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "40b",
+   "start": 828.117,
+   "dur": 4.602,
+   "type": "foot",
+   "params": {
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
+   },
+   "media": "media/clips/ko_040b_PJ_4253_da1bdde9.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "40c",
+   "start": 832.72,
+   "dur": 4.602,
+   "type": "quote",
+   "params": {
+    "text": "I was not a witness of the Koch affair.",
+    "who": "Alfred Balachowsky, IMT, 29 January 1946"
+   }
+  },
+  {
+   "id": "40d",
+   "start": 837.322,
+   "dur": 4.602,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_040d_EN_223_2e504598.mp4",
+   "aspect": 1.28
   },
   {
    "id": "41a",
-   "start": 709.272,
-   "dur": 3.78,
+   "start": 841.925,
+   "dur": 5.383,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · 20 DECEMBER 1946"
+    "tag": "A LAMPSHADE ON THE EXHIBIT TABLE · BUCHENWALD, 16 APRIL 1945"
    },
-   "media": "media/clips/ob_041a_S06_4140_856367e2.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_041a_C1_4615_a65d36d1.mp4",
+   "aspect": 1.458
   },
   {
    "id": "41b",
-   "start": 713.052,
-   "dur": 3.78,
+   "start": 847.308,
+   "dur": 5.383,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
    },
-   "media": "media/clips/ob_041b_S06_1616_2055b2c0.mp4",
+   "media": "media/clips/ko_041b_DOD_166_8442a8c0.mp4",
    "aspect": 1.458
   },
   {
    "id": "41c",
-   "start": 716.832,
-   "dur": 3.78,
-   "type": "foot",
+   "start": 852.692,
+   "dur": 5.383,
+   "type": "say",
    "params": {
-    "tag": "THE COURTROOM · 20 DECEMBER 1946"
-   },
-   "media": "media/clips/ob_041c_S06_47_e66084aa.mp4",
-   "aspect": 1.458
+    "t": "EYEWITNESSES IN COURT: NONE"
+   }
   },
   {
    "id": "42a",
-   "start": 720.612,
-   "dur": 4.5,
+   "start": 858.075,
+   "dur": 4.465,
    "type": "foot",
    "params": {
-    "tag": "A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946"
+    "tag": "DACHAU SURVIVORS · APRIL 1945"
    },
-   "media": "media/clips/ob_042a_S06_1782_41ed75cb.mp4",
+   "media": "media/clips/ko_042a_BUC_4380_9602f6e4.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "42b",
+   "start": 862.54,
+   "dur": 4.465,
+   "type": "foot",
+   "params": {
+    "tag": "THE DACHAU COURTHOUSE · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_042b_T11_1945_a4707a21.mp4",
    "aspect": 1.458
+  },
+  {
+   "id": "42c",
+   "start": 867.005,
+   "dur": 4.465,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_042c_T12_840_558ae503.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "42d",
+   "start": 871.47,
+   "dur": 4.465,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURT IS SWORN IN · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_042d_T12_1240_52de90c3.mp4",
+   "aspect": 1.448
   },
   {
    "id": "43a",
-   "start": 725.112,
-   "dur": 3.432,
+   "start": 875.935,
+   "dur": 4.74,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · DECEMBER 1946"
+    "tag": "A DEFENDANT HIDES HIS FACE · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_043a_S05_1920_ce745c71.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_043a_T12_4210_825db195.mp4",
+   "aspect": 1.458
   },
   {
    "id": "43b",
-   "start": 728.544,
-   "dur": 3.432,
-   "type": "quote",
+   "start": 880.675,
+   "dur": 4.74,
+   "type": "foot",
    "params": {
-    "text": "And who is that, Witness? — Dr. Oberheuser.",
-    "who": "Trial transcript, 20 December 1946"
-   }
+    "tag": "A DEFENDANT · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_043b_T12_2802_9fa2a4f2.mp4",
+   "aspect": 1.455
   },
   {
    "id": "43c",
-   "start": 731.975,
-   "dur": 3.432,
+   "start": 885.415,
+   "dur": 4.74,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 20 DECEMBER 1946"
+    "tag": "THE DEFENDANTS PLEAD · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_043c_S06_1303_68cf5b81.mp4",
-   "aspect": 1.455
-  },
-  {
-   "id": "43d",
-   "start": 735.407,
-   "dur": 2.745,
-   "type": "say",
-   "params": {
-    "t": "\"THE RECORD WILL SO SHOW\""
-   }
+   "media": "media/clips/ko_043c_T12_3882_19cc7b6f.mp4",
+   "aspect": 1.448
   },
   {
    "id": "44a",
-   "start": 738.152,
-   "dur": 4.347,
+   "start": 890.155,
+   "dur": 3.605,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+    "tag": "THE DOCK · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_044a_S06_583_cad401d4.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_044a_T12_3044_8a374ec3.mp4",
+   "aspect": 1.448
   },
   {
    "id": "44b",
-   "start": 742.499,
-   "dur": 4.347,
-   "type": "quote",
+   "start": 893.76,
+   "dur": 3.605,
+   "type": "foot",
    "params": {
-    "text": "She was not bad.",
-    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946"
-   }
+    "tag": "THE DEFENDANTS PLEAD · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_044b_T12_4851_519447d2.mp4",
+   "aspect": 1.448
   },
   {
    "id": "44c",
-   "start": 746.845,
-   "dur": 4.347,
+   "start": 897.365,
+   "dur": 3.605,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "A DEFENDANT · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_044c_S15_3484_02e2e328.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_044c_T12_3471_c4718a69.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "44d",
+   "start": 900.97,
+   "dur": 3.605,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_044d_T11_2809_74315240.mp4",
+   "aspect": 1.455
   },
   {
    "id": "45a",
-   "start": 751.192,
-   "dur": 4.553,
+   "start": 904.575,
+   "dur": 4.33,
    "type": "foot",
    "params": {
-    "tag": "DR. LEO ALEXANDER AND A POLISH WITNESS · 20 DECEMBER 1946"
+    "tag": "SPECTATORS ARRIVE · THE BUCHENWALD TRIAL OPENS, DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_045a_S06_2220_03b74190.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_045a_T12_47_967f587a.mp4",
+   "aspect": 1.448
   },
   {
    "id": "45b",
-   "start": 755.745,
-   "dur": 4.553,
-   "type": "photo",
+   "start": 908.905,
+   "dur": 4.33,
+   "type": "foot",
    "params": {
-    "cap": "DR. LEO ALEXANDER AND MARIA BROEL-PLATER",
-    "orig": "Nuremberg, December 1946",
-    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)",
-    "closeup": "1"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/photos/ob_palex.jpg",
-   "aspect": 1.268
+   "media": "media/clips/ko_045b_T12_5262_8d77bc9f.mp4",
+   "aspect": 1.458
   },
   {
    "id": "45c",
-   "start": 760.299,
-   "dur": 4.553,
+   "start": 913.234,
+   "dur": 4.33,
+   "type": "photo",
+   "params": {
+    "cap": "A FORMER PRISONER TESTIFIES: KARL BERTHOLD",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
+   },
+   "media": "media/photos/ko_pber.jpg",
+   "aspect": 0.838
+  },
+  {
+   "id": "45d",
+   "start": 917.564,
+   "dur": 4.33,
    "type": "foot",
    "params": {
-    "tag": "DR. LEO ALEXANDER AND A POLISH WITNESS · 20 DECEMBER 1946"
+    "tag": "THE COURT IS SWORN IN · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_045c_S06_2267_c95865ef.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_045d_T12_1286_ac311076.mp4",
+   "aspect": 1.445
+  },
+  {
+   "id": "45e",
+   "start": 921.894,
+   "dur": 4.33,
+   "type": "photo",
+   "params": {
+    "cap": "WITNESS HORST DITTRICH WITH A DIAGRAM OF THE CAMP STABLE",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
+   },
+   "media": "media/photos/ko_pdit.jpg",
+   "aspect": 1.252
+  },
+  {
+   "id": "45f",
+   "start": 926.223,
+   "dur": 4.33,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_045f_T11_2206_570fae1e.mp4",
+   "aspect": 1.448
   },
   {
    "id": "46a",
-   "start": 764.852,
-   "dur": 3.486,
+   "start": 930.553,
+   "dur": 4.242,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · DECEMBER 1946"
+    "tag": "THE BUCHENWALD TRIAL · DACHAU, 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_046a_S05_1612_b9e1eec7.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_046a_WIF_2000_1e6eddb3.mp4",
+   "aspect": 1.471
   },
   {
    "id": "46b",
-   "start": 768.338,
-   "dur": 2.789,
-   "type": "say",
+   "start": 934.795,
+   "dur": 4.242,
+   "type": "foot",
    "params": {
-    "t": "PHOTOGRAPHS OF THE SCARS · ENTERED AS EVIDENCE"
-   }
+    "tag": "THE BUCHENWALD TRIAL · DACHAU, 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_046b_WIF_1889_c347d4cb.mp4",
+   "aspect": 1.468
   },
   {
    "id": "46c",
-   "start": 771.126,
-   "dur": 3.486,
+   "start": 939.037,
+   "dur": 3.394,
+   "type": "say",
+   "params": {
+    "t": "LAMPSHADE · BRIEFCASE · GLOVES · BOOK COVER"
+   }
+  },
+  {
+   "id": "46d",
+   "start": 942.431,
+   "dur": 4.242,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 20 DECEMBER 1946"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_046c_S06_1339_4c23f92f.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_046d_T12_2444_7887611f.mp4",
+   "aspect": 1.448
   },
   {
    "id": "47a",
-   "start": 774.612,
-   "dur": 4.331,
+   "start": 946.673,
+   "dur": 4.597,
    "type": "foot",
    "params": {
-    "tag": "THE BENCH · DOCTORS' TRIAL, 1946"
+    "tag": "SURVIVORS · BUCHENWALD, 16 APRIL 1945"
    },
-   "media": "media/clips/ob_047a_S12_1620_99079185.mp4",
-   "aspect": 1.461
+   "media": "media/clips/ko_047a_C1_1834_aec58136.mp4",
+   "aspect": 1.458
   },
   {
    "id": "47b",
-   "start": 778.942,
-   "dur": 4.331,
+   "start": 951.27,
+   "dur": 4.597,
    "type": "foot",
    "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_047b_S15_3169_f2d9403a.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_047b_T12_5307_67746a98.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "47c",
+   "start": 955.866,
+   "dur": 4.597,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURT IS SWORN IN · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_047c_T12_1330_1653bb59.mp4",
+   "aspect": 1.448
   },
   {
    "id": "48a",
-   "start": 783.273,
-   "dur": 5.325,
-   "type": "foot",
+   "start": 960.463,
+   "dur": 3.57,
+   "type": "photo",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "cap": "ILSE KOCH WALKS TO THE STAND",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
    },
-   "media": "media/clips/ob_048a_BRE_1500_b63c46b8.mp4",
-   "aspect": 1.333
+   "media": "media/photos/ko_pwalk.jpg",
+   "aspect": 1.237
   },
   {
    "id": "48b",
-   "start": 788.598,
-   "dur": 4.26,
-   "type": "say",
+   "start": 964.033,
+   "dur": 3.57,
+   "type": "photo",
    "params": {
-    "t": "STOCKSEE · SCHLESWIG-HOLSTEIN"
-   }
+    "cap": "ILSE KOCH POINTS OUT PLACES ON A MAP OF BUCHENWALD",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
+   },
+   "media": "media/photos/ko_pmap.jpg",
+   "aspect": 1.25
   },
   {
    "id": "48c",
-   "start": 792.858,
-   "dur": 5.325,
+   "start": 967.603,
+   "dur": 3.57,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "THE BUCHENWALD TRIAL · DACHAU, 1947 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_048c_BRE_1600_b282d0cb.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_048c_WIF_1933_b3a6a04d.mp4",
+   "aspect": 1.468
   },
   {
    "id": "49a",
-   "start": 798.183,
-   "dur": 6.839,
+   "start": 971.173,
+   "dur": 3.933,
    "type": "foot",
    "params": {
-    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_049a_W215_880_091d0e4a.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_049a_T11_2250_2e0d309c.mp4",
+   "aspect": 1.448
   },
   {
    "id": "49b",
-   "start": 805.022,
-   "dur": 5.471,
-   "type": "say",
+   "start": 975.106,
+   "dur": 3.933,
+   "type": "photo",
    "params": {
-    "t": "1957: A COURT THROWS OUT THE CASE"
-   }
+    "cap": "ILSE KOCH TESTIFIES",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
+   },
+   "media": "media/photos/ko_ptest.jpg",
+   "aspect": 1.23
   },
   {
    "id": "49c",
-   "start": 810.494,
-   "dur": 6.839,
+   "start": 979.04,
+   "dur": 3.933,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_049c_BRE_1700_4468c3c4.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_049c_T12_2488_1b03ff1b.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "49s0",
+   "type": "foot",
+   "params": {
+    "tag": "ILSE KOCH IS CROSS-EXAMINED · DACHAU, 1947 (WELT IM FILM) (ORIGINAL SOUND)"
+   },
+   "start": 982.973,
+   "dur": 9.3,
+   "media": "media/clips/ko_49s0_7189218f.mp4",
+   "aspect": 1.475
   },
   {
    "id": "50a",
-   "start": 817.333,
-   "dur": 4.225,
-   "type": "foot",
+   "start": 992.273,
+   "dur": 4.137,
+   "type": "photo",
    "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+    "cap": "ILSE KOCH WALKS TO THE STAND",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)",
+    "closeup": "1"
    },
-   "media": "media/clips/ob_050a_S15_2744_5115151e.mp4",
-   "aspect": 1.458
+   "media": "media/photos/ko_pwalk.jpg",
+   "aspect": 1.237
   },
   {
    "id": "50b",
-   "start": 821.558,
-   "dur": 4.225,
+   "start": 996.41,
+   "dur": 4.137,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE DEFENDANTS · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_050b_S15_2978_da696e67.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_050b_T11_3409_28a1e64e.mp4",
+   "aspect": 1.448
   },
   {
-   "id": "51a",
-   "start": 825.783,
-   "dur": 5.987,
-   "type": "foot",
+   "id": "50c",
+   "start": 1000.547,
+   "dur": 3.309,
+   "type": "say",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
-   },
-   "media": "media/clips/ob_051a_S15_110_89c15374.mp4",
-   "aspect": 1.458
-  },
-  {
-   "id": "51b",
-   "start": 831.77,
-   "dur": 5.987,
-   "type": "quote",
-   "params": {
-    "text": "I have myself dispensed five or six injections.",
-    "who": "Herta Oberheuser, sworn statement (quoted by Mitscherlich)"
+    "t": "NO RANK · NO POST · NO ORDERS"
    }
   },
   {
-   "id": "51c",
-   "start": 837.756,
-   "dur": 5.987,
+   "id": "50d",
+   "start": 1003.856,
+   "dur": 4.137,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE DEFENDANTS PLEAD · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_051c_S15_784_a6b55f5f.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_050d_T12_3931_ee132cf6.mp4",
+   "aspect": 1.461
   },
   {
-   "id": "51s0",
+   "id": "51a",
+   "start": 1007.993,
+   "dur": 4.225,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND)"
+    "tag": "A DEFENDANT · DACHAU, APRIL 1947"
    },
-   "start": 843.743,
-   "dur": 28.7,
-   "media": "media/clips/ob_51s0_4c124199.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_051a_T12_2851_4f3037b9.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "51b",
+   "start": 1012.218,
+   "dur": 4.225,
+   "type": "foot",
+   "params": {
+    "tag": "THE SENTENCES ARE READ · DACHAU, 14 AUGUST 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_051b_WIF_446_c1a2e8fe.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "51c",
+   "start": 1016.443,
+   "dur": 4.225,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_051c_T12_3082_1dec4e32.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "51d",
+   "start": 1020.668,
+   "dur": 4.225,
+   "type": "foot",
+   "params": {
+    "tag": "THE AMERICAN JUDGES · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_051d_T12_3273_f0c70c85.mp4",
+   "aspect": 1.448
   },
   {
    "id": "52a",
-   "start": 872.443,
-   "dur": 4.786,
-   "type": "foot",
+   "start": 1024.893,
+   "dur": 3.484,
+   "type": "photo",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "cap": "THE 31 BUCHENWALD DEFENDANTS ON THE DAY OF SENTENCING",
+    "orig": "Dachau, August 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
    },
-   "media": "media/clips/ob_052a_S15_1489_b5d0348d.mp4",
-   "aspect": 1.458
+   "media": "media/photos/ko_p31.jpg",
+   "aspect": 1.262
   },
   {
    "id": "52b",
-   "start": 877.229,
-   "dur": 3.829,
-   "type": "say",
+   "start": 1028.377,
+   "dur": 3.484,
+   "type": "num",
    "params": {
-    "t": "\"NEIN.\""
+    "n": "1,323",
+    "s": "TRIED AT DACHAU · 1,112 CONVICTED"
    }
   },
   {
    "id": "52c",
-   "start": 881.057,
-   "dur": 4.786,
+   "start": 1031.861,
+   "dur": 3.484,
    "type": "foot",
    "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_052c_S15_3826_bbd85158.mp4",
+   "media": "media/clips/ko_052c_T12_5355_e291ea5a.mp4",
    "aspect": 1.458
   },
   {
-   "id": "53a",
-   "start": 885.843,
-   "dur": 8.34,
-   "type": "photo",
+   "id": "52d",
+   "start": 1035.346,
+   "dur": 3.484,
+   "type": "foot",
    "params": {
-    "cap": "HERTA OBERHEUSER",
-    "orig": "Nuremberg, 8 April 1947",
-    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
-    "closeup": "1"
+    "tag": "DACHAU · APRIL 1945"
    },
-   "media": "media/photos/ob_s350.jpg",
-   "aspect": 1.481
+   "media": "media/clips/ko_052d_BUC_3835_9a646e02.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "52e",
+   "start": 1038.83,
+   "dur": 3.484,
+   "type": "foot",
+   "params": {
+    "tag": "THE CELL BLOCK · DACHAU, MAY 1946"
+   },
+   "media": "media/clips/ko_052e_D96_660_25ce8da1.mp4",
+   "aspect": 1.461
+  },
+  {
+   "id": "53a",
+   "start": 1042.314,
+   "dur": 4.133,
+   "type": "foot",
+   "params": {
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
+   },
+   "media": "media/clips/ko_053a_LAN_60_cbc510b0.mp4",
+   "aspect": 1.333
   },
   {
    "id": "53b",
-   "start": 894.183,
-   "dur": 8.34,
-   "type": "quote",
+   "start": 1046.447,
+   "dur": 4.133,
+   "type": "foot",
    "params": {
-    "text": "...medical help for suffering patients in their death agony.",
-    "who": "Herta Oberheuser, 8 April 1947 (our translation)"
+    "tag": "THE CELL BLOCK · DACHAU, MAY 1946"
+   },
+   "media": "media/clips/ko_053b_D96_1460_69c65bd9.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "53c",
+   "start": 1050.581,
+   "dur": 3.307,
+   "type": "say",
+   "params": {
+    "t": "OCTOBER 1947 · A SON: UWE"
    }
   },
   {
-   "id": "53s0",
+   "id": "53d",
+   "start": 1053.887,
+   "dur": 4.133,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND)"
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
    },
-   "start": 902.523,
-   "dur": 33.3,
-   "media": "media/clips/ob_53s0_3c9c4a7a.mp4",
+   "media": "media/clips/ko_053d_LAN_1120_ca6dd85d.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "53e",
+   "start": 1058.021,
+   "dur": 4.133,
+   "type": "foot",
+   "params": {
+    "tag": "THE PRISON FOR DEFENDANTS · DACHAU, MAY 1946"
+   },
+   "media": "media/clips/ko_053e_D96_52_259db9bd.mp4",
    "aspect": 1.458
   },
   {
    "id": "54a",
-   "start": 935.823,
-   "dur": 3.711,
+   "start": 1062.154,
+   "dur": 4.893,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "AN AMERICAN DEFENCE COUNSEL · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_054a_S15_3529_4044ac26.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_054a_T12_3660_dc35ecc6.mp4",
+   "aspect": 1.448
   },
   {
    "id": "54b",
-   "start": 939.534,
-   "dur": 2.969,
-   "type": "say",
-   "params": {
-    "t": "A MEDAL?"
-   }
-  },
-  {
-   "id": "54s0",
+   "start": 1067.047,
+   "dur": 4.893,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND)"
+    "tag": "THE AMERICAN JUDGES · DACHAU, APRIL 1947"
    },
-   "start": 942.503,
-   "dur": 63.4,
-   "media": "media/clips/ob_54s0_9db6767b.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_054b_T12_2178_2f736df0.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "54c",
+   "start": 1071.941,
+   "dur": 4.893,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_054c_T11_2291_7623e1f5.mp4",
+   "aspect": 1.485
   },
   {
    "id": "55a",
-   "start": 1005.903,
-   "dur": 7.825,
+   "start": 1076.834,
+   "dur": 4.611,
    "type": "foot",
    "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+    "tag": "DEFENCE COUNSEL · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_055a_S13_3720_5147169d.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_055a_T12_626_d62d95ef.mp4",
+   "aspect": 1.448
   },
   {
    "id": "55b",
-   "start": 1013.728,
-   "dur": 7.825,
-   "type": "foot",
+   "start": 1081.445,
+   "dur": 7.378,
+   "type": "quote",
    "params": {
-    "tag": "THE COURTROOM · 5 MARCH 1947"
-   },
-   "media": "media/clips/ob_055b_S13_3300_afbec434.mp4",
-   "aspect": 1.458
+    "text": "In spite of the extravagant statements made in the newspapers, the record contains little convincing evidence against the accused.",
+    "who": "Review by Harold Kuhn and Richard Schneider, 1948"
+   }
   },
   {
    "id": "55c",
-   "start": 1021.553,
-   "dur": 7.825,
+   "start": 1088.823,
+   "dur": 4.611,
    "type": "quote",
    "params": {
-    "text": "...more or less volunteers, condemned persons.",
-    "who": "Karl Gebhardt, testimony"
+    "text": "...the record is especially silent.",
+    "who": "The same review, on the tattooed skin"
    }
-  },
-  {
-   "id": "55d",
-   "start": 1029.378,
-   "dur": 7.825,
-   "type": "foot",
-   "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
-   },
-   "media": "media/clips/ob_055d_S13_483_ccb108db.mp4",
-   "aspect": 1.458
   },
   {
    "id": "56a",
-   "start": 1037.203,
-   "dur": 6.25,
-   "type": "foot",
+   "start": 1093.434,
+   "dur": 5.007,
+   "type": "photo",
    "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+    "cap": "ILSE KOCH POINTS OUT PLACES ON A MAP OF BUCHENWALD",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)",
+    "closeup": "1"
    },
-   "media": "media/clips/ob_056a_S13_2348_112fdd04.mp4",
-   "aspect": 1.458
+   "media": "media/photos/ko_pmap.jpg",
+   "aspect": 1.25
   },
   {
    "id": "56b",
-   "start": 1043.453,
-   "dur": 5.0,
-   "type": "say",
+   "start": 1098.441,
+   "dur": 5.007,
+   "type": "foot",
    "params": {
-    "t": "NO TRIAL · NO CONSENT"
-   }
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_056b_T12_2529_830851f0.mp4",
+   "aspect": 1.455
   },
   {
    "id": "56c",
-   "start": 1048.453,
-   "dur": 6.25,
+   "start": 1103.447,
+   "dur": 5.007,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · DOCTORS' TRIAL, 1946"
+    "tag": "THE DEFENCE TABLES · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_056c_S12_2460_21177d32.mp4",
+   "media": "media/clips/ko_056c_T12_1713_01f47ccd.mp4",
    "aspect": 1.455
   },
   {
    "id": "57a",
-   "start": 1054.703,
-   "dur": 4.013,
+   "start": 1108.454,
+   "dur": 4.4,
    "type": "foot",
    "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+    "tag": "THE AMERICAN JUDGES · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_057a_S13_178_ae2cb04c.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_057a_T12_3316_c6a1e0ae.mp4",
+   "aspect": 1.448
   },
   {
    "id": "57b",
-   "start": 1058.716,
-   "dur": 4.013,
-   "type": "num",
+   "start": 1112.854,
+   "dur": 4.4,
+   "type": "foot",
    "params": {
-    "n": "3 × 12",
-    "s": "WOMEN IN THE FIRST OPERATIONS"
-   }
+    "tag": "AN AMERICAN DEFENCE COUNSEL · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_057b_T12_3710_52531c98.mp4",
+   "aspect": 1.448
   },
   {
    "id": "57c",
-   "start": 1062.73,
-   "dur": 4.013,
+   "start": 1117.254,
+   "dur": 4.4,
    "type": "foot",
    "params": {
-    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "media": "media/clips/ob_057c_S13_3799_68b64d0e.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_057c_ACC_91_31c93ab2.mp4",
+   "aspect": 1.478
   },
   {
    "id": "58a",
-   "start": 1066.743,
-   "dur": 4.05,
-   "type": "photo",
+   "start": 1121.654,
+   "dur": 6.325,
+   "type": "quote",
    "params": {
-    "cap": "HERTA OBERHEUSER",
-    "orig": "Nuremberg, 8 April 1947",
-    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
-    "closeup": "1"
-   },
-   "media": "media/photos/ob_s75.jpg",
-   "aspect": 1.481
+    "text": "I can't see anything on which we honestly can hold the accused.",
+    "who": "Col. J. L. Harbaugh, Judge Advocate, European Command"
+   }
   },
   {
    "id": "58b",
-   "start": 1070.793,
-   "dur": 3.24,
-   "type": "say",
+   "start": 1127.979,
+   "dur": 4.518,
+   "type": "foot",
    "params": {
-    "t": "\"THE POLISH UNDERGROUND\""
-   }
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
+   },
+   "media": "media/clips/ko_058b_ACC_762_3f934b51.mp4",
+   "aspect": 1.471
   },
   {
    "id": "58c",
-   "start": 1074.033,
-   "dur": 4.05,
-   "type": "foot",
+   "start": 1132.496,
+   "dur": 4.518,
+   "type": "num",
    "params": {
-    "tag": "THE DOCK · 19 JULY 1947"
-   },
-   "media": "media/clips/ob_058c_S16_5_bed14c6c.mp4",
-   "aspect": 1.458
-  },
-  {
-   "id": "59a",
-   "start": 1078.083,
-   "dur": 3.686,
-   "type": "say",
-   "params": {
-    "t": "19 JULY 1947 · DAY 139"
+    "n": "4",
+    "s": "YEARS"
    }
   },
   {
-   "id": "59b",
-   "start": 1081.769,
-   "dur": 4.607,
+   "id": "59a",
+   "start": 1137.014,
+   "dur": 3.552,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 19 JULY 1947"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "media": "media/clips/ob_059b_S16_1400_b6903acd.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_059a_ACC_1302_e1d693fb.mp4",
+   "aspect": 1.475
+  },
+  {
+   "id": "59b",
+   "start": 1140.566,
+   "dur": 3.552,
+   "type": "foot",
+   "params": {
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
+   },
+   "media": "media/clips/ko_059b_ACC_136_adb085f0.mp4",
+   "aspect": 1.478
   },
   {
    "id": "59c",
-   "start": 1086.376,
-   "dur": 4.607,
+   "start": 1144.118,
+   "dur": 3.552,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 19 JULY 1947"
+    "tag": "OCCUPATION OFFICIALS SIGN · BERLIN, DECEMBER 1945"
    },
-   "media": "media/clips/ob_059c_S16_47_0fdeb9e3.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_059c_ACC_2522_f6827a4d.mp4",
+   "aspect": 1.468
   },
   {
-   "id": "59s0",
+   "id": "59d",
+   "start": 1147.67,
+   "dur": 3.552,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER'S FINAL STATEMENT · 19 JULY 1947 (ORIGINAL SOUND)"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "start": 1090.983,
-   "dur": 47.2,
-   "media": "media/clips/ob_59s0_c5c692d2.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_059d_ACC_809_34326eda.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "59e",
+   "start": 1151.222,
+   "dur": 3.552,
+   "type": "foot",
+   "params": {
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
+   },
+   "media": "media/clips/ko_059e_ACC_1339_02f082cd.mp4",
+   "aspect": 1.478
   },
   {
    "id": "60a",
-   "start": 1138.183,
-   "dur": 7.024,
+   "start": 1154.774,
+   "dur": 3.807,
    "type": "foot",
    "params": {
-    "tag": "THE JUDGES · 20 AUGUST 1947"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "media": "media/clips/ob_060a_S81_2100_84977162.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_060a_ACC_173_c9285bf1.mp4",
+   "aspect": 1.475
   },
   {
    "id": "60b",
-   "start": 1145.207,
-   "dur": 9.131,
-   "type": "quote",
+   "start": 1158.581,
+   "dur": 3.807,
+   "type": "num",
    "params": {
-    "text": "The voluntary consent of the human subject is absolutely essential.",
-    "who": "The Nuremberg Code, in the judgment of 20 August 1947"
+    "n": "LIFE → 4",
+    "s": "YEARS"
    }
   },
   {
    "id": "60c",
-   "start": 1154.337,
-   "dur": 7.024,
+   "start": 1162.387,
+   "dur": 3.807,
    "type": "foot",
    "params": {
-    "tag": "DEFENCE COUNSEL · 19 JULY 1947"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "media": "media/clips/ob_060c_S16_3240_da04a493.mp4",
-   "aspect": 1.458
-  },
-  {
-   "id": "60d",
-   "start": 1161.361,
-   "dur": 7.024,
-   "type": "quote",
-   "params": {
-    "text": "It is a personal duty and responsibility...",
-    "who": "The Nuremberg Code, in the judgment of 20 August 1947"
-   }
-  },
-  {
-   "id": "60e",
-   "start": 1168.384,
-   "dur": 5.619,
-   "type": "say",
-   "params": {
-    "t": "THE NUREMBERG CODE"
-   }
+   "media": "media/clips/ko_060c_ACC_846_fa87e974.mp4",
+   "aspect": 1.478
   },
   {
    "id": "61a",
-   "start": 1174.003,
-   "dur": 4.95,
-   "type": "num",
+   "start": 1166.194,
+   "dur": 5.34,
+   "type": "foot",
    "params": {
-    "n": "16",
-    "s": "GUILTY · 7 SENTENCED TO DEATH"
-   }
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
+   },
+   "media": "media/clips/ko_061a_ACC_1376_3341fa27.mp4",
+   "aspect": 1.478
   },
   {
    "id": "61b",
-   "start": 1178.953,
-   "dur": 4.95,
-   "type": "foot",
+   "start": 1171.534,
+   "dur": 10.68,
+   "type": "quote",
    "params": {
-    "tag": "THE COURTROOM · 20 AUGUST 1947"
-   },
-   "media": "media/clips/ob_061b_S81_2260_d2f20ede.mp4",
-   "aspect": 1.458
+    "text": "There is no convincing evidence that she selected inmates for extermination in order to secure tattooed skin or that she possessed any articles made of human skin.",
+    "who": "Gen. Lucius D. Clay, September 1948 (as reported by the Jewish Telegraphic Agency)"
+   }
   },
   {
    "id": "62a",
-   "start": 1183.903,
-   "dur": 4.48,
+   "start": 1182.214,
+   "dur": 3.285,
    "type": "quote",
    "params": {
-    "text": "...was thoroughly aware of the nature and purpose of the experiments.",
-    "who": "Judgment of Military Tribunal I, 20 August 1947"
+    "text": "I hold no sympathy for Ilse Koch.",
+    "who": "Gen. Lucius D. Clay"
    }
   },
   {
    "id": "62b",
-   "start": 1188.383,
-   "dur": 4.48,
-   "type": "photo",
-   "params": {
-    "cap": "HERTA OBERHEUSER",
-    "orig": "Nuremberg, 20 August 1947",
-    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
-    "closeup": "1"
-   },
-   "media": "media/photos/ob_s108.jpg",
-   "aspect": 1.481
-  },
-  {
-   "id": "62c",
-   "start": 1192.863,
-   "dur": 4.48,
-   "type": "quote",
-   "params": {
-    "text": "...personally committed atrocities...",
-    "who": "Judgment of Military Tribunal I, 20 August 1947"
-   }
-  },
-  {
-   "id": "63a",
-   "start": 1197.343,
-   "dur": 3.8,
+   "start": 1185.499,
+   "dur": 3.285,
    "type": "foot",
    "params": {
-    "tag": "A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947"
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
    },
-   "media": "media/clips/ob_063a_S232_60_32d4e5cf.mp4",
+   "media": "media/clips/ko_062b_I32_935_39c0b35b.mp4",
    "aspect": 1.458
   },
   {
-   "id": "63b",
-   "start": 1201.143,
-   "dur": 3.8,
+   "id": "62c",
+   "start": 1188.784,
+   "dur": 3.285,
    "type": "foot",
    "params": {
-    "tag": "A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947"
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
    },
-   "media": "media/clips/ob_063b_S232_240_6349111b.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_062c_ACC_213_143a3c94.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "62d",
+   "start": 1192.069,
+   "dur": 3.285,
+   "type": "foot",
+   "params": {
+    "tag": "BUCHENWALD · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_062d_C1_3587_ddc24334.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "63a",
+   "start": 1195.354,
+   "dur": 4.034,
+   "type": "foot",
+   "params": {
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
+   },
+   "media": "media/clips/ko_063a_ACC_886_36ad427f.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "63b",
+   "start": 1199.388,
+   "dur": 4.034,
+   "type": "quote",
+   "params": {
+    "text": "...absolutely proven...",
+    "who": "Gen. Lucius D. Clay, years later, on goat skin (his claim)"
+   }
+  },
+  {
+   "id": "63c",
+   "start": 1203.423,
+   "dur": 4.034,
+   "type": "foot",
+   "params": {
+    "tag": "A LAMPSHADE ON THE EXHIBIT TABLE · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_063c_C1_4671_32cb40f2.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "63d",
+   "start": 1207.457,
+   "dur": 4.034,
+   "type": "foot",
+   "params": {
+    "tag": "WEIMAR CIVILIANS · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_063d_C1_9224_5b339f39.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "63e",
+   "start": 1211.491,
+   "dur": 4.034,
+   "type": "foot",
+   "params": {
+    "tag": "THE ALLIED CONTROL COUNCIL, BERLIN · DECEMBER 1945"
+   },
+   "media": "media/clips/ko_063e_ACC_1431_664f67a3.mp4",
+   "aspect": 1.471
+  },
+  {
+   "id": "63f",
+   "start": 1215.526,
+   "dur": 5.648,
+   "type": "quote",
+   "params": {
+    "text": "I suppose I received more abuse for that than for anything else I did in Germany.",
+    "who": "Gen. Lucius D. Clay"
+   }
   },
   {
    "id": "64a",
-   "start": 1204.943,
-   "dur": 4.123,
-   "type": "foot",
+   "start": 1221.174,
+   "dur": 5.19,
+   "type": "photo",
    "params": {
-    "tag": "A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947"
+    "cap": "ILSE KOCH TESTIFIES",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)",
+    "closeup": "1"
    },
-   "media": "media/clips/ob_064a_S232_420_67c7d253.mp4",
-   "aspect": 1.461
+   "media": "media/photos/ko_ptest.jpg",
+   "aspect": 1.23
   },
   {
    "id": "64b",
-   "start": 1209.066,
-   "dur": 4.123,
+   "start": 1226.364,
+   "dur": 5.19,
    "type": "foot",
    "params": {
-    "tag": "WILHELM BEIGLBÖCK HEARS HIS SENTENCE · 20 AUGUST 1947"
+    "tag": "US SENATORS AND CONGRESSMEN AT BUCHENWALD · 24 APRIL 1945"
    },
-   "media": "media/clips/ob_064b_S81_60_a887f96f.mp4",
+   "media": "media/clips/ko_064b_S41_62_5953095e.mp4",
    "aspect": 1.458
   },
   {
    "id": "64c",
-   "start": 1213.19,
-   "dur": 4.123,
+   "start": 1231.554,
+   "dur": 5.19,
    "type": "foot",
    "params": {
-    "tag": "WILHELM BEIGLBÖCK HEARS HIS SENTENCE · 20 AUGUST 1947"
+    "tag": "SURVIVORS · BUCHENWALD, APRIL 1945"
    },
-   "media": "media/clips/ob_064c_S81_102_d2f71e9d.mp4",
+   "media": "media/clips/ko_064c_BUC_755_0adeee6e.mp4",
    "aspect": 1.458
   },
   {
-   "id": "64s0",
+   "id": "64d",
+   "start": 1236.744,
+   "dur": 5.19,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER IS SENTENCED · 20 AUGUST 1947 (ORIGINAL SOUND)"
+    "tag": "WEIMAR CIVILIANS LINE UP · BUCHENWALD, 16 APRIL 1945"
    },
-   "start": 1217.313,
-   "dur": 36.1,
-   "media": "media/clips/ob_64s0_c6c7e42b.mp4",
+   "media": "media/clips/ko_064d_C1_4005_68c36109.mp4",
    "aspect": 1.458
   },
   {
    "id": "65a",
-   "start": 1253.413,
-   "dur": 4.0,
-   "type": "photo",
+   "start": 1241.934,
+   "dur": 6.1,
+   "type": "foot",
    "params": {
-    "cap": "HERTA OBERHEUSER HEARS HER SENTENCE",
-    "orig": "Nuremberg, 20 August 1947",
-    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)"
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
    },
-   "media": "media/photos/ob_psent.jpg",
-   "aspect": 1.271
+   "media": "media/clips/ko_065a_I32_1429_01b5942e.mp4",
+   "aspect": 1.458
   },
   {
    "id": "65b",
-   "start": 1257.413,
-   "dur": 4.0,
-   "type": "num",
+   "start": 1248.034,
+   "dur": 6.1,
+   "type": "foot",
    "params": {
-    "n": "20",
-    "s": "YEARS"
+    "tag": "SURVIVORS LEAVE FOR HOME · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_065b_B64_52_a2518bbb.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "65c",
+   "start": 1254.134,
+   "dur": 6.1,
+   "type": "quote",
+   "params": {
+    "text": "...incomprehensible.",
+    "who": "Peter Zenkl, former vice-premier of Czechoslovakia, 1 October 1948 (as reported by the Jewish Telegraphic Agency)"
    }
   },
   {
-   "id": "66a",
-   "start": 1261.413,
-   "dur": 3.9,
-   "type": "num",
+   "id": "65d",
+   "start": 1260.234,
+   "dur": 6.1,
+   "type": "foot",
    "params": {
-    "n": "5",
-    "s": "YEARS SERVED"
+    "tag": "WEIMAR CIVILIANS AT BUCHENWALD · 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_065d_WEI_2095_55483e18.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "66a",
+   "start": 1266.334,
+   "dur": 6.6,
+   "type": "foot",
+   "params": {
+    "tag": "THE CONGRESSIONAL GROUP · WEIMAR, 24 APRIL 1945"
+   },
+   "media": "media/clips/ko_066a_S41_1257_d614200b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "66b",
+   "start": 1272.934,
+   "dur": 9.9,
+   "type": "quote",
+   "params": {
+    "text": "The Committee feels that Congress and the people are entitled to an explanation...",
+    "who": "Sen. Homer Ferguson, September 1948 (as reported by the Jewish Telegraphic Agency)"
    }
   },
   {
    "id": "67a",
-   "start": 1265.313,
-   "dur": 5.014,
+   "start": 1282.834,
+   "dur": 5.462,
    "type": "foot",
    "params": {
-    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
+    "tag": "US SENATORS AND CONGRESSMEN AT BUCHENWALD · 24 APRIL 1945"
    },
-   "media": "media/clips/ob_067a_LAN_60_c063ba3d.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_067a_S41_115_9b3aa0e6.mp4",
+   "aspect": 1.458
   },
   {
    "id": "67b",
-   "start": 1270.327,
-   "dur": 5.014,
-   "type": "foot",
+   "start": 1288.296,
+   "dur": 8.738,
+   "type": "quote",
    "params": {
-    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
-   },
-   "media": "media/clips/ob_067b_LAN_1120_fcc6dd51.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "67c",
-   "start": 1275.342,
-   "dur": 4.011,
-   "type": "say",
-   "params": {
-    "t": "2 JUNE 1948: SEVEN HANGED"
+    "text": "...a vicious sadist who has killed many prisoners and used human skin to make gloves and lampshades...",
+    "who": "Sen. Homer Ferguson (as reported by the Jewish Telegraphic Agency)"
    }
   },
   {
    "id": "68a",
-   "start": 1279.353,
-   "dur": 4.593,
+   "start": 1297.034,
+   "dur": 5.26,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_068a_T12_5391_4f60d269.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "68b",
+   "start": 1302.294,
+   "dur": 5.26,
+   "type": "quote",
+   "params": {
+    "text": "Nor could the accused be tried again for the same offense...",
+    "who": "Kenneth Royall, Secretary of the Army (as reported by the Jewish Telegraphic Agency)"
+   }
+  },
+  {
+   "id": "68c",
+   "start": 1307.554,
+   "dur": 5.26,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_068c_T11_2342_ddf51138.mp4",
+   "aspect": 1.538
+  },
+  {
+   "id": "68d",
+   "start": 1312.814,
+   "dur": 5.26,
+   "type": "quote",
+   "params": {
+    "text": "...the available evidence would justify no other charges.",
+    "who": "Kenneth Royall (as reported by the Jewish Telegraphic Agency)"
+   }
+  },
+  {
+   "id": "68e",
+   "start": 1318.074,
+   "dur": 5.26,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_068e_T12_2580_994d46a5.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "69a",
+   "start": 1323.334,
+   "dur": 5.523,
+   "type": "foot",
+   "params": {
+    "tag": "DACHAU SURVIVORS · APRIL 1945"
+   },
+   "media": "media/clips/ko_069a_BUC_4426_f90aa631.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "69b",
+   "start": 1328.857,
+   "dur": 5.523,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_069b_T12_886_e0f96549.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "69c",
+   "start": 1334.381,
+   "dur": 5.523,
+   "type": "quote",
+   "params": {
+    "text": "...virtually impossible...",
+    "who": "Clay's war crimes staff, Frankfurt (as reported by the Jewish Telegraphic Agency)"
+   }
+  },
+  {
+   "id": "70a",
+   "start": 1339.904,
+   "dur": 5.58,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_070a_DOD_1235_7ce8a484.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "70b",
+   "start": 1345.484,
+   "dur": 5.58,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_070b_DOD_2240_4e0a3c39.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "70c",
+   "start": 1351.064,
+   "dur": 5.58,
+   "type": "foot",
+   "params": {
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_070c_DOD_3161_36ac9789.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "71a",
+   "start": 1356.644,
+   "dur": 4.454,
    "type": "foot",
    "params": {
     "tag": "LANDSBERG PRISON, BAVARIA · 1945"
    },
-   "media": "media/clips/ob_068a_LAN_111_01eef7db.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "68b",
-   "start": 1283.946,
-   "dur": 4.593,
-   "type": "foot",
-   "params": {
-    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
-   },
-   "media": "media/clips/ob_068b_W215_1020_57f3e3e8.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "68c",
-   "start": 1288.54,
-   "dur": 4.593,
-   "type": "foot",
-   "params": {
-    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
-   },
-   "media": "media/clips/ob_068c_W215_1160_e76b82bc.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "69a",
-   "start": 1293.133,
-   "dur": 5.029,
-   "type": "foot",
-   "params": {
-    "tag": "THE AMERICAN HIGH COMMISSIONER IN WEST GERMANY · 1949 (WELT IM FILM)"
-   },
-   "media": "media/clips/ob_069a_W215_240_569dcbfa.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "69b",
-   "start": 1298.162,
-   "dur": 4.023,
-   "type": "say",
-   "params": {
-    "t": "A PETITION FOR CLEMENCY"
-   }
-  },
-  {
-   "id": "69c",
-   "start": 1302.184,
-   "dur": 5.029,
-   "type": "foot",
-   "params": {
-    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
-   },
-   "media": "media/clips/ob_069c_W215_1300_2ed10050.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "70a",
-   "start": 1307.213,
-   "dur": 3.655,
-   "type": "say",
-   "params": {
-    "t": "JANUARY 1951: CUT TO 10 YEARS"
-   }
-  },
-  {
-   "id": "70b",
-   "start": 1310.868,
-   "dur": 4.569,
-   "type": "foot",
-   "params": {
-    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
-   },
-   "media": "media/clips/ob_070b_W215_1440_7c40a51e.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "70c",
-   "start": 1315.438,
-   "dur": 3.655,
-   "type": "say",
-   "params": {
-    "t": "APRIL 1952: RELEASED"
-   }
-  },
-  {
-   "id": "71a",
-   "start": 1319.093,
-   "dur": 3.563,
-   "type": "foot",
-   "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
-   },
-   "media": "media/clips/ob_071a_BRE_1800_7d5beece.mp4",
+   "media": "media/clips/ko_071a_LAN_102_d449110e.mp4",
    "aspect": 1.333
   },
   {
    "id": "71b",
-   "start": 1322.656,
-   "dur": 3.563,
+   "start": 1361.098,
+   "dur": 4.454,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "PRISONERS IN THE YARD · DACHAU, MAY 1946"
    },
-   "media": "media/clips/ob_071b_BRE_1900_c96e29db.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_071b_D96_467_6752fef0.mp4",
+   "aspect": 1.458
   },
   {
    "id": "71c",
-   "start": 1326.219,
-   "dur": 2.851,
-   "type": "say",
-   "params": {
-    "t": "A FAMILY DOCTOR"
-   }
-  },
-  {
-   "id": "71d",
-   "start": 1329.07,
-   "dur": 3.563,
+   "start": 1365.551,
+   "dur": 4.454,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
    },
-   "media": "media/clips/ob_071d_BRE_2000_565c319f.mp4",
+   "media": "media/clips/ko_071c_LAN_1162_43da2b95.mp4",
    "aspect": 1.333
   },
   {
    "id": "72a",
-   "start": 1332.633,
-   "dur": 5.233,
+   "start": 1370.005,
+   "dur": 4.623,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · 9 DECEMBER 1946"
+    "tag": "THE CONGRESSIONAL GROUP · WEIMAR, 24 APRIL 1945"
    },
-   "media": "media/clips/ob_072a_S20_2220_369409c0.mp4",
-   "aspect": 1.485
+   "media": "media/clips/ko_072a_S41_1324_d8d926ba.mp4",
+   "aspect": 1.458
   },
   {
    "id": "72b",
-   "start": 1337.866,
-   "dur": 4.187,
-   "type": "say",
+   "start": 1374.628,
+   "dur": 4.623,
+   "type": "foot",
    "params": {
-    "t": "FRITZ FISCHER: LIFE → 15 YEARS → FREE, 1954"
-   }
+    "tag": "THE NUREMBERG TRIAL · 13 DECEMBER 1945"
+   },
+   "media": "media/clips/ko_072b_DOD_221_d8e45957.mp4",
+   "aspect": 1.458
   },
   {
    "id": "72c",
-   "start": 1342.053,
-   "dur": 5.233,
+   "start": 1379.252,
+   "dur": 4.623,
    "type": "foot",
    "params": {
-    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
    },
-   "media": "media/clips/ob_072c_W215_1580_53f270cc.mp4",
+   "media": "media/clips/ko_072c_PJ_3110_8e1596cf.mp4",
    "aspect": 1.333
   },
   {
    "id": "72d",
-   "start": 1347.286,
-   "dur": 4.187,
-   "type": "say",
+   "start": 1383.875,
+   "dur": 4.623,
+   "type": "foot",
    "params": {
-    "t": "BOEHRINGER, INGELHEIM"
-   }
+    "tag": "DEFENCE COUNSEL · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_072d_T12_673_37b06d9f.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "72e",
+   "start": 1388.498,
+   "dur": 4.623,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · NOVEMBER 1945"
+   },
+   "media": "media/clips/ko_072e_EN_1052_a9a6fc82.mp4",
+   "aspect": 1.28
+  },
+  {
+   "id": "72f",
+   "start": 1393.122,
+   "dur": 4.623,
+   "type": "foot",
+   "params": {
+    "tag": "US SENATORS AND CONGRESSMEN AT BUCHENWALD · 24 APRIL 1945"
+   },
+   "media": "media/clips/ko_072f_S41_171_8daaef04.mp4",
+   "aspect": 1.458
   },
   {
    "id": "73a",
-   "start": 1351.473,
-   "dur": 3.829,
+   "start": 1397.745,
+   "dur": 4.821,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "THE CONGRESSIONAL GROUP · WEIMAR, 24 APRIL 1945"
    },
-   "media": "media/clips/ob_073a_BRE_2100_5c122e83.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_073a_S41_1372_06d8d999.mp4",
+   "aspect": 1.458
   },
   {
    "id": "73b",
-   "start": 1355.302,
-   "dur": 3.063,
+   "start": 1402.566,
+   "dur": 3.857,
    "type": "say",
    "params": {
-    "t": "1957: LICENCE CASE THROWN OUT"
+    "t": "TRUMAN: \"KNEW NOTHING OF THE MATTER\""
    }
   },
   {
    "id": "73c",
-   "start": 1358.364,
-   "dur": 3.829,
+   "start": 1406.424,
+   "dur": 4.821,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "SPECTATORS ARRIVE · THE BUCHENWALD TRIAL OPENS, DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_073c_BRE_2200_f6a41c10.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_073c_T12_92_3316a363.mp4",
+   "aspect": 1.448
   },
   {
    "id": "74a",
-   "start": 1362.193,
-   "dur": 4.713,
+   "start": 1411.245,
+   "dur": 3.863,
    "type": "foot",
    "params": {
-    "tag": "WEST GERMANY · 1959 (US ARMY FILM)"
+    "tag": "THE DEFENCE TABLES · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_074a_G59_300_76f92434.mp4",
-   "aspect": 1.333
+   "media": "media/clips/ko_074a_T12_1764_7547ba36.mp4",
+   "aspect": 1.455
   },
   {
    "id": "74b",
-   "start": 1366.906,
-   "dur": 4.713,
+   "start": 1415.108,
+   "dur": 3.863,
    "type": "quote",
    "params": {
-    "text": "...a cynical affront to the ideals of the practice of medicine.",
-    "who": "Dr. Eric Townsend, British Medical Association, July 1958 (as reported by the Jewish Telegraphic Agency)"
+    "text": "...made a grave mistake...",
+    "who": "Senate investigations subcommittee report, 27 December 1948"
    }
   },
   {
    "id": "74c",
-   "start": 1371.62,
-   "dur": 4.713,
-   "type": "foot",
+   "start": 1418.971,
+   "dur": 5.794,
+   "type": "quote",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
-   },
-   "media": "media/clips/ob_074c_BRE_2300_568e7db3.mp4",
-   "aspect": 1.333
+    "text": "...no persuasive mitigating evidence in the record to justify any reduction of sentence.",
+    "who": "Senate investigations subcommittee report, 27 December 1948"
+   }
   },
   {
    "id": "75a",
-   "start": 1376.333,
-   "dur": 3.778,
-   "type": "say",
+   "start": 1424.765,
+   "dur": 5.913,
+   "type": "quote",
    "params": {
-    "t": "KIEL · 6 AUGUST 1958"
+    "text": "...an isolated blemish on the vigilance and certainty...",
+    "who": "Senate investigations subcommittee report, 27 December 1948"
    }
   },
   {
    "id": "75b",
-   "start": 1380.111,
-   "dur": 4.723,
+   "start": 1430.678,
+   "dur": 5.913,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE COURTROOM · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_075b_S15_3022_911b9475.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_075b_T12_942_75212d76.mp4",
+   "aspect": 1.448
   },
   {
    "id": "75c",
-   "start": 1384.835,
-   "dur": 3.778,
+   "start": 1436.591,
+   "dur": 4.731,
    "type": "say",
    "params": {
-    "t": "\"THREE MERCY KILLINGS\""
+    "t": "\"JURIDICAL FINALITY\""
    }
   },
   {
-   "id": "76a",
-   "start": 1388.613,
-   "dur": 5.0,
+   "id": "75d",
+   "start": 1441.322,
+   "dur": 5.913,
    "type": "foot",
    "params": {
-    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_076a_W215_1720_acd4c924.mp4",
+   "media": "media/clips/ko_075d_W215_880_2c9f346d.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "76a",
+   "start": 1447.235,
+   "dur": 5.215,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_076a_W215_1020_8284506b.mp4",
    "aspect": 1.333
   },
   {
    "id": "76b",
-   "start": 1393.613,
-   "dur": 4.0,
-   "type": "say",
+   "start": 1452.45,
+   "dur": 8.345,
+   "type": "quote",
    "params": {
-    "t": "CAMP SURVIVORS DEMONSTRATE"
+    "text": "Nothing so quickly arouses the public to the belief of possible impropriety as concealment.",
+    "who": "Senate investigations subcommittee report, 27 December 1948"
    }
   },
   {
    "id": "77a",
-   "start": 1397.613,
-   "dur": 6.13,
-   "type": "say",
-   "params": {
-    "t": "13 AUGUST 1958: LICENCE REVOKED"
-   }
-  },
-  {
-   "id": "78a",
-   "start": 1403.743,
-   "dur": 6.08,
-   "type": "photo",
-   "params": {
-    "cap": "POLISH SURVIVORS ARRIVE IN NUREMBERG",
-    "orig": "15 December 1946",
-    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)",
-    "closeup": "1"
-   },
-   "media": "media/photos/ob_pwit.jpg",
-   "aspect": 1.25
-  },
-  {
-   "id": "78b",
-   "start": 1409.823,
-   "dur": 6.08,
-   "type": "num",
-   "params": {
-    "n": "35",
-    "s": "WOMEN BROUGHT TO THE US · DECEMBER 1958"
-   }
-  },
-  {
-   "id": "79a",
-   "start": 1415.903,
-   "dur": 4.511,
-   "type": "say",
-   "params": {
-    "t": "BRITAIN'S PROTEST?"
-   }
-  },
-  {
-   "id": "79b",
-   "start": 1420.414,
-   "dur": 5.638,
+   "start": 1460.795,
+   "dur": 4.808,
    "type": "foot",
    "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "THE DEFENDANTS PLEAD · DACHAU, APRIL 1947"
    },
-   "media": "media/clips/ob_079b_S15_3214_79ec84ff.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_077a_T12_4889_c843d529.mp4",
+   "aspect": 1.448
   },
   {
-   "id": "79c",
-   "start": 1426.052,
-   "dur": 4.511,
-   "type": "say",
-   "params": {
-    "t": "A SURVIVOR WHO RECOGNISED HER?"
-   }
-  },
-  {
-   "id": "80a",
-   "start": 1430.563,
-   "dur": 7.295,
+   "id": "77b",
+   "start": 1465.603,
+   "dur": 4.808,
    "type": "foot",
    "params": {
-    "tag": "THE COURTROOM · 21 NOVEMBER 1946"
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
    },
-   "media": "media/clips/ob_080a_S84_2900_62306e14.mp4",
-   "aspect": 1.465
-  },
-  {
-   "id": "80b",
-   "start": 1437.858,
-   "dur": 7.295,
-   "type": "foot",
-   "params": {
-    "tag": "THE DOCK · 19 JULY 1947"
-   },
-   "media": "media/clips/ob_080b_S16_1447_ccc36a45.mp4",
-   "aspect": 1.458
-  },
-  {
-   "id": "81a",
-   "start": 1445.153,
-   "dur": 5.452,
-   "type": "say",
-   "params": {
-    "t": "DECEMBER 1960"
-   }
-  },
-  {
-   "id": "81b",
-   "start": 1450.605,
-   "dur": 6.815,
-   "type": "foot",
-   "params": {
-    "tag": "WEST GERMANY · 1959 (US ARMY FILM)"
-   },
-   "media": "media/clips/ob_081b_G59_348_8ae0e861.mp4",
+   "media": "media/clips/ko_077b_LAN_148_fd6a7f1c.mp4",
    "aspect": 1.333
   },
   {
-   "id": "81c",
-   "start": 1457.421,
-   "dur": 5.452,
+   "id": "77c",
+   "start": 1470.411,
+   "dur": 4.808,
+   "type": "foot",
+   "params": {
+    "tag": "A DEFENDANT · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_077c_T12_3509_60908349.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "77d",
+   "start": 1475.219,
+   "dur": 4.808,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_077d_T11_2847_bb2f4831.mp4",
+   "aspect": 1.513
+  },
+  {
+   "id": "77e",
+   "start": 1480.027,
+   "dur": 4.808,
+   "type": "foot",
+   "params": {
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
+   },
+   "media": "media/clips/ko_077e_LAN_1208_8edf280c.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "78a",
+   "start": 1484.835,
+   "dur": 5.65,
+   "type": "photo",
+   "params": {
+    "cap": "ILSE KOCH WALKS TO THE STAND",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)"
+   },
+   "media": "media/photos/ko_pwalk.jpg",
+   "aspect": 1.237
+  },
+  {
+   "id": "78b",
+   "start": 1490.485,
+   "dur": 5.65,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_078b_T11_3452_1d477172.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "79a",
+   "start": 1496.135,
+   "dur": 4.076,
+   "type": "foot",
+   "params": {
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
+   },
+   "media": "media/clips/ko_079a_LAN_198_46c17330.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "79b",
+   "start": 1500.211,
+   "dur": 4.076,
+   "type": "foot",
+   "params": {
+    "tag": "THE CELL BLOCK · DACHAU, MAY 1946"
+   },
+   "media": "media/clips/ko_079b_D96_696_a8c5cf4a.mp4",
+   "aspect": 1.461
+  },
+  {
+   "id": "79c",
+   "start": 1504.288,
+   "dur": 3.261,
    "type": "say",
    "params": {
-    "t": "LICENCE STAYS REVOKED"
+    "t": "RELEASED · RE-ARRESTED"
    }
+  },
+  {
+   "id": "79d",
+   "start": 1507.549,
+   "dur": 4.076,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_079d_BRE_1060_46bf6c57.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "80a",
+   "start": 1511.625,
+   "dur": 3.553,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_080a_W215_1160_5aa9088c.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "80b",
+   "start": 1515.178,
+   "dur": 3.553,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_080b_W215_1300_b765436f.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "80c",
+   "start": 1518.73,
+   "dur": 3.553,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_080c_W215_1440_e42eb3a6.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "80d",
+   "start": 1522.283,
+   "dur": 3.553,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_080d_W215_1580_6327e3bf.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "81a",
+   "start": 1525.835,
+   "dur": 5.67,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_081a_BRE_1160_2caac406.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "81b",
+   "start": 1531.505,
+   "dur": 5.67,
+   "type": "num",
+   "params": {
+    "n": "45",
+    "s": "MURDERS · 135 MORE AS ACCOMPLICE"
+   }
+  },
+  {
+   "id": "81c",
+   "start": 1537.175,
+   "dur": 5.67,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_081c_BRE_1260_ae5f13bb.mp4",
+   "aspect": 1.333
   },
   {
    "id": "82a",
-   "start": 1462.873,
-   "dur": 9.348,
-   "type": "quote",
+   "start": 1542.845,
+   "dur": 5.116,
+   "type": "foot",
    "params": {
-    "text": "...unequivocally determined to express opposition to the medical experimentations undertaken during the Nazi regime.",
-    "who": "West German Medical Association, December 1960 (as reported by the Jewish Telegraphic Agency)"
-   }
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_082a_BRE_1500_9765a39b.mp4",
+   "aspect": 1.333
   },
   {
    "id": "82b",
-   "start": 1472.221,
-   "dur": 6.232,
+   "start": 1547.961,
+   "dur": 5.116,
    "type": "foot",
    "params": {
-    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_082b_W215_1860_ede615ce.mp4",
+   "media": "media/clips/ko_082b_W215_1720_9d4a230f.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "82c",
+   "start": 1553.077,
+   "dur": 5.116,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_082c_BRE_1600_9aa54964.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "82d",
+   "start": 1558.193,
+   "dur": 5.116,
+   "type": "num",
+   "params": {
+    "n": "~250",
+    "s": "WITNESSES HEARD"
+   }
+  },
+  {
+   "id": "82e",
+   "start": 1563.309,
+   "dur": 5.116,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_082e_W215_1860_2cfcb830.mp4",
    "aspect": 1.333
   },
   {
    "id": "83a",
-   "start": 1478.453,
-   "dur": 8.763,
-   "type": "num",
+   "start": 1568.425,
+   "dur": 5.296,
+   "type": "foot",
    "params": {
-    "n": "13",
-    "s": "YEARS AFTER THE JUDGMENT"
-   }
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_083a_BRE_1700_036140ce.mp4",
+   "aspect": 1.333
   },
   {
    "id": "83b",
-   "start": 1487.216,
-   "dur": 8.763,
+   "start": 1573.721,
+   "dur": 8.473,
    "type": "quote",
    "params": {
-    "text": "...avoid all unnecessary physical and mental suffering and injury.",
-    "who": "The Nuremberg Code, in the judgment of 20 August 1947, point 4"
+    "text": "...to prepare sections of human skin for a lampshade to be given by Koch to her husband.",
+    "who": "Josef Ackermann, testimony, Augsburg 1950 (as reported by the Jewish Telegraphic Agency)"
    }
   },
   {
    "id": "83c",
-   "start": 1495.98,
-   "dur": 8.763,
+   "start": 1582.194,
+   "dur": 5.296,
    "type": "foot",
    "params": {
-    "tag": "THE JUDGES · 20 AUGUST 1947"
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_083c_S81_3000_9132a97f.mp4",
-   "aspect": 1.458
-  },
-  {
-   "id": "84a",
-   "start": 1504.743,
-   "dur": 3.157,
-   "type": "say",
-   "params": {
-    "t": "THREE \"MERCY\" KILLINGS"
-   }
-  },
-  {
-   "id": "84b",
-   "start": 1507.9,
-   "dur": 3.946,
-   "type": "foot",
-   "params": {
-    "tag": "THE WITNESS STAND · 8 APRIL 1947"
-   },
-   "media": "media/clips/ob_084b_S15_2787_74534032.mp4",
-   "aspect": 1.458
-  },
-  {
-   "id": "84c",
-   "start": 1511.846,
-   "dur": 3.157,
-   "type": "say",
-   "params": {
-    "t": "NO RECORD OF A TRIAL FOUND"
-   }
-  },
-  {
-   "id": "85a",
-   "start": 1515.003,
-   "dur": 4.662,
-   "type": "say",
-   "params": {
-    "t": "20 DECEMBER 1960"
-   }
-  },
-  {
-   "id": "85b",
-   "start": 1519.665,
-   "dur": 5.828,
-   "type": "foot",
-   "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
-   },
-   "media": "media/clips/ob_085b_BRE_2400_88be6e9e.mp4",
+   "media": "media/clips/ko_083c_W215_2000_2cd979aa.mp4",
    "aspect": 1.333
   },
   {
-   "id": "86a",
-   "start": 1525.493,
-   "dur": 3.465,
-   "type": "say",
+   "id": "83d",
+   "start": 1587.489,
+   "dur": 5.296,
+   "type": "foot",
    "params": {
-    "t": "JULY 1961"
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_083d_BRE_1800_6e09526e.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "84a",
+   "start": 1592.785,
+   "dur": 4.34,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_084a_BRE_1900_7e11a8ce.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "84b",
+   "start": 1597.125,
+   "dur": 4.34,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_084b_W215_2140_1edcf831.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "84c",
+   "start": 1601.465,
+   "dur": 8.68,
+   "type": "quote",
+   "params": {
+    "text": "I never saw anything at Buchenwald which might have been against humanity... I was too busy raising my two children.",
+    "who": "Ilse Koch, Augsburg 1950 (as reported by the Jewish Telegraphic Agency)"
    }
   },
   {
-   "id": "86b",
-   "start": 1528.958,
-   "dur": 3.465,
+   "id": "84d",
+   "start": 1610.145,
+   "dur": 4.34,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_084d_BRE_2000_d3b81d1d.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "85a",
+   "start": 1614.485,
+   "dur": 7.506,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_085a_W215_2280_3ae50cb0.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "85b",
+   "start": 1621.991,
+   "dur": 6.004,
    "type": "say",
    "params": {
-    "t": "SHE GIVES UP THE TITLE \"DOCTOR\""
+    "t": "15 JANUARY 1951"
+   }
+  },
+  {
+   "id": "86a",
+   "start": 1627.995,
+   "dur": 4.31,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_086a_BRE_2100_ae48ca0f.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "86b",
+   "start": 1632.305,
+   "dur": 4.31,
+   "type": "say",
+   "params": {
+    "t": "LAMPSHADES: CHARGE DROPPED"
    }
   },
   {
    "id": "87a",
-   "start": 1532.423,
-   "dur": 5.767,
+   "start": 1636.615,
+   "dur": 6.061,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_087a_BRE_2500_0dfd1051.mp4",
+   "media": "media/clips/ko_087a_W215_2420_87bb4c66.mp4",
    "aspect": 1.333
   },
   {
    "id": "87b",
-   "start": 1538.19,
-   "dur": 4.613,
+   "start": 1642.676,
+   "dur": 4.849,
    "type": "say",
    "params": {
-    "t": "DIED 24 JANUARY 1978 · LINZ AM RHEIN"
+    "t": "1 MURDER · 1 ATTEMPT · 7 × BODILY HARM"
+   }
+  },
+  {
+   "id": "87c",
+   "start": 1647.524,
+   "dur": 6.061,
+   "type": "num",
+   "params": {
+    "n": "LIFE",
+    "s": "+ LOSS OF CIVIL RIGHTS"
    }
   },
   {
    "id": "88a",
-   "start": 1542.803,
-   "dur": 4.74,
+   "start": 1653.585,
+   "dur": 2.98,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946"
+    "tag": "A WEST GERMAN TOWN · 1951"
    },
-   "media": "media/clips/ob_088a_S05_3000_4f88a0f8.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_088a_BRE_2200_6280035b.mp4",
+   "aspect": 1.333
   },
   {
    "id": "88b",
-   "start": 1547.543,
-   "dur": 4.74,
-   "type": "foot",
+   "start": 1656.565,
+   "dur": 4.47,
+   "type": "quote",
    "params": {
-    "tag": "THE COURTROOM · DECEMBER 1946"
-   },
-   "media": "media/clips/ob_088b_S05_1648_4de97c4c.mp4",
-   "aspect": 1.458
+    "text": "...consciously suppressed any feeling of compassion and pity she had as a woman.",
+    "who": "Augsburg court, judgment, 15 January 1951"
+   }
   },
   {
    "id": "89a",
-   "start": 1552.283,
-   "dur": 7.844,
+   "start": 1661.035,
+   "dur": 6.616,
    "type": "foot",
    "params": {
-    "tag": "A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946"
+    "tag": "WEST GERMANY · 1959 (US ARMY FILM)"
    },
-   "media": "media/clips/ob_089a_S05_4440_0a06ac7d.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_089a_G59_300_1db0ed31.mp4",
+   "aspect": 1.333
   },
   {
    "id": "89b",
-   "start": 1560.127,
-   "dur": 6.276,
-   "type": "say",
+   "start": 1667.651,
+   "dur": 6.616,
+   "type": "foot",
    "params": {
-    "t": "JADWIGA DZIDO · DIED WARSAW, DECEMBER 1985"
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_089b_W215_940_7b0dfa4b.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "89c",
+   "start": 1674.267,
+   "dur": 11.908,
+   "type": "quote",
+   "params": {
+    "text": "...public opinion wouldn't have any understanding that such an exponent of National Socialism's violent rule... should be released by an act of mercy.",
+    "who": "Bavarian Minister of Justice, 1965 (quoted by Tomaz Jardim)"
    }
   },
   {
    "id": "90a",
-   "start": 1566.403,
-   "dur": 4.68,
-   "type": "photo",
+   "start": 1686.175,
+   "dur": 5.045,
+   "type": "foot",
    "params": {
-    "cap": "WŁADYSŁAWA KAROLEWSKA ON THE WITNESS STAND",
-    "orig": "Nuremberg, December 1946",
-    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)",
-    "closeup": "1"
+    "tag": "WEST GERMANY · 1959 (US ARMY FILM)"
    },
-   "media": "media/photos/ob_pkar.jpg",
-   "aspect": 1.284
+   "media": "media/clips/ko_090a_G59_367_cb5ad9a3.mp4",
+   "aspect": 1.333
   },
   {
    "id": "90b",
-   "start": 1571.083,
-   "dur": 4.68,
+   "start": 1691.22,
+   "dur": 5.045,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · DECEMBER 1946"
+    "tag": "A WEST GERMAN TOWN · 1951"
    },
-   "media": "media/clips/ob_090b_S05_1955_6d388723.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_090b_BRE_2300_96ac51ae.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "90c",
+   "start": 1696.265,
+   "dur": 5.045,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ko_090c_W215_1073_3d8665a8.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "90d",
+   "start": 1701.31,
+   "dur": 5.045,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_090d_BRE_2400_2787390f.mp4",
+   "aspect": 1.333
   },
   {
    "id": "91a",
-   "start": 1575.763,
-   "dur": 3.15,
-   "type": "num",
+   "start": 1706.355,
+   "dur": 4.47,
+   "type": "foot",
    "params": {
-    "n": "20 → 10 → 5",
-    "s": "YEARS"
-   }
+    "tag": "THE CELL BLOCK · DACHAU, MAY 1946"
+   },
+   "media": "media/clips/ko_091a_D96_1502_ed50aeb8.mp4",
+   "aspect": 1.458
   },
   {
    "id": "91b",
-   "start": 1578.913,
-   "dur": 3.15,
+   "start": 1710.825,
+   "dur": 4.47,
    "type": "foot",
    "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
    },
-   "media": "media/clips/ob_091b_BRE_285_d634d97c.mp4",
+   "media": "media/clips/ko_091b_LAN_1258_22214ce6.mp4",
    "aspect": 1.333
   },
   {
    "id": "91c",
-   "start": 1582.063,
-   "dur": 2.52,
-   "type": "say",
+   "start": 1715.295,
+   "dur": 4.47,
+   "type": "num",
    "params": {
-    "t": "LICENCE REVOKED · 1958"
+    "n": "20+",
+    "s": "YEARS BEHIND BARS"
    }
   },
   {
    "id": "92a",
-   "start": 1584.583,
-   "dur": 5.2,
+   "start": 1719.765,
+   "dur": 5.435,
    "type": "foot",
    "params": {
-    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+    "tag": "A WEST GERMAN TOWN · 1951"
    },
-   "media": "media/clips/ob_092a_S15_171_c9cbae5a.mp4",
-   "aspect": 1.458
+   "media": "media/clips/ko_092a_BRE_2500_971f0296.mp4",
+   "aspect": 1.333
   },
   {
    "id": "92b",
-   "start": 1589.783,
-   "dur": 4.16,
-   "type": "say",
+   "start": 1725.2,
+   "dur": 8.152,
+   "type": "quote",
    "params": {
-    "t": "\"LILAC GIRLS\""
+    "text": "There is no other way. Death for me is a release.",
+    "who": "Ilse Koch, last note to her son Uwe"
    }
   },
   {
    "id": "92c",
-   "start": 1593.943,
-   "dur": 5.2,
+   "start": 1733.351,
+   "dur": 5.435,
    "type": "foot",
    "params": {
-    "tag": "THE DOCK · DOCTORS' TRIAL, 1946"
+    "tag": "WEST GERMANY · 1949 (WELT IM FILM)"
    },
-   "media": "media/clips/ob_092c_S12_2700_fe32766f.mp4",
-   "aspect": 1.455
+   "media": "media/clips/ko_092c_W215_1197_f8af2b33.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "92d",
+   "start": 1738.786,
+   "dur": 5.435,
+   "type": "foot",
+   "params": {
+    "tag": "A WEST GERMAN TOWN · 1951"
+   },
+   "media": "media/clips/ko_092d_BRE_286_352753b0.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "92e",
+   "start": 1744.22,
+   "dur": 5.435,
+   "type": "photo",
+   "params": {
+    "cap": "ILSE KOCH LEAVES THE COURTROOM",
+    "orig": "Dachau, 1947",
+    "sub": "US Army Signal Corps photograph, USHMM, courtesy of NARA College Park (public domain)",
+    "closeup": "1"
+   },
+   "media": "media/photos/ko_pface.jpg",
+   "aspect": 0.816
   },
   {
    "id": "93a",
-   "start": 1599.143,
-   "dur": 2.782,
+   "start": 1749.655,
+   "dur": 3.247,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_093a_I32_2569_fa6250ef.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "93b",
+   "start": 1752.902,
+   "dur": 3.247,
+   "type": "foot",
+   "params": {
+    "tag": "THE PRISONERS' MEMORIAL · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_093b_I32_4740_bacddf9f.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "93c",
+   "start": 1756.148,
+   "dur": 3.247,
+   "type": "foot",
+   "params": {
+    "tag": "AN AMERICAN DEFENCE COUNSEL · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_093c_T12_3755_b386a591.mp4",
+   "aspect": 1.448
+  },
+  {
+   "id": "94a",
+   "start": 1759.395,
+   "dur": 5.22,
+   "type": "foot",
+   "params": {
+    "tag": "A LAMPSHADE ON THE EXHIBIT TABLE · BUCHENWALD, 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_094a_C1_4712_e786ded9.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "94b",
+   "start": 1764.615,
+   "dur": 5.22,
+   "type": "foot",
+   "params": {
+    "tag": "SURVIVORS · BUCHENWALD, 26 APRIL 1945"
+   },
+   "media": "media/clips/ko_094b_I32_5019_2f565404.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "94c",
+   "start": 1769.835,
+   "dur": 5.22,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · DACHAU, APRIL 1947"
+   },
+   "media": "media/clips/ko_094c_T12_3125_72e1d566.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "95a",
+   "start": 1775.055,
+   "dur": 5.56,
+   "type": "foot",
+   "params": {
+    "tag": "THE ROLL-CALL SQUARE · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_095a_B64_707_924f1876.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "95b",
+   "start": 1780.615,
+   "dur": 5.56,
+   "type": "num",
+   "params": {
+    "n": "3",
+    "s": "TRIALS · 2 LIFE SENTENCES"
+   }
+  },
+  {
+   "id": "95c",
+   "start": 1786.175,
+   "dur": 5.56,
+   "type": "foot",
+   "params": {
+    "tag": "WEIMAR CIVILIANS LEAVE BUCHENWALD · 16 APRIL 1945"
+   },
+   "media": "media/clips/ko_095c_WEI_3468_c9579047.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "96a",
+   "start": 1791.735,
+   "dur": 6.667,
+   "type": "foot",
+   "params": {
+    "tag": "GERMAN CIVILIANS AT BUCHENWALD · APRIL 1945"
+   },
+   "media": "media/clips/ko_096a_BUC_2095_ab6085f5.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "96b",
+   "start": 1798.402,
+   "dur": 6.667,
+   "type": "foot",
+   "params": {
+    "tag": "YOUNG SURVIVORS · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_096b_B64_2432_1424697f.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "96c",
+   "start": 1805.068,
+   "dur": 6.667,
+   "type": "foot",
+   "params": {
+    "tag": "THE PRISONERS' MEMORIAL TO 51,000 DEAD · BUCHENWALD, APRIL 1945"
+   },
+   "media": "media/clips/ko_096c_B64_1486_d2b42a70.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "97a",
+   "start": 1811.735,
+   "dur": 5.049,
    "type": "say",
    "params": {
     "t": "WAS THAT JUSTICE?"
    }
   },
   {
-   "id": "93b",
-   "start": 1601.925,
-   "dur": 3.478,
+   "id": "97b",
+   "start": 1816.784,
+   "dur": 6.311,
    "type": "photo",
    "params": {
-    "cap": "HERTA OBERHEUSER HEARS HER SENTENCE",
-    "orig": "Nuremberg, 20 August 1947",
-    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)",
     "closeup": "1"
    },
-   "media": "media/photos/ob_psent.jpg",
-   "aspect": 1.271
-  },
-  {
-   "id": "93c",
-   "start": 1605.403,
-   "dur": 3.478,
-   "type": "foot",
-   "params": {
-    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
-   },
-   "media": "media/clips/ob_093c_BRE_1005_29d31d62.mp4",
-   "aspect": 1.333
-  },
-  {
-   "id": "93d",
-   "start": 1608.881,
-   "dur": 2.782,
-   "type": "say",
-   "params": {
-    "t": "WHAT WOULD YOU HAVE DONE?"
-   }
-  },
-  {
-   "id": "94a",
-   "start": 1611.663,
-   "dur": 3.855,
-   "type": "foot",
-   "params": {
-    "tag": "A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946"
-   },
-   "media": "media/clips/ob_094a_S05_892_007d9cf6.mp4",
-   "aspect": 1.455
-  },
-  {
-   "id": "94b",
-   "start": 1615.518,
-   "dur": 3.855,
-   "type": "foot",
-   "params": {
-    "tag": "A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946"
-   },
-   "media": "media/clips/ob_094b_S06_1829_85d69439.mp4",
-   "aspect": 1.455
-  },
-  {
-   "id": "94c",
-   "start": 1619.374,
-   "dur": 3.855,
-   "type": "quote",
-   "params": {
-    "text": "Dr. Oberheuser.",
-    "who": "Jadwiga Dzido, 20 December 1946"
-   }
-  },
-  {
-   "id": "94d",
-   "start": 1623.229,
-   "dur": 3.855,
-   "type": "foot",
-   "params": {
-    "tag": "HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947"
-   },
-   "media": "media/clips/ob_094d_S81_665_6705bc25.mp4",
-   "aspect": 1.458
+   "media": "media/photos/ko_pface.jpg",
+   "aspect": 0.816
   }
  ],
  "fullscreen": true,
