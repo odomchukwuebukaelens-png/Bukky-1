@@ -10,8 +10,9 @@ EP = os.path.dirname(os.path.abspath(__file__))
 SR = 48000
 R = "/home/user/footage/ober/raw/"
 # All USHMM / NARA film, "[Use: Open Download] Public Domain", sound.
-SYNC = {6: [("7s0", R + "FV0020_RG602210.mp4", 350.9, 383.6)],    # Telford Taylor opening, 9 Dec 1946: 'The victims of these crimes...'
+SYNC = {6: [("7s0", R + "FV0020_RG602210.mp4", 350.9, 426.3)],    # Telford Taylor opening, 9 Dec 1946: 'The victims of these crimes...'
         51: [("51s0", R + "FV0015_RG602364.mp4", 29.5, 57.6)],    # cross-examination, 8 Apr 1947: 'five or six lethal injections?' - 'Nein.'
+        53: [("53s0", R + "FV0015_RG602364.mp4", 100.9, 133.6)],  # the euthanasia question and her answer
         54: [("54s0", R + "FV0015_RG602364.mp4", 186.4, 249.2)],  # the medal exchange
         59: [("59s0", R + "FV0016_RG602365.mp4", 262.4, 309.0)],  # her final statement, 19 Jul 1947
         64: [("64s0", R + "FV0881_RG602300.mp4", 70.8, 106.3)]}   # her sentence, 20 Aug 1947

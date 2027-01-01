@@ -1,0 +1,2894 @@
+{
+ "total": 1627.084,
+ "vo": "audio/vo.mp3",
+ "scenes": [
+  {
+   "id": "0a",
+   "start": 0.0,
+   "dur": 4.403,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_000a_S81_620_5b038753.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "0b",
+   "start": 4.403,
+   "dur": 4.403,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_000b_BRE_240_d06b2b00.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "0c",
+   "start": 8.807,
+   "dur": 4.403,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_000c_S15_600_62984d82.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "0d",
+   "start": 13.21,
+   "dur": 4.403,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_000d_BRE_960_22bfde5e.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "0e",
+   "start": 17.613,
+   "dur": 4.403,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_000e_S81_1080_0ca37947.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "0f",
+   "start": 22.017,
+   "dur": 4.403,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_000f_S15_1346_8c49ee99.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "1a",
+   "start": 26.42,
+   "dur": 5.237,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_001a_S15_5_590711a2.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "1b",
+   "start": 31.657,
+   "dur": 5.237,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_001b_BRE_1060_e774ecd4.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "1c",
+   "start": 36.895,
+   "dur": 5.237,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_001c_S15_3360_cde03ffa.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "1d",
+   "start": 42.132,
+   "dur": 5.237,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_001d_BRE_1160_30b6a147.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "2a",
+   "start": 47.37,
+   "dur": 5.293,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_002a_S15_2880_86bb5a3e.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "2b",
+   "start": 52.663,
+   "dur": 5.293,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_002b_BRE_1260_bbc1516d.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "2c",
+   "start": 57.957,
+   "dur": 5.293,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_002c_S15_3720_8cc4ea66.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "3a",
+   "start": 63.25,
+   "dur": 4.147,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_003a_S06_5_08b5072a.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "3b",
+   "start": 67.397,
+   "dur": 4.147,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_003b_S06_360_e36b0678.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "3c",
+   "start": 71.543,
+   "dur": 4.147,
+   "type": "foot",
+   "params": {
+    "tag": "A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_003c_S06_1740_c56cb147.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "4a",
+   "start": 75.69,
+   "dur": 3.855,
+   "type": "foot",
+   "params": {
+    "tag": "NUREMBERG · NOVEMBER 1945"
+   },
+   "media": "media/clips/ob_004a_EN_1002_ee3338ee.mp4",
+   "aspect": 1.28
+  },
+  {
+   "id": "4b",
+   "start": 79.545,
+   "dur": 3.855,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCTORS' TRIAL OPENS · DECEMBER 1946 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_004b_S21_180_2165f78b.mp4",
+   "aspect": 1.419
+  },
+  {
+   "id": "4c",
+   "start": 83.4,
+   "dur": 3.855,
+   "type": "foot",
+   "params": {
+    "tag": "THE JUDGES · 9 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_004c_S20_80_3e1b418d.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "4d",
+   "start": 87.255,
+   "dur": 3.855,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 21 NOVEMBER 1946"
+   },
+   "media": "media/clips/ob_004d_S84_5_0e13cb52.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "5a",
+   "start": 91.11,
+   "dur": 4.15,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS STAND · ARRAIGNMENT, 21 NOVEMBER 1946"
+   },
+   "media": "media/clips/ob_005a_S84_240_1292a0b6.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "5b",
+   "start": 95.26,
+   "dur": 4.15,
+   "type": "foot",
+   "params": {
+    "tag": "THE DEFENDANTS STAND · ARRAIGNMENT, 21 NOVEMBER 1946"
+   },
+   "media": "media/clips/ob_005b_S84_410_dc5cb315.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "5c",
+   "start": 99.41,
+   "dur": 4.15,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 9 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_005c_S20_720_00b89260.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "5d",
+   "start": 103.561,
+   "dur": 4.15,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_005d_S15_2580_a5be2a19.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "6a",
+   "start": 107.711,
+   "dur": 3.08,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 21 NOVEMBER 1946"
+   },
+   "media": "media/clips/ob_006a_S84_2700_39279f22.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "6b",
+   "start": 110.791,
+   "dur": 3.08,
+   "type": "num",
+   "params": {
+    "n": "85",
+    "s": "WITNESSES"
+   }
+  },
+  {
+   "id": "6c",
+   "start": 113.871,
+   "dur": 3.08,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DECEMBER 1946 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_006c_S21_1580_fa49d289.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "6d",
+   "start": 116.951,
+   "dur": 3.08,
+   "type": "num",
+   "params": {
+    "n": "~1,500",
+    "s": "DOCUMENTS"
+   }
+  },
+  {
+   "id": "6e",
+   "start": 120.031,
+   "dur": 3.08,
+   "type": "foot",
+   "params": {
+    "tag": "TELFORD TAYLOR OPENS THE CASE · 9 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_006e_S20_4280_f4e3c4d1.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "7s0",
+   "type": "foot",
+   "params": {
+    "tag": "TELFORD TAYLOR, CHIEF OF COUNSEL · 9 DECEMBER 1946 (ORIGINAL SOUND)"
+   },
+   "start": 123.111,
+   "dur": 76.0,
+   "media": "media/clips/ob_7s0_ad984eee.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "7a",
+   "start": 199.111,
+   "dur": 5.5,
+   "type": "foot",
+   "params": {
+    "tag": "TELFORD TAYLOR · 9 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_007a_S20_4680_8a96ae3a.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "7b",
+   "start": 204.611,
+   "dur": 5.5,
+   "type": "quote",
+   "params": {
+    "text": "...consisted chiefly of utter neglect.",
+    "who": "Telford Taylor, opening statement, 9 December 1946"
+   }
+  },
+  {
+   "id": "7c",
+   "start": 210.111,
+   "dur": 5.5,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 9 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_007c_S20_1740_210039f6.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "8a",
+   "start": 215.611,
+   "dur": 3.6,
+   "type": "foot",
+   "params": {
+    "tag": "TELFORD TAYLOR, CHIEF OF COUNSEL · DOCTORS' TRIAL, 1946"
+   },
+   "media": "media/clips/ob_008a_S12_240_d8c90497.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "8b",
+   "start": 219.211,
+   "dur": 3.6,
+   "type": "quote",
+   "params": {
+    "text": "These experiments were senseless, sadistic, and utterly savage.",
+    "who": "Telford Taylor, opening statement, 9 December 1946"
+   }
+  },
+  {
+   "id": "9a",
+   "start": 222.811,
+   "dur": 4.929,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_009a_S15_645_c7b06012.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "9b",
+   "start": 227.74,
+   "dur": 3.943,
+   "type": "say",
+   "params": {
+    "t": "RAVENSBRÜCK · HOHENLYCHEN"
+   }
+  },
+  {
+   "id": "9c",
+   "start": 231.682,
+   "dur": 4.929,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · DOCTORS' TRIAL, 1946"
+   },
+   "media": "media/clips/ob_009c_S12_1980_af7261cb.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "10a",
+   "start": 236.611,
+   "dur": 4.817,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_010a_S15_3120_ec9b028d.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "10b",
+   "start": 241.428,
+   "dur": 3.853,
+   "type": "say",
+   "params": {
+    "t": "COLOGNE 1911 · BONN 1937"
+   }
+  },
+  {
+   "id": "10c",
+   "start": 245.281,
+   "dur": 3.853,
+   "type": "say",
+   "params": {
+    "t": "NAZI PARTY · AUGUST 1937"
+   }
+  },
+  {
+   "id": "10d",
+   "start": 249.134,
+   "dur": 4.817,
+   "type": "photo",
+   "params": {
+    "cap": "HERTA OBERHEUSER",
+    "orig": "Nuremberg, 8 April 1947",
+    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_s95.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "11a",
+   "start": 253.951,
+   "dur": 3.54,
+   "type": "say",
+   "params": {
+    "t": "RAVENSBRÜCK · DECEMBER 1940"
+   }
+  },
+  {
+   "id": "11b",
+   "start": 257.491,
+   "dur": 4.425,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_011b_S15_1391_81eea0a3.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "11c",
+   "start": 261.916,
+   "dur": 4.425,
+   "type": "num",
+   "params": {
+    "n": "29",
+    "s": "YEARS OLD"
+   }
+  },
+  {
+   "id": "12a",
+   "start": 266.341,
+   "dur": 4.685,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_012a_S06_1440_d588bbbd.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "12b",
+   "start": 271.026,
+   "dur": 3.748,
+   "type": "say",
+   "params": {
+    "t": "JADWIGA DZIDO · PHARMACY STUDENT, WARSAW"
+   }
+  },
+  {
+   "id": "12c",
+   "start": 274.775,
+   "dur": 4.685,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_012c_S06_900_2d945efa.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "12d",
+   "start": 279.46,
+   "dur": 4.685,
+   "type": "quote",
+   "params": {
+    "text": "Never.",
+    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946, asked if a German court had ever tried her"
+   }
+  },
+  {
+   "id": "12e",
+   "start": 284.146,
+   "dur": 4.685,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_012e_S06_402_2334d0af.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "13a",
+   "start": 288.831,
+   "dur": 6.76,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_013a_S06_1488_57963d45.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "13b",
+   "start": 295.591,
+   "dur": 6.76,
+   "type": "quote",
+   "params": {
+    "text": "...nothing but numbers, that we had to forget that we were human beings.",
+    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946"
+   }
+  },
+  {
+   "id": "14a",
+   "start": 302.351,
+   "dur": 4.935,
+   "type": "say",
+   "params": {
+    "t": "PRAGUE · MAY 1942"
+   }
+  },
+  {
+   "id": "14b",
+   "start": 307.286,
+   "dur": 6.169,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_014b_S13_420_9eea9878.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "14c",
+   "start": 313.456,
+   "dur": 4.935,
+   "type": "say",
+   "params": {
+    "t": "4 JUNE 1942: HEYDRICH DIES OF INFECTION"
+   }
+  },
+  {
+   "id": "15a",
+   "start": 318.391,
+   "dur": 5.701,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_015a_S13_120_5b038799.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "15b",
+   "start": 324.092,
+   "dur": 4.56,
+   "type": "say",
+   "params": {
+    "t": "TEST THE DRUGS ON PRISONERS"
+   }
+  },
+  {
+   "id": "16a",
+   "start": 328.652,
+   "dur": 6.696,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_016a_S13_2280_f06543f1.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "16b",
+   "start": 335.348,
+   "dur": 5.357,
+   "type": "say",
+   "params": {
+    "t": "SULFANILAMIDES"
+   }
+  },
+  {
+   "id": "16c",
+   "start": 340.706,
+   "dur": 6.696,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_016c_S13_900_e12a7b64.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "17a",
+   "start": 347.402,
+   "dur": 5.0,
+   "type": "say",
+   "params": {
+    "t": "29 AUGUST 1942"
+   }
+  },
+  {
+   "id": "17b",
+   "start": 352.402,
+   "dur": 6.25,
+   "type": "num",
+   "params": {
+    "n": "36",
+    "s": "WOMEN · 3 GROUPS OF 12"
+   }
+  },
+  {
+   "id": "18a",
+   "start": 358.652,
+   "dur": 4.803,
+   "type": "say",
+   "params": {
+    "t": "22 NOVEMBER 1942"
+   }
+  },
+  {
+   "id": "18b",
+   "start": 363.455,
+   "dur": 6.004,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_018b_S06_451_0191a398.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "18c",
+   "start": 369.459,
+   "dur": 4.803,
+   "type": "say",
+   "params": {
+    "t": "EXECUTION? TRANSPORT? OPERATION?"
+   }
+  },
+  {
+   "id": "19a",
+   "start": 374.262,
+   "dur": 6.95,
+   "type": "quote",
+   "params": {
+    "text": "Dr. Oberheuser appeared and told me to undress and examined me.",
+    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946"
+   }
+  },
+  {
+   "id": "19b",
+   "start": 381.212,
+   "dur": 6.95,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_019b_S15_3413_d298dd97.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "20a",
+   "start": 388.162,
+   "dur": 5.74,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_020a_S06_1557_1b3f4e3e.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "20b",
+   "start": 393.902,
+   "dur": 5.74,
+   "type": "quote",
+   "params": {
+    "text": "Yes... Very much.",
+    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946"
+   }
+  },
+  {
+   "id": "21a",
+   "start": 399.642,
+   "dur": 4.25,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_021a_S15_2934_2125af51.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "21b",
+   "start": 403.892,
+   "dur": 3.4,
+   "type": "say",
+   "params": {
+    "t": "SELECTED · EXAMINED · PREPARED · ASSISTED"
+   }
+  },
+  {
+   "id": "21c",
+   "start": 407.292,
+   "dur": 4.25,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_021c_S15_2700_c281df41.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "22a",
+   "start": 411.542,
+   "dur": 8.258,
+   "type": "quote",
+   "params": {
+    "text": "...deliberately neglecting the patients so that the wounds which had been given the subjects would reach the maximum degree of infection.",
+    "who": "Judgment of Military Tribunal I, 20 August 1947"
+   }
+  },
+  {
+   "id": "22b",
+   "start": 419.8,
+   "dur": 5.162,
+   "type": "photo",
+   "params": {
+    "cap": "HERTA OBERHEUSER",
+    "orig": "Nuremberg, 8 April 1947",
+    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_s300.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "23a",
+   "start": 424.962,
+   "dur": 6.227,
+   "type": "photo",
+   "params": {
+    "cap": "WŁADYSŁAWA KAROLEWSKA ON THE WITNESS STAND",
+    "orig": "Nuremberg, December 1946",
+    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)"
+   },
+   "media": "media/photos/ob_pkar.jpg",
+   "aspect": 1.284
+  },
+  {
+   "id": "23b",
+   "start": 431.189,
+   "dur": 6.227,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_023b_S06_2040_22dfd69c.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "23c",
+   "start": 437.415,
+   "dur": 6.227,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_023c_S06_1240_3a36914a.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "24a",
+   "start": 443.642,
+   "dur": 5.211,
+   "type": "quote",
+   "params": {
+    "text": "Being unable to walk, we had to hop on one leg.",
+    "who": "Władysława Karolewska, testimony, December 1946"
+   }
+  },
+  {
+   "id": "24b",
+   "start": 448.853,
+   "dur": 5.211,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_024b_S15_2623_24978912.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "24c",
+   "start": 454.063,
+   "dur": 4.169,
+   "type": "say",
+   "params": {
+    "t": "NO CHANGE OF DRESSING THAT DAY"
+   }
+  },
+  {
+   "id": "25a",
+   "start": 458.232,
+   "dur": 4.52,
+   "type": "say",
+   "params": {
+    "t": "\"THE RABBITS\""
+   }
+  },
+  {
+   "id": "25b",
+   "start": 462.752,
+   "dur": 5.65,
+   "type": "num",
+   "params": {
+    "n": "74",
+    "s": "POLISH WOMEN · 1 GERMAN · 1 UKRAINIAN"
+   }
+  },
+  {
+   "id": "25c",
+   "start": 468.402,
+   "dur": 5.65,
+   "type": "foot",
+   "params": {
+    "tag": "THE PROSECUTION PRESENTS ITS CASE · 10 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_025c_S12_4240_5233c406.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "25d",
+   "start": 474.052,
+   "dur": 4.52,
+   "type": "say",
+   "params": {
+    "t": "NONE OF THEM VOLUNTEERED"
+   }
+  },
+  {
+   "id": "26a",
+   "start": 478.572,
+   "dur": 6.836,
+   "type": "photo",
+   "params": {
+    "cap": "DR. LEO ALEXANDER AND MARIA BROEL-PLATER",
+    "orig": "Nuremberg, December 1946",
+    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)"
+   },
+   "media": "media/photos/ob_palex.jpg",
+   "aspect": 1.268
+  },
+  {
+   "id": "26b",
+   "start": 485.408,
+   "dur": 10.254,
+   "type": "quote",
+   "params": {
+    "text": "At night we were all alone without any care. I heard only the screaming of my fellow prisoners...",
+    "who": "Maria Broel-Plater, testimony, December 1946"
+   }
+  },
+  {
+   "id": "27a",
+   "start": 495.662,
+   "dur": 4.964,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_027a_S15_58_352ea1f6.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "27b",
+   "start": 500.626,
+   "dur": 3.971,
+   "type": "say",
+   "params": {
+    "t": "NO MEDICINE · NO MORPHINE"
+   }
+  },
+  {
+   "id": "27c",
+   "start": 504.598,
+   "dur": 4.964,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · DOCTORS' TRIAL, 1946"
+   },
+   "media": "media/clips/ob_027c_S12_2220_c43d17ce.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "28a",
+   "start": 509.562,
+   "dur": 4.783,
+   "type": "say",
+   "params": {
+    "t": "WERONIKA KRASKA · KAZIMIERA KUROWSKA, 23"
+   }
+  },
+  {
+   "id": "28b",
+   "start": 514.345,
+   "dur": 4.783,
+   "type": "say",
+   "params": {
+    "t": "ANIELA LEFANOWICZ · ZOFIA KIECOL"
+   }
+  },
+  {
+   "id": "28c",
+   "start": 519.129,
+   "dur": 4.783,
+   "type": "say",
+   "params": {
+    "t": "ALFREDA PRUS, 21"
+   }
+  },
+  {
+   "id": "29a",
+   "start": 523.912,
+   "dur": 5.089,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_029a_S05_840_d8b65a5e.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "29b",
+   "start": 529.001,
+   "dur": 4.071,
+   "type": "say",
+   "params": {
+    "t": "MARIA KUŚMIERCZUK"
+   }
+  },
+  {
+   "id": "29c",
+   "start": 533.072,
+   "dur": 4.071,
+   "type": "say",
+   "params": {
+    "t": "OCTOBER 1942 → JUNE 1944"
+   }
+  },
+  {
+   "id": "29d",
+   "start": 537.143,
+   "dur": 5.089,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_029d_S05_1560_9d5d922f.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "30a",
+   "start": 542.232,
+   "dur": 8.31,
+   "type": "foot",
+   "params": {
+    "tag": "THE PROSECUTION PRESENTS ITS CASE · 10 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_030a_S12_4298_c46a9ead.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "30b",
+   "start": 550.542,
+   "dur": 8.31,
+   "type": "quote",
+   "params": {
+    "text": "...an immediate amputation would have saved her life.",
+    "who": "Sofia Maczka, X-ray technician, testimony (as summarised by the prosecution)"
+   }
+  },
+  {
+   "id": "31a",
+   "start": 558.852,
+   "dur": 4.36,
+   "type": "num",
+   "params": {
+    "n": "6",
+    "s": "SURVIVORS SHOT LATER"
+   }
+  },
+  {
+   "id": "32a",
+   "start": 563.212,
+   "dur": 6.02,
+   "type": "say",
+   "params": {
+    "t": "BONE · MUSCLE · NERVE"
+   }
+  },
+  {
+   "id": "32b",
+   "start": 569.232,
+   "dur": 7.525,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 9 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_032b_S20_1980_592012e8.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "32c",
+   "start": 576.757,
+   "dur": 6.02,
+   "type": "say",
+   "params": {
+    "t": "KRYSTINA DABSKA"
+   }
+  },
+  {
+   "id": "33a",
+   "start": 582.777,
+   "dur": 8.642,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_033a_S15_696_d3e9da89.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "33b",
+   "start": 591.419,
+   "dur": 8.642,
+   "type": "quote",
+   "params": {
+    "text": "That is just what we want to check.",
+    "who": "Herta Oberheuser, as recalled by Sofia Maczka"
+   }
+  },
+  {
+   "id": "34a",
+   "start": 600.062,
+   "dur": 5.337,
+   "type": "say",
+   "params": {
+    "t": "BERLIN · MAY 1943"
+   }
+  },
+  {
+   "id": "34b",
+   "start": 605.399,
+   "dur": 6.671,
+   "type": "num",
+   "params": {
+    "n": "75",
+    "s": "EXPERIMENTED ON · 3 DEAD"
+   }
+  },
+  {
+   "id": "34c",
+   "start": 612.071,
+   "dur": 6.671,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_034c_S13_1920_da88bf04.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "35a",
+   "start": 618.742,
+   "dur": 4.033,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 21 NOVEMBER 1946"
+   },
+   "media": "media/clips/ob_035a_S84_1320_cc351eb9.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "35b",
+   "start": 622.775,
+   "dur": 3.227,
+   "type": "say",
+   "params": {
+    "t": "NO OBJECTION"
+   }
+  },
+  {
+   "id": "36a",
+   "start": 626.002,
+   "dur": 5.692,
+   "type": "say",
+   "params": {
+    "t": "RESULTS NOT ADOPTED"
+   }
+  },
+  {
+   "id": "36b",
+   "start": 631.694,
+   "dur": 7.115,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DOCTORS' TRIAL, 1946"
+   },
+   "media": "media/clips/ob_036b_S12_1260_3fa1f9b9.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "36c",
+   "start": 638.81,
+   "dur": 5.692,
+   "type": "say",
+   "params": {
+    "t": "\"ENTIRELY UNNECESSARY\""
+   }
+  },
+  {
+   "id": "37a",
+   "start": 644.502,
+   "dur": 5.5,
+   "type": "say",
+   "params": {
+    "t": "AUGUST 1943 · THE WOMEN REFUSE"
+   }
+  },
+  {
+   "id": "37b",
+   "start": 650.002,
+   "dur": 6.875,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_037b_S06_512_5cf4e70f.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "37c",
+   "start": 656.877,
+   "dur": 9.625,
+   "type": "quote",
+   "params": {
+    "text": "Death is victory. You must suffer for it and you will never get out of the camp.",
+    "who": "Dorothea Binz, camp guard, as recalled by Jadwiga Dzido"
+   }
+  },
+  {
+   "id": "38a",
+   "start": 666.502,
+   "dur": 5.057,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_038a_S15_1437_58083146.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "38b",
+   "start": 671.559,
+   "dur": 4.046,
+   "type": "say",
+   "params": {
+    "t": "HOHENLYCHEN · JUNE 1943"
+   }
+  },
+  {
+   "id": "38c",
+   "start": 675.605,
+   "dur": 5.057,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_038c_S15_3774_288c6d51.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "39a",
+   "start": 680.662,
+   "dur": 5.229,
+   "type": "foot",
+   "params": {
+    "tag": "THE RAVENSBRÜCK TRIAL, HAMBURG · 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_039a_S07_120_89bec621.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "39b",
+   "start": 685.891,
+   "dur": 5.229,
+   "type": "foot",
+   "params": {
+    "tag": "THE RAVENSBRÜCK TRIAL, HAMBURG · 1947 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_039b_S07_173_d11a5db2.mp4",
+   "aspect": 1.478
+  },
+  {
+   "id": "39c",
+   "start": 691.119,
+   "dur": 4.183,
+   "type": "say",
+   "params": {
+    "t": "HANGED · 2 MAY 1947"
+   }
+  },
+  {
+   "id": "40a",
+   "start": 695.302,
+   "dur": 6.985,
+   "type": "foot",
+   "params": {
+    "tag": "US GUARDS AT THE PALACE OF JUSTICE · 1946"
+   },
+   "media": "media/clips/ob_040a_PJ_3000_b7e6aa31.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "40b",
+   "start": 702.287,
+   "dur": 6.985,
+   "type": "photo",
+   "params": {
+    "cap": "POLISH SURVIVORS ARRIVE IN NUREMBERG",
+    "orig": "15 December 1946",
+    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)"
+   },
+   "media": "media/photos/ob_pwit.jpg",
+   "aspect": 1.25
+  },
+  {
+   "id": "41a",
+   "start": 709.272,
+   "dur": 3.78,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_041a_S06_4140_856367e2.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "41b",
+   "start": 713.052,
+   "dur": 3.78,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_041b_S06_1616_2055b2c0.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "41c",
+   "start": 716.832,
+   "dur": 3.78,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_041c_S06_47_e66084aa.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "42a",
+   "start": 720.612,
+   "dur": 4.5,
+   "type": "foot",
+   "params": {
+    "tag": "A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_042a_S06_1782_41ed75cb.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "43a",
+   "start": 725.112,
+   "dur": 3.432,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_043a_S05_1920_ce745c71.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "43b",
+   "start": 728.544,
+   "dur": 3.432,
+   "type": "quote",
+   "params": {
+    "text": "And who is that, Witness? — Dr. Oberheuser.",
+    "who": "Trial transcript, 20 December 1946"
+   }
+  },
+  {
+   "id": "43c",
+   "start": 731.975,
+   "dur": 3.432,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_043c_S06_1303_68cf5b81.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "43d",
+   "start": 735.407,
+   "dur": 2.745,
+   "type": "say",
+   "params": {
+    "t": "\"THE RECORD WILL SO SHOW\""
+   }
+  },
+  {
+   "id": "44a",
+   "start": 738.152,
+   "dur": 4.347,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS ON THE STAND · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_044a_S06_583_cad401d4.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "44b",
+   "start": 742.499,
+   "dur": 4.347,
+   "type": "quote",
+   "params": {
+    "text": "She was not bad.",
+    "who": "Jadwiga Dzido, testimony, Nuremberg, December 1946"
+   }
+  },
+  {
+   "id": "44c",
+   "start": 746.845,
+   "dur": 4.347,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_044c_S15_3484_02e2e328.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "45a",
+   "start": 751.192,
+   "dur": 4.553,
+   "type": "foot",
+   "params": {
+    "tag": "DR. LEO ALEXANDER AND A POLISH WITNESS · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_045a_S06_2220_03b74190.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "45b",
+   "start": 755.745,
+   "dur": 4.553,
+   "type": "photo",
+   "params": {
+    "cap": "DR. LEO ALEXANDER AND MARIA BROEL-PLATER",
+    "orig": "Nuremberg, December 1946",
+    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_palex.jpg",
+   "aspect": 1.268
+  },
+  {
+   "id": "45c",
+   "start": 760.299,
+   "dur": 4.553,
+   "type": "foot",
+   "params": {
+    "tag": "DR. LEO ALEXANDER AND A POLISH WITNESS · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_045c_S06_2267_c95865ef.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "46a",
+   "start": 764.852,
+   "dur": 3.486,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_046a_S05_1612_b9e1eec7.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "46b",
+   "start": 768.338,
+   "dur": 2.789,
+   "type": "say",
+   "params": {
+    "t": "PHOTOGRAPHS OF THE SCARS · ENTERED AS EVIDENCE"
+   }
+  },
+  {
+   "id": "46c",
+   "start": 771.126,
+   "dur": 3.486,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_046c_S06_1339_4c23f92f.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "47a",
+   "start": 774.612,
+   "dur": 4.331,
+   "type": "foot",
+   "params": {
+    "tag": "THE BENCH · DOCTORS' TRIAL, 1946"
+   },
+   "media": "media/clips/ob_047a_S12_1620_99079185.mp4",
+   "aspect": 1.461
+  },
+  {
+   "id": "47b",
+   "start": 778.942,
+   "dur": 4.331,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_047b_S15_3169_f2d9403a.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "48a",
+   "start": 783.273,
+   "dur": 5.325,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_048a_BRE_1500_b63c46b8.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "48b",
+   "start": 788.598,
+   "dur": 4.26,
+   "type": "say",
+   "params": {
+    "t": "STOCKSEE · SCHLESWIG-HOLSTEIN"
+   }
+  },
+  {
+   "id": "48c",
+   "start": 792.858,
+   "dur": 5.325,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_048c_BRE_1600_b282d0cb.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "49a",
+   "start": 798.183,
+   "dur": 6.839,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_049a_W215_880_091d0e4a.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "49b",
+   "start": 805.022,
+   "dur": 5.471,
+   "type": "say",
+   "params": {
+    "t": "1957: A COURT THROWS OUT THE CASE"
+   }
+  },
+  {
+   "id": "49c",
+   "start": 810.494,
+   "dur": 6.839,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_049c_BRE_1700_4468c3c4.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "50a",
+   "start": 817.333,
+   "dur": 4.225,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_050a_S15_2744_5115151e.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "50b",
+   "start": 821.558,
+   "dur": 4.225,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_050b_S15_2978_da696e67.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "51a",
+   "start": 825.783,
+   "dur": 5.987,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_051a_S15_110_89c15374.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "51b",
+   "start": 831.77,
+   "dur": 5.987,
+   "type": "quote",
+   "params": {
+    "text": "I have myself dispensed five or six injections.",
+    "who": "Herta Oberheuser, sworn statement (quoted by Mitscherlich)"
+   }
+  },
+  {
+   "id": "51c",
+   "start": 837.756,
+   "dur": 5.987,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_051c_S15_784_a6b55f5f.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "51s0",
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND)"
+   },
+   "start": 843.743,
+   "dur": 28.7,
+   "media": "media/clips/ob_51s0_4c124199.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "52a",
+   "start": 872.443,
+   "dur": 4.786,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_052a_S15_1489_b5d0348d.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "52b",
+   "start": 877.229,
+   "dur": 3.829,
+   "type": "say",
+   "params": {
+    "t": "\"NEIN.\""
+   }
+  },
+  {
+   "id": "52c",
+   "start": 881.057,
+   "dur": 4.786,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_052c_S15_3826_bbd85158.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "53a",
+   "start": 885.843,
+   "dur": 8.34,
+   "type": "photo",
+   "params": {
+    "cap": "HERTA OBERHEUSER",
+    "orig": "Nuremberg, 8 April 1947",
+    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_s350.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "53b",
+   "start": 894.183,
+   "dur": 8.34,
+   "type": "quote",
+   "params": {
+    "text": "...medical help for suffering patients in their death agony.",
+    "who": "Herta Oberheuser, 8 April 1947 (our translation)"
+   }
+  },
+  {
+   "id": "53s0",
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND)"
+   },
+   "start": 902.523,
+   "dur": 33.3,
+   "media": "media/clips/ob_53s0_3c9c4a7a.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "54a",
+   "start": 935.823,
+   "dur": 3.711,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_054a_S15_3529_4044ac26.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "54b",
+   "start": 939.534,
+   "dur": 2.969,
+   "type": "say",
+   "params": {
+    "t": "A MEDAL?"
+   }
+  },
+  {
+   "id": "54s0",
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER IS CROSS-EXAMINED · 8 APRIL 1947 (ORIGINAL SOUND)"
+   },
+   "start": 942.503,
+   "dur": 63.4,
+   "media": "media/clips/ob_54s0_9db6767b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "55a",
+   "start": 1005.903,
+   "dur": 7.825,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_055a_S13_3720_5147169d.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "55b",
+   "start": 1013.728,
+   "dur": 7.825,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_055b_S13_3300_afbec434.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "55c",
+   "start": 1021.553,
+   "dur": 7.825,
+   "type": "quote",
+   "params": {
+    "text": "...more or less volunteers, condemned persons.",
+    "who": "Karl Gebhardt, testimony"
+   }
+  },
+  {
+   "id": "55d",
+   "start": 1029.378,
+   "dur": 7.825,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_055d_S13_483_ccb108db.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "56a",
+   "start": 1037.203,
+   "dur": 6.25,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_056a_S13_2348_112fdd04.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "56b",
+   "start": 1043.453,
+   "dur": 5.0,
+   "type": "say",
+   "params": {
+    "t": "NO TRIAL · NO CONSENT"
+   }
+  },
+  {
+   "id": "56c",
+   "start": 1048.453,
+   "dur": 6.25,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · DOCTORS' TRIAL, 1946"
+   },
+   "media": "media/clips/ob_056c_S12_2460_21177d32.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "57a",
+   "start": 1054.703,
+   "dur": 4.013,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_057a_S13_178_ae2cb04c.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "57b",
+   "start": 1058.716,
+   "dur": 4.013,
+   "type": "num",
+   "params": {
+    "n": "3 × 12",
+    "s": "WOMEN IN THE FIRST OPERATIONS"
+   }
+  },
+  {
+   "id": "57c",
+   "start": 1062.73,
+   "dur": 4.013,
+   "type": "foot",
+   "params": {
+    "tag": "KARL GEBHARDT ON THE WITNESS STAND · 5 MARCH 1947"
+   },
+   "media": "media/clips/ob_057c_S13_3799_68b64d0e.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "58a",
+   "start": 1066.743,
+   "dur": 4.05,
+   "type": "photo",
+   "params": {
+    "cap": "HERTA OBERHEUSER",
+    "orig": "Nuremberg, 8 April 1947",
+    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_s75.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "58b",
+   "start": 1070.793,
+   "dur": 3.24,
+   "type": "say",
+   "params": {
+    "t": "\"THE POLISH UNDERGROUND\""
+   }
+  },
+  {
+   "id": "58c",
+   "start": 1074.033,
+   "dur": 4.05,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 19 JULY 1947"
+   },
+   "media": "media/clips/ob_058c_S16_5_bed14c6c.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "59a",
+   "start": 1078.083,
+   "dur": 3.686,
+   "type": "say",
+   "params": {
+    "t": "19 JULY 1947 · DAY 139"
+   }
+  },
+  {
+   "id": "59b",
+   "start": 1081.769,
+   "dur": 4.607,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 19 JULY 1947"
+   },
+   "media": "media/clips/ob_059b_S16_1400_b6903acd.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "59c",
+   "start": 1086.376,
+   "dur": 4.607,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 19 JULY 1947"
+   },
+   "media": "media/clips/ob_059c_S16_47_0fdeb9e3.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "59s0",
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER'S FINAL STATEMENT · 19 JULY 1947 (ORIGINAL SOUND)"
+   },
+   "start": 1090.983,
+   "dur": 47.2,
+   "media": "media/clips/ob_59s0_c5c692d2.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "60a",
+   "start": 1138.183,
+   "dur": 7.024,
+   "type": "foot",
+   "params": {
+    "tag": "THE JUDGES · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_060a_S81_2100_84977162.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "60b",
+   "start": 1145.207,
+   "dur": 9.131,
+   "type": "quote",
+   "params": {
+    "text": "The voluntary consent of the human subject is absolutely essential.",
+    "who": "The Nuremberg Code, in the judgment of 20 August 1947"
+   }
+  },
+  {
+   "id": "60c",
+   "start": 1154.337,
+   "dur": 7.024,
+   "type": "foot",
+   "params": {
+    "tag": "DEFENCE COUNSEL · 19 JULY 1947"
+   },
+   "media": "media/clips/ob_060c_S16_3240_da04a493.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "60d",
+   "start": 1161.361,
+   "dur": 7.024,
+   "type": "quote",
+   "params": {
+    "text": "It is a personal duty and responsibility...",
+    "who": "The Nuremberg Code, in the judgment of 20 August 1947"
+   }
+  },
+  {
+   "id": "60e",
+   "start": 1168.384,
+   "dur": 5.619,
+   "type": "say",
+   "params": {
+    "t": "THE NUREMBERG CODE"
+   }
+  },
+  {
+   "id": "61a",
+   "start": 1174.003,
+   "dur": 4.95,
+   "type": "num",
+   "params": {
+    "n": "16",
+    "s": "GUILTY · 7 SENTENCED TO DEATH"
+   }
+  },
+  {
+   "id": "61b",
+   "start": 1178.953,
+   "dur": 4.95,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_061b_S81_2260_d2f20ede.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "62a",
+   "start": 1183.903,
+   "dur": 4.48,
+   "type": "quote",
+   "params": {
+    "text": "...was thoroughly aware of the nature and purpose of the experiments.",
+    "who": "Judgment of Military Tribunal I, 20 August 1947"
+   }
+  },
+  {
+   "id": "62b",
+   "start": 1188.383,
+   "dur": 4.48,
+   "type": "photo",
+   "params": {
+    "cap": "HERTA OBERHEUSER",
+    "orig": "Nuremberg, 20 August 1947",
+    "sub": "US Army Signal Corps film (frame), USHMM / NARA",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_s108.jpg",
+   "aspect": 1.481
+  },
+  {
+   "id": "62c",
+   "start": 1192.863,
+   "dur": 4.48,
+   "type": "quote",
+   "params": {
+    "text": "...personally committed atrocities...",
+    "who": "Judgment of Military Tribunal I, 20 August 1947"
+   }
+  },
+  {
+   "id": "63a",
+   "start": 1197.343,
+   "dur": 3.8,
+   "type": "foot",
+   "params": {
+    "tag": "A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_063a_S232_60_32d4e5cf.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "63b",
+   "start": 1201.143,
+   "dur": 3.8,
+   "type": "foot",
+   "params": {
+    "tag": "A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_063b_S232_240_6349111b.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "64a",
+   "start": 1204.943,
+   "dur": 4.123,
+   "type": "foot",
+   "params": {
+    "tag": "A DEFENDANT HEARS HIS SENTENCE · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_064a_S232_420_67c7d253.mp4",
+   "aspect": 1.461
+  },
+  {
+   "id": "64b",
+   "start": 1209.066,
+   "dur": 4.123,
+   "type": "foot",
+   "params": {
+    "tag": "WILHELM BEIGLBÖCK HEARS HIS SENTENCE · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_064b_S81_60_a887f96f.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "64c",
+   "start": 1213.19,
+   "dur": 4.123,
+   "type": "foot",
+   "params": {
+    "tag": "WILHELM BEIGLBÖCK HEARS HIS SENTENCE · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_064c_S81_102_d2f71e9d.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "64s0",
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER IS SENTENCED · 20 AUGUST 1947 (ORIGINAL SOUND)"
+   },
+   "start": 1217.313,
+   "dur": 36.1,
+   "media": "media/clips/ob_64s0_c6c7e42b.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "65a",
+   "start": 1253.413,
+   "dur": 4.0,
+   "type": "photo",
+   "params": {
+    "cap": "HERTA OBERHEUSER HEARS HER SENTENCE",
+    "orig": "Nuremberg, 20 August 1947",
+    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)"
+   },
+   "media": "media/photos/ob_psent.jpg",
+   "aspect": 1.271
+  },
+  {
+   "id": "65b",
+   "start": 1257.413,
+   "dur": 4.0,
+   "type": "num",
+   "params": {
+    "n": "20",
+    "s": "YEARS"
+   }
+  },
+  {
+   "id": "66a",
+   "start": 1261.413,
+   "dur": 3.9,
+   "type": "num",
+   "params": {
+    "n": "5",
+    "s": "YEARS SERVED"
+   }
+  },
+  {
+   "id": "67a",
+   "start": 1265.313,
+   "dur": 5.014,
+   "type": "foot",
+   "params": {
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
+   },
+   "media": "media/clips/ob_067a_LAN_60_c063ba3d.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "67b",
+   "start": 1270.327,
+   "dur": 5.014,
+   "type": "foot",
+   "params": {
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
+   },
+   "media": "media/clips/ob_067b_LAN_1120_fcc6dd51.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "67c",
+   "start": 1275.342,
+   "dur": 4.011,
+   "type": "say",
+   "params": {
+    "t": "2 JUNE 1948: SEVEN HANGED"
+   }
+  },
+  {
+   "id": "68a",
+   "start": 1279.353,
+   "dur": 4.593,
+   "type": "foot",
+   "params": {
+    "tag": "LANDSBERG PRISON, BAVARIA · 1945"
+   },
+   "media": "media/clips/ob_068a_LAN_111_01eef7db.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "68b",
+   "start": 1283.946,
+   "dur": 4.593,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_068b_W215_1020_57f3e3e8.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "68c",
+   "start": 1288.54,
+   "dur": 4.593,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_068c_W215_1160_e76b82bc.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "69a",
+   "start": 1293.133,
+   "dur": 5.029,
+   "type": "foot",
+   "params": {
+    "tag": "THE AMERICAN HIGH COMMISSIONER IN WEST GERMANY · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_069a_W215_240_569dcbfa.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "69b",
+   "start": 1298.162,
+   "dur": 4.023,
+   "type": "say",
+   "params": {
+    "t": "A PETITION FOR CLEMENCY"
+   }
+  },
+  {
+   "id": "69c",
+   "start": 1302.184,
+   "dur": 5.029,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_069c_W215_1300_2ed10050.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "70a",
+   "start": 1307.213,
+   "dur": 3.655,
+   "type": "say",
+   "params": {
+    "t": "JANUARY 1951: CUT TO 10 YEARS"
+   }
+  },
+  {
+   "id": "70b",
+   "start": 1310.868,
+   "dur": 4.569,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_070b_W215_1440_7c40a51e.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "70c",
+   "start": 1315.438,
+   "dur": 3.655,
+   "type": "say",
+   "params": {
+    "t": "APRIL 1952: RELEASED"
+   }
+  },
+  {
+   "id": "71a",
+   "start": 1319.093,
+   "dur": 3.563,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_071a_BRE_1800_7d5beece.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "71b",
+   "start": 1322.656,
+   "dur": 3.563,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_071b_BRE_1900_c96e29db.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "71c",
+   "start": 1326.219,
+   "dur": 2.851,
+   "type": "say",
+   "params": {
+    "t": "A FAMILY DOCTOR"
+   }
+  },
+  {
+   "id": "71d",
+   "start": 1329.07,
+   "dur": 3.563,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_071d_BRE_2000_565c319f.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "72a",
+   "start": 1332.633,
+   "dur": 5.233,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 9 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_072a_S20_2220_369409c0.mp4",
+   "aspect": 1.485
+  },
+  {
+   "id": "72b",
+   "start": 1337.866,
+   "dur": 4.187,
+   "type": "say",
+   "params": {
+    "t": "FRITZ FISCHER: LIFE → 15 YEARS → FREE, 1954"
+   }
+  },
+  {
+   "id": "72c",
+   "start": 1342.053,
+   "dur": 5.233,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_072c_W215_1580_53f270cc.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "72d",
+   "start": 1347.286,
+   "dur": 4.187,
+   "type": "say",
+   "params": {
+    "t": "BOEHRINGER, INGELHEIM"
+   }
+  },
+  {
+   "id": "73a",
+   "start": 1351.473,
+   "dur": 3.829,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_073a_BRE_2100_5c122e83.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "73b",
+   "start": 1355.302,
+   "dur": 3.063,
+   "type": "say",
+   "params": {
+    "t": "1957: LICENCE CASE THROWN OUT"
+   }
+  },
+  {
+   "id": "73c",
+   "start": 1358.364,
+   "dur": 3.829,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_073c_BRE_2200_f6a41c10.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "74a",
+   "start": 1362.193,
+   "dur": 4.713,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1959 (US ARMY FILM)"
+   },
+   "media": "media/clips/ob_074a_G59_300_76f92434.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "74b",
+   "start": 1366.906,
+   "dur": 4.713,
+   "type": "quote",
+   "params": {
+    "text": "...a cynical affront to the ideals of the practice of medicine.",
+    "who": "Dr. Eric Townsend, British Medical Association, July 1958 (as reported by the Jewish Telegraphic Agency)"
+   }
+  },
+  {
+   "id": "74c",
+   "start": 1371.62,
+   "dur": 4.713,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_074c_BRE_2300_568e7db3.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "75a",
+   "start": 1376.333,
+   "dur": 3.778,
+   "type": "say",
+   "params": {
+    "t": "KIEL · 6 AUGUST 1958"
+   }
+  },
+  {
+   "id": "75b",
+   "start": 1380.111,
+   "dur": 4.723,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_075b_S15_3022_911b9475.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "75c",
+   "start": 1384.835,
+   "dur": 3.778,
+   "type": "say",
+   "params": {
+    "t": "\"THREE MERCY KILLINGS\""
+   }
+  },
+  {
+   "id": "76a",
+   "start": 1388.613,
+   "dur": 5.0,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_076a_W215_1720_acd4c924.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "76b",
+   "start": 1393.613,
+   "dur": 4.0,
+   "type": "say",
+   "params": {
+    "t": "CAMP SURVIVORS DEMONSTRATE"
+   }
+  },
+  {
+   "id": "77a",
+   "start": 1397.613,
+   "dur": 6.13,
+   "type": "say",
+   "params": {
+    "t": "13 AUGUST 1958: LICENCE REVOKED"
+   }
+  },
+  {
+   "id": "78a",
+   "start": 1403.743,
+   "dur": 6.08,
+   "type": "photo",
+   "params": {
+    "cap": "POLISH SURVIVORS ARRIVE IN NUREMBERG",
+    "orig": "15 December 1946",
+    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_pwit.jpg",
+   "aspect": 1.25
+  },
+  {
+   "id": "78b",
+   "start": 1409.823,
+   "dur": 6.08,
+   "type": "num",
+   "params": {
+    "n": "35",
+    "s": "WOMEN BROUGHT TO THE US · DECEMBER 1958"
+   }
+  },
+  {
+   "id": "79a",
+   "start": 1415.903,
+   "dur": 4.511,
+   "type": "say",
+   "params": {
+    "t": "BRITAIN'S PROTEST?"
+   }
+  },
+  {
+   "id": "79b",
+   "start": 1420.414,
+   "dur": 5.638,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_079b_S15_3214_79ec84ff.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "79c",
+   "start": 1426.052,
+   "dur": 4.511,
+   "type": "say",
+   "params": {
+    "t": "A SURVIVOR WHO RECOGNISED HER?"
+   }
+  },
+  {
+   "id": "80a",
+   "start": 1430.563,
+   "dur": 7.295,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · 21 NOVEMBER 1946"
+   },
+   "media": "media/clips/ob_080a_S84_2900_62306e14.mp4",
+   "aspect": 1.465
+  },
+  {
+   "id": "80b",
+   "start": 1437.858,
+   "dur": 7.295,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · 19 JULY 1947"
+   },
+   "media": "media/clips/ob_080b_S16_1447_ccc36a45.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "81a",
+   "start": 1445.153,
+   "dur": 5.452,
+   "type": "say",
+   "params": {
+    "t": "DECEMBER 1960"
+   }
+  },
+  {
+   "id": "81b",
+   "start": 1450.605,
+   "dur": 6.815,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY · 1959 (US ARMY FILM)"
+   },
+   "media": "media/clips/ob_081b_G59_348_8ae0e861.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "81c",
+   "start": 1457.421,
+   "dur": 5.452,
+   "type": "say",
+   "params": {
+    "t": "LICENCE STAYS REVOKED"
+   }
+  },
+  {
+   "id": "82a",
+   "start": 1462.873,
+   "dur": 9.348,
+   "type": "quote",
+   "params": {
+    "text": "...unequivocally determined to express opposition to the medical experimentations undertaken during the Nazi regime.",
+    "who": "West German Medical Association, December 1960 (as reported by the Jewish Telegraphic Agency)"
+   }
+  },
+  {
+   "id": "82b",
+   "start": 1472.221,
+   "dur": 6.232,
+   "type": "foot",
+   "params": {
+    "tag": "WEST GERMANY REBUILDS · 1949 (WELT IM FILM)"
+   },
+   "media": "media/clips/ob_082b_W215_1860_ede615ce.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "83a",
+   "start": 1478.453,
+   "dur": 8.763,
+   "type": "num",
+   "params": {
+    "n": "13",
+    "s": "YEARS AFTER THE JUDGMENT"
+   }
+  },
+  {
+   "id": "83b",
+   "start": 1487.216,
+   "dur": 8.763,
+   "type": "quote",
+   "params": {
+    "text": "...avoid all unnecessary physical and mental suffering and injury.",
+    "who": "The Nuremberg Code, in the judgment of 20 August 1947, point 4"
+   }
+  },
+  {
+   "id": "83c",
+   "start": 1495.98,
+   "dur": 8.763,
+   "type": "foot",
+   "params": {
+    "tag": "THE JUDGES · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_083c_S81_3000_9132a97f.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "84a",
+   "start": 1504.743,
+   "dur": 3.157,
+   "type": "say",
+   "params": {
+    "t": "THREE \"MERCY\" KILLINGS"
+   }
+  },
+  {
+   "id": "84b",
+   "start": 1507.9,
+   "dur": 3.946,
+   "type": "foot",
+   "params": {
+    "tag": "THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_084b_S15_2787_74534032.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "84c",
+   "start": 1511.846,
+   "dur": 3.157,
+   "type": "say",
+   "params": {
+    "t": "NO RECORD OF A TRIAL FOUND"
+   }
+  },
+  {
+   "id": "85a",
+   "start": 1515.003,
+   "dur": 4.662,
+   "type": "say",
+   "params": {
+    "t": "20 DECEMBER 1960"
+   }
+  },
+  {
+   "id": "85b",
+   "start": 1519.665,
+   "dur": 5.828,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_085b_BRE_2400_88be6e9e.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "86a",
+   "start": 1525.493,
+   "dur": 3.465,
+   "type": "say",
+   "params": {
+    "t": "JULY 1961"
+   }
+  },
+  {
+   "id": "86b",
+   "start": 1528.958,
+   "dur": 3.465,
+   "type": "say",
+   "params": {
+    "t": "SHE GIVES UP THE TITLE \"DOCTOR\""
+   }
+  },
+  {
+   "id": "87a",
+   "start": 1532.423,
+   "dur": 5.767,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_087a_BRE_2500_0dfd1051.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "87b",
+   "start": 1538.19,
+   "dur": 4.613,
+   "type": "say",
+   "params": {
+    "t": "DIED 24 JANUARY 1978 · LINZ AM RHEIN"
+   }
+  },
+  {
+   "id": "88a",
+   "start": 1542.803,
+   "dur": 4.74,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_088a_S05_3000_4f88a0f8.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "88b",
+   "start": 1547.543,
+   "dur": 4.74,
+   "type": "foot",
+   "params": {
+    "tag": "THE COURTROOM · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_088b_S05_1648_4de97c4c.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "89a",
+   "start": 1552.283,
+   "dur": 7.844,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_089a_S05_4440_0a06ac7d.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "89b",
+   "start": 1560.127,
+   "dur": 6.276,
+   "type": "say",
+   "params": {
+    "t": "JADWIGA DZIDO · DIED WARSAW, DECEMBER 1985"
+   }
+  },
+  {
+   "id": "90a",
+   "start": 1566.403,
+   "dur": 4.68,
+   "type": "photo",
+   "params": {
+    "cap": "WŁADYSŁAWA KAROLEWSKA ON THE WITNESS STAND",
+    "orig": "Nuremberg, December 1946",
+    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_pkar.jpg",
+   "aspect": 1.284
+  },
+  {
+   "id": "90b",
+   "start": 1571.083,
+   "dur": 4.68,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_090b_S05_1955_6d388723.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "91a",
+   "start": 1575.763,
+   "dur": 3.15,
+   "type": "num",
+   "params": {
+    "n": "20 → 10 → 5",
+    "s": "YEARS"
+   }
+  },
+  {
+   "id": "91b",
+   "start": 1578.913,
+   "dur": 3.15,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_091b_BRE_285_d634d97c.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "91c",
+   "start": 1582.063,
+   "dur": 2.52,
+   "type": "say",
+   "params": {
+    "t": "LICENCE REVOKED · 1958"
+   }
+  },
+  {
+   "id": "92a",
+   "start": 1584.583,
+   "dur": 5.2,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER ON THE WITNESS STAND · 8 APRIL 1947"
+   },
+   "media": "media/clips/ob_092a_S15_171_c9cbae5a.mp4",
+   "aspect": 1.458
+  },
+  {
+   "id": "92b",
+   "start": 1589.783,
+   "dur": 4.16,
+   "type": "say",
+   "params": {
+    "t": "\"LILAC GIRLS\""
+   }
+  },
+  {
+   "id": "92c",
+   "start": 1593.943,
+   "dur": 5.2,
+   "type": "foot",
+   "params": {
+    "tag": "THE DOCK · DOCTORS' TRIAL, 1946"
+   },
+   "media": "media/clips/ob_092c_S12_2700_fe32766f.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "93a",
+   "start": 1599.143,
+   "dur": 2.782,
+   "type": "say",
+   "params": {
+    "t": "WAS THAT JUSTICE?"
+   }
+  },
+  {
+   "id": "93b",
+   "start": 1601.925,
+   "dur": 3.478,
+   "type": "photo",
+   "params": {
+    "cap": "HERTA OBERHEUSER HEARS HER SENTENCE",
+    "orig": "Nuremberg, 20 August 1947",
+    "sub": "US Army Signal Corps photograph, USHMM / US National Archives (public domain)",
+    "closeup": "1"
+   },
+   "media": "media/photos/ob_psent.jpg",
+   "aspect": 1.271
+  },
+  {
+   "id": "93c",
+   "start": 1605.403,
+   "dur": 3.478,
+   "type": "foot",
+   "params": {
+    "tag": "A NORTHERN GERMAN TOWN: BREMERHAVEN · 1951"
+   },
+   "media": "media/clips/ob_093c_BRE_1005_29d31d62.mp4",
+   "aspect": 1.333
+  },
+  {
+   "id": "93d",
+   "start": 1608.881,
+   "dur": 2.782,
+   "type": "say",
+   "params": {
+    "t": "WHAT WOULD YOU HAVE DONE?"
+   }
+  },
+  {
+   "id": "94a",
+   "start": 1611.663,
+   "dur": 3.855,
+   "type": "foot",
+   "params": {
+    "tag": "A POLISH WITNESS AND DR. LEO ALEXANDER · DECEMBER 1946"
+   },
+   "media": "media/clips/ob_094a_S05_892_007d9cf6.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "94b",
+   "start": 1615.518,
+   "dur": 3.855,
+   "type": "foot",
+   "params": {
+    "tag": "A WITNESS POINTS AT THE DOCK · 20 DECEMBER 1946"
+   },
+   "media": "media/clips/ob_094b_S06_1829_85d69439.mp4",
+   "aspect": 1.455
+  },
+  {
+   "id": "94c",
+   "start": 1619.374,
+   "dur": 3.855,
+   "type": "quote",
+   "params": {
+    "text": "Dr. Oberheuser.",
+    "who": "Jadwiga Dzido, 20 December 1946"
+   }
+  },
+  {
+   "id": "94d",
+   "start": 1623.229,
+   "dur": 3.855,
+   "type": "foot",
+   "params": {
+    "tag": "HERTA OBERHEUSER IN THE DOCK · 20 AUGUST 1947"
+   },
+   "media": "media/clips/ob_094d_S81_665_6705bc25.mp4",
+   "aspect": 1.458
+  }
+ ],
+ "fullscreen": true,
+ "lang": "en",
+ "world": false
+}

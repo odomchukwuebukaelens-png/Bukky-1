@@ -30,7 +30,7 @@ def rng(src, a, b, tag, step=None):
     return out
 P = {
  # --- Herta Oberheuser herself
- "ostand":  [("S15", 60.0, 112.0, "HERTA OBERHEUSER ON THE WITNESS STAND · " + A8), ("S15", 112.5, 186.0, "HERTA OBERHEUSER ON THE WITNESS STAND · " + A8),
+ "ostand":  [("S15", 60.0, 100.5, "HERTA OBERHEUSER ON THE WITNESS STAND · " + A8), ("S15", 134.6, 186.0, "HERTA OBERHEUSER ON THE WITNESS STAND · " + A8),
              ("S15", 336.0, 372.0, "HERTA OBERHEUSER ON THE WITNESS STAND · " + A8), ("S15", 288.0, 306.0, "HERTA OBERHEUSER ON THE WITNESS STAND · " + A8),
              ("S15", 258.0, 268.0, "HERTA OBERHEUSER ON THE WITNESS STAND · " + A8)],
  "ostandW": [("S15", 0.5, 24.0, "HERTA OBERHEUSER ON THE WITNESS STAND · " + A8), ("S15", 372.0, 430.0, "THE WITNESS STAND · " + A8),
@@ -44,7 +44,7 @@ P = {
  "wifd":    [("S21", 64.0, 118.0, "THE DOCK · DECEMBER 1946" + WIF), ("S21", 122.0, 152.0, "A DEFENDANT PLEADS · DECEMBER 1946" + WIF)],
  "bench20": [("S20", 8.0, 66.0, "THE JUDGES · " + D9), ("S20", 144.0, 170.0, "THE JUDGES · " + D9)],
  "dock20":  [("S20", 72.0, 140.0, "THE DOCK · " + D9)] + rng("S20", 174.0, 340.0, "THE DOCK · " + D9, 24),
- "tay":     [("S20", 386.0, 460.0, "TELFORD TAYLOR OPENS THE CASE · " + D9), ("S20", 468.0, 552.0, "TELFORD TAYLOR · " + D9),
+ "tay":     [("S20", 428.0, 460.0, "TELFORD TAYLOR OPENS THE CASE · " + D9), ("S20", 468.0, 552.0, "TELFORD TAYLOR · " + D9),
              ("S20", 558.0, 636.0, "TELFORD TAYLOR · " + D9)],
  "tay12":   [("S12", 24.0, 120.0, "TELFORD TAYLOR, CHIEF OF COUNSEL · DOCTORS' TRIAL, 1946")],
  "wide12":  [("S12", 126.0, 156.0, "THE COURTROOM · DOCTORS' TRIAL, 1946"), ("S12", 162.0, 192.0, "THE BENCH · DOCTORS' TRIAL, 1946")],
@@ -100,7 +100,7 @@ LIMIT = {}
 
 def F(pool, tag=None, w=1.0): return {"f": pool, "tag": tag, "w": w}
 def Ph(k, closeup=False, cap=True, w=1.0): return {"p": k, "closeup": closeup, "cap": cap, "w": w}
-def S(t, w=0.55): return {"type": "say", "params": {"t": t}, "w": w}
+def S(t, w=0.8): return {"type": "say", "params": {"t": t}, "w": w}
 def N(n, s, w=1.0): return {"type": "num", "params": {"n": n, "s": s}, "w": w}
 def Q(text, who, w=1.0): return {"type": "quote", "params": {"text": text, "who": who}, "w": w}
 TAY = "Telford Taylor, opening statement, 9 December 1946"
@@ -167,7 +167,7 @@ PLAN = {
  52: [F("ostand"), S("\"NEIN.\""), F("ostandW")],
  53: [Ph("s350", closeup=True), Q("...medical help for suffering patients in their death agony.", "Herta Oberheuser, 8 April 1947 (our translation)")],
  54: [F("ostand"), S("A MEDAL?")],
- 55: [F("geb"), F("gebw"), Q("...more or less volunteers, condemned persons.", "Karl Gebhardt, testimony")],
+ 55: [F("geb"), F("gebw"), Q("...more or less volunteers, condemned persons.", "Karl Gebhardt, testimony"), F("geb")],
  56: [F("geb"), S("NO TRIAL · NO CONSENT"), F("dock12")],
  57: [F("gebw"), N("3 × 12", "WOMEN IN THE FIRST OPERATIONS"), F("geb")],
  58: [Ph("s75", closeup=True), S("\"THE POLISH UNDERGROUND\""), F("dock19")],
@@ -192,7 +192,7 @@ PLAN = {
  76: [F("wg"), S("CAMP SURVIVORS DEMONSTRATE")],
  77: [S("13 AUGUST 1958: LICENCE REVOKED")],
  78: [Ph("pwit", closeup=True), N("35", "WOMEN BROUGHT TO THE US · DECEMBER 1958")],
- 79: [S("BRITAIN'S PROTEST?"), F("o81"), S("A SURVIVOR WHO RECOGNISED HER?")],
+ 79: [S("BRITAIN'S PROTEST?"), F("ostandW"), S("A SURVIVOR WHO RECOGNISED HER?")],
  80: [F("arrw"), F("dock19")],
  81: [S("DECEMBER 1960"), F("g59"), S("LICENCE STAYS REVOKED")],
  82: [Q("...unequivocally determined to express opposition to the medical experimentations undertaken during the Nazi regime.", "West German Medical Association, December 1960 (" + JTA + ")", w=1.5), F("wg")],
@@ -217,6 +217,7 @@ FALLBACK = {"ostand": ["ostandW"], "ostandW": ["ostand"], "o81": ["ostand"], "ar
             "palace": ["nur"], "lan": ["wg"], "mcc": ["wg"], "wg": ["town"], "town": ["wg"], "g59": ["wg"]}
 SYNC = {"7s0": ("S20", 350.9, "TELFORD TAYLOR, CHIEF OF COUNSEL · " + D9 + " (ORIGINAL SOUND)"),
         "51s0": ("S15", 29.5, "HERTA OBERHEUSER IS CROSS-EXAMINED · " + A8 + " (ORIGINAL SOUND)"),
+        "53s0": ("S15", 100.9, "HERTA OBERHEUSER IS CROSS-EXAMINED · " + A8 + " (ORIGINAL SOUND)"),
         "54s0": ("S15", 186.4, "HERTA OBERHEUSER IS CROSS-EXAMINED · " + A8 + " (ORIGINAL SOUND)"),
         "59s0": ("S16", 262.4, "HERTA OBERHEUSER'S FINAL STATEMENT · " + J19 + " (ORIGINAL SOUND)"),
         "64s0": ("S81", 70.8, "HERTA OBERHEUSER IS SENTENCED · " + A20 + " (ORIGINAL SOUND)")}
